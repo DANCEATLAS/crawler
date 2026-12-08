@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bolero",
  "name": "Bolero",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CU"
@@ -44,6 +44,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bolero",
   "wikidata_qid": "Q15830404",
   "unesco": true,
+  "hero_video_youtube_id": "Njct-y21ccc",
+  "video_stack": [
+   {
+    "youtube_id": "Njct-y21ccc",
+    "role": "hero",
+    "title": "Clases de Bolero | Eva y Kim",
+    "channel": "Mambo Live",
+    "hd": false
+   },
+   {
+    "youtube_id": "m8IF92ioIpM",
+    "role": "rendition",
+    "title": "BOLERO DANCE, Dos Gardenias | Dakhóta y Edwin",
+    "channel": "Areíto Arts",
+    "hd": true
+   },
+   {
+    "youtube_id": "-a-MBc0VR3o",
+    "role": "rendition",
+    "title": "Bailando Bolero - La Habana, Cuba",
+    "channel": "Areíto Arts",
+    "hd": false
+   },
+   {
+    "youtube_id": "75VBO-UF380",
+    "role": "rendition",
+    "title": "The First Bachata (Bolero Campesino Dance) 🇩🇴",
+    "channel": "Areíto Arts",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "schema_version": "imgsig-v1",
    "status": "pending",
@@ -145,10 +176,13 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-05T20:24:35Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-08T00:34:47Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "tutorials": [
    {
@@ -409,37 +443,86 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Shall We Dance: Bolero",
+    "url": "https://archive.org/details/shallwedance6",
+    "year": 2000,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "attribution": "Internet Archive",
+    "description": "Before there was Dancing with the Stars, WCCA produced Shall We Dance, Instructional Dance Ballroom featuring Steve Montuori and Michelle Nietsche of Poise Style and Motion Dance Studio. This episode teaches you to dance the Bolero.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-06T19:20:45Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "Njct-y21ccc",
+   "url": "https://www.youtube.com/watch?v=Njct-y21ccc",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "dance studio with plain walls and light-toned tiled floor",
+    "dancers": "one couple, a man and a woman",
+    "formation_and_space": "couples dancing in place within a studio",
+    "posture": "torso upright with vertical spine, knees slightly unlocked, weight balanced on the balls of the feet",
+    "footwork": "stepping pattern following a slow romantic rhythm with weight transfers across beats; exact foot placement details cannot be fully confirmed from low-resolution sampled frames",
+    "arms_and_hands": "closed embrace with left hand holding partner's right hand and right arm around partner's back",
+    "hips_and_torso": "minimal hip motion in close embrace, upright torso",
+    "partnering": "closed embrace, partner connection with lead and follow",
+    "levels_jumps_turns": "standing level, no jumps or floor work, slight turning in place",
+    "costume_and_props": "woman wears a red short-sleeve dress and heeled character shoes; man wears a black button-down shirt, black trousers, and black shoes",
+    "cannot_infer": "exact weight transfer subtleties and fast footwork details due to camera angles and video resolution",
+    "music_heard": {
+     "instruments": [
+      "keyboard",
+      "synthesizer",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "slow",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 10,
+      "what": "closed embrace slow side-to-side weight shift in place"
+     },
+     {
+      "start_s": 201,
+      "end_s": 211,
+      "what": "basic side step and weight transfer in closed embrace"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/bolero.json"
  },
- "fingerprint": "054a11d1bd7fb1a5",
- "updated": "2026-12-06"
+ "fingerprint": "72ced25cc3c00969",
+ "updated": "2026-12-08"
 }

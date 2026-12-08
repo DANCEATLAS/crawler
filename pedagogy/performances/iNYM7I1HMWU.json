@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:40:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Ibaloi Bendian dance performed by a group in traditional attire",
+    "why": "The description matches the Ibaloi Bendian's characteristic circle formation, arm movements, traditional attire, and gong-based musical accompaniment.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

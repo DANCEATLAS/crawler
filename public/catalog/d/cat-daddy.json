@@ -327,9 +327,87 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "ZsLZcRF8kns",
+   "url": "https://www.youtube.com/watch?v=ZsLZcRF8kns",
+   "title": "How to do the Cat Daddy",
+   "channel": "DanceOn",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "intro",
+     "note": "GloZell introduces herself and talks about her dancing ability."
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "context",
+     "note": "GloZell states she is going to teach the Cat Daddy dance."
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "breakdown",
+     "note": "Counts out 5-6-7-8 and demonstrates the basic movement."
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Breaks down the wheelchair rolling arm action and footwork."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Cat Daddy",
+     "counts": "5-6-7-8",
+     "description": "Roll arms as if pushing a wheelchair while shifting weight and moving hips."
+    }
+   ],
+   "cues": [
+    "Just roll it",
+    "Like you in a wheelchair",
+    "Roll the wheel"
+   ],
+   "images": [
+    "Like you in a wheelchair",
+    "Like you're buckling a seatbelt"
+   ],
+   "teacher_style": "The teacher uses an energetic, comedic, and conversational approach, interspersing self-praise with casual demonstrations outdoors. She directly addresses the viewer with playful challenges and simple, high-energy demonstrations.",
+   "distinctive_method": "Teaching through humorous self-praise and direct comedic engagement with the camera in an outdoor setting.",
+   "what_works": [
+    "Clear visual analogies like the wheelchair and seatbelt"
+   ],
+   "what_hinders": [
+    "Very informal instruction with limited technical breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 52,
+     "end_s": 57,
+     "topic": "movement",
+     "observation": "Teacher counts 5-6-7-8 and moves arms in a rolling motion while stepping side to side.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "lplv8B-RupA",
@@ -390,6 +468,6 @@
   "polished": false,
   "file": "episodes/cat-daddy.json"
  },
- "fingerprint": "953ea0ab094de2b9",
- "updated": "2026-12-06"
+ "fingerprint": "f2f98318f2f9db66",
+ "updated": "2026-12-08"
 }

@@ -1,6 +1,6 @@
 # Siva Afi — episode pack
 
-*Status: draft · built 2026-12-06 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 8.5 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the music & instruments section; two or more connections
 
@@ -108,7 +108,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Twirling the implement
 NARRATION: Step 2: Throwing the implement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
@@ -173,7 +173,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Twirling the implement
 NARRATION: Step 2: Throwing the implement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
@@ -240,7 +240,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Throwing the implement
 NARRATION: Step 2: Catching the implement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5 · repetitions: 3
@@ -306,8 +306,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 5
-Cues: hold your knife out; every time the blade faces down; two thumbs are facing up; hold your hands out; hit the bottom and pop it up; keep your nice stance; bend your knee; left and right; keep practice
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: hold your hands out; hit the bottom and pop it up; keep your nice stance; bend your knee; left and right; keep practice; every time the blade faces down count
 Common mistakes the studied teachers name: catching with blade facing down instead of up
 
 Sources (2): https://en.wikipedia.org/wiki/Fire_knife; https://www.wikidata.org/wiki/Q5451612

@@ -1,8 +1,8 @@
 # Bush dance — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic community dance caller who guides the room with clear spatial prompts, warm humour, and an emphasis on inclusion.
@@ -55,9 +55,10 @@ NEEDS: tempo
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Bush dance takes place in relaxed social environments, traditionally woolsheds, rural halls, and social club venues for Bushy Balls.
 NARRATION: Unlike colonial dance, which typically calls for period costume, bush dance adheres to relaxed dress codes.
-ON SCREEN: Image gallery: 3 licensed images with attribution
+ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
+NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: Shirley Andrews and Max Klubal documented dance figures and instructions in publications such as 'Take Your Partners' (1979) and 'Music for Australian Folk Dancing with Instructions' (1979).
@@ -323,7 +324,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'HWcKwYsBAvI', 'checked_by_vision_model': False, 'title': 'Australian bush dance (mission month) national dance'}
-Images: 3 licensed — Wikimedia Commons / Public domain (Public domain); Wikimedia Commons / Public domain (Public domain); dnatheist / Wikimedia Commons / CC BY 3.0 (CC BY 3.0)
+Images: 2 licensed — Wikimedia Commons / Public domain (Public domain); Wikimedia Commons / Public domain (Public domain)
 Footage: Bush Dance Against Terorism — https://archive.org/details/Bush_Dance_Against_Terorism_3
 Motifs: The lagerphone shaker covered in bottle caps, Opposing longways lines moving along wooden hall floorboards, Dancers clapping hands together in Heel-Toe Polka, A lone dancer standing in the middle of a square quadrille
 Costume notes: Bush dance takes place in relaxed social environments, traditionally woolsheds, rural halls, and social club venues for Bushy Balls. Unlike colonial dance, which typically calls for period costume, bush dance adheres to relaxed dress codes.
@@ -332,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
+Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
 
 Sources (2): https://en.wikipedia.org/wiki/Bush_dance; https://www.wikidata.org/wiki/Q5001436

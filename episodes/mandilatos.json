@@ -2,7 +2,7 @@
  "slug": "mandilatos",
  "name": "Mandilatos",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-11-25T19:26:29Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Mandilatos. 19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (_Caobe0lnmw)",
      "Title card: Mandilatos · Greece · 19th century"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Mandili Wave."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (_Caobe0lnmw)",
      "Captions name each signature move as it appears",
      "Formation: couples moving in a wedding procession line or open space"
     ],
@@ -713,7 +713,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "_Caobe0lnmw",
+   "checked_by_vision_model": false,
+   "title": "Mandilatos Haris / Sandansko Horo - Saüc Ensemble"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -748,8 +752,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "213 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 213,
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
   "counting": "count the 9/8 or regional Thracian meter bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -760,16 +764,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
-   "1-2-3-4-5-6-7-8",
-   "putar",
    "hop back",
-   "5-6-7-8",
    "1 2 3 4 5 6",
-   "step together step",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
    "hajmo zajedno",
-   "kanan",
-   "kiri"
+   "remate",
+   "step together step",
+   "up knee"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -786,7 +790,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the origins & history section",
@@ -804,6 +808,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b434afd555693d8f8757cb62c9b284c143d5c9d95780fd0112483d8159be89d2",
- "hero_checked": null
+ "input_fingerprint": "a5a611445937faf4b38fbd2b9eb746ca3c550010283170bd95b5db35daac5d91",
+ "hero_checked": "fail"
 }

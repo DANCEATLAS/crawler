@@ -1,6 +1,6 @@
 # Jig — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -78,7 +78,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Hop on the left foot while lifting the right foot forward
 NARRATION: Hop on the left foot again while bringing the right foot back behind
-NARRATION: Count it: 1-2-3-4-5-6-7.
+NARRATION: Count it: 6-2-3 and 7-2-3 and 8-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7. The meter is 6/8.
+NARRATION: Count: 6-2-3 and 7-2-3 and 8-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: compound duple with triplet feel.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,14 +122,14 @@ NARRATION: Drill: Single foot hops
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 6-2-3 and 7-2-3 and 8-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shift weight onto the right foot, leaving the left foot in the air
 NARRATION: Drill: Hop-back weight shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 6-2-3 and 7-2-3 and 8-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated foot tapping and heel/toe articulation matching 6/8 meter · For children: Follow-the-leader bouncing hops in a circle to fast fiddle music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7.
+NARRATION: Count-in: 6-2-3 and 7-2-3 and 8-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 116 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7. The meter is 6/8.
+NARRATION: Count: 6-2-3 and 7-2-3 and 8-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: compound duple with triplet feel.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +195,7 @@ NARRATION: Step 2: Hop on the left foot again while bringing the right foot back
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 6-2-3 and 7-2-3 and 8-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shift weight onto the right foot, leaving the left foot in the air
@@ -203,7 +203,7 @@ NARRATION: rising step: hop on one foot while tucking the other behind, followed
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 6-2-3 and 7-2-3 and 8-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated foot tapping and heel/toe articulation matching 6/8 meter · For children: Follow-the-leader bouncing hops in a circle to fast fiddle music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7.
+NARRATION: Count-in: 6-2-3 and 7-2-3 and 8-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: solo performance in competitions or linked chains in country and regional village dances
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 116 bpm
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7. The meter is 6/8.
+NARRATION: Count: 6-2-3 and 7-2-3 and 8-2-3. The meter is 6/8.
 NARRATION: Rhythm pattern: compound duple with triplet feel.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,14 +268,14 @@ NARRATION: Step 2: Shift weight onto the right foot, leaving the left foot in th
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 6-2-3 and 7-2-3 and 8-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: rising step: hop on one foot while tucking the other behind, followed by weight shifts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7 · repetitions: 3
+COUNTS: 6-2-3 and 7-2-3 and 8-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,7 +296,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated foot tapping and heel/toe articulation matching 6/8 meter · For children: Follow-the-leader bouncing hops in a circle to fast fiddle music (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7.
+NARRATION: Count-in: 6-2-3 and 7-2-3 and 8-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: solo performance in competitions or linked chains in country and regional village dances
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 116 bpm
@@ -348,9 +348,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7
+Counting: 6-2-3 and 7-2-3 and 8-2-3
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: up knee; hop back; shoulders back; arms in; toes out; right foot in front; jump; two feet; inside ankles forward; straight jump
+Cues: up knee; hop back; jump; two feet; inside ankles forward; straight jump; shoulders back; arms in; toes out; right foot in front
 Common mistakes the studied teachers name: knee out to the side instead of aligned with belly button; letting the knee go out or over instead of in line with the belly button; sickling the foot
 
 Sources (5): https://en.wikipedia.org/wiki/Jig; https://www.wikidata.org/wiki/Q1079270; https://fr.wikipedia.org/wiki/Jig; https://de.wikipedia.org/wiki/Jig; https://it.wikipedia.org/wiki/Giga_(danza_popolare)

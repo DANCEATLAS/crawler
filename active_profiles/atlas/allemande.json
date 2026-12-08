@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex complex arm-weaving tangles",
+          "extended static posture holds",
+          "fast rotational dizziness"
+        ],
+        "counts": "4 simple counts per movement phrase.",
+        "duration_minutes": "3",
+        "game_version": "A playful processional line game where children hold hands and march forward in rhythm, swapping partners on cue."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "fast spinning turns",
+          "deep knee bends",
+          "sudden shifts in balance"
+        ],
+        "counts": "4 slow counts per sequence matching a halved musical tempo.",
+        "seated_version": "Perform the arm-turn variations and hand gestures while seated in a stable chair with upright posture.",
+        "standing_version": "Execute the walking steps and arm holds with optional wall or partner support for balance.",
+        "tempo_and_range": "Reduced tempo and shortened step range, eliminating all small hops or jumps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Couples hold hands in lines, transitioning in later styles to crossed-arm holds on the back and complex arm-weaving turns",
+      "difficulty": "intermediate",
+      "footwork": "Three walking steps forward followed by a grève or pied en l'air (lifting the free foot without a jump)",
+      "formation_and_space": "Couples arranged in a line moving forward down the length of the room and performing turns at the end",
+      "hips_and_torso": "Calm and composed, avoiding excessive swaying or exaggerated lower body movement",
+      "levels_and_jumps": "Low level floor movements, with small springing steps and hops introduced only in the livelier third section",
+      "partnering": "Couples hold hands or forearms, with historical accounts noting partners occasionally stealing each other's partners",
+      "posture": "Stately, upright, and formal with moderate gravity",
+      "signature_moves": [
+        {
+          "description": "Lifting the free foot into the air on the final beat of the 4-step sequence without executing a jump.",
+          "name": "Grève (Pied en l'air)"
+        },
+        {
+          "description": "Couples holding forearms or hands to turn around each other while ducking beneath joined arms.",
+          "name": "Tour d'Allemande"
+        }
+      ],
+      "tempo_feel": "Moderate and flowing, transitioning from processional gravity to graceful arm interactions",
+      "what_to_avoid": "Avoid rushing the tempo, excessive modern synchronization, and ungrounded modern ballet extensions not supported by period treatises"
+    },
+    "music_profile": {
+      "instruments": [
+        "lute",
+        "harpsichord",
+        "theorbo",
+        "organ",
+        "keyboard instruments"
+      ],
+      "meter": "duple or quadruple meter (2/2, 2/4, or 4/4), shifting to triple meter (3/4) in later 18th-century variants",
+      "mood_keywords": [
+        "grave",
+        "ceremonious",
+        "serious",
+        "calm",
+        "orderly",
+        "satisfying"
+      ],
+      "musical_form": "binary form with section repeats and continuous imitative counterpoint",
+      "reference_recordings": [
+        {
+          "artist": "Jean Rondeau",
+          "title": "Allemande from the fourth French Suite"
+        }
+      ],
+      "rhythm_pattern": "duple meter with a characteristic double-knocking upbeat of two or three sixteenth notes",
+      "sound_description": "A measured, flowing instrumental texture featuring continuous pulse, imitative counterpoint, and an anacrusis upbeat that establishes a calm, orderly, and ceremonious mood.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "instrumental form without required vocal accompaniment"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward with the left foot on beat one",
+        "Step forward with the right foot on beat two",
+        "Step forward with the left foot on beat three",
+        "Raise the right foot slightly into a grève or pied en l'air on beat four without a jump"
+      ],
+      "formation": "A single line of couples holding hands, moving down the length of the hall",
+      "level_notes": "Maintain a moderate, stately posture with controlled, measured steps and deliberate foot placement",
+      "rhythm": "Duple or quadruple meter with a characteristic anacrusis upbeat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "52b312ae1f15da75da4c74bcf1a64ac719b0d68756af6bd199e8b47c38ba06d0",
+  "fingerprint": "5a38933dfb8269fc8a4b4530ecce47771326103c6fe148bd9b1a2b4306e029ce",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact step tallies and weight distributions for the 18th-century French arm-figure allemandes described by Dubois? Evidence needed: Detailed critical analysis of Dubois's Principes d'Allemandes notation manuals."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +119,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do period reconstruction groups physically execute the forearm turns without violating historical ergonomic constraints? Evidence needed: Video documentation from historical dance ensembles specializing in 17th-century social dance."
     ]
   },
   "id": "atlas:allemande",
@@ -45,8 +131,27 @@
   ],
   "music_options": [],
   "name": "Allemande",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7b7b2479a4e4fadd",
+      "next_evidence": "Detailed critical analysis of Dubois's Principes d'Allemandes notation manuals.",
+      "question": "What are the exact step tallies and weight distributions for the 18th-century French arm-figure allemandes described by Dubois?",
+      "source": "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Needed to bridge the gap between 16th-century processional steps and later ballroom arm-weaving variants."
+    },
+    {
+      "domain": "video",
+      "id": "d33b1644fbcbf0de",
+      "next_evidence": "Video documentation from historical dance ensembles specializing in 17th-century social dance.",
+      "question": "How do period reconstruction groups physically execute the forearm turns without violating historical ergonomic constraints?",
+      "source": "https://en.wikipedia.org/wiki/Allemande",
+      "status": "candidate_unreviewed",
+      "why_needed": "Ensures accurate teaching posture for intermediate partnering drills."
+    }
+  ],
+  "research_file": "research_results/allemande.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +163,14 @@
   "slug": "allemande",
   "sources": [
     "https://en.wikipedia.org/wiki/Allemande",
-    "Source: Allemande on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Allemande"
+    "https://www.wikidata.org/wiki/Q214305",
+    "https://de.wikipedia.org/wiki/Allemande",
+    "https://es.wikipedia.org/wiki/Alemanda",
+    "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+    "https://it.wikipedia.org/wiki/Allemanda",
+    "https://archive.org/details/choixdelivresan00olscgoog",
+    "https://archive.org/details/danceman219",
+    "https://archive.org/details/pianofortealbumc02bohm"
   ],
   "state": "researching",
   "video_evidence": []

@@ -82,9 +82,6 @@
     "description": "This is an image with the theme \"Play\" from: Egypt"
    }
   ],
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -322,24 +319,71 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "OMVHFduY_Eo",
+   "url": "https://www.youtube.com/watch?v=OMVHFduY_Eo",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "rural outdoor setting near fields and palm trees in Egypt, with musicians standing to the side watching and playing",
+    "dancers": "two adult men as main dancers, with a group of male musicians and onlookers standing nearby",
+    "formation_and_space": "two dancers moving around each other in an open space, approaching and circling",
+    "posture": "upright torso, knees slightly bent, dynamic weight shifts during movement and sparring",
+    "footwork": "quick stepping, turning, and stepping while engaging in stick play; exact weight transfer details cannot be fully verified due to low resolution",
+    "arms_and_hands": "both hands gripping long wooden sticks, raising them overhead, swinging and blocking in coordinated patterns",
+    "hips_and_torso": "torso remains mostly upright with occasional twists and turns during stick maneuvers",
+    "partnering": "non-contact sparring and mock combat exchange with wooden sticks, maintaining respectful distance",
+    "levels_jumps_turns": "standing, turning, and one dancer dropping to kneeling positions while the other wields the stick above",
+    "costume_and_props": "long striped or white galabias, white turbans; long wooden sticks (asa)",
+    "cannot_infer": "exact footwork details, micro-weight transfers, and fast blade/stick contact mechanics are partially obscured by camera motion and low-resolution archive footage",
+    "music_heard": {
+     "instruments": [
+      "drum",
+      "wind instrument / mizmar"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 37,
+      "end_s": 42,
+      "what": "Dancers spin and swing long sticks in figure-eight patterns while circling each other"
+     },
+     {
+      "start_s": 127,
+      "end_s": 134,
+      "what": "One dancer kneels on the ground while the standing partner twirls and holds his stick above him"
+     },
+     {
+      "start_s": 242,
+      "end_s": 250,
+      "what": "Dancers alternate kneeling and standing postures while clashing or matching sticks above"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -349,6 +393,6 @@
   "polished": false,
   "file": "episodes/tahtib.json"
  },
- "fingerprint": "17841238d92faf7c",
- "updated": "2026-12-06"
+ "fingerprint": "9671ae84d2838b4e",
+ "updated": "2026-12-08"
 }

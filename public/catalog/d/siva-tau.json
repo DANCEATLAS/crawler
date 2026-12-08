@@ -443,25 +443,115 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "ReDVK4yUW7g",
+   "url": "https://www.youtube.com/watch?v=ReDVK4yUW7g",
+   "title": "Pro Volleyballers learn the Siva Tau",
+   "channel": "Kam Family",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "chant-based",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the lesson with two learners outdoors."
+    },
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "breakdown",
+     "note": "Breaking down the initial claps and chants."
+    },
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "breakdown",
+     "note": "Teaching the next section with crouching and arm movements."
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "breakdown",
+     "note": "Teaching the knee lift portion of the chant."
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "music_practice",
+     "note": "Practicing the full routine with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Patia clap sequence",
+     "counts": "chant-based",
+     "description": "Clapping sequence with rhythmic chants."
+    },
+    {
+     "name": "Knee lift and strike",
+     "counts": "chant-based",
+     "description": "Crouching and lifting alternate knees with arm punches."
+    }
+   ],
+   "cues": [
+    "Patia",
+    "Lua pati",
+    "Le manu"
+   ],
+   "teacher_style": "The teacher breaks down the war dance step-by-step outdoors, combining clear verbal instructions with humorous encouragement. He demonstrates the routine alongside two learners and incorporates repetition to help them grasp the timing.",
+   "distinctive_method": "Teaching a cultural war challenge outdoors in an informal, humorous setting with complete beginners.",
+   "what_works": [
+    "Breaking the chant into smaller verbal and physical sections",
+    "Practicing slowly before adding music"
+   ],
+   "what_hinders": [
+    "Language barrier with the foreign words"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates hand clapping gestures while speaking to learners in an outdoor setting.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 75,
+     "topic": "movement",
+     "observation": "Teacher demonstrates knee raises and fist punches while chanting.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "XI8eRoWTpwU",
    "url": "https://www.youtube.com/watch?v=XI8eRoWTpwU",
@@ -764,6 +854,6 @@
   "polished": false,
   "file": "episodes/siva-tau.json"
  },
- "fingerprint": "0b4a07374ddea076",
- "updated": "2026-12-06"
+ "fingerprint": "9369d35ac241d5b6",
+ "updated": "2026-12-08"
 }

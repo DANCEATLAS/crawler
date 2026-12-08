@@ -98,6 +98,17 @@
     "ratio": 0.25,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "ToqeQiUy1z8",
+    "title": "Ngajat tutorial by my little sister",
+    "channel": "Bites, Trips & Family Channel",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -329,13 +340,80 @@
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "sound": "performance",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "2-Om521JK0c",
+   "url": "https://www.youtube.com/watch?v=2-Om521JK0c",
+   "title": "Belajar tarian ngajat",
+   "channel": "Yeremia Ului",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "Malay",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Students enter the room holding fans in formation."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "music_practice",
+     "note": "The group practices the dance movements to music while counting."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ngajat basic steps",
+     "counts": "1-8",
+     "description": "Basic footwork and fan movements forming part of the traditional dance sequence."
+    }
+   ],
+   "cues": [
+    "Satu dua tiga empat"
+   ],
+   "teacher_style": "The instructor leads the group in a spacious room while counting aloud and performing the steps alongside the students. They guide the class through practice routines with traditional fans.",
+   "distinctive_method": "Group practice accompanied by rhythmic counting and music without verbal breakdown of steps.",
+   "what_works": [
+    "Clear counting by the instructor helps keep the group synchronized."
+   ],
+   "what_hinders": [
+    "There is no close-up breakdown of footwork."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "movement",
+     "observation": "Students enter the room walking in line carrying decorative fans.",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 75,
+     "topic": "teaching",
+     "observation": "The group performs synchronized movements facing forward while the instructor counts aloud.",
+     "viewpoint": "front",
+     "cannot_infer": "individual corrections",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "MGbAwIX387s",
    "url": "https://www.youtube.com/watch?v=MGbAwIX387s",
@@ -508,6 +586,6 @@
   "polished": false,
   "file": "episodes/ngajat.json"
  },
- "fingerprint": "e8dba05070e7037b",
- "updated": "2026-12-06"
+ "fingerprint": "28d8555ba364ccc9",
+ "updated": "2026-12-08"
 }

@@ -5,49 +5,54 @@
  "title": "Country Swing Dancing **THE BASICS** Tutorial!",
  "channel": "Grant & Shalee - King & Queen of Country Swing",
  "viewer_ratio": 3.0,
- "analysed_at": "2026-11-07T17:42:39Z",
+ "analysed_at": "2026-12-08T00:49:55Z",
  "url": "https://www.youtube.com/watch?v=_owoRJON-Yk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The instructor pair breaks down each move clearly by giving separate directions for leads and follows. They use a friendly, encouraging tone with humorous banter to keep the atmosphere light.",
+  "teacher_style": "The instructor explains each step clearly while demonstrating with a partner, alternating between verbal instruction and full-speed or slowed-down movement. They break down hand placements, weight shifts, and body alignment to ensure both lead and follow understand their roles.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:15",
-    "segment": "full_demo",
-    "note": "Montage of dance clips"
-   },
-   {
-    "t": "0:20",
+    "t": "0:19",
     "segment": "intro",
-    "note": "Introduction of the teachers"
+    "note": "Introduction of the teachers Grant and Shalee."
    },
    {
     "t": "0:38",
     "segment": "breakdown",
-    "note": "Teaching Move 1: The Basic Step"
+    "note": "Teaching Move 1: The Basic Step."
    },
    {
-    "t": "2:15",
+    "t": "2:16",
     "segment": "breakdown",
-    "note": "Teaching Move 2: The Back Slide"
+    "note": "Teaching Move 2: The Back Slide."
    },
    {
-    "t": "4:03",
+    "t": "4:04",
     "segment": "breakdown",
-    "note": "Teaching Move 3: The Basic Dip"
+    "note": "Teaching Move 3: The Basic Dip."
    },
    {
-    "t": "6:47",
+    "t": "6:48",
     "segment": "breakdown",
-    "note": "Teaching Move 4: Slow Dancing"
+    "note": "Teaching Move 4: Slow Dancing."
    }
   ],
-  "counting_scheme": "",
+  "counting_scheme": "1-2-3-4",
   "cues": [
    "Tuck your elbows into your sides",
-   "Keep them close to you"
+   "Keep your partner close to you",
+   "Step to the left"
   ],
   "metaphors": [],
   "demonstration": {
@@ -61,74 +66,93 @@
    "repetitions_per_step": null
   },
   "common_mistakes": [
-   "Being too rigid or loose in connection",
+   "Being too rigid or super floppy in connection",
    "Throwing partner out instead of keeping them close",
    "Straightening the bottom leg during the dip"
   ],
   "safety": [
-   "Keep the bottom leg bent during the dip to relieve pressure"
+   "Make sure that this bottom leg is bent, you don't want to straighten it"
   ],
   "steps_taught": [
    {
     "name": "The Basic Step",
-    "counts": "",
-    "description": "Step across to the left and pivot"
+    "counts": "1-2",
+    "description": "Stepping across and pivoting with a close connection."
    },
    {
     "name": "The Back Slide",
-    "counts": "",
-    "description": "Back slide and turn the lady"
+    "counts": "1-2",
+    "description": "Stepping across, sliding across the back, and turning the lady."
    },
    {
     "name": "The Basic Dip",
-    "counts": "",
-    "description": "Dip with a lunge and bend the bottom leg"
+    "counts": "1-2",
+    "description": "Turning the partner into a dip with a bent supporting leg."
    },
    {
     "name": "Slow Dancing",
-    "counts": "",
-    "description": "Quarter turn step forward and rock step"
+    "counts": "1-2-3-4",
+    "description": "Quarter turns and rock steps in a casual slow embrace."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear step-by-step instructions for both partners",
-    "Demonstrating mistakes and corrections"
+    "Clear step-by-step breakdown for both lead and follow",
+    "Tips on posture and hand positioning to prevent common errors"
    ],
    "what_hinders": [
-    "Lack of counts makes timing harder to follow"
+    "Rapid transitions between explanation and demonstration"
    ]
   },
   "quotes": [
    {
     "t": "0:47",
-    "text": "What we want to do is first start with connection."
+    "text": "First start with a connection between you and your partner."
    },
    {
-    "t": "1:36",
+    "t": "1:41",
     "text": "Keeping your partner really close to you."
    },
    {
-    "t": "3:17",
-    "text": "The back slide and the turn can be done back to back."
+    "t": "3:16",
+    "text": "The back slide and the turn can be done back to back over and over again."
    },
    {
-    "t": "5:20",
+    "t": "5:19",
     "text": "If you're not comfortable dipping, that's perfectly fine."
    }
-  ]
- },
- "identity": {
-  "version": 2,
-  "asked_at": "2026-12-01T00:41:36Z",
-  "readings": [
+  ],
+  "evidence_segments": [
    {
-    "verdict": "this_dance",
-    "shows": "A tutorial teaching basic steps, turns, and dips for Country Swing.",
-    "why": "The video teaches fundamental partner moves, turns, and dips characteristic of Country Swing, consistent with the library's description of the dance.",
-    "model": "gemini-3.1-flash-lite"
+    "start_s": 38,
+    "end_s": 55,
+    "topic": "teaching",
+    "observation": "Instructor facing camera with partner, explaining hand placement and connection.",
+    "viewpoint": "front",
+    "cannot_infer": "exact pressure intensity",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 122,
+    "end_s": 134,
+    "topic": "movement",
+    "observation": "Demonstrating footwork for the basic step side-to-side.",
+    "viewpoint": "front",
+    "cannot_infer": "weight distribution details on feet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 231,
+    "end_s": 242,
+    "topic": "movement",
+    "observation": "Demonstrating the back slide hand transition behind the back.",
+    "viewpoint": "front",
+    "cannot_infer": "exact finger grip",
+    "verification": "model_candidate"
    }
   ],
-  "verdict": "this_dance"
- }
+  "distinctive_method": "Breaking down each move into distinct lead and follow perspectives, with specific reminders for both roles on posture and frame."
+ },
+ "attempts": 4,
+ "attempted_at": "2026-12-08T00:56:00Z"
 }

@@ -57,9 +57,6 @@
    }
   ],
   "publish_gate": "publish",
-  "is_sacred": true,
-  "needs_eyes_on": true,
-  "sacred_note": "not described in sources",
   "movie_ready": false,
   "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
@@ -233,24 +230,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -259,14 +244,73 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "VF5wbGJ83MU",
+   "url": "https://www.youtube.com/watch?v=VF5wbGJ83MU",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "outdoor, dirt ground, in front of a house, during a social gathering",
+    "dancers": "6 women",
+    "formation_and_space": "initially a line, then moving in a loose group, traveling in a circle",
+    "posture": "upright torso, knees bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, small jumps, and kneeling",
+    "arms_and_hands": "arms extended, hands moving rhythmically, one dancer holds a rope",
+    "hips_and_torso": "rhythmic torso movement, hip swaying",
+    "partnering": "none",
+    "levels_jumps_turns": "standing, kneeling, small jumps",
+    "costume_and_props": "matching black tops and orange patterned capulanas, headwraps, one rope",
+    "cannot_infer": "exact footwork details due to camera angle and distance",
+    "music_heard": {
+     "instruments": [
+      "tambourines",
+      "marimba",
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers in a line, stepping rhythmically with arms extended"
+     },
+     {
+      "start_s": 50,
+      "end_s": 55,
+      "what": "dancers transition from standing to kneeling on the ground"
+     },
+     {
+      "start_s": 110,
+      "end_s": 115,
+      "what": "dancers kneeling and moving their upper bodies rhythmically"
+     },
+     {
+      "start_s": 245,
+      "end_s": 250,
+      "what": "a dancer holding a rope while others move around her"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -276,6 +320,6 @@
   "polished": false,
   "file": "episodes/tufo.json"
  },
- "fingerprint": "8ea208d54a2110a0",
- "updated": "2026-12-06"
+ "fingerprint": "406a78da91f02fab",
+ "updated": "2026-12-08"
 }

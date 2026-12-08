@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:17:59Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Bulgarian folk dance Kopanitsa performed at a wedding",
+    "why": "The video shows a traditional Bulgarian line dance in 11/16 rhythm, consistent with the regional style and name Kopanitsa/Gankino.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

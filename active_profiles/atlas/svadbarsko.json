@@ -1,0 +1,161 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Pushing neighbors during the shoulder hold",
+          "Running"
+        ],
+        "counts": "1, 2, 1, 2",
+        "duration_minutes": "3",
+        "game_version": "The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee bends",
+          "Over-extending the arms during the shoulder hold"
+        ],
+        "counts": "1, 2, 1, 2",
+        "seated_version": "Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat.",
+        "standing_version": "Perform the dance with a narrower stance and reduced step size to maintain balance while keeping the shoulder hold.",
+        "tempo_and_range": "Maintain the original steady tempo as it is already senior-friendly; reduce the range of the step."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Whole-Foot Contact",
+          "source": "https://en.wikipedia.org/wiki/Svadbarsko"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Men's half-circle with shoulder hold.",
+          "source": "https://en.wikipedia.org/wiki/Svadbarsko"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dancers hold the shoulders of the people next to them.",
+      "difficulty": "beginner",
+      "footwork": "Steps are performed on the whole foot, avoiding the balls of the feet for a 'peaceful' and 'steady' effect.",
+      "formation_and_space": "A half-circle formation.",
+      "hips_and_torso": "The torso remains relatively stable, moving as part of a unified line created by the shoulder hold.",
+      "levels_and_jumps": "No jumps; the dance remains at a low, grounded level.",
+      "partnering": "Collective partnering through a shoulder-to-shoulder chain.",
+      "posture": "Upright but grounded, with weight distributed through the whole foot.",
+      "signature_moves": [
+        {
+          "description": "A deliberate step where the entire sole of the foot contacts the ground at once.",
+          "name": "Whole-foot step"
+        }
+      ],
+      "tempo_feel": "Steady and peaceful.",
+      "what_to_avoid": "Avoid dancing on the toes or adding bouncy, energetic movements that disrupt the 'peaceful' aesthetic."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "2/4",
+      "mood_keywords": [
+        "peaceful",
+        "steady",
+        "solemn",
+        "grounded"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Steady 2/4 pulse",
+      "sound_description": "The music is defined by a consistent 2/4 meter that supports a peaceful and steady movement style. It lacks the frantic energy of some Balkan dances, focusing instead on a rhythmic gravity suitable for a men's wedding procession.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in a half-circle and place hands firmly on the shoulders of the dancers on either side.",
+        "Step with the whole foot, ensuring the heel and toe land simultaneously to create a grounded feel.",
+        "Maintain a steady 2/4 beat, moving the circle in a peaceful, controlled manner.",
+        "Keep the upper body stable and connected through the shoulder grip."
+      ],
+      "formation": "Half-circle with shoulder hold",
+      "level_notes": "The difficulty is low in terms of steps but high in terms of maintaining the collective 'peaceful' energy and steady weight.",
+      "rhythm": "2/4"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "9f1893aec769b05f1162cf5f36252d6ec4f90d1d7044332a5277bb505ba39691",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What are the specific step patterns (e.g., three steps forward, one back) for the Veles Svadbarsko? Evidence needed: Dimovski, Mihailo. (1977:44-5). Macedonian folk dances"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Does the dance travel to the right (CCW) or left (CW) in the Veles tradition? Evidence needed: https://en.wikipedia.org/wiki/Svadbarsko"
+    ]
+  },
+  "id": "atlas:svadbarsko",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Svadbarsko",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "fa86202aa08d44b2",
+      "next_evidence": "https://en.wikipedia.org/wiki/Svadbarsko",
+      "question": "Does the dance travel to the right (CCW) or left (CW) in the Veles tradition?",
+      "source": "https://en.wikipedia.org/wiki/Svadbarsko",
+      "status": "candidate_unreviewed",
+      "why_needed": "Direction of travel is essential for teaching the oro formation correctly."
+    },
+    {
+      "domain": "research",
+      "id": "05dfcef3c6ad7e08",
+      "next_evidence": "Dimovski, Mihailo. (1977:44-5). Macedonian folk dances",
+      "question": "What are the specific step patterns (e.g., three steps forward, one back) for the Veles Svadbarsko?",
+      "source": "https://en.wikipedia.org/wiki/Svadbarsko",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source only describes 'steady movements' but not the specific footwork sequence."
+    }
+  ],
+  "research_file": "research_results/svadbarsko.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "svadbarsko",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Svadbarsko",
+    "https://www.wikidata.org/wiki/Q7651588"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

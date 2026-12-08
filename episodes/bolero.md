@@ -1,8 +1,8 @@
 # Bolero — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A warm, knowledgeable Caribbean dance ethnographer focusing on emotional nuance and musical storytelling.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Soul of Latin Romance: Unlocking the Bolero
 NARRATION: This is Bolero. Late 19th century (1883).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Njct-y21ccc)
 ON SCREEN: Title card: Bolero · Cuba · Late 19th century (1883)
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ MUSIC: underscore
 NARRATION: Slow boleros are danced in a closed embrace ('con abrazo cerrado'), allowing partners to move sensually in place ('bailar en un solo ladrillo').
 NARRATION: Faster arrangements utilize an open embrace ('con abrazo abierto') with Caribbean hip movement and fusion steps from rumba, cha-cha-cha, and mambo.
 NARRATION: Watch for Solo ladrillo step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Njct-y21ccc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Partner dance executed either in place ('bailar en un solo ladrillo') or moving through open spatial figures
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -324,7 +324,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Boleros are performed across diverse environments, ranging from intimate household serenades and street-side trova gatherings to upscale cabarets, radio broadcast studios, and international concert halls. Costumes vary according to setting, from casual everyday attire in traditional settings to elegant evening wear, vintage 1950s cabaret dresses, and formal suits for stage and competitive ballroom performances.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'Njct-y21ccc', 'checked_by_vision_model': True, 'title': 'Clases de Bolero | Eva y Kim'}
 Images: 2 licensed — Maty1206 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Serolillo / Wikimedia Commons / CC BY 2.5 (CC BY 2.5)
 Footage: Shall We Dance: Bolero — https://archive.org/details/shallwedance6
 Motifs: A weathered acoustic guitar resting on a wooden chair, Warm cabaret lighting reflecting off polished dance floor tiles, Close-up of hands holding maracas and güiro, Couples dancing in close embrace under soft tropical lamplight
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 17 tutorial(s) of the latin-caribbean family studied · videos studied: 17
+Source: 18 tutorial(s) of the latin-caribbean family studied · videos studied: 18
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: left right left; right left right; shift your weight; hands above the waist; marcar; izquierda derecha izquierda y marca; derecha izquierda derecha y marca; el peso al suelo; abre cierra abre tap; ancho de tus hombros; lado a lado siempre; paso a paso
+Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
 
 Sources (9): https://en.wikipedia.org/wiki/Bolero; https://www.wikidata.org/wiki/Q15830404; https://es.wikipedia.org/wiki/Bolero; https://fr.wikipedia.org/wiki/Boléro_cubain; https://pt.wikipedia.org/wiki/Bolero; https://de.wikipedia.org/wiki/Bolero_(Musikstil); https://ich.unesco.org/en/RL/01990; https://archive.org/details/dancesongsofnati00marz

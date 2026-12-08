@@ -1,6 +1,6 @@
 # Vogue — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; two or more connections
 
@@ -138,9 +138,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury.
-NARRATION: Teachers of this dance warn against: moving the whole body instead of isolating the hips
-NARRATION: Teachers of this dance warn against: moving too fast
 NARRATION: Teachers of this dance warn against: crossing over while walking
+NARRATION: Teachers of this dance warn against: having a wide stance
+NARRATION: Teachers of this dance warn against: favoring one side
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body hand performance and model pose styling from a stable chair. · For children: A statuesque modeling freeze game mimicking fashion magazine covers on musical cues.
 MUSIC: silence
@@ -210,9 +210,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury.
-NARRATION: Teachers of this dance warn against: moving the whole body instead of isolating the hips
-NARRATION: Teachers of this dance warn against: moving too fast
 NARRATION: Teachers of this dance warn against: crossing over while walking
+NARRATION: Teachers of this dance warn against: having a wide stance
+NARRATION: Teachers of this dance warn against: favoring one side
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body hand performance and model pose styling from a stable chair. · For children: A statuesque modeling freeze game mimicking fashion magazine covers on musical cues.
 MUSIC: silence
@@ -283,9 +283,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury.
-NARRATION: Teachers of this dance warn against: moving the whole body instead of isolating the hips
-NARRATION: Teachers of this dance warn against: moving too fast
 NARRATION: Teachers of this dance warn against: crossing over while walking
+NARRATION: Teachers of this dance warn against: having a wide stance
+NARRATION: Teachers of this dance warn against: favoring one side
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body hand performance and model pose styling from a stable chair. · For children: A statuesque modeling freeze game mimicking fashion magazine covers on musical cues.
 MUSIC: silence
@@ -331,10 +331,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: put your hand on your shoulder; lower your head; keep your hips moving; place your hand on your shoulder; drop your head in line with your hand; remember the rule of opposition; go in a straight line; accent the crashes; relax your hands; keep open your fingers; make your hands look bigger; don't hide your face
-Common mistakes the studied teachers name: moving the whole body instead of isolating the hips; moving too fast; crossing over while walking; having a wide stance; favoring one side; hiding the face with hands
+Cues: place your hand on your shoulder; drop your head in line with your hand; remember the rule of opposition; go in a straight line; accent the crashes; relax your hands; keep open your fingers; make your hands look bigger; don't hide your face; keep your arms clean; point your fingers to your ears; point to the audience
+Common mistakes the studied teachers name: crossing over while walking; having a wide stance; favoring one side; hiding the face with hands; moving the whole body instead of isolating the hips; moving too fast
 
 Sources (9): https://en.wikipedia.org/wiki/Vogue_(dance); https://www.wikidata.org/wiki/Q1112128; https://es.wikipedia.org/wiki/Vogue_(baile); https://fr.wikipedia.org/wiki/Vogue_(danse); https://pt.wikipedia.org/wiki/Vogue_(dança); https://de.wikipedia.org/wiki/Vogue_(Tanz); https://archive.org/details/MazesAndLabyrinths; https://archive.org/details/TheEarlyChristiansInRome

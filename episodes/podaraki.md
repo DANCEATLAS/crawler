@@ -1,6 +1,6 @@
 # Podaraki — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.3 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.3 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the costume & setting section; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -69,7 +69,7 @@ NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. stomping with the Podia (feet)
-NARRATION: Count it: 6 out of 8.
+NARRATION: Count it: un e due e tre pam pam.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -96,7 +96,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 6 out of 8.
+NARRATION: Count: un e due e tre pam pam.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -110,13 +110,13 @@ NARRATION: Drill: Form an open circle with fellow participants
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 6 out of 8 · repetitions: 3
+COUNTS: un e due e tre pam pam · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Practice basic foot stomping in rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 6 out of 8 · repetitions: 3
+COUNTS: un e due e tre pam pam · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -135,7 +135,7 @@ OPTIONS: Seated or supported option: seated version with upper body posture and 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 6 out of 8.
+NARRATION: Count-in: un e due e tre pam pam.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -164,7 +164,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 6 out of 8.
+NARRATION: Count: un e due e tre pam pam.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -176,14 +176,14 @@ NARRATION: Step 1: stomping with the Podia (feet)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 6 out of 8 · repetitions: 3
+COUNTS: un e due e tre pam pam · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Podia Stomp: Heavy stomping executed with the feet by dancers in the circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 6 out of 8 · repetitions: 3
+COUNTS: un e due e tre pam pam · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -201,7 +201,7 @@ OPTIONS: Seated or supported option: seated version with upper body posture and 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 6 out of 8.
+NARRATION: Count-in: un e due e tre pam pam.
 NARRATION: Full tempo, the whole sequence, twice. Formation: open circle, rarely in straight line
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -229,7 +229,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 6 out of 8.
+NARRATION: Count: un e due e tre pam pam.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -241,14 +241,14 @@ NARRATION: Step 1: stomping with the Podia (feet)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 6 out of 8 · repetitions: 3
+COUNTS: un e due e tre pam pam · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Podia Stomp: Heavy stomping executed with the feet by dancers in the circle.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 6 out of 8 · repetitions: 3
+COUNTS: un e due e tre pam pam · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -266,7 +266,7 @@ OPTIONS: Seated or supported option: seated version with upper body posture and 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 6 out of 8.
+NARRATION: Count-in: un e due e tre pam pam.
 NARRATION: Full tempo, the whole sequence, twice. Formation: open circle, rarely in straight line
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -304,8 +304,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 6 out of 8
-Demonstration: views used by most teachers: front, overhead; tempo progression: slow → full
+Counting: un e due e tre pam pam
+Demonstration: views used by most teachers: overhead, front; tempo progression: slow → full
 Cues: destro libero; giro; opa
 
 Sources (2): https://en.wikipedia.org/wiki/Podaraki; https://www.wikidata.org/wiki/Q7206621

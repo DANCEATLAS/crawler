@@ -1,0 +1,143 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Movement of the waist coordinated with leg actions.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Coordinated movement of the leg and the waist.",
+          "name": "Waist and Leg Movement"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "upbeat",
+        "celebratory",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "a790b4abda87ea4a0abbd8f0f84b1f9f253035455c785eefddbd017f543e3ed4",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the traditional movement patterns, footwork mechanics, and social contexts of Etighi among the Ibibio and Efik communities in Akwa Ibom? Evidence needed: Ethnographic and dance documentation of Akwa Ibom, Ibibio, and Efik cultural practices."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Which specific music video by Iyanya brought Etighi to national and international prominence, and how are the steps choreographed in it? Evidence needed: Analysis of Iyanya's primary videography and official releases from the era where Etighi was popularized (e.g., 'Kukere')."
+    ]
+  },
+  "id": "atlas:etighi",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Etighi",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6db5d19de6d6baa5",
+      "next_evidence": "Analysis of Iyanya's primary videography and official releases from the era where Etighi was popularized (e.g., 'Kukere').",
+      "question": "Which specific music video by Iyanya brought Etighi to national and international prominence, and how are the steps choreographed in it?",
+      "source": "https://en.wikipedia.org/wiki/Etighi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source identifies Iyanya's video as the catalyst for widespread fame but omits the song title and specific movement sequence."
+    },
+    {
+      "domain": "research",
+      "id": "a5636f53d5ad7c3f",
+      "next_evidence": "Ethnographic and dance documentation of Akwa Ibom, Ibibio, and Efik cultural practices.",
+      "question": "What are the traditional movement patterns, footwork mechanics, and social contexts of Etighi among the Ibibio and Efik communities in Akwa Ibom?",
+      "source": "https://en.wikipedia.org/wiki/Etighi",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source only states that the dance requires movement of the leg and the waist, lacking precise steps for instructional transcription."
+    }
+  ],
+  "research_file": "research_results/etighi.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "etighi",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Etighi",
+    "https://www.wikidata.org/wiki/Q39086556"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

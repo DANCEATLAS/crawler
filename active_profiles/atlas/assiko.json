@@ -1,13 +1,114 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Glass bottles (use plastic or beanbags for balancing)",
+          "Straining the back during hip rotations"
+        ],
+        "counts": "Simple 4-count shuffling.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep crouching",
+          "Acrobatic contortions",
+          "Balancing heavy objects"
+        ],
+        "counts": "1-2-3-4 matching the bottle strikes.",
+        "seated_version": "Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm.",
+        "standing_version": "Focus on the small shuffling steps without the deep crouching or bottle balancing.",
+        "tempo_and_range": "Reduce tempo; limit the range of hip rotation to avoid lower back strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Assiko Pulse: Mastering the 4/4 rhythm using the feet and hips simultaneously.",
+          "source": "https://en.wikipedia.org/wiki/Assiko"
+        },
+        {
+          "description": "The Floating Shuffle: Executing small, rapid steps while maintaining a level head height.",
+          "source": "https://en.wikipedia.org/wiki/Assiko"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Festive group dance where individuals showcase balance and acrobatics.",
+          "source": "https://fr.wikipedia.org/wiki/Assiko"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used for balance, especially when performing acrobatic feats or balancing bottles",
+      "difficulty": "intermediate",
+      "footwork": "Successive small close walks; lop-sided walks that create a floating effect",
+      "formation_and_space": "Dancers move across the stage or floor, often changing levels from standing to crouching",
+      "hips_and_torso": "Supple rotation of the reins (hips/lower back); sensual swaying",
+      "levels_and_jumps": "Frequent level changes from standing to crouching; no major jumps described",
+      "partnering": "Generally individual expression within a group setting",
+      "posture": "Upright but flexible, transitioning into deep crouches",
+      "signature_moves": [
+        {
+          "description": "Small, rapid steps that make the dancer appear to glide",
+          "name": "Floating Walk"
+        },
+        {
+          "description": "Performing the dance while balancing a bottle on the head",
+          "name": "Bottle Balance"
+        }
+      ],
+      "tempo_feel": "Fast and rhythmic, emphasizing the 'earth-foot' connection",
+      "what_to_avoid": "Avoid stiffness in the hips; the movement must be fluid and 'sensual'"
+    },
+    "music_profile": {
+      "instruments": [
+        "Acoustic guitar",
+        "Empty glass bottle",
+        "Metal knives and forks",
+        "Double bass",
+        "Drums",
+        "Brass"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Pulsating",
+        "Festive",
+        "Metallic",
+        "Rhythmic",
+        "Exhilarating"
+      ],
+      "musical_form": "Guitar-driven cycles with percussive bottle accompaniment",
+      "reference_recordings": [
+        {
+          "artist": "Jean Bikoko Aladin",
+          "title": "Assiko Aladin"
+        }
+      ],
+      "rhythm_pattern": "Pulsating metallic strikes on glass",
+      "sound_description": "A bright, acoustic guitar melody layered over a constant, sharp metallic clicking produced by knives hitting a bottle. The sound is driving and high-energy, often accompanied by soulful vocals.",
+      "tempo_bpm": "Up-tempo (approx 110-130 BPM)",
+      "vocal_style": "Lead singer often in Bassa language"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Small close walks (shuffling steps)",
+        "Lop-sided gliding walks",
+        "Supple hip rotation (déhanché)",
+        "Level change to crouch while moving",
+        "Bottle balancing (advanced)"
+      ],
+      "formation": "Solo or group; dancers often evolve individually within a space",
+      "level_notes": "Beginners focus on the hip rotation and shuffling steps; advanced levels incorporate crouching and balancing.",
+      "rhythm": "Up-tempo, pulsating metallic beat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6b8202fdfdec73d80511ab7243cc333f96d32e59b25b3c8d47106754fb25a390",
+  "fingerprint": "2997bcf410ed90fbb553c4653b985e9661b4fac852f14da6942101288a6753f8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +116,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: Are there specific traditional songs or chants used for the healing version of the dance versus the festive version? Evidence needed: https://fr.wikipedia.org/wiki/Assiko"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +133,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific counts and foot-to-beat synchronization for the 'lop-sided walks'? Evidence needed: https://en.wikipedia.org/wiki/Assiko"
     ]
   },
   "id": "atlas:assiko",
@@ -45,8 +145,27 @@
   ],
   "music_options": [],
   "name": "Assiko",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "ac44123e5731523b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Assiko",
+      "question": "What are the specific counts and foot-to-beat synchronization for the 'lop-sided walks'?",
+      "source": "https://en.wikipedia.org/wiki/Assiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe the walks as 'small' and 'close' but do not provide the exact rhythmic subdivision (e.g., triplets vs. eighth notes)."
+    },
+    {
+      "domain": "research",
+      "id": "1512076ecfe012e8",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Assiko",
+      "question": "Are there specific traditional songs or chants used for the healing version of the dance versus the festive version?",
+      "source": "https://fr.wikipedia.org/wiki/Assiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish between the sacred/historical context and the modern festive performance."
+    }
+  ],
+  "research_file": "research_results/assiko.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +177,9 @@
   "slug": "assiko",
   "sources": [
     "https://en.wikipedia.org/wiki/Assiko",
-    "https://www.africanmusiclibrary.org/genre/Assiko"
+    "https://www.wikidata.org/wiki/Q2867170",
+    "https://fr.wikipedia.org/wiki/Assiko"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

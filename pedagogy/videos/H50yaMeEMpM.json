@@ -129,5 +129,109 @@
   ],
   "distinctive_method": "Using rapid on-screen pro-tip text overlays alongside fast-paced cuts to demonstrate variations"
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:04:59Z",
+  "window": {
+   "start_s": 30,
+   "end_s": 510,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:50",
+      "name": "Basic Hakken Step",
+      "counts": "",
+      "feet": "stepping in place, lifting one knee up towards chest and hopping on the standing foot",
+      "body": "arms pumping up and down to the beat"
+     },
+     {
+      "t": "1:27",
+      "name": "Change Up Clap",
+      "counts": "",
+      "feet": "stepping and kicking out to the side",
+      "body": "clapping hands in front and under the lifted knee"
+     },
+     {
+      "t": "1:41",
+      "name": "The Hook",
+      "counts": "",
+      "feet": "lifting one leg and hooking the foot behind the knee or calf of the standing leg",
+      "body": "arms swinging naturally by the sides"
+     },
+     {
+      "t": "2:06",
+      "name": "Out & Spin",
+      "counts": "",
+      "feet": "stepping out to the side and pivoting or spinning",
+      "body": "arms swinging to aid rotation and balance"
+     },
+     {
+      "t": "2:31",
+      "name": "The Fly Kick",
+      "counts": "",
+      "feet": "jumping up, clicking heels together in mid-air, and landing on both feet",
+      "body": "arms swinging down and up to generate lift and momentum"
+     }
+    ],
+    "pattern": "The steps are demonstrated individually with tips on technique and posture, and then combined into a continuous routine at the end.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:50",
+      "name": "Basic Hakken Step",
+      "counts": "",
+      "feet": "The dancer stands on one leg, lifting the other knee, then switches legs, alternating the lifted knee.",
+      "body": "The dancer keeps their torso upright and pumps their arms in time with the leg movements."
+     },
+     {
+      "t": "1:27",
+      "name": "Change up clap",
+      "counts": "",
+      "feet": "The dancer lifts one knee and then kicks that leg out, alternating legs.",
+      "body": "The dancer claps their hands together in front of their body with each kick."
+     },
+     {
+      "t": "1:41",
+      "name": "The Hook",
+      "counts": "",
+      "feet": "The dancer lifts one leg and hooks the foot behind the calf of the standing leg, then switches.",
+      "body": "The dancer keeps their arms moving in a rhythmic, pumping motion."
+     },
+     {
+      "t": "2:07",
+      "name": "Out & Spin",
+      "counts": "",
+      "feet": "The dancer steps out to the side with one foot, then pivots on the balls of their feet to spin.",
+      "body": "The dancer uses their arms to generate momentum for the spin."
+     },
+     {
+      "t": "2:32",
+      "name": "The Fly Kick",
+      "counts": "",
+      "feet": "The dancer jumps, clicking their heels together in mid-air, then lands on both feet.",
+      "body": "The dancer swings their arms to help propel themselves into the jump."
+     }
+    ],
+    "pattern": "The steps are individual moves that can be chained together in any order to create a dance sequence.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the speed of the movements varies throughout the tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

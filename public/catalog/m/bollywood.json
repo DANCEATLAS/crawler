@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 3,
   "one_witness": 5,
-  "missing": 24
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Bollywood",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -115,10 +119,36 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "The Bombay Royale",
+     "musicbrainz": "cfcb2d2f-bfe0-428b-ac21-b5c1e1ce5ea3",
+     "made_a_work_filed_under_the_style": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "You Me Bullets Love",
+     "by": "The Bombay Royale",
+     "year": "2014",
+     "wikidata": "Q18164922",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "missing"
@@ -175,5 +205,5 @@
   "the_tradition_is_named": "India, South Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

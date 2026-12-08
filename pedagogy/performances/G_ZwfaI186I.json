@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:39:00Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Instructional video for traditional Guragigna dance steps.",
+    "why": "The video features traditional Ethiopian music, specific Gurage terminology like 'qazefa', and rhythmic footwork consistent with the athletic style of Guragigna.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

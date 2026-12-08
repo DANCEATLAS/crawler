@@ -1,0 +1,888 @@
+{
+ "slug": "dance-in-thailand",
+ "name": "Dance in Thailand",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:08Z",
+ "researched_at": "2026-12-07T23:09:44Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An exacting court-dance preceptor balancing strict anatomical precision with theatrical storytelling.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Dance in Thailand",
+   "nattasin",
+   "nattakam",
+   "Thai dance",
+   "dance of Thailand"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Dance in Thailand",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Golden Masks of Ayutthaya",
+     "This is Dance in Thailand. 8th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Dance in Thailand · Thailand · 8th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Thai dance stems from ancient regional forms and Indian cultural contacts, evidenced by 6th-to-11th century Dvaravati stuccos found at sites like Chansen, Ban Khu Bua, and Prasat Phimai.",
+     "In northern regions, Fon Joeng emerged around 748 in the Tai state of Nanzhao as a martial dance and ceremonial art."
+    ],
+    "on_screen": [
+     "Map: Thailand · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Dance served ceremonial, theatrical, and communal roles throughout Thai history.",
+     "In Sukhothai, dancing and singing accompanied the Kaṭhina festival and royal processions.",
+     "In the Ayutthaya court, the Chak nak Dukdamban ritual reenacted the churning of the ocean from the Mahabharata to produce the immortal spirit.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Slow march round, Khon combat posture."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Circular marches, paired double-dance lines, and staged combat formations"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Performances are accompanied by traditional instrumental ensembles and rhythmic percussion.",
+     "In 1687, Simon de la Loubère noted that Khon was danced to the sound of violins and other instruments alongside sung recitation.",
+     "Listen for the drums, stringed instruments (described historically as violins), court percussion.",
+     "Historical dance music combines multiple drum patterns and bowed string accompaniment with reciprocal narrative verse, shifting between slow deliberate melodic phrasing for court dances and brisk percussive rhythms for dramatic battle encounters."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historic accounts from the Ayutthaya kingdom note that dancers in Rabam and Khon wore high, pointed gilded headpieces derived from Persian lombok hats introduced during King Narai's reign, featuring pendants of gilded wood and counterfeit stones falling below the ears.",
+     "Khon dancers wear masks depicting monstrous beasts, demons, or deities, and carry stage weapons for battle scenes.",
+     "Settings ranged from royal court stages and religious temple consecrations, such as Wat Phra Mahathat, to public festival processions."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "King Maha Thammaracha I composed the Traibhumikatha in Sukhothai, recording early dance terms.",
+     "King Borommakot oversaw a major artistic flourishing of Ayutthaya court drama.",
+     "Thai dance is organized across four distinct regions with local terminology: northern Thailand practices fon, including Fon Khan Dok and the martial Fon Joeng; the upper northeast (Isan) features fon and soeng, such as Soeng Bang Fai; the lower northeast practices rueam, influenced by Khmer traditions such as Rueam Kan Truem; central and upper southern Thailand use ram, rabam, and ten, including dances like Ten Kam Ram Kiew; and the lower south incorporates taree, borrowed from Malay traditions, alongside the Indian-influenced Manora and Lakhon chatri.",
+     "Thai theatrical dance traces lines of transmission from ancient Indian Natya Shastra traditions and early Dvaravati choreography through the martial traditions of Nanzhao (Fon Joeng) into Sukhothai and Ayutthaya."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Dance in Thailand is variant of Khon: A masked court drama depicting episodes of the Ramakien with martial choreography.",
+     "Dance in Thailand is variant of Lakhon nai: An inner court dance-drama performed exclusively by women within the royal palace.",
+     "Dance in Thailand is parent of Fon Joeng: Ancient martial dance originating in Nanzhao that influenced northern Thai performance and Muay Thai.",
+     "Dance in Thailand is influence of Manora: Southern Indian-influenced performance tradition closely linked to Lakhon chatri."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Assume balanced stance with controlled torso alignment",
+     "Execute slow circular walking march",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From 8th-century martial steps to gilded 17th-century court spectacles, discover the dramatic heritage of Thai classical and folk dance.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the grounded walking posture and basic arm extensions",
+   "level": "Level 1 (Foundations)",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the grounded walking posture and basic arm extensions.",
+      "Level: Level 1 (Foundations). Difficulty of the dance overall: intermediate.",
+      "Your instructor: An exacting court-dance preceptor balancing strict anatomical precision with theatrical storytelling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect spine with stylized curves of the torso and limbs",
+      "Slow contortions, deliberate extensions, and intricate bends of the arms, wrists, and fingers",
+      "Controlled contortions of the body maintaining continuous fluid motion"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume balanced stance with controlled torso alignment",
+      "Step 2: Execute slow circular walking march",
+      "Footwork from the sources: Slow circular march in court dance; dynamic combat running and wide stances in Khon martial drama",
+      "Drill: Practice balanced erect posture with soft knees"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Perform deliberate, controlled contortions and extensions of arms and wrists",
+      "Drill: Execute a steady, unhurried walking tempo in a circle"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Isolate slow wrist and finger extensions without moving the torso"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rapid, jerky arm movements in court pieces; maintain smooth, deliberate contortions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair. · For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair.",
+      "For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the grounded walking posture and basic arm extensions.",
+      "Dance served ceremonial, theatrical, and communal roles throughout Thai history.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate torso contortion with continuous marching",
+   "level": "Level 2 (Coordination)",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate torso contortion with continuous marching.",
+      "Level: Level 2 (Coordination). Difficulty of the dance overall: intermediate.",
+      "Your instructor: An exacting court-dance preceptor balancing strict anatomical precision with theatrical storytelling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect spine with stylized curves of the torso and limbs",
+      "Slow contortions, deliberate extensions, and intricate bends of the arms, wrists, and fingers",
+      "Controlled contortions of the body maintaining continuous fluid motion"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume balanced stance with controlled torso alignment",
+      "Step 2: Execute slow circular walking march",
+      "Drill: Coordinate arm bends with deliberate circular walking steps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Perform deliberate, controlled contortions and extensions of arms and wrists",
+      "Slow march round: A deliberate circular progression executed without high jumping, accompanied by continuous arm and body contortions.",
+      "Khon combat posture: High-motion, extravagant martial stances depicting mythic battle between heroes, beasts, and demons.",
+      "Drill: Practice smooth weight transitions between slow foot strikes"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Introduce basic partner spacing in double dance lines"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rapid, jerky arm movements in court pieces; maintain smooth, deliberate contortions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair. · For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair.",
+      "For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circular marches, paired double-dance lines, and staged combat formations"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate torso contortion with continuous marching.",
+      "King Maha Thammaracha I composed the Traibhumikatha in Sukhothai, recording early dance terms.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute character-specific stage presence and theatrical tempo shifts",
+   "level": "Level 3 (Stylistic Application)",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute character-specific stage presence and theatrical tempo shifts.",
+      "Level: Level 3 (Stylistic Application). Difficulty of the dance overall: intermediate.",
+      "Your instructor: An exacting court-dance preceptor balancing strict anatomical precision with theatrical storytelling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Erect spine with stylized curves of the torso and limbs",
+      "Slow contortions, deliberate extensions, and intricate bends of the arms, wrists, and fingers",
+      "Controlled contortions of the body maintaining continuous fluid motion"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute slow circular walking march",
+      "Step 2: Perform deliberate, controlled contortions and extensions of arms and wrists",
+      "Drill: Perform slow court rabam sequence with continuous fluid movement"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Slow march round: A deliberate circular progression executed without high jumping, accompanied by continuous arm and body contortions.",
+      "Khon combat posture: High-motion, extravagant martial stances depicting mythic battle between heroes, beasts, and demons.",
+      "Drill: Transition into grounded martial stances inspired by Khon"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronize movements to varied traditional drum cadences"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rapid, jerky arm movements in court pieces; maintain smooth, deliberate contortions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair. · For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the slow arm contortions, wrist bends, and finger extensions from a stable upright chair.",
+      "For children: Play a mirror game imitating slow animal, deity, or warrior poses found in traditional drama."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circular marches, paired double-dance lines, and staged combat formations"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute character-specific stage presence and theatrical tempo shifts.",
+      "Thai theatrical dance traces lines of transmission from ancient Indian Natya Shastra traditions and early Dvaravati choreography through the martial traditions of Nanzhao (Fon Joeng) into Sukhothai and Ayutthaya.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "drums",
+   "stringed instruments (described historically as violins)",
+   "court percussion"
+  ],
+  "vocal_style": "Serious poetic narrative verse sung reciprocally by actors or stage vocalists",
+  "musical_form": "Episodic narrative accompaniment suited for multi-day theatrical epics",
+  "mood": [
+   "regal",
+   "dramatic",
+   "martial",
+   "contemplative"
+  ],
+  "sound_description": "Historical dance music combines multiple drum patterns and bowed string accompaniment with reciprocal narrative verse, shifting between slow deliberate melodic phrasing for court dances and brisk percussive rhythms for dramatic battle encounters.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Dance in Thailand (Thailand). Instruments: drums, stringed instruments (described historically as violins), court percussion. Vocal style: Serious poetic narrative verse sung reciprocally by actors or stage vocalists. Form: Episodic narrative accompaniment suited for multi-day theatrical epics. Mood: regal, dramatic, martial, contemplative. It should sound like this: Historical dance music combines multiple drum patterns and bowed string accompaniment with reciprocal narrative verse, shifting between slow deliberate melodic phrasing for court dances and brisk percussive rhythms for dramatic battle encounters. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historic accounts from the Ayutthaya kingdom note that dancers in Rabam and Khon wore high, pointed gilded headpieces derived from Persian lombok hats introduced during King Narai's reign, featuring pendants of gilded wood and counterfeit stones falling below the ears. Khon dancers wear masks depicting monstrous beasts, demons, or deities, and carry stage weapons for battle scenes. Settings ranged from royal court stages and religious temple consecrations, such as Wat Phra Mahathat, to public festival processions.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADancing_art_Thai_ancient_show_in_the_Wat_Phra_Thaen_Sila_At_fair_06.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASiamese_theater_group_around_1900.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A520403-%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B3%E0%B8%81%E0%B8%B4%E0%B8%99%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%997994-DL.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Dancing_art_Thai_ancient_show_in_the_Wat_Phra_Thaen_Sila_At_fair_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Dancing_art_Thai_ancient_show_in_the_Wat_Phra_Thaen_Sila_At_fair_06.jpg/1280px-Dancing_art_Thai_ancient_show_in_the_Wat_Phra_Thaen_Sila_At_fair_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย / Wikimedia Commons / CC BY 2.5",
+    "license": "CC BY 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancing_art_Thai_ancient_show_in_the_Wat_Phra_Thaen_Sila_At_fair_06.jpg",
+    "description": "dancing art Thai ancient show in the Wat Phra Thaen Sila At fair in Thung Yang subdistrict, Amphoe Laplae, Uttaradit Province, Thailand."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Siamese_theater_group_around_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Siamese_theater_group_around_1900.jpg/1280px-Siamese_theater_group_around_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Berlin Phonogramm-Archiv / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASiamese_theater_group_around_1900.jpg",
+    "description": "A theater group from Bangkok, Thailand (then Siam). Photo probably taken in Thailand prior to the ensemble's departure to Germany, where they performed in Berlin."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/520403-%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B3%E0%B8%81%E0%B8%B4%E0%B8%99%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%997994-DL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/02/520403-%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B3%E0%B8%81%E0%B8%B4%E0%B8%99%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%997994-DL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "malakoa / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A520403-%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B3%E0%B8%81%E0%B8%B4%E0%B8%99%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%997994-DL.JPG",
+    "description": "ระบำกินรีร่อนออกบูชายัญ นาฏศิลปิน - เสาวรักษ์ ( เจี๊ยบ ) ยมะคุปต์ ( กรองคอและผ้าคาดเอวสีแดง , ปีกและผ้านุ่งสีเขียว ), สิริวรรณ ( มิก ) อาจมังกร ( กรองคอ,ผ้าคาดเอวและปีกสีฟ้า ผ้านุ่งสีแดง )\n, นาฏยา ( แหวว ) รัตนศึกษา ( กรองคอ,ผ้าคาดเอวและปีกสีเหลือง ผ้านุ่งสีม่วง )\n\n๒.\tระบำกินรีร่อนออกบูชายัญ  เป็นระบำชุดหนึ่งที่ท่านผู้หญิงแผ้ว สนิทวงศ์เสนี ผู้เชี่ยวชาญนาฏศิลป์ไทยและศิลปินแห่งชาติ ได้ประดิษฐ์ท่ารำใ"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Krabi_Krabong_practitioners_in_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Krabi_Krabong_practitioners_in_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Sergio Piumatti / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKrabi_Krabong_practitioners_in_Thailand.jpg",
+    "description": "w:Krabi Krabong training with long pole and arm shields in Bangkok, Thailand"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dancing_women_and_men_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dancing_women_and_men_Thailand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Peter van der Sluijs / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancing_women_and_men_Thailand.jpg",
+    "description": "Dancegroup of Thailand"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/2013_Yasothon_Rocket_Festival_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2013_Yasothon_Rocket_Festival_13.jpg/1280px-2013_Yasothon_Rocket_Festival_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Takeaway / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2013_Yasothon_Rocket_Festival_13.jpg",
+    "description": "The parade was held on Saturday, 11 May, 2013; the second day of the festival."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Nong_Nooch-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nong_Nooch-14.JPG/1280px-Nong_Nooch-14.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wayne77 / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANong_Nooch-14.JPG",
+    "description": "Jardin botanique tropical de Nong Nooch, Thaïlande.\nSpectacle Thai culturel traditionnel."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Krabi_Krabong_Buddhai_Swan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/Krabi_Krabong_Buddhai_Swan_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Kru Tony Moore / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKrabi_Krabong_Buddhai_Swan_1.jpg",
+    "description": "Krabi Krabong sword"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Pointed gilded headpieces adorned with wood pendants and faux stones",
+   "Ornate Khon masks depicting mythical demons and beasts",
+   "Carved stone dance reliefs from Sukhothai and Dvaravati sites"
+  ],
+  "costume_notes": "Historic accounts from the Ayutthaya kingdom note that dancers in Rabam and Khon wore high, pointed gilded headpieces derived from Persian lombok hats introduced during King Narai's reign, featuring pendants of gilded wood and counterfeit stones falling below the ears. Khon dancers wear masks depicting monstrous beasts, demons, or deities, and carry stage weapons for battle scenes. Settings ranged from royal court stages and religious temple consecrations, such as Wat Phra Mahathat, to public festival processions.",
+  "setting_notes": "Dance served ceremonial, theatrical, and communal roles throughout Thai history. In Sukhothai, dancing and singing accompanied the Kaṭhina festival and royal processions. In the Ayutthaya court, the Chak nak Dukdamban ritual reenacted the churning of the ocean from the Mahabharata to produce the immortal spirit. Classical dramas enacted moral and heroic narratives from the Ramakien and Panji tales (Inao), while martial dances like Fon Joeng functioned as self-defense training and ritual demonstrations of defensive capability.",
+  "map": {
+   "country": "Thailand",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "41 tutorial(s) of the classical-court family studied",
+  "videos_studied": 41,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two",
+   "sindhet",
+   "shoulders down",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "add the legs",
+   "use your back",
+   "reach to the wall"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage",
+  "the how-it-is-danced section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dance_in_Thailand",
+  "https://www.wikidata.org/wiki/Q3015683"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "51083fdf1c59c82a47ac79fe663f74a5db8fcf849086a425dc6b6fa55d10f4b2",
+ "hero_checked": null
+}

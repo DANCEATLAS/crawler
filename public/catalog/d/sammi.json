@@ -260,7 +260,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -268,24 +268,18 @@
     "label": "known to be living, revived or historical"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
@@ -333,9 +327,39 @@
    ],
    "steps": [
     {
-     "name": "Sammi step",
-     "counts": "1-2-3-4",
-     "description": "Lifting alternating knees with corresponding hand movements and claps"
+     "name": "Leg lift",
+     "counts": "1-2",
+     "description": "Lift left knee, then right knee; Hands on hips",
+     "t": "0:36",
+     "seconds": 36
+    },
+    {
+     "name": "Step touch",
+     "counts": "3-4",
+     "description": "Step right, then left; Hands on hips",
+     "t": "0:44",
+     "seconds": 44
+    },
+    {
+     "name": "Clap",
+     "counts": "1-2-3",
+     "description": "Stationary; Clap hands together, then move them from right to left",
+     "t": "1:04",
+     "seconds": 64
+    },
+    {
+     "name": "Arms down",
+     "counts": "4-5-6",
+     "description": "Stationary; Arms move from above head down to sides, body bends forward",
+     "t": "1:24",
+     "seconds": 84
+    },
+    {
+     "name": "Transition",
+     "counts": "1-2-3 / 4-5-6",
+     "description": "Stationary; Arms move right to left, then arms move above head down to sides",
+     "t": "2:01",
+     "seconds": 121
     }
    ],
    "cues": [
@@ -361,6 +385,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.9,
+    "from_s": 14,
+    "to_s": 494,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -439,6 +475,6 @@
   "polished": false,
   "file": "episodes/sammi.json"
  },
- "fingerprint": "ba1fef9c5eca2f5b",
- "updated": "2026-12-05"
+ "fingerprint": "925a1263d9cd7778",
+ "updated": "2026-12-08"
 }

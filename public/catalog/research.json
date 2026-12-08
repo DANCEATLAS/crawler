@@ -2,26 +2,29 @@
  "contract": "da_research_v1",
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
-  "topics": 90,
-  "read": 77,
-  "next": 0,
+  "topics": 98,
+  "read": 83,
+  "next": 2,
   "waiting": 0,
   "thin": 13,
   "no_sources": 0,
   "unanswered": 0,
-  "owner_topics": 24,
-  "owner_read": 18,
-  "papers": 38,
-  "papers_shown": 38,
-  "findings_checked": 340,
+  "owner_topics": 32,
+  "owner_read": 24,
+  "papers": 42,
+  "papers_shown": 42,
+  "findings_checked": 366,
   "searches": 58,
-  "searches_asked": 26
+  "searches_asked": 27
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
- "next": [],
+ "next": [
+  "familiar_music_and_movement",
+  "dance_and_its_music_together"
+ ],
  "groups": [
   {
    "key": "ease",
@@ -1005,6 +1008,344 @@
        "year": "2020",
        "journal": "Frontiers in psychology"
       }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "music",
+   "name": "Music as a teaching instrument",
+   "owner": true,
+   "topics": [
+    {
+     "key": "auditory_cueing_of_movement",
+     "name": "auditory cueing of movement",
+     "state": "read",
+     "tags": [
+      "counts_and_rhythm",
+      "music_early"
+     ],
+     "on": "2026-12-08",
+     "principle": "Using rhythmic auditory cues helps improve movement parameters like speed and cadence.",
+     "for_the_teacher": [
+      "Incorporate a metronome or rhythmic beat to help learners regulate their timing and cadence during practice."
+     ],
+     "findings": [
+      {
+       "finding": "Auditory cueing demonstrates significant improvement in cadence and stride length.",
+       "quote": "Auditory cueing demonstrated significant improvement of cadence (Hedge g=.556; 95% confidence interval [CI], .291-.893), stride length (Hedge g=.497; 95% CI, .289-.696), and velocity (Hedge g=.544; 95% CI, .294-.795).",
+       "source": "https://europepmc.org/article/MED/23127307"
+      },
+      {
+       "finding": "Auditory cues help improve cadence during movement performance.",
+       "quote": "Auditory cueing significantly improved cadence, but visual cueing improved stride length.",
+       "source": "https://europepmc.org/article/MED/15050439"
+      },
+      {
+       "finding": "Rhythmic auditory cueing can be applied to enhance motor performance.",
+       "quote": "The analysis revealed an overall positive effect on gait velocity, stride length, and a negative effect on cadence with application of auditory cueing.",
+       "source": "https://europepmc.org/article/MED/29323122"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/23127307",
+       "title": "Cueing and gait improvement among people with Parkinson's disease: a meta-analysis",
+       "authors": "Spaulding SJ, Barber B, Colby M, Cormack B, Mick T, Jenkins ME.",
+       "year": "2013",
+       "journal": "Archives of physical medicine and rehabilitation"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/15050439",
+       "title": "Effects of visual and auditory cues on gait in individuals with Parkinson's disease",
+       "authors": "Suteerawattananon M, Morris GS, Etnyre BR, Jankovic J, Protas EJ.",
+       "year": "2004",
+       "journal": "Journal of the neurological sciences"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/29323122",
+       "title": "Effect of rhythmic auditory cueing on parkinsonian gait: A systematic review and meta-analysis",
+       "authors": "Ghai S, Ghai I, Schmitz G, Effenberg AO.",
+       "year": "2018",
+       "journal": "Scientific reports"
+      }
+     ]
+    },
+    {
+     "key": "finding_the_beat",
+     "name": "finding the beat",
+     "state": "read",
+     "tags": [
+      "counts_and_rhythm",
+      "feel_and_groove"
+     ],
+     "on": "2026-12-08",
+     "principle": "The brain perceives and synchronizes to a musical beat using a network connecting auditory and motor planning regions, which helps predict the timing of upcoming beats.",
+     "for_the_teacher": [
+      "Encourage learners to move or tap along to the music early so motor planning regions can help predict upcoming beats."
+     ],
+     "findings": [
+      {
+       "finding": "Motor areas such as the basal ganglia and supplementary motor area respond when a regular beat is present.",
+       "quote": "We predicted that the basal ganglia and supplementary motor area (SMA) would respond in the presence of a regular beat.",
+       "source": "https://europepmc.org/article/MED/17488212"
+      },
+      {
+       "finding": "Beat perception involves temporally precise communication between auditory regions and motor planning regions of the cortex.",
+       "quote": "beat perception is a complex brain function involving temporally-precise communication between auditory regions and motor planning regions of the cortex",
+       "source": "https://europepmc.org/article/MED/24860439"
+      },
+      {
+       "finding": "Motor regions provide predictive timing needed to perceive and entrain to musical rhythms.",
+       "quote": "motor regions providing the predictive timing needed for the perception of, and entrainment to, musical rhythms.",
+       "source": "https://europepmc.org/article/MED/25646516"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/17488212",
+       "title": "Rhythm and beat perception in motor areas of the brain",
+       "authors": "Grahn JA, Brett M.",
+       "year": "2007",
+       "journal": "Journal of cognitive neuroscience"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/24860439",
+       "title": "The evolutionary neuroscience of musical beat perception: the Action Simulation for Auditory Prediction (ASAP) hypothesis",
+       "authors": "Patel AD, Iversen JR.",
+       "year": "2014",
+       "journal": "Frontiers in systems neuroscience"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/25646516",
+       "title": "Finding the beat: a neural perspective across humans and non-human primates",
+       "authors": "Merchant H, Grahn J, Trainor L, Rohrmeier M, Fitch WT.",
+       "year": "2015",
+       "journal": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences"
+      }
+     ]
+    },
+    {
+     "key": "movement_sonification",
+     "name": "movement sonification",
+     "state": "read",
+     "tags": [
+      "counts_and_rhythm",
+      "self_check"
+     ],
+     "on": "2026-12-08",
+     "principle": "Adding real-time sound to movement improves motor learning and precision by engaging auditory-motor brain areas alongside vision and proprioception.",
+     "for_the_teacher": [
+      "Use real-time sound cues or musical rhythms linked to the learner's motion parameters to reinforce correct movement execution."
+     ],
+     "when_it_does_not_apply": "Concurrent error-based auditory feedback may be impractical or less effective for complex 3-dimensional tasks if it leads to the correction of task-irrelevant errors.",
+     "findings": [
+      {
+       "finding": "Combining sound with movement helps people learn complex motor skills with greater precision and reliability.",
+       "quote": "A growing number of studies indicates an enhanced impact of multimodal stimuli on motor perception, motor control and motor learning in terms of better precision and reliability of the related actions.",
+       "source": "https://europepmc.org/article/MED/27303255"
+      },
+      {
+       "finding": "Real-time movement sonification can accelerate the acquisition of a complex motor skill compared to visual feedback alone.",
+       "quote": "Participants treated with additional movement sonification showed better performance compared to both other groups.",
+       "source": "https://europepmc.org/article/MED/27303255"
+      },
+      {
+       "finding": "Auditory information interacts closely with motor areas of the brain to support movement execution, control, and learning.",
+       "quote": "Numerous neurobiological and behavioral studies have demonstrated the close interaction between auditory and motor areas of the brain, and the importance of auditory information for movement execution, control, and learning.",
+       "source": "https://europepmc.org/article/MED/30809175"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/27303255",
+       "title": "Movement Sonification: Effects on Motor Learning beyond Rhythmic Adjustments",
+       "authors": "Effenberg AO, Fehse U, Schmitz G, Krueger B, Mechling H.",
+       "year": "2016",
+       "journal": "Frontiers in neuroscience"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/30809175",
+       "title": "A Review on the Relationship Between Sound and Movement in Sports and Rehabilitation",
+       "authors": "Schaffert N, Janzen TB, Mattes K, Thaut MH.",
+       "year": "2019",
+       "journal": "Frontiers in psychology"
+      }
+     ]
+    },
+    {
+     "key": "singing_while_moving",
+     "name": "singing while moving",
+     "state": "read",
+     "tags": [
+      "counts_and_rhythm",
+      "play_and_variation"
+     ],
+     "on": "2026-12-08",
+     "principle": "Combining movement and vocalization or music helps coordinate actions, influences pitch perception, and links motor control with vocal systems.",
+     "for_the_teacher": [
+      "Use chants, counting rhymes, or singing alongside movements to help learners keep time and coordinate their actions.",
+      "Pair upward and downward hand or body gestures with vocal pitch changes to anchor the musical notes in spatial movement."
+     ],
+     "findings": [
+      {
+       "finding": "Verbal synchrony in groups increases coordinative efforts and group action success.",
+       "quote": "We found that verbal synchrony in large groups produced affiliation, enhanced memory performance, and increased group members' coordinative efforts.",
+       "source": "https://europepmc.org/article/MED/28082944"
+      },
+      {
+       "finding": "Spatial gestures bias pitch perception because pitch and space share a mental representation.",
+       "quote": "our results show that pitch discrimination was significantly biased by the spatial movement in gesture, such that downward gestures made notes seem lower in pitch than they really were, and upward gestures made notes seem higher in pitch.",
+       "source": "https://europepmc.org/article/MED/23195703"
+      },
+      {
+       "finding": "Rhymes help players carry out actions in time.",
+       "quote": "The rhyme helps the players carry out the codas in time.",
+       "source": "https://en.wikipedia.org/wiki/Singing_game"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/28082944",
+       "title": "Verbal Synchrony and Action Dynamics in Large Groups",
+       "authors": "von Zimmermann J, Richardson DC.",
+       "year": "2016",
+       "journal": "Frontiers in psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/23195703",
+       "title": "Do you see what I'm singing? Visuospatial movement biases pitch perception",
+       "authors": "Connell L, Cai ZG, Holler J.",
+       "year": "2013",
+       "journal": "Brain and cognition"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Singing_game",
+       "title": "Singing game",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
+    },
+    {
+     "key": "slowed_music_for_learning",
+     "name": "slowed music for learning",
+     "state": "read",
+     "tags": [
+      "tempo_ramp",
+      "counts_and_rhythm"
+     ],
+     "on": "2026-12-08",
+     "principle": "Practicing movements with consistent and lower temporal variability facilitates the transfer of motor skills to new speeds and sequences.",
+     "for_the_teacher": [
+      "Keep the tempo steady and avoid large speed variations during early practice to help learners master the movements.",
+      "Use slower speeds during practice to support better retention and auditory recognition of the learned material."
+     ],
+     "when_it_does_not_apply": "Effects may vary for individuals with neurological conditions such as stroke, where auditory constraints interact differently depending on the stage of recovery.",
+     "findings": [
+      {
+       "finding": "Melodies that featured slower speeds and less variation in tempo were remembered better when learned with accompanying auditory recordings.",
+       "quote": "Melodies that were slower and less variable in tempo and intensity were remembered better following weakly coupled auditory-motor learning.",
+       "source": "https://europepmc.org/article/MED/22271265"
+      },
+      {
+       "finding": "Lower temporal variability during practice helps learners transfer their motor skills to new tempos and new sequences.",
+       "quote": "lower temporal variability during practice facilitated transfer to new tempi and new sequences",
+       "source": "https://europepmc.org/article/MED/29494670"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/22271265",
+       "title": "Auditory-motor learning influences auditory memory for music",
+       "authors": "Brown RM, Palmer C.",
+       "year": "2012",
+       "journal": "Memory & cognition"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/29494670",
+       "title": "Dissociable effects of practice variability on learning motor and timing skills",
+       "authors": "Caramiaux B, Bevilacqua F, Wanderley MM, Palmer C.",
+       "year": "2018",
+       "journal": "PloS one"
+      }
+     ]
+    },
+    {
+     "key": "music_made_for_exercise",
+     "name": "music made for exercise",
+     "state": "read",
+     "tags": [
+      "music_early",
+      "fun_and_energy"
+     ],
+     "on": "2026-12-08",
+     "principle": "Synchronizing movement with musical beats and increasing sound intensity or meter complexity improves exercise efficiency and physical vigor.",
+     "for_the_teacher": [
+      "Ensure that the practice music is strictly synchronized with the intended tempo of the movement to maximize efficiency.",
+      "Use engaging, familiar music at a robust sound intensity level to boost movement vigor and step length."
+     ],
+     "findings": [
+      {
+       "finding": "Exercise requires lower oxygen consumption when movements are synchronized with the musical beat compared to when the musical tempo is slightly slower.",
+       "quote": "Mean .VO2 differed among conditions (P=0.008), being lower in the synchronous (1.80±0.22 L.min-1) compared to the slow tempo asynchronous condition (1.94±0.21 L.min-1",
+       "source": "https://europepmc.org/article/MED/22828457"
+      },
+      {
+       "finding": "Increasing sound intensity raises the speed and vigor of physical movement during rhythmic activities.",
+       "quote": "Over the intensity range studied, walking speed increased similarly (approximately 11%) with increasing intensity for all stimuli, suggesting that intensity serves as a modulator of the auditory stimulus.",
+       "source": "https://europepmc.org/article/PPR/PPR949057"
+      },
+      {
+       "finding": "More complex and less monotonic meter-rhythms progressively enhance sensorimotor stimulation compared to simple metronome beats.",
+       "quote": "reducing the monotonicity of the meter or increasing the complexity of the meter-rhythm progressively enhances sensorimotor stimulation.",
+       "source": "https://europepmc.org/article/PPR/PPR949057"
+      },
+      {
+       "finding": "Synchronized interactive music allows participants to elevate their heart rate while experiencing a decreased rating of perceived exertion.",
+       "quote": "Synchronized interactive music allows athletes to increase their heart rate and decrease RPE during exercise and does not require a multitude of preplanned playlists.",
+       "source": "https://europepmc.org/article/MED/35457676"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/22828457",
+       "title": "Effect of music-movement synchrony on exercise oxygen consumption",
+       "authors": "Bacon CJ, Myers TR, Karageorghis CI.",
+       "year": "2012",
+       "journal": "The Journal of sports medicine and physical fitness"
+      },
+      {
+       "url": "https://europepmc.org/article/PPR/PPR949057",
+       "title": "Effects of Meter Complexity and Sound Intensity of the Vigor of Synchronous Walking",
+       "authors": "Shay GD.",
+       "year": "2024"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/35457676",
+       "title": "Effects of Interactive Music Tempo with Heart Rate Feedback on Physio-Psychological Responses of Basketball Players",
+       "authors": "Chen CC, Chen Y, Tang LC, Chieng WH.",
+       "year": "2022",
+       "journal": "International journal of environmental research and public health"
+      }
+     ]
+    },
+    {
+     "key": "familiar_music_and_movement",
+     "name": "familiar music and movement",
+     "state": "next",
+     "tags": [
+      "music_early",
+      "feel_and_groove"
+     ]
+    },
+    {
+     "key": "dance_and_its_music_together",
+     "name": "dance and its music together",
+     "state": "next",
+     "tags": [
+      "music_early",
+      "counts_and_rhythm"
      ]
     }
    ]
@@ -4324,6 +4665,171 @@
  ],
  "papers": [
   {
+   "key": "paper-med-29354050",
+   "title": "Brain Network Modularity Predicts Exercise-Related Executive Function Gains in Older Adults",
+   "on": "2026-12-08",
+   "tags": [
+    "body_adaptation",
+    "long_road"
+   ],
+   "authors": "Baniqued PL, Gallen CL, Voss MW, Burzynska AZ, Wong CN, Cooke GE, Duffy K, Fanning J, Ehlers DK, Salerno EA, Aguiñaga S, McAuley E, Kramer AF, D'Esposito M.",
+   "year": "2017",
+   "journal": "Frontiers in aging neuroscience",
+   "url": "https://europepmc.org/article/MED/29354050",
+   "cited_by": 88,
+   "principle": "Brain network modularity can predict cognitive improvements following physical exercise, though the specific dance intervention studied did not yield these gains.",
+   "for_the_teacher": [
+    "Incorporate aerobic elements like brisk walking into dance lessons to potentially enhance cardiorespiratory fitness and cognitive benefits.",
+    "Monitor the intensity of dance sessions to ensure they provide sufficient physical challenge to support executive function gains."
+   ],
+   "when_it_does_not_apply": "The study focused on older adults (mean age 64.74) and found that the specific dance intervention used did not produce the same executive function gains as the walking or stretching/strengthening interventions.",
+   "findings": [
+    {
+     "finding": "Higher baseline modularity in the brain is linked to greater improvements in executive function after physical exercise interventions.",
+     "quote": "In the Walk, Walk+, and SSS groups that improved in EF, higher baseline modularity was positively related to EF gains, even after controlling for age, in-scanner motion and baseline EF.",
+     "source": "https://europepmc.org/article/MED/29354050"
+    },
+    {
+     "finding": "The dance intervention group did not show the same training-related gains in cardiorespiratory fitness or executive function as the other exercise groups.",
+     "quote": "No relationship between modularity and EF gains was observed in the Dance group, which did not show training-related gains in CRF or EF control.",
+     "source": "https://europepmc.org/article/MED/29354050"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/29354050",
+     "title": "Brain Network Modularity Predicts Exercise-Related Executive Function Gains in Older Adults",
+     "authors": "Baniqued PL, Gallen CL, Voss MW, Burzynska AZ, Wong CN, Cooke GE, Duffy K, Fanning J, Ehlers DK, Salerno EA, Aguiñaga S, McAuley E, Kramer AF, D'Esposito M.",
+     "year": "2017",
+     "journal": "Frontiers in aging neuroscience"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-30565212",
+   "title": "Effects of Mind-Body Exercises on Cognitive Function in Older Adults: A Meta-Analysis",
+   "on": "2026-12-08",
+   "tags": [
+    "body_adaptation",
+    "reason_to_return",
+    "dance_is_for_everyone"
+   ],
+   "authors": "Wu C, Yi Q, Zheng X, Cui S, Chen B, Lu L, Tang C.",
+   "year": "2019",
+   "journal": "Journal of the American Geriatrics Society",
+   "url": "https://europepmc.org/article/MED/30565212",
+   "cited_by": 97,
+   "principle": "Mind-body exercises, including dance, improve cognitive functions like memory and learning in older adults when performed at a moderate intensity.",
+   "for_the_teacher": [
+    "Structure your dance lessons to provide a total of 60 to 120 minutes of moderate-intensity movement per week for older students.",
+    "Emphasize that dance is a cognitive exercise that supports memory and learning, not just physical activity."
+   ],
+   "when_it_does_not_apply": "The findings specifically focus on older adults, both cognitively intact and those with cognitive impairment.",
+   "findings": [
+    {
+     "finding": "Mind-body exercises are effective for enhancing various cognitive domains in older adults.",
+     "quote": "Mind-body exercises, especially tai chi and dance mind-body exercise, are beneficial for improving global cognition, cognitive flexibility, working memory, verbal fluency, and learning in cognitively intact or impaired older adults.",
+     "source": "https://europepmc.org/article/MED/30565212"
+    },
+    {
+     "finding": "A moderate weekly dose of exercise is optimal for cognitive improvement.",
+     "quote": "In dose-subgroup analysis, only moderate exercise intensity (60-120 min per week) significantly increased global cognition scores compared with those of the control group",
+     "source": "https://europepmc.org/article/MED/30565212"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/30565212",
+     "title": "Effects of Mind-Body Exercises on Cognitive Function in Older Adults: A Meta-Analysis",
+     "authors": "Wu C, Yi Q, Zheng X, Cui S, Chen B, Lu L, Tang C.",
+     "year": "2019",
+     "journal": "Journal of the American Geriatrics Society"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-26316729",
+   "title": "Does multicomponent physical exercise with simultaneous cognitive training boost cognitive performance in older adults? A 6-month randomized controlled trial with a 1-year follow-up",
+   "on": "2026-12-08",
+   "tags": [
+    "play_and_variation",
+    "reason_to_return"
+   ],
+   "authors": "Eggenberger P, Schumacher V, Angst M, Theill N, de Bruin ED.",
+   "year": "2015",
+   "journal": "Clinical interventions in aging",
+   "url": "https://europepmc.org/article/MED/26316729",
+   "cited_by": 149,
+   "principle": "Combining physical exercise with simultaneous cognitive tasks provides greater benefits to executive functions than physical exercise alone.",
+   "for_the_teacher": [
+    "Integrate cognitive challenges, such as memory tasks or decision-making, directly into the dance practice to enhance executive function.",
+    "Use virtual reality or interactive video game elements to engage learners in simultaneous cognitive-physical training."
+   ],
+   "when_it_does_not_apply": "The study focused on older adults over 70 years of age without cognitive impairment.",
+   "findings": [
+    {
+     "finding": "Simultaneous cognitive and physical training programs offer specific cognitive advantages over physical training alone.",
+     "quote": "Particular executive functions benefit from simultaneous cognitive-physical training compared to exclusively physical multicomponent training.",
+     "source": "https://europepmc.org/article/MED/26316729"
+    },
+    {
+     "finding": "Virtual reality dance training specifically showed benefits for working memory compared to other forms of cognitive-physical training.",
+     "quote": "working memory showed a time×intervention interaction in favor of DANCE versus MEMORY (F[1, 136] =2.71, trend P=0.051, R (2)=0.006).",
+     "source": "https://europepmc.org/article/MED/26316729"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/26316729",
+     "title": "Does multicomponent physical exercise with simultaneous cognitive training boost cognitive performance in older adults? A 6-month randomized controlled trial with a 1-year follow-up",
+     "authors": "Eggenberger P, Schumacher V, Angst M, Theill N, de Bruin ED.",
+     "year": "2015",
+     "journal": "Clinical interventions in aging"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-27148041",
+   "title": "Exergame and Balance Training Modulate Prefrontal Brain Activity during Walking and Enhance Executive Function in Older Adults",
+   "on": "2026-12-08",
+   "tags": [
+    "body_adaptation",
+    "reason_for_the_movement"
+   ],
+   "authors": "Eggenberger P, Wolf M, Schumann M, de Bruin ED.",
+   "year": "2016",
+   "journal": "Frontiers in aging neuroscience",
+   "url": "https://europepmc.org/article/MED/27148041",
+   "cited_by": 184,
+   "principle": "Combining cognitive tasks with physical movement can improve brain efficiency and executive function in older adults.",
+   "for_the_teacher": [
+    "Incorporate cognitive challenges, such as memory or decision-making tasks, into dance movements to enhance the cognitive benefits for older learners.",
+    "Design dance sequences that require shifting attention or inhibition to help improve executive function alongside physical mobility."
+   ],
+   "when_it_does_not_apply": "The study focused specifically on older adults (mean age 74.9 ± 6.9 years) and may not generalize to younger populations.",
+   "findings": [
+    {
+     "finding": "Interactive cognitive-motor dance training can lead to more efficient brain activity during walking compared to balance and stretching exercises alone.",
+     "quote": "DANCE showed a larger reduction at the end of the 30-s walking task compared to BALANCE in the left PFC [F (1, 31) = 3.54, p = 0.035, r = 0.32].",
+     "source": "https://europepmc.org/article/MED/27148041"
+    },
+    {
+     "finding": "Exercise-induced changes in brain oxygenation are linked to better performance in cognitive tasks like shifting, inhibition, and working memory.",
+     "quote": "These exercise training induced modulations in PFC oxygenation correlated with improved executive functions (p < 0.05 or trend, r = 0.31-0.50).",
+     "source": "https://europepmc.org/article/MED/27148041"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/27148041",
+     "title": "Exergame and Balance Training Modulate Prefrontal Brain Activity during Walking and Enhance Executive Function in Older Adults",
+     "authors": "Eggenberger P, Wolf M, Schumann M, de Bruin ED.",
+     "year": "2016",
+     "journal": "Frontiers in aging neuroscience"
+    }
+   ]
+  },
+  {
    "key": "paper-med-24566716",
    "title": "Fixing the mirrors: a feasibility study of the effects of dance movement therapy on young adults with autism spectrum disorder",
    "on": "2026-12-06",
@@ -5932,6 +6438,6 @@
    ]
   }
  ],
- "fingerprint": "10443ad7413eb29f",
- "updated": "2026-12-06"
+ "fingerprint": "39eef89258b31959",
+ "updated": "2026-12-08"
 }

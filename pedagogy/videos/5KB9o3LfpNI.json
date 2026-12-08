@@ -113,5 +113,59 @@
   ],
   "distinctive_method": "Showcasing student video submissions at the beginning of the tutorial to create an interactive community feel."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:01:26Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "2:20",
+      "name": "Basic Salegy step",
+      "counts": "",
+      "feet": "Feet are shoulder-width apart, knees slightly bent. The weight shifts from one foot to the other, with a slight bounce.",
+      "body": "Arms are extended to the sides, slightly bent at the elbows. The torso and hips move in a rhythmic, swaying motion."
+     },
+     {
+      "t": "6:38",
+      "name": "Side-to-side sway",
+      "counts": "",
+      "feet": "Feet remain in place, weight shifts from side to side.",
+      "body": "Arms are extended to the sides, swaying with the torso. The movement is fluid and continuous."
+     },
+     {
+      "t": "7:00",
+      "name": "Side-to-side sway (opposite side)",
+      "counts": "",
+      "feet": "Feet remain in place, weight shifts from side to side.",
+      "body": "Arms are extended to the sides, swaying with the torso. The movement is fluid and continuous."
+     }
+    ],
+    "pattern": "The basic Salegy step is a continuous, rhythmic swaying motion that repeats throughout the dance.",
+    "cannot_tell": "The exact rhythm or count of the steps, as the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

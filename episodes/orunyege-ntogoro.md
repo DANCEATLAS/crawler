@@ -1,6 +1,6 @@
 # Orunyege-Ntogoro — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
@@ -80,7 +80,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Leg shaking: Men shake the leg to sound the ebinyege rattles in time with the drum
 NARRATION: Hip rotation: Women rotate hips to move the entogoro waist rings
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Rhythms created by ebinyege rattles matching drumbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,7 +123,7 @@ NARRATION: Drill: Isolating the leg shake to create a clean rattle sound
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Jumping: Acrobatic vertical jumps performed by male dancers
@@ -131,7 +131,7 @@ NARRATION: Step 4: Spinning: Rapid turns to showcase agility
 NARRATION: Drill: Matching the rattle strike to a basic drum pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,16 +143,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing synchronization with the drumbeat or tiring before the end of the sequence
-NARRATION: Teachers of this dance warn against: waist not moving correctly
 NARRATION: Teachers of this dance warn against: moving out of position
 NARRATION: Teachers of this dance warn against: not moving the waist correctly
+NARRATION: Teachers of this dance warn against: waist not moving correctly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Rhythms created by ebinyege rattles matching drumbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +196,7 @@ NARRATION: Drill: Rotating the hips to move a waist-level weight
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ebinyege Shaking: Rhythmic leg vibration to sound the gourd rattles
@@ -205,7 +205,7 @@ NARRATION: Drill: Walking in a circle while maintaining hip rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,16 +217,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing synchronization with the drumbeat or tiring before the end of the sequence
-NARRATION: Teachers of this dance warn against: waist not moving correctly
 NARRATION: Teachers of this dance warn against: moving out of position
 NARRATION: Teachers of this dance warn against: not moving the waist correctly
+NARRATION: Teachers of this dance warn against: waist not moving correctly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circles, lines, and pairs; involves spatial paths for courtship interaction
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -256,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Rhythms created by ebinyege rattles matching drumbeats.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,7 +271,7 @@ NARRATION: Drill: Combining leg shakes with vertical jumps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ebinyege Shaking: Rhythmic leg vibration to sound the gourd rattles
@@ -280,7 +280,7 @@ NARRATION: Drill: Sustaining high-energy movement for five minutes without break
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -292,16 +292,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing synchronization with the drumbeat or tiring before the end of the sequence
-NARRATION: Teachers of this dance warn against: waist not moving correctly
 NARRATION: Teachers of this dance warn against: moving out of position
 NARRATION: Teachers of this dance warn against: not moving the waist correctly
+NARRATION: Teachers of this dance warn against: waist not moving correctly
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the leg shaking movements while seated to sound the rattles without the strain of jumping. · For children: A 'last one standing' game where children try to keep their rattles sounding the longest. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circles, lines, and pairs; involves spatial paths for courtship interaction
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -339,9 +339,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7-8
+Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: check if your waist is moving; move your legs; let's go; follow the rhythm; watch my feet; keep moving; stay where you are; don't move; watch me; move your waist; stay on the line
-Common mistakes the studied teachers name: waist not moving correctly; moving out of position; not moving the waist correctly
+Cues: stay where you are; don't move; watch me; move your waist; stay on the line; check if your waist is moving; move your legs; let's go; follow the rhythm; watch my feet; keep moving
+Common mistakes the studied teachers name: moving out of position; not moving the waist correctly; waist not moving correctly
 
 Sources (2): https://en.wikipedia.org/wiki/Orunyege-Ntogoro; https://www.wikidata.org/wiki/Q124251084

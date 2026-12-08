@@ -287,7 +287,7 @@
    "url": "https://www.youtube.com/watch?v=AmbGxIbG_ok",
    "title": "HOW TO FIRE DANCE. Samoa fireknife dancing Tutorials (Vili Kua)",
    "channel": "MAUGA MU",
-   "analysed_on": "2026-11-08",
+   "analysed_on": "2026-12-08",
    "level": "beginner",
    "language": "English",
    "counting_scheme": "1-2-3-4-5",
@@ -296,54 +296,126 @@
      "t": "0:00",
      "seconds": 0,
      "segment": "intro",
-     "note": "Teacher introduces himself and the training video."
+     "note": "Teacher introduces himself and the dance style."
     },
     {
      "t": "0:11",
      "seconds": 11,
      "segment": "full_demo",
-     "note": "Montage of fireknife performances."
+     "note": "A short clip of a fire knife performance is shown."
     },
     {
      "t": "0:27",
      "seconds": 27,
-     "segment": "context",
-     "note": "Teacher explains the move Vili Kua (spin back)."
+     "segment": "breakdown",
+     "note": "Teacher explains the move 'Vili Kua' and demonstrates the two variations."
     },
     {
      "t": "1:33",
      "seconds": 93,
-     "segment": "breakdown",
-     "note": "Explanation of knife grip and positioning."
+     "segment": "slow_practice",
+     "note": "Teacher breaks down the move into 5 counts and practices it slowly."
     },
     {
-     "t": "1:58",
-     "seconds": 118,
+     "t": "2:34",
+     "seconds": 154,
      "segment": "slow_practice",
-     "note": "Slow counted practice of the spin."
+     "note": "Teacher repeats the 5-count sequence at a slower tempo."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "other",
+     "note": "Teacher demonstrates the move from a back view."
+    },
+    {
+     "t": "3:17",
+     "seconds": 197,
+     "segment": "breakdown",
+     "note": "Teacher explains the second variation of the move."
+    },
+    {
+     "t": "4:31",
+     "seconds": 271,
+     "segment": "recap",
+     "note": "Teacher concludes the lesson and encourages viewers to practice."
     }
    ],
    "steps": [
     {
      "name": "Vili Kua",
-     "counts": "1-5",
-     "description": "Spinning the knife around the back with blade face-down counts."
+     "counts": "1-2-3-4-5",
+     "description": "A spinning move around the back with the fire knife."
     }
    ],
    "cues": [
-    "Hold your knife out",
-    "Every time the blade faces down",
-    "Two thumbs are facing up"
+    "Every time the blade faces down, count"
    ],
-   "teacher_style": "The instructor provides detailed, step-by-step breakdowns outdoors while holding a practice fireknife. He encourages students with structured counts and demonstrates both traditional and modern variations.",
+   "safety": [
+    "The teacher advises to hold the knife at the end of the handle for better control."
+   ],
+   "teacher_style": "The teacher is encouraging and emphasizes the importance of repetition for mastery. He breaks down complex movements into simple, manageable counts for the student.",
+   "distinctive_method": "The teacher uses a specific 5-count system tied to the orientation of the blade to teach the spin.",
    "what_works": [
-    "Clear counting on every blade rotation",
-    "Showing both front and back angles"
+    "The teacher breaks down the movement into clear, numbered counts.",
+    "The teacher provides both front and back views for better understanding."
    ],
    "what_hinders": [
-    "Rapid transitions between traditional and new styles without much pause"
+    "The video lacks a slow-motion breakdown of the hand movements, which are fast and difficult to follow."
+   ],
+   "evidence": [
+    {
+     "start_s": 133,
+     "end_s": 140,
+     "topic": "teaching",
+     "observation": "Teacher holds the knife and explains the hand placement.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 157,
+     "end_s": 165,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the 5-count sequence slowly.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 234,
+     "end_s": 240,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the sequence at a slower tempo.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 300,
+     "end_s": 305,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the move from a back view.",
+     "viewpoint": "back, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 324,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the second variation of the move.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 408,
+     "end_s": 415,
+     "topic": "movement",
+     "observation": "Teacher performs the move at a faster tempo.",
+     "viewpoint": "front, not mirrored",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   },
@@ -581,6 +653,6 @@
   "polished": false,
   "file": "episodes/siva-afi.json"
  },
- "fingerprint": "2ad6d1f591ff57a8",
- "updated": "2026-12-02"
+ "fingerprint": "29a2356782a45cbb",
+ "updated": "2026-12-08"
 }

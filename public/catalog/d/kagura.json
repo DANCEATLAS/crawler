@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kagura",
  "name": "Kagura",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -12,7 +12,9 @@
   "name": "Kagura",
   "country": "Japan",
   "country_code": "JP",
+  "flag_emoji": "🇯🇵",
   "region": "Japan",
+  "family": "ritual-sacred",
   "era": "Ancient mythological origin (Ame-no-Uzume myth); codified from the Heian period onward",
   "tagline": "Sacred Shinto ceremonial dance offered to the kami",
   "profile": "Kagura ('god-entertainment') is a type of Shinto ritual ceremonial dance and music; the term contracts kami no kura ('seat of god'), indicating the presence of deities in the practice (Wikipedia). A major function is chinkon, the purifying and pacifying of the spirit (Wikipedia). According to the Kojiki and Nihon Shoki, its origin lies in the myth of Ame-no-Uzume, whose dance lured the sun goddess Amaterasu from her cave (Britannica). Two broad forms exist: mikagura, performed at the imperial court and major shrines such as Kamo and Iwashimizu Hachiman-gu, and satokagura, the folk variants including Iwami Kagura and Takachiho Kagura (Wikipedia).",
@@ -21,7 +23,8 @@
    "kamukura",
    "mikagura",
    "satokagura",
-   "Kagura"
+   "Kagura",
+   "kamikura"
   ],
   "related": [
    "Noh",
@@ -31,7 +34,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Kagura",
-   "https://www.britannica.com/topic/kagura"
+   "https://www.britannica.com/topic/kagura",
+   "https://www.wikidata.org/wiki/Q1348260",
+   "https://es.wikipedia.org/wiki/Kagura_(danza)",
+   "https://fr.wikipedia.org/wiki/Kagura",
+   "https://pt.wikipedia.org/wiki/Kagura",
+   "https://de.wikipedia.org/wiki/Kagura",
+   "https://ich.unesco.org/en/RL/00272"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kagura",
   "wikidata_qid": "Q1348260",
@@ -115,6 +124,84 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-08T00:08:31Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Kagura represents one of Japan's oldest performing arts, rooted in the foundational myths of the Kojiki and Nihon Shoki. The tradition is fundamentally linked to the concept of 'kami no kura' (seat of god), where the dancer's body or the performance space becomes a vessel for the divine. Historically, the practice began as a shamanic ritual where miko (shrine maidens) entered a state of kamigakari (oracular divinification) to receive messages from the deities. Over a millennium, it evolved from these private, sacred trances into a structured system of courtly and popular performance. Today, it remains a living tradition deeply tied to the agricultural calendar, particularly in Shimane Prefecture and Hiroshima, where it continues to function as both a religious offering and a community celebration.\n\nThe tradition is bifurcated into Mikagura and Satokagura. Mikagura is the highly codified ritual of the Imperial Court, established as an annual event by Emperor Ichijō in 1098. These performances take place in the courtyard of the naishidokoro, often around a bonfire, featuring a musical dialogue between two groups of musicians: the motokata on the left and the suekata on the right. In contrast, Satokagura encompasses a vast array of folk styles, including the theatrical Izumo-ryū, the purification-focused Ise-ryū (Yudate Kagura), and the Shishi Kagura lion dances. These folk variants often incorporate masks and storytelling, reenacting fables that directly influenced the later development of Noh and Kyōgen theatre.\n\nTechnically, Kagura is defined by two movement phases: 'mai' and 'odori.' Mai consists of slow, circular movements that emphasize quiet elegance and serve as a preparation for a trance state. During this phase, the dancer often holds a gohei (purification wand) or other ritual objects known as tori-mono. As the dancer enters a possessed state, the movement shifts into odori—quick, spontaneous leaping and jumping that signifies the presence of the deity. This transition from controlled grace to ecstatic energy is the hallmark of the ritual's spiritual efficacy. The music, known as Kagura-uta, utilizes indigenous instruments like the hichiriki (oboe), yokobue (flute), and yamatogoto (zither), creating a soundscape that predates the heavy Chinese influence seen in later Gagaku court music.\n\nIn the modern era, Kagura has transitioned from a strictly priestly duty to a community-led art form. Following the 1871 ban on theatrical Kagura by Shinto officials, civilian performing groups took over the preservation of the dances. This shift allowed for the flourishing of regional styles like the Hayachine Kagura in Iwate Prefecture, which features masked dancers performing stories of medieval history and mountain deities. Whether performed on the square, raised 'Hirabutai' stages of shrines or in village squares, Kagura continues to serve its ancient purpose: the 'chinkon' or pacification of spirits, ensuring the harmony of the community and the pleasure of the gods.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Urayasu-no-Mai-Kagura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Urayasu-no-Mai-Kagura.jpg/1280px-Urayasu-no-Mai-Kagura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1460,
+    "height": 973,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "attribution": "Mikomai (日本, from Japan) / Wikimedia Commons / CC BY 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUrayasu-no-Mai-Kagura.jpg",
+    "description": "Urayasu no Mai (浦安の舞) is a type of kagura (sacred music and dancing performed at shrines) (miko-mai is female Shinto dance that the young girls each carry a small baton with bells)."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Nikko_Toshogu_Yomeimon_Kagura_M4482.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Nikko_Toshogu_Yomeimon_Kagura_M4482.jpg/1280px-Nikko_Toshogu_Yomeimon_Kagura_M4482.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1500,
+    "height": 950,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "No machine-readable author provided. Fg2 assumed (based on copyright claims). / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANikko_Toshogu_Yomeimon_Kagura_M4482.jpg",
+    "description": "The building at right is the Yomeimon (\"Great Gate\") and the building ahead at left is the Kagura-den at Toshogu, Nikko, Tochigi Prefecture, Japan, a UNESCO World Heritage Site. The Yomeimon has four white pillars. The second from the right is the upside-down pillar. I took the photo and contribute it to the public domain. However, people and institutions may retain rights to images in it. \nCompar"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Susanoo-Orochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Susanoo-Orochi.jpg/1280px-Susanoo-Orochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 1200,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "pattio (投稿者編集/Myself) , Japanese / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASusanoo-Orochi.jpg",
+    "description": "石見神楽/Iwami-Kagura、演目は\"大蛇\"(おろち)/Program Title:\"Orochi\"。美川西神楽保存会（島根県浜田市）"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kagura_at_Festival_in_Japan_%281914_by_Elstner_Hilton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kagura_at_Festival_in_Japan_%281914_by_Elstner_Hilton%29.jpg/1280px-Kagura_at_Festival_in_Japan_%281914_by_Elstner_Hilton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3671,
+    "height": 2534,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "A.Davey from Portland, Oregon, EE UU / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKagura_at_Festival_in_Japan_%281914_by_Elstner_Hilton%29.jpg",
+    "description": "This photo is from an album my spouse's uncle Elstner Hilton compiled in Japan between 1914 and 1918.  \n\nWhile Uncle Elstner was pretty good about annotating the photos that required an explanation of some sort, he did not date the pictures.  So all we know is they date to between January, 1914 and December, 1918."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kagura-Dance-Shinto-1914.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kagura-Dance-Shinto-1914.png/1280px-Kagura-Dance-Shinto-1914.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2543,
+    "height": 1700,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Elstner Hilton / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKagura-Dance-Shinto-1914.png",
+    "description": "Kagura Dance (Shinto theatrical dance) in circa 1914. It is a Kabuki performed dedicated to a god in Japanese Shinto rituals."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_Kagura_Dancer%2C_by_Suzuki_Harunobu%2C_circa_1766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_Kagura_Dancer%2C_by_Suzuki_Harunobu%2C_circa_1766.jpg/1280px-The_Kagura_Dancer%2C_by_Suzuki_Harunobu%2C_circa_1766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2080,
+    "height": 2900,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Suzuki Harunobu (鈴木春信) / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Kagura_Dancer%2C_by_Suzuki_Harunobu%2C_circa_1766.jpg",
+    "description": "The Kagura Dancer, colored woodblock print"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Kagura is a Shinto ritual where the dancer may enter a state of possession (kamigakari) to act as a vessel for a deity. It involves sacred objects (tori-mono) and is performed to purify spirits.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -128,52 +215,218 @@
    "bugaku"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "9RwqWhMS688",
-   "url": "https://www.youtube.com/watch?v=9RwqWhMS688",
-   "analysed_on": "2026-11-28",
-   "observation": {
-    "setting": "Outdoor stage with tatami mats at Heian Shrine in Kyoto, with traditional shrine architecture and spectators watching in the background",
-    "dancers": "Three women in the main performance group",
-    "formation_and_space": "In-line formation facing forward on a raised stage, holding stationary positions with minimal travel",
-    "posture": "Upright torso, upright posture with straight knees most of the time, lowering into a kneeling position near the end",
-    "footwork": "Cannot be seen under the long red skirts",
-    "arms_and_hands": "Arms held out at various levels, holding ritual props including wooden fans and handheld branch-like items with long colorful ribbons dangling down",
-    "hips_and_torso": "Still torso with minimal movement except when bowing or kneeling",
-    "partnering": "None",
-    "levels_jumps_turns": "Standing upright with graceful arm gestures, descending to kneel on the floor near the end",
-    "costume_and_props": "White over-garments (haori/kosode), bright red pleated skirts (hakama), gold ornate crowns, holding folding wooden fans and ritual staffs with ribbons",
-    "cannot_infer": "Footwork and lower body movements are entirely occluded by long traditional skirts.",
-    "music_heard": {
-     "instruments": [
-      "flute",
-      "drum"
-     ],
-     "vocals": "none",
-     "tempo_feel": "slow",
-     "meter_feel": "free"
-    },
-    "signature_moments": [
-     {
-      "start_s": 32,
-      "end_s": 45,
-      "what": "Dancers slowly raise and lower arms, gently waving fan and ribbon props in coordination with flute and drum notes."
-     },
-     {
-      "start_s": 234,
-      "end_s": 243,
-      "what": "Dancers slowly lower themselves to kneel on the tatami mat while holding props upright."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "The origins of Kagura are described in the Kojiki and Nihon Shoki as the dance of Ame-no-Uzume, the goddess of the dawn, who performed to lure the sun goddess Amaterasu out of a cave. Originally called kamukura, it began as sacred dances at the Imperial court performed by miko, who were considered descendants of Ame-no-Uzume. In 1002, Emperor Ichijō established the formal naishidokoro no mikagura, which became an annual event by 1098. A significant historical shift occurred in 1871 when Shinto offices attempted to ban theatrical Kagura, leading to its preservation by civilian groups.",
+   "how_it_is_danced": "The dance is structured into two phases: 'mai' and 'odori'. Mai involves slow, circular movements emphasizing elegance and quietude, used to summon deities. Odori follows as a state of trance, characterized by quick leaping and jumping. Dancers often use 'tori-mono' (symbolic objects) such as the sakaki branch, gohei (wand), bells, swords, or fans. The performance typically follows a three-part structure: the reception of the kami, the entertainment/offering, and the departure of the deity.",
+   "music_and_instruments": "Kagura music, or Kagura-uta, includes a sacred vocal repertoire of 26 songs, though often reduced to 12 in modern practice. Key instruments include the hichiriki (double-reed oboe), yokobue or fue (transverse flute), yamatogoto or wagon (zither), and shakubyoshi (wooden claves). In folk Satokagura, an ensemble called hayashi is used, typically consisting of flutes, the taiko drum, and the kane (cymbals).",
+   "costume_and_setting": "Performances occur in the 'kagura-den', a dedicated building with a raised, square stage (Hirabutai), or in the courtyard around a bonfire (niwabi). Costumes vary by type: miko wear traditional white and red robes, while theatrical forms like Izumo-ryū and Hayachine use elaborate masks representing gods, demons, or animals like the shishi (lion). Ritual props (tori-mono) are essential, acting as mediums for the kami.",
+   "occasions_and_meaning": "The primary function is 'chinkon'—the purification and shaking of the spirit. It is performed to welcome, entertain, and bid farewell to deities during 'matsuri' (festivals) and the agricultural calendar. It serves as a medium for oracles (kamigakari) and as a means of driving away evil spirits (daikagura).",
+   "notable_figures": "Ame-no-Uzume is the mythological founder. Emperor Ichijō is credited with formalizing the Imperial ritual in 1002. The Yamabushi (ascetic monks) are central to the development of the Hayachine and Shishi Kagura styles.",
+   "regional_variants": "Major variants include Mikagura (Imperial Court), Izumo-ryū (theatrical myths from Shimane), Ise-ryū (Yudate/boiling water rituals), Shishi Kagura (lion dances), and Hayachine Kagura (masked dances from Iwate).",
+   "lineage": "Kagura is a primary ancestor of Noh and Kyōgen theatre. It also influenced the development of Gagaku (court music) and later theatrical forms like Kabuki and Bunraku."
+  },
+  "claims": [
+   {
+    "text": "Kagura's name is derived from the concept of a seat for the gods.",
+    "source": "https://en.wikipedia.org/wiki/Kagura"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The dance is divided into slow mai and energetic odori phases.",
+    "source": "https://en.wikipedia.org/wiki/Kagura"
+   },
+   {
+    "text": "The Imperial ritual was formally established in the 11th century.",
+    "source": "https://en.wikipedia.org/wiki/Kagura"
+   },
+   {
+    "text": "Kagura is a living tradition tied to the agricultural calendar.",
+    "source": "https://en.wikipedia.org/wiki/Kagura"
+   },
+   {
+    "text": "The 1871 ban by Shinto offices led to civilian groups taking over the tradition.",
+    "source": "https://en.wikipedia.org/wiki/Kagura"
+   },
+   {
+    "text": "The ritual involves the purification and shaking of the spirit.",
+    "source": "https://en.wikipedia.org/wiki/Kagura"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Urayasu-no-Mai-Kagura.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Urayasu-no-Mai-Kagura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Urayasu-no-Mai-Kagura.jpg/1280px-Urayasu-no-Mai-Kagura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1460,
+    "height": 973,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "Mikomai (日本, from Japan)",
+    "description": "Urayasu no Mai (浦安の舞) is a type of kagura (sacred music and dancing performed at shrines) (miko-mai is female Shinto dance that the young girls each carry a small baton with bells).",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUrayasu-no-Mai-Kagura.jpg",
+    "attribution": "Mikomai (日本, from Japan) / Wikimedia Commons / CC BY 2.5"
+   },
+   {
+    "title": "File:Nikko Toshogu Yomeimon Kagura M4482.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Nikko_Toshogu_Yomeimon_Kagura_M4482.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Nikko_Toshogu_Yomeimon_Kagura_M4482.jpg/1280px-Nikko_Toshogu_Yomeimon_Kagura_M4482.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1500,
+    "height": 950,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "No machine-readable author provided. Fg2 assumed (based on copyright claims).",
+    "description": "The building at right is the Yomeimon (\"Great Gate\") and the building ahead at left is the Kagura-den at Toshogu, Nikko, Tochigi Prefecture, Japan, a UNESCO World Heritage Site. The Yomeimon has four white pillars. The second from the right is the upside-down pillar. I took the photo and contribute it to the public domain. However, people and institutions may retain rights to images in it. \nCompar",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANikko_Toshogu_Yomeimon_Kagura_M4482.jpg",
+    "attribution": "No machine-readable author provided. Fg2 assumed (based on copyright claims). / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Susanoo-Orochi.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Susanoo-Orochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Susanoo-Orochi.jpg/1280px-Susanoo-Orochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 1200,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "pattio (投稿者編集/Myself) , Japanese",
+    "description": "石見神楽/Iwami-Kagura、演目は\"大蛇\"(おろち)/Program Title:\"Orochi\"。美川西神楽保存会（島根県浜田市）",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASusanoo-Orochi.jpg",
+    "attribution": "pattio (投稿者編集/Myself) , Japanese / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Kagura at Festival in Japan (1914 by Elstner Hilton).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kagura_at_Festival_in_Japan_%281914_by_Elstner_Hilton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kagura_at_Festival_in_Japan_%281914_by_Elstner_Hilton%29.jpg/1280px-Kagura_at_Festival_in_Japan_%281914_by_Elstner_Hilton%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3671,
+    "height": 2534,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "A.Davey from Portland, Oregon, EE UU",
+    "description": "This photo is from an album my spouse's uncle Elstner Hilton compiled in Japan between 1914 and 1918.  \n\nWhile Uncle Elstner was pretty good about annotating the photos that required an explanation of some sort, he did not date the pictures.  So all we know is they date to between January, 1914 and December, 1918.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKagura_at_Festival_in_Japan_%281914_by_Elstner_Hilton%29.jpg",
+    "attribution": "A.Davey from Portland, Oregon, EE UU / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Kagura-Dance-Shinto-1914.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kagura-Dance-Shinto-1914.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kagura-Dance-Shinto-1914.png/1280px-Kagura-Dance-Shinto-1914.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2543,
+    "height": 1700,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Elstner Hilton",
+    "description": "Kagura Dance (Shinto theatrical dance) in circa 1914. It is a Kabuki performed dedicated to a god in Japanese Shinto rituals.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKagura-Dance-Shinto-1914.png",
+    "attribution": "Elstner Hilton / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:The Kagura Dancer, by Suzuki Harunobu, circa 1766.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_Kagura_Dancer%2C_by_Suzuki_Harunobu%2C_circa_1766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_Kagura_Dancer%2C_by_Suzuki_Harunobu%2C_circa_1766.jpg/1280px-The_Kagura_Dancer%2C_by_Suzuki_Harunobu%2C_circa_1766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2080,
+    "height": 2900,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Suzuki Harunobu (鈴木春信)",
+    "description": "The Kagura Dancer, colored woodblock print",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Kagura_Dancer%2C_by_Suzuki_Harunobu%2C_circa_1766.jpg",
+    "attribution": "Suzuki Harunobu (鈴木春信) / Wikimedia Commons / CC0"
+   }
+  ],
+  "gaps": [
+   "Specific BPM for different phases (mai vs odori) is not numerically defined in sources.",
+   "Detailed footwork patterns (specific steps/counts) for Satokagura variants are not described."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Syllabic songs and rhythmic dialogue between two musical groups.",
+   "instruments": [
+    "hichiriki",
+    "yokobue",
+    "yamatogoto",
+    "shakubyoshi",
+    "taiko",
+    "kane"
+   ],
+   "vocal_style": "Humorous or poetic syllabic songs (Kagura-uta) performed by a male choir.",
+   "musical_form": "Dialogue-based (motokata vs suekata) or ensemble-led (hayashi).",
+   "mood_keywords": [
+    "sacred",
+    "ceremonial",
+    "energetic",
+    "trance-like",
+    "ancient"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A blend of piercing double-reed hichiriki and transverse flutes over rhythmic wooden claves or drums, often accompanied by deep, ritualistic male chanting."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance that Brought Back the Sun",
+   "logline": "Journey from the Imperial Palace to mountain shrines to witness the ancient ritual that uses dance to summon and entertain the gods.",
+   "beats": [
+    "The myth of Amaterasu and the first dance of Ame-no-Uzume.",
+    "The quiet, flickering firelight of a Mikagura court ceremony.",
+    "The transition from the slow 'mai' to the ecstatic 'odori' leaps.",
+    "A village Satokagura festival featuring the Shishi lion dance.",
+    "The 1871 ban and the civilian groups who saved the tradition.",
+    "The modern legacy: how Kagura birthed the world of Noh."
+   ],
+   "visual_motifs": [
+    "Bonfire sparks in the night (niwabi)",
+    "The white and red robes of the miko",
+    "Intricate wooden masks of gods and demons",
+    "Splashing water from a boiling cauldron"
+   ],
+   "music_cue": "The sudden entry of the taiko drum and hichiriki as the dance shifts to odori."
+  },
+  "connections": [
+   {
+    "name": "Noh",
+    "relation": "parent",
+    "note": "Kagura is one of the primary influences on Noh theatre, especially in storytelling and reenactment."
+   },
+   {
+    "name": "Gagaku",
+    "relation": "shares_music",
+    "note": "Mikagura is sometimes considered a sub-genre of gagaku and uses similar instruments."
+   },
+   {
+    "name": "Kyōgen",
+    "relation": "sibling",
+    "note": "Both derive in part from the popular Satokagura traditions."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-08T00:08:31Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "22e1c875a78138e8",
- "updated": "2026-11-28"
+ },
+ "teaching_withheld": "Kagura is a Shinto ritual where the dancer may enter a state of possession (kamigakari) to act as a vessel for a deity. It involves sacred objects (tori-mono) and is performed to purify spirits.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/kagura.json"
+ },
+ "fingerprint": "c8db1c1bf7b5574a",
+ "updated": "2026-12-08"
 }

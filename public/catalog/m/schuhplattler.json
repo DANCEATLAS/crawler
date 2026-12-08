@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "schuhplattler",
  "name": "Schuhplattler",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
+  "held": 1,
   "one_witness": 10,
-  "missing": 17
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,14 +49,14 @@
    ]
   },
   "counted": {
-   "state": "held",
+   "state": "one witness",
    "value": "teachers count it aloud to three or six",
    "witnesses": [
     "the teacher Bauernfest, in a filmed lesson",
     "the teacher Brandon Poach, in a filmed lesson"
    ],
    "count": 6,
-   "say_otherwise": 1
+   "say_otherwise": 2
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -111,6 +111,7 @@
    "witnesses": [
     "the teacher Bauernfest, in a filmed lesson",
     "the teacher Brandon Poach, in a filmed lesson",
+    "the teacher Clarissa Ward, in a filmed lesson",
     "the teacher kodomo kids, in a filmed lesson"
    ]
   },
@@ -189,7 +190,19 @@
      "teachers": 1
     },
     {
+     "call": "Core strong",
+     "teachers": 1
+    },
+    {
      "call": "eins, zwei, drei",
+     "teachers": 1
+    },
+    {
+     "call": "Keep your balance",
+     "teachers": 1
+    },
+    {
+     "call": "Stomp lift",
      "teachers": 1
     }
    ],
@@ -206,13 +219,7 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
-   "value": [
-    "it is counted as teachers count the dance"
-   ],
-   "witnesses": [
-    "what this card holds twice"
-   ]
+   "state": "missing"
   },
   "by_those_who_know": {
    "state": "missing"
@@ -225,5 +232,5 @@
   "the_tradition_is_named": "Germany, Bavaria/Alps",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

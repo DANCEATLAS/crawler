@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:38:49Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Assyrian folk dance performed by a group in traditional attire",
+    "why": "The video features a group performing a line dance with traditional Assyrian steps, music, and attire, consistent with the described folk dance tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

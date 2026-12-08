@@ -1,0 +1,440 @@
+{
+ "slug": "thang-ta",
+ "name": "Thang Ta",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:09Z",
+ "researched_at": "2026-12-08T00:09:52Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder Guru (Oja) over the age of 40, embodying quiet authority and strict adherence to tradition.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Thang Ta",
+   "Huyen Langlon",
+   "Huiyen Lallong",
+   "Thang-Ta",
+   "Manipuri martial dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Thang Ta",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "In Thang Ta, the 'Thengkourol' sequences are so sacred they are never shown in public; practitioners must be over 40 and trusted disciples to learn these movements believed to influence the fate of the kingdom.",
+     "This is Thang Ta. 17th century (peak)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (-srjwsP8yd8)",
+     "Title card: Thang Ta · India · 17th century (peak)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Thang Ta originated in Ancient Kangleipak (Manipur) and is mythologically attributed to the deity Pakhangba, whose ribs and fingers are said to have transformed into the first swords and knives.",
+     "It peaked under King Khagemba (1597-1652 CE).",
+     "The 16th-century Chainarol manuscript documented its medieval rules, including the practice of sharing food and wine after a duel."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Thang Ta serves multiple roles: as combat training, as a performance art for public display, and as a ritual practice.",
+     "The 'Thengkourol' movements are believed to have magical properties that can affect a kingdom's fate.",
+     "It is also a method of teaching self-discipline and ethics.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Thang ta School (https://archive.org/details/dni.ncaa.CVI-SUR_R_85-UMHB)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performative aspect, Leiteng-thang, involves stylized swordplay where the practitioner twirls one or two swords and a shield.",
+     "Movement is governed by the 'Lion's Posture,' where the practitioner pivots 45 degrees on the balls of the feet and leans forward until the knee and chin align with the toes.",
+     "Footwork often follows the 'paphal' (coiled snake) pattern, connecting specific points on the ground.",
+     "Watch for Leiteng-thang, Ta-khousarol."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (-srjwsP8yd8)",
+     "Captions name each signature move as it appears",
+     "Formation: Solo or partner-based; involves somersaults and rolling on the floor in unarmed segments."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Performances are traditionally accompanied by the beat of drums, which provide the rhythmic foundation for the mock fights and stylized sequences.",
+     "The rhythm is described as an inherent part of the 'game,' making the practice both a sport and a dance.",
+     "Listen for the Drums, Cymbals.",
+     "The sound is dominated by the rhythmic punctuation of drums that synchronize with the strikes and parries of the weapons. In its Sankirtana-influenced forms, it includes the clashing of cymbals and rhythmic vocalizations or singing."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythm is described as the 'base' of the game/dance, following the beat of drums."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Practitioners typically wear traditional Meitei clothing such as the khudei.",
+     "The training setting, or sindamsang, is a sacred space that must be cleaned and sprinkled with water before use.",
+     "Weapons are central to the visual identity: the spear (ta) is decorated with colored thread, and the round shield (chungoi) is usually black with painted designs."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "King Khagemba (1597-1652) is credited with bringing the art to its peak.",
+     "Major General Paona Brajabasi is remembered for the bravery of the Manipuri army during the 1891 war, which led to the British ban.",
+     "While primarily a Meitei tradition of Manipur, the art has nine specific Thengkou forms (such as Akao and Leiphal) and nine distinct spear sequences (Ta-khousarol) including Tangkhul and Kabui, which reference different tribal groups and styles within the region.",
+     "Thang Ta is the sibling of the unarmed Sarit Sarak; together they form Huyen Langlon."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Thang Ta is sibling of Sarit Sarak: The unarmed component of the Huyen Langlon martial system.",
+     "Thang Ta is influence of Manipuri Dance: Hand movements and footwork in classical Manipuri dance are derived from Thang Ta.",
+     "Thang Ta is influence of Pung Cholom: The basic stances of the drum dancers are inspired by Thang Ta."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Thengkourol movements are secret and ritualistic; pregnant or menstruating women are traditionally restricted from the training floor. Weapons must be treated with ritual respect, touched to the forehead before use."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the secret martial art of Manipur where every sword stroke is a prayer and every step follows the path of a coiled dragon.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythm is described as the 'base' of the game/dance, following the beat of drums.",
+  "instruments": [
+   "Drums",
+   "Cymbals"
+  ],
+  "vocal_style": null,
+  "musical_form": "Accompaniment to specific movement sequences (salutation, watching enemy, fighting).",
+  "mood": [
+   "heroic",
+   "disciplined",
+   "ritualistic",
+   "brave"
+  ],
+  "sound_description": "The sound is dominated by the rhythmic punctuation of drums that synchronize with the strikes and parries of the weapons. In its Sankirtana-influenced forms, it includes the clashing of cymbals and rhythmic vocalizations or singing.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Thang Ta (India). Rhythm pattern: Rhythm is described as the 'base' of the game/dance, following the beat of drums.. Instruments: Drums, Cymbals. Form: Accompaniment to specific movement sequences (salutation, watching enemy, fighting).. Mood: heroic, disciplined, ritualistic, brave. It should sound like this: The sound is dominated by the rhythmic punctuation of drums that synchronize with the strikes and parries of the weapons. In its Sankirtana-influenced forms, it includes the clashing of cymbals and rhythmic vocalizations or singing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "-srjwsP8yd8",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Practitioners typically wear traditional Meitei clothing such as the khudei. The training setting, or sindamsang, is a sacred space that must be cleaned and sprinkled with water before use. Weapons are central to the visual identity: the spear (ta) is decorated with colored thread, and the round shield (chungoi) is usually black with painted designs. Swords are approximately 60 cm long with brass and wood handles. Ritual lights are lit in front of representations of Pakhangba during ceremonies.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AChaina_Ta_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKhousalol_%28AKA_Khousarol%29_%2B_Chaina_Ta_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKhousalol_%28AKA_Khousarol%29_%2B_Thang_Leiteng_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Chaina_Ta_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Chaina_Ta_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Awangcha Mangang, Saikhom / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChaina_Ta_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "description": "Chaina Ta (chivalry spears / warriors' spears) of Thang Ta - Ancient Meitei classical martial art - Intangible cultural heritage of Kangleipak civilisation"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Khousalol_%28AKA_Khousarol%29_%2B_Chaina_Ta_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Khousalol_%28AKA_Khousarol%29_%2B_Chaina_Ta_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Awangcha Mangang, Saikhom / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhousalol_%28AKA_Khousarol%29_%2B_Chaina_Ta_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "description": "Khousalol (AKA Khousarol) + Chaina Ta of Thang Ta - Ancient Meitei classical martial art - Intangible cultural heritage of Kangleipak civilisation\nKhousalol = Khousarol = Khousalon = Khousaron = Khoushalol = Khousharol = Khoushalon = Khousharon = Khousaba = Khousapa = Khoushaba = Khoushapa = Spear holding martial dancing\n\nChaina Ta = Chivalry spears/Warriors' spears"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Khousalol_%28AKA_Khousarol%29_%2B_Thang_Leiteng_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/Khousalol_%28AKA_Khousarol%29_%2B_Thang_Leiteng_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Awangcha Mangang, Saikhom / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhousalol_%28AKA_Khousarol%29_%2B_Thang_Leiteng_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "description": "Thang Ta - Ancient Meitei classical martial art - Intangible cultural heritage of Kangleipak civilisation\nKhousalol = Khousarol = Khousalon = Khousaron = Khoushalol = Khousharol = Khoushalon = Khousharon = Khousaba = Khousapa = Khoushaba = Khoushapa = Spear holding martial dancing\n\nThang Leiteng = Sword design/fashion"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chaina_Ta_%2B_Leiteng_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chaina_Ta_%2B_Leiteng_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Awangcha Mangang, Saikhom / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChaina_Ta_%2B_Leiteng_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "description": "Chaina Ta + Leiteng Thang of Thang Ta - Ancient Meitei classical martial art - Intangible cultural heritage of Kangleipak civilisation\nChaina Ta = Chivalry spears/warriors' spears;\n\nLeiteng Thang = Sword design/fashion"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Khousalol_%28Khousarol%29_%2B_Thengkoulol_%28Thengkourol%29_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Khousalol_%28Khousarol%29_%2B_Thengkoulol_%28Thengkourol%29_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Awangcha Mangang, Saikhom / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhousalol_%28Khousarol%29_%2B_Thengkoulol_%28Thengkourol%29_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "description": "Khousalol (Khousarol) + Thengkoulol (Thengkourol) of Thang Ta - Ancient Meitei classical martial art - Intangible cultural heritage of Kangleipak civilisation\nKhousalol = Khousarol = Khousalon = Khousaron = Khoushalol = Khousharol = Khoushalon = Khousharon = Khousaba = Khousapa = Khoushaba = Khoushapa = Spear holding martial dancing\n\nThengkoulol = Thengkoulon = Thengkourol = Thengkouron = Thenggou"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Khousalol_%28Khousarol%29_%2B_Lan_Thang_%2B_Leiteng_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/89/Khousalol_%28Khousarol%29_%2B_Lan_Thang_%2B_Leiteng_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Awangcha Mangang, Saikhom / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhousalol_%28Khousarol%29_%2B_Lan_Thang_%2B_Leiteng_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "description": "Khousalol (Khousarol) + Lan Thang + Leiteng Thang of Thang Ta - Ancient Meitei classical martial art - Intangible cultural heritage of Kangleipak civilisation\nKhousalol = Khousarol = Khousalon = Khousaron = Khoushalol = Khousharol = Khoushalon = Khousharon = Khousaba = Khousapa = Khoushaba = Khoushapa = Spear holding martial dancing;\nLan Thang = war sword;\n\nLeiteng Thang = sword design/fashion"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chaina_Ta_%2B_Khousalol_%28Khousarol%29_%2B_Lan_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Chaina_Ta_%2B_Khousalol_%28Khousarol%29_%2B_Lan_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Awangcha Mangang, Saikhom / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChaina_Ta_%2B_Khousalol_%28Khousarol%29_%2B_Lan_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "description": "Chaina Ta + Khousalol (Khousarol) + Lan Thang of Thang Ta - Ancient Meitei classical martial art - Intangible cultural heritage of Kangleipak civilisation\nChaina Ta = Chivalry spears/warriors' spears;\nKhousalol = Khousarol = Khousalon = Khousaron = Khoushalol = Khousharol = Khoushalon = Khousharon = Khousaba = Khousapa = Khoushaba = Khoushapa = Spear holding martial dancing;\n\nLan Thang = War sword"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Khousalol_%2B_Chaina_Ta_%2B_Lan_Thang_%2B_Leiteng_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Khousalol_%2B_Chaina_Ta_%2B_Lan_Thang_%2B_Leiteng_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Awangcha Mangang, Saikhom / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKhousalol_%2B_Chaina_Ta_%2B_Lan_Thang_%2B_Leiteng_Thang_of_Thang_Ta_-_Ancient_Meitei_classical_martial_art_-_Intangible_cultural_heritage_of_Kangleipak_civilisation.jpg",
+    "description": "Khousalol + Chaina Ta + Lan Thang + Leiteng Thang of Thang Ta - Ancient Meitei classical martial art - Intangible cultural heritage of Kangleipak civilisation\nKhousalol = Khousarol = Khousalon = Khousaron = Khoushalol = Khousharol = Khoushalon = Khousharon = Khousaba = Khousapa = Khoushaba = Khoushapa = Spear holding martial dancing;\nChaina Ta = Chivalry spears/warriors' spears;\nLan Thang = war sw"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Thang ta School",
+    "url": "https://archive.org/details/dni.ncaa.CVI-SUR_R_85-UMHB",
+    "year": 1990,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "The coiled snake (paphal) design",
+   "Bamboo spears with colored threads",
+   "The black and painted chungoi shield",
+   "Candlelight reflecting off brass sword handles"
+  ],
+  "costume_notes": "Practitioners typically wear traditional Meitei clothing such as the khudei. The training setting, or sindamsang, is a sacred space that must be cleaned and sprinkled with water before use. Weapons are central to the visual identity: the spear (ta) is decorated with colored thread, and the round shield (chungoi) is usually black with painted designs. Swords are approximately 60 cm long with brass and wood handles. Ritual lights are lit in front of representations of Pakhangba during ceremonies.",
+  "setting_notes": "Thang Ta serves multiple roles: as combat training, as a performance art for public display, and as a ritual practice. The 'Thengkourol' movements are believed to have magical properties that can affect a kingdom's fate. It is also a method of teaching self-discipline and ethics. The initiation ceremony, Oja Boriba, marks the spiritual commitment of a student to their guru, involving offerings of fruit, cloth, and betel nuts.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "49 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 49,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "slow_practice",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thang_Ta",
+  "https://www.wikidata.org/wiki/Q7710274",
+  "https://archive.org/details/celebrationoflif0000pani"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "8628db883eaadcf8c386b651b3d0b0b1857965dcacd80c502b3d058aefbaaf61",
+ "hero_checked": "pass"
+}

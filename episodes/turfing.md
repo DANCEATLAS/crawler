@@ -1,6 +1,6 @@
 # Turfing — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); the costume & setting section
 
@@ -316,7 +316,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: keep everything still; keep your left leg still; right knee out; one two three four; shoulder elbow wrist hand out; five six seven eight; left leg out right arm out; drop; keep your hands up
+Cues: one two three four; shoulder elbow wrist hand out; five six seven eight; left leg out right arm out; drop; keep your hands up; keep everything still; keep your left leg still; right knee out
 Common mistakes the studied teachers name: don't have it too loose because it'll lose the effect
 
 Sources (2): https://en.wikipedia.org/wiki/Turfing; https://www.wikidata.org/wiki/Q10385518

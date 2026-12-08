@@ -1,0 +1,880 @@
+{
+ "slug": "tanoura-dance",
+ "name": "Tanoura (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:09Z",
+ "researched_at": "2026-11-27T19:05:13Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An exacting, warm master folk performer from Cairo who learned the turning art from his father.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Tanoura (dance)",
+   "el-tanoura",
+   "tannoura"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Tanoura (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Ten-Kilogram Whirlwind",
+     "This is Tanoura (dance). 13th century origins; modern secular form."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Tanoura (dance) · Egypt · 13th century origins; modern secular form"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Tanoura originated from the ecstatic devotional turning of the Sufi Mevlevi order, which tracing its foundation to mystic poet Jalaluddin Rumi in the 13th century.",
+     "As Sufi orders established distinct lineages (silsila) and spiritual practices across the Islamic world, the whirling practice traveled into Egypt.",
+     "In Egypt, the form adapted into tanoura, characterized by the introduction of vibrant, multi-layered skirts."
+    ],
+    "on_screen": [
+     "Map: Egypt · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "While Mevlevi whirling functions as a sacred meditation aimed at dissolving the ego, Egyptian tanoura is predominantly a festive and artistic dance.",
+     "It is staged at Egyptian cultural shows, festivals, concert platforms, and wedding celebrations, though it is also featured at Sufi festivals.",
+     "Rather than focusing entirely on mystical ascension, modern tanoura highlights physical mastery, visual spectacle, and celebration, handed down as a skilled trade from father to son.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performance is typically staged as a solo dance executed by a male performer.",
+     "The core mechanic requires continuous counter-clockwise rotation around a fixed vertical axis.",
+     "The dancer establishes the pivot on the ball of the left foot, maintaining full foot contact with the stage surface, while the right foot drives the full 360-degree rotational step.",
+     "Watch for Skirts overhead elevation, Tambourine manipulation."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Solo dancer revolving in place or traveling within a central stage area."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments",
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The defining costume element is the tanoura itself: a heavy, vibrant, multi-layered circular skirt that can weigh up to ten kilograms.",
+     "Underneath or along the borders, multiple contrasting colors are displayed.",
+     "The dancer binds the forehead with one or several scarves."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Shafik Ibrahim Abd El Hamed established a world record in London in 2012 by performing 2,905 continuous rotations in one hour.",
+     "In Egypt, tanoura stands apart from the Turkish Mevlevi sema through its multi-colored skirts, solo male performance, festive spirit, and manipulation of props like tambourines and parasols.",
+     "The dance traces its historical lineage to the Mevlevi Sufi order founded by Rumi in the 13th century."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Tanoura (dance) is parent of Sufi whirling: Tanoura originated from the spiritual whirling meditation of the Sufi orders.",
+     "Tanoura (dance) is variant of Sema: The Turkish Mevlevi worship ceremony which contrasts with the secular and festive performance of tanoura.",
+     "Tanoura (dance) is sibling of Dhamaal: A devotional Sufi whirling practice performed at the Lal shrine in Pakistan."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Establish a stable standing posture with the ball of the left foot grounded as the central rotational pivot.",
+     "Push with the right foot to generate continuous counter-clockwise rotation, completing full 360-degree turns.",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Inside Cairo's festival stages, an Egyptian soloist controls ten kilograms of spinning fabric on the ball of a single foot.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Establish axial rotation without dizziness",
+   "level": "Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Establish axial rotation without dizziness.",
+      "Level: Foundations. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting, warm master folk performer from Cairo who learned the turning art from his father."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright vertical posture aligned through a radical central axis.",
+      "Arms manipulate skirt layers, overhead umbrellas, or tambourines during spinning.",
+      "Torso remains upright and centered, utilizing centrifugal force generated by the spinning skirts to stabilize balance."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish a stable standing posture with the ball of the left foot grounded as the central rotational pivot.",
+      "Step 2: Push with the right foot to generate continuous counter-clockwise rotation, completing full 360-degree turns.",
+      "Footwork from the sources: Rotation executed on the left foot, pivoting on the ball of the foot with full contact on the floor, while the right foot supplies motive momentum in a full 360-degree step.",
+      "Drill: Plant the ball of the left foot and practice half-turns using the right foot for drive."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Engage the dynamic centrifugal force of the weighted skirt to stabilize the upper torso and counteract motion-induced vertigo.",
+      "Step 4: Manipulate hand-held accessories such as tambourines or raise the upper skirt layer overhead while sustaining rotation.",
+      "Drill: Perform continuous slow counter-clockwise turns maintaining eye focus at shoulder level."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice progressive one-minute continuous rotations to condition the inner ear."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rapid off-axis head tilt or breaking the left foot pivot, which induces motion sickness and loss of balance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated in an armless chair; hold a lightweight fabric hoop or scarf and rotate the arms and torso smoothly from right to left. · For children: Play 'Helicopter Canopy': spin slowly with lightweight colorful scarves, seeing who can keep their fabric floating horizontally the longest."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated in an armless chair; hold a lightweight fabric hoop or scarf and rotate the arms and torso smoothly from right to left.",
+      "For children: Play 'Helicopter Canopy': spin slowly with lightweight colorful scarves, seeing who can keep their fabric floating horizontally the longest."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish axial rotation without dizziness.",
+      "While Mevlevi whirling functions as a sacred meditation aimed at dissolving the ego, Egyptian tanoura is predominantly a festive and artistic dance.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Handle torso resistance and prop rhythm",
+   "level": "Prop Integration",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Handle torso resistance and prop rhythm.",
+      "Level: Prop Integration. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting, warm master folk performer from Cairo who learned the turning art from his father."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright vertical posture aligned through a radical central axis.",
+      "Arms manipulate skirt layers, overhead umbrellas, or tambourines during spinning.",
+      "Torso remains upright and centered, utilizing centrifugal force generated by the spinning skirts to stabilize balance."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish a stable standing posture with the ball of the left foot grounded as the central rotational pivot.",
+      "Step 2: Push with the right foot to generate continuous counter-clockwise rotation, completing full 360-degree turns.",
+      "Drill: Spin while holding a light weighted disc or ring close to the chest."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Engage the dynamic centrifugal force of the weighted skirt to stabilize the upper torso and counteract motion-induced vertigo.",
+      "Step 4: Manipulate hand-held accessories such as tambourines or raise the upper skirt layer overhead while sustaining rotation.",
+      "Skirts overhead elevation: Lifting and detaching the weighted upper skirt while spinning to form an umbrella canopy over the head.",
+      "Tambourine manipulation: Executing dynamic flourishes with handheld tambourines during unbroken rotation.",
+      "Drill: Coordinate arm elevation overhead while preserving rotational speed."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate handheld tambourine shakes during sustained turns."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rapid off-axis head tilt or breaking the left foot pivot, which induces motion sickness and loss of balance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated in an armless chair; hold a lightweight fabric hoop or scarf and rotate the arms and torso smoothly from right to left. · For children: Play 'Helicopter Canopy': spin slowly with lightweight colorful scarves, seeing who can keep their fabric floating horizontally the longest."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated in an armless chair; hold a lightweight fabric hoop or scarf and rotate the arms and torso smoothly from right to left.",
+      "For children: Play 'Helicopter Canopy': spin slowly with lightweight colorful scarves, seeing who can keep their fabric floating horizontally the longest."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Solo dancer revolving in place or traveling within a central stage area."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Handle torso resistance and prop rhythm.",
+      "Shafik Ibrahim Abd El Hamed established a world record in London in 2012 by performing 2,905 continuous rotations in one hour.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Master heavy garment centrifugal balance",
+   "level": "Performance Mechanics",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Master heavy garment centrifugal balance.",
+      "Level: Performance Mechanics. Difficulty of the dance overall: advanced.",
+      "Your instructor: An exacting, warm master folk performer from Cairo who learned the turning art from his father."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright vertical posture aligned through a radical central axis.",
+      "Arms manipulate skirt layers, overhead umbrellas, or tambourines during spinning.",
+      "Torso remains upright and centered, utilizing centrifugal force generated by the spinning skirts to stabilize balance."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Engage the dynamic centrifugal force of the weighted skirt to stabilize the upper torso and counteract motion-induced vertigo.",
+      "Step 2: Manipulate hand-held accessories such as tambourines or raise the upper skirt layer overhead while sustaining rotation.",
+      "Drill: Rehearse with tiered practice skirts to adapt to angular momentum."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Skirts overhead elevation: Lifting and detaching the weighted upper skirt while spinning to form an umbrella canopy over the head.",
+      "Tambourine manipulation: Executing dynamic flourishes with handheld tambourines during unbroken rotation.",
+      "Drill: Execute the overhead skirt release and fold during full-speed spinning."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Perform sudden controlled deceleration to a clean motionless finish."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rapid off-axis head tilt or breaking the left foot pivot, which induces motion sickness and loss of balance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated in an armless chair; hold a lightweight fabric hoop or scarf and rotate the arms and torso smoothly from right to left. · For children: Play 'Helicopter Canopy': spin slowly with lightweight colorful scarves, seeing who can keep their fabric floating horizontally the longest."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated in an armless chair; hold a lightweight fabric hoop or scarf and rotate the arms and torso smoothly from right to left.",
+      "For children: Play 'Helicopter Canopy': spin slowly with lightweight colorful scarves, seeing who can keep their fabric floating horizontally the longest."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Solo dancer revolving in place or traveling within a central stage area."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master heavy garment centrifugal balance.",
+      "The dance traces its historical lineage to the Mevlevi Sufi order founded by Rumi in the 13th century.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "festive",
+   "celebratory",
+   "energetic",
+   "continuous"
+  ],
+  "sound_description": null,
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Tanoura (dance) (Egypt). Mood: festive, celebratory, energetic, continuous. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The defining costume element is the tanoura itself: a heavy, vibrant, multi-layered circular skirt that can weigh up to ten kilograms. Underneath or along the borders, multiple contrasting colors are displayed. The dancer binds the forehead with one or several scarves. Modern stage adaptations occasionally incorporate illuminated skirts. Performances take place on theatrical concert stages, hotel showcases, outdoor cultural festivals, and family celebrations such as weddings across Egypt.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AWhirlingdervishes.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AWhirling_dervishes%2C_Rumi_Fest_2007.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWhirling_Dervishes_2.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Whirlingdervishes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Whirlingdervishes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "myself / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWhirlingdervishes.JPG",
+    "description": "Whirling Dervishes from Turkey. They belong to a Sufi Islamic sect called the Mevlevi founded by the famous philosopher Mevlana. Picture was taken from the top viewing gallery."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Whirling_dervishes%2C_Rumi_Fest_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Whirling_dervishes%2C_Rumi_Fest_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "diaz / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWhirling_dervishes%2C_Rumi_Fest_2007.jpg",
+    "description": "Whirling dervishes or Darveshes, Rumi Fest 2007."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Whirling_Dervishes_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Whirling_Dervishes_2.JPG/1280px-Whirling_Dervishes_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vladimer Shioshvili / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWhirling_Dervishes_2.JPG",
+    "description": "Followers of the Sufi Mysticism. Two different groups give concerts at the Sirkeci Railway Station in Istanbul on different days of the week. One hour session starts with a Sufi concert and is followed by the ceremony called Sema."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Turkish_whirling_dervishes_of_Mevlevi_Order%2C_bowing_in_unison_during_the_Sema_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Turkish_whirling_dervishes_of_Mevlevi_Order%2C_bowing_in_unison_during_the_Sema_ceremony.jpg/1280px-Turkish_whirling_dervishes_of_Mevlevi_Order%2C_bowing_in_unison_during_the_Sema_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Quinn Dombrowski / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATurkish_whirling_dervishes_of_Mevlevi_Order%2C_bowing_in_unison_during_the_Sema_ceremony.jpg",
+    "description": "Turkish whirling dervishes of Mevlevi Order, bowing in unison during the Sema ceremony at Chicago Turkish Festival."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dervishes_Avanos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Dervishes_Avanos.JPG/1280px-Dervishes_Avanos.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Schorle / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADervishes_Avanos.JPG",
+    "description": "Semâ ceremony at the Dervishes Culture Center at Avanos, Turkey.  A huge \"Thank You\" to the dervishes for the opportunity to make this foto at their holy ceremony."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dansende_derwisjen_Rijksmuseum_SK-A-4081.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dansende_derwisjen_Rijksmuseum_SK-A-4081.jpeg/1280px-Dansende_derwisjen_Rijksmuseum_SK-A-4081.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jean Baptiste Vanmour / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADansende_derwisjen_Rijksmuseum_SK-A-4081.jpeg",
+    "description": "Derwishen of islamitische heiligmannen namen in het religieus tolerante Istanbul een bijzondere plaats in. Net als christelijke monniken zwierven sommige derwishen over het platteland of door de stad, terwijl anderen in gemeenschappen of ordes leefden. De bekenste orde is die van de Mevlevi-derwishen, de volgelingen van de filosoof en mystieke dichter Jalal ad-Din Rumi (1207-1273), die ook wel Mev"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Tanoura_Dance%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tanoura_Dance%2C_Egypt.jpg/1280px-Tanoura_Dance%2C_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Tsidoti / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATanoura_Dance%2C_Egypt.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Whirling_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Whirling_Dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Viapastrengo / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWhirling_Dancer.jpg",
+    "description": "My photo of a whirling dance artist performing a whirling dance."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Concentric circles of vibrant multi-colored fabric expanding horizontally.",
+   "Close-up of the left ball of the foot grinding smoothly against the floorboards.",
+   "The overhead umbrella silhouette of detached spinning skirts against stage lighting."
+  ],
+  "costume_notes": "The defining costume element is the tanoura itself: a heavy, vibrant, multi-layered circular skirt that can weigh up to ten kilograms. Underneath or along the borders, multiple contrasting colors are displayed. The dancer binds the forehead with one or several scarves. Modern stage adaptations occasionally incorporate illuminated skirts. Performances take place on theatrical concert stages, hotel showcases, outdoor cultural festivals, and family celebrations such as weddings across Egypt.",
+  "setting_notes": "While Mevlevi whirling functions as a sacred meditation aimed at dissolving the ego, Egyptian tanoura is predominantly a festive and artistic dance. It is staged at Egyptian cultural shows, festivals, concert platforms, and wedding celebrations, though it is also featured at Sufi festivals. Rather than focusing entirely on mystical ascension, modern tanoura highlights physical mastery, visual spectacle, and celebration, handed down as a skilled trade from father to son.",
+  "map": {
+   "country": "Egypt",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage",
+  "the music & instruments section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sufi_whirling",
+  "https://www.wikidata.org/wiki/Q6753460",
+  "https://fr.wikipedia.org/wiki/Tanoura"
+ ],
+ "claims_verified": 10,
+ "claims": 10,
+ "polished": false,
+ "input_fingerprint": "7860b04d4c05460284cfe649840988bfe4f61b329845936fab2c918fbcc71cec",
+ "hero_checked": null
+}

@@ -2,7 +2,7 @@
  "slug": "bukcheong-sajanoreum",
  "name": "Bukcheong sajanoreum",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:16Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-11-15T17:27:29Z",
  "qc_score": 9.1,
  "status": "withheld-chapters",
@@ -66,7 +66,7 @@
      "This is Bukcheong sajanoreum. 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (DBVzhjgj-ds)",
      "Title card: Bukcheong sajanoreum · South Korea · 20th century"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (DBVzhjgj-ds)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -253,7 +253,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "DBVzhjgj-ds",
+   "checked_by_vision_model": true,
+   "title": "Korean Mask Dance Dramas: A Lesson on the Different Motions, Music and Costumes"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -295,8 +299,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "48 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 48,
+  "source": "49 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 49,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -305,26 +309,26 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "1-2-3-4",
    "uno dos",
-   "dong-gi-dong",
-   "dong-dong-dong",
-   "dong-ta-dong",
-   "loosen those hips",
-   "connect with the earth",
-   "knees have to be bent",
-   "arms and your hands are free",
-   "always smile",
-   "always hopping",
-   "shoulder movement"
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "breakdown",
-   "full_demo",
    "slow_practice",
+   "full_demo",
+   "breakdown",
    "follow_along",
    "music_practice",
    "recap"
@@ -336,7 +340,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the how-it-is-danced section",
@@ -352,6 +355,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4762ede597c4abc460e51cbb754514313b0e895e1511f58bf4ac8f979e9bff5d",
- "hero_checked": null
+ "input_fingerprint": "6cbe397cd288e11b4bc257fa0f8d172111783a1a12c76792f456910a3be7e70b",
+ "hero_checked": "pass"
 }

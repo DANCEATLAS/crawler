@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:34:22Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A youth performance of Bèlè dance featuring traditional skirts and percussion music.",
+    "why": "The performance uses traditional Bèlè music, attire, and movements like bowing and skirt manipulation, consistent with a staged version of the dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

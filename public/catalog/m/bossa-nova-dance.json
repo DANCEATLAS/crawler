@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 9,
   "one_witness": 9,
-  "missing": 20
+  "missing": 11
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Bossa Nova",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -39,7 +43,18 @@
  },
  "time": {
   "tempo": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "its music runs at about 100 beats a minute (or half, or double)",
+   "witnesses": [],
+   "beats_a_minute": [
+    92,
+    108
+   ],
+   "measured": [
+    123.0,
+    153.6
+   ],
+   "say_otherwise": 2
   },
   "meter": {
    "state": "one witness",
@@ -65,7 +80,15 @@
    "state": "missing"
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "held",
+   "value": 2,
+   "witnesses": [
+    "a measure of the sound of 2 recordings by 2 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "2c8f2e15-cc6e-4a45-ae0a-31144f828196",
+    "48624a29-35d2-451c-ada7-6ed73e072b7f"
+   ]
   }
  },
  "sound": {
@@ -91,7 +114,18 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "major": 1,
+    "minor": 1,
+    "keys": {
+     "D major": 1,
+     "C minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 2 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -109,21 +143,356 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "shortest": 148,
+    "middle": 260,
+    "longest": 372
+   },
+   "witnesses": [
+    "the length of 2 real recordings"
+   ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Garota de Ipanema",
+     "by": "Antônio Carlos Jobim",
+     "year": "1962",
+     "wikidata": "Q830576",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Águas de Março",
+     "by": "Antônio Carlos Jobim",
+     "year": "1972",
+     "wikidata": "Q249859",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Corcovado",
+     "by": "João Gilberto",
+     "year": "1960",
+     "wikidata": "Q1132067",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Manhã de Carnaval",
+     "by": "João Gilberto",
+     "year": "1959",
+     "wikidata": "Q1890331",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Samba de Uma Nota Só",
+     "by": "Stan Getz",
+     "year": "1961",
+     "wikidata": "Q2024078",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Água de Beber",
+     "by": "Antônio Carlos Jobim",
+     "year": "1961",
+     "wikidata": "Q249780",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Soul Bossa Nova",
+     "by": "Quincy Jones and Orchestra",
+     "year": "1962",
+     "wikidata": "Q4049801",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Insensatez",
+     "by": "João Gilberto",
+     "year": "1961",
+     "wikidata": "Q3039468",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Samba em Prelúdio",
+     "by": "Baden Powell",
+     "year": "1962",
+     "wikidata": "Q7408973",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Bim Bom",
+     "by": "João Gilberto",
+     "year": "1956",
+     "wikidata": "Q4913664",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "O pato / Trevo de quatro folhas",
+     "by": "João Gilberto",
+     "year": "1960",
+     "wikidata": "Q21031055",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Chega de Saudade / Bim Bom",
+     "by": "João Gilberto",
+     "year": "1958",
+     "wikidata": "Q20724420",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Lobo bobo / Maria ninguém",
+     "by": "João Gilberto",
+     "year": "1959",
+     "wikidata": "Q21031054",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Pensativa",
+     "by": "Clare Fischer",
+     "year": "1962",
+     "wikidata": "Q7164720",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Saudade da Bahia / Bolinha de papel",
+     "by": "João Gilberto",
+     "year": "1961",
+     "wikidata": "Q21031061",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "A felicidade / O nosso amor",
+     "by": "João Gilberto",
+     "year": "1959",
+     "wikidata": "Q20724287",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Antônio Carlos Jobim",
+     "musicbrainz": "7a8dbe84-f4c0-4457-bfa3-edced1f8cde0",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Astrud Gilberto",
+     "musicbrainz": "8d08cabf-03a3-4f38-a815-8197a0984f19",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Stan Getz",
+     "musicbrainz": "8f2422ab-0ec6-4c92-80c4-afe9622fab32",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Baden Powell",
+     "musicbrainz": "ba617653-44e4-404f-91cd-f74adce5687d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Charlie Byrd",
+     "musicbrainz": "9d99c378-247c-47a3-94ea-753efa330023",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "João Gilberto",
+     "musicbrainz": "286ec4c2-b5ca-4f85-b331-280a6d73dd14",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Elis Regina",
+     "musicbrainz": "e9e85a54-074c-4d29-a886-bcaaa9d44f9f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Luiz Bonfá",
+     "musicbrainz": "f926459e-1bd2-42a6-a174-8994ad950591",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Mina",
+     "musicbrainz": "a56f5af0-3e87-4877-b68f-390f62903381",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Nouvelle Vague",
+     "musicbrainz": "b017a7ae-e5ee-4675-bb13-c83346134971",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Carlos Lyra",
+     "musicbrainz": "2674d9a0-7647-4220-8c10-6d8d0c9677d9",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Eliane Elias",
+     "musicbrainz": "9974cbc1-6a00-4a97-8a36-e4a25bfe0293",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Elza Soares",
+     "musicbrainz": "a619471e-ee2f-430f-b57b-262f94457559",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Gal Costa",
+     "musicbrainz": "fc63a914-272d-4b95-9221-61adcce6f793",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Gilberto Gil",
+     "musicbrainz": "cf6b70f6-2616-481c-912c-0263cabfc974",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Elis & Tom",
+     "by": "Antônio Carlos Jobim",
+     "year": "1974",
+     "wikidata": "Q2517108",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Jazz Samba",
+     "by": "Stan Getz",
+     "year": "1962",
+     "wikidata": "Q286669",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Francis Albert Sinatra & Antonio Carlos Jobim",
+     "by": "Antônio Carlos Jobim",
+     "year": "1967",
+     "wikidata": "Q846543",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Wave",
+     "by": "Antônio Carlos Jobim",
+     "year": "1967",
+     "wikidata": "Q2004896",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Chega de Saudade",
+     "by": "João Gilberto",
+     "year": "1959",
+     "wikidata": "Q1174281",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "João Gilberto",
+     "by": "João Gilberto",
+     "year": "1973",
+     "wikidata": "Q1645848",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "O Amor, o Sorriso e a Flor",
+     "by": "João Gilberto",
+     "year": "1960",
+     "wikidata": "Q3880324",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "The Astrud Gilberto Album",
+     "by": "Astrud Gilberto",
+     "year": "1965",
+     "wikidata": "Q2332916",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "A Certain Mr. Jobim",
+     "by": "Antônio Carlos Jobim",
+     "year": "1967",
+     "wikidata": "Q4189261",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "A Certain Smile, a Certain Sadness",
+     "by": "Astrud Gilberto",
+     "year": "1966",
+     "wikidata": "Q4655793",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "Chega de saudade",
@@ -131,10 +500,74 @@
      "musicbrainz": "85ec3e89-7367-47f6-bb60-0a3f84f9b208",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Garota de Ipanema",
+     "performer": "Antônio Carlos Jobim",
+     "musicbrainz": "6dc03b89-396e-4b24-b6b6-5eec6c9175d5",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Aguas de Março",
+     "performer": "Antônio Carlos Jobim",
+     "musicbrainz": "af4dadf6-a6a0-45fe-9a7a-3ef7e3ea2c99",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Corcovado",
+     "performer": "João Gilberto",
+     "musicbrainz": "2c8f2e15-cc6e-4a45-ae0a-31144f828196",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Manhã de carnaval",
+     "performer": "João Gilberto",
+     "musicbrainz": "607767e0-6da7-491c-9247-38507ba2d33d",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Samba de uma nota só",
+     "performer": "Stan Getz",
+     "musicbrainz": "48624a29-35d2-451c-ada7-6ed73e072b7f",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Agua de Beber",
+     "performer": "Antônio Carlos Jobim",
+     "musicbrainz": "10d701ac-2104-45e2-b8e2-6a39ca8a9f3a",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Insensatez",
+     "performer": "João Gilberto",
+     "musicbrainz": "a8ab2213-38d9-4f72-b458-1364a4a9f7b8",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Samba em preludio",
+     "performer": "Baden Powell",
+     "musicbrainz": "e3206eb5-dbb6-4225-bbf0-08ee7fa2091e",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Bim bom",
+     "performer": "João Gilberto",
+     "musicbrainz": "533b4c0b-de12-4d7b-bdd0-9efc1ab0baf5",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
@@ -155,7 +588,14 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -168,5 +608,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

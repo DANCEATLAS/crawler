@@ -1,8 +1,8 @@
 # Cumbia — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A 'Maestra de Danza' from the Caribbean coast, authoritative but warm, emphasizing the 'voluptuousness' and respect of the dance.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Flame of the Magdalena
 NARRATION: This is Cumbia. 17th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (HN1PHJE1ZFE)
 ON SCREEN: Title card: Cumbia · Colombia · 17th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Couples dance in a circle around the musicians without touching.
 NARRATION: The woman holds lit candles in her right hand to push the man away and her skirt in her left.
 NARRATION: The man circles her, using a sombrero vueltiao to flirt and attempt a symbolic conquest.
 NARRATION: Watch for El Alumbrado, Entrega del Sombrero.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (HN1PHJE1ZFE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular; couples move counter-clockwise around the musicians.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -327,7 +327,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'HN1PHJE1ZFE', 'checked_by_vision_model': True, 'title': 'Cumbia'}
 Images: 6 licensed — No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain (Public domain); No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain (Public domain); Inuyasha iqq / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Luis Pérez / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Luis Pérez / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: File:Traditional Dancing in Cartagena, Colombia -- Cumbia.webm — https://upload.wikimedia.org/wikipedia/commons/c/cb/Traditional_Dancing_in_Cartagena%2C_Colombia_--_Cumbia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Flickering candle flames against dark skin, Swirling white and red skirts, The texture of the 'sombrero vueltiao' weave, Hands striking the skin of a tambor alegre

@@ -136,6 +136,19 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "tutorials": [
+   {
+    "youtube_id": "e6Z7HAFd8as",
+    "title": "COMO BAILAR CUMBIA - PASO BÁSICO 🔥 (CRUZADO)",
+    "channel": "Baila Facilito",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "bullerengue",
    "mapale",
@@ -469,6 +482,101 @@
  },
  "lessons": [
   {
+   "youtube_id": "d5wvG8NdQ60",
+   "url": "https://www.youtube.com/watch?v=d5wvG8NdQ60",
+   "title": "Como Bailar Cumbia - Pasos Basicos | Yopi Quintero",
+   "channel": "Yopi Quintero",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces himself and the new tutorial series."
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Instructor explains knee movement and waist movement as basic exercises."
+    },
+    {
+     "t": "6:23",
+     "seconds": 383,
+     "segment": "breakdown",
+     "note": "Instructor teaches the basic step moving backward and backward weight transfer."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Movimiento de rodillas y cintura",
+     "counts": "1-and-2-and",
+     "description": "Basic knee bending and waist movement exercise."
+    },
+    {
+     "name": "Paso básico hacia atrás",
+     "counts": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+     "description": "Basic step moving backward with weight transfer."
+    }
+   ],
+   "cues": [
+    "Romper la bien duro",
+    "Uno y dos y",
+    "Pasar el peso"
+   ],
+   "common_mistakes": [
+    "Confusing cumbia with salsa because steps are similar",
+    "Not using knees when moving the waist",
+    "Shifting entire body instead of just passing the weight during weight transfer"
+   ],
+   "teacher_style": "The instructor uses an encouraging, friendly tone and frequently reminds students to subscribe. He breaks down movements slowly while demonstrating from the back and front.",
+   "distinctive_method": "Emphasizing the isolation and control of knees and waist as a prerequisite before teaching actual travel steps.",
+   "what_works": [
+    "Breaking down the knee and waist movements before adding counts",
+    "Showing movements from the back so students can mirror the footwork"
+   ],
+   "what_hinders": [
+    "Long conversational introductions before getting to steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 6,
+     "topic": "movement",
+     "observation": "Instructor dances freely facing the camera.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 218,
+     "end_s": 226,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates knee bends while looking down at his feet.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "weight distribution between feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 319,
+     "end_s": 330,
+     "topic": "teaching",
+     "observation": "Instructor turns around to show movement from the back.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "subtle hip mechanics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "e6Z7HAFd8as",
    "url": "https://www.youtube.com/watch?v=e6Z7HAFd8as",
    "title": "COMO BAILAR CUMBIA - PASO BÁSICO 🔥 (CRUZADO)",
@@ -608,6 +716,6 @@
   "polished": false,
   "file": "episodes/cumbia-colombia.json"
  },
- "fingerprint": "1bf5f3c235c0c221",
- "updated": "2026-12-06"
+ "fingerprint": "4dc4c28633883945",
+ "updated": "2026-12-08"
 }

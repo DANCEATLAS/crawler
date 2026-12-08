@@ -1,0 +1,172 @@
+{
+ "youtube_id": "H6mNUlrNZyk",
+ "slug": "hora-dance",
+ "dance": "Hora (dance)",
+ "title": "Biala Roza, Gankino Horo Tutorial",
+ "channel": "Tanita and Georges",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-08T00:53:09Z",
+ "url": "https://www.youtube.com/watch?v=H6mNUlrNZyk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor breaks down the dance into granular sets and repeats each section slowly before combining them. She maintains an encouraging, methodical pace and practices along with the students.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction of the second dance, Gankino Horo or Biala Roza"
+   },
+   {
+    "t": "0:17",
+    "segment": "breakdown",
+    "note": "Breakdown of the first set of 4 steps"
+   },
+   {
+    "t": "0:50",
+    "segment": "breakdown",
+    "note": "Breakdown of the second set of 4 steps"
+   },
+   {
+    "t": "1:26",
+    "segment": "slow_practice",
+    "note": "Combining and practicing the first 8 counts"
+   },
+   {
+    "t": "1:49",
+    "segment": "breakdown",
+    "note": "Breakdown of the final 4 steps (mirroring the previous 4)"
+   },
+   {
+    "t": "2:33",
+    "segment": "slow_practice",
+    "note": "Practicing the full 12-count sequence from start to finish"
+   },
+   {
+    "t": "3:13",
+    "segment": "music_practice",
+    "note": "Practicing the dance to music with counting"
+   },
+   {
+    "t": "3:53",
+    "segment": "music_practice",
+    "note": "Continuing practice to music without counting, with singing in the background"
+   },
+   {
+    "t": "4:12",
+    "segment": "recap",
+    "note": "Concluding remarks and encouragement"
+   }
+  ],
+  "counting_scheme": "1-2-3-4 and-5-6-7-8-9-10-11-12",
+  "cues": [
+   "One two three four and",
+   "Five six seven eight",
+   "Nine ten eleven twelve"
+  ],
+  "metaphors": [
+   "mirror image of the previous four"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Mixing up the irregular beats and directional changes"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Gankino Horo / Biala Roza first set",
+    "counts": "1-2-3-4 and",
+    "description": "Three walking steps forward followed by a hop and half step"
+   },
+   {
+    "name": "Gankino Horo / Biala Roza second set",
+    "counts": "5-6-7-8",
+    "description": "Walking steps with a backward cross and heel lift"
+   },
+   {
+    "name": "Gankino Horo / Biala Roza third set",
+    "counts": "9-10-11-12",
+    "description": "Mirror image of the previous four steps in the opposite direction"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Breaking the 12 steps into three sets of four",
+    "Repeating each section multiple times slowly",
+    "Putting all parts together gradually before adding music"
+   ],
+   "what_hinders": [
+    "The irregular beat and complex 12-count rhythm can be confusing initially"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:09",
+    "text": "There are 12 steps, but it's a very irregular beat."
+   },
+   {
+    "t": "1:11",
+    "text": "A bit confusing, so let's do that again."
+   },
+   {
+    "t": "1:49",
+    "text": "The good news is that the last four steps are just a continuation."
+   },
+   {
+    "t": "3:11",
+    "text": "Now let's try it with the music."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 21,
+    "end_s": 33,
+    "topic": "movement",
+    "observation": "Instructor demonstrates walking forward three steps and hopping on the fourth count with a half step on 'and'",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "exact weight distribution on the floor",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 101,
+    "end_s": 111,
+    "topic": "movement",
+    "observation": "Instructor demonstrates stepping and crossing behind, ending with a left heel out",
+    "viewpoint": "front, mirrored",
+    "cannot_infer": "tension in the arms and hand hold",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 249,
+    "end_s": 258,
+    "topic": "movement",
+    "observation": "Instructors turn around to face backward while continuing the sequence",
+    "viewpoint": "back, mirrored",
+    "cannot_infer": "spatial orientation relative to a full circle",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down an irregular 12-beat Balkan rhythm into three digestible groups of four steps while facing the camera directly."
+ },
+ "attempts": 1
+}

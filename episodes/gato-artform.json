@@ -1,0 +1,830 @@
+{
+ "slug": "gato-artform",
+ "name": "Gato (artform)",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:08Z",
+ "researched_at": "2026-12-07T23:47:51Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic, authentic Argentine folk dance master who emphasizes musicality, comic timing, and crisp footwork.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Gato (artform)"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Gato (artform)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Fast-Footed Courtship of the Argentine Pampas",
+     "This is Gato (artform). Pre-1820 to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Gato (artform) · Argentina · Pre-1820 to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The gato emerged as a popular folk style in Argentina prior to 1820, drawing musical and movement influences from Spanish flamenco as well as indigenous Inca traditions.",
+     "Transmitted along trade and military paths from northern Argentina throughout the Southern Cone, it rapidly took root in Bolivia, Chile, Paraguay, and Uruguay."
+    ],
+    "on_screen": [
+     "Map: Argentina · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Unlike urban tango, the gato is a quintessential provincial folk dance of the Argentine countryside.",
+     "Its expressive mood is lighthearted and picaresque.",
+     "The choreography enacts a affectionate game of attraction, in which the gentleman courts his partner with agility, pirouettes, and floor strikes, seeking her response before the final visual resolution.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Danced by one or two loose couples, the gato represents a courtship game where the man pursues the woman with elegant, measured movements while displaying intricate footwork tricks.",
+     "The choreography unfolds according to strict musical signals.",
+     "After a musical introduction of eight or ten bars, a caller shouts '¡Adentro!' to signal the start of the first figure, a full circle ('vuelta entera') taking eight bars.",
+     "Watch for Vuelta entera, Zapateo y Zarandeo, Media vuelta."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Loose couples executing facing floor patterns including full circles (vuelta entera), half turns (media vuelta), and small turns (giro)"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical foundation of the gato uses a fast, lively rhythm with a distinct formal layout given by the scheme AAB AAB AA.",
+     "Lyrically, it breaks from standard ten-line decimal forms, relying instead on a metric structure of four-line stanzas formatted as 7a5b7c5b.",
+     "Listen for the Guitar, Violin, Bombo legüero, Accordion.",
+     "The pulse is 3/4 or 6/8 syncopated folk meter.",
+     "A brisk, syncopated Argentine folk rhythm anchored by acoustic guitar strumming, melodic violin or accordion lines, and the low wooden thud of the bombo drum. Vocalists interject clear structural calls ('¡Adentro!', '¡Aura!') alongside humorous verse."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: AAB AAB AA structure with 7a5b7c5b poetic stanza meter"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance was embraced across rural plains and urban spaces alike, flourishing in provincial halls and outdoor country gatherings.",
+     "Performance garb reflects regional folk attire: dancers wear traditional boots suited for striking the ground during the zapateo, paired with full skirts designed to accentuate the sway of the zarandeo."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Numerous regional variants of the gato exist across South America.",
+     "Influenced by picaresque Spanish rhythms and flamenco combined with indigenous Inca dance traditions, the gato developed in northern Argentina before spreading across the Argentine Pampas, Bolivia, Chile, Paraguay, and Uruguay."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Gato (artform) is shares music of Chacarera: Shares rhythmic qualities with the gato but differs in choreography and internal structure.",
+     "Gato (artform) is influence of Polka: Influences the regional variant known as gato polqueado.",
+     "Gato (artform) is same region of Huella: Shares the non-decimal lyrical structure format (7a5b7c5b) in Argentine folk dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Vuelta entera (full circle around partner space in 8 bars)",
+     "Giro (small individual turn in 4 bars)",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step into the vibrant world of the gato, where nineteenth-century gaucho traditions, fast zapateo footwork, and sharp comic verse form South America's most spirited romantic chase.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master spatial paths and timing calls",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master spatial paths and timing calls.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, authentic Argentine folk dance master who emphasizes musicality, comic timing, and crisp footwork."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, agile, and elegant stance",
+      "Used by the woman to hold and manipulate skirts (zarandeo); used by the man to balance and present during zapateo and turns",
+      "Controlled, upright torso with gentle sways accompanying the zarandeo"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 syncopated folk meter.",
+      "Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Vuelta entera (full circle around partner space in 8 bars)",
+      "Step 2: Giro (small individual turn in 4 bars)",
+      "Footwork from the sources: Rhythmic strikes and pirouettes (zapateo) performed during dedicated 8-bar sections, paired with travelling floor patterns during circular figures",
+      "Drill: Practice the 8-bar Vuelta Entera circular floor path"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Zapateo (man's percussive footwork) and Zarandeo (woman's skirt swaying) over 8 bars",
+      "Step 4: Media vuelta (half circle to switch places in 4 bars)",
+      "Drill: Practice responding immediately to the spoken calls of Adentro and Aura"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid physical contact; maintain the open partner space and respond accurately to vocal commands."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps.",
+      "For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master spatial paths and timing calls.",
+      "Unlike urban tango, the gato is a quintessential provincial folk dance of the Argentine countryside.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute core partner dynamics",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute core partner dynamics.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, authentic Argentine folk dance master who emphasizes musicality, comic timing, and crisp footwork."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, agile, and elegant stance",
+      "Used by the woman to hold and manipulate skirts (zarandeo); used by the man to balance and present during zapateo and turns",
+      "Controlled, upright torso with gentle sways accompanying the zarandeo"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 syncopated folk meter.",
+      "Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Giro final (concluding turn into final position in 4 bars)",
+      "Drill: Practice 8-bar basic Zapateo footwork patterns for men"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Vuelta entera: An 8-bar full circular path danced around partner.",
+      "Zapateo y Zarandeo: An 8-bar section featuring the man's rhythmic shoe strikes and the woman's expressive skirt swaying.",
+      "Drill: Practice 8-bar Zarandeo skirt movements and sways for women"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid physical contact; maintain the open partner space and respond accurately to vocal commands."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps.",
+      "For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Loose couples executing facing floor patterns including full circles (vuelta entera), half turns (media vuelta), and small turns (giro)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute core partner dynamics.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Full structural assembly with lyric pauses",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Full structural assembly with lyric pauses.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, authentic Argentine folk dance master who emphasizes musicality, comic timing, and crisp footwork."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, agile, and elegant stance",
+      "Used by the woman to hold and manipulate skirts (zarandeo); used by the man to balance and present during zapateo and turns",
+      "Controlled, upright torso with gentle sways accompanying the zarandeo"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 syncopated folk meter.",
+      "Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Media vuelta (half circle to switch places in 4 bars)",
+      "Step 2: Giro final (concluding turn into final position in 4 bars)",
+      "Drill: Combine the complete sequence (Vuelta, Giro, Zapateo/Zarandeo, Media Vuelta, Giro Final)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Media vuelta: A 4-bar half-circle path that changes spatial positions.",
+      "Giro final: A 4-bar closing turn executed upon the call of Aura.",
+      "Drill: Integrate live vocal pauses and rapid dynamic pirouettes"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid physical contact; maintain the open partner space and respond accurately to vocal commands."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps.",
+      "For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Loose couples executing facing floor patterns including full circles (vuelta entera), half turns (media vuelta), and small turns (giro)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Full structural assembly with lyric pauses.",
+      "Influenced by picaresque Spanish rhythms and flamenco combined with indigenous Inca dance traditions, the gato developed in northern Argentina before spreading across the Argentine Pampas, Bolivia, Chile, Paraguay, and Uruguay.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/4 or 6/8 syncopated folk meter",
+  "rhythm_pattern": "AAB AAB AA structure with 7a5b7c5b poetic stanza meter",
+  "instruments": [
+   "Guitar",
+   "Violin",
+   "Bombo legüero",
+   "Accordion",
+   "Bombo criollo",
+   "Drum kit",
+   "Electric bass"
+  ],
+  "vocal_style": "Picaresque, humorous singing, sometimes spoken vocal calls (Adentro, Aura), optional Quechua or Spanish lyrics",
+  "musical_form": null,
+  "mood": [
+   "Lively",
+   "Cheerful",
+   "Picaresque",
+   "Agile",
+   "Flirtatious"
+  ],
+  "sound_description": "A brisk, syncopated Argentine folk rhythm anchored by acoustic guitar strumming, melodic violin or accordion lines, and the low wooden thud of the bombo drum. Vocalists interject clear structural calls ('¡Adentro!', '¡Aura!') alongside humorous verse.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Gato (artform) (Argentina). Meter 3/4 or 6/8 syncopated folk meter. Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter. Instruments: Guitar, Violin, Bombo legüero, Accordion, Bombo criollo, Drum kit, Electric bass. Vocal style: Picaresque, humorous singing, sometimes spoken vocal calls (Adentro, Aura), optional Quechua or Spanish lyrics. Mood: Lively, Cheerful, Picaresque, Agile, Flirtatious. It should sound like this: A brisk, syncopated Argentine folk rhythm anchored by acoustic guitar strumming, melodic violin or accordion lines, and the low wooden thud of the bombo drum. Vocalists interject clear structural calls ('¡Adentro!', '¡Aura!') alongside humorous verse. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance was embraced across rural plains and urban spaces alike, flourishing in provincial halls and outdoor country gatherings. Performance garb reflects regional folk attire: dancers wear traditional boots suited for striking the ground during the zapateo, paired with full skirts designed to accentuate the sway of the zarandeo.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFolklore_danza_gato_%287%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Folklore_danza_gato_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Folklore_danza_gato_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Roblespepe / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolklore_danza_gato_%287%29.jpg",
+    "description": "Folklore dance: Gato. Argentina. Gaucho."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Swirling broad folk skirts during zarandeo patterns",
+   "Stamping boot leather against floorboards in close-up footwork shots",
+   "Open outdoor provincial gatherings with acoustic instruments"
+  ],
+  "costume_notes": "The dance was embraced across rural plains and urban spaces alike, flourishing in provincial halls and outdoor country gatherings. Performance garb reflects regional folk attire: dancers wear traditional boots suited for striking the ground during the zapateo, paired with full skirts designed to accentuate the sway of the zarandeo.",
+  "setting_notes": "Unlike urban tango, the gato is a quintessential provincial folk dance of the Argentine countryside. Its expressive mood is lighthearted and picaresque. The choreography enacts a affectionate game of attraction, in which the gentleman courts his partner with agility, pirouettes, and floor strikes, seeking her response before the final visual resolution.",
+  "map": {
+   "country": "Argentina",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gato_(artform)",
+  "https://www.wikidata.org/wiki/Q2494949",
+  "https://es.wikipedia.org/wiki/Gato_(danza)",
+  "https://fr.wikipedia.org/wiki/Gato_(danse)",
+  "https://pt.wikipedia.org/wiki/Gato_(dança)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "ed6f6fedf53bcc25752e8cc4ddd3a24bad3747467b763808f906ba0b8bf7d9ad",
+ "hero_checked": null
+}

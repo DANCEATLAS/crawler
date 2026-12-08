@@ -59,5 +59,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:40:21Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Persian social dance performed at a wedding with bowler hats",
+    "why": "The use of bowler hats and the specific social dance style align with the character-based Baba Karam dance tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

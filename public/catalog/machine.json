@@ -1,45 +1,28 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-06T20:50:10Z",
+ "generated_at": "2026-12-08T03:05:55Z",
  "last_night": {
-  "date": "2026-12-06",
-  "started": "2026-12-06T17:58:40Z",
-  "finished": "2026-12-06T20:50:08Z",
-  "minutes": 171,
-  "questions": 668,
-  "unanswered": 0,
-  "stages": 15,
+  "date": "2026-12-07",
+  "started": "2026-12-07T22:59:03Z",
+  "finished": "2026-12-08T03:05:54Z",
+  "minutes": 247,
+  "questions": 661,
+  "unanswered": 5,
+  "stages": 17,
   "errors": [],
   "trouble": [
-   "research: model trouble: overloaded 21, day_quota_used_up 5, unusable_answer 5, timeout_or_network 3, model_gone 1",
-   "qc: model trouble: waited_seconds 137, overloaded 2, model_gone 1",
-   "teaching: model trouble: waited_seconds 74, rate_limited 1",
-   "pedagogy: model trouble: waited_seconds 200, overloaded 5, unusable_answer 4, model_gone 2",
-   "pictures: model trouble: waited_seconds 95"
+   "research: model trouble: waited_seconds 45, overloaded 12, day_quota_used_up 5, unusable_answer 3, model_gone 2",
+   "qc: model trouble: waited_seconds 58",
+   "hero_qc: model trouble: waited_seconds 60",
+   "teaching: model trouble: waited_seconds 5, model_gone 2, overloaded 1, timeout_or_network 1, rate_limited 1",
+   "pedagogy: model trouble: waited_seconds 90, overloaded 5, timeout_or_network 3, unusable_answer 1, model_gone 1",
+   "footage: model trouble: overloaded 2",
+   "pictures: model trouble: waited_seconds 66, overloaded 13, model_gone 2, timeout_or_network 1",
+   "episodes: model trouble: waited_seconds 131, overloaded 4, model_gone 2",
+   "translate: model trouble: waited_seconds 431, overloaded 13, model_gone 2, timeout_or_network 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-13",
-   "minutes": 75,
-   "questions": 170,
-   "unanswered": 1,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-14",
-   "minutes": 117,
-   "questions": 169,
-   "unanswered": 0,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-15",
-   "minutes": 101,
-   "questions": 174,
-   "unanswered": 0,
-   "errors": 0
-  },
   {
    "date": "2026-11-16",
    "minutes": 163,
@@ -189,23 +172,30 @@
   },
   {
    "date": "2026-12-06",
-   "minutes": 171,
+   "minutes": 173,
    "questions": 668,
    "unanswered": 0,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-07",
+   "minutes": 247,
+   "questions": 661,
+   "unanswered": 5,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1561,
-  "researched": 1117,
-  "published": 961,
-  "active_ready": 131,
-  "one_short": 118,
+  "listed": 1577,
+  "researched": 1150,
+  "published": 994,
+  "active_ready": 139,
+  "one_short": 126,
   "two_short": 95,
-  "three_to_five_short": 204,
-  "story_ready_teaching_withheld": 118,
-  "lessons_studied": 607,
-  "performances_observed": 785
+  "three_to_five_short": 214,
+  "story_ready_teaching_withheld": 119,
+  "lessons_studied": 622,
+  "performances_observed": 798
  },
  "line": [
   {
@@ -387,71 +377,80 @@
    "active_ready": 131,
    "lessons_studied": 607,
    "performances_observed": 785
+  },
+  {
+   "date": "2026-12-08",
+   "listed": 1577,
+   "researched": 1150,
+   "published": 994,
+   "active_ready": 139,
+   "lessons_studied": 622,
+   "performances_observed": 798
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 19.0,
-   "published": 30.1,
-   "active_ready": 6.5
+   "listed": 16.6,
+   "published": 27.6,
+   "active_ready": 7.6
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 492
+   "profiles": 513
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 310
+   "profiles": 316
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 280
+   "profiles": 290
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 248
+   "profiles": 260
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 217
+   "profiles": 222
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 179
+   "profiles": 186
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 156
+   "profiles": 160
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 145
+   "profiles": 146
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 136
+   "profiles": 139
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 122
+   "profiles": 124
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 102
+   "profiles": 105
   },
   {
    "key": "story",
@@ -461,7 +460,7 @@
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 58
+   "profiles": 59
   },
   {
    "key": "status",
@@ -571,8 +570,28 @@
    ]
   },
   {
+   "slug": "bele",
+   "name": "Bèlè",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
    "slug": "belly-dance",
    "name": "Belly dance",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
+   ]
+  },
+  {
+   "slug": "branle",
+   "name": "Branle",
    "needs": [
     "a hero video that passed the vision check"
    ],
@@ -621,6 +640,16 @@
    ]
   },
   {
+   "slug": "cajun-music",
+   "name": "Cajun music",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
    "slug": "cakewalk",
    "name": "Cakewalk",
    "needs": [
@@ -658,16 +687,6 @@
    ],
    "need_keys": [
     "picture"
-   ]
-  },
-  {
-   "slug": "cha-cha-cha-dance",
-   "name": "Cha-cha-cha (dance)",
-   "needs": [
-    "a hero video that passed the vision check"
-   ],
-   "need_keys": [
-    "hero_video"
    ]
   },
   {
@@ -741,6 +760,16 @@
    ]
   },
   {
+   "slug": "conga-line",
+   "name": "Conga line",
+   "needs": [
+    "a lesson or performance the machine studied, with timestamps"
+   ],
+   "need_keys": [
+    "study_video"
+   ]
+  },
+  {
    "slug": "contact-improvisation",
    "name": "Contact Improvisation",
    "needs": [
@@ -768,16 +797,6 @@
    ],
    "need_keys": [
     "picture"
-   ]
-  },
-  {
-   "slug": "cumbia",
-   "name": "Cumbia",
-   "needs": [
-    "a hero video that passed the vision check"
-   ],
-   "need_keys": [
-    "hero_video"
    ]
   },
   {
@@ -849,26 +868,6 @@
    "need_keys": [
     "picture"
    ]
-  },
-  {
-   "slug": "eccentric-dance",
-   "name": "Eccentric dance",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "egedege-dance",
-   "name": "Egedege Dance",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
   }
  ],
  "owner": {
@@ -877,32 +876,36 @@
   "verified_at": "2026-12-02"
  },
  "study": {
-  "topics": 90,
-  "topics_read": 77,
+  "topics": 98,
+  "topics_read": 83,
   "first": {
-   "topics": 24,
-   "read": 18
+   "topics": 32,
+   "read": 24
   },
-  "papers_read": 38,
-  "lessons_studied": 232,
-  "teachers_studied": 215,
-  "findings_checked": 340,
+  "next": [
+   "familiar_music_and_movement",
+   "dance_and_its_music_together"
+  ],
+  "papers_read": 42,
+  "lessons_studied": 241,
+  "teachers_studied": 223,
+  "findings_checked": 366,
   "practices": 43,
   "practices_in_dna": 36
  },
  "last_crawl": {
-  "at": "2026-12-06T17:07:30Z",
+  "at": "2026-12-07T21:54:26Z",
   "hero": {
-   "to_try": 35,
-   "tried": 35,
-   "found": 21
+   "to_try": 43,
+   "tried": 43,
+   "found": 29
   },
   "lessons": {
-   "due": 29,
-   "looked_at": 29,
-   "found": 20,
+   "due": 27,
+   "looked_at": 27,
+   "found": 18,
    "second_looks": 0,
-   "one_more_lesson": 4,
+   "one_more_lesson": 8,
    "without_a_wider_articles_names": 0
   },
   "viral": {

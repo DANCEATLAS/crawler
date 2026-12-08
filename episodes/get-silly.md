@@ -1,6 +1,6 @@
 # Get Silly — episode pack
 
-*Status: draft · built 2026-12-06 · judge 7.95 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 7.95 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections; teaching steps written out
 
@@ -112,7 +112,7 @@ NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Drill: Identify the snap on the 2 and 4 counts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -179,7 +179,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -246,7 +246,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 135 tutorial(s) of the street-urban family studied · videos studied: 135
+Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; cross; jump at the same time; play with your arms; hit other people
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
 
 Sources (2): https://en.wikipedia.org/wiki/Get_Silly; https://www.wikidata.org/wiki/Q5554159

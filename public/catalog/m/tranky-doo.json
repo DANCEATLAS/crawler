@@ -1,13 +1,13 @@
 {
  "contract": "da_music_card_v1",
- "slug": "huaylas",
- "name": "Huaylas (Huaylarsh)",
+ "slug": "tranky-doo",
+ "name": "Tranky Doo",
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
-  "one_witness": 7,
-  "missing": 21
+  "one_witness": 9,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -24,14 +24,14 @@
   },
   "belongs_to": {
    "state": "one witness",
-   "value": "Peru, Mantaro (Junin)",
+   "value": "USA, North America",
    "witnesses": [
     "the dance's research"
    ]
   },
   "described": {
    "state": "one witness",
-   "value": "Lively and cheerful music typically performed by brass bands.",
+   "value": "A driving big band swing sound with a walking bass line and syncopated brass stabs that match the rhythmic kicks of the dance.",
    "witnesses": [
     "the dance's research"
    ]
@@ -39,46 +39,40 @@
  },
  "time": {
   "tempo": {
-   "state": "missing"
-  },
-  "meter": {
-   "state": "missing"
-  },
-  "counted": {
-   "state": "held",
-   "value": "teachers count it aloud to two, four or eight",
+   "state": "one witness",
+   "value": "its music runs at 140",
    "witnesses": [
-    "the teacher Emprendedoras Latinas Indiana, in a filmed lesson",
-    "the teacher Kevin GG, in a filmed lesson"
+    "the dance's research"
    ],
-   "count": 16,
+   "beats_a_minute": [
+    140,
+    140
+   ],
+   "measured": [],
    "say_otherwise": 0
   },
-  "rhythm_cell": {
+  "meter": {
+   "state": "one witness",
+   "value": "4/4",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
    "state": "missing"
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Swing eighth notes with emphasis on the backbeat",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "rhythm_as_a_grid": {
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
-   "value": [
-    {
-     "step": "estaca",
-     "counts": "16",
-     "teacher": "Emprendedoras Latinas Indiana",
-     "lesson": "gb3gTOVk3WA"
-    },
-    {
-     "step": "chiuaco",
-     "counts": "16",
-     "teacher": "Emprendedoras Latinas Indiana",
-     "lesson": "gb3gTOVk3WA"
-    }
-   ],
-   "witnesses": [
-    "the teacher Emprendedoras Latinas Indiana, in a filmed lesson"
-   ]
+   "state": "missing"
   },
   "beat_grids": {
    "state": "missing"
@@ -88,7 +82,11 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Brass bands"
+    "Trumpet",
+    "Saxophone",
+    "Piano",
+    "Double Bass",
+    "Drums"
    ],
    "witnesses": [
     "the dance's research"
@@ -96,7 +94,11 @@
    "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
   },
   "voice": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "Jazz scat or melodic swing vocals",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "key_and_mode": {
    "state": "missing"
@@ -110,7 +112,11 @@
  },
  "form": {
   "form": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "32-bar AABA or similar swing structure",
+   "witnesses": [
+    "the dance's research"
+   ]
   },
   "length": {
    "state": "missing"
@@ -127,7 +133,27 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Tuxedo Junction",
+     "performer": "Erskine Hawkins",
+     "musicbrainz": "52ea99da-a369-4379-83f1-feec8c0d2594",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "The Dipsy Doodle",
+     "performer": "Chick Webb and His Orchestra & Ella Fitzgerald",
+     "musicbrainz": "8d435046-5d1a-44e5-b149-28fb4ab99ecb",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -136,16 +162,7 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
-   "value": [
-    {
-     "call": "sin elevarme tanto",
-     "teachers": 1
-    }
-   ],
-   "witnesses": [
-    "teachers, in filmed lessons"
-   ]
+   "state": "missing"
   },
   "own_called_instruction": {
    "state": "missing"
@@ -156,13 +173,7 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
-   "value": [
-    "it is counted as teachers count the dance"
-   ],
-   "witnesses": [
-    "what this card holds twice"
-   ]
+   "state": "missing"
   },
   "by_those_who_know": {
    "state": "missing"
@@ -172,8 +183,8 @@
   }
  },
  "care": {
-  "the_tradition_is_named": "Peru, Mantaro (Junin)",
+  "the_tradition_is_named": "USA, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

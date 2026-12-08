@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "jota",
  "name": "Jota",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -11,7 +11,10 @@
   "slug": "jota",
   "name": "Jota",
   "country": "Spain",
+  "country_code": "ES",
+  "flag_emoji": "🇪🇸",
   "region": "Western Europe",
+  "family": "folk-circle",
   "era": "Spanish folk · 18th century codification",
   "tagline": "Spain's most widely danced regional folk dance — Aragonese in origin, performed across Spain in dozens of regional variants, castanets clicking, arms raised high.",
   "profile": "The jota is a genre of music and the associated dance known throughout Spain, most likely originating in either Aragon or the Valencian Community. It varies by region, having a characteristic form in Aragon , Mallorca, Catalonia, León, Castile, Navarre, Cantabria, Asturias, Galicia, La Rioja, Murcia and Eastern Andalusia. Being a visual representation, the jota is danced and sung accompanied by castanets, and the interpreters tend to wear regional costumes. In Valencia, the jota was once danced during interment ceremonies.",
@@ -24,7 +27,8 @@
    "Jota Navarra",
    "Jota Leonesa",
    "jota maragata",
-   "jota de la perra"
+   "jota de la perra",
+   "ixota"
   ],
   "related": [
    "flamenco",
@@ -34,10 +38,18 @@
    "cachucha"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Jota_(music)"
+   "https://en.wikipedia.org/wiki/Jota_(music)",
+   "https://www.wikidata.org/wiki/Q252626",
+   "https://es.wikipedia.org/wiki/Jota_(música)",
+   "https://fr.wikipedia.org/wiki/Jota",
+   "https://pt.wikipedia.org/wiki/Jota_(música)",
+   "https://de.wikipedia.org/wiki/Jota_(Tanz)",
+   "https://archive.org/details/sietecancionespo00fall",
+   "https://archive.org/details/birch_122up"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jota_(music)",
-  "unesco": false,
+  "wikidata_qid": "Q252626",
+  "unesco": true,
   "hero_video_youtube_id": "oWsr5CWK94o",
   "video_stack": [
    {
@@ -87,6 +99,49 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T00:20:50Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The jota stands as one of Spain's most ubiquitous traditional music and dance forms, permeating the cultural landscape from Aragon to Galicia, Valencia, and Castile. Its origins are deeply debated, with some attributing its creation to the Moorish troubadour Aben Jot in Valencia, while documentalists frequently trace its formalized theatrical roots to 18th-century Zaragoza. By the 19th century, the jota reached the pinnacle of its splendor, evolving into elaborate choreographed versions for zarzuelas, films, and festivals. Historically, its performance contexts were remarkably diverse: while traditionally performed during joyous community gatherings, weddings, and baptisms, it was also danced during Valencian interment ceremonies and Catalan festivities.\n\nChoreographically, the jota shares a visual kinship with the waltz through its ternary meter and rotational sweeps, yet exhibits far greater regional variation. Dancers typically perform with arms raised, executing small, energetic jumps and crisp heel-toe steps while clicking castanets. In regional manifestations like the Castilian jota, dancers keep their hands atop their heads in a sober, less airy posture characterized by wryly humorous lyrical accompaniments. Conversely, the Aragonese jota showcases fierce athletic prowess and complex footwork. Across the northern and western provinces, instrumentation shifts dynamically from the plucked string rondallas of guitars, bandurrias, and lutes to the piercing tones of Galician bagpipes, bombos, and tambourines.\n\nThe lyrical content of the jota spans an expansive thematic range, encompassing patriotism, religious devotion, everyday agricultural life, and sharp sexual wit. Typically structured in octosyllabic quartets with assonant rhymes in the first and third verses, these songs act as powerful agents of local identity and social cohesion. Beyond the Iberian Peninsula, the jota was successfully transplanted during the colonial era to the Philippines, where tagalog communities adapted it with bamboo castanets and rondalla ensembles. Furthermore, its intoxicating rhythmic vitality inspired numerous international classical composers, including Franz Liszt, Georges Bizet, Mikhail Glinka, and Maurice Ravel, who embedded its distinctive triple-time pulse into orchestral suites and operas.",
+  "albums": [
+   {
+    "title": "Siete Canciones Populares Españolas / Harpsichord Concerto",
+    "artist": "Manuel de Falla, Victoria de los Ángeles, Orquestra de Cambra Teatre Lliure, Josep Pons",
+    "year": "2008",
+    "mbid": "0d1caf72-da20-4c7f-9ca9-bac4485db80b",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/0d1caf72-da20-4c7f-9ca9-bac4485db80b",
+    "type": "Album",
+    "source": "https://archive.org/details/sietecancionespo00fall",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Jota_aragonesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Jota_aragonesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 900,
+    "height": 600,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "LordFerguson / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJota_aragonesa.jpg",
+    "description": "Jota aragonesa"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%22La_jota_aragonesa%22_%2819749119248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%22La_jota_aragonesa%22_%2819749119248%29.jpg/1280px-%22La_jota_aragonesa%22_%2819749119248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2754,
+    "height": 2346,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Gustave Doré / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22La_jota_aragonesa%22_%2819749119248%29.jpg",
+    "description": "Autor: Davillier, Jean Charles, barón, 1823-1883\n\nDescripción bibliográfica: L'Espagne / par Le Baron CH. Davillier ; ilustrée de 309 gravures dessinées su bois par Gustave Doré. - Paris : Librairie Hachette, 1874. - 799 p. : il.\n\nMateria: España- Geografía\nMateria: España- Usos y costumbres\nIlustrador: Doré, Gustave, 1832-1883\n\nEditor: Libreria Hachette\n\nLugar de impresión: Francia, París\n\nLocali"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -100,6 +155,251 @@
    "punto-music",
    "cachucha"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The jota's historical roots remain a subject of scholarly debate, with theories pointing toward 12th-century Valencia or 18th-century theatrical music in Zaragoza. It reached its peak popularity during the 19th century and has since been adapted for film, theater, and global concert halls.",
+   "how_it_is_danced": "Danced primarily in pairs or circular formations, performers execute lively, bouncing steps and small jumps with arms raised. Castanets are played to mark the rhythmic pulse, resembling waltz-like rotations infused with intensive regional footwork variations.",
+   "music_and_instruments": "Composed predominantly in 3/4 or 6/8 time, the musical accompaniment varies by geographic region. Southern and central styles employ rondallas featuring guitars, bandurrias, and lutes, while northern regions incorporate bagpipes, bombos, and dulzainas.",
+   "costume_and_setting": "Exhibition and theatrical performances feature elaborate regional traditional costumes, whereas informal social settings utilize everyday attire. Castanets are standard in staged settings.",
+   "occasions_and_meaning": "Performed at weddings, baptisms, civic festivals, and historically even at funerals in Valencia. The songs generate community cohesion and touch on themes of love, religion, humor, and patriotism.",
+   "notable_figures": "Prominent traditional singers include Pedro Nadal 'el Royo del Rabal', Mariano Malandía, and José Oto, alongside classical composers like Franz Liszt and Mikhail Glinka who utilized its idiom.",
+   "regional_variants": "Includes the Aragonese jota, Castilian jota, Navarrese jota, Cantabrian jota montañesa, Galician jota, and the Philippine jota adaptation.",
+   "lineage": "Closely related to the Spanish fandango and 18th-century boleros, with direct historical ties to medieval and Renaissance salto forms."
+  },
+  "teaching": {
+   "basic_steps": [
+    "bouncing waltz-like step",
+    "heel-toe weight shifts",
+    "castanet clicking patterns"
+   ],
+   "rhythm": "3/4 or 6/8 meter",
+   "formation": "Couples facing in pairs or circular group formations",
+   "level_notes": "Beginners start with basic weight distribution and arm positioning before incorporating castanets and rapid footwork."
+  },
+  "claims": [
+   {
+    "text": "The jota is a genre of music and the associated dance known throughout Spain.",
+    "source": "https://en.wikipedia.org/wiki/Jota_(music)"
+   },
+   {
+    "text": "In Valencia, the jota was once danced during interment ceremonies.",
+    "source": "https://en.wikipedia.org/wiki/Jota_(music)"
+   },
+   {
+    "text": "The jota tends to have a 34 rhythm, although some authors maintain that the 68 is better adapted.",
+    "source": "https://en.wikipedia.org/wiki/Jota_(music)"
+   },
+   {
+    "text": "The Aragonese jota is the best-known expression of Aragonese folklore.",
+    "source": "https://en.wikipedia.org/wiki/Jota_(music)"
+   },
+   {
+    "text": "The Unesco declared the jota as intangible cultural heritage on December 2, 2026.",
+    "source": "https://es.wikipedia.org/wiki/Jota_(música)"
+   },
+   {
+    "text": "La jota es una danza tradicional española relacionada con el fandango.",
+    "source": "https://fr.wikipedia.org/wiki/Jota"
+   },
+   {
+    "text": "The steps resemble the waltz with more variation.",
+    "source": "https://en.wikipedia.org/wiki/Jota_(music)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Siete Canciones Populares Españolas / Harpsichord Concerto",
+    "artist": "Manuel de Falla, Victoria de los Ángeles, Orquestra de Cambra Teatre Lliure, Josep Pons",
+    "year": "2008",
+    "mbid": "0d1caf72-da20-4c7f-9ca9-bac4485db80b",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/0d1caf72-da20-4c7f-9ca9-bac4485db80b",
+    "type": "Album",
+    "source": "https://archive.org/details/sietecancionespo00fall",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Jota aragonesa.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Jota_aragonesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Jota_aragonesa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 900,
+    "height": 600,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "LordFerguson",
+    "description": "Jota aragonesa",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJota_aragonesa.jpg",
+    "attribution": "LordFerguson / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:\"La jota aragonesa\" (19749119248).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/%22La_jota_aragonesa%22_%2819749119248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%22La_jota_aragonesa%22_%2819749119248%29.jpg/1280px-%22La_jota_aragonesa%22_%2819749119248%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2754,
+    "height": 2346,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Gustave Doré",
+    "description": "Autor: Davillier, Jean Charles, barón, 1823-1883\n\nDescripción bibliográfica: L'Espagne / par Le Baron CH. Davillier ; ilustrée de 309 gravures dessinées su bois par Gustave Doré. - Paris : Librairie Hachette, 1874. - 799 p. : il.\n\nMateria: España- Geografía\nMateria: España- Usos y costumbres\nIlustrador: Doré, Gustave, 1832-1883\n\nEditor: Libreria Hachette\n\nLugar de impresión: Francia, París\n\nLocali",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%22La_jota_aragonesa%22_%2819749119248%29.jpg",
+    "attribution": "Gustave Doré / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Exact tempo in BPM is not specified in sources",
+   "Detailed footwork counts are not described in sources"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "3/4 (or 6/8)",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "guitar",
+    "bandurria",
+    "lute",
+    "dulzaina",
+    "drums",
+    "bagpipes",
+    "bombos"
+   ],
+   "vocal_style": "Octosyllabic quartets sung solo or in choral call-and-response",
+   "musical_form": "Instrumental introduction followed by sung strophes and repeating refrains",
+   "mood_keywords": [
+    "lively",
+    "bouncing",
+    "sober",
+    "festive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "La Jota Aragonesa",
+     "artist": "Traditional"
+    },
+    {
+     "title": "Siete canciones populares espanolas (No. 4 Jota)",
+     "artist": "Manuel de Falla"
+    }
+   ],
+   "sound_description": "Driven by plucked string rondallas or piercing bagpipes, the music features crisp strumming and rhythmic percussion underneath soaring octosyllabic vocal quartets."
+  },
+  "movement_profile": {
+   "posture": "Upright and proud, with arms elevated in curved positions",
+   "footwork": "Lively, bouncing steps akin to a waltz with extensive regional variation and heel-toe articulation",
+   "arms_and_hands": "Arms raised overhead Castanets clicking in steady rhythm Soft undulating hand movements in northern variants",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Couples dancing in pairs or open circles, with soloists entering group patterns",
+   "partnering": "Couples dancing side-by-side or facing each other with responsive spatial cues",
+   "tempo_feel": "Fast and energetic, occasionally sober and stately in Castilian variations",
+   "signature_moves": [
+    {
+     "name": "zapateados",
+     "description": "Percussive footwork stamps executed at a brisk pace"
+    },
+    {
+     "name": "cubrados",
+     "description": "Graceful curved arm movements framing the torso"
+    }
+   ],
+   "levels_and_jumps": "Frequent small jumps and bouncing elevations",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Bouncing Heartbeat of Spain",
+   "logline": "Explore the vibrant regional variations, castanet rhythms, and centuries-old history of the Spanish jota.",
+   "beats": [
+    "Introduction to the jota across diverse Spanish landscapes",
+    "Aragonese sparkling footwork and rondalla accompaniment",
+    "Castilian sober styling and wry humor",
+    "Philippine adaptations featuring bamboo castanets",
+    "Global classical interpretations from Liszt to Ravel"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Master basic 3/4 bouncing step and posture",
+     "drills": [
+      "Weight shifts on 3/4 count",
+      "Overhead arm placement",
+      "Basic forward and backward step travel"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Traditional regional costumes with vibrant embroidery",
+    "Wooden and bamboo castanets clicking",
+    "Dancers leaping with raised arms"
+   ],
+   "instructor_persona": "A knowledgeable folkloric dance ethnographer with a passion for regional nuance.",
+   "music_cue": "A brisk rondalla strum opening into a 3/4 castanet rhythm."
+  },
+  "connections": [
+   {
+    "name": "Fandango",
+    "relation": "sibling",
+    "note": "Apparented style with similar rhythmic and choreographic structures."
+   },
+   {
+    "name": "Bolero",
+    "relation": "variant",
+    "note": "18th-century boleros share historical roots and performance spaces with the jota."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body sway and arm positioning with seated castanet clicking",
+    "standing_version": "Supported standing balance with reduced jump height and gentle weight shifts",
+    "tempo_and_range": "Reduced tempo and smaller step range",
+    "counts": "Slowed 3/4 meter counts",
+    "avoid": [
+     "fast jumps",
+     "abrupt turns",
+     "high knee lifts"
+    ]
+   },
+   "children": {
+    "game_version": "Rhythmic castanet clicking game in a circle",
+    "duration_minutes": "3",
+    "counts": "Simplified 3/4 meter counts",
+    "avoid": [
+     "complex footwork",
+     "over-extension"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T00:20:50Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -163,6 +463,15 @@
    }
   }
  ],
- "fingerprint": "194c00212c709307",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/jota.json"
+ },
+ "fingerprint": "24e91947d36cf767",
+ "updated": "2026-12-08"
 }

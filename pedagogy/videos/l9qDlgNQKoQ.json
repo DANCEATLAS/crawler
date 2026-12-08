@@ -114,5 +114,66 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:08:45Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:21",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "Step side to side, shifting weight",
+      "body": "Hold a cloth in each hand, moving arms in a rhythmic, sweeping motion"
+     },
+     {
+      "t": "1:17",
+      "name": "Arm raise",
+      "counts": "",
+      "feet": "Continue side-to-side step",
+      "body": "Raise both arms above the head while waving the cloths"
+     },
+     {
+      "t": "2:15",
+      "name": "Hip sway",
+      "counts": "",
+      "feet": "Plant feet firmly, bend knees slightly",
+      "body": "Sway hips from side to side"
+     },
+     {
+      "t": "3:41",
+      "name": "Deep knee bend",
+      "counts": "",
+      "feet": "Bend knees deeply while keeping feet planted",
+      "body": "Keep torso upright, continue arm movements"
+     }
+    ],
+    "pattern": "The dance consists of repeating these movements in a continuous, flowing sequence.",
+    "cannot_tell": "The exact rhythm or count, as the teacher does not count aloud, and the speed of the movements varies with the music.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video does not show step-by-step dance instructions; it is a casual vlog of a mother and daughter dancing together.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

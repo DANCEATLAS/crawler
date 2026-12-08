@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cha-cha-cha-dance",
  "name": "Cha-cha-cha (dance)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CU"
@@ -41,13 +41,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cha-cha-cha_(dance)",
   "wikidata_qid": "Q208370",
   "unesco": false,
-  "hero_video_youtube_id": "2EiTvchR-o8",
+  "hero_video_youtube_id": "PWiLi22Cq8w",
   "video_stack": [
    {
-    "youtube_id": "2EiTvchR-o8",
+    "youtube_id": "PWiLi22Cq8w",
     "role": "hero",
-    "title": "Sway - Michael Bublé - Wedding Dance Choreography | Chacha Tutorial Online | Dance Lesson",
-    "channel": "Wedding Dance at Home",
+    "title": "4 Basic Elements of Cha-Cha | Cha-Cha Dance",
+    "channel": "HowcastArtsRec",
+    "hd": true
+   },
+   {
+    "youtube_id": "hzD3DiEwe1c",
+    "role": "rendition",
+    "title": "Dorin Frecautanu & Marina Sergeeva - Cha-Cha-Cha Latin Dance | Innsbruck World Masters 2023",
+    "channel": "Dance Today",
     "hd": true
    }
   ],
@@ -96,10 +103,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-06T19:41:07Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-08T00:36:41Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -469,14 +476,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "study_video": "lesson"
   },
@@ -631,17 +632,196 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "PWiLi22Cq8w",
+   "url": "https://www.youtube.com/watch?v=PWiLi22Cq8w",
+   "title": "4 Basic Elements of Cha-Cha | Cha-Cha Dance",
+   "channel": "HowcastArtsRec",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-and-1",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the topic of the lesson."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "breakdown",
+     "note": "The teachers explain and demonstrate the walking steps."
+    },
+    {
+     "t": "1:07",
+     "seconds": 67,
+     "segment": "breakdown",
+     "note": "The teachers explain and demonstrate the side steps."
+    },
+    {
+     "t": "1:49",
+     "seconds": 109,
+     "segment": "breakdown",
+     "note": "The teachers explain and demonstrate the rock step."
+    },
+    {
+     "t": "2:38",
+     "seconds": 158,
+     "segment": "recap",
+     "note": "The teachers summarize the four elements taught."
+    },
+    {
+     "t": "2:57",
+     "seconds": 177,
+     "segment": "full_demo",
+     "note": "The teachers combine the elements into a full basic pattern."
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "music_practice",
+     "note": "The teachers perform the basic pattern to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "walking steps",
+     "counts": "1-2-3",
+     "description": "Simple forward and backward steps."
+    },
+    {
+     "name": "side step",
+     "counts": "1-2-3",
+     "description": "Lateral movement starting with the left foot."
+    },
+    {
+     "name": "rock step",
+     "counts": "1-2-3",
+     "description": "A step back with the left foot followed by a weight transfer to the right foot."
+    }
+   ],
+   "cues": [
+    "side together side",
+    "back replace forward",
+    "forward forward forward"
+   ],
+   "images": [
+    "just as easy as walking down the street"
+   ],
+   "common_mistakes": [
+    "stepping too far back and forward instead of keeping the movement small and underneath the body"
+   ],
+   "teacher_style": "The teachers present the material in a clear, structured manner, alternating between verbal explanations and physical demonstrations. They maintain a friendly and encouraging tone, focusing on breaking down complex movements into manageable parts.",
+   "distinctive_method": "The teachers emphasize the 'Cuban action' by explicitly adding it to the basic steps after teaching the footwork, allowing students to focus on the rhythm first.",
+   "what_works": [
+    "The breakdown of the dance into four distinct elements makes it easy to follow.",
+    "The use of both front and side angles helps in understanding the movement.",
+    "The repetition of the steps with and without the Cuban hip motion allows for gradual learning."
+   ],
+   "what_hinders": [
+    "The video does not provide a slow-motion breakdown of the full basic pattern, which might be challenging for beginners."
+   ],
+   "evidence": [
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teacher demonstrates walking steps by moving forward and backward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 115,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "The teacher demonstrates side steps by moving laterally.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 155,
+     "end_s": 165,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the rock step by stepping back and replacing weight.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 220,
+     "end_s": 230,
+     "topic": "teaching",
+     "observation": "The teacher explains the importance of keeping the movement small and under the body.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 330,
+     "end_s": 340,
+     "topic": "movement",
+     "observation": "The teachers perform the full basic pattern to music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "PWiLi22Cq8w",
+   "url": "https://www.youtube.com/watch?v=PWiLi22Cq8w",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "Studio with a plain white background, instructional video format",
+    "dancers": "One male and one female instructor, dancing side-by-side facing forward",
+    "formation_and_space": "Side-by-side solo dancing in place, moving slightly forward and backward or side to side within a static frame",
+    "posture": "Upright torso with soft knees, weight shifting between feet",
+    "footwork": "Stepping forward, backward, side-to-side, and rock steps with weight transfers on balls of feet",
+    "arms_and_hands": "Arms bent at elbows, hands relaxed near hips or gesturing with thumbs hooked in pockets/waistband",
+    "hips_and_torso": "Subtle lateral hip motion accompanying weight shifts on steps",
+    "partnering": "None, dancers perform solo side-by-side instructional steps",
+    "levels_jumps_turns": "No jumps, turns, or floor work; footwork performed on balls of feet at standing level",
+    "costume_and_props": "Male wears blue denim shirt over grey t-shirt, black pants, black shoes; female wears purple top over green layer, black leggings, tan strappy heeled dance shoes. No props.",
+    "cannot_infer": "Exact foot placement pressure and subtle ankle articulation are partially obscured by low resolution and camera framing",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "keyboard",
+      "bass"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    }
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cha-cha-cha-dance.json"
  },
- "fingerprint": "8187e198c927550d",
- "updated": "2026-12-06"
+ "fingerprint": "5f2364098ae7f713",
+ "updated": "2026-12-08"
 }

@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "Indoor room with large windows showing a city skyline (day to sunset transition).",
   "dancers": "Two dancers (one man, one woman)",
@@ -49,5 +49,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:22:13Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "A choreographed fitness or party routine for a video game.",
+    "why": "The video is a Just Dance 2014 gameplay routine set to a pop song, not the traditional Trinidadian limbo dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A video game choreography to a pop song named Limbo",
+    "why": "The video is a Just Dance game choreography featuring electronic music, briefcases, and modern dance moves rather than traditional Trinidadian limbo.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

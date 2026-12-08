@@ -1,6 +1,6 @@
 # Likok Pulo — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the costume & setting section; two or more connections; what to avoid / common mistakes
 
@@ -112,7 +112,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Sitting cross-legged in a line shoulder to shoulder
 NARRATION: Step 2: Functioning hands together forwards, to the left or right side, up
 NARRATION: Drill: Sitting cross-legged in a straight line shoulder to shoulder
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -178,7 +178,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Sitting cross-legged in a line shoulder to shoulder
 NARRATION: Step 2: Functioning hands together forwards, to the left or right side, up
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -244,7 +244,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Functioning hands together forwards, to the left or right side, up
 NARRATION: Step 2: Performing circular hand movements from front to back
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -305,9 +305,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (2): https://en.wikipedia.org/wiki/Likok_Pulo; https://www.wikidata.org/wiki/Q6547319

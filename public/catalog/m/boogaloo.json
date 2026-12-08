@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 5,
   "one_witness": 8,
-  "missing": 20
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Boogaloo",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -114,13 +118,114 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "I Like It Like That",
+     "by": "Pete Rodriguez",
+     "year": "1994",
+     "wikidata": "Q5977953",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Pete Rodríguez",
+     "musicbrainz": "da29a598-bb58-481d-a9eb-8ad9ef00a515",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Pete Rodríguez y su Conjunto",
+     "musicbrainz": "71997301-56f1-49f1-9a59-188a1a215ce8",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Ray Barretto",
+     "musicbrainz": "169153fd-ba80-401a-8ccd-2825efaf9155",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Al Strong",
+     "musicbrainz": "7854c678-dcfa-4b1e-85dc-ad85b136d17c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Alfredo Linares",
+     "musicbrainz": "a6ea6a70-75aa-4f30-8403-5c7347b4b86f",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bruut!",
+     "musicbrainz": "4408cb15-506f-4be7-80ae-91aeff7b92b6",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "C.W. Stoneking",
+     "musicbrainz": "22a94cd7-cb1f-4b67-9be6-46d465ffc787",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Chuito & The Latin Uniques",
+     "musicbrainz": "a41ef287-eee5-4002-b345-3ef1693b6fbf",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Emmanuelle Nkowane",
+     "musicbrainz": "db2a1d11-67af-4f58-980b-7bc3d4457aed",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Mario Allison y su Combo",
+     "musicbrainz": "1a1651a0-8662-4546-9d5c-0c827f82d1b6",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Mongo Santamaría",
+     "musicbrainz": "915f84de-eac2-4e78-99ad-9ab6e2c50af6",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Sexteto Fantasía",
+     "musicbrainz": "fca78594-a12e-4077-b9f0-ee8ad315008c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "WOLF!",
+     "musicbrainz": "53f1de7e-e999-40fc-973f-4c2fea36ea47",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Acid",
+     "by": "Ray Barretto",
+     "year": "1968",
+     "wikidata": "Q131239373",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "held",
@@ -176,5 +281,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

@@ -1,13 +1,102 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex footwork",
+          "over-extension"
+        ],
+        "counts": "Simplified 3/4 meter counts",
+        "duration_minutes": "3",
+        "game_version": "Rhythmic castanet clicking game in a circle"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "fast jumps",
+          "abrupt turns",
+          "high knee lifts"
+        ],
+        "counts": "Slowed 3/4 meter counts",
+        "seated_version": "Seated upper-body sway and arm positioning with seated castanet clicking",
+        "standing_version": "Supported standing balance with reduced jump height and gentle weight shifts",
+        "tempo_and_range": "Reduced tempo and smaller step range"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms raised overhead Castanets clicking in steady rhythm Soft undulating hand movements in northern variants",
+      "difficulty": "intermediate",
+      "footwork": "Lively, bouncing steps akin to a waltz with extensive regional variation and heel-toe articulation",
+      "formation_and_space": "Couples dancing in pairs or open circles, with soloists entering group patterns",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Frequent small jumps and bouncing elevations",
+      "partnering": "Couples dancing side-by-side or facing each other with responsive spatial cues",
+      "posture": "Upright and proud, with arms elevated in curved positions",
+      "signature_moves": [
+        {
+          "description": "Percussive footwork stamps executed at a brisk pace",
+          "name": "zapateados"
+        },
+        {
+          "description": "Graceful curved arm movements framing the torso",
+          "name": "cubrados"
+        }
+      ],
+      "tempo_feel": "Fast and energetic, occasionally sober and stately in Castilian variations",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "bandurria",
+        "lute",
+        "dulzaina",
+        "drums",
+        "bagpipes",
+        "bombos"
+      ],
+      "meter": "3/4 (or 6/8)",
+      "mood_keywords": [
+        "lively",
+        "bouncing",
+        "sober",
+        "festive"
+      ],
+      "musical_form": "Instrumental introduction followed by sung strophes and repeating refrains",
+      "reference_recordings": [
+        {
+          "artist": "Traditional",
+          "title": "La Jota Aragonesa"
+        },
+        {
+          "artist": "Manuel de Falla",
+          "title": "Siete canciones populares espanolas (No. 4 Jota)"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Driven by plucked string rondallas or piercing bagpipes, the music features crisp strumming and rhythmic percussion underneath soaring octosyllabic vocal quartets.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Octosyllabic quartets sung solo or in choral call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "bouncing waltz-like step",
+        "heel-toe weight shifts",
+        "castanet clicking patterns"
+      ],
+      "formation": "Couples facing in pairs or circular group formations",
+      "level_notes": "Beginners start with basic weight distribution and arm positioning before incorporating castanets and rapid footwork.",
+      "rhythm": "3/4 or 6/8 meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b34f90e46590750b32fae988fd4b50da912b0bcd7f803a0d2976c43ec2a12c4c",
+  "fingerprint": "40e69e903ae816234c734e361df481871b5c29da360746d43d81e74d378e8a50",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +104,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
+      "music_structure: rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +122,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork weight-distribution counts for Aragonese jota turns? Evidence needed: Detailed ethnomusicological field video analysis from Aragon."
     ]
   },
   "id": "atlas:jota",
@@ -45,8 +134,18 @@
   ],
   "music_options": [],
   "name": "Jota",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a6dbd4b926a97409",
+      "next_evidence": "Detailed ethnomusicological field video analysis from Aragon.",
+      "question": "What are the precise footwork weight-distribution counts for Aragonese jota turns?",
+      "source": "https://en.wikipedia.org/wiki/Jota_(music)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Instructors need exact counts to teach proper timing."
+    }
+  ],
+  "research_file": "research_results/jota.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +156,15 @@
   },
   "slug": "jota",
   "sources": [
-    "https://en.wikipedia.org/wiki/Jota_(music)"
+    "https://en.wikipedia.org/wiki/Jota_(music)",
+    "https://www.wikidata.org/wiki/Q252626",
+    "https://es.wikipedia.org/wiki/Jota_(música)",
+    "https://fr.wikipedia.org/wiki/Jota",
+    "https://pt.wikipedia.org/wiki/Jota_(música)",
+    "https://de.wikipedia.org/wiki/Jota_(Tanz)",
+    "https://archive.org/details/sietecancionespo00fall",
+    "https://archive.org/details/birch_122up"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

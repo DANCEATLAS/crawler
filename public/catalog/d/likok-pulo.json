@@ -387,11 +387,166 @@
    }
   ],
   "via": {
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "BDTQiJqGUR8",
+   "url": "https://www.youtube.com/watch?v=BDTQiJqGUR8",
+   "title": "Panduan Belajar Tari Aceh | Tari Likok Pulo",
+   "channel": "Java Dwipantara",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "Indonesian",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen introducing Tari Likok Pulo from Aceh"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "breakdown",
+     "note": "Gerakan 1 demonstration"
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "breakdown",
+     "note": "Gerakan 2 demonstration"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "breakdown",
+     "note": "Gerakan 3 demonstration"
+    },
+    {
+     "t": "2:24",
+     "seconds": 144,
+     "segment": "breakdown",
+     "note": "Gerakan 4 demonstration"
+    },
+    {
+     "t": "3:21",
+     "seconds": 201,
+     "segment": "breakdown",
+     "note": "Gerakan 5 demonstration"
+    },
+    {
+     "t": "4:09",
+     "seconds": 249,
+     "segment": "breakdown",
+     "note": "Gerakan 6 demonstration"
+    },
+    {
+     "t": "5:08",
+     "seconds": 308,
+     "segment": "breakdown",
+     "note": "Gerakan 7 demonstration"
+    },
+    {
+     "t": "6:20",
+     "seconds": 380,
+     "segment": "breakdown",
+     "note": "Gerakan 8 demonstration"
+    },
+    {
+     "t": "7:00",
+     "seconds": 420,
+     "segment": "breakdown",
+     "note": "Gerakan 9 demonstration"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gerakan 1",
+     "description": "Seated upper body bow and torso twist movement with hands together"
+    },
+    {
+     "name": "Gerakan 2",
+     "description": "Seated arm extension and side-to-side torso movement"
+    },
+    {
+     "name": "Gerakan 3",
+     "description": "Seated forward bow and alternating rotational upper body movement"
+    },
+    {
+     "name": "Gerakan 4",
+     "description": "Seated palm-up hand gestures and torso twisting"
+    },
+    {
+     "name": "Gerakan 5",
+     "description": "Seated sweeping hand motions across the floor and chest patting"
+    },
+    {
+     "name": "Gerakan 6",
+     "description": "Seated prayer song accompaniment with arm gestures and bows"
+    },
+    {
+     "name": "Gerakan 7",
+     "description": "Seated wide arm extensions and forward bows"
+    },
+    {
+     "name": "Gerakan 8",
+     "description": "Seated forearm rotation and striking gestures"
+    },
+    {
+     "name": "Gerakan 9",
+     "description": "Seated crossed arm holds and torso turns"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates the Tari Likok Pulo seated dance movements sequentially to song lyrics. The video relies purely on visual demonstration of each numbered movement without spoken instruction.",
+   "distinctive_method": "Teaching exclusively through full-speed demonstration synchronized with vocal music and onscreen numbered titles, omitting verbal instruction entirely.",
+   "what_works": [
+    "Clear numbered section titles for each movement sequence",
+    "Clean white background and distinct attire make posture and hand positions visible"
+   ],
+   "what_hinders": [
+    "Complete lack of verbal explanation, breakdown, or counts",
+    "Music and singing continue without pausing or slowing down for learning"
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "Instructor demonstrates a seated forward bow with hands pressed together in prayer position on a rug.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement under the body",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 112,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "Instructor demonstrates seated arm extensions to the side while maintaining a cross-legged kneeling position.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "muscle tension in arms",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 322,
+     "end_s": 340,
+     "topic": "movement",
+     "observation": "Instructor demonstrates sweeping hand gestures low across the floor while seated.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "OY0oRmRsM5k",
@@ -452,6 +607,6 @@
   "polished": false,
   "file": "episodes/likok-pulo.json"
  },
- "fingerprint": "73acfaa98f8523a0",
- "updated": "2026-12-06"
+ "fingerprint": "d15574a1e5fe89f5",
+ "updated": "2026-12-08"
 }

@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor breaks down choreography step-by-step with clear counting and directional cues. She combines detailed footwork analysis with upper body and facial expression guidance.",
   "language": "Hindi",
@@ -136,5 +136,25 @@
   ],
   "distinctive_method": "Uses vivid imagery like reloading and shooting a gun to anchor hand placement and timing."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:32:30Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Bollywood-style choreography for a popular Hindi film song",
+    "why": "The video teaches a modern Bollywood dance routine to a film song, unrelated to the traditional Baoulé Goli masquerade.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Bollywood dance tutorial to the song Ankhiyon Se Goli Mare",
+    "why": "The video title and description show a Bollywood choreography tutorial for a popular song, not the Baoule Goli masquerade.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

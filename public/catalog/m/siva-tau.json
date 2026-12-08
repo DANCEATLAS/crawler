@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
-  "one_witness": 8,
+  "held": 2,
+  "one_witness": 7,
   "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
@@ -60,8 +60,20 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Patia clap sequence",
+     "counts": "chant-based",
+     "teacher": "Kam Family",
+     "lesson": "ReDVK4yUW7g"
+    },
+    {
+     "step": "Knee lift and strike",
+     "counts": "chant-based",
+     "teacher": "Kam Family",
+     "lesson": "ReDVK4yUW7g"
+    },
     {
      "step": "Siva Tau war challenge",
      "counts": "uncounted call and response",
@@ -76,6 +88,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Kam Family, in a filmed lesson",
     "the teacher TheCoconetTV, in a filmed lesson"
    ]
   },
@@ -160,6 +173,18 @@
      "teachers": 1
     },
     {
+     "call": "Le manu",
+     "teachers": 1
+    },
+    {
+     "call": "Lua pati",
+     "teachers": 1
+    },
+    {
+     "call": "Patia",
+     "teachers": 1
+    },
+    {
      "call": "Samoa",
      "teachers": 1
     },
@@ -194,5 +219,5 @@
   "the_tradition_is_named": "Samoa, Oceania",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

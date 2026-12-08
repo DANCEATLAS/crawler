@@ -1,13 +1,105 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex vocal harmonies",
+          "Long periods of stationary standing"
+        ],
+        "counts": "Simple 1-2-1-2 counts for the Sua.",
+        "duration_minutes": "5",
+        "game_version": "The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Deep crouching",
+          "Rapid row rotations"
+        ],
+        "counts": "Focus on the 1-2 downbeat pulse of the mats.",
+        "seated_version": "Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair.",
+        "standing_version": "Maintain the upright posture of the women's style; use a chair for balance during the knee-bending sections.",
+        "tempo_and_range": "Reduce the depth of the knee bends and the vigor of the men's weight shifts."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Sua Hand Clasp and Knee Pulse",
+          "source": "https://en.wikipedia.org/wiki/Tautoga"
+        },
+        {
+          "description": "The Tiap Forau Row Rotation",
+          "source": "https://en.wikipedia.org/wiki/Tautoga"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Hafa (Large group formation)",
+          "source": "https://en.wikipedia.org/wiki/Tautoga"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Graceful hand shapes (women); clasping at waist and releasing to sides (Sua).",
+      "difficulty": "intermediate",
+      "footwork": "Women: Subtle shuffling, feet together. Men: Wide stance, dramatic weight shifts, side-to-side jumps.",
+      "formation_and_space": "Rectangular grid; gender-segregated halves; row rotation from back to front.",
+      "hips_and_torso": "Minimal hip movement; focus is on knee bending and hand gestures.",
+      "levels_and_jumps": "Men perform side-to-side jumps and circular movements; women stay at a consistent level.",
+      "partnering": "None; synchronized group movement.",
+      "posture": "Women: Upright and restrained. Men: Crouching and vigorous.",
+      "signature_moves": [
+        {
+          "description": "Lifting hands from the side to clasp in front of the waist and releasing.",
+          "name": "Sua Clasp"
+        },
+        {
+          "description": "The back row splits and moves to the front along the sides of the formation.",
+          "name": "Row Rotation"
+        }
+      ],
+      "tempo_feel": "Andante for most sections; Allegro for humorous or lively Tiap forau.",
+      "what_to_avoid": "Avoid excessive hip movement or casual posture; the dance requires formal restraint and synchronization."
+    },
+    "music_profile": {
+      "instruments": [
+        "Folded mats",
+        "Wooden sticks"
+      ],
+      "meter": "2/4 or 6/8",
+      "mood_keywords": [
+        "formal",
+        "restrained",
+        "vigorous",
+        "ceremonial",
+        "rhythmic"
+      ],
+      "musical_form": "Suite of three parts: Sua (stanzas), Tiap hi'i (drones/triads), Tiap forau (lively/yelping).",
+      "reference_recordings": [],
+      "rhythm_pattern": "Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i.",
+      "sound_description": "The sound is dominated by the dry, rhythmic thud of sticks hitting folded mats. Vocally, it moves from structured parallel harmonies in the Sua to a continuous, overlapping drone in the Tiap hi'i, ending with lively, yelping vocalizations in the Tiap forau.",
+      "tempo_bpm": "80",
+      "vocal_style": "Parallel fifths; men in lower range, women in upper; use of grunts (men) and melodic chanting (women)."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in rectangular rows, men on one side, women on the other.",
+        "For the Sua: Lift hands from the sides and clasp them together in front of the waist.",
+        "Simultaneously perform alternate bending and straightening of the knees in time with the mat-beating.",
+        "For Women: Maintain a subtle shuffling movement, shifting weight from one foot to another with feet nearly together.",
+        "For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections."
+      ],
+      "formation": "Rectangular grid (hafa) divided by gender; rows rotate from back to front during the Tiap forau.",
+      "level_notes": "Beginners start in the back rows; the front-center positions (mạru) are reserved for the most experienced performers.",
+      "rhythm": "Primarily duple meter with a steady percussive pulse on folded mats; some sections use 6/8 time."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "01adf84f9dd268082df790e33a70ba86000c6db4efbd601f995d03f6d86ebaa4",
+  "fingerprint": "46abd93ef1c92b2342f4b537a53db26c6dd3fd4dbff920d8812986ca36b9f6d2",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +107,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What are the specific hand shapes used to 'evoke the words and feelings' of the music? Evidence needed: https://en.wikipedia.org/wiki/Tautoga"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +124,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How exactly does the 'subtle shuffling' of the women's feet coordinate with the hand releases in the Sua? Evidence needed: https://en.wikipedia.org/wiki/Tautoga"
     ]
   },
   "id": "atlas:tautoga",
@@ -45,8 +136,27 @@
   ],
   "music_options": [],
   "name": "Tautoga",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6b5d8ebe27209bd7",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tautoga",
+      "question": "How exactly does the 'subtle shuffling' of the women's feet coordinate with the hand releases in the Sua?",
+      "source": "https://en.wikipedia.org/wiki/Tautoga",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate timing for interactive motion capture or teaching cues."
+    },
+    {
+      "domain": "research",
+      "id": "a68969fbe7fd310b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tautoga",
+      "question": "What are the specific hand shapes used to 'evoke the words and feelings' of the music?",
+      "source": "https://en.wikipedia.org/wiki/Tautoga",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions they use similar shapes to Samoan/Tongan dance but does not define the specific Rotuman lexicon of gestures."
+    }
+  ],
+  "research_file": "research_results/tautoga.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +168,7 @@
   "slug": "tautoga",
   "sources": [
     "https://en.wikipedia.org/wiki/Tautoga",
-    "https://en.wikipedia.org/wiki/Dance_in_Rotuma"
+    "https://www.wikidata.org/wiki/Q107416022"
   ],
   "state": "researching",
   "video_evidence": []

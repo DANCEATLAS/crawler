@@ -62,5 +62,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:21:02Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Lao Lam Vong circle dance performed by couples.",
+    "why": "The video depicts the characteristic circular formation, non-contact partnering, and specific hand gestures associated with the traditional Lao Lam Vong dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:16:53Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A staged performance of a Russian folk circle dance.",
+    "why": "The video depicts a group of women performing traditional circle and line formations characteristic of the Khorovod, using folk costumes and shawls.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

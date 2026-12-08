@@ -212,5 +212,130 @@
   ],
   "distinctive_method": "Alternating step-by-step instructional breakdowns in athletic wear with full-costumed performance demonstrations."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T00:59:26Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:16",
+      "name": "Le pas de charge",
+      "counts": "",
+      "feet": "Chassé steps to the sides",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "0:36",
+      "name": "Le tire bouchon",
+      "counts": "",
+      "feet": "Kicking the leg out to the side",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "1:02",
+      "name": "Etiré battement",
+      "counts": "",
+      "feet": "High battement with the leg kept flexed",
+      "body": "Fists raised by shoulders"
+     },
+     {
+      "t": "1:22",
+      "name": "Le port d'arme",
+      "counts": "",
+      "feet": "Leg held up vertically by hand, then hopping backwards",
+      "body": "Holding the leg up, then jumping backwards"
+     },
+     {
+      "t": "1:52",
+      "name": "Roue et écart",
+      "counts": "",
+      "feet": "Cartwheel followed by a forward split slide",
+      "body": "Arms used in cartwheel and sliding into split"
+     },
+     {
+      "t": "2:13",
+      "name": "La crevette",
+      "counts": "",
+      "feet": "Leg lifted from behind and kicked forward",
+      "body": "Hands on hips"
+     }
+    ],
+    "pattern": "Six distinct French Cancan figures taught sequentially from basic steps to advanced movements.",
+    "cannot_tell": "Exact musical timing or counts as the teacher does not count aloud.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:16",
+      "name": "Le pas de charge",
+      "counts": "",
+      "feet": "Step to the side, alternating feet, with a slight bounce",
+      "body": "Hands on hips, holding the skirt"
+     },
+     {
+      "t": "0:36",
+      "name": "Le tire bouchon",
+      "counts": "",
+      "feet": "Step to the side, lifting the other leg to the side with a bent knee",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "1:03",
+      "name": "Etiré battement",
+      "counts": "",
+      "feet": "Kick one leg straight up in front, keeping the foot flexed",
+      "body": "Arms bent at the elbows, hands in fists"
+     },
+     {
+      "t": "1:31",
+      "name": "Le port d'arme",
+      "counts": "",
+      "feet": "Lift one leg straight up, holding the foot with the hand, then jump on the supporting leg",
+      "body": "One arm raised, the other holding the foot"
+     },
+     {
+      "t": "1:48",
+      "name": "Roue et écart",
+      "counts": "",
+      "feet": "Perform a cartwheel, then slide into a split",
+      "body": "Hands on the floor for the cartwheel"
+     },
+     {
+      "t": "2:18",
+      "name": "La crevette",
+      "counts": "",
+      "feet": "Step to the side, lifting the other leg behind with a bent knee, then kick it forward",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "2:34",
+      "name": "Pied dans la main",
+      "counts": "",
+      "feet": "Lift one leg straight up, holding the foot with the hand, then jump on the supporting leg",
+      "body": "One arm extended to the side, the other holding the foot"
+     }
+    ],
+    "pattern": "The steps are taught individually as separate figures of the French Cancan.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the speed of the movements varies.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

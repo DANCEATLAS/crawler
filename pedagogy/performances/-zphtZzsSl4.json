@@ -55,5 +55,24 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:22:55Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a contemporary stage choreography inspired by Maracatu elements",
+    "why": "The movements, such as group lifts, pyramids, and rapid spinning, are theatrical stage choreography rather than the traditional processional gait of Maracatu Nação.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Maracatu stage performance with dancers and musicians",
+    "why": "The video shows a stage performance of Maracatu Nação featuring traditional percussion, vocals, and characteristic ensemble dance movements.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

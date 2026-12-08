@@ -1,6 +1,6 @@
 # Finger Tutting — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -144,8 +144,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree corners to maintain the illusion.
-NARRATION: Teachers of this dance warn against: tech vomit
 NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
+NARRATION: Teachers of this dance warn against: tech vomit
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object.
 MUSIC: silence
@@ -221,8 +221,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree corners to maintain the illusion.
-NARRATION: Teachers of this dance warn against: tech vomit
 NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
+NARRATION: Teachers of this dance warn against: tech vomit
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object.
 MUSIC: silence
@@ -296,8 +296,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rounded or soft angles; the style requires 'hard' 90-degree corners to maintain the illusion.
-NARRATION: Teachers of this dance warn against: tech vomit
 NARRATION: Teachers of this dance warn against: trying to do finger tutting with tense or stiff hands
+NARRATION: Teachers of this dance warn against: tech vomit
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Inherently performed seated; excellent for fine motor skill maintenance. · For children: Shadow puppets: create shapes and have others guess the object.
 MUSIC: silence
@@ -346,7 +346,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, overhead; tempo progression: slow → full; repetitions per step: about 4
-Cues: make it nice make it neat; make sure you keep your thumbs connected; start rotating your finger gesture on beat; take things slow; make an l; close the box; make a little heart; make these two touch at the top
-Common mistakes the studied teachers name: tech vomit; trying to do finger tutting with tense or stiff hands
+Cues: make an l; close the box; make a little heart; make these two touch at the top; make it nice make it neat; make sure you keep your thumbs connected; start rotating your finger gesture on beat; take things slow
+Common mistakes the studied teachers name: trying to do finger tutting with tense or stiff hands; tech vomit
 
 Sources (2): https://en.wikipedia.org/wiki/Finger-tutting; https://www.wikidata.org/wiki/Q25041058

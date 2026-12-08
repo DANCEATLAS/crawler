@@ -1,0 +1,123 @@
+{
+ "slug": "dingi-dingi",
+ "qc_at": "2026-12-08T00:29:22Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 6.6,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Dingi dingi"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "85"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "139"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Practised across Lamwo, Gulu, Pader, Kitgum, and Agago, Dingi dingi stands among"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "412"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1214"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": false,
+   "detail": "origins_and_history,costume_and_setting"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Uganda"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Africa"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon', 'funeral'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 10,
+  "specificity": 4,
+  "teaching_value": 2,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "The tradition is located in Uganda's Northern Region."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 6,
+  "verdict": "review",
+  "notes": "The profile is respectful and accurate based on evidence, but lacks specific details on movement, music, and instruction due to source limitations. Needs expansion on technique."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "sections_filled",
+  "judge_score=6.6",
+  "doubts=1"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-07T23:24:37Z"
+}

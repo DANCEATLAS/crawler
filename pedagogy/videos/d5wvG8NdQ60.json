@@ -1,0 +1,132 @@
+{
+ "youtube_id": "d5wvG8NdQ60",
+ "slug": "cumbia-colombia",
+ "dance": "Cumbia (Colombia)",
+ "title": "Como Bailar Cumbia - Pasos Basicos | Yopi Quintero",
+ "channel": "Yopi Quintero",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-08T00:49:16Z",
+ "url": "https://www.youtube.com/watch?v=d5wvG8NdQ60",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor uses an encouraging, friendly tone and frequently reminds students to subscribe. He breaks down movements slowly while demonstrating from the back and front.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Instructor introduces himself and the new tutorial series."
+   },
+   {
+    "t": "1:15",
+    "segment": "breakdown",
+    "note": "Instructor explains knee movement and waist movement as basic exercises."
+   },
+   {
+    "t": "6:23",
+    "segment": "breakdown",
+    "note": "Instructor teaches the basic step moving backward and backward weight transfer."
+   }
+  ],
+  "counting_scheme": "1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+  "cues": [
+   "Romper la bien duro",
+   "Uno y dos y",
+   "Pasar el peso"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Confusing cumbia with salsa because steps are similar",
+   "Not using knees when moving the waist",
+   "Shifting entire body instead of just passing the weight during weight transfer"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Movimiento de rodillas y cintura",
+    "counts": "1-and-2-and",
+    "description": "Basic knee bending and waist movement exercise."
+   },
+   {
+    "name": "Paso básico hacia atrás",
+    "counts": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+    "description": "Basic step moving backward with weight transfer."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Breaking down the knee and waist movements before adding counts",
+    "Showing movements from the back so students can mirror the footwork"
+   ],
+   "what_hinders": [
+    "Long conversational introductions before getting to steps"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:10",
+    "text": "Hoy vamos a romperla bien duro."
+   },
+   {
+    "t": "1:42",
+    "text": "Muchas personas cuando ven cumbia ellos piensan que es salsa."
+   },
+   {
+    "t": "6:53",
+    "text": "Porque el segundo tutorial ya es en pareja."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 6,
+    "topic": "movement",
+    "observation": "Instructor dances freely facing the camera.",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "exact foot placement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 218,
+    "end_s": 226,
+    "topic": "teaching",
+    "observation": "Instructor demonstrates knee bends while looking down at his feet.",
+    "viewpoint": "front, unknown if mirrored",
+    "cannot_infer": "weight distribution between feet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 319,
+    "end_s": 330,
+    "topic": "teaching",
+    "observation": "Instructor turns around to show movement from the back.",
+    "viewpoint": "back, unknown if mirrored",
+    "cannot_infer": "subtle hip mechanics",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Emphasizing the isolation and control of knees and waist as a prerequisite before teaching actual travel steps."
+ },
+ "attempts": 1
+}

@@ -1,6 +1,6 @@
 # Pambiche — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -289,9 +289,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 17 tutorial(s) of the latin-caribbean family studied · videos studied: 17
+Source: 18 tutorial(s) of the latin-caribbean family studied · videos studied: 18
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: left right left; right left right; shift your weight; hands above the waist; marcar; izquierda derecha izquierda y marca; derecha izquierda derecha y marca; el peso al suelo; abre cierra abre tap; ancho de tus hombros; lado a lado siempre; paso a paso
+Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
 
 Sources (2): https://en.wikipedia.org/wiki/Pambiche; https://www.wikidata.org/wiki/Q7129072

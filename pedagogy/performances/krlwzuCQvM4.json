@@ -65,5 +65,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:34:46Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A competitive boogie-woogie partner dance performance.",
+    "why": "The description of the couple's lead-and-follow partner work, fast rhythmic footwork, and the context of a Rock That Swing festival confirms it is boogie-woogie.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

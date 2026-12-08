@@ -6,7 +6,7 @@
  "teacher": "ELLE",
  "teacher_key": "elle",
  "teacher_score": 54.2,
- "analysed_at": "2026-11-20T20:05:17Z",
+ "analysed_at": "2026-12-08T00:46:01Z",
  "url": "https://www.youtube.com/watch?v=iq3sC5BxsrE",
  "comments_read": 60,
  "schema": 3,
@@ -17,55 +17,62 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces the basic positions and movements of classical ballet. She breaks down each step into small, manageable chunks, demonstrating them slowly before combining them into a short, fluid sequence. She emphasizes proper technique and body alignment throughout the lesson.",
-  "signature": "The teacher uses the term 'dégagé' to describe the gliding movement of the foot, which is a key concept in ballet technique.",
+  "teacher_system": "Emmanuelle introduces basic classical ballet positions and arm placements, demonstrates a short choreography piece by piece, and then guides learners through full repetitions combining all movements.",
+  "signature": "She breaks down ballet terminology using everyday physical analogies, like sliding on toes and tripod leg movements.",
   "screen": {
    "views": [
     "front",
+    "side",
     "mirror"
    ],
    "on_screen": [
-    "step_names"
+    "captions"
    ],
    "editing": []
   },
   "practices": [
    {
+    "tag": "demo_first",
+    "t": "0:22",
+    "what": "The teacher performs the full choreography once in music before breaking it down."
+   },
+   {
     "tag": "chunking",
     "t": "1:47",
-    "what": "The teacher explains and demonstrates the first position of the feet and arms."
+    "what": "The teacher breaks down the first position of the feet and arms before teaching the arm movements."
+   },
+   {
+    "tag": "layering",
+    "t": "3:13",
+    "what": "The teacher introduces the leg movements, specifically demonstrating 'dégagé' and explaining its execution."
    },
    {
     "tag": "chunking",
-    "t": "3:15",
-    "what": "The teacher breaks down the 'dégagé' movement with the right leg."
+    "t": "5:23",
+    "what": "The teacher strings together the first two movements and practises them."
    },
    {
-    "tag": "chunking",
-    "t": "4:47",
-    "what": "The teacher introduces the 'temps lié' movement."
-   },
-   {
-    "tag": "chunking",
-    "t": "5:53",
-    "what": "The teacher demonstrates a movement involving a 'dégagé' with the left leg followed by a fall."
-   },
-   {
-    "tag": "chunking",
-    "t": "7:41",
-    "what": "The teacher explains the 'coupé pas de bourré' movement."
+    "tag": "layering",
+    "t": "7:32",
+    "what": "The teacher introduces a more complicated step involving a coupé and a bourré turn."
    },
    {
     "tag": "repetition",
-    "t": "9:07",
-    "what": "The teacher performs the entire sequence of movements learned so far."
+    "t": "9:04",
+    "what": "The teacher leads a complete run-through of the entire choreography from the beginning."
    }
   ],
   "adaptations": [
    {
-    "t": "2:07",
-    "difficulty": "Aligning feet like professional dancers",
-    "adjustment": "Do not force the alignment; focus on finding balance in the first position.",
+    "t": "1:51",
+    "difficulty": "aligning feet like professional ballet dancers can cause pain and lack of balance",
+    "adjustment": "open the two feet at the same time in sixth position without forcing a professional turnout",
+    "kind": "easier"
+   },
+   {
+    "t": "6:57",
+    "difficulty": "maintaining balance during one-legged extensions",
+    "adjustment": "fix a point far in front of oneself to find stability",
     "kind": "easier"
    }
   ],
@@ -75,15 +82,16 @@
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 5,
-   "pieces_taught": 5
+   "seconds_before_first_movement": 22,
+   "pieces_taught": 3
   },
   "mentor": {
    "voice": [
     "warm",
     "precise",
     "patient",
-    "calm"
+    "calm",
+    "gentle"
    ],
    "beliefs": [
     {
@@ -94,9 +102,19 @@
    ],
    "feelings": [
     {
+     "t": "0:05",
+     "feeling": "self_doubt",
+     "response": "The teacher reassures beginners not to worry and starts directly with the basics."
+    },
+    {
      "t": "3:10",
      "feeling": "afraid_of_looking_silly",
      "response": "The teacher acknowledges the learner's apprehension about the legs and reassures them."
+    },
+    {
+     "t": "5:23",
+     "feeling": "overwhelmed",
+     "response": "The teacher encourages learners and breaks down the combination into manageable parts."
     },
     {
      "t": "6:53",
@@ -151,48 +169,53 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Choreography feels complicated at first",
+     "theme": "Finding the choreography complicated at first",
      "tag": "other",
-     "count": 1
+     "count": 2
+    },
+    {
+     "theme": "Doing ballet at an older age or starting late",
+     "tag": "other",
+     "count": 7
     }
    ],
    "clicked": [
     {
-     "theme": "Clear explanations and well-adapted for beginners",
+     "theme": "Clear explanations and well-adapted pacing for absolute beginners",
      "tag": "other",
-     "count": 3
+     "count": 13
     },
     {
-     "theme": "Progress is visible after repeating the lesson",
-     "tag": "repetition",
-     "count": 1
+     "theme": "Being able to track personal progress over months",
+     "tag": "other",
+     "count": 2
     }
    ],
    "requests": [
     {
-     "theme": "More choreography videos",
-     "tag": "reason_to_return",
-     "count": 2
+     "theme": "Asking for more classical ballet choreography videos",
+     "tag": "other",
+     "count": 6
     }
    ],
    "meant": [
     {
-     "theme": "Feeling of freedom and joy",
-     "tag": "feel_and_groove",
-     "count": 1
+     "theme": "Realizing childhood dreams of learning ballet and feeling free",
+     "tag": "other",
+     "count": 10
     },
     {
-     "theme": "Fulfilling a childhood dream",
+     "theme": "Getting admitted to a dance school thanks to the video",
      "tag": "other",
-     "count": 3
+     "count": 1
     }
    ]
   },
-  "limits": "The video does not show the teacher's full body in all angles, which might make it difficult for learners to see the exact placement of the feet and arms."
+  "limits": "The video does not show floor-level foot close-ups for every single weight shift, and individual learner adjustments cannot be observed."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-20T20:09:30Z",
   "attempts": 1,

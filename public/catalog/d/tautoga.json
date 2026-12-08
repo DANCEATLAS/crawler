@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tautoga",
  "name": "Tautoga",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FJ"
@@ -12,7 +12,9 @@
   "name": "Tautoga",
   "country": "Fiji",
   "country_code": "FJ",
+  "flag_emoji": "🇫🇯",
   "region": "Rotuma",
+  "family": "folk-circle",
   "era": "Traditional (documented from 19th century)",
   "tagline": "Rotuma's most formal ceremonial dance",
   "profile": "The tautoga is considered the most formal and restrained style of Rotuman dance, performed at large festivities and ceremonies (kato'aga) on the island of Rotuma, a Polynesian-outlier dependency of Fiji since 1881 (Wikipedia). Comparable to the Tongan lakalaka and Tuvaluan fatele, it is performed by a dance group (hafa) of 10 to 100+ people arranged in rows, men on one side and women on the other. It is structured as a suite of three dance types - sua, tiap hi'i and tiap forau - accompanied by elders beating a pile of folded mats with sticks. Dancers wear the ha'fali (a sulu-like wrap), tefui garlands and a sweet-smelling flower in the ear (Wikipedia).",
@@ -21,7 +23,10 @@
    "Tautoga o Rotuma",
    "Rotuman ceremonial dance",
    "Sua (component)",
-   "Tiap forau (component)"
+   "Tiap forau (component)",
+   "Sua",
+   "Tiap hi'i",
+   "Tiap forau"
   ],
   "related": [
    "Mak Sa'moa",
@@ -32,7 +37,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Tautoga",
-   "https://en.wikipedia.org/wiki/Dance_in_Rotuma"
+   "https://en.wikipedia.org/wiki/Dance_in_Rotuma",
+   "https://www.wikidata.org/wiki/Q107416022"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tautoga",
   "wikidata_qid": "Q107416022",
@@ -64,6 +70,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T00:08:54Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Tautoga stands as the definitive expression of Rotuman identity, a dance form that emphasizes social hierarchy, gender roles, and communal history. It is typically performed during kato'aga, a collective term for traditional Rotuman ceremonies, ranging from weddings to the reception of high-ranking chiefs. The performance is not a singular dance but a suite that must include at least one example of three specific genres: the sua, the tiap hi'i, and the tiap forau. The arrangement of the dancers, or hafa, is strictly governed by the concept of 'mạru,' where the most competent and aesthetically pleasing dancers occupy the front-center positions, with skill levels tapering off toward the rear rows. This visual hierarchy ensures that the most refined movements lead the group, presenting a unified and disciplined front to the guests of honor.\n\nTechnically, the Tautoga is defined by a sharp contrast between male and female movement vocabularies. Women maintain a posture of extreme restraint, with feet kept close together and movements focused on the hands and arms. Their footwork consists of a subtle shuffling, shifting weight rhythmically without lifting the feet significantly from the ground. In contrast, the men adopt a wider, crouching stance that places them physically lower than the women. Their movements are vigorous and defined, often involving side-to-side jumps or circular patterns during the more energetic sections of the suite. This gendered duality is a hallmark of the tradition, reflecting broader Polynesian dance aesthetics found in the Tongan lakalaka or Tuvaluan fatele, yet maintaining a distinct Rotuman character through its specific musical structures and the use of the Rotuman language.\n\nMusical accompaniment is provided by a group of elders who sit behind the dancers. Rather than using skin drums, they beat a pile of folded mats with large wooden sticks, creating a dry, percussive pulse that drives the performance. The vocal style is equally specific; in the opening sua, the group often sings in parallel fifths, with women taking the higher register and men the lower. As the suite progresses into the tiap hi'i, the music shifts into a continuous thread of sound where some singers breathe while others vocalize, creating a textless drone or a series of rhythmic grunts and calls. The final section, the tiap forau, breaks the initial restraint of the performance. It is here that the rows rotate, with the back row splitting and moving to the front, and the atmosphere becomes lively, often inviting spontaneous participation from the audience.\n\nCostume and setting are integral to the Tautoga's formality. Dancers wear a uniform hạ' fạli (a wrap similar to a sulu or lava-lava) of identical color and design. Modern adaptations include collared shirts or blouses, a change attributed to missionary influence as a sign of respect for chiefs. Every dancer wears a sweet-smelling flower in their ear and a tefui (traditional garland). The men's decorations, including their titi (leaf skirts), are typically more elaborate than the women's. In rare, high-status instances, dancers may incorporate the tail feathers of the täväke (white-tailed tropicbird), further signaling the prestige of the occasion. Through these elements of dress, music, and movement, the Tautoga remains a living repository of Rotuman protocol and social values.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -76,6 +89,223 @@
    "fatele",
    "meke"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Tautoga is a traditional dance documented since at least the late 19th century, with its name 'toga' suggesting historical links to Tongan or other West Polynesian influences. Early descriptions by missionaries and travelers in the 1890s noted its unique vocal harmonies and the use of folded mats for percussion. While it has evolved—notably in the addition of shirts and blouses for modesty—the core structure of the sua, tiap hi'i, and tiap forau has remained the standard for Rotuman ceremonial life.",
+   "how_it_is_danced": "The dance is performed in a rectangular formation with men and women in separate rows. In the 'sua', dancers stand in place, lifting hands from the sides to clasp them at the waist while bending and straightening the knees. In the 'tiap hi'i', women remain stationary with subtle hand motions while men may jump in circles or side-to-side. The 'tiap forau' involves a row-rotation mechanic: the back row splits, with men and women moving down their respective sides to meet in the front, replacing the lead row.",
+   "music_and_instruments": "Accompaniment is provided by a choir of singers and a percussion group of elders. The primary instrument is a pile of folded mats beaten with wooden sticks. The music features parallel fifths (women high, men low) and major triads. In the 'tiap hi'i', a continuous sound is maintained through staggered breathing, with men grunting 'hui'i' and women singing 'hi'ie'. The meter is predominantly duple, though some 'tiap forau' use a compound triple meter (6/8).",
+   "costume_and_setting": "Dancers wear a matching 'hạ' fạli' (wrap), collared shirts or blouses, and a flower behind the ear. Essential ornaments include the 'tefui' (garland) and 'titi' (leaf skirt). Men's costumes are generally more elaborate. The setting is typically an open ceremonial space during a 'kato'aga' (traditional gathering).",
+   "occasions_and_meaning": "The Tautoga is performed for high-status ceremonies to honor chiefs, celebrate community milestones, or showcase Rotuman culture. It is a vehicle for oral history, with song texts (especially in the 'tiap hi'i') recounting legends or praising the labor of those who organized the event. It represents the 'mạru' (prestige and beauty) of the community.",
+   "notable_figures": "The sources do not name individual historical dancers, but emphasize the role of the 'mạru'—the most skilled and attractive dancers who lead the front row—and the elders who maintain the rhythm.",
+   "regional_variants": "While the Tautoga is specific to Rotuma, its style is noted as comparable to the Tuvaluan 'fatele' and Tongan 'lakalaka'. Within the dance itself, variants exist in the 'tiap hi'i' section, such as 'hi tägtäg' (languid) and 'hi sasap' (sustained).",
+   "lineage": "The Tautoga is a Polynesian-outlier tradition. It shares a lineage with other West Polynesian 'action songs' where hand gestures illustrate poetic texts, though it maintains a distinct linguistic and percussive identity separate from the Fijian 'meke'."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stand in rectangular rows, men on one side, women on the other.",
+    "For the Sua: Lift hands from the sides and clasp them together in front of the waist.",
+    "Simultaneously perform alternate bending and straightening of the knees in time with the mat-beating.",
+    "For Women: Maintain a subtle shuffling movement, shifting weight from one foot to another with feet nearly together.",
+    "For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections."
+   ],
+   "rhythm": "Primarily duple meter with a steady percussive pulse on folded mats; some sections use 6/8 time.",
+   "formation": "Rectangular grid (hafa) divided by gender; rows rotate from back to front during the Tiap forau.",
+   "level_notes": "Beginners start in the back rows; the front-center positions (mạru) are reserved for the most experienced performers."
+  },
+  "claims": [
+   {
+    "text": "The Tautoga is the most formal and restrained style of Rotuman dance, performed at large ceremonies called kato'aga.",
+    "source": "https://en.wikipedia.org/wiki/Tautoga"
+   },
+   {
+    "text": "Dance groups, known as hafa, can range from 10 to over 100 people.",
+    "source": "https://en.wikipedia.org/wiki/Tautoga"
+   },
+   {
+    "text": "The most skilled and attractive dancers, known as mạru, are placed in the front row.",
+    "source": "https://en.wikipedia.org/wiki/Tautoga"
+   },
+   {
+    "text": "Men and women use different styles; women are graceful and subtle while men are vigorous and crouched.",
+    "source": "https://en.wikipedia.org/wiki/Tautoga"
+   },
+   {
+    "text": "The dance suite consists of three types: sua, tiap hi'i, and tiap forau.",
+    "source": "https://en.wikipedia.org/wiki/Tautoga"
+   },
+   {
+    "text": "Accompaniment is provided by beating sticks on a pile of folded mats.",
+    "source": "https://en.wikipedia.org/wiki/Tautoga"
+   },
+   {
+    "text": "In the sua, dancers clasp their hands in front of the waist and bend their knees.",
+    "source": "https://en.wikipedia.org/wiki/Tautoga"
+   },
+   {
+    "text": "The tradition is currently living and central to Rotuman identity.",
+    "source": "https://en.wikipedia.org/wiki/Tautoga"
+   }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 8,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific song lyrics are not provided in the sources.",
+   "The exact dimensions of the 'rectangular shape' for different group sizes are not specified."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "80",
+   "meter": "2/4 or 6/8",
+   "rhythm_pattern": "Steady downbeat pulses on mats; hand claps on downbeats during Tiap hi'i.",
+   "instruments": [
+    "Folded mats",
+    "Wooden sticks"
+   ],
+   "vocal_style": "Parallel fifths; men in lower range, women in upper; use of grunts (men) and melodic chanting (women).",
+   "musical_form": "Suite of three parts: Sua (stanzas), Tiap hi'i (drones/triads), Tiap forau (lively/yelping).",
+   "mood_keywords": [
+    "formal",
+    "restrained",
+    "vigorous",
+    "ceremonial",
+    "rhythmic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The sound is dominated by the dry, rhythmic thud of sticks hitting folded mats. Vocally, it moves from structured parallel harmonies in the Sua to a continuous, overlapping drone in the Tiap hi'i, ending with lively, yelping vocalizations in the Tiap forau."
+  },
+  "movement_profile": {
+   "posture": "Women: Upright and restrained. Men: Crouching and vigorous.",
+   "footwork": "Women: Subtle shuffling, feet together. Men: Wide stance, dramatic weight shifts, side-to-side jumps.",
+   "arms_and_hands": "Graceful hand shapes (women); clasping at waist and releasing to sides (Sua).",
+   "hips_and_torso": "Minimal hip movement; focus is on knee bending and hand gestures.",
+   "formation_and_space": "Rectangular grid; gender-segregated halves; row rotation from back to front.",
+   "partnering": "None; synchronized group movement.",
+   "tempo_feel": "Andante for most sections; Allegro for humorous or lively Tiap forau.",
+   "signature_moves": [
+    {
+     "name": "Sua Clasp",
+     "description": "Lifting hands from the side to clasp in front of the waist and releasing."
+    },
+    {
+     "name": "Row Rotation",
+     "description": "The back row splits and moves to the front along the sides of the formation."
+    }
+   ],
+   "levels_and_jumps": "Men perform side-to-side jumps and circular movements; women stay at a consistent level.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid excessive hip movement or casual posture; the dance requires formal restraint and synchronization."
+  },
+  "episode_brief": {
+   "title_hook": "The Rows of Rotuma",
+   "logline": "Discover the rigid discipline and rhythmic power of the Tautoga, where a community's social order is mapped out in a massive, mat-beaten dance suite.",
+   "beats": [
+    "Open on the sound of sticks hitting folded mats in a quiet village setting.",
+    "The 'mạru' lead the formation, showing the contrast between the women's grace and the men's crouch.",
+    "A breakdown of the 'Sua'—the opening movement of restraint and knee-bending.",
+    "The 'Tiap hi'i' transition, showing the staggered breathing technique that creates a continuous wall of sound.",
+    "The 'Tiap forau' climax: the back row splits and marches to the front as the energy peaks.",
+    "Closing scene: the community joins in as the formal barriers of the dance soften."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the Sua hand clasp",
+     "drills": [
+      "Practice the knee-bend pulse in time with a 2/4 mat beat.",
+      "Coordinate the hand lift and waist-clasp with the knee straightening.",
+      "Maintain a neutral, forward-facing gaze."
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Gender-specific footwork",
+     "drills": [
+      "Women: Practice the subtle weight-shift shuffle with feet touching.",
+      "Men: Practice the wide-leg crouch and vigorous weight shifting.",
+      "Sync the footwork with the hand gestures of the Sua."
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Tiap forau rotation",
+     "drills": [
+      "Execute the split-row march from the back to the front.",
+      "Maintain the rhythmic pulse while moving through the formation.",
+      "Incorporate the 'yelping' vocalizations of the final movement."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The texture of the folded mats and wooden sticks.",
+    "The uniform colors of the hạ' fạli wraps.",
+    "The 'mạru' dancers' focused expressions in the front row.",
+    "The sweet-smelling flower tucked behind the ear."
+   ],
+   "instructor_persona": "A respected Rotuman elder or lead dancer who emphasizes precision, respect for the 'mạru' tradition, and the importance of the mat's pulse.",
+   "music_cue": "The transition from the parallel fifths of the Sua to the rhythmic grunting of the Tiap hi'i."
+  },
+  "connections": [
+   {
+    "name": "Lakalaka",
+    "relation": "sibling",
+    "note": "Shares the rectangular gender-segregated formation and emphasis on hand gestures."
+   },
+   {
+    "name": "Fatele",
+    "relation": "sibling",
+    "note": "Comparable Polynesian-outlier dance style involving group singing and percussive accompaniment."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the Sua hand gestures and the subtle hand motions of the Tiap hi'i while seated in a chair.",
+    "standing_version": "Maintain the upright posture of the women's style; use a chair for balance during the knee-bending sections.",
+    "tempo_and_range": "Reduce the depth of the knee bends and the vigor of the men's weight shifts.",
+    "counts": "Focus on the 1-2 downbeat pulse of the mats.",
+    "avoid": [
+     "Jumping",
+     "Deep crouching",
+     "Rapid row rotations"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Tiap forau' rotation can be taught as a 'follow the leader' game where the back row races to the front.",
+    "duration_minutes": "5",
+    "counts": "Simple 1-2-1-2 counts for the Sua.",
+    "avoid": [
+     "Complex vocal harmonies",
+     "Long periods of stationary standing"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T00:08:54Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -133,6 +363,15 @@
    }
   }
  ],
- "fingerprint": "9c74d2708b63f7ce",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/tautoga.json"
+ },
+ "fingerprint": "76204fab3557928f",
+ "updated": "2026-12-08"
 }

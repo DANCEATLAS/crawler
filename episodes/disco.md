@@ -1,6 +1,6 @@
 # Disco — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed reference footage
 
@@ -116,7 +116,7 @@ NARRATION: Step 1: Freestyle hang loose body movement
 NARRATION: Step 2: Four-on-the-floor foot tapping to the beat
 NARRATION: Footwork from the sources: Stepping steadily to the beat with improvised variations or structured counts depending on the specific dance style (e.g., Hustle).
 NARRATION: Drill: Foot tapping on the quarter-note beat
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -190,7 +190,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Freestyle hang loose body movement
 NARRATION: Step 2: Four-on-the-floor foot tapping to the beat
 NARRATION: Drill: Loose shoulder rolls to rhythm guitars
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -267,7 +267,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Basic Hustle step pattern
 NARRATION: Step 2: Off-beat hi-hat body accentuation
 NARRATION: Drill: Basic side-to-side step counts
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -338,10 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: push the hip; hold here; hit it; try it again; duck walk
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: push the hip; hold here; hit it; try it again; duck walk; one hold two hold three hold four step five six seven eight; touch step
 Common mistakes the studied teachers name: losing the hitchhiker hand coordination; forgetting to commit to the freeze
 
 Sources (9): https://en.wikipedia.org/wiki/Disco; https://www.wikidata.org/wiki/Q58339; https://es.wikipedia.org/wiki/Música_disco; https://fr.wikipedia.org/wiki/Disco; https://pt.wikipedia.org/wiki/Música_disco; https://de.wikipedia.org/wiki/Disco_(Musik); https://archive.org/details/smash-hits-1981-01-08; https://archive.org/details/smash-hits-1979-03-22

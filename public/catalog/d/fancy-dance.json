@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "fancy-dance",
  "name": "Fancy dance",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -12,16 +12,19 @@
   "name": "Fancy dance",
   "country": "United States",
   "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "Oklahoma / Southern Plains (Ponca origin)",
+  "family": "folk-circle",
   "era": "1920s-1930s",
   "tagline": "Athletic Native American powwow dance of Ponca origin",
-  "profile": "Fancy dance (Fancy Feather or Fancy War Dance) is a competitive powwow dance of Native American communities, widely credited to Ponca dancer Gus McDonald, who developed it in Oklahoma in the 1920s-1930s and was the first World Champion Fancy Dancer (Wikipedia; National Cowboy & Western Heritage Museum). It arose after U.S. authorities suppressed traditional dances under the 1883 Code of Indian Offenses, when tribes created new public-friendly dances also performed at Wild West shows. It is highly athletic - spins, high kicks, leaps - with dancers in vivid regalia featuring two large feather bustles, beaded harness, roach headdress and bells; dancers must strike a pose when the drumbeat stops. Women's fancy shawl dance developed later (PowWows.com; Britannica).",
-  "insight": "This row was mis-filed under India / South Asia: Fancy dance is NOT a South Asian dance but a Native American powwow dance, so the country is corrected to the United States (Smithsonian Center for Folklife; Oklahoma Historical Society).",
+  "profile": "Fancy dance is a highly energetic and competitive Native American powwow style that emerged in Oklahoma during the 1920s and 1930s. Developed by the Ponca tribe to preserve cultural expression after traditional ceremonies were suppressed by U.S. authorities, it evolved from older war dances into a public-facing spectacle. The dance is characterized by its extreme speed, acrobatic maneuvers like splits and mid-air stops, and vibrant regalia featuring twin feather bustles. Today, it is a centerpiece of the intertribal powwow circuit, demanding immense stamina from dancers who must match complex drum rhythms and stop perfectly on the final beat.",
+  "insight": "In the 1940s, the dance reached peak athleticism as Elmer Sugar Brown introduced back flips, while Gus McDonald added cartwheels and splits to the high-speed footwork.",
   "aliases": [
    "Fancy Feather Dance",
    "Fancy War Dance",
    "Pan-Indian fancy dance",
-   "Men's Fancy Dance"
+   "Men's Fancy Dance",
+   "Pan-Indian dancing"
   ],
   "related": [
    "Grass Dance",
@@ -31,7 +34,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Fancy_dance",
-   "https://nationalcowboymuseum.org/explore/the-native-american-fancy-dance/"
+   "https://nationalcowboymuseum.org/explore/the-native-american-fancy-dance/",
+   "https://www.wikidata.org/wiki/Q5433706",
+   "https://archive.org/details/ERIC_ED451021"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Fancy_dance",
   "wikidata_qid": "Q5433706",
@@ -39,10 +44,41 @@
   "hero_video_youtube_id": "iOhKEzmD25s",
   "lat": 36.7,
   "lng": -97.1,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T00:11:16Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Fancy dance, also known as the Fancy Feather or Fancy War Dance, is a modern indigenous American tradition that originated on the Southern Plains. Its roots are tied to the Ponca tribe in Oklahoma, specifically following the 1928 construction of a dance arena in White Eagle. While Native American religious ceremonies were banned under the 1883 Code of Indian Offenses, tribes adapted by creating new, public-friendly styles that could be performed legally at reservations and Wild West shows. Gus McDonald, a Ponca dancer, is recognized as the first World Champion Fancy War Dancer, helping to codify a style that was both a cultural preservation effort and a crowd-pleasing performance.\n\nHow it is danced involves a foundation of the standard double step found in traditional grass dances, which is then accelerated into a freestyle display of athleticism. Dancers engage in fast-paced footwork, high kicks, and spins, often incorporating modern acrobatic elements such as back flips, cartwheels, and splits. A critical technical requirement is the 'stop': dancers must strike a definitive pose exactly when the drumbeat ends, often in mid-air or in a split. The dance is performed to various rhythms, including the ruffle, crow hop, and fast beats, which are often mixed into 'confusion songs' designed to test the dancer's ability to track unpredictable changes in tempo.\n\nMusic and instruments center on the drum, which provides the heartbeat of the performance. Singers may use 'trick songs' with unexpected final beats to challenge the competitors. The soundscape is defined by the steady, powerful pulse of the drum and the rhythmic jingling of bells attached to the dancers' regalia. The tempo is generally fast, requiring the drum group to maintain high intensity to match the energy of the dancers.\n\nCostume and setting are essential to the dance's visual impact. Men's regalia is characterized by twin feather bustles—one on the back and one on the neck—which are often brightly colored. Other elements include a beaded bodice, leggings with bells below the knees, a roach headdress with a 'rocker' that moves the feathers, and Icelandic sheep hair known as 'goats'. The women's variant, the Fancy Shawl dance, features an extravagant fringed shawl that mimics the wings of a butterfly emerging from a cocoon. These performances typically take place in a circular arena at powwows, where the regalia's fringe and feathers create a continuous flow of motion.\n\nOccasions and meaning for the Fancy dance have shifted from its origins as a survival strategy under colonial oppression to a celebrated competitive sport. It serves as a symbol of Pan-Indian identity and cultural resilience. While it is a contemporary contest dance rather than a restricted sacred rite, it remains deeply rooted in the history of the Southern Plains tribes and the O-ho-mah Society of the Kiowa. The dance represents a bridge between historical war dance traditions and the modern, intertribal gathering culture of the 21st century.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Northern_Men%27s_Fancy_Dancer_-_West_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Northern_Men%27s_Fancy_Dancer_-_West_Valley.jpg/1280px-Northern_Men%27s_Fancy_Dancer_-_West_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 2560,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANorthern_Men%27s_Fancy_Dancer_-_West_Valley.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/GirlsFancyDance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/GirlsFancyDance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 1031,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Montanabw / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGirlsFancyDance.jpg",
+    "description": "Two young girls in fancy dance pow wow regalia, Spokane Pow wow, 2007"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -53,6 +89,234 @@
    "grass-dance",
    "fancy-shawl-dance"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance emerged in the 1920s and 1930s among the Ponca tribe in Oklahoma. It was a response to the 1883 Code of Indian Offenses which banned traditional ceremonies; tribes created new public styles to preserve their culture. Gus McDonald (Ponca) became the first World Champion, and the style was popularized through Wild West shows and the early 20th-century intertribal powwow circuit.",
+   "how_it_is_danced": "Dancers use a foundation of the double step from grass dances but at a much higher speed. It is a freestyle form where participants perform spins, kicks, and acrobatic moves like splits. The most vital rule is the 'stop'—dancers must be perfectly still on the final drum beat, often striking a pose in mid-air or on the ground.",
+   "music_and_instruments": "The music is driven by the drum, which plays various patterns including the medium war beat, ruffle, crow hop, and fast beat. Singers often perform 'mix-up' or 'confusion' songs where the rhythm changes unexpectedly to test the dancer's timing and reflexes.",
+   "costume_and_setting": "Men wear two large feather bustles, a beaded harness, leggings with bells below the knee, and a roach headdress with a rocker. Women's fancy shawl regalia includes a colorful fringed shawl, beaded hairpieces, and moccasins. The dance is performed in a circular powwow arena.",
+   "occasions_and_meaning": "Fancy dance is a primary competition category at contemporary powwows. It represents cultural resilience and the evolution of the war dance into a modern athletic contest. The women's shawl dance specifically symbolizes the emergence of a butterfly from a cocoon.",
+   "notable_figures": "Gus McDonald (Ponca) was the first World Champion; Elmer Sugar Brown added back flips in the 1940s; other pioneers include Chester Lefthand (Arapaho), Stephen Mopope (Kiowa), and Dennis Rough Face (Ponca).",
+   "regional_variants": "While it began in the Southern Plains (Oklahoma), it has become a Pan-Indian style practiced across North America. The Kiowa incorporated it into their O-ho-mah Society, and the Gombey dancers of Bermuda are noted to share Algonquian-influenced war dance traits.",
+   "lineage": "The dance is loosely based on the traditional war dance and the double-step of the grass dance. The women's fancy shawl dance is a later development from the 1960s and 70s, evolving from women who originally danced in the men's style in the 1930s."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Double step: Two steps on each foot in a rhythmic pattern",
+    "High kicks: Lifting the knees and feet rapidly to the beat",
+    "Spins: Rapid 360-degree rotations while maintaining the footwork",
+    "The Stop: Striking a frozen pose exactly on the final drum beat"
+   ],
+   "rhythm": "Fast-paced, matching the drum's war beat or ruffle",
+   "formation": "Solo freestyle within a circular arena",
+   "level_notes": "Requires extreme cardiovascular stamina and leg strength for the fast tempo and acrobatic finishes."
+  },
+  "claims": [
+   {
+    "text": "The dance was created by the Ponca tribe in the 1920s and 1930s to preserve culture.",
+    "source": "https://en.wikipedia.org/wiki/Fancy_dance"
+   },
+   {
+    "text": "Gus McDonald was the first World Champion Fancy War Dancer.",
+    "source": "https://en.wikipedia.org/wiki/Fancy_dance"
+   },
+   {
+    "text": "The dance is based on the double step of the grass dance but with increased speed.",
+    "source": "https://archive.org/details/ERIC_ED451021"
+   },
+   {
+    "text": "Dancers must strike a pose exactly when the drum beat stops.",
+    "source": "https://en.wikipedia.org/wiki/Fancy_dance"
+   },
+   {
+    "text": "Elmer Sugar Brown added back flips to the dance in the 1940s.",
+    "source": "https://en.wikipedia.org/wiki/Fancy_dance"
+   },
+   {
+    "text": "The regalia includes twin feather bustles and a roach with a rocker.",
+    "source": "https://en.wikipedia.org/wiki/Fancy_dance"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 6,
+   "rate": 0.857
+  },
+  "images": [
+   {
+    "title": "File:Northern Men's Fancy Dancer - West Valley.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Northern_Men%27s_Fancy_Dancer_-_West_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Northern_Men%27s_Fancy_Dancer_-_West_Valley.jpg/1280px-Northern_Men%27s_Fancy_Dancer_-_West_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 2560,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANorthern_Men%27s_Fancy_Dancer_-_West_Valley.jpg",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:GirlsFancyDance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/GirlsFancyDance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/GirlsFancyDance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1024,
+    "height": 1031,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Montanabw",
+    "description": "Two young girls in fancy dance pow wow regalia, Spokane Pow wow, 2007",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGirlsFancyDance.jpg",
+    "attribution": "Montanabw / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "gaps": [
+   "Specific BPM ranges for the 'fast beat' are not numerically defined in the sources.",
+   "Specific musical notation for 'crow hop' vs 'ruffle' is not provided."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Medium war beat, ruffle, crow hop, and fast beat",
+   "instruments": [
+    "Drum",
+    "Bells (worn by dancer)"
+   ],
+   "vocal_style": "Native American chanting/singing, often high-pitched or rhythmic to match the drum",
+   "musical_form": "Mix-up or confusion songs with unpredictable tempo changes",
+   "mood_keywords": [
+    "energetic",
+    "intense",
+    "competitive",
+    "rhythmic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The sound is dominated by a powerful, fast-paced drum pulse and the high-energy singing of the drum group. This is layered with the constant, rhythmic jingling of bells attached to the dancers' legs, creating a dense percussive texture that stops abruptly at the song's end."
+  },
+  "movement_profile": {
+   "posture": "Upright but athletic, ready for rapid movement and leaps",
+   "footwork": "Based on the standard double step of grass dances, involving the ball of the foot on beat 1 and the whole foot on beat 2",
+   "arms_and_hands": "Often holding feathered fans or sticks, moving in coordination with the torso",
+   "hips_and_torso": "Highly active, twisting and bending to accommodate spins and acrobatic moves",
+   "formation_and_space": "Individual freestyle within a circular arena; dancers move across the floor to show stamina",
+   "partnering": "None; solo competition",
+   "tempo_feel": "Extremely fast and frantic, requiring high stamina",
+   "signature_moves": [
+    {
+     "name": "The Stop",
+     "description": "Striking a pose with both feet on the ground or in a split exactly when the drum stops"
+    },
+    {
+     "name": "Crow Hop",
+     "description": "A specific rhythmic hopping step matching the crow hop drum beat"
+    }
+   ],
+   "levels_and_jumps": "Includes mid-air stops, leaps, back flips, and splits",
+   "difficulty": "advanced",
+   "what_to_avoid": "Missing the final beat (overstepping the stop) is a primary deduction in competition."
+  },
+  "episode_brief": {
+   "title_hook": "The Fastest Feet in the Plains",
+   "logline": "Discover how a dance born from colonial suppression became the most athletic and colorful competition in the modern powwow circuit.",
+   "beats": [
+    "The White Eagle arena in 1928: The Ponca tribe debuts a new, faster style.",
+    "Gus McDonald's victory: The crowning of the first World Champion Fancy Dancer.",
+    "The Regalia: A close-up on the twin bustles and the 'rocker' headdress.",
+    "The Trick Song: A drum group attempts to trip up a dancer with an unexpected stop.",
+    "The 1940s Evolution: Elmer Sugar Brown introduces the backflip to the arena.",
+    "The Butterfly Emerges: The transition to the Women's Fancy Shawl dance."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Master the basic double step",
+     "drills": [
+      "Ball-flat footwork on a slow drum beat",
+      "Maintaining posture while wearing bells",
+      "Basic knee lifts in time with the drum"
+     ]
+    },
+    {
+     "level": "intermediate",
+     "goal": "Incorporate speed and spins",
+     "drills": [
+      "Increasing the double step to a fast war beat",
+      "Executing a clean 360-degree spin without losing the beat",
+      "Practicing the 'stop' on a predictable 4-count"
+     ]
+    },
+    {
+     "level": "advanced",
+     "goal": "Competition-ready freestyle",
+     "drills": [
+      "Reacting to 'confusion songs' with varying rhythms",
+      "Integrating a split or mid-air pose into the final stop",
+      "Sustaining high-intensity movement for a full 3-minute song"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Blur of colorful fringe in motion",
+    "The vibration of eagle feathers on a roach rocker",
+    "Dust rising from the arena floor during a fast beat",
+    "The sudden, frozen silence of a dancer in a split"
+   ],
+   "instructor_persona": "A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport.",
+   "music_cue": "A fast-paced Southern Plains drum song that transitions into a ruffle beat."
+  },
+  "connections": [
+   {
+    "name": "Grass Dance",
+    "relation": "parent",
+    "note": "Fancy dance footwork is based on the standard double step of the traditional grass dances."
+   },
+   {
+    "name": "Fancy Shawl Dance",
+    "relation": "variant",
+    "note": "The women's version of the dance, which evolved from the men's style in the 1960s."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on rhythmic arm movements and hand-held fan gestures while seated.",
+    "standing_version": "Perform the double step at a walking pace without the jumps or spins.",
+    "tempo_and_range": "Reduce tempo by 50%; limit foot lifts to a few inches off the ground.",
+    "counts": "Standard 1-2, 1-2 walking counts.",
+    "avoid": [
+     "Spins",
+     "Splits",
+     "Jumps",
+     "Rapid direction changes"
+    ]
+   },
+   "children": {
+    "game_version": "Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops.",
+    "duration_minutes": "2",
+    "counts": "Simple 1-2 double steps.",
+    "avoid": [
+     "Back flips",
+     "Heavy regalia that might cause tripping"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T00:11:16Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -105,6 +369,15 @@
    }
   }
  ],
- "fingerprint": "a22e82c78d7026cb",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/fancy-dance.json"
+ },
+ "fingerprint": "27b7868885d3a784",
+ "updated": "2026-12-08"
 }

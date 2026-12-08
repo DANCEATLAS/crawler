@@ -1,0 +1,818 @@
+{
+ "slug": "shmoney-dance",
+ "name": "Shmoney dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:09Z",
+ "researched_at": "2026-12-08T00:13:14Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Shmoney dance",
+   "Shmoney",
+   "The Shmurda Dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Shmoney dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Hat Toss That Conquered the Internet",
+     "This is Shmoney dance. 2014."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (pBXniiEgmMk)",
+     "Title card: Shmoney dance · United States · 2014"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated in East Flatbush, Brooklyn, in early 2014.",
+     "It was first documented in a music video recorded in the spring of 2014 and uploaded to YouTube on March 28, 2014, by Maine Fetti.",
+     "The movement is inextricably linked to the rapper Bobby Shmurda and his debut single 'Hot Nigga'."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a spontaneous street dance, it became a celebratory gesture used in various public arenas.",
+     "It has been performed as a touchdown celebration in the NFL and as part of large-scale concert tours.",
+     "In the context of 2014 internet culture, it served as a social media challenge and a marker of being 'in the know' regarding current hip-hop trends.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for The Hat Toss."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (pBXniiEgmMk)",
+     "Captions name each signature move as it appears",
+     "Formation: Stationary or small lateral movements; typically performed in a tight group or solo"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary music for the dance is 'Hot Nigga' by Bobby Shmurda, which utilizes a beat produced by Jahlil Beats.",
+     "This production was originally created for Lloyd Banks' 2012 song 'Jackpot'.",
+     "Listen for the Synthesizers, Drum machine, Bass.",
+     "The pulse is 4/4 at about 84 beats a minute.",
+     "A driving hip-hop beat characterized by a repetitive, dark synthesizer loop and heavy, crisp percussion. The sound is synonymous with the mid-2010s Brooklyn drill and trap influence."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Hot Nigga — Bobby Shmurda; Jackpot — Lloyd Banks; Shmurda She Wrote — Bobby Shmurda (2014)",
+     "Waveform or rhythm-pattern graphic: Heavy downbeat with syncopated snare hits"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The original setting for the dance was the streets of East Flatbush, Brooklyn.",
+     "In the foundational music video, the dancers wear contemporary urban streetwear, including t-shirts, jeans, and baseball caps.",
+     "The tossing of the cap is a signature prop-based move within the choreography."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Bobby Shmurda is the central figure and creator of the dance.",
+     "Other notable figures who helped popularize the movement include Beyoncé, who performed it during her On the Run Tour, and NFL player Brandon Gibson.",
+     "While the dance originated in Brooklyn, its spread through social media led to various interpretations globally.",
+     "The Shmoney dance is a descendant of Brooklyn's street dance traditions and broader hip-hop culture."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Shmoney dance is parent of hip-hop: The Shmoney dance is a sub-genre of hip-hop street dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand with feet shoulder-width apart",
+     "Sway the upper body rhythmically from side to side",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a spontaneous moment in a Brooklyn street video became a billion-view global phenomenon and a staple of pop culture.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic upper body sway",
+   "level": "The Groove",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic upper body sway.",
+      "Level: The Groove. Difficulty of the dance overall: beginner.",
+      "Your instructor: A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed, slightly hunched upper body with a low center of gravity",
+      "Loose swinging at the sides or held up in a rhythmic pumping motion",
+      "Side-to-side rhythmic swaying of the torso"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy downbeat with syncopated snare hits.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 58 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand with feet shoulder-width apart",
+      "Step 2: Sway the upper body rhythmically from side to side",
+      "Drill: Side-to-side torso shifts on the beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Swing arms loosely in coordination with the body sway",
+      "Step 4: Optional: Toss a hat into the air as a signature finish",
+      "Drill: Relaxing the shoulders to find the 'bounce'"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinating arm swings with the torso movement"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Overly rigid movements; the dance requires a fluid, relaxed upper body"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement.",
+      "For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 84 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic upper body sway.",
+      "Originally a spontaneous street dance, it became a celebratory gesture used in various public arenas.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Sync the movement to the 'About a week ago' lyric",
+   "level": "The Timing",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Sync the movement to the 'About a week ago' lyric.",
+      "Level: The Timing. Difficulty of the dance overall: beginner.",
+      "Your instructor: A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed, slightly hunched upper body with a low center of gravity",
+      "Loose swinging at the sides or held up in a rhythmic pumping motion",
+      "Side-to-side rhythmic swaying of the torso"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy downbeat with syncopated snare hits.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 58 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand with feet shoulder-width apart",
+      "Step 2: Sway the upper body rhythmically from side to side",
+      "Drill: Identifying the rhythmic pocket of the Jahlil Beats production"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Swing arms loosely in coordination with the body sway",
+      "Step 4: Optional: Toss a hat into the air as a signature finish",
+      "The Hat Toss: Tossing a baseball cap into the air while continuing the rhythmic sway",
+      "Drill: Practicing the sway at half-time and full-time"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Adding the signature head nod"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Overly rigid movements; the dance requires a fluid, relaxed upper body"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement.",
+      "For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Stationary or small lateral movements; typically performed in a tight group or solo"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 84 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Sync the movement to the 'About a week ago' lyric.",
+      "Bobby Shmurda is the central figure and creator of the dance.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Incorporate the hat toss",
+   "level": "The Signature",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Incorporate the hat toss.",
+      "Level: The Signature. Difficulty of the dance overall: beginner.",
+      "Your instructor: A Brooklyn street dance historian with a deep connection to the 2010s NYC rap scene."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed, slightly hunched upper body with a low center of gravity",
+      "Loose swinging at the sides or held up in a rhythmic pumping motion",
+      "Side-to-side rhythmic swaying of the torso"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy downbeat with syncopated snare hits.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 58 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Swing arms loosely in coordination with the body sway",
+      "Step 2: Optional: Toss a hat into the air as a signature finish",
+      "Drill: Simulating the hat toss without losing the rhythm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Hat Toss: Tossing a baseball cap into the air while continuing the rhythmic sway",
+      "Drill: Practicing the 'look away' during the toss"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combining all elements for a full 8-count sequence"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Overly rigid movements; the dance requires a fluid, relaxed upper body"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement. · For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement.",
+      "For children: A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Stationary or small lateral movements; typically performed in a tight group or solo"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 84 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate the hat toss.",
+      "The Shmoney dance is a descendant of Brooklyn's street dance traditions and broader hip-hop culture.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 84,
+  "meter": "4/4",
+  "rhythm_pattern": "Heavy downbeat with syncopated snare hits",
+  "instruments": [
+   "Synthesizers",
+   "Drum machine",
+   "Bass"
+  ],
+  "vocal_style": null,
+  "musical_form": "Verse-chorus structure based on a looped beat",
+  "mood": [
+   "Energetic",
+   "Aggressive",
+   "Confident",
+   "Urban"
+  ],
+  "sound_description": "A driving hip-hop beat characterized by a repetitive, dark synthesizer loop and heavy, crisp percussion. The sound is synonymous with the mid-2010s Brooklyn drill and trap influence.",
+  "listen_before_composing": [
+   "Hot Nigga — Bobby Shmurda",
+   "Jackpot — Lloyd Banks",
+   "Shmurda She Wrote — Bobby Shmurda (2014)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Shmoney dance (United States). Meter 4/4. Tempo about 84 bpm. Rhythm pattern: Heavy downbeat with syncopated snare hits. Instruments: Synthesizers, Drum machine, Bass. Form: Verse-chorus structure based on a looped beat. Mood: Energetic, Aggressive, Confident, Urban. It should sound like this: A driving hip-hop beat characterized by a repetitive, dark synthesizer loop and heavy, crisp percussion. The sound is synonymous with the mid-2010s Brooklyn drill and trap influence. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 58
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 84
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "pBXniiEgmMk",
+   "checked_by_vision_model": false,
+   "title": "Bobby Shmurda - Hot Nigga (Official Video) [Dir. by. @FeTTiFiLms]"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The original setting for the dance was the streets of East Flatbush, Brooklyn. In the foundational music video, the dancers wear contemporary urban streetwear, including t-shirts, jeans, and baseball caps. The tossing of the cap is a signature prop-based move within the choreography.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Brooklyn brownstones and street corners",
+   "Flying baseball caps",
+   "Vine-style lo-fi video aesthetics",
+   "Stadium lights and cheering crowds"
+  ],
+  "costume_notes": "The original setting for the dance was the streets of East Flatbush, Brooklyn. In the foundational music video, the dancers wear contemporary urban streetwear, including t-shirts, jeans, and baseball caps. The tossing of the cap is a signature prop-based move within the choreography.",
+  "setting_notes": "Originally a spontaneous street dance, it became a celebratory gesture used in various public arenas. It has been performed as a touchdown celebration in the NFL and as part of large-scale concert tours. In the context of 2014 internet culture, it served as a social media challenge and a marker of being 'in the know' regarding current hip-hop trends.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "141 tutorial(s) of the street-urban family studied",
+  "videos_studied": 141,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two three four",
+   "5-6-7-8",
+   "step touch",
+   "drop",
+   "bend your knees",
+   "cross",
+   "one and two",
+   "anchor in place",
+   "lock your arms",
+   "side step",
+   "slide to close",
+   "collect your legs"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the how-it-is-danced section",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Hot_Nigga",
+  "https://www.wikidata.org/wiki/Q18157426",
+  "https://fr.wikipedia.org/wiki/Hot_Nigga",
+  "https://it.wikipedia.org/wiki/Hot_Nigga"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "d10f1c6cae0b4f8cab3f704177e014b311f5f17c9a10e55d888402e2e5e87119",
+ "hero_checked": null
+}

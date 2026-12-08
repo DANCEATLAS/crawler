@@ -1,13 +1,95 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Aggressive pushing in group formations",
+          "Hard-brimmed hats that could cause injury if tossed poorly"
+        ],
+        "counts": "4-count rhythmic sway.",
+        "duration_minutes": "10",
+        "game_version": "A 'freeze dance' version where children must toss a soft hat and catch it while maintaining the rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid head movements",
+          "Tossing objects that require looking up suddenly",
+          "Deep torso twists"
+        ],
+        "counts": "Simple 1-2 side-to-side counts.",
+        "seated_version": "Perform the rhythmic upper body sway while seated in a sturdy chair, focusing on shoulder and arm movement.",
+        "standing_version": "Gentle side-to-side swaying while holding onto a stable surface for balance.",
+        "tempo_and_range": "Reduce the speed of the sway and limit the range of motion to avoid strain on the lower back."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Loose swinging at the sides or held up in a rhythmic pumping motion",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Stationary or small lateral movements; typically performed in a tight group or solo",
+      "hips_and_torso": "Side-to-side rhythmic swaying of the torso",
+      "levels_and_jumps": "Primarily upright; no jumps described",
+      "partnering": "None",
+      "posture": "Relaxed, slightly hunched upper body with a low center of gravity",
+      "signature_moves": [
+        {
+          "description": "Tossing a baseball cap into the air while continuing the rhythmic sway",
+          "name": "The Hat Toss"
+        }
+      ],
+      "tempo_feel": "Laid back but rhythmic",
+      "what_to_avoid": "Overly rigid movements; the dance requires a fluid, relaxed upper body"
+    },
+    "music_profile": {
+      "instruments": [
+        "Synthesizers",
+        "Drum machine",
+        "Bass"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Energetic",
+        "Aggressive",
+        "Confident",
+        "Urban"
+      ],
+      "musical_form": "Verse-chorus structure based on a looped beat",
+      "reference_recordings": [
+        {
+          "artist": "Bobby Shmurda",
+          "title": "Hot Nigga"
+        },
+        {
+          "artist": "Lloyd Banks",
+          "title": "Jackpot"
+        }
+      ],
+      "rhythm_pattern": "Heavy downbeat with syncopated snare hits",
+      "sound_description": "A driving hip-hop beat characterized by a repetitive, dark synthesizer loop and heavy, crisp percussion. The sound is synonymous with the mid-2010s Brooklyn drill and trap influence.",
+      "tempo_bpm": "84",
+      "vocal_style": "Rap / Freestyle"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand with feet shoulder-width apart",
+        "Sway the upper body rhythmically from side to side",
+        "Swing arms loosely in coordination with the body sway",
+        "Optional: Toss a hat into the air as a signature finish"
+      ],
+      "formation": "Solo or informal group",
+      "level_notes": "The dance is highly accessible and relies on rhythmic feel rather than complex footwork.",
+      "rhythm": "4/4 hip-hop beat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "81381fd78fb5fdb8d07ea2f7aadd85a1f81ab898f1c95f1df81aea470ae8e44d",
+  "fingerprint": "116389a4603f2ae358157b60d7474473cc6e3427b6ec13056cd67ca3d36d301f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +97,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +114,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific footwork variations used by the GS9 crew that differ from the viral version? Evidence needed: https://en.wikipedia.org/wiki/Hot_Nigga"
     ]
   },
   "id": "atlas:shmoney-dance",
@@ -45,8 +126,18 @@
   ],
   "music_options": [],
   "name": "Shmoney dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "8df4d56e32366944",
+      "next_evidence": "https://en.wikipedia.org/wiki/Hot_Nigga",
+      "question": "Are there specific footwork variations used by the GS9 crew that differ from the viral version?",
+      "source": "https://en.wikipedia.org/wiki/Hot_Nigga",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources focus on the upper body 'sway' and hat toss, but street dances often have foundational footwork that isn't captured in short memes."
+    }
+  ],
+  "research_file": "research_results/shmoney-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +149,9 @@
   "slug": "shmoney-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Hot_Nigga",
-    "Source: Hot Nigga on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Hot_Nigga"
+    "https://www.wikidata.org/wiki/Q18157426",
+    "https://fr.wikipedia.org/wiki/Hot_Nigga",
+    "https://it.wikipedia.org/wiki/Hot_Nigga"
   ],
   "state": "researching",
   "video_evidence": []

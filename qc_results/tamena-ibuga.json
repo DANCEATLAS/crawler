@@ -1,6 +1,6 @@
 {
  "slug": "tamena-ibuga",
- "qc_at": "2026-11-18T21:17:40Z",
+ "qc_at": "2026-12-08T00:28:42Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ceremon', 'initiation']"
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon', 'initiation'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "review",
   "notes": "Accurate and respectful profile based on evidence, but teaching value is very low as movement and music details are almost entirely missing from sources."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
-  "sacred_handled",
-  "judge_score=8.4",
-  "sacred"
+  "judge_score=8.4"
  ],
  "citation": {
   "claims": 6,

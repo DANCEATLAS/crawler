@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly sensual hip movements",
+          "Complex polyrhythms"
+        ],
+        "counts": "Simple 4-beat phrases",
+        "duration_minutes": "15",
+        "game_version": "A 'call and response' game where children mimic the drum sounds with their feet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "High leg lifts",
+          "Rapid pivots"
+        ],
+        "counts": "Simple 1-2-3-4 counts",
+        "seated_version": "Focus on hand clapping and rhythmic torso swaying while seated",
+        "standing_version": "Small, rhythmic steps without the high jumps or leg extensions",
+        "tempo_and_range": "Reduced tempo; focus on the 4/4 pulse rather than complex syncopation"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used for balance during jumps and to accentuate hip movements",
+      "difficulty": "advanced",
+      "footwork": "Rapid, percussive steps and high-reaching leg extensions",
+      "formation_and_space": "Soloists perform inside a community circle",
+      "hips_and_torso": "Fluid and sensual hip movements are central to the female style",
+      "levels_and_jumps": "Frequent high jumps and vertical leaps",
+      "partnering": "Dialogue between the dancer and the lead drummer (N'der player)",
+      "posture": "Upright but flexible, ready for explosive vertical movement",
+      "signature_moves": [
+        {
+          "description": "A sharp, high kick or lift of the leg synchronized with a drum crack",
+          "name": "High Leg Extension"
+        }
+      ],
+      "tempo_feel": "Highly energetic and driving",
+      "what_to_avoid": "Moving out of sync with the lead drummer's specific rhythmic phrases"
+    },
+    "music_profile": {
+      "instruments": [
+        "N'der",
+        "Mbëng-mbëng",
+        "Lambe",
+        "Talmbat",
+        "Gorong yeguel",
+        "Khine",
+        "Galan (tamarind stick)"
+      ],
+      "meter": "Complex, often interpreted in 12/8 or 4/4 with heavy syncopation",
+      "mood_keywords": [
+        "explosive",
+        "festive",
+        "sharp",
+        "rhythmic",
+        "communicative"
+      ],
+      "musical_form": "Call and response between lead drum and ensemble/dancer",
+      "reference_recordings": [
+        {
+          "artist": "Mamadou Ly",
+          "title": "Sabar Wolof: Dance Drumming of Senegal"
+        }
+      ],
+      "rhythm_pattern": "Interlocking parts between seven different drums using hand and stick",
+      "sound_description": "A sharp, cracking percussion sound dominated by the 'galan' stick hitting goat-skin heads, underpinned by deep, muffled bass tones from the Lambe drum.",
+      "tempo_bpm": "Variable, often very fast (120-160+ BPM)",
+      "vocal_style": "Griot praise singing or call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand facing the drummers to establish the connection",
+        "Listen for the 'bakk' (rhythmic phrase) to initiate movement",
+        "Execute high leg extensions or jumps in sync with the stick strikes",
+        "Incorporate rhythmic hip movements (sensual style)",
+        "Exit the circle to allow the next dancer to enter"
+      ],
+      "formation": "Open circle (tannber) with drummers at one end",
+      "level_notes": "Requires high cardiovascular fitness and rhythmic literacy.",
+      "rhythm": "Complex polyrhythms based on the 7-drum ensemble"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f85ecd3e8165debb77caad8b7c164173d605cb5e8537c0e5ac3ac87aa9aa594a",
+  "fingerprint": "0d3b8e2fd0f42bcc1973a4960ea6c39f807b52d35a9cd66a1befad886a8a1753",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +99,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific movement differences between the festive Sabar and the therapeutic Ndëpp ritual? Evidence needed: https://fr.wikipedia.org/wiki/Sabar"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +116,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific 'bakks' (rhythmic phrases) that trigger the signature high-leg movements? Evidence needed: https://fr.wikipedia.org/wiki/Sabar"
     ]
   },
   "id": "atlas:sabar",
@@ -45,8 +128,27 @@
   ],
   "music_options": [],
   "name": "Sabar",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "97ebfc8282ddced7",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Sabar",
+      "question": "What are the specific 'bakks' (rhythmic phrases) that trigger the signature high-leg movements?",
+      "source": "https://fr.wikipedia.org/wiki/Sabar",
+      "status": "candidate_unreviewed",
+      "why_needed": "To create an interactive system that rewards timing, we need to map specific drum sounds to specific movements."
+    },
+    {
+      "domain": "research",
+      "id": "def100e17ed02717",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Sabar",
+      "question": "What are the specific movement differences between the festive Sabar and the therapeutic Ndëpp ritual?",
+      "source": "https://fr.wikipedia.org/wiki/Sabar",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure cultural respect and avoid teaching sacred/therapeutic movements as generic party steps."
+    }
+  ],
+  "research_file": "research_results/sabar.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +160,12 @@
   "slug": "sabar",
   "sources": [
     "https://en.wikipedia.org/wiki/Sabar",
-    "Source: Sabar on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Sabar"
+    "https://www.wikidata.org/wiki/Q747604",
+    "https://fr.wikipedia.org/wiki/Sabar",
+    "https://es.wikipedia.org/wiki/Sabar",
+    "https://de.wikipedia.org/wiki/Sabar_(Trommel)",
+    "https://it.wikipedia.org/wiki/Sabar"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

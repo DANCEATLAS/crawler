@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "held": 5,
+  "one_witness": 12,
+  "missing": 12
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Calypso",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -39,7 +43,19 @@
  },
  "time": {
   "tempo": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "its music runs at about 104 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Jump in the Line, Harry Belafonte"
+   ],
+   "beats_a_minute": [
+    96,
+    113
+   ],
+   "measured": [
+    104.3
+   ],
+   "say_otherwise": 0
   },
   "meter": {
    "state": "one witness",
@@ -65,7 +81,14 @@
    "state": "missing"
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "6565908a-ee7c-40fb-a253-aa9ac605efc2"
+   ]
   }
  },
  "sound": {
@@ -94,7 +117,17 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "F major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -112,21 +145,231 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "shortest": 262,
+    "middle": 262,
+    "longest": 262
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Island in the Sun",
+     "by": "Harry Belafonte",
+     "year": "1957",
+     "wikidata": "Q7935404",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Jump in the Line",
+     "by": "Harry Belafonte",
+     "year": "1961",
+     "wikidata": "Q17016571",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "UKIP Calypso",
+     "by": null,
+     "year": null,
+     "wikidata": "Q18397203",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Gossip Calypso",
+     "by": null,
+     "year": null,
+     "wikidata": "Q108821988",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Haiti I Am Sorry",
+     "by": "David Rudder",
+     "year": "1988",
+     "wikidata": "Q5639688",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mama Look at Bubu",
+     "by": "Harry Belafonte",
+     "year": "1957",
+     "wikidata": "Q55773424",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Harry Belafonte",
+     "musicbrainz": "49c48b7f-1ff1-4f02-a1aa-ca1254b46ef2",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Calypso Rose",
+     "musicbrainz": "ed4a6b66-f07f-41cb-9e5d-ea47d40beba6",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "David Rudder",
+     "musicbrainz": "5007d876-cd84-4773-b55f-32353ba45a47",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Houdini",
+     "musicbrainz": "5264fcdc-9cee-4d87-a354-6f6a704ab370",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Lord Creator",
+     "musicbrainz": "07704e4c-9d00-4a99-a58b-e23e72a94951",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Lord Kitchener",
+     "musicbrainz": "2b3f31fe-44d8-4861-950c-a653ec92ed7b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Mighty Sparrow",
+     "musicbrainz": "ab7b79e9-2671-40c7-a540-838f75b0c04e",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Alyssa Joseph",
+     "musicbrainz": "bdb770da-ac7d-4e77-b033-c9b92afe3ce9",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Austin Tuitt",
+     "musicbrainz": "2075b416-ff54-48b0-8d3e-e6f83a3f3b8e",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Ayanah Gordon‐Wallace",
+     "musicbrainz": "12c6c395-8355-4754-883d-de9a4a68203b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Baron",
+     "musicbrainz": "c5e14063-36b2-4099-a535-4b5e1749822d",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bill Trotman",
+     "musicbrainz": "24f4142d-93d0-42b9-ab65-3f4b7bd47ede",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Black Stalin",
+     "musicbrainz": "92ee4ea2-213d-4aa8-a61a-d202dc4de770",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Brigo",
+     "musicbrainz": "4fba817d-0425-4ea9-9d9e-9e9c8c21f5bc",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Brother Valentino",
+     "musicbrainz": "9708e97f-84cd-4b74-8055-b0f1dd2630df",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Jump Up Calypso",
+     "by": "Harry Belafonte",
+     "year": "1961",
+     "wikidata": "Q6311138",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Miss Calypso",
+     "by": "Maya Angelou",
+     "year": "1957",
+     "wikidata": "Q6876279",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Calypso – is like so…",
+     "by": "Robert Mitchum",
+     "year": "1957",
+     "wikidata": "Q16318715",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "The Essential Harry Belafonte",
+     "by": "Harry Belafonte",
+     "year": "2005",
+     "wikidata": "Q7732479",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "The Queen of Trinidad",
+     "by": "Calypso Rose",
+     "year": "2012",
+     "wikidata": "Q7759024",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Trojan Calypso Box Set",
+     "by": "various artists",
+     "year": "2002",
+     "wikidata": "Q1324331",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "Day-O (The Banana Boat Song)",
@@ -141,10 +384,32 @@
      "musicbrainz": "af1e553e-5c0a-475d-bbfd-1a386278f810",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Island in the Sun (from “Island in the Sun”)",
+     "performer": "Harry Belafonte",
+     "musicbrainz": "6b9eba23-7e8d-49de-b40f-d4b2ac7c3a9d",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Jump in the Line",
+     "performer": "Harry Belafonte",
+     "musicbrainz": "6565908a-ee7c-40fb-a253-aa9ac605efc2",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Mama Look at Bubu",
+     "performer": "Harry Belafonte",
+     "musicbrainz": "1b50867c-922e-403d-a8a6-5e1b129e1e12",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
@@ -178,5 +443,5 @@
   "the_tradition_is_named": "Trinidad and Tobago, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

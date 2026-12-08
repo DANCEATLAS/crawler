@@ -35,7 +35,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -43,19 +43,29 @@
     "label": "passed every quality gate and the independent judge"
    },
    {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   },
+   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
-  "via": {
-   "footwork_counts": "lesson",
-   "signature_moves": "lesson",
-   "rhythm": "lesson",
-   "study_video": "lesson"
-  },
   "ritual_context": true
  },
  "teaching_withheld": "Sacred or restricted: the story is told, the dance is not taught.",
- "fingerprint": "056796da6f315265",
- "updated": "2026-11-24"
+ "fingerprint": "23258e8c99b6865d",
+ "updated": "2026-12-08"
 }

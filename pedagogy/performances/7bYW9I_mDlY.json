@@ -40,5 +40,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:39:24Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group of men performing the traditional Niuean war dance Takalo.",
+    "why": "The video depicts men in traditional attire performing a synchronized war dance with weapons, matching the description of the Takalo as a Niuean challenge.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

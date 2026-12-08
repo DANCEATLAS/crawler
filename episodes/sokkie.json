@@ -2,7 +2,7 @@
  "slug": "sokkie",
  "name": "Sokkie",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:09Z",
  "researched_at": "2026-11-27T19:48:34Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -324,7 +324,7 @@
       "Avoid footwear that slips on slick floors if dancing in socks.",
       "Teachers of this dance warn against: using your left arm to do the leading work",
       "Teachers of this dance warn against: extending too much and losing grip",
-      "Teachers of this dance warn against: indicating too late to the follower about grabbing the hand"
+      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -475,7 +475,7 @@
       "Avoid footwear that slips on slick floors if dancing in socks.",
       "Teachers of this dance warn against: using your left arm to do the leading work",
       "Teachers of this dance warn against: extending too much and losing grip",
-      "Teachers of this dance warn against: indicating too late to the follower about grabbing the hand"
+      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -625,7 +625,7 @@
       "Avoid footwear that slips on slick floors if dancing in socks.",
       "Teachers of this dance warn against: using your left arm to do the leading work",
       "Teachers of this dance warn against: extending too much and losing grip",
-      "Teachers of this dance warn against: indicating too late to the follower about grabbing the hand"
+      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -779,28 +779,28 @@
    "push with the palm",
    "use your right arm",
    "slightly activate the arm",
+   "keep shuffling",
+   "push your partner out",
+   "send your partner out",
+   "keep maintaining that same rhythm",
    "send her out",
    "hand behind my back",
    "step across",
    "lift left arm",
-   "weight on my toes",
-   "keep your feet on the ground",
-   "natural sway",
-   "keep shuffling",
-   "push your partner out"
+   "weight on my toes"
   ],
   "common_mistakes": [
    "using your left arm to do the leading work",
    "extending too much and losing grip",
+   "follower is too floppy and has to catch up with her arm",
+   "partner is too stiff with a stiff arm",
+   "partner feels like yanking each other",
    "indicating too late to the follower about grabbing the hand",
    "yanking partner around and dislocating shoulders",
    "doing the move too fast too soon",
    "finishing with an uncontrolled dip",
    "walking instead of shuffling",
-   "shifting shoulders back and forth or up and down",
-   "follower is too floppy and has to catch up with her arm",
-   "partner is too stiff with a stiff arm",
-   "partner feels like yanking each other"
+   "shifting shoulders back and forth or up and down"
   ],
   "segment_order": [
    "intro",
@@ -839,16 +839,6 @@
     "description": "Tilting frame to indicate turning direction at corners"
    },
    {
-    "name": "The Spaghetti",
-    "counts": "",
-    "description": "A partner move starting from basic where the leader puts their arm behind their back and ducks under arms in a series of passes."
-   },
-   {
-    "name": "Basic Shuffle",
-    "counts": "",
-    "description": "Shuffling forward and backward with weight mostly on the toes."
-   },
-   {
     "name": "Inside Turn",
     "counts": "",
     "description": "Leader lets go with right hand, lifts left hand, and guides partner across on an inside turn"
@@ -857,6 +847,16 @@
     "name": "Outside Turn",
     "counts": "",
     "description": "Leader pushes partner out and guides her under the arm on an outside turn"
+   },
+   {
+    "name": "The Spaghetti",
+    "counts": "",
+    "description": "A partner move starting from basic where the leader puts their arm behind their back and ducks under arms in a series of passes."
+   },
+   {
+    "name": "Basic Shuffle",
+    "counts": "",
+    "description": "Shuffling forward and backward with weight mostly on the toes."
    }
   ]
  },
@@ -872,6 +872,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0ca902a5e0dbe045c3171582a5d35e081be7923f9ecb5753afa5af438619496d",
+ "input_fingerprint": "0014d2c2749bdb9863da15207d1b349d31574cf6966b1ce0f3735b3457ae0ade",
  "hero_checked": "pass"
 }

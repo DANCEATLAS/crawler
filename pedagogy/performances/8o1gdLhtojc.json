@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:17:11Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Mizo Khuallam dance performed by a group in traditional attire",
+    "why": "The video features the characteristic Puandum shawls, traditional Mizo attire, and drum accompaniment, which are defining elements of the Khuallam dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

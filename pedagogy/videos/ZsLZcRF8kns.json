@@ -1,0 +1,165 @@
+{
+ "youtube_id": "ZsLZcRF8kns",
+ "slug": "cat-daddy",
+ "dance": "Cat Daddy",
+ "title": "How to do the Cat Daddy",
+ "channel": "DanceOn",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-08T00:58:15Z",
+ "url": "https://www.youtube.com/watch?v=ZsLZcRF8kns",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher uses an energetic, comedic, and conversational approach, interspersing self-praise with casual demonstrations outdoors. She directly addresses the viewer with playful challenges and simple, high-energy demonstrations.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:12",
+    "segment": "intro",
+    "note": "GloZell introduces herself and talks about her dancing ability."
+   },
+   {
+    "t": "0:36",
+    "segment": "context",
+    "note": "GloZell states she is going to teach the Cat Daddy dance."
+   },
+   {
+    "t": "0:52",
+    "segment": "breakdown",
+    "note": "Counts out 5-6-7-8 and demonstrates the basic movement."
+   },
+   {
+    "t": "1:13",
+    "segment": "breakdown",
+    "note": "Breaks down the wheelchair rolling arm action and footwork."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "Just roll it",
+   "Like you in a wheelchair",
+   "Roll the wheel"
+  ],
+  "metaphors": [
+   "Like you in a wheelchair",
+   "Like you're buckling a seatbelt"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Cat Daddy",
+    "counts": "5-6-7-8",
+    "description": "Roll arms as if pushing a wheelchair while shifting weight and moving hips."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual analogies like the wheelchair and seatbelt"
+   ],
+   "what_hinders": [
+    "Very informal instruction with limited technical breakdown"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:39",
+    "text": "I'm going to teach you how to do that dance, the Cat Daddy."
+   },
+   {
+    "t": "1:14",
+    "text": "Just roll it, like you're rolling in a wheelchair."
+   },
+   {
+    "t": "1:49",
+    "text": "Are you learning? Just go round and round."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 52,
+    "end_s": 57,
+    "topic": "movement",
+    "observation": "Teacher counts 5-6-7-8 and moves arms in a rolling motion while stepping side to side.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching through humorous self-praise and direct comedic engagement with the camera in an outdoor setting."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:03:27Z",
+  "window": {
+   "start_s": 32,
+   "end_s": 512,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:53",
+      "name": "Cat Daddy bounce",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet apart, knees bent, bouncing",
+      "body": "Fists held near hips, shoulders rolling"
+     }
+    ],
+    "pattern": "Bounce in place with knees bent and rolling shoulders, then roll the hips/imaginary wheelchair.",
+    "cannot_tell": "Exact foot placement details (feet partly obscured at times)",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8",
+    "steps": [
+     {
+      "t": "0:52",
+      "name": "Cat Daddy",
+      "counts": "5-6-7-8",
+      "feet": "feet apart, knees bent, weight shifts side to side",
+      "body": "arms bent at elbows, hands in claw shape, moving in circular motion in front of chest"
+     },
+     {
+      "t": "1:13",
+      "name": "Rolling the wheel",
+      "counts": "",
+      "feet": "feet apart, knees bent, weight shifts side to side",
+      "body": "arms extended forward, hands in fists, rotating one over the other as if turning a steering wheel"
+     }
+    ],
+    "pattern": "The dance consists of two main moves, the Cat Daddy and the wheel roll, which are repeated throughout the song.",
+    "cannot_tell": "The video is a performance and not a clear step-by-step tutorial, so the exact breakdown of the steps is inferred from the teacher's movements.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

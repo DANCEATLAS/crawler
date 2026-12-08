@@ -2,7 +2,7 @@
  "slug": "comic-ballet",
  "name": "Comic ballet",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:16Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-11-15T17:12:53Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Comic ballet. 16th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (JfZRX-DNlqI)",
      "Title card: Comic ballet · France · 16th century to present"
     ],
     "music": "theme (30 s)"
@@ -103,7 +103,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (JfZRX-DNlqI)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -688,7 +688,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "JfZRX-DNlqI",
+   "checked_by_vision_model": false,
+   "title": "Ballet Dances|Ballet Opera|Introduction to Ballet for beginers| Ballet Dancers | බැලට් නර්තනය"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -734,17 +738,17 @@
   ],
   "cues": [
    "split your legs",
-   "be completely present",
-   "share weight",
-   "reach into the negative space",
-   "reach with your hands",
-   "lets warm up",
-   "lets start with arms",
-   "shoulders roll",
-   "shoulder pull",
-   "spot running",
-   "swing your elbow back",
-   "punch up punch down"
+   "just be open",
+   "open lungs",
+   "open eyes",
+   "open ears",
+   "open senses",
+   "open and awake",
+   "push three and four",
+   "up seven down eight",
+   "roll six up seven",
+   "keep your feet pointed",
+   "use your core"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -762,7 +766,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -780,6 +784,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ed54580d72434157abc6e033759f3f2a8afa3ff22339f02b3438b5a130e5ebbb",
- "hero_checked": null
+ "input_fingerprint": "29cecbad8c077070c2253974185440cc43356c4f5f9f55974a70824536fc5731",
+ "hero_checked": "fail"
 }

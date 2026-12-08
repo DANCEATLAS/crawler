@@ -2,18 +2,22 @@
  "contract": "da_music_card_v1",
  "slug": "bolero",
  "name": "Bolero",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "held": 9,
+  "one_witness": 9,
+  "missing": 11
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Bolero",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -48,8 +52,13 @@
     120,
     120
    ],
-   "measured": [],
-   "say_otherwise": 0
+   "measured": [
+    88.0,
+    106.0,
+    162.4,
+    178.2
+   ],
+   "say_otherwise": 4
   },
   "meter": {
    "state": "one witness",
@@ -75,7 +84,17 @@
    "state": "missing"
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "held",
+   "value": 4,
+   "witnesses": [
+    "a measure of the sound of 4 recordings by 4 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "e0979cb1-d965-473d-a400-3141e2a86672",
+    "58cdf37a-ceb0-4ed6-8274-c25848d06e01",
+    "1543e71f-68e7-4d9b-ab3d-81fdfde2614a",
+    "39c280ae-cedc-4d51-8007-3c660ad6e37b"
+   ]
   }
  },
  "sound": {
@@ -105,7 +124,19 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "major": 4,
+    "minor": 0,
+    "keys": {
+     "C major": 2,
+     "D major": 1,
+     "G major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 4 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -123,21 +154,257 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "shortest": 180,
+    "middle": 204,
+    "longest": 263
+   },
+   "witnesses": [
+    "the length of 4 real recordings"
+   ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Boléro",
+     "by": null,
+     "year": "1929",
+     "wikidata": "Q327331",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Somos novios",
+     "by": "Armando Manzanero",
+     "year": "1968",
+     "wikidata": "Q3182227",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Nuestro juramento",
+     "by": "Julio Jaramillo",
+     "year": "1957",
+     "wikidata": "Q17082647",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Flores negras",
+     "by": "Pedro Vargas",
+     "year": "1937",
+     "wikidata": "Q48812590",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "No Sé Olvidar",
+     "by": "Alejandro Fernández",
+     "year": "1997",
+     "wikidata": "Q28842785",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Si Tú Supieras",
+     "by": "Alejandro Fernández",
+     "year": "1997",
+     "wikidata": "Q28536741",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Toda una vida",
+     "by": "Pedro Vargas",
+     "year": "1943",
+     "wikidata": "Q46944756",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Yo Nací Para Amarte",
+     "by": "Alejandro Fernández",
+     "year": "1998",
+     "wikidata": "Q29915028",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Preciosa",
+     "by": "Rafael Hernández Marín",
+     "year": "1937",
+     "wikidata": "Q17086129",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "prenda del alma",
+     "by": "Los Lobos",
+     "year": "1929",
+     "wikidata": "Q108511851",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Charlie Zaa",
+     "musicbrainz": "7328abbc-9f15-4004-8bda-64b2597cbd34",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Julio Jaramillo",
+     "musicbrainz": "70a11cff-9bed-46a6-9cc2-e6239191bfce",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Alejandro Fernández",
+     "musicbrainz": "772a8360-e81e-4647-92e2-195c19efddad",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Antonio Machín",
+     "musicbrainz": "3ebec7a6-bed1-47b7-a589-3f60dbdae61a",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Armando Manzanero",
+     "musicbrainz": "3d7f753f-b261-4efc-9785-25c14204c0b1",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Los Lobos",
+     "musicbrainz": "2b9967c7-3246-4658-a561-ded5408dd9af",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Pedro Vargas",
+     "musicbrainz": "6ace31a6-6b63-4f20-be6b-5e1f6b3377ac",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Rubén González",
+     "musicbrainz": "861dbed8-5662-4778-9eca-3abb2245710e",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Willie Colón",
+     "musicbrainz": "f1edfbed-9315-4550-859c-599cc3fdee57",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Chelo Silva",
+     "musicbrainz": "c1f6ef2e-adf2-4e72-89f5-8c24b3a1b57f",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Gilberto Santa Rosa",
+     "musicbrainz": "de13522c-692e-4755-955e-dc931fea4e2b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "José Feliciano",
+     "musicbrainz": "3c004c98-aab6-4b63-a2df-e07c98e73b0a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Olga Guillot",
+     "musicbrainz": "f243f5d1-66ae-41ff-b54d-a825c5d18d6a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Omara Portuondo",
+     "musicbrainz": "d2e06763-1035-4b1a-82c7-b7c08e06ba48",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Agustín Lara",
+     "musicbrainz": "8c8837b1-60cc-4bf4-b9bb-71ad2f757841",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Mis boleros favoritos",
+     "by": null,
+     "year": "2002",
+     "wikidata": "Q5859432",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Puro sentimiento",
+     "by": "Charlie Zaa",
+     "year": "2004",
+     "wikidata": "Q6093403",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Introducing...Rubén González",
+     "by": "Rubén González",
+     "year": "1997",
+     "wikidata": "Q16997237",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Boleros rancheros con la acariciante voz",
+     "by": "Flor Silvestre",
+     "year": "1967",
+     "wikidata": "Q35944030",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Chanchullo",
+     "by": "Rubén González",
+     "year": "2000",
+     "wikidata": "Q30598847",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "Besame Mucho",
@@ -145,15 +412,65 @@
      "musicbrainz": "1c9120a9-bff3-4784-89bb-000523ebe1c4",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Somos novios",
+     "performer": "Armando Manzanero",
+     "musicbrainz": "e0979cb1-d965-473d-a400-3141e2a86672",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Nuestro Juramento",
+     "performer": "Julio Jaramillo",
+     "musicbrainz": "ebcd11a3-c40a-40c1-b55b-0467b80adda1",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Flores negras",
+     "performer": "Pedro Vargas",
+     "musicbrainz": "58cdf37a-ceb0-4ed6-8274-c25848d06e01",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "No sé olvidar",
+     "performer": "Alejandro Fernández",
+     "musicbrainz": "1543e71f-68e7-4d9b-ab3d-81fdfde2614a",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Si tú supieras",
+     "performer": "Alejandro Fernández",
+     "musicbrainz": "84eec81b-9159-4246-9a5b-a0501fab4a07",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Yo Nací Para Amarte",
+     "performer": "Alejandro Fernández",
+     "musicbrainz": "e4b73f9e-e725-415b-9f2b-54a4e09b9374",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Prenda Del Alma",
+     "performer": "Los Lobos",
+     "musicbrainz": "39c280ae-cedc-4d51-8007-3c660ad6e37b",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 6
   }
  },
  "teaching": {
@@ -169,7 +486,14 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -182,5 +506,5 @@
   "the_tradition_is_named": "Cuba, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

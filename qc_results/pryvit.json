@@ -1,9 +1,9 @@
 {
  "slug": "pryvit",
- "qc_at": "2026-11-27T20:13:49Z",
+ "qc_at": "2026-12-08T00:28:46Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.3,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ritual', 'ceremon']"
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "Well-sourced profile of a staged Ukrainian greeting dance tradition. Highly accurate to provided evidence."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "sacred_handled",
-  "judge_score=9.3",
-  "sacred"
+  "judge_score=9.3"
  ],
  "citation": {
   "claims": 7,

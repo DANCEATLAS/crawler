@@ -1,0 +1,158 @@
+{
+ "youtube_id": "2-Om521JK0c",
+ "slug": "ngajat",
+ "dance": "Ngajat",
+ "title": "Belajar tarian ngajat",
+ "channel": "Yeremia Ului",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-08T00:57:42Z",
+ "url": "https://www.youtube.com/watch?v=2-Om521JK0c",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor leads the group in a spacious room while counting aloud and performing the steps alongside the students. They guide the class through practice routines with traditional fans.",
+  "language": "Malay",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Students enter the room holding fans in formation."
+   },
+   {
+    "t": "0:56",
+    "segment": "music_practice",
+    "note": "The group practices the dance movements to music while counting."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "Satu dua tiga empat"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Ngajat basic steps",
+    "counts": "1-8",
+    "description": "Basic footwork and fan movements forming part of the traditional dance sequence."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting by the instructor helps keep the group synchronized."
+   ],
+   "what_hinders": [
+    "There is no close-up breakdown of footwork."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:58",
+    "text": "Satu dua tiga empat lima enam tujuh lapan"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "movement",
+    "observation": "Students enter the room walking in line carrying decorative fans.",
+    "viewpoint": "front",
+    "cannot_infer": "exact footwork details due to distance",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 56,
+    "end_s": 75,
+    "topic": "teaching",
+    "observation": "The group performs synchronized movements facing forward while the instructor counts aloud.",
+    "viewpoint": "front",
+    "cannot_infer": "individual corrections",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Group practice accompanied by rhythmic counting and music without verbal breakdown of steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:03:37Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a dance practice or performance rather than a step-by-step tutorial breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "0:57",
+      "name": "step forward",
+      "counts": "1-2-3-4",
+      "feet": "step forward with right foot, then left, then right, then left",
+      "body": "arms move in a circular motion with fans"
+     },
+     {
+      "t": "1:06",
+      "name": "step back",
+      "counts": "5-6-7-8",
+      "feet": "step back with right foot, then left, then right, then left",
+      "body": "arms move in a circular motion with fans"
+     },
+     {
+      "t": "1:41",
+      "name": "crouch",
+      "counts": "1-2-3-4",
+      "feet": "crouch down with feet apart",
+      "body": "arms move in a circular motion with fans"
+     },
+     {
+      "t": "1:58",
+      "name": "crouch",
+      "counts": "5-6-7-8",
+      "feet": "crouch down with feet apart",
+      "body": "arms move in a circular motion with fans"
+     }
+    ],
+    "pattern": "The dance consists of a sequence of steps forward and back, followed by a sequence of crouching, all with the same arm movements, and it repeats.",
+    "cannot_tell": "The language spoken is not English, and the feet are sometimes partially obscured by the fans.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

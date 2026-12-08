@@ -2,18 +2,25 @@
   "candidate_material": {
     "adaptations": {
       "children": {
-        "avoid": [],
-        "counts": "Not derivable yet",
-        "duration_minutes": "Not derivable yet",
-        "game_version": "Not derivable yet"
+        "avoid": [
+          "Exhausting high-altitude jumps",
+          "Complex partner acrobatics"
+        ],
+        "counts": "Basic 8-count stepping pattern.",
+        "duration_minutes": "3",
+        "game_version": "A playful mirroring game where children mimic bird movements in pairs to traditional brass recordings."
       },
       "derived": true,
       "seniors": {
-        "avoid": [],
-        "counts": "Not derivable yet",
-        "seated_version": "Not derivable yet",
-        "standing_version": "Not derivable yet",
-        "tempo_and_range": "Not derivable yet"
+        "avoid": [
+          "Jumping",
+          "High-impact leaps",
+          "Rapid directional changes"
+        ],
+        "counts": "Simplified 4/4 or steady pulse matching the brass band rhythm.",
+        "seated_version": "Seated upper-body and arm-swaying adaptation maintaining the cheerful carnival rhythm without weight-bearing jumps.",
+        "standing_version": "Supported standing step maintaining a gentle side-to-side weight shift without vertical leaps.",
+        "tempo_and_range": "Reduced tempo and eliminated jumping range to ensure joint safety."
       }
     },
     "interaction_profile": {
@@ -25,50 +32,53 @@
     "movement_profile": {
       "arms_and_hands": "not described in sources",
       "difficulty": "intermediate",
-      "footwork": "Lively, jumping movements",
-      "formation_and_space": "Pairs",
+      "footwork": "Vigorous jumping and energetic stepping",
+      "formation_and_space": "Performed in pairs, moving dynamically across the performance space",
       "hips_and_torso": "not described in sources",
-      "levels_and_jumps": "Frequent jumping",
-      "partnering": "Couple dance",
-      "posture": "Upright and energetic",
+      "levels_and_jumps": "High level featuring frequent athletic jumps",
+      "partnering": "Paired dancers interacting through courtship-inspired choreography",
+      "posture": "not described in sources",
       "signature_moves": [
         {
-          "description": "Choreography representing the courtship of birds.",
-          "name": "Bird courtship mimicry"
+          "description": "High-energy jumps and agile footwork mimicking the mating display and courtship of birds.",
+          "name": "Bird Courtship Leap"
         }
       ],
-      "tempo_feel": "Lively and fast",
+      "tempo_feel": "Very fast, lively, and athletic",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
-        "Brass bands"
+        "Brass bands",
+        "Orchestras"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
-        "lively",
-        "cheerful",
-        "energetic"
+        "Lively",
+        "Cheerful",
+        "Energetic",
+        "Euphoric"
       ],
       "musical_form": "not described in sources",
       "reference_recordings": [],
       "rhythm_pattern": "not described in sources",
-      "sound_description": "Lively and cheerful music typically performed by brass bands.",
-      "tempo_bpm": "not described in sources",
+      "sound_description": "Driven by brass bands and musical groups playing high-energy, cheerful melodies that compel vigorous movement and jumping.",
+      "tempo_bpm": "",
       "vocal_style": "not described in sources"
     },
     "teaching": {
       "basic_steps": [
-        "Vigorous jumping",
-        "Lively footwork in pairs"
+        "Partner pairing formation",
+        "Energetic stepping and rhythmic jumping",
+        "Bird courtship imitation movements"
       ],
-      "formation": "Pairs",
-      "level_notes": "Requires high physical energy due to the jumping nature of the dance.",
-      "rhythm": "not described in sources"
+      "formation": "Couples / pairs of dancers",
+      "level_notes": "Requires high physical endurance due to energetic jumping and fast pace.",
+      "rhythm": "Lively and cheerful carnival tempo"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3b2bbae61af269ac33bbf1fe96ac3332346612941a06ae2cd1fcdcd6847e8b19",
+  "fingerprint": "fa5276e842b77bfcdfe89d359ee6ef155e15c0c2972d2ee59d0f47d3de4f8f16",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -76,9 +86,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "movement: what_to_avoid",
+      "movement: posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact rhythmic meters and tempo ranges utilized by brass orchestras during Huaylas performances in the Mantaro Valley? Evidence needed: Ethnomusicological field recordings and score transcriptions from Junín brass bands."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -102,7 +113,17 @@
   ],
   "music_options": [],
   "name": "Huaylas (Huaylarsh)",
-  "open_questions": [],
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7c45b6c0c8da67a7",
+      "next_evidence": "Ethnomusicological field recordings and score transcriptions from Junín brass bands.",
+      "question": "What are the exact rhythmic meters and tempo ranges utilized by brass orchestras during Huaylas performances in the Mantaro Valley?",
+      "source": "https://en.wikipedia.org/wiki/Dance_in_Peru",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to establish precise musical profiling and composer guidelines."
+    }
+  ],
   "research_file": "research_results/huaylas.json",
   "runtime_active": false,
   "scope": {
@@ -119,7 +140,7 @@
     "https://es.wikipedia.org/wiki/Danzas_del_Perú",
     "https://fr.wikipedia.org/wiki/Danses_péruviennes"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/gb3gTOVk3WA.json",

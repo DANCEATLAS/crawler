@@ -1,10 +1,10 @@
 {
  "slug": "bele",
- "name": "Bele",
+ "name": "Bèlè",
  "pack_version": "e2",
- "built_at": "2026-11-21T19:39:47Z",
- "researched_at": "2026-11-14T17:20:10Z",
- "qc_score": 9.45,
+ "built_at": "2026-12-08T02:55:08Z",
+ "researched_at": "2026-11-22T19:29:16Z",
+ "qc_score": 9.25,
  "status": "draft",
  "release_status": "not_validated",
  "sacred": false,
@@ -45,31 +45,31 @@
    "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
   },
   "instructor": {
-   "persona": "A knowledgeable elder from a bélé community, warm and encouraging, emphasizing cultural respect and musicality",
+   "persona": "A 'Bwatè' or elder from the Saint-Marie region, emphasizing community and the 'spirit of the mornes'.",
    "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
   },
   "pronunciation": [
-   "Bele",
+   "Bèlè",
    "bel-air",
    "belair",
-   "bèlè",
-   "fine-air"
+   "fine-air",
+   "bélé"
   ]
  },
  "episode_1": {
-  "title": "Meet Bele",
+  "title": "Meet Bèlè",
   "scenes": [
    {
     "code": "hook",
     "title": "Cold open",
     "duration_s": 35,
     "narration": [
-     "Bele: The Heartbeat of Caribbean Creole Culture",
-     "This is Bele. Afro-Creole 18th century to present."
+     "The Drum You Ride Like a Horse",
+     "This is Bèlè. 18th century to present."
     ],
     "on_screen": [
      "Hero video, first 10 seconds (wz_3f_5VnpI)",
-     "Title card: Bele · Martinique, Dominica, Trinidad and Tobago, Saint Lucia, Grenada, Guadeloupe, Haiti · Afro-Creole 18th century to present"
+     "Title card: Bèlè · Martinique, Dominica, Trinidad and Tobago, Saint Lucia · 18th century to present"
     ],
     "music": "theme (30 s)"
    },
@@ -78,13 +78,13 @@
     "title": "Where and when",
     "duration_s": 70,
     "narration": [
-     "Bele originated from African fertility dances brought to the Caribbean by enslaved peoples and evolved through plantation-era social life.",
-     "It is considered possibly the oldest Creole dance in the French West Indies.",
-     "In Martinique, it developed among the 'Nouveaux Libres' (freed slaves) in rural areas called mornes between 1860 and 1960, symbolizing social values like mutual aid and resistance."
+     "Bèlè originated from West African mating and fertility festivals, particularly from Benin.",
+     "In the Caribbean, it evolved through the 'Habitations' (plantations) where enslaved people adapted African movements to their new environment.",
+     "In Martinique, it became the cultural signature of the 'Nouveaux Libres' after 1848, who used the dance to define a new social order based on mutual aid (coup de main) in the rural mornes."
     ],
     "on_screen": [
-     "Map: Martinique, Dominica, Trinidad and Tobago, Saint Lucia, Grenada, Guadeloupe, Haiti · Caribbean",
-     "Image — MISSING"
+     "Map: Martinique, Dominica, Trinidad and Tobago, Saint Lucia · Caribbean",
+     "Image 1 with attribution"
     ],
     "music": "underscore"
    },
@@ -93,13 +93,13 @@
     "title": "When it is danced",
     "duration_s": 60,
     "narration": [
-     "Bele is performed during social celebrations, full moon nights, funeral wakes (lavèyé), and work-related gatherings.",
-     "It embodies social values of solidarity, mutual aid, and cultural resistance.",
-     "The dance and music serve as a medium for community bonding, storytelling, and expressing life events such as fertility, mourning, and joy.",
+     "Bèlè is performed for diverse life events, including holidays (Easter, Christmas), Independence Day, and funerals.",
+     "It carries deep meanings of 'don contre don' (gift for a gift), cultural resistance, and social solidarity.",
+     "It is a 'way of being together' that links the history of slavery to the contemporary search for Creole autonomy.",
      "Today it is a living tradition."
     ],
     "on_screen": [
-     "Footage: File:Kostel v České Bělé.webm (https://upload.wikimedia.org/wikipedia/commons/9/92/Kostel_v_%C4%8Cesk%C3%A9_B%C4%9Bl%C3%A9.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+     "Footage — MISSING (use images)"
     ],
     "music": "underscore"
    },
@@ -108,32 +108,33 @@
     "title": "Watch it",
     "duration_s": 75,
     "narration": [
-     "Watch for Cavalier display, Dam response, Joint wild dance."
+     "The dance is a structured courtship between a male 'kavalyé' and a female 'danm'.",
+     "It often begins with a grand entrance and ceremonious bows.",
+     "The male dancer displays his prowess through vigorous movements, followed by the female's response.",
+     "Watch for Cavalier's Prowess, The Dialogue."
     ],
     "on_screen": [
      "Hero video full screen, 30–45 s (wz_3f_5VnpI)",
      "Captions name each signature move as it appears",
-     "Formation: Danced by a male-female couple in front of musicians and audience, often in a circle or open space"
+     "Formation: Dancers move within a circle of spectators or a square formation; involves grand entrances and exits."
     ],
-    "music": "diegetic (the video's own sound), underscore under narration",
-    "needs": [
-     "how_it_is_danced"
-    ]
+    "music": "diegetic (the video's own sound), underscore under narration"
    },
    {
     "code": "music",
     "title": "Listen",
     "duration_s": 70,
     "narration": [
-     "The music centers on the bélé drum, a large tambour played with hands, accompanied by the tibwa—two wooden sticks striking a bamboo mounted on a stand—and the chacha (maracas).",
-     "The tibwa maintains a steady rhythmic pattern, while the drum marks accents and improvises.",
-     "Listen for the bélé drum (large tambour), tibwa (two wooden sticks on bamboo), chacha (maracas).",
-     "The pulse is not explicitly described, implied complex Caribbean rhythms."
+     "The primary instrument is the 'tanbou bèlè', a conical drum made from oak or chestnut staves (often from rum barrels).",
+     "It is accompanied by 'ti-bwa' (two wooden sticks played on the drum's shell or a bamboo stand) and 'chacha' (maracas).",
+     "Listen for the Tanbou bèlè (conical drum), Ti-bwa (wooden sticks), Chacha (maracas), Tingting (triangle - Dominica).",
+     "The pulse is Usually 2/4 or 4/4 with heavy syncopation..",
+     "A deep, earthy drum sound modified by the player's heel, accompanied by the sharp, metallic-like clack of wooden sticks on bamboo and the dry rattle of maracas."
     ],
     "on_screen": [
      "Instrument names on screen as each is mentioned",
-     "Verified recording — MISSING",
-     "Waveform or rhythm-pattern graphic: Tibwa plays a basic repeating pattern on bamboo; bélé drum marks accents and improvises"
+     "Listen later: Bèlè recordings — Edmond Mondésir",
+     "Waveform or rhythm-pattern graphic: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising."
     ],
     "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
     "needs": [
@@ -145,12 +146,12 @@
     "title": "The costume and the setting",
     "duration_s": 60,
     "narration": [
-     "In Trinidad, female dancers wear plain underskirts with bright, flowing overskirts and matching headpieces, while male costumes are simpler with subtle references to female attire.",
-     "Performances occur during full moon evenings, funeral wakes, holidays, and festivals such as Easter and Independence Day.",
-     "The setting is communal, often outdoors or in social halls, with musicians, dancers, and audience forming an interactive circle or open space."
+     "In Trinidad, female dancers wear bright, flowy over-skirts over plain underskirts, often with matching headpieces.",
+     "In Martinique and Dominica, the setting is traditionally outdoors under a full moon or during 'swaré bèlè' gatherings.",
+     "The dance is also central to 'lavèyé' (funeral wakes) and patron saint festivals like Fèt St.-Pierre."
     ],
     "on_screen": [
-     "Images — MISSING",
+     "Image gallery: 2 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
     "music": "underscore",
@@ -163,27 +164,25 @@
     "title": "The people",
     "duration_s": 60,
     "narration": [
-     "Variants exist across Caribbean islands: Dominica's bélé includes dances like bélé soté and bélé priòrité; Martinique's bèlè features bèlè dous and gran bèlè; Saint Lucia's bèlè includes bélè anlè and bélè matjé; Trinidad has over 14 types including Grand bélé and Congo bélé.",
-     "Bele descends from West African fertility dances, blended with European court dance elements and Caribbean cultural influences from the plantation era."
+     "The sources name Dartagnan Laport and Sully Cally as the most recognized master makers of the bèlè drum.",
+     "Edmond Mondésir is noted as a significant figure in the music's modern history.",
+     "Variants include Martinique's 'gran bèlè' and 'bèlè pitjè'; Dominica's 'bélé soté' and 'bélé djouba'; St. Lucia's 'bèlè anlawis' (the only non-responsorial form); and Trinidad's 'Congo bélé' and 'Grand bélé'.",
+     "Bèlè is the ancestor of several Martiniquan styles, including 'chouval bwa' and 'biguine', and has significantly influenced the development of modern 'zouk'."
     ],
     "on_screen": [
      "Names on screen as they are spoken",
      "Variant names as a small list"
     ],
-    "music": "underscore",
-    "needs": [
-     "notable_figures"
-    ]
+    "music": "underscore"
    },
    {
     "code": "family",
     "title": "Family tree",
     "duration_s": 40,
     "narration": [
-     "Bele is child of biguine: Bélé is the origin of biguine, a popular Martiniquan music and dance style.",
-     "Bele is child of chouval bwa: Chouval bwa evolved from bélé rhythms and instrumentation.",
-     "Bele is influence of zouk: Bélé influenced the development of zouk music and dance.",
-     "Bele is shares music of kompa: Kompa shares Caribbean rhythmic elements with bélé."
+     "Bèlè is influence of Quadrille: Bèlè incorporates the square formation and courtly bows of the European quadrille.",
+     "Bèlè is parent of Biguine: Bèlè is a direct ancestor of the Martiniquan biguine style.",
+     "Bèlè is influence of Zouk: The rhythmic structures of bèlè exerted a significant influence on modern zouk music."
     ],
     "on_screen": [
      "Graph: the connections with their relation labels"
@@ -195,9 +194,9 @@
     "title": "Try one step",
     "duration_s": 60,
     "narration": [
-     "Before we go, one step. Cavalier initiates with a display of dance skill",
-     "Dam responds with a reactive movement",
-     "Count it: count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars.",
+     "Before we go, one step. Grand entrance: The Cavalier and Dam enter the space with ceremonious bows to the musicians and audience.",
+     "Cavalier's Solo: The male dancer performs vigorous, rhythmic steps to demonstrate strength and prowess.",
+     "Count it: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -211,7 +210,7 @@
     "title": "Until next time",
     "duration_s": 25,
     "narration": [
-     "Explore how Bele dance and music unite communities through rhythm, courtship, and history across the Caribbean.",
+     "Discover the bèlè, the heartbeat of the Caribbean hills where African fertility rites and French courtly bows merged into a dance of survival and joy.",
      "Sources: 3 references are listed with the profile."
     ],
     "on_screen": [
@@ -226,17 +225,17 @@
   {
    "chapter": 1,
    "title": "First steps",
-   "goal": "Learn basic courtship steps and call-and-response singing",
-   "level": "Beginner",
+   "goal": "Master the Ti-Bwa rhythm",
+   "level": "1",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 1 — First steps. Today: Learn basic courtship steps and call-and-response singing.",
-      "Level: Beginner. Difficulty of the dance overall: Intermediate.",
-      "Your instructor: A knowledgeable elder from a bélé community, warm and encouraging, emphasizing cultural respect and musicality"
+      "Chapter 1 — First steps. Today: Master the Ti-Bwa rhythm.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A 'Bwatè' or elder from the Saint-Marie region, emphasizing community and the 'spirit of the mornes'."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -248,9 +247,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, elegant posture reflecting French ballroom influence combined with African groundedness",
-      "Graceful sweeping gestures and ceremonious bows",
-      "Expressive, reflecting African dance influences"
+      "Upright but flexible, allowing for sudden rhythmic shifts and hip movements.",
+      "Used for balance and expression; women often use their hands to manipulate and flow their over-skirts.",
+      "Active and rhythmic, particularly in the 'wilder' sections of the dance."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -262,8 +261,8 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars. The meter is not explicitly described, implied complex Caribbean rhythms.",
-      "Rhythm pattern: Tibwa plays a basic repeating pattern on bamboo; bélé drum marks accents and improvises.",
+      "Count: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars. The meter is Usually 2/4 or 4/4 with heavy syncopation..",
+      "Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising..",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -280,16 +279,17 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Cavalier initiates with a display of dance skill",
-      "Step 2: Dam responds with a reactive movement",
-      "Drill: Practice cavalier’s initial display"
+      "Step 1: Grand entrance: The Cavalier and Dam enter the space with ceremonious bows to the musicians and audience.",
+      "Step 2: Cavalier's Solo: The male dancer performs vigorous, rhythmic steps to demonstrate strength and prowess.",
+      "Footwork from the sources: A mix of graceful gliding steps (influenced by French court dance) and grounded, rhythmic African-style stepping.",
+      "Drill: Clapping the basic 4/4 syncopated pattern"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars",
+     "counts": "count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars",
      "repetitions": 3
     },
     {
@@ -297,15 +297,15 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Step 3: Alternating turns between cavalier and dam",
-      "Step 4: Joint vigorous dance in the climax",
-      "Drill: Practice dam’s reactive steps"
+      "Step 3: Dam's Response: The female dancer reacts with graceful, gliding steps and sweeping skirt movements.",
+      "Step 4: Dialogue: The couple dances toward and away from each other, mimicking a courtship ritual.",
+      "Drill: Walking in time with the 'ti-bwa' pulse"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars",
+     "counts": "count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars",
      "repetitions": 3
     },
     {
@@ -316,7 +316,7 @@
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
       "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Sing simple call-and-response phrases"
+      "Drill: Basic 'Dam' gliding step"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -329,13 +329,17 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid disrespecting the call-and-response structure Avoid inappropriate imitation of sacred or ritual dances"
+      "Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm.",
+      "For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -343,7 +347,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars.",
+      "Count-in: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -357,8 +361,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Learn basic courtship steps and call-and-response singing.",
-      "Bele is performed during social celebrations, full moon nights, funeral wakes (lavèyé), and work-related gatherings.",
+      "You can now: Master the Ti-Bwa rhythm.",
+      "Bèlè is performed for diverse life events, including holidays (Easter, Christmas), Independence Day, and funerals.",
       "Next: Chapter 2."
      ],
      "on_screen": [
@@ -372,17 +376,17 @@
   {
    "chapter": 2,
    "title": "Building the dance",
-   "goal": "Coordinate dance with tibwa rhythm and drum accents",
-   "level": "Intermediate",
+   "goal": "The Courtship Dialogue",
+   "level": "2",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 2 — Building the dance. Today: Coordinate dance with tibwa rhythm and drum accents.",
-      "Level: Intermediate. Difficulty of the dance overall: Intermediate.",
-      "Your instructor: A knowledgeable elder from a bélé community, warm and encouraging, emphasizing cultural respect and musicality"
+      "Chapter 2 — Building the dance. Today: The Courtship Dialogue.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A 'Bwatè' or elder from the Saint-Marie region, emphasizing community and the 'spirit of the mornes'."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -394,9 +398,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, elegant posture reflecting French ballroom influence combined with African groundedness",
-      "Graceful sweeping gestures and ceremonious bows",
-      "Expressive, reflecting African dance influences"
+      "Upright but flexible, allowing for sudden rhythmic shifts and hip movements.",
+      "Used for balance and expression; women often use their hands to manipulate and flow their over-skirts.",
+      "Active and rhythmic, particularly in the 'wilder' sections of the dance."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -408,8 +412,8 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars. The meter is not explicitly described, implied complex Caribbean rhythms.",
-      "Rhythm pattern: Tibwa plays a basic repeating pattern on bamboo; bélé drum marks accents and improvises.",
+      "Count: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars. The meter is Usually 2/4 or 4/4 with heavy syncopation..",
+      "Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising..",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -426,15 +430,15 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Graceful sweeping and gliding steps",
-      "Drill: Follow tibwa basic pattern"
+      "Step 1: The Wildest Part: A high-tempo finale where both dancers perform intense, synchronized rhythmic movements.",
+      "Drill: Practicing the ceremonious bow"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars",
+     "counts": "count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars",
      "repetitions": 3
     },
     {
@@ -442,16 +446,16 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Cavalier display: Male dancer shows off skill and courtship prowess",
-      "Dam response: Female dancer reacts to cavalier's movements",
-      "Drill: Respond to drum improvisations"
+      "Cavalier's Prowess: A solo display of strength and rhythmic complexity by the male dancer.",
+      "The Dialogue: A back-and-forth sequence where dancers mimic mating and courtship.",
+      "Drill: The 'call and response' movement between partners"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars",
+     "counts": "count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars",
      "repetitions": 3
     },
     {
@@ -462,7 +466,7 @@
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
       "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Practice partner interaction timing"
+      "Drill: Coordinating skirt movements with footwork"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -475,13 +479,17 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid disrespecting the call-and-response structure Avoid inappropriate imitation of sacred or ritual dances"
+      "Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm.",
+      "For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -489,8 +497,8 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars.",
-      "Full tempo, the whole sequence, twice. Formation: Danced by a male-female couple in front of musicians and audience, often in a circle or open space"
+      "Count-in: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Dancers move within a circle of spectators or a square formation; involves grand entrances and exits."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -503,7 +511,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Coordinate dance with tibwa rhythm and drum accents.",
+      "You can now: The Courtship Dialogue.",
+      "The sources name Dartagnan Laport and Sully Cally as the most recognized master makers of the bèlè drum.",
       "Next: Chapter 3."
      ],
      "on_screen": [
@@ -517,17 +526,17 @@
   {
    "chapter": 3,
    "title": "Dancing it fully",
-   "goal": "Improvise within the bélé dialogue and engage audience",
-   "level": "Advanced",
+   "goal": "The High-Intensity Finale",
+   "level": "3",
    "scenes": [
     {
      "code": "welcome",
      "title": "Welcome",
      "duration_s": 45,
      "narration": [
-      "Chapter 3 — Dancing it fully. Today: Improvise within the bélé dialogue and engage audience.",
-      "Level: Advanced. Difficulty of the dance overall: Intermediate.",
-      "Your instructor: A knowledgeable elder from a bélé community, warm and encouraging, emphasizing cultural respect and musicality"
+      "Chapter 3 — Dancing it fully. Today: The High-Intensity Finale.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A 'Bwatè' or elder from the Saint-Marie region, emphasizing community and the 'spirit of the mornes'."
      ],
      "on_screen": [
       "Instructor front view, name of the chapter, the three things you will learn"
@@ -539,9 +548,9 @@
      "title": "Body and posture",
      "duration_s": 60,
      "narration": [
-      "Upright, elegant posture reflecting French ballroom influence combined with African groundedness",
-      "Graceful sweeping gestures and ceremonious bows",
-      "Expressive, reflecting African dance influences"
+      "Upright but flexible, allowing for sudden rhythmic shifts and hip movements.",
+      "Used for balance and expression; women often use their hands to manipulate and flow their over-skirts.",
+      "Active and rhythmic, particularly in the 'wilder' sections of the dance."
      ],
      "on_screen": [
       "Instructor front then side view; freeze-frame on validated posture"
@@ -553,8 +562,8 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars. The meter is not explicitly described, implied complex Caribbean rhythms.",
-      "Rhythm pattern: Tibwa plays a basic repeating pattern on bamboo; bélé drum marks accents and improvises.",
+      "Count: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars. The meter is Usually 2/4 or 4/4 with heavy syncopation..",
+      "Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising..",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -571,16 +580,16 @@
      "title": "Step A — slowly",
      "duration_s": 150,
      "narration": [
-      "Step 1: Joint vigorous dance in the climax",
-      "Step 2: Graceful sweeping and gliding steps",
-      "Drill: Create personal dance variations"
+      "Step 1: Dialogue: The couple dances toward and away from each other, mimicking a courtship ritual.",
+      "Step 2: The Wildest Part: A high-tempo finale where both dancers perform intense, synchronized rhythmic movements.",
+      "Drill: Increasing tempo while maintaining grounded steps"
      ],
      "on_screen": [
       "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars",
+     "counts": "count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars",
      "repetitions": 3
     },
     {
@@ -588,15 +597,16 @@
      "title": "Step B — the next layer",
      "duration_s": 150,
      "narration": [
-      "Joint wild dance: Both dancers perform vigorous movements together",
-      "Drill: Lead call-and-response singing"
+      "Cavalier's Prowess: A solo display of strength and rhythmic complexity by the male dancer.",
+      "The Dialogue: A back-and-forth sequence where dancers mimic mating and courtship.",
+      "Drill: Responding to the drum's improvisational highlights"
      ],
      "on_screen": [
       "Instructor front and back view; slow, then half tempo",
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars",
+     "counts": "count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars",
      "repetitions": 3
     },
     {
@@ -607,7 +617,7 @@
       "Step A, then Step B, without stopping. Slow first.",
       "Now half tempo. Now full tempo.",
       "Mirror: the instructor faces you and mirrors, so your right is your right.",
-      "Drill: Interact dynamically with drummer"
+      "Drill: The 'wild' synchronized finish"
      ],
      "on_screen": [
       "Split screen: front view / back view",
@@ -620,13 +630,17 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Avoid disrespecting the call-and-response structure Avoid inappropriate imitation of sacred or ritual dances"
+      "Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count."
      ],
      "on_screen": [
-      "Side-by-side: source-supported correction"
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle."
      ],
      "music": "silence",
-     "options": [],
+     "options": [
+      "Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm.",
+      "For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle."
+     ],
      "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
@@ -634,8 +648,8 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars.",
-      "Full tempo, the whole sequence, twice. Formation: Danced by a male-female couple in front of musicians and audience, often in a circle or open space"
+      "Count-in: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Dancers move within a circle of spectators or a square formation; involves grand entrances and exits."
      ],
      "on_screen": [
       "Wide shot, instructor and two students",
@@ -648,8 +662,8 @@
      "title": "Recap",
      "duration_s": 40,
      "narration": [
-      "You can now: Improvise within the bélé dialogue and engage audience.",
-      "Bele descends from West African fertility dances, blended with European court dance elements and Caribbean cultural influences from the plantation era.",
+      "You can now: The High-Intensity Finale.",
+      "Bèlè is the ancestor of several Martiniquan styles, including 'chouval bwa' and 'biguine', and has significantly influenced the development of modern 'zouk'.",
       "You know the dance. Go and dance it with people."
      ],
      "on_screen": [
@@ -666,25 +680,28 @@
   "rights_status": "not_assessed",
   "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
   "tempo_bpm": null,
-  "meter": "not explicitly described, implied complex Caribbean rhythms",
-  "rhythm_pattern": "Tibwa plays a basic repeating pattern on bamboo; bélé drum marks accents and improvises",
+  "meter": "Usually 2/4 or 4/4 with heavy syncopation.",
+  "rhythm_pattern": "A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising.",
   "instruments": [
-   "bélé drum (large tambour)",
-   "tibwa (two wooden sticks on bamboo)",
-   "chacha (maracas)"
+   "Tanbou bèlè (conical drum)",
+   "Ti-bwa (wooden sticks)",
+   "Chacha (maracas)",
+   "Tingting (triangle - Dominica)"
   ],
-  "vocal_style": "Call-and-response between lead singer (chantwèl) and chorus (lavwa), with audience participation",
-  "musical_form": "Entry of singer and chorus, followed by tibwa rhythm, then bélé drum, then dancers",
+  "vocal_style": "Call-and-response; lead singer (chantwèl) with a responsorial chorus (lavwa).",
+  "musical_form": "Introductory vocal call, followed by percussion entry, then structured dance sections.",
   "mood": [
-   "hypnotic",
-   "dialogic",
-   "mesmerizing",
+   "enchanting",
+   "rhythmic",
+   "communal",
    "sensual",
-   "communicative"
+   "resistant"
   ],
-  "sound_description": null,
-  "listen_before_composing": [],
-  "prompt": "Original instrumental composition in the musical world of Bele (Martinique, Dominica, Trinidad and Tobago, Saint Lucia, Grenada, Guadeloupe, Haiti). Meter not explicitly described, implied complex Caribbean rhythms. Rhythm pattern: Tibwa plays a basic repeating pattern on bamboo; bélé drum marks accents and improvises. Instruments: bélé drum (large tambour), tibwa (two wooden sticks on bamboo), chacha (maracas). Vocal style: Call-and-response between lead singer (chantwèl) and chorus (lavwa), with audience participation. Form: Entry of singer and chorus, followed by tibwa rhythm, then bélé drum, then dancers. Mood: hypnotic, dialogic, mesmerizing, sensual, communicative. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "sound_description": "A deep, earthy drum sound modified by the player's heel, accompanied by the sharp, metallic-like clack of wooden sticks on bamboo and the dry rattle of maracas.",
+  "listen_before_composing": [
+   "Bèlè recordings — Edmond Mondésir"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bèlè (Martinique, Dominica, Trinidad and Tobago, Saint Lucia). Meter Usually 2/4 or 4/4 with heavy syncopation.. Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising.. Instruments: Tanbou bèlè (conical drum), Ti-bwa (wooden sticks), Chacha (maracas), Tingting (triangle - Dominica). Vocal style: Call-and-response; lead singer (chantwèl) with a responsorial chorus (lavwa).. Form: Introductory vocal call, followed by percussion entry, then structured dance sections.. Mood: enchanting, rhythmic, communal, sensual, resistant. It should sound like this: A deep, earthy drum sound modified by the player's heel, accompanied by the sharp, metallic-like clack of wooden sticks on bamboo and the dry rattle of maracas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
   "tracks": [
    {
     "id": "theme",
@@ -726,8 +743,11 @@
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
    "restricted_attire": true,
-   "from_sources": "In Trinidad, female dancers wear plain underskirts with bright, flowing overskirts and matching headpieces, while male costumes are simpler with subtle references to female attire. Performances occur during full moon evenings, funeral wakes, holidays, and festivals such as Easter and Independence Day. The setting is communal, often outdoors or in social halls, with musicians, dancers, and audience forming an interactive circle or open space.",
-   "reference_images": [],
+   "from_sources": "In Trinidad, female dancers wear bright, flowy over-skirts over plain underskirts, often with matching headpieces. In Martinique and Dominica, the setting is traditionally outdoors under a full moon or during 'swaré bèlè' gatherings. The dance is also central to 'lavèyé' (funeral wakes) and patron saint festivals like Fèt St.-Pierre.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFanm-b%C3%A8l%C3%A8-2.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AFanm-b%C3%A8l%C3%A8-3.jpg"
+   ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
     "no caricature, no exaggeration, no mixing of regions or eras",
@@ -735,69 +755,35 @@
     "credits name the tradition and the sources of the reconstruction"
    ]
   },
-  "images": [],
-  "footage": [
+  "images": [
    {
-    "title": "File:Kostel v České Bělé.webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Kostel_v_%C4%8Cesk%C3%A9_B%C4%9Bl%C3%A9.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "year": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Fanm-b%C3%A8l%C3%A8-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Fanm-b%C3%A8l%C3%A8-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Nissou.Barst / Wikimedia Commons / CC BY-SA 4.0",
     "license": "CC BY-SA 4.0",
-    "attribution": "Pohled 111 / Wikimedia Commons / CC BY-SA 4.0"
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFanm-b%C3%A8l%C3%A8-2.jpg",
+    "description": "Photo of a \"bèlè\" dancer taken in Martinique. The \"bèlè\" is a traditional dance of ours, symbol of strength because created by the slaves, it allows us to express feelings, to share, to communicate."
    },
    {
-    "title": "File:Padhana o bele.webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Padhana_o_bele.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "year": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Fanm-b%C3%A8l%C3%A8-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/Fanm-b%C3%A8l%C3%A8-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Nissou.Barst / Wikimedia Commons / CC BY-SA 4.0",
     "license": "CC BY-SA 4.0",
-    "attribution": "Kavitha Ganesh / Wikimedia Commons / CC BY-SA 4.0"
-   },
-   {
-    "title": "File:Yenel the kabithe o bele - Made with Clipchamp.webm",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Yenel_the_kabithe_o_bele_-_Made_with_Clipchamp.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "year": null,
-    "license": "CC BY-SA 4.0",
-    "attribution": "Babitha Shetty / Wikimedia Commons / CC BY-SA 4.0"
-   },
-   {
-    "title": "(Hebrew, tune of \"Ele bele\") — Semyon Semyonovich Krotsh, Kolomyya 2005",
-    "url": "https://archive.org/details/aheym-song-0398-krotsh-hebrew-tune-of-ele-bele",
-    "year": 2005,
-    "license": "unknown (Internet Archive)",
-    "attribution": "Internet Archive"
-   },
-   {
-    "title": "Destructoid 13: Black Ops on Wii, Kobe and Kimmel fight terrorists, Super Meat Boy Charity, and Naked Dancing!",
-    "url": "https://archive.org/details/Destructoid_13",
-    "year": 2010,
-    "license": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
-    "attribution": "Internet Archive"
-   },
-   {
-    "title": "Oral Histories of UCLA Ethnomusicology: Hazel Chung Hood",
-    "url": "https://archive.org/details/hazel-chung-hood",
-    "year": 2024,
-    "license": "unknown (Internet Archive)",
-    "attribution": "Internet Archive"
-   },
-   {
-    "title": "Neverwinter In Tha Club",
-    "url": "https://archive.org/details/NeverwinterInThaClub",
-    "year": 2015,
-    "license": "unknown (Internet Archive)",
-    "attribution": "Internet Archive"
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFanm-b%C3%A8l%C3%A8-3.jpg",
+    "description": "The \"bèlè\" is a music and traditional dance of Martinique, symbol of strength created by the slaves. It allows us to express feelings, to share, to communicate. It is played with a \"tambou bèlè\" (visible in the photo), \"ti-bwa\", a singer and \"lavwa dèyè\" who are those who respond to the one who sings"
    }
   ],
+  "footage": [],
   "motifs": [
-   "Large bélé drum",
-   "Tibwa sticks striking bamboo",
-   "Colorful flowing skirts",
-   "Full moon night setting",
-   "Call-and-response singing groups"
+   "The full moon",
+   "The heel of the foot on the drum skin",
+   "Flowing colorful over-skirts",
+   "Bamboo sticks (ti-bwa)"
   ],
-  "costume_notes": "In Trinidad, female dancers wear plain underskirts with bright, flowing overskirts and matching headpieces, while male costumes are simpler with subtle references to female attire. Performances occur during full moon evenings, funeral wakes, holidays, and festivals such as Easter and Independence Day. The setting is communal, often outdoors or in social halls, with musicians, dancers, and audience forming an interactive circle or open space.",
-  "setting_notes": "Bele is performed during social celebrations, full moon nights, funeral wakes (lavèyé), and work-related gatherings. It embodies social values of solidarity, mutual aid, and cultural resistance. The dance and music serve as a medium for community bonding, storytelling, and expressing life events such as fertility, mourning, and joy. In Martinique, it is linked to the identity of the 'Nouveaux Libres' and rural peasantry, symbolizing freedom and cultural continuity.",
+  "costume_notes": "In Trinidad, female dancers wear bright, flowy over-skirts over plain underskirts, often with matching headpieces. In Martinique and Dominica, the setting is traditionally outdoors under a full moon or during 'swaré bèlè' gatherings. The dance is also central to 'lavèyé' (funeral wakes) and patron saint festivals like Fèt St.-Pierre.",
+  "setting_notes": "Bèlè is performed for diverse life events, including holidays (Easter, Christmas), Independence Day, and funerals. It carries deep meanings of 'don contre don' (gift for a gift), cultural resistance, and social solidarity. It is a 'way of being together' that links the history of slavery to the contemporary search for Creole autonomy.",
   "map": {
-   "country": "Martinique, Dominica, Trinidad and Tobago, Saint Lucia, Grenada, Guadeloupe, Haiti",
+   "country": "Martinique, Dominica, Trinidad and Tobago, Saint Lucia",
    "region": "Caribbean",
    "coords": null
   },
@@ -808,9 +794,9 @@
   ]
  },
  "teaching_formula": {
-  "source": "65 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 65,
-  "counting": "count the not explicitly described, implied complex Caribbean rhythms bar out loud, then in pairs of bars",
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
+  "counting": "count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
    "views used by most teachers: front, back, side",
@@ -819,26 +805,25 @@
   ],
   "cues": [
    "1-2-3-4",
-   "un dos tres",
    "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
    "5-6-7-8",
-   "1-2-left",
-   "2-2-right",
-   "step in front",
-   "step behind",
-   "levanto los talones hasta atrs",
-   "doble golpe con mi pie",
-   "pisada con toda la planta del pie",
-   "sin elevarme tanto"
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "full_demo",
-   "warmup",
    "breakdown",
-   "slow_practice",
+   "full_demo",
+   "follow_along",
    "music_practice",
    "recap"
   ],
@@ -848,17 +833,16 @@
   "tempo (bpm)",
   "a verified recording to listen to",
   "licensed images (3 needed)",
-  "the how-it-is-danced section",
-  "notable figures"
+  "licensed reference footage"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/B%C3%A9l%C3%A9",
   "https://www.wikidata.org/wiki/Q2929369",
   "https://fr.wikipedia.org/wiki/Bèlè"
  ],
- "claims_verified": 8,
- "claims": 8,
+ "claims_verified": 6,
+ "claims": 6,
  "polished": false,
- "input_fingerprint": "bc6cdfb884e4b9006eeb7d38961886d9c1ac644b1a6ebade7aa368da0669b07f",
+ "input_fingerprint": "d68731644823a46b371815da77a72a6df37d360481a6b1083b1e6885efbbf4d7",
  "hero_checked": "pass"
 }

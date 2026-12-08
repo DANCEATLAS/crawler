@@ -1,8 +1,8 @@
 # Merak dance — episode pack
 
-*Status: draft · built 2026-12-06 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed reference footage; the how-it-is-danced section; the music & instruments section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the music & instruments section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Sundanese classical dance instructor familiar with the Tjeje Soemantri choreographic repertoire.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Created in 1950s West Java by Raden Tjeje Soemantri, Tari Merak blends peafowl displays with classical Sundanese movements to welcome guests.
 NARRATION: This is Merak dance. 1950s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (nnvjLodpVQY)
 ON SCREEN: Title card: Merak dance · Indonesia · 1950s
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Peacock feather display.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (nnvjLodpVQY)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced
@@ -277,7 +277,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'nnvjLodpVQY', 'checked_by_vision_model': True, 'title': 'LISTRA UNPAR - Tari Merak @ Indonesian Cultural Night Athens Greece 2014'}
 Images: 7 licensed — Daryn Nakhuda from Seattle, US / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Vaikoovery / Wikimedia Commons / CC BY 3.0 (CC BY 3.0); whyyan / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Marcin Konsek / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Yuriandrian85 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Embroidered wings spreading across stage lights, Peacock crown and ornate headpieces, Synchronized sweeping movements reminiscent of opening tail feathers
@@ -290,6 +290,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
+Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core
 
 Sources (2): https://en.wikipedia.org/wiki/Peacock_dance; https://www.wikidata.org/wiki/Q12519980

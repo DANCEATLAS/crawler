@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:39:38Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a Serbian kolo dance performed in a line formation",
+    "why": "The video shows a Serbian folk dance in a line/circle formation, which matches the description of Vranjanka as a Serbian kolo.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

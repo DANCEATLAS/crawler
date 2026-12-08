@@ -1,13 +1,79 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used to wield ritual props (tori-mono) such as bells, fans, or bamboo canes.",
+      "difficulty": "advanced",
+      "footwork": "Slow circular movement (mai) followed by quick leaping and jumping (odori).",
+      "formation_and_space": "Performed on a square stage (kagura-den) or in a courtyard around a bonfire.",
+      "hips_and_torso": "Involved in 'chinkon' (shaking the spirit) through rhythmic vibration or procession.",
+      "levels_and_jumps": "Low, grounded walking in mai; high leaps and jumps in odori.",
+      "partnering": "Usually solo or group-based dialogue; no partner contact described.",
+      "posture": "Stresses quiet and elegance in the initial phase; transitions to high-energy activation.",
+      "signature_moves": [
+        {
+          "description": "Slow circular movement stressing quiet and elegance.",
+          "name": "Mai"
+        },
+        {
+          "description": "Quick leaping and jumping stressing activation and energy.",
+          "name": "Odori"
+        },
+        {
+          "description": "Dipping bamboo leaves in hot water and splashing it for purification.",
+          "name": "Yudate"
+        }
+      ],
+      "tempo_feel": "Starts slow and elegant, accelerating into an unconscious trance stage.",
+      "what_to_avoid": "Avoid demeaning the dignity of the ritual; theatricality was historically controversial among priests."
+    },
+    "music_profile": {
+      "instruments": [
+        "hichiriki",
+        "yokobue",
+        "yamatogoto",
+        "shakubyoshi",
+        "taiko",
+        "kane"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "ceremonial",
+        "energetic",
+        "trance-like",
+        "ancient"
+      ],
+      "musical_form": "Dialogue-based (motokata vs suekata) or ensemble-led (hayashi).",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syllabic songs and rhythmic dialogue between two musical groups.",
+      "sound_description": "A blend of piercing double-reed hichiriki and transverse flutes over rhythmic wooden claves or drums, often accompanied by deep, ritualistic male chanting.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Humorous or poetic syllabic songs (Kagura-uta) performed by a male choir."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Mai: Slow, deliberate circular walking to establish the sacred space.",
+        "Tori-mono manipulation: Holding and presenting ritual objects like the sakaki branch or gohei.",
+        "Chinkon: Rhythmic shaking of the body or instruments to 'shake the spirit'.",
+        "Odori: Transitioning into rapid leaps and jumps once the 'trance' state is reached."
+      ],
+      "formation": "Often performed solo by a miko or in facing groups (motokata and suekata) in court settings.",
+      "level_notes": "Beginners start with the slow 'mai' movements and the proper handling of ritual objects.",
+      "rhythm": "Varies from slow, syllabic chants to rapid, driving percussion in the odori phase."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cc7ebee50d97a895863f69d784862dead356d9ebb7a6078fee0273b29c567cef",
+  "fingerprint": "c7296fb1edf418f20b568017eca862e55a4e665da9c73b3dc6dc50fda6c6452e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +81,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 12 chants currently performed in the 6-hour reduced Mikagura repertoire? Evidence needed: https://fr.wikipedia.org/wiki/Kagura"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +99,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns and weight shifts during the 'mai' phase transition to 'odori'? Evidence needed: https://en.wikipedia.org/wiki/Kagura"
     ]
   },
   "id": "atlas:kagura",
@@ -45,8 +111,27 @@
   ],
   "music_options": [],
   "name": "Kagura",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "703b93c5e4648339",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kagura",
+      "question": "What are the specific footwork patterns and weight shifts during the 'mai' phase transition to 'odori'?",
+      "source": "https://en.wikipedia.org/wiki/Kagura",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the physical transition from controlled movement to trance-like leaping."
+    },
+    {
+      "domain": "research",
+      "id": "bdd37a715f39ed23",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Kagura",
+      "question": "What are the specific 12 chants currently performed in the 6-hour reduced Mikagura repertoire?",
+      "source": "https://fr.wikipedia.org/wiki/Kagura",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical cues for a full ritual reconstruction."
+    }
+  ],
+  "research_file": "research_results/kagura.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +143,13 @@
   "slug": "kagura",
   "sources": [
     "https://en.wikipedia.org/wiki/Kagura",
-    "https://www.britannica.com/topic/kagura"
+    "https://www.wikidata.org/wiki/Q1348260",
+    "https://es.wikipedia.org/wiki/Kagura_(danza)",
+    "https://fr.wikipedia.org/wiki/Kagura",
+    "https://pt.wikipedia.org/wiki/Kagura",
+    "https://de.wikipedia.org/wiki/Kagura",
+    "https://ich.unesco.org/en/RL/00272"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

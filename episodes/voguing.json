@@ -2,7 +2,7 @@
  "slug": "voguing",
  "name": "Vogue",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:09Z",
  "researched_at": "2026-12-03T12:41:10Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,9 +320,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury.",
-      "Teachers of this dance warn against: moving the whole body instead of isolating the hips",
-      "Teachers of this dance warn against: moving too fast",
-      "Teachers of this dance warn against: crossing over while walking"
+      "Teachers of this dance warn against: crossing over while walking",
+      "Teachers of this dance warn against: having a wide stance",
+      "Teachers of this dance warn against: favoring one side"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -470,9 +470,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury.",
-      "Teachers of this dance warn against: moving the whole body instead of isolating the hips",
-      "Teachers of this dance warn against: moving too fast",
-      "Teachers of this dance warn against: crossing over while walking"
+      "Teachers of this dance warn against: crossing over while walking",
+      "Teachers of this dance warn against: having a wide stance",
+      "Teachers of this dance warn against: favoring one side"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -621,9 +621,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid placing excessive unprotected weight on knees during floor dips to prevent joint injury.",
-      "Teachers of this dance warn against: moving the whole body instead of isolating the hips",
-      "Teachers of this dance warn against: moving too fast",
-      "Teachers of this dance warn against: crossing over while walking"
+      "Teachers of this dance warn against: crossing over while walking",
+      "Teachers of this dance warn against: having a wide stance",
+      "Teachers of this dance warn against: favoring one side"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -850,8 +850,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -860,9 +860,6 @@
    "repetitions per step: about 3"
   ],
   "cues": [
-   "put your hand on your shoulder",
-   "lower your head",
-   "keep your hips moving",
    "place your hand on your shoulder",
    "drop your head in line with your hand",
    "remember the rule of opposition",
@@ -871,15 +868,18 @@
    "relax your hands",
    "keep open your fingers",
    "make your hands look bigger",
-   "don't hide your face"
+   "don't hide your face",
+   "keep your arms clean",
+   "point your fingers to your ears",
+   "point to the audience"
   ],
   "common_mistakes": [
-   "moving the whole body instead of isolating the hips",
-   "moving too fast",
    "crossing over while walking",
    "having a wide stance",
    "favoring one side",
-   "hiding the face with hands"
+   "hiding the face with hands",
+   "moving the whole body instead of isolating the hips",
+   "moving too fast"
   ],
   "segment_order": [
    "intro",
@@ -888,14 +888,10 @@
    "full_demo",
    "slow_practice",
    "layering",
-   "follow_along"
+   "follow_along",
+   "music_practice"
   ],
   "steps_as_taught": [
-   {
-    "name": "Catwalk",
-    "counts": "",
-    "description": "Stepping forward with lowered head and hips leading the walk"
-   },
    {
     "name": "basic catwalk",
     "counts": "1-2-3-4-5-6-7-8",
@@ -905,6 +901,16 @@
     "name": "Hand movements",
     "counts": "1-2-3-4",
     "description": "A series of hand movements involving crossing and opening the arms."
+   },
+   {
+    "name": "Hand Performance",
+    "counts": "1 to 8",
+    "description": "Touching and framing sides, front, and diagonals with clean or fluid arm movements"
+   },
+   {
+    "name": "Catwalk",
+    "counts": "",
+    "description": "Stepping forward with lowered head and hips leading the walk"
    }
   ]
  },
@@ -928,6 +934,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4a7628187f123dc7506028bfd465d1e24bb1b8aaf4931ae5e407ead02dfbbbf9",
+ "input_fingerprint": "28b0334e18c26fc922e3d3d3328389c5a7890da620d723cf6d1cf6bd1ae6d8d7",
  "hero_checked": "pass"
 }

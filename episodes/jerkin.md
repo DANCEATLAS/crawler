@@ -1,6 +1,6 @@
 # Jerkin' — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; posture, arms and hands; two or more connections
 
@@ -315,7 +315,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: put your leg under your knee; come back up; spin; twist it inwards; heel toe step; remember to twist your foot
+Cues: twist it inwards; heel toe step; remember to twist your foot; put your leg under your knee; come back up; spin
 Common mistakes the studied teachers name: don't do that; please don't do that
 
 Sources (6): https://en.wikipedia.org/wiki/Jerkin%27; https://www.wikidata.org/wiki/Q1687669; https://fr.wikipedia.org/wiki/Jerk_urbain; https://es.wikipedia.org/wiki/Jerk_(baile); https://de.wikipedia.org/wiki/Jerk_(Raptanz); https://it.wikipedia.org/wiki/Jerkin'

@@ -1,6 +1,6 @@
 # Ndombolo — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -142,6 +142,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: obscene or overly provocative pelvic movements that drew government bans
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
 NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
+NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.
 MUSIC: silence
@@ -215,6 +216,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: obscene or overly provocative pelvic movements that drew government bans
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
 NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
+NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.
 MUSIC: silence
@@ -289,6 +291,7 @@ MUSIC: lesson_slow then lesson_full
 NARRATION: obscene or overly provocative pelvic movements that drew government bans
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
 NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
+NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.
 MUSIC: silence
@@ -334,10 +337,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: forwards, left, backwards, right
 Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: forwards left backwards right; bend your knees; place your hands on your hips; bend and lean forward; same leg same arm; we never stay up
-Common mistakes the studied teachers name: moving legs incorrectly during hip rotation instead of keeping the lower body stable; confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
+Cues: forwards left backwards right; bend your knees; place your hands on your hips; keep your legs bent; engage your glutes; hit each point; bend and lean forward; same leg same arm; we never stay up
+Common mistakes the studied teachers name: moving legs incorrectly during hip rotation instead of keeping the lower body stable; confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes; dancing with straight legs, which makes it difficult to move the waist
 
 Sources (4): https://en.wikipedia.org/wiki/Ndombolo; https://www.wikidata.org/wiki/Q3337494; https://fr.wikipedia.org/wiki/Ndombolo; https://es.wikipedia.org/wiki/Ndombolo

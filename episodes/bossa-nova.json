@@ -1,0 +1,838 @@
+{
+ "slug": "bossa-nova",
+ "name": "Bossa Nova",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:08Z",
+ "researched_at": "2026-12-08T00:07:00Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A cool, understated Carioca musician who speaks in a calm, rhythmic tone.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bossa Nova",
+   "bossa",
+   "samba-jazz",
+   "batida diferente",
+   "new wave"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bossa Nova",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Beat that Whispered to the World",
+     "This is Bossa Nova. Late 1950s to mid-1960s."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Bossa Nova · Brazil · Late 1950s to mid-1960s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bossa Nova originated in the late 1950s in Rio de Janeiro, Brazil, as a 'reformulation' of urban samba.",
+     "It was driven by middle-class youth in the South Zone, particularly in the Beco das Garrafas alley in Copacabana.",
+     "The landmark recording was the 1958 album 'Canção do Amor Demais' by Elizeth Cardoso, featuring João Gilberto's revolutionary guitar beat."
+    ],
+    "on_screen": [
+     "Map: Brazil · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Bossa Nova represented a 'modern' and 'optimistic' Brazilian identity during a period of economic growth.",
+     "Its lyrics typically focus on light, apolitical themes such as love, women, and the sea.",
+     "It was a reaction against the melodramatic 'samba-canção' and provided a soundtrack for the 'easy life' of Rio's coastal residents.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Ed's Little Bossa (https://archive.org/details/eds-little-bossa)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed with 'soft' knees to facilitate a sideways swaying motion and hip movements.",
+     "It features approximately ten simple step patterns, including a basic 8-beat sequence: step forward, tap, step back, step together, then repeat with the opposite foot.",
+     "It can be danced solo or as a pair.",
+     "Watch for Bossa Nova Sway, The Belly Wave."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step)."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary instrument is the nylon-string classical guitar, played fingerstyle to mimic a samba percussion section.",
+     "The thumb plays the bass (surdo) on beats 1 and 2, while other fingers pluck chords (tamborim) in syncopated patterns.",
+     "Listen for the Nylon-string classical guitar, Piano, Drums (with brushes), Cabasa.",
+     "The pulse is 2/4 at about 60 beats a minute.",
+     "A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Chega de Saudade — João Gilberto; Garota de Ipanema — Stan Getz and João Gilberto; Canção do Amor Demais — Elizeth Cardoso (1958)",
+     "Waveform or rhythm-pattern graphic: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically associated with the beach culture and urban apartments of Rio's South Zone (Copacabana and Ipanema).",
+     "The setting is intimate—nightclubs, small apartments, or quiet lounges—rather than large dance halls.",
+     "There is no specific traditional costume, as it reflected the modern, casual-chic fashion of the 1950s and 60s Brazilian middle class."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include João Gilberto (the 'Papa' of Bossa Nova), Antônio Carlos (Tom) Jobim (composer), and Vinícius de Moraes (lyrist).",
+     "Other essential artists include Nara Leão, Carlos Lyra, Roberto Menescal, Astrud Gilberto, and Sylvia Telles.",
+     "While born in Rio, the genre 'grew up' in São Paulo and found significant popularity in Japan, where artists like Lisa Ono and Sadao Watanabe helped create a massive 'Bossa boom.' In Europe, a 'New Bossa' emerged in the 1980s through artists like Sade.",
+     "Bossa Nova is a direct descendant of samba, specifically influenced by the minimalist singing of Dick Farney and Lúcio Alves."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bossa Nova is parent of Samba: Bossa Nova is a 'simplification and stylization' of the samba school rhythm.",
+     "Bossa Nova is influence of Cool Jazz: Influenced the harmonic structures and the relaxed, understated performance style.",
+     "Bossa Nova is child of MPB: Música Popular Brasileira evolved from Bossa Nova, adding political and social themes."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step forward with the left foot",
+     "Tap the right foot",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a group of Rio students turned a drum circle into a global whisper and a swaying dance craze.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the soft-knee bounce",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the soft-knee bounce.",
+      "Level: The Pulse. Difficulty of the dance overall: beginner.",
+      "Your instructor: A cool, understated Carioca musician who speaks in a calm, rhythmic tone."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed and upright but with 'soft' (slightly bent) knees to allow for fluid movement.",
+      "One arm may be placed on the belly while the other waves at waist level; finger clicking is common.",
+      "Sideways swaying motion with gentle hip sways that follow the syncopated rhythm."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 42 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward with the left foot",
+      "Step 2: Tap the right foot",
+      "Footwork from the sources: An 8-beat pattern involving forward steps, taps, and 'step-together' or 'replace' steps, often moving in a box or square.",
+      "Drill: Stationary knee softening on beats 1 and 2"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step back with the right foot",
+      "Step 4: Step together with the left foot",
+      "Drill: Adding the side-to-side hip sway"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Finger clicking on the syncopated 'off' beats"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff knees, operatic or loud vocalizing if singing along, and 'swinging' the rhythm like traditional jazz."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side. · For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side.",
+      "For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 60 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the soft-knee bounce.",
+      "Bossa Nova represented a 'modern' and 'optimistic' Brazilian identity during a period of economic growth.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the 8-beat basic step",
+   "level": "The Walk",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the 8-beat basic step.",
+      "Level: The Walk. Difficulty of the dance overall: beginner.",
+      "Your instructor: A cool, understated Carioca musician who speaks in a calm, rhythmic tone."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed and upright but with 'soft' (slightly bent) knees to allow for fluid movement.",
+      "One arm may be placed on the belly while the other waves at waist level; finger clicking is common.",
+      "Sideways swaying motion with gentle hip sways that follow the syncopated rhythm."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 42 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Repeat the sequence starting with the right foot",
+      "Drill: Step forward-tap-step back-together sequence"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Bossa Nova Sway: A side-to-side hip and torso movement enabled by soft, bouncing knees.",
+      "The Belly Wave: One hand on the abdomen while the other waves at waist height in the direction of the step.",
+      "Drill: The 'Slow Samba Walk' variation"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The Bossa Box (rumba-style adaptation)"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff knees, operatic or loud vocalizing if singing along, and 'swinging' the rhythm like traditional jazz."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side. · For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side.",
+      "For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 60 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the 8-beat basic step.",
+      "Key figures include João Gilberto (the 'Papa' of Bossa Nova), Antônio Carlos (Tom) Jobim (composer), and Vinícius de Moraes (lyrist).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Incorporate signature arm gestures",
+   "level": "The Flair",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Incorporate signature arm gestures.",
+      "Level: The Flair. Difficulty of the dance overall: beginner.",
+      "Your instructor: A cool, understated Carioca musician who speaks in a calm, rhythmic tone."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Relaxed and upright but with 'soft' (slightly bent) knees to allow for fluid movement.",
+      "One arm may be placed on the belly while the other waves at waist level; finger clicking is common.",
+      "Sideways swaying motion with gentle hip sways that follow the syncopated rhythm."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 42 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step together with the left foot",
+      "Step 2: Repeat the sequence starting with the right foot",
+      "Drill: The 'Belly and Wave' arm coordination"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Bossa Nova Sway: A side-to-side hip and torso movement enabled by soft, bouncing knees.",
+      "The Belly Wave: One hand on the abdomen while the other waves at waist height in the direction of the step.",
+      "Drill: Solo swaying with waist-level hand circles"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Partnered swaying in open position"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff knees, operatic or loud vocalizing if singing along, and 'swinging' the rhythm like traditional jazz."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side. · For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side.",
+      "For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 60 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate signature arm gestures.",
+      "Bossa Nova is a direct descendant of samba, specifically influenced by the minimalist singing of Dick Farney and Lúcio Alves.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 60,
+  "meter": "2/4",
+  "rhythm_pattern": "Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.",
+  "instruments": [
+   "Nylon-string classical guitar",
+   "Piano",
+   "Drums (with brushes)",
+   "Cabasa",
+   "Surdo (simulated on guitar or drum kit)"
+  ],
+  "vocal_style": "Quiet, nasal, intimate, 'canto-falado' (spoken-singing) without vibrato.",
+  "musical_form": "A-B or A-B-A with complex harmonic progressions and jazz-influenced disonances.",
+  "mood": [
+   "Relaxed",
+   "Sophisticated",
+   "Swaying",
+   "Intimate",
+   "Optimistic"
+  ],
+  "sound_description": "A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove.",
+  "listen_before_composing": [
+   "Chega de Saudade — João Gilberto",
+   "Garota de Ipanema — Stan Getz and João Gilberto",
+   "Canção do Amor Demais — Elizeth Cardoso (1958)",
+   "Chega de saudade — João Gilberto (1959)",
+   "Getz/Gilberto #2 — Stan Getz, João Gilberto (1966)",
+   "Jazz & Bossa — 渡辺貞夫 (1967)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bossa Nova (Brazil). Meter 2/4. Tempo about 60 bpm. Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.. Instruments: Nylon-string classical guitar, Piano, Drums (with brushes), Cabasa, Surdo (simulated on guitar or drum kit). Vocal style: Quiet, nasal, intimate, 'canto-falado' (spoken-singing) without vibrato.. Form: A-B or A-B-A with complex harmonic progressions and jazz-influenced disonances.. Mood: Relaxed, Sophisticated, Swaying, Intimate, Optimistic. It should sound like this: A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 42
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 60
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically associated with the beach culture and urban apartments of Rio's South Zone (Copacabana and Ipanema). The setting is intimate—nightclubs, small apartments, or quiet lounges—rather than large dance halls. There is no specific traditional costume, as it reflected the modern, casual-chic fashion of the 1950s and 60s Brazilian middle class.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AJarkko_Toivonen_Jumo_Jazz_Club_1993.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Jarkko_Toivonen_Jumo_Jazz_Club_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jarkko_Toivonen_Jumo_Jazz_Club_1993.jpg/1280px-Jarkko_Toivonen_Jumo_Jazz_Club_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Kotivalo / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJarkko_Toivonen_Jumo_Jazz_Club_1993.jpg",
+    "description": "Finnish samba and bossa nova guitarist Jarkko Toivonen plays at Jumo Jazzclub, Helsinki, Finland in 1992."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Ed's Little Bossa",
+    "url": "https://archive.org/details/eds-little-bossa",
+    "year": 2014,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Nylon guitar strings vibrating in close-up",
+   "Black and white footage of Ipanema beach in 1960",
+   "The 'Alley of the Bottles' (Beco das Garrafas) neon signs",
+   "Shadows of dancers swaying against an apartment wall"
+  ],
+  "costume_notes": "Historically associated with the beach culture and urban apartments of Rio's South Zone (Copacabana and Ipanema). The setting is intimate—nightclubs, small apartments, or quiet lounges—rather than large dance halls. There is no specific traditional costume, as it reflected the modern, casual-chic fashion of the 1950s and 60s Brazilian middle class.",
+  "setting_notes": "Bossa Nova represented a 'modern' and 'optimistic' Brazilian identity during a period of economic growth. Its lyrics typically focus on light, apolitical themes such as love, women, and the sea. It was a reaction against the melodramatic 'samba-canção' and provided a soundtrack for the 'easy life' of Rio's coastal residents.",
+  "map": {
+   "country": "Brazil",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a hero video",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bossa_nova",
+  "https://www.wikidata.org/wiki/Q486263",
+  "https://pt.wikipedia.org/wiki/Bossa_nova",
+  "https://es.wikipedia.org/wiki/Bossa_nova",
+  "https://fr.wikipedia.org/wiki/Bossa_nova",
+  "https://de.wikipedia.org/wiki/Bossa_Nova"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "0577c56381afa1145ee9418c08ca2dbe3c5e6cd378e96c68b82db88462aa3bb3",
+ "hero_checked": "fail"
+}

@@ -1,0 +1,819 @@
+{
+ "slug": "tropak",
+ "name": "tropak",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:09Z",
+ "researched_at": "2026-11-25T19:28:35Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An intense, encouraging master of East Slavic folk dance who emphasizes explosive lower-body power and dramatic focus.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "tropak",
+   "trepak",
+   "tripak"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet tropak",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dueling Beats of the Cossack Tropak",
+     "This is tropak. 18th-19th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: tropak · Ukraine, Russia · 18th-19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The tropak (or trepak) is an East Slavic traditional folk dance with deep Cossack roots, originating across areas of western Russia and Sloboda Ukraine.",
+     "Historically carried across village networks by blind itinerant musicians (kobzars) playing banduras and kobzas, as well as Ukrainian village fiddlers, it became widespread throughout the Russian Empire.",
+     "The dance form is preserved in Tacheng and is included in China's list of intangible cultural heritage for the Xinjiang Uygur Autonomous Region."
+    ],
+    "on_screen": [
+     "Map: Ukraine, Russia · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originating as a Cossack social tradition, the tropak embodies festive celebration, athletic display, and informal movement duels.",
+     "While Ukrainian folk lyrics mention female soloists and paired dancing, historical Cossack forms centered on male movement battles showcasing strength, stamina, and dedication.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance begins inside a circle of spectators.",
+     "A dancer enters the center, stands still with head slightly tilted back and arms crossed or on hips to focus.",
+     "A second dancer enters to face him in an identical stance.",
+     "Watch for Syncopated Stamp Walk, Hockschritte, Spagatsprünge."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Circle layout; dancers occupy center space stationary or moving in dueling pathways."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for the tropak is set in a brisk 2/4 allegro major key, built largely upon alternating tonic and dominant chords.",
+     "Unlike the related hopak, the tropak is characterized by a gradual, continuous acceleration of tempo over the course of the dance.",
+     "Listen for the Accordion, Violin, Bandura, Kobza.",
+     "The pulse is 2/4 at about 140 beats a minute.",
+     "A driving 2/4 allegro built on simple alternating dominant and tonic chords, driven by accordion bellows or folk strings, steadily building speed into a feverish pace."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Tropak (1928 Orchestra & Soprano Arrangement) — Louis Katzman",
+     "Waveform or rhythm-pattern graphic: Brisk duple meter with syncopated stamps and progressive acceleration"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "danced at social Cossack gatherings and festive village occasions, the tropak requires an open floor or central circle space.",
+     "Wearers utilize East Slavic traditional clothing designed to endure low squats, sharp leg extension kicks, and ground contact movements."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Classical composers heavily adapted the tropak into orchestral repertoire.",
+     "Pyotr Ilyich Tchaikovsky composed the iconic \"Trepak\" (Russian Dance) in *The Nutcracker* and used its theme in his Violin Concerto in D major.",
+     "Russian variants show strong ties to the Kamarinskaya and Barynya traditions, whereas Ukrainian regional variants closely resemble the Hopak with nuances of the Kozachok.",
+     "Subclass of Russian plyaska and Ukrainian folk dance, closely related to the Hopak and Kozachok, originating in Cossack military-farmer communities."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "tropak is sibling of hopak: Shares Cossack origin and core choreographic elements, but tropak features progressive acceleration and specific chord structures.",
+     "tropak is influence of kamarinskaya: Russian researchers note core similarities in improvisational solo male movement styles.",
+     "tropak is influence of barynya: Shares improvisational East Slavic solo performance characteristics.",
+     "tropak is sibling of kozachok: Ukrainian researchers identify shared nuances and Cossack roots."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Concentration stance with hands on hips or crossed on chest",
+     "Sole strike to the ground with broad arm gesture (right arm higher than left)",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step inside the historic East Slavic folk circle where dancers face off in an accelerating battle of low squats and explosive leaps.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the entrance stance and syncopated walking stamp",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the entrance stance and syncopated walking stamp.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: An intense, encouraging master of East Slavic folk dance who emphasizes explosive lower-body power and dramatic focus."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright erect posture during static preparation, tilting head back slightly, transitioning into deep athletic low squats and ground level work.",
+      "Hands on hips or crossed over chest during entry; wide open arm sweeps with right arm raised higher than left during active dancing.",
+      "Active shoulder driving and torso shifts when standing; core stability supporting leg kicks in deep squat positions."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Brisk duple meter with syncopated stamps and progressive acceleration.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Concentration stance with hands on hips or crossed on chest",
+      "Step 2: Sole strike to the ground with broad arm gesture (right arm higher than left)",
+      "Footwork from the sources: Simple walking step with syncopated stamps, rapid squat steps, and outward directional kicks.",
+      "Drill: Practice static entry posture with chest broad and arms crossed"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Syncopated walking step with foot stamp",
+      "Step 4: Knee drops and low squatting leg kicks",
+      "Drill: Execute 2/4 walking cadence with heel-sole syncopated stamps"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rushing the initial static stance; ensure proper knee alignment during rapid low-squat leg thrusts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts. · For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts.",
+      "For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the entrance stance and syncopated walking stamp.",
+      "Originating as a Cossack social tradition, the tropak embodies festive celebration, athletic display, and informal movement duels.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Build lower-body strength for low squat transitions",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Build lower-body strength for low squat transitions.",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: An intense, encouraging master of East Slavic folk dance who emphasizes explosive lower-body power and dramatic focus."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright erect posture during static preparation, tilting head back slightly, transitioning into deep athletic low squats and ground level work.",
+      "Hands on hips or crossed over chest during entry; wide open arm sweeps with right arm raised higher than left during active dancing.",
+      "Active shoulder driving and torso shifts when standing; core stability supporting leg kicks in deep squat positions."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Brisk duple meter with syncopated stamps and progressive acceleration.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Split leaps and high-velocity spinning",
+      "Drill: Perform controlled squat holds with alternating arm sweeps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Syncopated Stamp Walk: Simple forward walking step featuring an accented syncopated foot stamp.",
+      "Hockschritte: Squat steps performed low to the ground with alternating leg extensions.",
+      "Drill: Practice basic Hockschritte squat-stepping in place"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rushing the initial static stance; ensure proper knee alignment during rapid low-squat leg thrusts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts. · For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts.",
+      "For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circle layout; dancers occupy center space stationary or moving in dueling pathways."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Build lower-body strength for low squat transitions.",
+      "Classical composers heavily adapted the tropak into orchestral repertoire.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Combine accelerating footwork with dynamic leaps and kicks",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Combine accelerating footwork with dynamic leaps and kicks.",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: An intense, encouraging master of East Slavic folk dance who emphasizes explosive lower-body power and dramatic focus."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright erect posture during static preparation, tilting head back slightly, transitioning into deep athletic low squats and ground level work.",
+      "Hands on hips or crossed over chest during entry; wide open arm sweeps with right arm raised higher than left during active dancing.",
+      "Active shoulder driving and torso shifts when standing; core stability supporting leg kicks in deep squat positions."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Brisk duple meter with syncopated stamps and progressive acceleration.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Knee drops and low squatting leg kicks",
+      "Step 2: Split leaps and high-velocity spinning",
+      "Drill: Drill low squat leg thrusts while accelerating tempo"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Spagatsprünge: Dynamic split leaps executed from squatting or running momentum.",
+      "Drill: Execute split leaps landing smoothly into ground control"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rushing the initial static stance; ensure proper knee alignment during rapid low-squat leg thrusts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts. · For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform syncopated foot taps and heel strikes from a chair while executing broad arm sweeps and shoulder shifts.",
+      "For children: A freeze-and-duel circle game where children freeze in strong postures when the music stops and execute squat kicks when it accelerates."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circle layout; dancers occupy center space stationary or moving in dueling pathways."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine accelerating footwork with dynamic leaps and kicks.",
+      "Subclass of Russian plyaska and Ukrainian folk dance, closely related to the Hopak and Kozachok, originating in Cossack military-farmer communities.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": "2/4",
+  "rhythm_pattern": "Brisk duple meter with syncopated stamps and progressive acceleration",
+  "instruments": [
+   "Accordion",
+   "Violin",
+   "Bandura",
+   "Kobza"
+  ],
+  "vocal_style": "Ukrainian folk lyrics (solo female or paired mentions)",
+  "musical_form": "Allegro in major key featuring alternating tonic and dominant chords",
+  "mood": [
+   "Brisk",
+   "Enthusiastic",
+   "Accelerating",
+   "Festive",
+   "Fiery"
+  ],
+  "sound_description": "A driving 2/4 allegro built on simple alternating dominant and tonic chords, driven by accordion bellows or folk strings, steadily building speed into a feverish pace.",
+  "listen_before_composing": [
+   "Tropak (1928 Orchestra & Soprano Arrangement) — Louis Katzman"
+  ],
+  "prompt": "Original instrumental composition in the musical world of tropak (Ukraine, Russia). Meter 2/4. Tempo about 140 bpm. Rhythm pattern: Brisk duple meter with syncopated stamps and progressive acceleration. Instruments: Accordion, Violin, Bandura, Kobza. Vocal style: Ukrainian folk lyrics (solo female or paired mentions). Form: Allegro in major key featuring alternating tonic and dominant chords. Mood: Brisk, Enthusiastic, Accelerating, Festive, Fiery. It should sound like this: A driving 2/4 allegro built on simple alternating dominant and tonic chords, driven by accordion bellows or folk strings, steadily building speed into a feverish pace. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "danced at social Cossack gatherings and festive village occasions, the tropak requires an open floor or central circle space. Wearers utilize East Slavic traditional clothing designed to endure low squats, sharp leg extension kicks, and ground contact movements.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Р. К. Жуковский / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg",
+    "description": "Dance Trepak (“Dance children of trepak, do not spare bast shoes”)"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Accordion bellows stretching sharply",
+   "Boot heel striking the floor",
+   "Arms throwing wide with right hand high",
+   "Dust kicking up from fast squat steps"
+  ],
+  "costume_notes": "danced at social Cossack gatherings and festive village occasions, the tropak requires an open floor or central circle space. Wearers utilize East Slavic traditional clothing designed to endure low squats, sharp leg extension kicks, and ground contact movements.",
+  "setting_notes": "Originating as a Cossack social tradition, the tropak embodies festive celebration, athletic display, and informal movement duels. While Ukrainian folk lyrics mention female soloists and paired dancing, historical Cossack forms centered on male movement battles showcasing strength, stamina, and dedication.",
+  "map": {
+   "country": "Ukraine, Russia",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Trepak",
+  "https://www.wikidata.org/wiki/Q6524609",
+  "https://es.wikipedia.org/wiki/Trepak",
+  "https://fr.wikipedia.org/wiki/Trepak",
+  "https://pt.wikipedia.org/wiki/Trepak",
+  "https://de.wikipedia.org/wiki/Trepak"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "f050b68ab0f42d4b06b72d193081208b2cb33fee353e2bf075f44fef05409f1f",
+ "hero_checked": null
+}

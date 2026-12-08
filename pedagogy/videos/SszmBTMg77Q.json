@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The teacher breaks down K-pop choreography step-by-step with counts, providing verbal details on arm and leg placements. She demonstrates movements slowly and mirrors tutorial instructions for the learners.",
   "language": "English",
@@ -124,5 +124,25 @@
    }
   ],
   "distinctive_method": "Explicitly instructing students to travel in a circle around the room during transitions to match the members' stage movement."
- }
+ },
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:36:23Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "K-pop choreography for the song Butterfly by the group LOONA",
+    "why": "The video teaches a specific K-pop stage routine for a pop song, which is distinct from the Jamaican Dancehall dance move.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "K-pop dance choreography tutorial for the song Butterfly",
+    "why": "The video is a dance tutorial for a K-pop song choreography by Loona, not the Jamaican Dancehall move.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

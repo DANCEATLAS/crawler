@@ -1,6 +1,6 @@
 # Jarabe Tapatio — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Zapateado: Rhythmic heel and toe striking against the floor
 NARRATION: The Invitation: The man approaches the woman with flirtatious steps
-NARRATION: Count it: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars. The meter is Mixed (6/8, 3/4, 2/4).
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Mixed (6/8, 3/4, 2/4).
 NARRATION: Rhythm pattern: Alternating zapateado, waltz, and polka rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +121,10 @@ NARRATION: Step 1: Zapateado: Rhythmic heel and toe striking against the floor
 NARRATION: Step 2: The Invitation: The man approaches the woman with flirtatious steps
 NARRATION: Footwork from the sources: Intricate zapateado (heel-toe striking); dancers hammer the rhythm onto the floor.
 NARRATION: Drill: Single heel strikes in 6/8 time
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The Rejection: The woman turns away while maintaining rhythmic footwork
@@ -132,7 +132,7 @@ NARRATION: Step 4: The Hat Toss: The man places his sombrero on the floor
 NARRATION: Drill: Alternating toe-heel patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,13 +145,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid slouching; do not step on the hat itself; ensure zapateado is crisp and not muddy.
+NARRATION: Teachers of this dance warn against: incorrect foot placement
+NARRATION: Teachers of this dance warn against: timing issues
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -182,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars. The meter is Mixed (6/8, 3/4, 2/4).
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Mixed (6/8, 3/4, 2/4).
 NARRATION: Rhythm pattern: Alternating zapateado, waltz, and polka rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +195,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: The Brim Walk: Dancers step carefully around the edge of the hat
 NARRATION: Step 2: The Leg Over: The man swings his leg over the woman as she bends to the hat
 NARRATION: Drill: Skirt manipulation for women
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: The Diana: A triumphant march to conclude the dance
@@ -206,7 +208,7 @@ NARRATION: Drill: Hands-behind-back posture for men
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,13 +221,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid slouching; do not step on the hat itself; ensure zapateado is crisp and not muddy.
+NARRATION: Teachers of this dance warn against: incorrect foot placement
+NARRATION: Teachers of this dance warn against: timing issues
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular displacements around a central point (the hat) and linear advances/retreats.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -256,7 +260,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars. The meter is Mixed (6/8, 3/4, 2/4).
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Mixed (6/8, 3/4, 2/4).
 NARRATION: Rhythm pattern: Alternating zapateado, waltz, and polka rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,10 +271,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: The Leg Over: The man swings his leg over the woman as she bends to the hat
 NARRATION: Step 2: The Diana: A triumphant march to conclude the dance
 NARRATION: Drill: Stepping around the brim without touching the hat
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Hat Dance: Stepping flirtatiously around the brim of a sombrero placed on the floor.
@@ -279,7 +283,7 @@ NARRATION: Drill: The stoop and leg-over coordination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -292,13 +296,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid slouching; do not step on the hat itself; ensure zapateado is crisp and not muddy.
+NARRATION: Teachers of this dance warn against: incorrect foot placement
+NARRATION: Teachers of this dance warn against: timing issues
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform zapateado rhythms with feet while seated; use hand fans or small cloths to mimic skirt movements. · For children: A 'don't touch the hat' game where children dance around sombreros without tripping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular displacements around a central point (the hat) and linear advances/retreats.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -337,9 +343,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: count the Mixed (6/8, 3/4, 2/4) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror, side; tempo progression: slow → full; repetitions per step: about 8
+Cues: golpe; punta; cambio; remate
+Common mistakes the studied teachers name: incorrect foot placement; timing issues
 
 Sources (6): https://en.wikipedia.org/wiki/Mexican_hat_dance; https://www.wikidata.org/wiki/Q1565438; https://es.wikipedia.org/wiki/Jarabe_tapatío; https://fr.wikipedia.org/wiki/Jarabe_tapatío; https://pt.wikipedia.org/wiki/Jarabe_tapatío; https://de.wikipedia.org/wiki/Jarabe_Tapatío

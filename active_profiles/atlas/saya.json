@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex troupe maneuvers",
+          "Heavy props"
+        ],
+        "counts": "Simple 4/4 counts",
+        "duration_minutes": "15",
+        "game_version": "Call-and-response rhythm matching game in a circle"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid hip swings",
+          "Deep knee bends",
+          "Sudden turns"
+        ],
+        "counts": "4/4 basic count",
+        "seated_version": "Seated upper-body rhythm practice with gentle arm and hand movements",
+        "standing_version": "Supported standing weight shifts with reduced range of motion",
+        "tempo_and_range": "Reduced tempo and eliminated rapid hip swings"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid arm movement, wearing white or black gloves, women holding a hat and colored blanket on the right arm",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Troupe formation led by a tambor mayor and male/female guides",
+      "hips_and_torso": "Distinctive hip-swinging dance",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group and troupe formation rather than close partner dancing",
+      "posture": "Upright with fluid torso and hip motion",
+      "signature_moves": [
+        {
+          "description": "Guides leading the troupe with rattles or bells while turning and singing coplas",
+          "name": "Guía movement"
+        }
+      ],
+      "tempo_feel": "Fast, continuous, and lively",
+      "what_to_avoid": "Do not confuse with Caporales or use whips (which belong to the overseer character in Caporales)"
+    },
+    "music_profile": {
+      "instruments": [
+        "tambor mayor",
+        "bombo mayor",
+        "sobre tambor",
+        "requinto",
+        "ganginco",
+        "coancha",
+        "guancha",
+        "matracas",
+        "cascabeles"
+      ],
+      "meter": "Mix of 4/4 and 12/8",
+      "mood_keywords": [
+        "lively",
+        "funky",
+        "rhythmic",
+        "celebratory"
+      ],
+      "musical_form": "Call-and-response with continuous percussion",
+      "reference_recordings": [
+        {
+          "artist": "Alcides Mejía",
+          "title": "Saya Kai"
+        }
+      ],
+      "rhythm_pattern": "Basstrommel (x x - - - -), Hohe Trommel (- - - x x -), Rassel (x x x x x x)",
+      "sound_description": "Driven by a continuous, lively drum rhythm with an irregular, swinging feel combining 4/4 and 12/8 meters, accompanied by scrapers and call-and-response vocals.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response singing, coplas"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stepping in time with the continuous drum rhythm",
+        "Swaying hips and torso laterally",
+        "Executing fluid arm and hand movements"
+      ],
+      "formation": "Troupe formation led by a tambor mayor and male/female guides",
+      "level_notes": "Beginner friendly basic rhythm, focusing on posture and flowing arm motions",
+      "rhythm": "Mix of 4/4 and 12/8 time signature"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d79378a59e5bb10c2dfd2c527da77ed710adcd830dfdacf7166f0589b6a61c19",
+  "fingerprint": "26bcde18b865c0e3735b09234ba83f7b2234e2fa693cac02d2fae005315fa95d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +98,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +115,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork mechanics and weight-distribution patterns during a traditional Saya performance in Tocaña? Evidence needed: Field recordings and instructional breakdowns from Tocaña community dancers."
     ]
   },
   "id": "atlas:saya",
@@ -45,8 +127,18 @@
   ],
   "music_options": [],
   "name": "Saya",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "9c47558cf307550e",
+      "next_evidence": "Field recordings and instructional breakdowns from Tocaña community dancers.",
+      "question": "What are the precise footwork mechanics and weight-distribution patterns during a traditional Saya performance in Tocaña?",
+      "source": "https://es.wikipedia.org/wiki/Saya_afroboliviana",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources describe the rhythm and upper body/attire, but explicit footwork counts and mechanics are not detailed."
+    }
+  ],
+  "research_file": "research_results/saya.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +149,12 @@
   },
   "slug": "saya",
   "sources": [
-    "https://en.wikipedia.org/wiki/Saya_(music)"
+    "https://en.wikipedia.org/wiki/Saya_(art_form)",
+    "https://www.wikidata.org/wiki/Q63197384",
+    "https://es.wikipedia.org/wiki/Saya_afroboliviana",
+    "https://fr.wikipedia.org/wiki/Saya_afroboliviana",
+    "https://pt.wikipedia.org/wiki/Saya",
+    "https://de.wikipedia.org/wiki/Saya_afroboliviana"
   ],
   "state": "researching",
   "video_evidence": []

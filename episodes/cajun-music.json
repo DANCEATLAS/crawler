@@ -2,7 +2,7 @@
  "slug": "cajun-music",
  "name": "Cajun music",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:16Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-12-06T18:03:41Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Cajun music. Late 18th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (5EdMPTg73W8)",
      "Title card: Cajun music · United States · Late 18th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Cajun Two-Step, Cajun Waltz, Cajun Jig / One-Step."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (5EdMPTg73W8)",
      "Captions name each signature move as it appears",
      "Formation: Couples circulate in a continuous flow covering the entire perimeter of the hall."
     ],
@@ -735,7 +735,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "5EdMPTg73W8",
+   "checked_by_vision_model": true,
+   "title": "Cajun Dancers stole the show "
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -831,8 +835,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "31 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 31,
+  "source": "32 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 32,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -843,22 +847,22 @@
   "cues": [
    "slow slow quick quick",
    "side close side",
+   "side together side",
    "triple step",
-   "one beat per step",
-   "five six seven and",
-   "push with the palm",
-   "use your right arm",
-   "slightly activate the arm",
-   "rock replace side together side",
-   "weight on the left foot",
    "heel heel ball ball flat",
-   "side together"
+   "side together",
+   "gentlemen left lady right",
+   "step point step point",
+   "slow quick quick slow",
+   "rock step",
+   "side step",
+   "repeat many times"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "full_demo",
    "context",
+   "full_demo",
    "breakdown",
    "mistakes",
    "recap",
@@ -867,8 +871,7 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "tempo (bpm)",
-  "a hero video"
+  "tempo (bpm)"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Cajun_music",
@@ -883,6 +886,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1bfa809bd2be66c2174f3fb5917c98b54eff54ac46f7590fdec383d311fa2a66",
- "hero_checked": null
+ "input_fingerprint": "b0a2916b4a595c6bfa803dd8ff31e9b884fe738edb0cc591d92cd06b39f45cef",
+ "hero_checked": "pass"
 }

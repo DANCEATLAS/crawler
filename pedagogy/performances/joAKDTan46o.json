@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:39:14Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Samoan Sasa and Fa'ataupati performed by a group of young men.",
+    "why": "The description of synchronized body percussion, seated and standing transitions, and rhythmic clapping matches the traditional Samoan Sasa dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -63,5 +63,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:39:27Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple performing a traditional Peruvian Tondero dance.",
+    "why": "The dancers use traditional props like a shawl and hat, perform courtship movements, and the music and style match the Tondero dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -104,5 +104,88 @@
   ],
   "distinctive_method": "Explaining the gesture through a relatable sneezing action."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:04:45Z",
+  "window": {
+   "start_s": 6,
+   "end_s": 486,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:41",
+      "name": "Dab",
+      "counts": "",
+      "feet": "Feet together on the ground",
+      "body": "Head down into the inside of the right elbow, left arm extended diagonally up to the left"
+     },
+     {
+      "t": "0:53",
+      "name": "Dab down",
+      "counts": "",
+      "feet": "Knees bent and body lowered into a crouch",
+      "body": "Head down into the inside of the right elbow, left arm extended diagonally up to the left"
+     },
+     {
+      "t": "0:55",
+      "name": "Dab up",
+      "counts": "",
+      "feet": "Standing upright with feet together",
+      "body": "Head down into the inside of the left elbow, right arm extended diagonally up to the right"
+     },
+     {
+      "t": "1:00",
+      "name": "Tiny dab",
+      "counts": "",
+      "feet": "Feet together on the ground",
+      "body": "Head down towards the right fist, left arm extended out to the side"
+     }
+    ],
+    "pattern": "The dab is a static pose that can be performed in various directions and levels",
+    "cannot_tell": "Music tempo and counts are not provided by the teacher",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:40",
+      "name": "Dab",
+      "counts": "",
+      "feet": "feet shoulder-width apart, knees slightly bent",
+      "body": "right arm bent at elbow, hand near face, left arm extended diagonally upward"
+     },
+     {
+      "t": "0:53",
+      "name": "Dab down",
+      "counts": "",
+      "feet": "feet shoulder-width apart, deep squat",
+      "body": "right arm bent at elbow, hand near face, left arm extended diagonally upward"
+     },
+     {
+      "t": "0:59",
+      "name": "Tiny dab",
+      "counts": "",
+      "feet": "feet shoulder-width apart, knees slightly bent",
+      "body": "right arm bent at elbow, hand near face, left arm extended diagonally upward, but with smaller, more compact arm movements"
+     }
+    ],
+    "pattern": "The dab is a single, static pose that can be performed in different directions or with variations in body level.",
+    "cannot_tell": "The video does not provide specific counts for the steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

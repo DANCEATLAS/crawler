@@ -68,9 +68,34 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Sammi step",
-    "counts": "1-2-3-4",
-    "description": "Lifting alternating knees with corresponding hand movements and claps"
+    "name": "Leg lift",
+    "counts": "1-2",
+    "description": "Lift left knee, then right knee; Hands on hips",
+    "t": "0:36"
+   },
+   {
+    "name": "Step touch",
+    "counts": "3-4",
+    "description": "Step right, then left; Hands on hips",
+    "t": "0:44"
+   },
+   {
+    "name": "Clap",
+    "counts": "1-2-3",
+    "description": "Stationary; Clap hands together, then move them from right to left",
+    "t": "1:04"
+   },
+   {
+    "name": "Arms down",
+    "counts": "4-5-6",
+    "description": "Stationary; Arms move from above head down to sides, body bends forward",
+    "t": "1:24"
+   },
+   {
+    "name": "Transition",
+    "counts": "1-2-3 / 4-5-6",
+    "description": "Stationary; Arms move right to left, then arms move above head down to sides",
+    "t": "2:01"
    }
   ],
   "absorbability": {
@@ -103,7 +128,105 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Practicing the step while saying 'Hoye' to help students time their transitions"
+  "distinctive_method": "Practicing the step while saying 'Hoye' to help students time their transitions",
+  "steps_first_study": [
+   {
+    "name": "Sammi step",
+    "counts": "1-2-3-4",
+    "description": "Lifting alternating knees with corresponding hand movements and claps"
+   }
+  ]
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:11:03Z",
+  "window": {
+   "start_s": 14,
+   "end_s": 494,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6",
+    "steps": [
+     {
+      "t": "0:36",
+      "name": "footwork",
+      "counts": "1-2-3-4",
+      "feet": "lift left leg, then right leg, then left, then right",
+      "body": "hands on hips"
+     },
+     {
+      "t": "1:01",
+      "name": "claps and arm sweeps",
+      "counts": "1-2-3-4-5-6",
+      "feet": "stepping in place",
+      "body": "hands clapped in front, then sweeping from right to left, then up and down while bending forward"
+     },
+     {
+      "t": "1:37",
+      "name": "forward reach and sweep",
+      "counts": "4-5-6",
+      "feet": "stepping in place",
+      "body": "arms reach forward and up then down while bending forward"
+     }
+    ],
+    "pattern": "six-count basic step repeated with arms and foot variations",
+    "cannot_tell": "language spoken is Punjabi",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 1-2-3 / 4-5-6",
+    "steps": [
+     {
+      "t": "0:36",
+      "name": "Leg lift",
+      "counts": "1-2",
+      "feet": "Lift left knee, then right knee",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "0:44",
+      "name": "Step touch",
+      "counts": "3-4",
+      "feet": "Step right, then left",
+      "body": "Hands on hips"
+     },
+     {
+      "t": "1:04",
+      "name": "Clap",
+      "counts": "1-2-3",
+      "feet": "Stationary",
+      "body": "Clap hands together, then move them from right to left"
+     },
+     {
+      "t": "1:24",
+      "name": "Arms down",
+      "counts": "4-5-6",
+      "feet": "Stationary",
+      "body": "Arms move from above head down to sides, body bends forward"
+     },
+     {
+      "t": "2:01",
+      "name": "Transition",
+      "counts": "1-2-3 / 4-5-6",
+      "feet": "Stationary",
+      "body": "Arms move right to left, then arms move above head down to sides"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence of 4 counts followed by 6 counts, which repeats.",
+    "cannot_tell": "The video is in Punjabi, which I cannot translate.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.9,
+  "agree": "same_counts"
+ }
 }

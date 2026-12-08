@@ -1,0 +1,152 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex cultural context that might be too advanced",
+          "Heavy costumes"
+        ],
+        "counts": "1, 2, 3, 4",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game where the leader must move as slowly and 'humbly' as possible."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Long periods of standing without support",
+          "Tight circles"
+        ],
+        "counts": "1, 2, 3, 4 (slow walking pace)",
+        "seated_version": "Perform the slow, rhythmic stepping motion with the feet while seated, maintaining the upright but humble posture.",
+        "standing_version": "The slow tempo is ideal for seniors; use a chair for balance if needed during the slow weight shifts.",
+        "tempo_and_range": "Maintain the original slow tempo; reduce the size of the steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Simple and slow steps",
+      "formation_and_space": "Circle or line led by the bride",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "None; grounded",
+      "partnering": "None; group circle",
+      "posture": "Humble and modest",
+      "signature_moves": [
+        {
+          "description": "A slow, humble walking step used to lead the wedding procession.",
+          "name": "Tapeinos step"
+        }
+      ],
+      "tempo_feel": "Slow and deliberate",
+      "what_to_avoid": "Avoid fast movements, high leaps, or exuberant gestures that contradict the 'humble' nature of the dance."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "humble",
+        "ceremonial",
+        "slow",
+        "modest"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Slow and steady",
+      "sound_description": "The music is characterized by a slow tempo suitable for a 'humble' bridal procession, likely featuring traditional Thracian melodic instruments.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Begin in an open circle formation holding hands or a handkerchief",
+        "Step forward with a slow, deliberate pace",
+        "Maintain a humble, grounded posture with eyes slightly cast down",
+        "Follow the lead of the bride or the head of the line"
+      ],
+      "formation": "Open circle or line led by a woman",
+      "level_notes": "The difficulty is low in terms of athleticism but high in terms of maintaining the correct 'humble' expression and slow tempo.",
+      "rhythm": "Slow and steady"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f9b3032088cf0a872639d3ab33c11d141bbc549a3f10895cb89740c62257956a",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the standard musical meter and tempo in BPM for the Tapeinos horo? Evidence needed: https://en.wikipedia.org/wiki/Tapeinos_horos"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the specific step pattern and foot placement for the 'simple and slow steps'? Evidence needed: https://en.wikipedia.org/wiki/Tapeinos_horos"
+    ]
+  },
+  "id": "atlas:tapeinos-horo",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Tapeinos horo",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a6d339a6e62324b3",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tapeinos_horos",
+      "question": "What is the specific step pattern and foot placement for the 'simple and slow steps'?",
+      "source": "https://en.wikipedia.org/wiki/Tapeinos_horos",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the dance accurately, the exact sequence of steps (e.g., crossing, stepping side) is required."
+    },
+    {
+      "domain": "research",
+      "id": "b6acca994748d542",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tapeinos_horos",
+      "question": "What is the standard musical meter and tempo in BPM for the Tapeinos horo?",
+      "source": "https://en.wikipedia.org/wiki/Tapeinos_horos",
+      "status": "candidate_unreviewed",
+      "why_needed": "Musical synchronization for interactive platforms requires precise timing data."
+    }
+  ],
+  "research_file": "research_results/tapeinos-horo.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "tapeinos-horo",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tapeinos_horos",
+    "https://www.wikidata.org/wiki/Q7684521"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

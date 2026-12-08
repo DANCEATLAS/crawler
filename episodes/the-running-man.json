@@ -2,7 +2,7 @@
  "slug": "the-running-man",
  "name": "The Running Man",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:09Z",
  "researched_at": "2026-11-03T17:51:38Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -314,9 +314,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid losing balance by keeping the weight centered.",
-      "Teachers of this dance warn against: landing like a jog instead of both feet landing at the same time",
-      "Teachers of this dance warn against: leaning too far forward or too far back",
-      "Teachers of this dance warn against: landing heel heavy"
+      "Teachers of this dance warn against: landing heel heavy",
+      "Teachers of this dance warn against: standing too straight and robotic",
+      "Teachers of this dance warn against: skipping foundational steps"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -463,9 +463,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid losing balance by keeping the weight centered.",
-      "Teachers of this dance warn against: landing like a jog instead of both feet landing at the same time",
-      "Teachers of this dance warn against: leaning too far forward or too far back",
-      "Teachers of this dance warn against: landing heel heavy"
+      "Teachers of this dance warn against: landing heel heavy",
+      "Teachers of this dance warn against: standing too straight and robotic",
+      "Teachers of this dance warn against: skipping foundational steps"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -610,9 +610,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid losing balance by keeping the weight centered.",
-      "Teachers of this dance warn against: landing like a jog instead of both feet landing at the same time",
-      "Teachers of this dance warn against: leaning too far forward or too far back",
-      "Teachers of this dance warn against: landing heel heavy"
+      "Teachers of this dance warn against: landing heel heavy",
+      "Teachers of this dance warn against: standing too straight and robotic",
+      "Teachers of this dance warn against: skipping foundational steps"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -782,29 +782,29 @@
   "counting": "1-2 / 7-and",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side, back",
+   "views used by most teachers: side, front, back",
    "tempo progression: slow → full"
   ],
   "cues": [
-   "tabletop position",
-   "split the line",
-   "land flat footed",
-   "perch up",
-   "hop back",
    "right leg out front",
    "jump split your legs",
    "the back foot goes up",
    "lift the left leg up",
    "land on the balls of your feet",
    "engage your core",
-   "down up down up"
+   "down up down up",
+   "down slide",
+   "tabletop position",
+   "split the line",
+   "land flat footed",
+   "perch up"
   ],
   "common_mistakes": [
-   "landing like a jog instead of both feet landing at the same time",
-   "leaning too far forward or too far back",
    "landing heel heavy",
    "standing too straight and robotic",
-   "skipping foundational steps"
+   "skipping foundational steps",
+   "landing like a jog instead of both feet landing at the same time",
+   "leaning too far forward or too far back"
   ],
   "segment_order": [
    "intro",
@@ -815,21 +815,6 @@
    "recap"
   ],
   "steps_as_taught": [
-   {
-    "name": "The Perch Forward Back",
-    "counts": "",
-    "description": "Standing on one foot with the other knee in a tabletop position, bringing the foot down in front and back to center"
-   },
-   {
-    "name": "Two Footed Flat Foot Split",
-    "counts": "",
-    "description": "Hopping to split the center line with both feet landing flat footed at the same time"
-   },
-   {
-    "name": "Weighted Foot Hop Back",
-    "counts": "",
-    "description": "Standing on one foot and hopping backward without putting the raised foot down on the center line"
-   },
    {
     "name": "The Running Man",
     "counts": "1-2",
@@ -859,6 +844,21 @@
     "name": "Down Slide",
     "counts": "down slide",
     "description": "Sliding the foot back while sinking weight"
+   },
+   {
+    "name": "The Perch Forward Back",
+    "counts": "",
+    "description": "Standing on one foot with the other knee in a tabletop position, bringing the foot down in front and back to center"
+   },
+   {
+    "name": "Two Footed Flat Foot Split",
+    "counts": "",
+    "description": "Hopping to split the center line with both feet landing flat footed at the same time"
+   },
+   {
+    "name": "Weighted Foot Hop Back",
+    "counts": "",
+    "description": "Standing on one foot and hopping backward without putting the raised foot down on the center line"
    }
   ]
  },
@@ -873,6 +873,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "96fac2b6601319d04e1f94785fc73459d50678725934852884ed5ebe36f4f2e9",
+ "input_fingerprint": "9e54f98017ddc734e5fff564cd2c5e4231d7cb830d284f5206c812b62e5773ce",
  "hero_checked": null
 }

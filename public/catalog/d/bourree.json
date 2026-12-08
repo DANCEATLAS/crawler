@@ -86,7 +86,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -94,151 +94,31 @@
     "label": "passed every quality gate and the independent judge"
    },
    {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   }
-  ],
-  "via": {
-   "footwork_counts": "lesson",
-   "posture": "performance",
-   "arms": "performance",
-   "signature_moves": "lesson",
-   "study_video": "lesson"
-  }
- },
- "lessons": [
-  {
-   "youtube_id": "kEYvm6YDlHg",
-   "url": "https://www.youtube.com/watch?v=kEYvm6YDlHg",
-   "title": "How to Do the Pas de Bourree Turn | Jazz Dance",
-   "channel": "Howcast",
-   "analysed_on": "2026-11-28",
-   "level": "advanced",
-   "language": "English",
-   "counting_scheme": "1-2-3 / 5-6-7-8",
-   "parts": [
-    {
-     "t": "0:05",
-     "seconds": 5,
-     "segment": "intro",
-     "note": "Introduction to the pas de bourree turn."
-    },
-    {
-     "t": "0:10",
-     "seconds": 10,
-     "segment": "breakdown",
-     "note": "Detailed breakdown of the pas de bourree step."
-    },
-    {
-     "t": "0:30",
-     "seconds": 30,
-     "segment": "breakdown",
-     "note": "Explanation of the back pas de bourree turn."
-    },
-    {
-     "t": "1:07",
-     "seconds": 67,
-     "segment": "full_demo",
-     "note": "Full demonstration with slow music."
-    },
-    {
-     "t": "1:30",
-     "seconds": 90,
-     "segment": "music_practice",
-     "note": "Practice with faster music."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Pas de Bourree",
-     "counts": "1-2-3",
-     "description": "Back, side, front three-step movement"
-    },
-    {
-     "name": "Back Pas de Bourree",
-     "counts": "1-2-3",
-     "description": "Turning pas de bourree step"
-    }
-   ],
-   "cues": [
-    "Up, up, down",
-    "Core is activated"
-   ],
-   "images": [
-    "Feel a nice burning sensation with the arms"
-   ],
-   "teacher_style": "The instructor demonstrates movements clearly while breaking down counts and technique step-by-step. She combines verbal descriptions of posture and arms with physical demonstration.",
-   "distinctive_method": "Combining arm line styling (pressed fingertips and core activation) directly into the footwork breakdown.",
-   "what_works": [
-    "Clear breakdown of footwork and counts",
-    "Demonstration from different angles"
-   ],
-   "what_hinders": [
-    "Fast progression to advanced turning variations"
-   ],
-   "evidence": [
-    {
-     "start_s": 11,
-     "end_s": 19,
-     "topic": "movement",
-     "observation": "Instructor demonstrates foot placement moving back, side, and front with arms extended.",
-     "viewpoint": "front, mirrored",
-     "cannot_infer": "exact weight distribution",
-     "verification": "model_candidate"
-    }
-   ],
-   "seen": {
-    "from_s": 0,
-    "to_s": 480,
-    "checked_by_a_person": false
-   }
-  }
- ],
- "performances": [
-  {
-   "youtube_id": "kEYvm6YDlHg",
-   "url": "https://www.youtube.com/watch?v=kEYvm6YDlHg",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "A brightly lit, white-background studio, likely for an instructional video.",
-    "dancers": "One woman, solo.",
-    "formation_and_space": "Solo dancer moving in place or turning in a small area.",
-    "posture": "Upright torso, knees bent for movement, weight shifts between feet.",
-    "footwork": "A three-step pattern: back, side, front. The dancer emphasizes an 'up-up-down' rhythm with the feet.",
-    "arms_and_hands": "Arms are extended to the sides at shoulder height, with fingers stretched, creating a 'burning' sensation in the arms.",
-    "hips_and_torso": "The torso is generally upright and stable, with some slight shoulder movement to enhance the jazz style.",
-    "partnering": "None.",
-    "levels_jumps_turns": "The dancer performs turns (pas de bourree turn) and maintains a consistent level, with slight elevation on the 'up' steps.",
-    "costume_and_props": "A red sleeveless top and black pants.",
-    "cannot_infer": "The exact weight transfer and precision of footwork are difficult to determine due to the camera angle and video resolution.",
-    "music_heard": {
-     "instruments": [
-      "electronic synthesizer"
-     ],
-     "vocals": "none",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 13,
-      "end_s": 16,
-      "what": "A basic pas de bourree: stepping back with the right foot, side with the left, and front with the right."
-     },
-     {
-      "start_s": 35,
-      "end_s": 38,
-      "what": "A back pas de bourree turn, where the dancer rotates while performing the three-step sequence."
-     }
-    ]
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  }
- ],
- "fingerprint": "9cbc271479173fd3",
- "updated": "2026-12-03"
+  ]
+ },
+ "fingerprint": "1ecc4f9b04495e74",
+ "updated": "2026-12-08"
 }

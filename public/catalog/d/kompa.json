@@ -361,7 +361,7 @@
   ],
   "via": {
    "signature_moves": "performance",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "study_video": "lesson"
   }
  },
@@ -391,6 +391,78 @@
      "observation": "Two dancers practicing kompa steps facing each other in a dance studio with mirrors.",
      "viewpoint": "front, unknown",
      "cannot_infer": "weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "WNqGlpIqkJ4",
+   "url": "https://www.youtube.com/watch?v=WNqGlpIqkJ4",
+   "title": "DAHANA 1ST KOMPA DANCE CLASS... BEGINNER LEVEL .. WITH CLAUDEL ... #KONPA #HAITI #ZOUK #DANCE #AYITI",
+   "channel": "Claudel Kompa Dance Instructor",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "French",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Studio logo and intro"
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "other",
+     "note": "Instructor enters and stands across from the partner"
+    },
+    {
+     "t": "1:27",
+     "seconds": 87,
+     "segment": "breakdown",
+     "note": "Solo movement demonstration and footwork"
+    },
+    {
+     "t": "3:01",
+     "seconds": 181,
+     "segment": "follow_along",
+     "note": "Partner connection and basic step practice"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Kompa step",
+     "counts": "1-2-3-4",
+     "description": "Basic weight transfer and hip movement in place"
+    }
+   ],
+   "cues": [
+    "Number one",
+    "Number two",
+    "Sou kou là"
+   ],
+   "teacher_style": "The instructor demonstrates basic Kompa footwork and body movement solo and with a partner in a studio setting. He uses counts and rhythm cues while demonstrating steps.",
+   "distinctive_method": "Alternating between solo demonstration facing the camera and partner practice to show connection.",
+   "what_works": [
+    "Clear visual demonstration of solo and partner positioning"
+   ],
+   "what_hinders": [
+    "Limited verbal breakdown of footwork mechanics"
+   ],
+   "evidence": [
+    {
+     "start_s": 12,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "Instructor standing opposite student, demonstrating arm placement and posture",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement",
      "verification": "model_candidate"
     }
    ],
@@ -462,6 +534,6 @@
   "polished": false,
   "file": "episodes/kompa.json"
  },
- "fingerprint": "6c5298648816bef6",
- "updated": "2026-12-06"
+ "fingerprint": "4085d1050e4b5e0b",
+ "updated": "2026-12-08"
 }

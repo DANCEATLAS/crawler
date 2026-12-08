@@ -1,0 +1,825 @@
+{
+ "slug": "bandari-dance",
+ "name": "Bandari dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:07Z",
+ "researched_at": "2026-12-08T00:14:50Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A charismatic local musician or dancer from Bushehr who emphasizes the 'feeling' of the sea.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bandari dance",
+   "Bandari",
+   "Raghs-e Bandari",
+   "Chamak",
+   "Chamaki"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bandari dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Bagpipes of the Persian Gulf",
+     "This is Bandari dance. Late 19th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (8qHGeA3TaHM)",
+     "Title card: Bandari dance · Iran · Late 19th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bandari originates from the port cities (bandars) of southern Iran, specifically in the regions of Hormozgan, Bushehr, and Khuzestan.",
+     "It developed through the interaction of Persian, African, and Arab cultures along the Persian Gulf trade routes.",
+     "The term 'Bandari' literally means 'of the port'."
+    ],
+    "on_screen": [
+     "Map: Iran · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Bandari is a dance of celebration and social cohesion.",
+     "It is the standard entertainment for weddings and festive gatherings.",
+     "It reflects the maritime identity of the southern coast, with movements often interpreted as mimicking the sea.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in a group, often in a circle or line.",
+     "It features heavy use of shoulder shimmies and hip swaying.",
+     "Dancers maintain a grounded posture, stepping in time to a 6/8 rhythm.",
+     "Watch for Shoulder Shimmy, Hair Toss."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (8qHGeA3TaHM)",
+     "Captions name each signature move as it appears",
+     "Formation: Usually a circular formation where dancers face inward, or an informal crowd at a celebration."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary melodic instrument is the ney-anban (goat-skin bagpipe).",
+     "Percussion is central, featuring the tombak (walnut wood drum), daf (frame drum with jingles), and darbuka (clay or fish-skin drum).",
+     "Listen for the Ney Anban, Tombak, Daf, Darbuka.",
+     "The pulse is 6/8 at about 115 beats a minute.",
+     "A driving 6/8 percussion bed supports the continuous, reedy drone and trilling melodies of the ney-anban bagpipe."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Jooni Joonom — Leila Forouhar; Dokhtar Bandari — Shahrum Kashani",
+     "Waveform or rhythm-pattern graphic: DUM-tak-tak-DUM-tak-"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally performed at weddings and community celebrations in the coastal regions.",
+     "While modern performers may wear contemporary clothing, traditional southern Iranian dress often includes colorful, patterned fabrics and, for women, the 'borqa' (face mask) in specific coastal sub-cultures."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Mahmoud Jahan, known as a major face of Bandari from inside Iran, and Mohsen Sharifian, a ney-anban master who leads the Lian Band.",
+     "Nematollah Aghasi is credited with popularizing the style nationally in the mid-20th century.",
+     "Variants exist across the Gulf, known as 'Chamak' or 'Chamaki' in the GCC region.",
+     "The dance shares a lineage with other Persian Gulf traditions such as Khaleeji dance and the ritualistic Zar movements, influenced by the African diaspora in the region."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bandari dance is sibling of Khaleeji dance: Shares similar 6/8 rhythms and maritime influences across the Persian Gulf.",
+     "Bandari dance is influence of Zar: The rhythmic intensity and trance-like movements of Zar rituals influenced Bandari folk forms."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Maintain a grounded, slightly knees-bent posture.",
+     "Step on the beat of the 6/8 rhythm, alternating feet.",
+     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the high-octane port dance of Southern Iran, where African rhythms meet Persian melodies on the shores of the Gulf.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 6/8 pulse",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 6/8 pulse.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic local musician or dancer from Bushehr who emphasizes the 'feeling' of the sea."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded with slightly bent knees; weight centered over the balls of the feet.",
+      "Arms are often held out to the sides or used for rhythmic clapping; hands may mimic waves.",
+      "Fluid hip swaying combined with rapid, vibrating shoulder shimmies."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: DUM-tak-tak-DUM-tak-.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 80 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain a grounded, slightly knees-bent posture.",
+      "Step 2: Step on the beat of the 6/8 rhythm, alternating feet.",
+      "Footwork from the sources: Steady rhythmic stepping in place or small traveling steps following the 6/8 pulse.",
+      "Drill: Clap the 6/8 rhythm (DUM-tak-tak-DUM-tak)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Initiate a rapid shimmy in the shoulders while keeping the arms relaxed.",
+      "Step 4: Incorporate a rhythmic sway of the hips that follows the percussion.",
+      "Drill: March in place to the beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Shift weight side to side on the 1 and 4"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated.",
+      "For children: Mimic the waves of the sea with arms while doing the 6/8 step."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 115 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 6/8 pulse.",
+      "Bandari is a dance of celebration and social cohesion.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Isolate the shoulders",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Isolate the shoulders.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic local musician or dancer from Bushehr who emphasizes the 'feeling' of the sea."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded with slightly bent knees; weight centered over the balls of the feet.",
+      "Arms are often held out to the sides or used for rhythmic clapping; hands may mimic waves.",
+      "Fluid hip swaying combined with rapid, vibrating shoulder shimmies."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: DUM-tak-tak-DUM-tak-.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 80 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Add rhythmic hand clapping on the 'and' beats of the 6/8 meter.",
+      "Drill: Slow shoulder rolls to the beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Shoulder Shimmy: Rapid alternating forward and back movements of the shoulders.",
+      "Hair Toss: Rhythmic swinging of the head to throw the hair from side to side.",
+      "Drill: Double-time shoulder shimmies"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combining shimmies with the 6/8 step"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated.",
+      "For children: Mimic the waves of the sea with arms while doing the 6/8 step."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Usually a circular formation where dancers face inward, or an informal crowd at a celebration."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 115 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Isolate the shoulders.",
+      "Key figures include Mahmoud Jahan, known as a major face of Bandari from inside Iran, and Mohsen Sharifian, a ney-anban master who leads the Lian Band.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Full Bandari flow",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Full Bandari flow.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic local musician or dancer from Bushehr who emphasizes the 'feeling' of the sea."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded with slightly bent knees; weight centered over the balls of the feet.",
+      "Arms are often held out to the sides or used for rhythmic clapping; hands may mimic waves.",
+      "Fluid hip swaying combined with rapid, vibrating shoulder shimmies."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: DUM-tak-tak-DUM-tak-.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 80 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate a rhythmic sway of the hips that follows the percussion.",
+      "Step 2: Add rhythmic hand clapping on the 'and' beats of the 6/8 meter.",
+      "Drill: Add hip swaying to the shimmy"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Shoulder Shimmy: Rapid alternating forward and back movements of the shoulders.",
+      "Hair Toss: Rhythmic swinging of the head to throw the hair from side to side.",
+      "Drill: Incorporate head movements and hair tosses"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Dance in a moving circle formation"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated.",
+      "For children: Mimic the waves of the sea with arms while doing the 6/8 step."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Usually a circular formation where dancers face inward, or an informal crowd at a celebration."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 115 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Full Bandari flow.",
+      "The dance shares a lineage with other Persian Gulf traditions such as Khaleeji dance and the ritualistic Zar movements, influenced by the African diaspora in the region.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 115,
+  "meter": "6/8",
+  "rhythm_pattern": "DUM-tak-tak-DUM-tak-",
+  "instruments": [
+   "Ney Anban",
+   "Tombak",
+   "Daf",
+   "Darbuka",
+   "Kasure"
+  ],
+  "vocal_style": "High-energy, often call-and-response, sung in Southern Iranian dialects like Achomi or Luri.",
+  "musical_form": "Strophic with repetitive rhythmic hooks and instrumental bagpipe solos.",
+  "mood": [
+   "energetic",
+   "festive",
+   "maritime",
+   "rhythmic"
+  ],
+  "sound_description": "A driving 6/8 percussion bed supports the continuous, reedy drone and trilling melodies of the ney-anban bagpipe.",
+  "listen_before_composing": [
+   "Jooni Joonom — Leila Forouhar",
+   "Dokhtar Bandari — Shahrum Kashani"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bandari dance (Iran). Meter 6/8. Tempo about 115 bpm. Rhythm pattern: DUM-tak-tak-DUM-tak-. Instruments: Ney Anban, Tombak, Daf, Darbuka, Kasure. Vocal style: High-energy, often call-and-response, sung in Southern Iranian dialects like Achomi or Luri.. Form: Strophic with repetitive rhythmic hooks and instrumental bagpipe solos.. Mood: energetic, festive, maritime, rhythmic. It should sound like this: A driving 6/8 percussion bed supports the continuous, reedy drone and trilling melodies of the ney-anban bagpipe. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 80
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 115
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "8qHGeA3TaHM",
+   "checked_by_vision_model": false,
+   "title": "Folk Dances from Persia | رقص‌های محلی ایران | Иран / Пе́рсия - Танец"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditionally performed at weddings and community celebrations in the coastal regions. While modern performers may wear contemporary clothing, traditional southern Iranian dress often includes colorful, patterned fabrics and, for women, the 'borqa' (face mask) in specific coastal sub-cultures.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APhoto_Jul_18_2024%2C_10_19_56_PM.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Photo_Jul_18_2024%2C_10_19_56_PM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/90/Photo_Jul_18_2024%2C_10_19_56_PM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "پرسه / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APhoto_Jul_18_2024%2C_10_19_56_PM.jpg",
+    "description": "عرفان طهماسبی"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The goat-skin bag of the ney-anban",
+   "The turquoise waters of the Persian Gulf",
+   "Vibrant patterned fabrics of southern dress",
+   "Rhythmic hand clapping in unison"
+  ],
+  "costume_notes": "Traditionally performed at weddings and community celebrations in the coastal regions. While modern performers may wear contemporary clothing, traditional southern Iranian dress often includes colorful, patterned fabrics and, for women, the 'borqa' (face mask) in specific coastal sub-cultures.",
+  "setting_notes": "Bandari is a dance of celebration and social cohesion. It is the standard entertainment for weddings and festive gatherings. It reflects the maritime identity of the southern coast, with movements often interpreted as mimicking the sea.",
+  "map": {
+   "country": "Iran",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bandari_music",
+  "https://www.wikidata.org/wiki/Q3735422"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "8031168c882c842a5f64aef4c515e24dd2bfbc8958b90fee4c0331a8d289ef6e",
+ "hero_checked": null
+}

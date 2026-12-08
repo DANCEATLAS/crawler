@@ -1,6 +1,6 @@
 # Serimpi — episode pack
 
-*Status: withheld-chapters · built 2026-12-06 · judge 8.95 · 5/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-08 · judge 8.95 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; two or more connections
 
@@ -109,9 +109,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 39 tutorial(s) of the classical-court family studied · videos studied: 39
+Source: 41 tutorial(s) of the classical-court family studied · videos studied: 41
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; right hand in the nice forked hand position; left hand has droopy fingers situation; fold those up behind your head
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall
 
 Sources (3): https://en.wikipedia.org/wiki/Srimpi; https://www.wikidata.org/wiki/Q16726231; https://pt.wikipedia.org/wiki/Serimpi

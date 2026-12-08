@@ -5,44 +5,65 @@
  "title": "How To Whack | Lorena Valenzuela | Beginner Whacking Tutorial",
  "channel": "VincaniTV",
  "viewer_ratio": 8.0,
- "analysed_at": "2026-11-08T17:23:23Z",
+ "analysed_at": "2026-12-08T00:47:58Z",
  "url": "https://www.youtube.com/watch?v=0qUj-OORN10",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher is encouraging and breaks down movements step by step from single arms to combinations. She emphasizes practice and patience while maintaining an energetic and welcoming tone.",
+  "teacher_style": "Lorena is encouraging and breaks down movements step by step with clear demonstrations. She emphasizes practice and patience while teaching specific whacking elements.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:24",
     "segment": "intro",
-    "note": "Introduction of the teacher Lorena by Vincanity"
-   },
-   {
-    "t": "0:39",
-    "segment": "context",
-    "note": "Brief history of whacking starting in early 70s LA gate clubs"
+    "note": "Introduction of Lorena Valenzuela by Vincanity"
    },
    {
     "t": "0:59",
     "segment": "full_demo",
-    "note": "Demonstration of the whacking routine"
+    "note": "Demonstration of whacking combination"
    },
    {
     "t": "1:03",
     "segment": "breakdown",
-    "note": "Detailed breakdown of lines and overheads starting with right arm"
+    "note": "Step-by-step breakdown of lines and overheads"
    },
    {
-    "t": "4:05",
-    "segment": "slow_practice",
-    "note": "Practicing the routine at a faster pace with counts"
+    "t": "4:06",
+    "segment": "music_practice",
+    "note": "Practicing the routine with counts"
+   },
+   {
+    "t": "4:40",
+    "segment": "other",
+    "note": "Instruction on how to freestyle with lines and overheads"
+   },
+   {
+    "t": "4:58",
+    "segment": "full_demo",
+    "note": "Final demonstration of the routine to music"
+   },
+   {
+    "t": "5:22",
+    "segment": "recap",
+    "note": "Closing remarks and encouragement"
    }
   ],
-  "counting_scheme": "5-6-7-8 and 1-and-2-and-3-and-4-and",
+  "counting_scheme": "5-6-7-8 and 1-and-2-and-3-and-4",
   "cues": [
-   "make sure you touch all the way back",
-   "down, back, out, back, up, back, out, back"
+   "Down",
+   "Back",
+   "Out",
+   "Up"
   ],
   "metaphors": [],
   "demonstration": {
@@ -59,50 +80,68 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "lines and overheads",
-    "counts": "8 counts",
-    "description": "Arm movements involving hitting lines down and reaching overhead with sharp stops"
+    "name": "Lines and Overheads",
+    "counts": "5-6-7-8",
+    "description": "Rapid rotational arm sweeps and overhead arm placements."
    }
   ],
   "absorbability": {
    "what_works": [
-    "breaking down complex sequences into one arm at a time before combining them",
-    "repeating sides and going over the choreography multiple times"
+    "Dividing the movement into single arms first then both arms",
+    "Repeating sections slowly before speeding up"
    ],
    "what_hinders": [
-    "fast transition into full speed without intermediate tempo increments"
+    "Quick transitions between complex arm paths without prior slow repetition"
    ]
   },
   "quotes": [
    {
     "t": "0:39",
-    "text": "Whacking is a style that started in the early 70s in the underground gay club scene of LA."
+    "text": "Whacking is a style that started in the early 70s."
    },
    {
-    "t": "1:18",
-    "text": "Make sure you touch all the way back, yeah, right here."
+    "t": "3:30",
+    "text": "Whacking is all about striking and posing and bam, sharp movement."
    },
    {
-    "t": "4:29",
-    "text": "I know that was a little hard, but it's just about practice."
+    "t": "4:30",
+    "text": "It's just about practice. Everything is about practice."
    },
    {
-    "t": "5:27",
-    "text": "Like I said, it's all about practice. Don't get stressed and get frustrated."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:23:01Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "A beginner tutorial teaching fundamental waacking arm movements and overhead techniques.",
-    "why": "The video teaches core waacking techniques like overhead arm rolls and explicitly references the dance's origins in the 1970s LA club scene.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "5:30",
+    "text": "Don't get stressed and get frustrated. Just keep trying."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 103,
+    "end_s": 140,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates arm lines and overhead movements starting with the right arm in front of a graffiti wall.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact muscle tension",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 198,
+    "end_s": 238,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates using both arms simultaneously for lines and overheads.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 405,
+    "end_s": 428,
+    "topic": "teaching",
+    "observation": "Teacher counts aloud while performing the routine at a faster tempo.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "floor contact",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down each arm movement separately on one side before combining them and repeating on the other side."
+ },
+ "attempts": 2
 }

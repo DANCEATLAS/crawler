@@ -2,7 +2,7 @@
  "slug": "bush-dance",
  "name": "Bush dance",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:16Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-11-15T17:15:25Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -143,10 +143,13 @@
      "Unlike colonial dance, which typically calls for period costume, bush dance adheres to relaxed dress codes."
     ],
     "on_screen": [
-     "Image gallery: 3 licensed images with attribution",
+     "Image gallery: 2 licensed images with attribution",
      "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
     ],
-    "music": "underscore"
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
    },
    {
     "code": "people",
@@ -734,8 +737,7 @@
    "from_sources": "Bush dance takes place in relaxed social environments, traditionally woolsheds, rural halls, and social club venues for Bushy Balls. Unlike colonial dance, which typically calls for period costume, bush dance adheres to relaxed dress codes.",
    "reference_images": [
     "https://commons.wikimedia.org/wiki/File%3AStateLibQld_1_201235_Country_dance%2C_Helenvale%2C_ca._1910.jpg",
-    "https://commons.wikimedia.org/wiki/File%3AStateLibQld_2_176027_Dancing_a_reel_at_a_Boulia_picnic%2C_Queensland%2C_1921.jpg",
-    "https://commons.wikimedia.org/wiki/File%3AGundillion_Hall_Bush_Dance_-_panoramio.jpg"
+    "https://commons.wikimedia.org/wiki/File%3AStateLibQld_2_176027_Dancing_a_reel_at_a_Boulia_picnic%2C_Queensland%2C_1921.jpg"
    ],
    "care": [
     "every element traceable to the costume notes or a licensed image; nothing added for effect",
@@ -760,14 +762,6 @@
     "license": "Public domain",
     "source_page": "https://commons.wikimedia.org/wiki/File%3AStateLibQld_2_176027_Dancing_a_reel_at_a_Boulia_picnic%2C_Queensland%2C_1921.jpg",
     "description": "Dancing a reel at a Boulia picnic, Queensland, 1921"
-   },
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Gundillion_Hall_Bush_Dance_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Gundillion_Hall_Bush_Dance_-_panoramio.jpg/1280px-Gundillion_Hall_Bush_Dance_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "attribution": "dnatheist / Wikimedia Commons / CC BY 3.0",
-    "license": "CC BY 3.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3AGundillion_Hall_Bush_Dance_-_panoramio.jpg",
-    "description": "Gundillion Hall Bush Dance"
    }
   ],
   "footage": [
@@ -799,8 +793,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "213 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 213,
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -811,16 +805,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
-   "1-2-3-4-5-6-7-8",
-   "putar",
    "hop back",
-   "5-6-7-8",
    "1 2 3 4 5 6",
-   "step together step",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
    "hajmo zajedno",
-   "kanan",
-   "kiri"
+   "remate",
+   "step together step",
+   "up knee"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -837,7 +831,8 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "the hero video's vision check"
+  "the hero video's vision check",
+  "licensed images (3 needed)"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Bush_dance",
@@ -846,6 +841,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "3c1816992a78ac254eb150c5553ddf6d9c8b69fb91c700d5e4ce36955d1b2e32",
+ "input_fingerprint": "18ede2e82a630d6c89fea06871a4c392cfb977f2f864db9dd3ba2d27c9ba4dae",
  "hero_checked": "fail"
 }

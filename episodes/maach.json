@@ -2,7 +2,7 @@
  "slug": "maach",
  "name": "Maach",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-11-10T18:11:29Z",
  "qc_score": 9.45,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Maach. 18th-19th century origins, shaped in 19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (zv9k0fOg7Zg)",
      "Title card: Maach · India · 18th-19th century origins, shaped in 19th century"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (zv9k0fOg7Zg)",
      "Signature moves — MISSING",
      "Formation: Performed on a raised stage (manch) with dancers moving individually or in groups; no partner work"
     ],
@@ -723,7 +723,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "zv9k0fOg7Zg",
+   "checked_by_vision_model": false,
+   "title": "Maach..A Theatrical Folk Form"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -775,8 +779,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "213 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 213,
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -787,16 +791,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
-   "1-2-3-4-5-6-7-8",
-   "putar",
    "hop back",
-   "5-6-7-8",
    "1 2 3 4 5 6",
-   "step together step",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
    "hajmo zajedno",
-   "kanan",
-   "kiri"
+   "remate",
+   "step together step",
+   "up knee"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -814,7 +818,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "posture, arms and hands",
   "the how-it-is-danced section",
@@ -828,6 +832,6 @@
  "claims_verified": 17,
  "claims": 17,
  "polished": false,
- "input_fingerprint": "0428c5e6ad64c25ae7cbaf2ca69cf08bc9a05a06bc1b69cf2dd76de551e6fe54",
- "hero_checked": null
+ "input_fingerprint": "dfa10a3991cb586db1257ffc9b7268eee093047fcff51e0781908c19a51db122",
+ "hero_checked": "fail"
 }

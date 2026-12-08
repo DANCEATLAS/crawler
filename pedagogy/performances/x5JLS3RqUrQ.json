@@ -64,5 +64,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:40:05Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performing the Alanta dance in an informal street setting.",
+    "why": "The described movements, including the bouncing steps, active arm gestures, and informal street performance style, are consistent with the Alanta dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

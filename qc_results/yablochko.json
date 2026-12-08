@@ -1,9 +1,9 @@
 {
  "slug": "yablochko",
- "qc_at": "2026-11-27T20:12:58Z",
+ "qc_at": "2026-12-08T00:28:46Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 10.0,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['trance', 'spirit']"
+   "ok": true,
+   "detail": "sacred=False cues=['trance', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "Exceptional profile with complete factual alignment to the evidence, excellent technical clarity, and safe, well-structured adaptations."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "sacred_handled",
-  "judge_score=10.0",
-  "sacred"
+  "judge_score=10.0"
  ],
  "citation": {
   "claims": 7,

@@ -2,7 +2,7 @@
  "slug": "uzundara",
  "name": "Uzundara",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:09Z",
  "researched_at": "2026-11-06T17:43:00Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -770,11 +770,11 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "stop",
-   "bir iki uc dord",
    "1-2-3-4",
    "dayanrq",
-   "bir daha"
+   "bir daha",
+   "stop",
+   "bir iki uc dord"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -783,16 +783,6 @@
    "music_practice"
   ],
   "steps_as_taught": [
-   {
-    "name": "Footwork sequence",
-    "counts": "1-2-3-4",
-    "description": "Stepping side to side and turning with lateral steps"
-   },
-   {
-    "name": "Arm movements",
-    "counts": "1-2-3-4",
-    "description": "Graceful circular arm positioning accompanying the feet"
-   },
    {
     "name": "Foot exercise",
     "counts": "1-2-3-4",
@@ -804,6 +794,16 @@
     "counts": "1-2-3-4",
     "description": "turning to the left, stepping and pointing foot; arms raising up overhead and extending",
     "t": "1:17"
+   },
+   {
+    "name": "Footwork sequence",
+    "counts": "1-2-3-4",
+    "description": "Stepping side to side and turning with lateral steps"
+   },
+   {
+    "name": "Arm movements",
+    "counts": "1-2-3-4",
+    "description": "Graceful circular arm positioning accompanying the feet"
    }
   ]
  },
@@ -825,6 +825,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "b05feef947e7aa9ef18e44b21e0556b6f6753372057ec600cded8745d9605a9c",
+ "input_fingerprint": "dfab7bcee166e3b81bb3b6eb14aae6b43d51dd057e334a6acda5f581bee986d6",
  "hero_checked": "pass"
 }

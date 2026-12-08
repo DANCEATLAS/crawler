@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:38:00Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Assyrian folk dance performed in a line at a wedding reception",
+    "why": "The video depicts the characteristic line formation, hand-holding, and rhythmic stepping typical of the Assyrian Khigga dance performed at festive occasions.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

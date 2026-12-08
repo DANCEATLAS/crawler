@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex syncopation",
+          "Long periods of standing still"
+        ],
+        "counts": "1-2, 1-2 with exaggerated claps on 1.",
+        "duration_minutes": "15",
+        "game_version": "A 'news-reporting' game where children make up a rhyme about their day to the Plena beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Unsupported weight shifts"
+        ],
+        "counts": "Simple 1-2, 1-2 count.",
+        "seated_version": "Perform the 2/4 pulse using hand-clapping or tapping on knees while seated.",
+        "standing_version": "Gentle rhythmic swaying in place, holding a chair for balance if needed.",
+        "tempo_and_range": "Reduce tempo to a slow walk; limit arm movements to waist height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "In modern partner dancing, hands are joined; in traditional solo/non-contact, arms move naturally with the torso",
+      "difficulty": "beginner",
+      "footwork": "Simple rhythmic stepping following the 2/4 beat",
+      "formation_and_space": "Couples moving within a social space; often circular or informal",
+      "hips_and_torso": "Rhythmic movement synchronized with the pandereta pulse",
+      "levels_and_jumps": "Primarily low to the ground; no jumps described",
+      "partnering": "Originally non-contact; modernly performed in a closed or open partner hold",
+      "posture": "Upright but relaxed, allowing for rhythmic swaying",
+      "signature_moves": [
+        {
+          "description": "A rhythmic walking step used while singing or listening to the narrative verses",
+          "name": "The Periodico Step"
+        }
+      ],
+      "tempo_feel": "Sprightly and grounded",
+      "what_to_avoid": "Avoid the complex dancer-drummer dialogue characteristic of Bomba; Plena is more rhythmically steady."
+    },
+    "music_profile": {
+      "instruments": [
+        "Pandereta (Seguidor, Punteador, Requinto)",
+        "Güiro",
+        "Cuatro",
+        "Accordion",
+        "Guitar"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "satirical",
+        "narrative",
+        "rhythmic",
+        "communal"
+      ],
+      "musical_form": "Verse-chorus with octosyllabic lyrics",
+      "reference_recordings": [
+        {
+          "artist": "Los Pleneros de la 21",
+          "title": "Para Todos Ustedes"
+        },
+        {
+          "artist": "Ismael Rivera and Rafael Cortijo",
+          "title": "El Bombón de Elena"
+        }
+      ],
+      "rhythm_pattern": "Steady pulse on the seguidor with improvisational flourishes on the requinto",
+      "sound_description": "A driving, percussive sound dominated by the sharp cracks of hand-held frame drums and the dry scrape of the güiro, topped with melodic lines from the cuatro or accordion and narrative vocals.",
+      "tempo_bpm": "90-120",
+      "vocal_style": "Antiphonal call-and-response; soloist and chorus"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step to the 2/4 pulse of the panderetas",
+        "Maintain a social couple formation",
+        "Engage in call-and-response singing while moving",
+        "Incorporate rhythmic clapping with the audience"
+      ],
+      "formation": "Couples, originally non-contact, now often in partner hold",
+      "level_notes": "Beginners should focus on finding the pulse of the seguidor drum before adding the syncopation of the güiro.",
+      "rhythm": "2/4 meter with syncopated accents from the requinto"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b51960d3acba50962707e068aced5fdd6d362a6ab7ac73a64b5cef2ab9187cab",
+  "fingerprint": "9934ece1b44dd839145a105a871ecac118c791daeb95bdadcf64177ba6be37b8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +98,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +114,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific footwork patterns for the 'Seguidor' vs 'Requinto' rhythms in traditional Ponce style? Evidence needed: https://en.wikipedia.org/wiki/Plena"
     ]
   },
   "id": "atlas:plena",
@@ -45,8 +126,18 @@
   ],
   "music_options": [],
   "name": "Plena",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "48292e9b27d25cf5",
+      "next_evidence": "https://en.wikipedia.org/wiki/Plena",
+      "question": "Are there specific footwork patterns for the 'Seguidor' vs 'Requinto' rhythms in traditional Ponce style?",
+      "source": "https://en.wikipedia.org/wiki/Plena",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe the drums in detail but only mention 'rhythmic stepping' for the dance, which is insufficient for a high-level choreography profile."
+    }
+  ],
+  "research_file": "research_results/plena.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +149,11 @@
   "slug": "plena",
   "sources": [
     "https://en.wikipedia.org/wiki/Plena",
-    "Source: Plena on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Plena"
+    "https://www.wikidata.org/wiki/Q2715398",
+    "https://es.wikipedia.org/wiki/Plena_(Puerto_Rico)",
+    "https://fr.wikipedia.org/wiki/Plena",
+    "https://pt.wikipedia.org/wiki/Plena",
+    "https://it.wikipedia.org/wiki/Plena"
   ],
   "state": "researching",
   "video_evidence": []

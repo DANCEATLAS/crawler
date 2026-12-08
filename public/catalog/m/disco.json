@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "held": 2,
+  "one_witness": 12,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,9 +59,10 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher Beginner Dance Tutorials, in a filmed lesson",
     "the teacher Move with Colour, in a filmed lesson"
    ],
    "count": 8,
@@ -78,34 +79,47 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Step out pose",
+     "counts": "1-8",
+     "teacher": "Beginner Dance Tutorials",
+     "lesson": "UvEAnAZX_gI"
+    },
+    {
+     "step": "Cuff links",
+     "counts": "1-4",
+     "teacher": "Beginner Dance Tutorials",
+     "lesson": "UvEAnAZX_gI"
+    },
+    {
+     "step": "Belt buckle",
+     "counts": "5-8",
+     "teacher": "Beginner Dance Tutorials",
+     "lesson": "UvEAnAZX_gI"
+    },
+    {
+     "step": "Finger point scan",
+     "counts": "1-8",
+     "teacher": "Beginner Dance Tutorials",
+     "lesson": "UvEAnAZX_gI"
+    },
+    {
+     "step": "Touch step",
+     "counts": "1-8",
+     "teacher": "Beginner Dance Tutorials",
+     "lesson": "UvEAnAZX_gI"
+    },
     {
      "step": "Disco Hip & Shoulder Groove",
      "counts": "1-2-3-4",
      "teacher": "Move with Colour",
      "lesson": "cgDppkLnImI"
-    },
-    {
-     "step": "Travolta Point",
-     "counts": "1-2-3-4",
-     "teacher": "Move with Colour",
-     "lesson": "cgDppkLnImI"
-    },
-    {
-     "step": "Duck Walk",
-     "counts": "1-2-3-4",
-     "teacher": "Move with Colour",
-     "lesson": "cgDppkLnImI"
-    },
-    {
-     "step": "Hitchhiker Step",
-     "counts": "1-2-3",
-     "teacher": "Move with Colour",
-     "lesson": "cgDppkLnImI"
     }
    ],
    "witnesses": [
+    "the teacher Beginner Dance Tutorials, in a filmed lesson",
     "the teacher Move with Colour, in a filmed lesson"
    ]
   },
@@ -217,6 +231,10 @@
      "teachers": 1
     },
     {
+     "call": "Touch step",
+     "teachers": 1
+    },
+    {
      "call": "Try it again",
      "teachers": 1
     }
@@ -234,7 +252,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -247,5 +271,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

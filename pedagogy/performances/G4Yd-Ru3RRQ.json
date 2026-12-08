@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:20:35Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A couple performing a traditional Austrian Landler folk dance.",
+    "why": "The description of the couple's attire, the 3/4 time music, and the specific underarm turns and partner holds perfectly match the traditional Landler dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

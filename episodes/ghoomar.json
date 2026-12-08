@@ -2,7 +2,7 @@
  "slug": "ghoomar",
  "name": "Ghoomar",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:42Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-12-02T07:41:36Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -68,7 +68,7 @@
      "This is Ghoomar. Historical to modern."
     ],
     "on_screen": [
-     "Hero video, first 10 seconds (9L7sQHXsvkU)",
+     "Hero video — MISSING",
      "Title card: Ghoomar · India · Historical to modern"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Ghoomna."
     ],
     "on_screen": [
-     "Hero video full screen, 30–45 s (9L7sQHXsvkU)",
+     "Hero video — MISSING",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
@@ -269,11 +269,7 @@
   ]
  },
  "visual_brief": {
-  "hero_video": {
-   "youtube_id": "9L7sQHXsvkU",
-   "checked_by_vision_model": true,
-   "title": null
-  },
+  "hero_video": null,
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -408,7 +404,8 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to"
+  "a verified recording to listen to",
+  "a hero video"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Ghoomar",
@@ -418,6 +415,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "88f8f36d71b1fcfd13754a243653ccfa6b4395d6db087898bd8b99163120db7e",
- "hero_checked": "pass"
+ "input_fingerprint": "2b7a016e675bc294380320f75564df0de800bd374a5ba2412f6d1647a4469cc4",
+ "hero_checked": "fail"
 }

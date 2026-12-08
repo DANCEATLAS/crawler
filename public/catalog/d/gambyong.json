@@ -424,31 +424,180 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "UCLA Ethnomusicology Spring Festival of World Music 2024: Music of Java Ensemble",
+    "url": "https://archive.org/details/calauem_200201_omvf0000642a_ac",
+    "year": 2024,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Spring Festival of World Music: Music of Java -- Joko Sutrisno, Director PROGRAM GAMBYONG MUDHOTOMO: Gambyong dances were developed in the court of Surakarta during the rule of Paku Buwono IV (1788-1820) based on the dances of traveling female performers. Dancer- choreographers in the palace altered",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-06T19:22:43Z",
   "qc_score": 9.55
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "Bp68n4FWznw",
+   "url": "https://www.youtube.com/watch?v=Bp68n4FWznw",
+   "title": "Tutorial Tari GAMBYONG PARIANOM 1 - 8 - Kreasi Seni Tari Tradisional Indonesia",
+   "channel": "Emiliana Arijani SANGGAR SENI SEKAR WILIS",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Greeting and introduction"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "context",
+     "note": "Explanation of the dance background and name meaning"
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of movements 1 through 7"
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "slow_practice",
+     "note": "Practicing movements with counts"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Srisik",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Right foot forward, then left foot steps back, then right foot steps forward; Right arm moves up, left arm bends, then right arm moves down",
+     "t": "2:06",
+     "seconds": 126
+    },
+    {
+     "name": "Trap Jamang",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Weight shifts right, then left; Right hand moves to the head, left hand on the hip",
+     "t": "3:14",
+     "seconds": 194
+    },
+    {
+     "name": "Batangan",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Step forward right, then left; Right hand moves to the side, left hand on the hip",
+     "t": "6:12",
+     "seconds": 372
+    }
+   ],
+   "cues": [
+    "jalan dulu",
+    "srisik",
+    "kebyok",
+    "kebyak",
+    "trap jamang",
+    "hoyok",
+    "magak",
+    "sindhet",
+    "ogek bahu"
+   ],
+   "images": [
+    "ngiting",
+    "ogek bahu"
+   ],
+   "teacher_style": "The teacher guides students through traditional Javanese dance steps with detailed verbal explanations of movement mechanics and posture. She demonstrates sequences from different angles, breaking down each count and offering variations.",
+   "distinctive_method": "Detailed breakdown of traditional Javanese hand gestures (sekar) paired with specific scarf terminology and simultaneous footwork counts.",
+   "what_works": [
+    "Clear breakdown of footwork and hand movements",
+    "Demonstration from multiple angles including a small picture-in-picture rear view"
+   ],
+   "what_hinders": [
+    "Dense terminology without prior visual introduction"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands facing forward, welcoming the audience and speaking directly to camera.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Teacher demonstrates hand gestures while holding a long scarf (sampur).",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 228,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "Teacher turns around to demonstrate movement from the back while maintaining upper body form.",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "foot positioning",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "Teacher demonstrates weight shifting (hoyok) in a lower stance.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "internal muscle engagement",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 44,
+    "to_s": 524,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "7TJcyUpFvwk",
@@ -511,6 +660,6 @@
   "polished": false,
   "file": "episodes/gambyong.json"
  },
- "fingerprint": "62a1eb77bf4fb78a",
- "updated": "2026-12-06"
+ "fingerprint": "5bc462f9d8061c3a",
+ "updated": "2026-12-08"
 }

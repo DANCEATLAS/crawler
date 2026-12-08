@@ -1,13 +1,83 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding swords or handkerchiefs; swords may be crossed over backs or held out to sides",
+      "difficulty": "advanced",
+      "footwork": "Five-step routine, exaggerated forward and backward strides, toe-twirling",
+      "formation_and_space": "Circular formation",
+      "hips_and_torso": "Active, involved in spinning and balancing",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group synchronization, alternating between solo and troupe performance",
+      "posture": "Upright, athletic, and energetic",
+      "signature_moves": [
+        {
+          "description": "Solo performance with three swords, two in the air and one in the mouth.",
+          "name": "Braghoni"
+        },
+        {
+          "description": "Exercise for balance using a sword while moving on uneven surfaces.",
+          "name": "Qamar balbala"
+        }
+      ],
+      "tempo_feel": "Fast and accelerating",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Dhol (drum)",
+        "Piper",
+        "Clarion"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "martial",
+        "energetic",
+        "intense"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Accelerating, driven by drum beats",
+      "sound_description": "Uptempo, percussive music featuring the rhythmic beating of drums and the sound of pipes and clarions.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Circular formation movement",
+        "Five-step routine with spins",
+        "Exaggerated forward and backward strides",
+        "Sword parries and air thrusts",
+        "Continuous toe-twirling"
+      ],
+      "formation": "Circular, often around a central bonfire or lantern",
+      "level_notes": "Requires high physical fitness and balance; advanced forms involve multiple swords.",
+      "rhythm": "Fast, accelerating tempo"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8d389fd0bb853015b899389866854d5666f5f40eeb53179b0b5b241fc97fd8d9",
+  "fingerprint": "a77f1c7987fa56fc172e1a498e70c5c678758f6b2a6540e9e770e42cc8e3fd67",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +85,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific safety protocols for teaching sword-based movements to modern students? Evidence needed: Instructional manuals or safety guidelines from established Pashtun dance academies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +115,18 @@
   ],
   "music_options": [],
   "name": "Khattak Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "feb0d7c73bf37380",
+      "next_evidence": "Instructional manuals or safety guidelines from established Pashtun dance academies.",
+      "question": "Are there specific safety protocols for teaching sword-based movements to modern students?",
+      "source": "https://en.wikipedia.org/wiki/Khattak_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The dance involves heavy, sharp weapons; pedagogical safety is essential for interactive platforms."
+    }
+  ],
+  "research_file": "research_results/khattak-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +138,8 @@
   "slug": "khattak-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Khattak_dance",
-    "Source: Khattak dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Khattak_dance"
+    "https://www.wikidata.org/wiki/Q6400963",
+    "https://archive.org/details/NPTG19281005"
   ],
   "state": "researching",
   "video_evidence": []

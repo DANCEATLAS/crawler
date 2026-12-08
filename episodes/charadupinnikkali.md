@@ -1,8 +1,8 @@
 # Charadupinnikkali — episode pack
 
-*Status: draft · built 2026-12-06 · judge 8.75 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 8.75 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The String Dance of Kerala
 NARRATION: This is Charadupinnikkali.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (wbRpF-6_Ifo)
 ON SCREEN: Title card: Charadupinnikkali · India · Unknown
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 NARRATION: The dance is performed by holding cords hung at the place of performance.
 NARRATION: Dancers move to weave these cords into a rough form of a 'uri' (a pot-holder), which is then undone at the end of the play.
 NARRATION: Watch for Weaving the Uri.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (wbRpF-6_Ifo)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -279,7 +279,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'wbRpF-6_Ifo', 'checked_by_vision_model': True, 'title': 'ചരട്പിന്നിക്കളി | Charadupinnikkali'}
 Images: 2 licensed — Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Fotokannan / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Suspended cords, Woven patterns, Traditional Kerala setting
@@ -289,9 +289,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
+Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
 
 Sources (2): https://en.wikipedia.org/wiki/Charadupinnikkali; https://www.wikidata.org/wiki/Q5073868

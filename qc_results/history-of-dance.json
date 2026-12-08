@@ -1,0 +1,124 @@
+{
+ "slug": "history-of-dance",
+ "qc_at": "2026-12-08T00:31:03Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 8.4,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "History of dance"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "75"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "189"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1760, Jean-Georges Noverre demanded lighter fabrics and soft slippers for dan"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "669"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3545"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Global"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": false,
+   "detail": "foundational,codified"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "7 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": false,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'temple', 'shaman', 'trance', 'worship', 'religious'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 1,
+  "is_a_dance": false,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 8,
+  "verdict": "reject",
+  "notes": "The profile is well-researched and accurate, but it describes the general history of dance rather than a specific dance tradition, failing the is_a_dance criterion."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "country",
+  "banned_phrasing",
+  "sacred_handled",
+  "judge_score=8.4",
+  "not_a_dance",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-07T23:58:08Z"
+}

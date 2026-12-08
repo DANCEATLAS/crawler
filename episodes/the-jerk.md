@@ -1,6 +1,6 @@
 # The Jerk — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.6 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.6 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; licensed images (3 needed); the costume & setting section; what to avoid / common mistakes
 
@@ -116,7 +116,7 @@ NEEDS: tempo
 NARRATION: Step 1: Cross wrists in front of the chest.
 NARRATION: Step 2: Sweep arms outward on count 1.
 NARRATION: Drill: Practice crossing wrists at chest level.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -187,7 +187,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Cross wrists in front of the chest.
 NARRATION: Step 2: Sweep arms outward on count 1.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -258,7 +258,7 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Snap fingers on the first and third counts of the hand motion.
 NARRATION: Step 2: Move hips and legs in rhythm with the arm sweeps.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 135 tutorial(s) of the street-urban family studied · videos studied: 135
+Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; cross; jump at the same time; play with your arms; hit other people
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
 
 Sources (3): https://en.wikipedia.org/wiki/Jerk_(dance); https://www.wikidata.org/wiki/Q3177374; https://fr.wikipedia.org/wiki/Jerk_(danse)

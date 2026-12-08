@@ -1,6 +1,6 @@
 # Krumping — episode pack
 
-*Status: withheld-chapters · built 2026-12-06 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-08 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -117,10 +117,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: bring your shoulders down; don't overextend the elbow
-Common mistakes the studied teachers name: overextending the elbow
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: bring your shoulders down; don't overextend the elbow; trap the air let it go; jab jab jab; chest shoulders up jacket
+Common mistakes the studied teachers name: overextending the elbow; slapping people in the face; bending over too much; leaning too far back; doing the ball of your feet; trying to do it fast
 
 Sources (6): https://en.wikipedia.org/wiki/Krumping; https://www.wikidata.org/wiki/Q595772; https://es.wikipedia.org/wiki/Krumping; https://fr.wikipedia.org/wiki/Krump; https://pt.wikipedia.org/wiki/Krumping; https://de.wikipedia.org/wiki/Krumping

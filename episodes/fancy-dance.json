@@ -1,0 +1,862 @@
+{
+ "slug": "fancy-dance",
+ "name": "Fancy dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:08Z",
+ "researched_at": "2026-12-08T00:11:16Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Fancy dance",
+   "Fancy Feather Dance",
+   "Fancy War Dance",
+   "Pan-Indian dancing",
+   "Men's Fancy Dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Fancy dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Fastest Feet in the Plains",
+     "This is Fancy dance. 1920s-1930s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (iOhKEzmD25s)",
+     "Title card: Fancy dance · United States · 1920s-1930s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance emerged in the 1920s and 1930s among the Ponca tribe in Oklahoma.",
+     "It was a response to the 1883 Code of Indian Offenses which banned traditional ceremonies; tribes created new public styles to preserve their culture.",
+     "Gus McDonald (Ponca) became the first World Champion, and the style was popularized through Wild West shows and the early 20th-century intertribal powwow circuit."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Fancy dance is a primary competition category at contemporary powwows.",
+     "It represents cultural resilience and the evolution of the war dance into a modern athletic contest.",
+     "The women's shawl dance specifically symbolizes the emergence of a butterfly from a cocoon.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Women's Fancy Special Simnasho Powwow 2017.webm (https://upload.wikimedia.org/wikipedia/commons/6/61/Women%27s_Fancy_Special_Simnasho_Powwow_2017.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers use a foundation of the double step from grass dances but at a much higher speed.",
+     "It is a freestyle form where participants perform spins, kicks, and acrobatic moves like splits.",
+     "The most vital rule is the 'stop'—dancers must be perfectly still on the final drum beat, often striking a pose in mid-air or on the ground.",
+     "Watch for The Stop, Crow Hop."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (iOhKEzmD25s)",
+     "Captions name each signature move as it appears",
+     "Formation: Individual freestyle within a circular arena; dancers move across the floor to show stamina"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is driven by the drum, which plays various patterns including the medium war beat, ruffle, crow hop, and fast beat.",
+     "Singers often perform 'mix-up' or 'confusion' songs where the rhythm changes unexpectedly to test the dancer's timing and reflexes.",
+     "Listen for the Drum, Bells (worn by dancer).",
+     "The sound is dominated by a powerful, fast-paced drum pulse and the high-energy singing of the drum group. This is layered with the constant, rhythmic jingling of bells attached to the dancers' legs, creating a dense percussive texture that stops abruptly at the song's end."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Medium war beat, ruffle, crow hop, and fast beat"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Men wear two large feather bustles, a beaded harness, leggings with bells below the knee, and a roach headdress with a rocker.",
+     "Women's fancy shawl regalia includes a colorful fringed shawl, beaded hairpieces, and moccasins.",
+     "The dance is performed in a circular powwow arena."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Gus McDonald (Ponca) was the first World Champion; Elmer Sugar Brown added back flips in the 1940s; other pioneers include Chester Lefthand (Arapaho), Stephen Mopope (Kiowa), and Dennis Rough Face (Ponca).",
+     "While it began in the Southern Plains (Oklahoma), it has become a Pan-Indian style practiced across North America.",
+     "The dance is loosely based on the traditional war dance and the double-step of the grass dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Fancy dance is parent of Grass Dance: Fancy dance footwork is based on the standard double step of the traditional grass dances.",
+     "Fancy dance is variant of Fancy Shawl Dance: The women's version of the dance, which evolved from the men's style in the 1960s."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Double step: Two steps on each foot in a rhythmic pattern",
+     "High kicks: Lifting the knees and feet rapidly to the beat",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a dance born from colonial suppression became the most athletic and colorful competition in the modern powwow circuit.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic double step",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic double step.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but athletic, ready for rapid movement and leaps",
+      "Often holding feathered fans or sticks, moving in coordination with the torso",
+      "Highly active, twisting and bending to accommodate spins and acrobatic moves"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Medium war beat, ruffle, crow hop, and fast beat.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Double step: Two steps on each foot in a rhythmic pattern",
+      "Step 2: High kicks: Lifting the knees and feet rapidly to the beat",
+      "Footwork from the sources: Based on the standard double step of grass dances, involving the ball of the foot on beat 1 and the whole foot on beat 2",
+      "Drill: Ball-flat footwork on a slow drum beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Spins: Rapid 360-degree rotations while maintaining the footwork",
+      "Step 4: The Stop: Striking a frozen pose exactly on the final drum beat",
+      "Drill: Maintaining posture while wearing bells"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic knee lifts in time with the drum"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Missing the final beat (overstepping the stop) is a primary deduction in competition."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated. · For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated.",
+      "For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic double step.",
+      "Fancy dance is a primary competition category at contemporary powwows.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate speed and spins",
+   "level": "intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate speed and spins.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but athletic, ready for rapid movement and leaps",
+      "Often holding feathered fans or sticks, moving in coordination with the torso",
+      "Highly active, twisting and bending to accommodate spins and acrobatic moves"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Medium war beat, ruffle, crow hop, and fast beat.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Double step: Two steps on each foot in a rhythmic pattern",
+      "Step 2: High kicks: Lifting the knees and feet rapidly to the beat",
+      "Drill: Increasing the double step to a fast war beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Spins: Rapid 360-degree rotations while maintaining the footwork",
+      "Step 4: The Stop: Striking a frozen pose exactly on the final drum beat",
+      "The Stop: Striking a pose with both feet on the ground or in a split exactly when the drum stops",
+      "Crow Hop: A specific rhythmic hopping step matching the crow hop drum beat",
+      "Drill: Executing a clean 360-degree spin without losing the beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practicing the 'stop' on a predictable 4-count"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Missing the final beat (overstepping the stop) is a primary deduction in competition."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated. · For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated.",
+      "For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Individual freestyle within a circular arena; dancers move across the floor to show stamina"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate speed and spins.",
+      "Gus McDonald (Ponca) was the first World Champion; Elmer Sugar Brown added back flips in the 1940s; other pioneers include Chester Lefthand (Arapaho), Stephen Mopope (Kiowa), and Dennis Rough Face (Ponca).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Competition-ready freestyle",
+   "level": "advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Competition-ready freestyle.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned Ponca roadman or champion dancer who emphasizes both the history of resilience and the physical demands of the sport."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but athletic, ready for rapid movement and leaps",
+      "Often holding feathered fans or sticks, moving in coordination with the torso",
+      "Highly active, twisting and bending to accommodate spins and acrobatic moves"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Medium war beat, ruffle, crow hop, and fast beat.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Spins: Rapid 360-degree rotations while maintaining the footwork",
+      "Step 2: The Stop: Striking a frozen pose exactly on the final drum beat",
+      "Drill: Reacting to 'confusion songs' with varying rhythms"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Stop: Striking a pose with both feet on the ground or in a split exactly when the drum stops",
+      "Crow Hop: A specific rhythmic hopping step matching the crow hop drum beat",
+      "Drill: Integrating a split or mid-air pose into the final stop"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Sustaining high-intensity movement for a full 3-minute song"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Missing the final beat (overstepping the stop) is a primary deduction in competition."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated. · For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic arm movements and hand-held fan gestures while seated.",
+      "For children: Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Individual freestyle within a circular arena; dancers move across the floor to show stamina"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Competition-ready freestyle.",
+      "The dance is loosely based on the traditional war dance and the double-step of the grass dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Medium war beat, ruffle, crow hop, and fast beat",
+  "instruments": [
+   "Drum",
+   "Bells (worn by dancer)"
+  ],
+  "vocal_style": "Native American chanting/singing, often high-pitched or rhythmic to match the drum",
+  "musical_form": "Mix-up or confusion songs with unpredictable tempo changes",
+  "mood": [
+   "energetic",
+   "intense",
+   "competitive",
+   "rhythmic"
+  ],
+  "sound_description": "The sound is dominated by a powerful, fast-paced drum pulse and the high-energy singing of the drum group. This is layered with the constant, rhythmic jingling of bells attached to the dancers' legs, creating a dense percussive texture that stops abruptly at the song's end.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Fancy dance (United States). Rhythm pattern: Medium war beat, ruffle, crow hop, and fast beat. Instruments: Drum, Bells (worn by dancer). Vocal style: Native American chanting/singing, often high-pitched or rhythmic to match the drum. Form: Mix-up or confusion songs with unpredictable tempo changes. Mood: energetic, intense, competitive, rhythmic. It should sound like this: The sound is dominated by a powerful, fast-paced drum pulse and the high-energy singing of the drum group. This is layered with the constant, rhythmic jingling of bells attached to the dancers' legs, creating a dense percussive texture that stops abruptly at the song's end. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "iOhKEzmD25s",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Men wear two large feather bustles, a beaded harness, leggings with bells below the knee, and a roach headdress with a rocker. Women's fancy shawl regalia includes a colorful fringed shawl, beaded hairpieces, and moccasins. The dance is performed in a circular powwow arena.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ANorthern_Men%27s_Fancy_Dancer_-_West_Valley.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AGirlsFancyDance.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Northern_Men%27s_Fancy_Dancer_-_West_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Northern_Men%27s_Fancy_Dancer_-_West_Valley.jpg/1280px-Northern_Men%27s_Fancy_Dancer_-_West_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANorthern_Men%27s_Fancy_Dancer_-_West_Valley.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/GirlsFancyDance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/GirlsFancyDance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Montanabw / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGirlsFancyDance.jpg",
+    "description": "Two young girls in fancy dance pow wow regalia, Spokane Pow wow, 2007"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Women's Fancy Special Simnasho Powwow 2017.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Women%27s_Fancy_Special_Simnasho_Powwow_2017.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Garrett HD Begay / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "Wiky Pow Wow 2004 Fancy Dance",
+    "url": "https://archive.org/details/ftv5on-Wiky_Pow_Wow_2004_Fancy_Dance",
+    "year": 2020,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Blur of colorful fringe in motion",
+   "The vibration of eagle feathers on a roach rocker",
+   "Dust rising from the arena floor during a fast beat",
+   "The sudden, frozen silence of a dancer in a split"
+  ],
+  "costume_notes": "Men wear two large feather bustles, a beaded harness, leggings with bells below the knee, and a roach headdress with a rocker. Women's fancy shawl regalia includes a colorful fringed shawl, beaded hairpieces, and moccasins. The dance is performed in a circular powwow arena.",
+  "setting_notes": "Fancy dance is a primary competition category at contemporary powwows. It represents cultural resilience and the evolution of the war dance into a modern athletic contest. The women's shawl dance specifically symbolizes the emergence of a butterfly from a cocoon.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fancy_dance",
+  "https://www.wikidata.org/wiki/Q5433706",
+  "https://archive.org/details/ERIC_ED451021"
+ ],
+ "claims_verified": 6,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "7978463a6a9d8618824090048c7816ed9ee4c99c54a7ffa9e088268d3741054d",
+ "hero_checked": "pass"
+}

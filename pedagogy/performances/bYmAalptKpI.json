@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:36:32Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a solo Nihon Buyo performance using a fan and traditional kimono",
+    "why": "The movements, music, attire, and use of a folding fan are characteristic of the classical Japanese dance form Nihon Buyo.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

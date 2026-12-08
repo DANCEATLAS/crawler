@@ -41,6 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance",
   "wikidata_qid": "Q120705787",
   "unesco": false,
+  "hero_video_youtube_id": "ClKZoETnLVo",
+  "video_stack": [
+   {
+    "youtube_id": "ClKZoETnLVo",
+    "role": "hero",
+    "title": "Greek Dances of Pontos Region \"Omal, Kochari\" by National Dance Ensemble \"Romiosini\"",
+    "channel": "National Dance Ensemble ROMIOSINI",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -100,6 +110,14 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-08T00:37:26Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "pontic-greek-folk-dance",
    "atsiapat"
@@ -375,33 +393,79 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "ClKZoETnLVo",
+   "url": "https://www.youtube.com/watch?v=ClKZoETnLVo",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "on a stage in a theater or auditorium with a dark background and a projection screen",
+    "dancers": "a group of about twelve female dancers in traditional folk costumes",
+    "formation_and_space": "starts in a line at the side of the stage, then forms a large circle traveling counterclockwise",
+    "posture": "upright torso, knees slightly bending with steps, weight shifting evenly",
+    "footwork": "smooth stepping pattern moving to the side with regular weight transfers on the beat",
+    "arms_and_hands": "arms held out at shoulder height or bent in a W-grip, hands linked with neighbors",
+    "hips_and_torso": "minimal torso movement, occasional gentle swaying with the steps",
+    "partnering": "linked hands in a line/circle with adjacent dancers, no couple partnering",
+    "levels_jumps_turns": "mostly low level stepping, no jumps, occasional bending down towards the center of the circle",
+    "costume_and_props": "traditional multicolored skirts, aprons, vests, and small headwear/caps",
+    "cannot_infer": "exact foot placement details and precise weight distribution are obscured by long skirts and stage lighting",
+    "music_heard": {
+     "instruments": [
+      "lyra",
+      "davul"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 56,
+      "end_s": 65,
+      "what": "dancers in a circle stepping to the side with linked hands held at shoulder height"
+     },
+     {
+      "start_s": 125,
+      "end_s": 142,
+      "what": "the circle of dancers bending down together towards the center while holding hands"
+     },
+     {
+      "start_s": 185,
+      "end_s": 205,
+      "what": "dancers traveling in a straight line across the stage with extended arms linked"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/omal.json"
  },
- "fingerprint": "2fbfdb904b7871ee",
- "updated": "2026-12-06"
+ "fingerprint": "90ba5fb7a1604c59",
+ "updated": "2026-12-08"
 }

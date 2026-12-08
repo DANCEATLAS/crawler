@@ -1,0 +1,847 @@
+{
+ "slug": "branle",
+ "name": "Branle",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:08Z",
+ "researched_at": "2026-12-08T00:13:52Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable Renaissance dancing master, precise in footwork but encouraging of communal joy.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Branle",
+   "Bransle",
+   "Brangle",
+   "Brawl",
+   "Brawle"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Branle",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance that Moved a Kingdom",
+     "This is Branle. 16th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (2sKp8hJTxtk)",
+     "Title card: Branle · France · 16th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The term first appeared in the 15th century to describe a swaying step in the basse danse, but by 1529, Antonius de Arena described it as a standalone choreography.",
+     "It originated as a French folk dance performed in circles to singing, but was adopted by the aristocracy by the early 16th century.",
+     "It reached its peak of courtly fashion under Henri III and Louis XIV, spreading across Europe to England, Italy, and Scotland."
+    ],
+    "on_screen": [
+     "Map: France · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The branle served as a social icebreaker, opening balls to establish social hierarchy.",
+     "It also carried pantomimic meanings in its 'morgued' versions, which imitated trades (washerwomen), animals (horses, geese), or religious life (hermits).",
+     "It was frequently used at weddings and festive gatherings to promote communal unity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers form a circle or chain, holding hands or linking arms.",
+     "The basic 'branle double' consists of four counts to the left (step left, close right, step left, join right) followed by four counts to the right.",
+     "The 'branle simple' uses the same four counts left but only two counts right (step right, join left).",
+     "Watch for Pied en l'air, Galliard trick."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (2sKp8hJTxtk)",
+     "Captions name each signature move as it appears",
+     "Formation: A circle or line that rotates or progresses laterally, usually to the left."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Originally sung by the dancers, the music evolved into instrumental forms for lute, virginals, and ensembles.",
+     "Common time is standard for the double and simple, while the Branle Gay is in triple time (3/4).",
+     "Listen for the Flute, Tambourin, Lute, Violin.",
+     "The pulse is 4/4 at about 110 beats a minute.",
+     "A steady, driving pulse often marked by a tambourin drum, featuring bright melodic lines on flute or violin that repeat in clear phrases to match the side-to-side steps."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Branle de l'Official — Thoinot Arbeau (Orchesography); Branles de Bourgogne — Francis Poulenc (Suite Française); Terpsichore — Michael Praetorius (2002)",
+     "Waveform or rhythm-pattern graphic: Long-short-short-long"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "In courtly settings, it was performed in formal Renaissance attire—doublets for men and farthingales for women.",
+     "In rustic settings, it was a village dance performed outdoors or in communal halls.",
+     "The 'Branle de la Torche' (Torch Branle) was a notable variant where dancers carried lit candles or torches while performing."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Thoinot Arbeau (author of Orchesography), Antonius de Arena (early chronicler), Jacques Cordier 'Bocan' (dancing master to royalty), and Louis-Guillaume Pécour (who recorded late versions in notation).",
+     "Arbeau lists the Burgundian, Champagne, Haut Barrois, Montardon, Poitou, Maltese, Scottish, and Trihory of Brittany.",
+     "Derived from the medieval carole; influenced the development of the basse danse, the minuet (via Branle de Poitou), and the gavotte (often the conclusion of a branle suite)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Branle is parent of Basse-danse: The branle originated as a specific step within the earlier Basse-danse.",
+     "Branle is child of Minuet: The Branle de Poitou is considered a likely ancestor of the minuet.",
+     "Branle is sibling of An-dro: A living Breton circle dance that shares the fundamental branle structure."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step left (pied gauche largy)",
+     "Bring right foot near left (pied droit approché)",
+     "Count it: 4-3-2-1 / step-tap.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a simple village circle became the mandatory opening ritual for the kings of France.",
+     "Sources: 9 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the Branle Double",
+   "level": "The Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the Branle Double.",
+      "Level: The Foundation. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable Renaissance dancing master, precise in footwork but encouraging of communal joy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and modest; the body moves gently from side to side with the feet.",
+      "Hands held or arms linked in a chain; arms may swing in rhythm with the body's sway.",
+      "The torso sways ('branler') in the direction of the movement; no isolated hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 4-3-2-1 / step-tap. The meter is 4/4.",
+      "Rhythm pattern: Long-short-short-long.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step left (pied gauche largy)",
+      "Step 2: Bring right foot near left (pied droit approché)",
+      "Footwork from the sources: Alternating 'largy' (stepping out) and 'approché/joint' (closing) steps. Leftward movement is always more extensive than rightward.",
+      "Drill: Step-close-step-join to the left (4 counts)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / step-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step left again (pied gauche largy)",
+      "Step 4: Join right foot to left without weight change (pied droit joint)",
+      "Drill: Step-close-step-join to the right (4 counts)"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / step-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Continuous circle rotation in a group"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid moving too far to the right; the dance must progress to the left. Do not use modern hip-centric swaying; the movement comes from the feet and knees.",
+      "Teachers of this dance warn against: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion.",
+      "For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 4-3-2-1 / step-tap.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the Branle Double.",
+      "The branle served as a social icebreaker, opening balls to establish social hierarchy.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Master the Branle Simple",
+   "level": "The Shift",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Master the Branle Simple.",
+      "Level: The Shift. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable Renaissance dancing master, precise in footwork but encouraging of communal joy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and modest; the body moves gently from side to side with the feet.",
+      "Hands held or arms linked in a chain; arms may swing in rhythm with the body's sway.",
+      "The torso sways ('branler') in the direction of the movement; no isolated hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 4-3-2-1 / step-tap. The meter is 4/4.",
+      "Rhythm pattern: Long-short-short-long.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right (pied droit largy)",
+      "Step 2: Join left foot to right (pied gauche approché)",
+      "Drill: Double to the left (4 counts)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / step-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pied en l'air: A small kick or hop replacing the final 'joint' step in a sequence.",
+      "Galliard trick: Athletic leaps or capers performed by male dancers in specific variants like Bianca's Brawl.",
+      "Drill: Single to the right (step-join, 2 counts)"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / step-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Adjusting step size to maintain the circle's shape"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid moving too far to the right; the dance must progress to the left. Do not use modern hip-centric swaying; the movement comes from the feet and knees.",
+      "Teachers of this dance warn against: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion.",
+      "For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 4-3-2-1 / step-tap.",
+      "Full tempo, the whole sequence, twice. Formation: A circle or line that rotates or progresses laterally, usually to the left."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the Branle Simple.",
+      "Thoinot Arbeau (author of Orchesography), Antonius de Arena (early chronicler), Jacques Cordier 'Bocan' (dancing master to royalty), and Louis-Guillaume Pécour (who recorded late versions in notation).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Add the Burgundian Kick",
+   "level": "The Ornament",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Add the Burgundian Kick.",
+      "Level: The Ornament. Difficulty of the dance overall: beginner.",
+      "Your instructor: A knowledgeable Renaissance dancing master, precise in footwork but encouraging of communal joy."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and modest; the body moves gently from side to side with the feet.",
+      "Hands held or arms linked in a chain; arms may swing in rhythm with the body's sway.",
+      "The torso sways ('branler') in the direction of the movement; no isolated hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 4-3-2-1 / step-tap. The meter is 4/4.",
+      "Rhythm pattern: Long-short-short-long.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step right (pied droit largy)",
+      "Step 2: Join left foot to right (pied gauche approché)",
+      "Drill: Replacing the 'join' with a 'pied en l'air'"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / step-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pied en l'air: A small kick or hop replacing the final 'joint' step in a sequence.",
+      "Galliard trick: Athletic leaps or capers performed by male dancers in specific variants like Bianca's Brawl.",
+      "Drill: Adding a small hop to every beat (Haut Barrois style)"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "4-3-2-1 / step-tap",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinating hand claps for the Washerwomen's variant"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid moving too far to the right; the dance must progress to the left. Do not use modern hip-centric swaying; the movement comes from the feet and knees.",
+      "Teachers of this dance warn against: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion.",
+      "For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 4-3-2-1 / step-tap.",
+      "Full tempo, the whole sequence, twice. Formation: A circle or line that rotates or progresses laterally, usually to the left."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Add the Burgundian Kick.",
+      "Derived from the medieval carole; influenced the development of the basse danse, the minuet (via Branle de Poitou), and the gavotte (often the conclusion of a branle suite).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "4/4",
+  "rhythm_pattern": "Long-short-short-long",
+  "instruments": [
+   "Flute",
+   "Tambourin",
+   "Lute",
+   "Violin",
+   "Harpsichord"
+  ],
+  "vocal_style": "Choral singing by dancers (rustic) or instrumental (courtly).",
+  "musical_form": "Binary or suite (Branles coupés).",
+  "mood": [
+   "rhythmic",
+   "communal",
+   "stately",
+   "playful"
+  ],
+  "sound_description": "A steady, driving pulse often marked by a tambourin drum, featuring bright melodic lines on flute or violin that repeat in clear phrases to match the side-to-side steps.",
+  "listen_before_composing": [
+   "Branle de l'Official — Thoinot Arbeau (Orchesography)",
+   "Branles de Bourgogne — Francis Poulenc (Suite Française)",
+   "Terpsichore — Michael Praetorius (2002)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Branle (France). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Long-short-short-long. Instruments: Flute, Tambourin, Lute, Violin, Harpsichord. Vocal style: Choral singing by dancers (rustic) or instrumental (courtly).. Form: Binary or suite (Branles coupés).. Mood: rhythmic, communal, stately, playful. It should sound like this: A steady, driving pulse often marked by a tambourin drum, featuring bright melodic lines on flute or violin that repeat in clear phrases to match the side-to-side steps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "2sKp8hJTxtk",
+   "checked_by_vision_model": false,
+   "title": "Branle de Bourgogne"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "In courtly settings, it was performed in formal Renaissance attire—doublets for men and farthingales for women. In rustic settings, it was a village dance performed outdoors or in communal halls. The 'Branle de la Torche' (Torch Branle) was a notable variant where dancers carried lit candles or torches while performing.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABranle_d%27Ossau.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AUn_bal_%C3%A0_la_cour_d%27Henri_III.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Branle_d%27Ossau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Branle_d%27Ossau.jpg/1280px-Branle_d%27Ossau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Alfred Dartiguenave / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABranle_d%27Ossau.jpg",
+    "description": "Branle d'Ossau (notice complète sur le site de la bibliothèque de Toulouse)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Un_bal_%C3%A0_la_cour_d%27Henri_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Un_bal_%C3%A0_la_cour_d%27Henri_III.jpg/1280px-Un_bal_%C3%A0_la_cour_d%27Henri_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUn_bal_%C3%A0_la_cour_d%27Henri_III.jpg",
+    "description": "Ball at the Court of Henry III of France."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Linked hands forming a continuous chain",
+   "The rhythmic sway of heavy Renaissance skirts",
+   "The flickering light of the Torch Branle",
+   "Woodcut illustrations from Arbeau's Orchesography"
+  ],
+  "costume_notes": "In courtly settings, it was performed in formal Renaissance attire—doublets for men and farthingales for women. In rustic settings, it was a village dance performed outdoors or in communal halls. The 'Branle de la Torche' (Torch Branle) was a notable variant where dancers carried lit candles or torches while performing.",
+  "setting_notes": "The branle served as a social icebreaker, opening balls to establish social hierarchy. It also carried pantomimic meanings in its 'morgued' versions, which imitated trades (washerwomen), animals (horses, geese), or religious life (hermits). It was frequently used at weddings and festive gatherings to promote communal unity.",
+  "map": {
+   "country": "France",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "4-3-2-1 / step-tap",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "step",
+   "tap",
+   "left",
+   "right"
+  ],
+  "common_mistakes": [
+   "dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right"
+  ],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "context",
+   "full_demo"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "pas simple (single bransle)",
+    "counts": "1-2",
+    "description": "Step on left foot, tap right foot without closing weight"
+   },
+   {
+    "name": "pas double (double bransle)",
+    "counts": "1-2-3-4",
+    "description": "Three steps sideways and a tap"
+   }
+  ]
+ },
+ "gaps": [
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Branle",
+  "https://www.wikidata.org/wiki/Q898742",
+  "https://es.wikipedia.org/wiki/Branle",
+  "https://fr.wikipedia.org/wiki/Branle",
+  "https://de.wikipedia.org/wiki/Branle",
+  "https://it.wikipedia.org/wiki/Branle",
+  "https://archive.org/details/danceman056",
+  "https://archive.org/details/danceman160",
+  "https://archive.org/details/danceman023"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "542f67b92a2a8f8d1364f9227e32bbab6b792462caeaf411490ae8876efb58c6",
+ "hero_checked": null
+}

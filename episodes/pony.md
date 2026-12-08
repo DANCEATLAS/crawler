@@ -1,6 +1,6 @@
 # Pony — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Riding the 1960s Beat: The Pony Craze
 NARRATION: This is Pony. 1960s.
-ON SCREEN: Hero video, first 10 seconds (lIZlL7lrt9M)
+ON SCREEN: Hero video, first 10 seconds (zUBdrL09hqo)
 ON SCREEN: Title card: Pony · United States · 1960s
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: The dancer attempts to look as if riding a horse.
 NARRATION: The beat is 1&2, 3&4.
 NARRATION: Dancers keep their feet comfortably together while executing arm and hand motions.
 NARRATION: Watch for Horse-riding bounce.
-ON SCREEN: Hero video full screen, 30–45 s (lIZlL7lrt9M)
+ON SCREEN: Hero video full screen, 30–45 s (zUBdrL09hqo)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples generally face each other without touching; open floor with no line-of-dance; turns and chase positions allowed.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -115,7 +115,7 @@ NARRATION: Step 1: Keep feet comfortably together.
 NARRATION: Step 2: Step or hop in place to the rhythmic count of 1&2, 3&4.
 NARRATION: Footwork from the sources: Feet kept comfortably together, moving on counts 1&2, 3&4.
 NARRATION: Drill: Count 1&2, 3&4 aloud while bouncing softly on both feet.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -185,7 +185,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Optionally add turns or chase movements around the dance space.
 NARRATION: Drill: Add hand motions simulating holding reins.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -256,7 +256,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Maintain a position facing your partner without physical contact.
 NARRATION: Step 2: Optionally add turns or chase movements around the dance space.
 NARRATION: Drill: Perform full turns while keeping the 1&2, 3&4 bounce.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -314,7 +314,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Social dance halls and party settings. Later television and stage performances featured mid-century early 1960s outfits and hairstyles.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'lIZlL7lrt9M', 'checked_by_vision_model': False, 'title': 'DWTS Live! Dance All Night Tour - Pony - The Guys'}
+Hero video: {'youtube_id': 'zUBdrL09hqo', 'checked_by_vision_model': False, 'title': 'American Dad! Pony Dance Scene'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Early 1960s outfits and hairstyles, Bouncing silhouettes mimicking horse riding, Couples facing each other on a dance floor without touching
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 135 tutorial(s) of the street-urban family studied · videos studied: 135
+Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; cross; jump at the same time; play with your arms; hit other people
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
 
 Sources (5): https://en.wikipedia.org/wiki/Pony_Time; https://www.wikidata.org/wiki/Q17000192; https://archive.org/details/childrensliterat0000curr; https://archive.org/details/rockymountainwon00mill; https://archive.org/details/folkstoriesfable0000unse

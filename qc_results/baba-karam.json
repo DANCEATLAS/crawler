@@ -1,6 +1,6 @@
 {
  "slug": "baba-karam",
- "qc_at": "2026-11-25T20:55:42Z",
+ "qc_at": "2026-12-08T00:28:46Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'worship', 'spirit', 'sufi', 'religious']"
+   "detail": "sacred=False cues=['ritual', 'worship', 'spirit', 'sufi', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,12 +103,12 @@
   "verdict": "publish",
   "notes": "The profile is accurate based on the provided evidence but lacks technical depth. It correctly identifies the dance's narrative origins and modern evolution. However, the lack of descriptive movement data limits its teaching value. It is published as a foundational entry that requires future expansion on technical execution."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "judge_score=6.95",
-  "sacred"
+  "judge_score=6.95"
  ],
  "citation": {
   "claims": 6,

@@ -1,0 +1,808 @@
+{
+ "slug": "svadbarsko",
+ "name": "Svadbarsko",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:09Z",
+ "researched_at": "2026-11-25T19:41:22Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected village elder from Veles who emphasizes gravity and community over individual flair.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Svadbarsko",
+   "Wedding dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Svadbarsko",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Weight of the Wedding",
+     "This is Svadbarsko. 20th century (documented 1977)."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Svadbarsko · North Macedonia · 20th century (documented 1977)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Svadbarsko originates from the Veles region of North Macedonia.",
+     "Its name literally translates to 'Wedding' or 'Wedding-related,' indicating its primary functional role in the local social fabric.",
+     "It is classified as a Macedonian oro, a broad category of line and circle dances that have been documented by folklorists such as Mihailo Dimovski in the mid-20th century."
+    ],
+    "on_screen": [
+     "Map: North Macedonia · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "As the name Svadbarsko implies, the dance is central to wedding celebrations.",
+     "It serves as a ritual of transition and a display of male solidarity.",
+     "The 'peaceful' and 'steady' nature of the dance is symbolic of the stability desired for the new couple.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed exclusively by men.",
+     "The participants arrange themselves in a half-circle formation.",
+     "The primary connection is the shoulder hold, where each dancer places his hands on the shoulders of the neighbors.",
+     "Watch for Whole-foot step."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: A half-circle formation."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is set to a 2/4 rhythm.",
+     "While specific instruments are not listed in the sources, the regional context of Veles suggests the use of traditional Macedonian folk instruments such as the tapan (drum) and zurla (oboe-like instrument), which are standard for wedding oros.",
+     "The pulse is 2/4.",
+     "The music is defined by a consistent 2/4 meter that supports a peaceful and steady movement style. It lacks the frantic energy of some Balkan dances, focusing instead on a rhythmic gravity suitable for a men's wedding procession."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance is traditionally performed at weddings in the Veles region.",
+     "The setting is typically the village square or the courtyard of the groom's or bride's house.",
+     "Dancers would wear the traditional Macedonian folk costume of the Veles region, which often includes white linen shirts, dark wool vests (elek), and trousers (poturi) that allow for the wide, grounded stance required by the dance."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Mihailo Dimovski is the primary researcher associated with the documentation of this dance, having included it in his 1977 work 'Macedonian Folk Dances' (Македонски народни ора).",
+     "The dance is specifically identified with the Veles region.",
+     "Svadbarsko is a subclass of the Macedonian oro."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Svadbarsko is parent of Macedonian oro: Svadbarsko is a specific type of the broader Macedonian oro tradition."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand in a half-circle and place hands firmly on the shoulders of the dancers on either side.",
+     "Step with the whole foot, ensuring the heel and toe land simultaneously to create a grounded feel.",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the Veles region of North Macedonia, men celebrate marriage not with leaps, but with a steady, shoulder-to-shoulder wall of peaceful strength.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the shoulder hold",
+   "level": "The Connection",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the shoulder hold.",
+      "Level: The Connection. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respected village elder from Veles who emphasizes gravity and community over individual flair."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded, with weight distributed through the whole foot.",
+      "Dancers hold the shoulders of the people next to them.",
+      "The torso remains relatively stable, moving as part of a unified line created by the shoulder hold."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand in a half-circle and place hands firmly on the shoulders of the dancers on either side.",
+      "Step 2: Step with the whole foot, ensuring the heel and toe land simultaneously to create a grounded feel.",
+      "Footwork from the sources: Steps are performed on the whole foot, avoiding the balls of the feet for a 'peaceful' and 'steady' effect.",
+      "Drill: Practice standing in a line and finding the correct hand placement on neighbors' shoulders."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Maintain a steady 2/4 beat, moving the circle in a peaceful, controlled manner.",
+      "Step 4: Keep the upper body stable and connected through the shoulder grip.",
+      "Drill: Shift weight as a unit without breaking the line."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing on the toes or adding bouncy, energetic movements that disrupt the 'peaceful' aesthetic."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat. · For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat.",
+      "For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the shoulder hold.",
+      "As the name Svadbarsko implies, the dance is central to wedding celebrations.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the whole-foot step",
+   "level": "The Grounding",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the whole-foot step.",
+      "Level: The Grounding. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respected village elder from Veles who emphasizes gravity and community over individual flair."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded, with weight distributed through the whole foot.",
+      "Dancers hold the shoulders of the people next to them.",
+      "The torso remains relatively stable, moving as part of a unified line created by the shoulder hold."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand in a half-circle and place hands firmly on the shoulders of the dancers on either side.",
+      "Step 2: Step with the whole foot, ensuring the heel and toe land simultaneously to create a grounded feel.",
+      "Drill: Walk in place, ensuring the entire foot hits the floor simultaneously."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Maintain a steady 2/4 beat, moving the circle in a peaceful, controlled manner.",
+      "Step 4: Keep the upper body stable and connected through the shoulder grip.",
+      "Whole-foot step: A deliberate step where the entire sole of the foot contacts the ground at once.",
+      "Drill: Practice the 2/4 pulse while maintaining the flat-footed contact."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing on the toes or adding bouncy, energetic movements that disrupt the 'peaceful' aesthetic."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat. · For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat.",
+      "For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: A half-circle formation."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the whole-foot step.",
+      "Mihailo Dimovski is the primary researcher associated with the documentation of this dance, having included it in his 1977 work 'Macedonian Folk Dances' (Македонски народни ора).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Complete the half-circle movement",
+   "level": "The Oro",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Complete the half-circle movement.",
+      "Level: The Oro. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respected village elder from Veles who emphasizes gravity and community over individual flair."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded, with weight distributed through the whole foot.",
+      "Dancers hold the shoulders of the people next to them.",
+      "The torso remains relatively stable, moving as part of a unified line created by the shoulder hold."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain a steady 2/4 beat, moving the circle in a peaceful, controlled manner.",
+      "Step 2: Keep the upper body stable and connected through the shoulder grip.",
+      "Drill: Combine the shoulder hold and whole-foot steps into a slow rotation."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Whole-foot step: A deliberate step where the entire sole of the foot contacts the ground at once.",
+      "Drill: Maintain the 'peaceful' tempo for three minutes without speeding up."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid dancing on the toes or adding bouncy, energetic movements that disrupt the 'peaceful' aesthetic."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat. · For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Participants sit in a semi-circle, placing hands on the shoulders of neighbors if comfortable, or on their own thighs, and tap the whole foot to the 2/4 beat.",
+      "For children: The 'Human Wall' game: children must move as a single unit without breaking the shoulder connection, trying to keep a steady beat like a clock."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: A half-circle formation."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Complete the half-circle movement.",
+      "Svadbarsko is a subclass of the Macedonian oro.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4",
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "peaceful",
+   "steady",
+   "solemn",
+   "grounded"
+  ],
+  "sound_description": "The music is defined by a consistent 2/4 meter that supports a peaceful and steady movement style. It lacks the frantic energy of some Balkan dances, focusing instead on a rhythmic gravity suitable for a men's wedding procession.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Svadbarsko (North Macedonia). Meter 2/4. Mood: peaceful, steady, solemn, grounded. It should sound like this: The music is defined by a consistent 2/4 meter that supports a peaceful and steady movement style. It lacks the frantic energy of some Balkan dances, focusing instead on a rhythmic gravity suitable for a men's wedding procession. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The dance is traditionally performed at weddings in the Veles region. The setting is typically the village square or the courtyard of the groom's or bride's house. Dancers would wear the traditional Macedonian folk costume of the Veles region, which often includes white linen shirts, dark wool vests (elek), and trousers (poturi) that allow for the wide, grounded stance required by the dance.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Dust rising slightly from flat-footed steps",
+   "The horizontal line of arms across shoulders",
+   "Serious, focused expressions of the men"
+  ],
+  "costume_notes": "The dance is traditionally performed at weddings in the Veles region. The setting is typically the village square or the courtyard of the groom's or bride's house. Dancers would wear the traditional Macedonian folk costume of the Veles region, which often includes white linen shirts, dark wool vests (elek), and trousers (poturi) that allow for the wide, grounded stance required by the dance.",
+  "setting_notes": "As the name Svadbarsko implies, the dance is central to wedding celebrations. It serves as a ritual of transition and a display of male solidarity. The 'peaceful' and 'steady' nature of the dance is symbolic of the stability desired for the new couple. It is a moment for the men of the community to honor the occasion through a synchronized, disciplined movement.",
+  "map": {
+   "country": "North Macedonia",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "instruments",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Svadbarsko",
+  "https://www.wikidata.org/wiki/Q7651588"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "58d11fbd6a8100d187133d64d75604bb6a94052bff8dc00f49489f3218c02652",
+ "hero_checked": null
+}

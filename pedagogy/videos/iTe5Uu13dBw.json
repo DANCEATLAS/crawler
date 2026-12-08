@@ -1,0 +1,145 @@
+{
+ "youtube_id": "iTe5Uu13dBw",
+ "slug": "schuhplattler",
+ "dance": "Schuhplattler",
+ "title": "Schuhplattler Tutorial",
+ "channel": "Clarissa Ward",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-08T00:49:25Z",
+ "url": "https://www.youtube.com/watch?v=iTe5Uu13dBw",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down the steps incrementally, counting out loud and demonstrating counts clearly. She builds up complex sequences by combining smaller sets of counts.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:06",
+    "segment": "intro",
+    "note": "Introduction to the Schuhplattler tutorial."
+   },
+   {
+    "t": "0:10",
+    "segment": "breakdown",
+    "note": "Demonstrating the intro footwork and suspension movements."
+   },
+   {
+    "t": "0:47",
+    "segment": "breakdown",
+    "note": "Breaking down the 6-count pattern."
+   },
+   {
+    "t": "1:36",
+    "segment": "breakdown",
+    "note": "Combining 6 and 3 to make a 9-count set."
+   },
+   {
+    "t": "2:36",
+    "segment": "breakdown",
+    "note": "Building the 12-count combination."
+   },
+   {
+    "t": "4:57",
+    "segment": "music_practice",
+    "note": "Dancing the routine with music."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6 up to 12",
+  "cues": [
+   "Stomp lift",
+   "Keep your balance",
+   "Core strong"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Leaning forward or to the sides instead of keeping core strong and centered"
+  ],
+  "safety": [
+   "Keep your balance by having your core strong and belly button centered between your legs"
+  ],
+  "steps_taught": [
+   {
+    "name": "Intro footwork",
+    "counts": "6",
+    "description": "Stomp lift and alternating steps"
+   },
+   {
+    "name": "Back and front leg extension pattern",
+    "counts": "6",
+    "description": "Leg lifts to the back and front"
+   },
+   {
+    "name": "Combined sequence",
+    "counts": "12",
+    "description": "Combined 6 and 6 count sets"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of counts",
+    "Progressive building of longer sequences"
+   ],
+   "what_hinders": [
+    "Limited angle variations"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:24",
+    "text": "I recommend doing the right, left, right, right isolated."
+   },
+   {
+    "t": "0:59",
+    "text": "Remember, keep your balance by having your core strong and belly button centered."
+   },
+   {
+    "t": "1:42",
+    "text": "Here is the six that we just learned plus three, which will make our nine."
+   },
+   {
+    "t": "2:42",
+    "text": "Here is our six plus six, which is our 12 set."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 10,
+    "end_s": 23,
+    "topic": "movement",
+    "observation": "Teacher demonstrates suspender simulation and stomping steps facing forward.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 52,
+    "end_s": 57,
+    "topic": "movement",
+    "observation": "Teacher demonstrates leg extension to back and front with counts.",
+    "viewpoint": "front",
+    "cannot_infer": "full body posture from side view",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Building long count combinations progressively by adding three or six counts at a time."
+ },
+ "attempts": 1
+}

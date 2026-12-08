@@ -1,6 +1,6 @@
 {
  "slug": "tanggai-dance",
- "qc_at": "2026-11-12T18:36:48Z",
+ "qc_at": "2026-12-08T00:28:46Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'offering']"
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'offering'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,14 @@
   "verdict": "publish",
   "notes": "The profile is historically accurate and well-sourced. However, it lacks any descriptive information regarding the actual movement vocabulary, which limits its teaching value. It is a solid foundational entry that requires future expansion on the physical technique of the dance."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "profile_long_len",
   "sections_filled",
-  "judge_score=8.2",
-  "sacred"
+  "judge_score=8.2"
  ],
  "citation": {
   "claims": 6,

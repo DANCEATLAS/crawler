@@ -1,13 +1,103 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex triple meters",
+          "Formal courtly bowing"
+        ],
+        "counts": "Simple 4-left, 2-right counts.",
+        "duration_minutes": "5",
+        "game_version": "The 'Washerwomen's Branle' where children clap hands with partners on specific counts."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Pieds en l'air",
+          "Rapid direction changes"
+        ],
+        "counts": "Stick to the 4-left, 4-right count of the Branle Double.",
+        "seated_version": "Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion.",
+        "standing_version": "Perform the steps with a hand on a chair for balance; reduce the 'largy' step width to avoid overextension.",
+        "tempo_and_range": "Use the 'grave' tempo of the 17th-century court versions."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands held or arms linked in a chain; arms may swing in rhythm with the body's sway.",
+      "difficulty": "beginner",
+      "footwork": "Alternating 'largy' (stepping out) and 'approché/joint' (closing) steps. Leftward movement is always more extensive than rightward.",
+      "formation_and_space": "A circle or line that rotates or progresses laterally, usually to the left.",
+      "hips_and_torso": "The torso sways ('branler') in the direction of the movement; no isolated hip movement.",
+      "levels_and_jumps": "Mostly low to the ground (gliding/walking), but 'Haut Barrois' style includes small hops on every beat.",
+      "partnering": "Danced in couples within the chain, but the primary connection is to the whole group.",
+      "posture": "Upright and modest; the body moves gently from side to side with the feet.",
+      "signature_moves": [
+        {
+          "description": "A small kick or hop replacing the final 'joint' step in a sequence.",
+          "name": "Pied en l'air"
+        },
+        {
+          "description": "Athletic leaps or capers performed by male dancers in specific variants like Bianca's Brawl.",
+          "name": "Galliard trick"
+        }
+      ],
+      "tempo_feel": "Varies from 'grave and measured' in court to 'vivid and gay' in village settings.",
+      "what_to_avoid": "Avoid moving too far to the right; the dance must progress to the left. Do not use modern hip-centric swaying; the movement comes from the feet and knees."
+    },
+    "music_profile": {
+      "instruments": [
+        "Flute",
+        "Tambourin",
+        "Lute",
+        "Violin",
+        "Harpsichord"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "rhythmic",
+        "communal",
+        "stately",
+        "playful"
+      ],
+      "musical_form": "Binary or suite (Branles coupés).",
+      "reference_recordings": [
+        {
+          "artist": "Thoinot Arbeau (Orchesography)",
+          "title": "Branle de l'Official"
+        },
+        {
+          "artist": "Francis Poulenc (Suite Française)",
+          "title": "Branles de Bourgogne"
+        }
+      ],
+      "rhythm_pattern": "Long-short-short-long",
+      "sound_description": "A steady, driving pulse often marked by a tambourin drum, featuring bright melodic lines on flute or violin that repeat in clear phrases to match the side-to-side steps.",
+      "tempo_bpm": "110",
+      "vocal_style": "Choral singing by dancers (rustic) or instrumental (courtly)."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step left (pied gauche largy)",
+        "Bring right foot near left (pied droit approché)",
+        "Step left again (pied gauche largy)",
+        "Join right foot to left without weight change (pied droit joint)",
+        "Step right (pied droit largy)",
+        "Join left foot to right (pied gauche approché)"
+      ],
+      "formation": "Open chain or closed circle of couples holding hands.",
+      "level_notes": "Beginners should start with the Branle Double to master the sideways weight transfer before attempting 'pieds en l'air' (kicks).",
+      "rhythm": "Duple or triple depending on variant; typically 4/4 for Double/Simple and 3/4 for Gay."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "372f3b6a75f3089f7120a91ce4e5f78d1428b4346e9a7e9f41aa0316d2c25f29",
+  "fingerprint": "9904bb9c629aeba41b47e96b1dbcc714fbaa55a5588cc6e1c13cdfc120f371a1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +105,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific hand-holding techniques for the 'Trihory of Brittany' compared to the 'Branle de Malte'? Evidence needed: https://en.wikipedia.org/wiki/Branle"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +122,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of the 'Branle d'Ossau' to verify the 'vertical' vs 'horizontal' bounce mentioned in French sources? Evidence needed: https://fr.wikipedia.org/wiki/Branle"
     ]
   },
   "id": "atlas:branle",
@@ -45,8 +134,27 @@
   ],
   "music_options": [],
   "name": "Branle",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "cbdd53edb1418d00",
+      "next_evidence": "https://en.wikipedia.org/wiki/Branle",
+      "question": "What are the specific hand-holding techniques for the 'Trihory of Brittany' compared to the 'Branle de Malte'?",
+      "source": "https://en.wikipedia.org/wiki/Branle",
+      "status": "candidate_unreviewed",
+      "why_needed": "Choreographic precision for interactive teaching requires knowing if hands are joined at shoulder or waist height."
+    },
+    {
+      "domain": "video",
+      "id": "76dca71f9182a2f9",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Branle",
+      "question": "Are there archival recordings of the 'Branle d'Ossau' to verify the 'vertical' vs 'horizontal' bounce mentioned in French sources?",
+      "source": "https://fr.wikipedia.org/wiki/Branle",
+      "status": "candidate_unreviewed",
+      "why_needed": "To calibrate motion sensors for the 'substance' of the dance (horizontal vs vertical)."
+    }
+  ],
+  "research_file": "research_results/branle.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,9 +166,16 @@
   "slug": "branle",
   "sources": [
     "https://en.wikipedia.org/wiki/Branle",
-    "Source: Branle on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Branle"
+    "https://www.wikidata.org/wiki/Q898742",
+    "https://es.wikipedia.org/wiki/Branle",
+    "https://fr.wikipedia.org/wiki/Branle",
+    "https://de.wikipedia.org/wiki/Branle",
+    "https://it.wikipedia.org/wiki/Branle",
+    "https://archive.org/details/danceman056",
+    "https://archive.org/details/danceman160",
+    "https://archive.org/details/danceman023"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/BFFRWa0Cdj4.json",

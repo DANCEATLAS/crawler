@@ -2,7 +2,7 @@
  "slug": "carolina-shag",
  "name": "Carolina shag",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:16Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-11-16T20:01:34Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -309,9 +309,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: bouncing hands up and down",
-      "Teachers of this dance warn against: getting the partner out of alignment and balance during turns",
-      "Teachers of this dance warn against: not maintaining tension"
+      "Teachers of this dance warn against: not maintaining tension",
+      "Teachers of this dance warn against: hand placement too low",
+      "Teachers of this dance warn against: bouncing hands up and down"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -455,9 +455,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: bouncing hands up and down",
-      "Teachers of this dance warn against: getting the partner out of alignment and balance during turns",
-      "Teachers of this dance warn against: not maintaining tension"
+      "Teachers of this dance warn against: not maintaining tension",
+      "Teachers of this dance warn against: hand placement too low",
+      "Teachers of this dance warn against: bouncing hands up and down"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -600,9 +600,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: bouncing hands up and down",
-      "Teachers of this dance warn against: getting the partner out of alignment and balance during turns",
-      "Teachers of this dance warn against: not maintaining tension"
+      "Teachers of this dance warn against: not maintaining tension",
+      "Teachers of this dance warn against: hand placement too low",
+      "Teachers of this dance warn against: bouncing hands up and down"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -755,35 +755,55 @@
    "repetitions per step: about 2"
   ],
   "cues": [
+   "left-right-left",
+   "right-left-right",
+   "rock-step",
+   "forward-forward-back",
+   "back-stay-stay",
    "one and two",
    "three and four",
    "rock step",
    "step touch",
    "keep your knees flexible not stiff",
    "weight forward on the balls of your feet",
-   "start a new step on count 1",
-   "left-right-left",
-   "right-left-right",
-   "rock-step",
-   "forward-forward-back",
-   "back-stay-stay"
+   "start a new step on count 1"
   ],
   "common_mistakes": [
-   "bouncing hands up and down",
-   "getting the partner out of alignment and balance during turns",
    "not maintaining tension",
-   "hand placement too low"
+   "hand placement too low",
+   "bouncing hands up and down",
+   "getting the partner out of alignment and balance during turns"
   ],
   "segment_order": [
    "intro",
    "context",
    "recap",
    "full_demo",
-   "slow_practice",
    "breakdown",
+   "slow_practice",
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "basic",
+    "counts": "1-and-2-3-and-4-5-6",
+    "description": "Forward forward back, back stay stay, rock step"
+   },
+   {
+    "name": "male turn",
+    "counts": "1-and-2-3-and-4-5-6",
+    "description": "Leader turns under connection in slot"
+   },
+   {
+    "name": "female turn",
+    "counts": "1-and-2-3-and-4-5-6",
+    "description": "Follower turns under connection in slot"
+   },
+   {
+    "name": "start step",
+    "counts": "1-and-2-3-and-4-5-6",
+    "description": "V-position step touch and rock step"
+   },
    {
     "name": "basic footwork",
     "counts": "1-and-2, 3-and-4, 5-6",
@@ -808,26 +828,6 @@
     "name": "Female Under Arm Turn",
     "counts": "1 & 2, 3 & 4, 5 6",
     "description": "Basic step with the female turning under the raised lead hand"
-   },
-   {
-    "name": "basic",
-    "counts": "1-and-2-3-and-4-5-6",
-    "description": "Forward forward back, back stay stay, rock step"
-   },
-   {
-    "name": "male turn",
-    "counts": "1-and-2-3-and-4-5-6",
-    "description": "Leader turns under connection in slot"
-   },
-   {
-    "name": "female turn",
-    "counts": "1-and-2-3-and-4-5-6",
-    "description": "Follower turns under connection in slot"
-   },
-   {
-    "name": "start step",
-    "counts": "1-and-2-3-and-4-5-6",
-    "description": "V-position step touch and rock step"
    }
   ]
  },
@@ -844,6 +844,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "901dc4443d5d5253edc09300311499020aec586b23983e86deae2904b5a33550",
+ "input_fingerprint": "beda80379d1472148476d6054847293874e232b071bb363d44e8bc2b6e055311",
  "hero_checked": "pass"
 }

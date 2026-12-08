@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "allemande",
  "name": "Allemande",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DE"
@@ -11,7 +11,10 @@
   "slug": "allemande",
   "name": "Allemande",
   "country": "Germany",
+  "country_code": "DE",
+  "flag_emoji": "🇩🇪",
   "region": "Western Europe",
+  "family": "classical-court",
   "era": "16th-17th century Renaissance",
   "tagline": "The Renaissance partner dance from German lands — stately processional that became Bach's Baroque opener.",
   "profile": "An allemande (French pronunciation: [almɑ̃d] , \"German (dance)\"; also allemanda, almain(e), or alman(d)) is a Renaissance and Baroque dance, and one of the most common instrumental dance styles in Baroque music, with examples by Couperin, Purcell, Bach and Handel. It is often the first movement of a Baroque suite of dances, paired with a subsequent courante, though it is sometimes preceded by an introduction or prelude. Along with the waltz and ländler, the allemande was sometimes referred to by the generic term German Dance in publications during the late 18th and early 19th centuries.",
@@ -29,7 +32,9 @@
    "Аллеманда",
    "阿勒芒德",
    "Alemanda",
-   "Allemande (danse)"
+   "Allemande (danse)",
+   "Almain",
+   "Almand"
   ],
   "related": [
    "baroque-dance",
@@ -42,7 +47,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Allemande",
-   "Source: Allemande on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Allemande"
+   "Source: Allemande on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Allemande",
+   "https://www.wikidata.org/wiki/Q214305",
+   "https://de.wikipedia.org/wiki/Allemande",
+   "https://es.wikipedia.org/wiki/Alemanda",
+   "https://fr.wikipedia.org/wiki/Allemande_(danse)",
+   "https://it.wikipedia.org/wiki/Allemanda",
+   "https://archive.org/details/choixdelivresan00olscgoog",
+   "https://archive.org/details/danceman219",
+   "https://archive.org/details/pianofortealbumc02bohm"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Allemande",
   "wikidata_qid": "Q214305",
@@ -124,6 +137,34 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.5,
+  "last_researched_at": "2026-12-08T00:17:39Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The history of the allemande spans several centuries of European court and social dance, transforming from a physical group processional into an abstract architectural pillar of Baroque music. Originating in German lands during the medieval and early Renaissance eras, the dance was initially noted for its stately, somewhat heavy execution, with knights occasionally performing its steps while wearing military armor. By the late 16th century, French writing preserved the first formal choreographies of the dance. Thoinot Arbeau detailed its structure in his 1589 treatise Orchésographie, describing dancers forming a column of couples who walked three steps forward followed by a balancing lift of the foot, known as a grève. English manuscripts from the Inns of Court also recorded early alman figures featuring simple spatial changes and turns. As the dance migrated into French royal courts and across Europe, it underwent a profound stylistic split. In the musical sphere, composers from England, France, and Germany detached the allemande from physical movement entirely. Elevated by masters such as Froberger, Couperin, and J.S. Bach, the instrumental allemande became a complex, highly contrapuntal movement characterized by anacrusis upbeats and an expressive, flowing texture, almost always placed as the first movement of the classical suite. Meanwhile, the actual social dance experienced various revivals and adaptations. In the 18th century, French choreographers introduced intricate arm-weaving figures and turns—known as tours d'allemande—into ballroom cotillons and contredanses. Simultaneously, a separate rural tradition in Germany and Switzerland utilized triple meter, moving away from the older duple processional style. These later German dances, produced by Mozart and Beethoven, laid direct structural foundations for the nineteenth-century waltz. Today, historical dance ensembles reconstruct the early Renaissance and Baroque forms from period notations, while regional variants trace a deep lineage across European social dance history.",
+  "album_candidates": [
+   {
+    "title": "Pianoforte Album, Vol. II",
+    "artist": "Carl Bohm",
+    "source": "https://archive.org/details/pianofortealbumc02bohm",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Guillaume_Almanach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Guillaume_Almanach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 764,
+    "height": 1172,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "unbekannt, aber steht vielleicht im Buch / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGuillaume_Almanach.jpg",
+    "description": "Allemande."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "baroque-dance",
    "bourree",
@@ -134,6 +175,248 @@
    "waltz"
   ]
  },
- "fingerprint": "825e76d56a30dccc",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The allemande originated in the 16th century as a duple metre dance of moderate tempo, derived from older German court and medieval traditions. Early references appear in 16th-century collections by Susato, Gervaise, and Phalèse, while Thoinot Arbeau provided the definitive 1588 description in his Orchésographie. During the 17th century, the dance separated into two distinct paths: it vanished from active court ballroom dancing while simultaneously evolving into a complex instrumental form for keyboard and lute. Baroque masters like J.S. Bach and Handel cemented it as the opening movement of the suite. In the late 18th century, a separate triple-meter variant emerged in southern Germany and Austria, influencing the development of the waltz.",
+   "how_it_is_danced": "In its 16th-century form, dancers formed a line of couples holding hands, walking the length of the room with three steps followed by a grève or foot lift. A livelier third musical section incorporated springing steps and small hops. Later French court adaptations emphasized elaborate arm movements, forearm holds, and continuous turning figures where partners ducked beneath joined arms.",
+   "music_and_instruments": "Early allemande music was written in duple or quadruple meter at a moderate tempo, traditionally beginning with a characteristic anacrusis upbeat of two or three sixteenth notes. In Baroque music, it featured intricate counterpoint, absence of syncopation, and styles idiomatic to the harpsichord, lute, and viol. Later 18th-century variants shifted to lively 2/4 or triple meters (3/4 and 3/8) resembling the ländler.",
+   "costume_and_setting": "Early performances took place in Renaissance noble halls and court ballrooms, with early practitioners occasionally performing in heavy military armor. Later Baroque and 18th-century salon settings featured elegant court attire, including elaborate gowns, formal coats, and powdered hairstyles suited for sophisticated social gatherings and theatrical ballets.",
+   "occasions_and_meaning": "Originally functioned as a processional social dance at noble gatherings and court celebrations. In Baroque composition, it served as a serious, ceremonious opening movement expressing order, calm, and emotional satisfaction, and was occasionally adapted into memorial compositions known as tombeaux.",
+   "notable_figures": "Thoinot Alexreau, Antonio Cornazano, Guillaume-Louis Pecour, Johann Mattheson, J.S. Bach, George Frideric Handel, Wolfgang Amadeus Mozart, Ludwig van Beethoven.",
+   "regional_variants": "The tradition split into distinct regional streams: the early German-French Renaissance processional; the complex contrapuntal keyboard allemande of the Baroque suite; the 18th-century French ballroom version emphasizing complex arm turns (tours d'allemande); and the late 18th-century German and Swiss triple-meter social dance related to the ländler.",
+   "lineage": "Descended from early German court processional dances, the allemande influenced the Baroque instrumental suite, contributed arm-turning figures to the French contredanse, and directly fed into the evolution of the 19th-century waltz."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step forward with the left foot on beat one",
+    "Step forward with the right foot on beat two",
+    "Step forward with the left foot on beat three",
+    "Raise the right foot slightly into a grève or pied en l'air on beat four without a jump"
+   ],
+   "rhythm": "Duple or quadruple meter with a characteristic anacrusis upbeat",
+   "formation": "A single line of couples holding hands, moving down the length of the hall",
+   "level_notes": "Maintain a moderate, stately posture with controlled, measured steps and deliberate foot placement"
+  },
+  "claims": [
+   {
+    "text": "An allemande is a Renaissance and Baroque dance and a common instrumental style in Baroque music.",
+    "source": "https://en.wikipedia.org/wiki/Allemande"
+   },
+   {
+    "text": "The allemande originated in the 16th century as a duple metre dance with a characteristic double-knocking upbeat.",
+    "source": "https://en.wikipedia.org/wiki/Allemande"
+   },
+   {
+    "text": "In an allemande, couples hold one forearm and turn around each other to the left or right.",
+    "source": "https://en.wikipedia.org/wiki/Allemande"
+   },
+   {
+    "text": "A later triple-time allemande variant survives in Germany and Switzerland as a social dance related to the waltz.",
+    "source": "https://en.wikipedia.org/wiki/Allemande"
+   },
+   {
+    "text": "Thoinot Arbeau described the allemande in 1588 as a slow processional dance in quadruple time with a lighter third section.",
+    "source": "https://fr.wikipedia.org/wiki/Allemande_(danse)"
+   },
+   {
+    "text": "L'allemanda è una popolare danza di coppia rinascimentale e barocca d'origine tedesca.",
+    "source": "https://it.wikipedia.org/wiki/Allemanda"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 6,
+   "rate": 0.857
+  },
+  "images": [
+   {
+    "title": "File:Guillaume Almanach.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Guillaume_Almanach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Guillaume_Almanach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 764,
+    "height": 1172,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "unbekannt, aber steht vielleicht im Buch",
+    "description": "Allemande.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGuillaume_Almanach.jpg",
+    "attribution": "unbekannt, aber steht vielleicht im Buch / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Exact historical performance tempos in beats per minute are not specified in period treatises.",
+   "Detailed lower-body foot mechanics for the 18th-century French arm-turn variations require deeper reconstruction from surviving Feuillet notations."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "duple or quadruple meter (2/2, 2/4, or 4/4), shifting to triple meter (3/4) in later 18th-century variants",
+   "rhythm_pattern": "duple meter with a characteristic double-knocking upbeat of two or three sixteenth notes",
+   "instruments": [
+    "lute",
+    "harpsichord",
+    "theorbo",
+    "organ",
+    "keyboard instruments"
+   ],
+   "vocal_style": "instrumental form without required vocal accompaniment",
+   "musical_form": "binary form with section repeats and continuous imitative counterpoint",
+   "mood_keywords": [
+    "grave",
+    "ceremonious",
+    "serious",
+    "calm",
+    "orderly",
+    "satisfying"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Allemande from the fourth French Suite",
+     "artist": "Jean Rondeau"
+    }
+   ],
+   "sound_description": "A measured, flowing instrumental texture featuring continuous pulse, imitative counterpoint, and an anacrusis upbeat that establishes a calm, orderly, and ceremonious mood."
+  },
+  "movement_profile": {
+   "posture": "Stately, upright, and formal with moderate gravity",
+   "footwork": "Three walking steps forward followed by a grève or pied en l'air (lifting the free foot without a jump)",
+   "arms_and_hands": "Couples hold hands in lines, transitioning in later styles to crossed-arm holds on the back and complex arm-weaving turns",
+   "hips_and_torso": "Calm and composed, avoiding excessive swaying or exaggerated lower body movement",
+   "formation_and_space": "Couples arranged in a line moving forward down the length of the room and performing turns at the end",
+   "partnering": "Couples hold hands or forearms, with historical accounts noting partners occasionally stealing each other's partners",
+   "tempo_feel": "Moderate and flowing, transitioning from processional gravity to graceful arm interactions",
+   "signature_moves": [
+    {
+     "name": "Grève (Pied en l'air)",
+     "description": "Lifting the free foot into the air on the final beat of the 4-step sequence without executing a jump."
+    },
+    {
+     "name": "Tour d'Allemande",
+     "description": "Couples holding forearms or hands to turn around each other while ducking beneath joined arms."
+    }
+   ],
+   "levels_and_jumps": "Low level floor movements, with small springing steps and hops introduced only in the livelier third section",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid rushing the tempo, excessive modern synchronization, and ungrounded modern ballet extensions not supported by period treatises"
+  },
+  "episode_brief": {
+   "title_hook": "The Renaissance Processional That Built Bach's Baroque Empire",
+   "logline": "Discover how a stately German walking dance transformed into the mathematical heartbeat of the Baroque suite.",
+   "beats": [
+    "Introduction in a 16th-century hall featuring couples walking in a line of procession.",
+    "Demonstration of Thoinot Arbeau's 1589 step sequence: three walking steps and a grève.",
+    "Exploration of the lively third section featuring small springing hops.",
+    "Transition into the Baroque era, listening to a harpsichord performance of J.S. Bach's suite opener.",
+    "Examination of the 18th-century French ballroom shift introducing intricate tours d'allemande arm turns.",
+    "Conclusion showing the final evolution into the 18th-century German triple-time social dance."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic 16th-century walking step and grève",
+     "drills": [
+      "Walk forward four even beats with upright posture",
+      "Replace the fourth step with a controlled ankle lift (grève)",
+      "Practice holding partner's hand in a moving column"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the Baroque arm turns and forearm holds",
+     "drills": [
+      "Practice forearm grips with a partner",
+      "Execute half-turns under joined arms at a moderate tempo",
+      "Coordinate step weight with anacrusis musical upbeats"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Integrate counterpoint listening with historical step phrasing",
+     "drills": [
+      "Match footwork to imitative melodic entries in a harpsichord recording",
+      "Transition smoothly between duple processional steps and 18th-century arm figures"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "A line of couples holding hands in a grand Renaissance hall",
+    "Close-up of harpsichord keys striking an anacrusis upbeat",
+    "Interlaced arms during an 18th-century French ballroom turn"
+   ],
+   "instructor_persona": "A precise historical dance specialist with a background in early music performance and period notation reconstruction",
+   "music_cue": "An anacrusis harpsichord upbeat leading into a measured duple-meter Baroque allemande"
+  },
+  "connections": [
+   {
+    "name": "Courante",
+    "relation": "shares_music",
+    "note": "Paried as the standard second movement following the allemande in the Baroque dance suite"
+   },
+   {
+    "name": "Waltz",
+    "relation": "child",
+    "note": "The late 18th-century triple-meter German dance variant directly fed into the creation of the waltz"
+   },
+   {
+    "name": "Ländler",
+    "relation": "sibling",
+    "note": "Shared regional roots and triple-meter social structures in German-speaking lands"
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the arm-turn variations and hand gestures while seated in a stable chair with upright posture.",
+    "standing_version": "Execute the walking steps and arm holds with optional wall or partner support for balance.",
+    "tempo_and_range": "Reduced tempo and shortened step range, eliminating all small hops or jumps.",
+    "counts": "4 slow counts per sequence matching a halved musical tempo.",
+    "avoid": [
+     "fast spinning turns",
+     "deep knee bends",
+     "sudden shifts in balance"
+    ]
+   },
+   "children": {
+    "game_version": "A playful processional line game where children hold hands and march forward in rhythm, swapping partners on cue.",
+    "duration_minutes": "3",
+    "counts": "4 simple counts per movement phrase.",
+    "avoid": [
+     "complex complex arm-weaving tangles",
+     "extended static posture holds",
+     "fast rotational dizziness"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T00:17:39Z",
+  "qc_score": 9.5
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/allemande.json"
+ },
+ "fingerprint": "e589f32864d42299",
+ "updated": "2026-12-08"
 }

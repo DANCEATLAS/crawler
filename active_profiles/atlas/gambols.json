@@ -1,0 +1,139 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Four couples arranged in a longways set formation.",
+          "source": "https://en.wikipedia.org/wiki/Gambols"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Four couples longways set.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Four couples dancing as partners in a longways set.",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Set to the 18th-century tune 'The Shepherd and Shepherdess', published in 1799 by Thompson and earlier by John Johnson.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Four couples longways",
+      "level_notes": "technique not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "441a8e966dd6783b9f426d2570edaf96372c86c1c0225941ce4595c3f5aa3059",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What are the exact figures, footwork, and progressions published in Jenna Simpson's 2017 collection 'Under the Influence'? Evidence needed: Consulting the published text of Jenna Simpson's 'Under the Influence' (2017)."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the figures executed in sequence by dancers in performance? Evidence needed: Reviewing performance footage from the listed video resource 'Gambols (4-couple English Country Dance)' on YouTube."
+    ]
+  },
+  "id": "atlas:gambols",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Gambols",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "b4bae458bef7a29e",
+      "next_evidence": "Consulting the published text of Jenna Simpson's 'Under the Influence' (2017).",
+      "question": "What are the exact figures, footwork, and progressions published in Jenna Simpson's 2017 collection 'Under the Influence'?",
+      "source": "https://en.wikipedia.org/wiki/Gambols",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided sources only state the dance formation (four couples longways) without detailing the specific choreography or teaching steps."
+    },
+    {
+      "domain": "video",
+      "id": "11a1c9dd8739ebee",
+      "next_evidence": "Reviewing performance footage from the listed video resource 'Gambols (4-couple English Country Dance)' on YouTube.",
+      "question": "How are the figures executed in sequence by dancers in performance?",
+      "source": "https://en.wikipedia.org/wiki/Gambols",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles, signature moves, posture, and footwork require visual description to allow accurate reconstruction for interactive instruction."
+    }
+  ],
+  "research_file": "research_results/gambols.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "gambols",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gambols",
+    "https://www.wikidata.org/wiki/Q27848484"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:21:26Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performance of traditional West African Lamban dance.",
+    "why": "The video features a group performing traditional West African dance movements consistent with the Lamban style, accompanied by live percussion.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

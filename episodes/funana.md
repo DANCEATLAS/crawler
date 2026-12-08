@@ -1,8 +1,8 @@
 # Funaná — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Cape Verdean ethnomusicologist or veteran dance instructor rooted in Santiago traditions.
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Embrace partner with one arm and hold hands with the other hand.
 NARRATION: Execute rapid, alternating knee flexions to mark the two-beat rhythm.
-NARRATION: Count it: count the 2-beat bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3 / and-1-and-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2-beat bar out loud, then in pairs of bars. The meter is 2-beat.
+NARRATION: Count: 1-2-3 / and-1-and-2. The meter is 2-beat.
 NARRATION: Rhythm pattern: Driven by the rhythmic model played on the ferrinho (scraped iron rod).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,17 +120,17 @@ NARRATION: Step 1: Embrace partner with one arm and hold hands with the other ha
 NARRATION: Step 2: Execute rapid, alternating knee flexions to mark the two-beat rhythm.
 NARRATION: Footwork from the sources: Rural style: feet lift off the ground. Urban style: feet drag on the ground.
 NARRATION: Drill: Stand and practice bending alternating knees on the beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3 / and-1-and-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step with feet lifting off the ground (rural style) or dragging (urban style).
 NARRATION: Drill: Match knee flexions to a recorded ferrinho scraping pattern.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3 / and-1-and-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,14 +141,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: sauter au lieu de rester au sol
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated edge of chair, performing alternating heel taps and gentle knee presses to the two-beat rhythm. · For children: A rhythmic call-and-response game mimicking the ferrinho scrape and stepping to a slow beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated edge of chair, performing alternating heel taps and gentle knee presses to the two-beat rhythm. · For children: A rhythmic call-and-response game mimicking the ferrinho scrape and stepping to a slow beat. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2-beat bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3 / and-1-and-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2-beat bar out loud, then in pairs of bars. The meter is 2-beat.
+NARRATION: Count: 1-2-3 / and-1-and-2. The meter is 2-beat.
 NARRATION: Rhythm pattern: Driven by the rhythmic model played on the ferrinho (scraped iron rod).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,10 +190,10 @@ NEEDS: tempo
 NARRATION: Step 1: Embrace partner with one arm and hold hands with the other hand.
 NARRATION: Step 2: Execute rapid, alternating knee flexions to mark the two-beat rhythm.
 NARRATION: Drill: Assume partner embrace frame with one arm and joined hands.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3 / and-1-and-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step with feet lifting off the ground (rural style) or dragging (urban style).
@@ -202,7 +202,7 @@ NARRATION: Drill: Practice the rural foot lift versus the urban foot drag.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3 / and-1-and-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,14 +213,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: sauter au lieu de rester au sol
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated edge of chair, performing alternating heel taps and gentle knee presses to the two-beat rhythm. · For children: A rhythmic call-and-response game mimicking the ferrinho scrape and stepping to a slow beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated edge of chair, performing alternating heel taps and gentle knee presses to the two-beat rhythm. · For children: A rhythmic call-and-response game mimicking the ferrinho scrape and stepping to a slow beat. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2-beat bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3 / and-1-and-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couple dance, danced in close embrace, though solo dancing is also practiced.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -250,7 +250,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2-beat bar out loud, then in pairs of bars. The meter is 2-beat.
+NARRATION: Count: 1-2-3 / and-1-and-2. The meter is 2-beat.
 NARRATION: Rhythm pattern: Driven by the rhythmic model played on the ferrinho (scraped iron rod).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,10 +262,10 @@ NEEDS: tempo
 NARRATION: Step 1: Execute rapid, alternating knee flexions to mark the two-beat rhythm.
 NARRATION: Step 2: Step with feet lifting off the ground (rural style) or dragging (urban style).
 NARRATION: Drill: Execute full basic funaná step sequence at an andante tempo.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3 / and-1-and-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Alternating Knee Flexions: Rapid, strong alternating flexions of each knee marking the beats of the rhythm.
@@ -273,7 +273,7 @@ NARRATION: Drill: Transition smoothly between strophe steps and accordion solo b
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2-beat bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3 / and-1-and-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,14 +284,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: sauter au lieu de rester au sol
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated edge of chair, performing alternating heel taps and gentle knee presses to the two-beat rhythm. · For children: A rhythmic call-and-response game mimicking the ferrinho scrape and stepping to a slow beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated edge of chair, performing alternating heel taps and gentle knee presses to the two-beat rhythm. · For children: A rhythmic call-and-response game mimicking the ferrinho scrape and stepping to a slow beat. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2-beat bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3 / and-1-and-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couple dance, danced in close embrace, though solo dancing is also practiced.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +330,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 38 tutorial(s) of the african-diaspora family studied · videos studied: 38
-Counting: count the 2-beat bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; bend your knees; quick quick slow; one two; just like that; real quick; left and right; triple step; pop out; circle; charleston time; step back one
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / and-1-and-2
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: lets go; on marche; attention
+Common mistakes the studied teachers name: sauter au lieu de rester au sol
 
 Sources (4): https://en.wikipedia.org/wiki/Funan%C3%A1; https://www.wikidata.org/wiki/Q3090876; https://pt.wikipedia.org/wiki/Funaná; https://fr.wikipedia.org/wiki/Funaná

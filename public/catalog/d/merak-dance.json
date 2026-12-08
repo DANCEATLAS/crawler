@@ -36,6 +36,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Peacock_dance",
   "wikidata_qid": "Q12519980",
   "unesco": false,
+  "hero_video_youtube_id": "nnvjLodpVQY",
+  "video_stack": [
+   {
+    "youtube_id": "nnvjLodpVQY",
+    "role": "hero",
+    "title": "LISTRA UNPAR - Tari Merak @ Indonesian Cultural Night Athens Greece 2014",
+    "channel": "Hafiz JR",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -128,6 +138,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-08T00:37:21Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "peacock-dance",
    "dai-peacock-dance",
@@ -379,32 +395,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -413,27 +409,90 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "nnvjLodpVQY",
+   "url": "https://www.youtube.com/watch?v=nnvjLodpVQY",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "outdoor wooden stage with a stone backdrop, potted plants, and traditional gamelan orchestra seated on the left",
+    "dancers": "group of 7 female dancers",
+    "formation_and_space": "starts with a single-file line entering from stage right, shifting to diagonals, circles, horizontal lines across the stage, and paired formations",
+    "posture": "upright torso, knees slightly bent with weight shifts, elegant posture with slight forward inclination at times",
+    "footwork": "low stepping patterns, soft heel-toe placements or shuffling steps in coordination with the gamelan rhythm; exact weight transfer cannot be seen clearly due to distance",
+    "arms_and_hands": "arms extended to the sides holding large fan-like wing structures attached to the back and wrists, mimicking peacock feathers; hands expressive with curved fingers",
+    "hips_and_torso": "subtle side-to-side torso shifts and hip movements complementing the arm and wing gestures",
+    "partnering": "none",
+    "levels_jumps_turns": "frequent kneeling and squatting levels on the floor, low turns and pivoting movements, no high jumps",
+    "costume_and_props": "colorful winged garments (orange, green, blue, red) resembling peacock feathers, ornate headpieces with crown-like crests, matching patterned skirts",
+    "cannot_infer": "exact footwork details and precise weight distribution are obscured by distance and low resolution",
+    "music_heard": {
+     "instruments": [
+      "gong",
+      "metallophones",
+      "drums",
+      "kendang"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 10,
+      "end_s": 20,
+      "what": "dancers enter in single file with wings spread wide, moving in a coordinated line across the stage"
+     },
+     {
+      "start_s": 40,
+      "end_s": 50,
+      "what": "dancers line up diagonally and flutter wings simultaneously in unison"
+     },
+     {
+      "start_s": 136,
+      "end_s": 148,
+      "what": "dancers form a horizontal line across the center and display their wings wide together"
+     },
+     {
+      "start_s": 155,
+      "end_s": 165,
+      "what": "group transitions into a kneeling position while holding wings fanned out"
+     },
+     {
+      "start_s": 224,
+      "end_s": 237,
+      "what": "dancers drop to lower levels and rise while undulating arms and wings in a peacock display"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/merak-dance.json"
  },
- "fingerprint": "f0d26a90633e635a",
- "updated": "2026-12-06"
+ "fingerprint": "c3d023984187fffe",
+ "updated": "2026-12-08"
 }

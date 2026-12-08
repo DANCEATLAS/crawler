@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "Indoor stage with dark backdrop and red curtains, theatrical lighting.",
   "dancers": "A large group of dancers including children/teens, mixed gender, plus one solo dancer.",
@@ -64,5 +64,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:41:27Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a theatrical stage performance with skeleton costumes and modern choreography",
+    "why": "The video features theatrical stage choreography, skeleton costumes, and modern elements like pyramids and handstands, which are not characteristic of traditional Afro-Brazilian Coco.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A stage dance or musical theater routine themed around Day of the Dead.",
+    "why": "The dancers wear skeleton face paint and skeleton-accents on their clothes, which does not reflect traditional Brazilian coco attire.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

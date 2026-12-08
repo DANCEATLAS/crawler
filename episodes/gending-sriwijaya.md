@@ -1,6 +1,6 @@
 # Gending Sriwijaya — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Cues: gerak pembuka; gerak sembah; gerak kecubung bawah; gerak tolak balak; gerakan stupa; gerakan tabur bunga
 
 Sources (2): https://en.wikipedia.org/wiki/Gending_Sriwijaya; https://www.wikidata.org/wiki/Q7337949

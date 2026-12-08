@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "Indoor room with a raised stage featuring a cross and television screens, decorated with balloons, likely an informal worship or church event.",
   "dancers": "A group of mixed male and female dancers, teenagers and young adults, numbering around 8 people performing together.",
@@ -54,5 +54,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:40:31Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a contemporary Christian worship dance routine",
+    "why": "The video depicts a modern church worship performance with contemporary music and choreography, unrelated to the traditional Mayotte circular dance Biyaya.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A Christian worship dance to a modern gospel song",
+    "why": "The video features a church worship dance performance to 'Sa Biyaya' by Spring Worship, completely unrelated to the traditional Mayotte circle dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

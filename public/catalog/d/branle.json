@@ -2,22 +2,31 @@
  "contract": "da_dance_v1",
  "slug": "branle",
  "name": "Branle",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
-  "ES"
+  "FR"
  ],
  "card": {
   "slug": "branle",
   "name": "Branle",
-  "country": "Spain",
+  "country": "France",
+  "country_code": "FR",
+  "flag_emoji": "🇫🇷",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "16th century",
-  "tagline": "Spain, 16th century — A branle ( BRAN-əl, BRAHL, French: [bʁɑ̃l] ), also bransle, brangle, brawl(e), brall(e), braul(e), brando (in ",
-  "profile": "A branle ( BRAN-əl, BRAHL, French: [bʁɑ̃l] ), also bransle, brangle, brawl(e), brall(e), braul(e), brando (in Italy), bran (in Spain), or brantle (in Scotland), is a type of French dance popular from the early 16th century to the present, danced by couples in either a line or a circle. The term also refers to the music and the characteristic step of the dance.",
-  "insight": "There are even a few late examples in Beauchamp–Feuillet notation (invented in 1691), such as Danses nouvelles presentees au Roy (c.",
+  "tagline": "The rhythmic pulse of the Renaissance, from rustic village circles to royal court suites.",
+  "profile": "The branle is a family of European circle and chain dances characterized by a side-to-side swaying motion that originated in the late Middle Ages. Dancers link arms or hold hands, alternating larger steps to the left with smaller steps to the right to create a gradual lateral progression. While it began as a rustic folk tradition performed to the dancers' own singing, it was adopted by the French aristocracy by 1500 and eventually standardized into complex suites. Today, it survives both as a historical reconstruction and through living regional descendants like the Breton An-dro and the Gascon Rondeau.",
+  "insight": "In 16th-century France, every ball began with a set of four branles, moving from the slow 'double' for elders to the 'Burgundian' for the youngest dancers.",
   "aliases": [
-   "Bransle"
+   "Bransle",
+   "Brangle",
+   "Brawl",
+   "Brawle",
+   "Brando",
+   "Bran",
+   "Brail"
   ],
   "related": [
    "basse-danse",
@@ -28,7 +37,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Branle",
-   "Source: Branle on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Branle"
+   "Source: Branle on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Branle",
+   "https://www.wikidata.org/wiki/Q898742",
+   "https://es.wikipedia.org/wiki/Branle",
+   "https://fr.wikipedia.org/wiki/Branle",
+   "https://de.wikipedia.org/wiki/Branle",
+   "https://it.wikipedia.org/wiki/Branle",
+   "https://archive.org/details/danceman056",
+   "https://archive.org/details/danceman160",
+   "https://archive.org/details/danceman023"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Branle",
   "wikidata_qid": "Q898742",
@@ -43,7 +60,7 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Branle",
@@ -59,6 +76,59 @@
    }
   ],
   "_is_sacred": false,
+  "country_before_research": "Spain",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T00:13:52Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The branle, derived from the French verb 'branler' meaning to shake or sway, represents one of the most significant lineages in European dance history. Emerging into the written record around 1500, it transitioned from a simple rustic pastime into a sophisticated courtly ritual. In its most basic form, the dance is a collective experience where participants form a circle or a chain, moving sideways to the rhythm of the music. The fundamental mechanic involves a 'double' step to the left—a sequence of three steps and a closing of the feet—followed by a 'double' or 'single' step to the right. Because the steps to the left are typically larger than those to the right, the entire circle rotates slowly clockwise over time.\n\nBy the late 16th century, as documented by Thoinot Arbeau in his 1589 treatise 'Orchesography', the branle had become the mandatory opening for social balls. These events followed a strict hierarchy: the Branle Double and Branle Simple were reserved for the older, more dignified guests; the Branle Gay was for young married couples; and the energetic Branle de Bourgogne was for the youngest participants. This sequence formed the 'mixed branles' or 'branles coupés', which are among the earliest examples of the classical musical suite. The dance's popularity was not confined to France; it traveled to England as the 'brawl', to Italy as the 'brando', and to Spain as the 'bran', even appearing in the works of Shakespeare.\n\nBeyond the standard steps, the branle family included numerous 'morguez' or mimed versions that added theatrical flair to the social floor. The Branle des Lavandières (Washerwomen's Branle) required dancers to clap their hands in imitation of laundry beaters, while the Branle des Ermites (Hermits' Branle) involved gestures of prayer and cross-crossing. Some regional variants, such as the Trihory of Brittany, featured more athletic leaps and 'pieds en l'air' (feet in the air), while the Branle de Poitou introduced complex triple meters like 9/4. In the court of Louis XIV, the 'Grand Branle' remained a high-status ceremony where only princes and princesses of the blood were permitted to lead the line.\n\nMusically, the branle is as diverse as its choreography. While many are in common duple time, others utilize triple or mixed meters. The transition from vocal accompaniment to instrumental ensembles saw the publication of numerous collections by editors like Pierre Attaingnant and Tielman Susato, who harmonized these folk melodies for four or five instruments. Even as it faded from the royal courts in the 18th century, replaced by the minuet (itself a possible descendant of the Branle de Poitou), the form persisted in rural communities. Today, the branle is a cornerstone of the early music revival and remains a living tradition in regions like Béarn and Brittany, where the ancient circular chain continues to turn to the sound of the accordion or the biniou.",
+  "albums": [
+   {
+    "title": "Terpsichore",
+    "artist": "Michael Praetorius",
+    "year": "2002",
+    "mbid": "51dfa596-e669-4681-a5ab-2cc199c26563",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/51dfa596-e669-4681-a5ab-2cc199c26563",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Branle",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Orchesography",
+    "artist": "Thoinot Arbeau",
+    "source": "https://en.wikipedia.org/wiki/Branle",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Branle_d%27Ossau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Branle_d%27Ossau.jpg/1280px-Branle_d%27Ossau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1417,
+    "height": 1145,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Alfred Dartiguenave / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABranle_d%27Ossau.jpg",
+    "description": "Branle d'Ossau (notice complète sur le site de la bibliothèque de Toulouse)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Un_bal_%C3%A0_la_cour_d%27Henri_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Un_bal_%C3%A0_la_cour_d%27Henri_III.jpg/1280px-Un_bal_%C3%A0_la_cour_d%27Henri_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1026,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUn_bal_%C3%A0_la_cour_d%27Henri_III.jpg",
+    "description": "Ball at the Court of Henry III of France."
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "BFFRWa0Cdj4",
@@ -79,6 +149,266 @@
    "sevillanas",
    "paso-doble"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The term first appeared in the 15th century to describe a swaying step in the basse danse, but by 1529, Antonius de Arena described it as a standalone choreography. It originated as a French folk dance performed in circles to singing, but was adopted by the aristocracy by the early 16th century. It reached its peak of courtly fashion under Henri III and Louis XIV, spreading across Europe to England, Italy, and Scotland.",
+   "how_it_is_danced": "Dancers form a circle or chain, holding hands or linking arms. The basic 'branle double' consists of four counts to the left (step left, close right, step left, join right) followed by four counts to the right. The 'branle simple' uses the same four counts left but only two counts right (step right, join left). This asymmetry causes the circle to move gradually to the left. Depending on the variant, steps can be walked, run, glided, or skipped.",
+   "music_and_instruments": "Originally sung by the dancers, the music evolved into instrumental forms for lute, virginals, and ensembles. Common time is standard for the double and simple, while the Branle Gay is in triple time (3/4). Regional variants like Poitou use 9/4 or 6/4 meters. Instruments typically included the flute and tambourin, as noted by Arbeau, or later, violin and lute.",
+   "costume_and_setting": "In courtly settings, it was performed in formal Renaissance attire—doublets for men and farthingales for women. In rustic settings, it was a village dance performed outdoors or in communal halls. The 'Branle de la Torche' (Torch Branle) was a notable variant where dancers carried lit candles or torches while performing.",
+   "occasions_and_meaning": "The branle served as a social icebreaker, opening balls to establish social hierarchy. It also carried pantomimic meanings in its 'morgued' versions, which imitated trades (washerwomen), animals (horses, geese), or religious life (hermits). It was frequently used at weddings and festive gatherings to promote communal unity.",
+   "notable_figures": "Thoinot Arbeau (author of Orchesography), Antonius de Arena (early chronicler), Jacques Cordier 'Bocan' (dancing master to royalty), and Louis-Guillaume Pécour (who recorded late versions in notation).",
+   "regional_variants": "Arbeau lists the Burgundian, Champagne, Haut Barrois, Montardon, Poitou, Maltese, Scottish, and Trihory of Brittany. Modern survivals include the Gascon Rondeau and the Breton An-dro.",
+   "lineage": "Derived from the medieval carole; influenced the development of the basse danse, the minuet (via Branle de Poitou), and the gavotte (often the conclusion of a branle suite)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step left (pied gauche largy)",
+    "Bring right foot near left (pied droit approché)",
+    "Step left again (pied gauche largy)",
+    "Join right foot to left without weight change (pied droit joint)",
+    "Step right (pied droit largy)",
+    "Join left foot to right (pied gauche approché)"
+   ],
+   "rhythm": "Duple or triple depending on variant; typically 4/4 for Double/Simple and 3/4 for Gay.",
+   "formation": "Open chain or closed circle of couples holding hands.",
+   "level_notes": "Beginners should start with the Branle Double to master the sideways weight transfer before attempting 'pieds en l'air' (kicks)."
+  },
+  "claims": [
+   {
+    "text": "The name branle comes from the French verb meaning to shake or sway.",
+    "source": "https://en.wikipedia.org/wiki/Branle"
+   },
+   {
+    "text": "The dance moves gradually to the left by using larger steps in that direction.",
+    "source": "https://en.wikipedia.org/wiki/Branle"
+   },
+   {
+    "text": "Every ball traditionally began with a specific sequence of four branles.",
+    "source": "https://en.wikipedia.org/wiki/Branle"
+   },
+   {
+    "text": "The Branle des Lavandières involved dancers clapping hands to mimic laundry work.",
+    "source": "https://archive.org/details/danceman056"
+   },
+   {
+    "text": "In the court of Louis XIV, only high-ranking royalty were permitted to dance the branle.",
+    "source": "https://fr.wikipedia.org/wiki/Branle"
+   },
+   {
+    "text": "The branle is still practiced today in certain regions.",
+    "source": "https://fr.wikipedia.org/wiki/Branle"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Terpsichore",
+    "artist": "Michael Praetorius",
+    "year": "2002",
+    "mbid": "51dfa596-e669-4681-a5ab-2cc199c26563",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/51dfa596-e669-4681-a5ab-2cc199c26563",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Branle",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Branle d'Ossau.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Branle_d%27Ossau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Branle_d%27Ossau.jpg/1280px-Branle_d%27Ossau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1417,
+    "height": 1145,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Alfred Dartiguenave",
+    "description": "Branle d'Ossau (notice complète sur le site de la bibliothèque de Toulouse)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABranle_d%27Ossau.jpg",
+    "attribution": "Alfred Dartiguenave / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Un bal à la cour d'Henri III.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Un_bal_%C3%A0_la_cour_d%27Henri_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Un_bal_%C3%A0_la_cour_d%27Henri_III.jpg/1280px-Un_bal_%C3%A0_la_cour_d%27Henri_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1026,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "AnonymousUnknown author",
+    "description": "Ball at the Court of Henry III of France.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUn_bal_%C3%A0_la_cour_d%27Henri_III.jpg",
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "110",
+   "meter": "4/4",
+   "rhythm_pattern": "Long-short-short-long",
+   "instruments": [
+    "Flute",
+    "Tambourin",
+    "Lute",
+    "Violin",
+    "Harpsichord"
+   ],
+   "vocal_style": "Choral singing by dancers (rustic) or instrumental (courtly).",
+   "musical_form": "Binary or suite (Branles coupés).",
+   "mood_keywords": [
+    "rhythmic",
+    "communal",
+    "stately",
+    "playful"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Branle de l'Official",
+     "artist": "Thoinot Arbeau (Orchesography)"
+    },
+    {
+     "title": "Branles de Bourgogne",
+     "artist": "Francis Poulenc (Suite Française)"
+    }
+   ],
+   "sound_description": "A steady, driving pulse often marked by a tambourin drum, featuring bright melodic lines on flute or violin that repeat in clear phrases to match the side-to-side steps."
+  },
+  "movement_profile": {
+   "posture": "Upright and modest; the body moves gently from side to side with the feet.",
+   "footwork": "Alternating 'largy' (stepping out) and 'approché/joint' (closing) steps. Leftward movement is always more extensive than rightward.",
+   "arms_and_hands": "Hands held or arms linked in a chain; arms may swing in rhythm with the body's sway.",
+   "hips_and_torso": "The torso sways ('branler') in the direction of the movement; no isolated hip movement.",
+   "formation_and_space": "A circle or line that rotates or progresses laterally, usually to the left.",
+   "partnering": "Danced in couples within the chain, but the primary connection is to the whole group.",
+   "tempo_feel": "Varies from 'grave and measured' in court to 'vivid and gay' in village settings.",
+   "signature_moves": [
+    {
+     "name": "Pied en l'air",
+     "description": "A small kick or hop replacing the final 'joint' step in a sequence."
+    },
+    {
+     "name": "Galliard trick",
+     "description": "Athletic leaps or capers performed by male dancers in specific variants like Bianca's Brawl."
+    }
+   ],
+   "levels_and_jumps": "Mostly low to the ground (gliding/walking), but 'Haut Barrois' style includes small hops on every beat.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid moving too far to the right; the dance must progress to the left. Do not use modern hip-centric swaying; the movement comes from the feet and knees."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance that Moved a Kingdom",
+   "logline": "Discover how a simple village circle became the mandatory opening ritual for the kings of France.",
+   "beats": [
+    "A 16th-century village square where dancers sing their own accompaniment.",
+    "The transition to the royal court: Thoinot Arbeau explains the 'Double' and 'Simple' to his student.",
+    "The hierarchy of the suite: showing how age determined which branle you were allowed to dance.",
+    "The 'Morgued' Branles: a montage of washerwomen clapping and hermits praying on the dance floor.",
+    "The spread to England: a scene from a Shakespearean play featuring a 'French Brawl'.",
+    "The legacy: how the branle's rhythm lives on in modern Christmas carols like 'Ding Dong Merrily on High'."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Foundation",
+     "goal": "Master the Branle Double",
+     "drills": [
+      "Step-close-step-join to the left (4 counts)",
+      "Step-close-step-join to the right (4 counts)",
+      "Continuous circle rotation in a group"
+     ]
+    },
+    {
+     "level": "The Shift",
+     "goal": "Master the Branle Simple",
+     "drills": [
+      "Double to the left (4 counts)",
+      "Single to the right (step-join, 2 counts)",
+      "Adjusting step size to maintain the circle's shape"
+     ]
+    },
+    {
+     "level": "The Ornament",
+     "goal": "Add the Burgundian Kick",
+     "drills": [
+      "Replacing the 'join' with a 'pied en l'air'",
+      "Adding a small hop to every beat (Haut Barrois style)",
+      "Coordinating hand claps for the Washerwomen's variant"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Linked hands forming a continuous chain",
+    "The rhythmic sway of heavy Renaissance skirts",
+    "The flickering light of the Torch Branle",
+    "Woodcut illustrations from Arbeau's Orchesography"
+   ],
+   "instructor_persona": "A knowledgeable Renaissance dancing master, precise in footwork but encouraging of communal joy.",
+   "music_cue": "A bright, rhythmic flute and drum melody that accelerates as the suite progresses from Double to Burgundian."
+  },
+  "connections": [
+   {
+    "name": "Basse-danse",
+    "relation": "parent",
+    "note": "The branle originated as a specific step within the earlier Basse-danse."
+   },
+   {
+    "name": "Minuet",
+    "relation": "child",
+    "note": "The Branle de Poitou is considered a likely ancestor of the minuet."
+   },
+   {
+    "name": "An-dro",
+    "relation": "sibling",
+    "note": "A living Breton circle dance that shares the fundamental branle structure."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion.",
+    "standing_version": "Perform the steps with a hand on a chair for balance; reduce the 'largy' step width to avoid overextension.",
+    "tempo_and_range": "Use the 'grave' tempo of the 17th-century court versions.",
+    "counts": "Stick to the 4-left, 4-right count of the Branle Double.",
+    "avoid": [
+     "Jumps",
+     "Pieds en l'air",
+     "Rapid direction changes"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Washerwomen's Branle' where children clap hands with partners on specific counts.",
+    "duration_minutes": "5",
+    "counts": "Simple 4-left, 2-right counts.",
+    "avoid": [
+     "Complex triple meters",
+     "Formal courtly bowing"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T00:13:52Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
+  "ritual_context": true
  },
  "lessons": [
   {
@@ -194,6 +524,15 @@
    }
   }
  ],
- "fingerprint": "b5f04235674c7f19",
- "updated": "2026-11-30"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/branle.json"
+ },
+ "fingerprint": "ed86e54f9b53d867",
+ "updated": "2026-12-08"
 }

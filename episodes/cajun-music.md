@@ -1,8 +1,8 @@
 # Cajun music — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a hero video
+**Gaps** (handed to the research queue): tempo (bpm)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An Acadiana native dance instructor and social dancer with an encouraging, down-home demeanor who emphasizes listening to the accordion bellows.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Saturday Night at the Fais Do-Do
 NARRATION: This is Cajun music. Late 18th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (5EdMPTg73W8)
 ON SCREEN: Title card: Cajun music · United States · Late 18th century to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Cajun dancing is a traveling social partner form performed in dance h
 NARRATION: The primary dances executed to the music are the Cajun two-step (or Cajun Jitterbug), the Cajun one-step (or Cajun jig), and the slow Cajun waltz.
 NARRATION: Unlike zydeco dancers who maintain a compact footprint, Cajun dancers actively cover the entire dance floor, gliding along the hall's perimeter in rhythmic partner holds.
 NARRATION: Watch for Cajun Two-Step, Cajun Waltz, Cajun Jig / One-Step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (5EdMPTg73W8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples circulate in a continuous flow covering the entire perimeter of the hall.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -328,7 +328,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '5EdMPTg73W8', 'checked_by_vision_model': True, 'title': 'Cajun Dancers stole the show '}
 Images: 5 licensed — Michael miceli / Wikimedia Commons / Public domain (Public domain); Michael miceli / Wikimedia Commons / Public domain (Public domain); dsb nola / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); regan76 / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Russell Lee / Wikimedia Commons / Public domain (Public domain)
 Footage: Live Cajun Music at the Waterlife Museum in Houma, LA — https://archive.org/details/tpcgla-Live_Cajun_Music_at_the_Waterlife_Museum_in_Houma_LA; How to Cajun Two Step — https://archive.org/details/youtube-gF7OpI7TtwM
 Motifs: Worn wooden floorboards reflecting dance hall neon, Bellows of a ten-button diatonic accordion pulsing in close-up, Steel triangle and metal striker chiming in rhythm, Couples gliding in unison along the outer track of a packed hall
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 31 tutorial(s) of the ballroom-partner family studied · videos studied: 31
+Source: 32 tutorial(s) of the ballroom-partner family studied · videos studied: 32
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side close side; triple step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side; weight on the left foot; heel heel ball ball flat; side together
+Cues: slow slow quick quick; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times
 
 Sources (8): https://en.wikipedia.org/wiki/Cajun_music; https://www.wikidata.org/wiki/Q1026089; https://es.wikipedia.org/wiki/Música_cajún; https://fr.wikipedia.org/wiki/Musique_cadienne; https://pt.wikipedia.org/wiki/Música_cajun; https://de.wikipedia.org/wiki/Cajun-Musik; https://archive.org/details/1983festivalofam00fest; https://archive.org/details/ERIC_ED296931

@@ -180,6 +180,17 @@
      "Un gros merci pour ce tuto. I have been so confused how the hip moved in Afrodance. Explication très claire ! Great teacher!"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "hqporZvRQ1M",
+    "title": "Ndombolo Tutorial | Acalebor ( Party Dance ) #1 | Brotha.E",
+    "channel": "BrothaEnock",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -438,6 +449,125 @@
  },
  "lessons": [
   {
+   "youtube_id": "Rceoa76Ilhs",
+   "url": "https://www.youtube.com/watch?v=Rceoa76Ilhs",
+   "title": "Unleash Your Groove: Master Ndombolo with Loketo and Kisanola (Beginner Combo) | Afro Style",
+   "channel": "Congolese Dance Tutorials",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher and two students perform a short Ndombolo routine."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the lesson."
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first move, 'Loketo'."
+    },
+    {
+     "t": "3:59",
+     "seconds": 239,
+     "segment": "count_in",
+     "note": "The teacher counts the steps for the first move."
+    },
+    {
+     "t": "4:50",
+     "seconds": 290,
+     "segment": "music_practice",
+     "note": "The teacher and students practice the first move with music."
+    },
+    {
+     "t": "6:04",
+     "seconds": 364,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the second move, 'Kisanola'."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Loketo",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "A hip-swaying movement where the dancer rotates their hips in a circular or diamond motion."
+    },
+    {
+     "name": "Kisanola",
+     "counts": "1-2-3-4",
+     "description": "A brushing movement with the hands, accompanied by a swaying motion."
+    }
+   ],
+   "cues": [
+    "Keep your legs bent",
+    "Engage your glutes",
+    "Hit each point"
+   ],
+   "images": [
+    "The clock: your waist is a clock face with 12, 3, 6, and 9 o'clock positions.",
+    "Diamond: moving in a diamond shape.",
+    "Brush: 'Kisanola' means brush in Lingala."
+   ],
+   "common_mistakes": [
+    "Dancing with straight legs, which makes it difficult to move the waist."
+   ],
+   "safety": [
+    "Keep your legs bent to unlock your waist."
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, using clear, step-by-step instructions. He frequently uses analogies to help students visualize the movements.",
+   "distinctive_method": "The teacher uses a clock analogy to explain the hip movements, which is a unique and effective way to help students visualize the motion.",
+   "what_works": [
+    "The teacher breaks down complex movements into simple, manageable parts.",
+    "The use of analogies makes the movements easier to understand."
+   ],
+   "what_hinders": [
+    "The fast pace of the dance can be challenging for beginners."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and students perform a fast-paced Ndombolo routine, focusing on hip movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 115,
+     "end_s": 125,
+     "topic": "teaching",
+     "observation": "The teacher uses a clock analogy to explain the hip movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 143,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the importance of keeping legs bent.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "hqporZvRQ1M",
    "url": "https://www.youtube.com/watch?v=hqporZvRQ1M",
    "title": "Ndombolo Tutorial | Acalebor ( Party Dance ) #1 | Brotha.E",
@@ -695,6 +825,6 @@
   "polished": false,
   "file": "episodes/ndombolo.json"
  },
- "fingerprint": "48548889dfd07e30",
- "updated": "2026-12-06"
+ "fingerprint": "3c0741505e2e17ed",
+ "updated": "2026-12-08"
 }

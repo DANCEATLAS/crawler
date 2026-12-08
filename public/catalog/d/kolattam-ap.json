@@ -36,6 +36,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kolattam",
   "wikidata_qid": "Q12980541",
   "unesco": false,
+  "hero_video_youtube_id": "zVnNx-B7ngo",
+  "video_stack": [
+   {
+    "youtube_id": "zVnNx-B7ngo",
+    "role": "hero",
+    "title": "Manikanta Master kolatam School music create",
+    "channel": "Manikanta Master kolatam",
+    "hd": true
+   },
+   {
+    "youtube_id": "PnXKB9_QIvY",
+    "role": "rendition",
+    "title": "Kolatam by St. John's Church - Bhupalpally Women's | Women's Sunday |",
+    "channel": "Cross Creations",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -73,6 +90,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-08T00:37:05Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "dandiya-raas"
   ]
@@ -304,41 +327,86 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "zVnNx-B7ngo",
+   "url": "https://www.youtube.com/watch?v=zVnNx-B7ngo",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "outdoor courtyard of a school or community building, daytime",
+    "dancers": "group of approximately 16-20 young women, all wearing matching school uniforms",
+    "formation_and_space": "two concentric circles, with dancers facing inward and moving in a clockwise direction",
+    "posture": "upright torso with knees slightly bent, maintaining a consistent level",
+    "footwork": "rhythmic stepping, alternating feet to the beat, with occasional small hops or pivots to change direction",
+    "arms_and_hands": "each dancer holds two wooden sticks, using them to strike their own sticks together or against the sticks of a partner in the opposite circle",
+    "hips_and_torso": "minimal movement, with the focus on the arm and stick coordination",
+    "partnering": "coordinated strikes between dancers in the inner and outer circles, with partners changing as the circles rotate",
+    "levels_jumps_turns": "mostly standing, with occasional slight dips or bends at the knees during rhythmic sequences",
+    "costume_and_props": "matching purple and white school uniforms (salwar kameez), with each dancer holding two lacquered wooden sticks",
+    "cannot_infer": "the exact footwork is partially obscured by the dancers' long tunics and the camera angle",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "flute"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers in the outer circle strike their sticks against the sticks of the dancers in the inner circle while stepping in time"
+     },
+     {
+      "start_s": 24,
+      "end_s": 29,
+      "what": "dancers strike their own sticks together in a rhythmic pattern while performing a small hop"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "dancers bend forward slightly while striking their sticks against their partner's sticks"
+     },
+     {
+      "start_s": 117,
+      "end_s": 122,
+      "what": "dancers perform a synchronized bow while holding their sticks horizontally"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kolattam-ap.json"
  },
- "fingerprint": "01093b500559dd2e",
- "updated": "2026-12-06"
+ "fingerprint": "b518a143839e57b1",
+ "updated": "2026-12-08"
 }

@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
-  "one_witness": 8,
-  "missing": 19
+  "held": 12,
+  "one_witness": 7,
+  "missing": 10
  },
- "a_first_piece_could_be_asked_for": false,
+ "a_first_piece_could_be_asked_for": true,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Bhangra",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -39,7 +43,23 @@
  },
  "time": {
   "tempo": {
-   "state": "missing"
+   "state": "held",
+   "value": "its music runs at about 105 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Nachna Onda Nei, Tigerstyle",
+    "a measure of Snake Charmer, Panjabi MC",
+    "a measure of Mundian to bach ke, Panjabi MC"
+   ],
+   "beats_a_minute": [
+    96,
+    113
+   ],
+   "measured": [
+    100.0,
+    104.6,
+    110.0
+   ],
+   "say_otherwise": 0
   },
   "meter": {
    "state": "missing"
@@ -110,7 +130,16 @@
    ]
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "held",
+   "value": 3,
+   "witnesses": [
+    "a measure of the sound of 3 recordings by 2 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "00971e89-f242-4427-8e1a-8c8f64cdd5f1",
+    "60cef6db-d7d2-4565-9b95-37c027977267",
+    "57895a88-3d30-492e-a7bc-c116e796f004"
+   ]
   }
  },
  "sound": {
@@ -134,7 +163,19 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "major": 1,
+    "minor": 2,
+    "keys": {
+     "A# minor": 1,
+     "G# major": 1,
+     "G# minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 3 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -148,21 +189,348 @@
    "state": "missing"
   },
   "length": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "shortest": 225,
+    "middle": 225,
+    "longest": 377
+   },
+   "witnesses": [
+    "the length of 3 real recordings"
+   ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Jodi – Big Day Party",
+     "by": "Panjabi MC",
+     "year": "2010",
+     "wikidata": "Q6207926",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Nachna Onda Nei",
+     "by": "Tigerstyle",
+     "year": "2000",
+     "wikidata": "Q16961784",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Snake Charmer",
+     "by": "Panjabi MC",
+     "year": "2009",
+     "wikidata": "Q7546983",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Sikh Vol 2",
+     "by": "Diljit Dosanjh",
+     "year": "2012",
+     "wikidata": "Q91861581",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mundian To Bach Ke",
+     "by": "Panjabi MC",
+     "year": "2002",
+     "wikidata": "Q2294929",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Chitta Kukkad",
+     "by": "Gippy Grewal",
+     "year": "2016",
+     "wikidata": "Q22251919",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "El Sueño",
+     "by": "Diljit Dosanjh",
+     "year": "2017",
+     "wikidata": "Q48727982",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Slowly Slowly",
+     "by": "Guru Randhawa",
+     "year": "2019",
+     "wikidata": "Q63644110",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Do You Know",
+     "by": "Diljit Dosanjh",
+     "year": null,
+     "wikidata": "Q52192339",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Diljit Dosanjh",
+     "musicbrainz": "f931c961-b647-4861-be8c-f47d84a4de51",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Amrinder Gill",
+     "musicbrainz": "cd74f170-639f-4ff9-b01f-29b8e82912ae",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Panjabi MC",
+     "musicbrainz": "fbab6da8-e1e4-4927-b669-502a6e37a8d6",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Yo Yo Honey Singh",
+     "musicbrainz": "0dc9c4bc-8bcc-42f1-9033-bec41160377f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Gippy Grewal",
+     "musicbrainz": "11427e08-33b5-4955-a727-61960570a186",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Guru Randhawa",
+     "musicbrainz": "75939c77-b808-4e79-89ec-71d5cb0d453a",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Harbhajan Mann",
+     "musicbrainz": "de1e1ae6-4d43-40c5-8fce-5e004b61058a",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Harbhajan Mann and Gursewak Mann",
+     "musicbrainz": "cb25229a-aca2-46c5-913a-d54a217fcf69",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Tigerstyle",
+     "musicbrainz": "e2f46f7b-05e3-4b88-b2ad-a2da3df9dd77",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "B21",
+     "musicbrainz": "cf5d6c64-59bf-4ead-a992-0cff7476d3aa",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Jazzy B",
+     "musicbrainz": "d455fa0b-9e76-40d7-b96e-337bb01de3b3",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Kamal Heer",
+     "musicbrainz": "994f5b77-aaf9-45fd-b374-797298df63bb",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Akash",
+     "musicbrainz": "5988e278-b472-4f6e-897d-b0965bd81ab3",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Aman Hayer",
+     "musicbrainz": "8de09b30-378e-4d4d-894f-837a640d12ca",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Amar Arshi",
+     "musicbrainz": "2ae4fa6f-2221-4461-aa9e-197b20a35575",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Back 2 Basics",
+     "by": "Diljit Dosanjh",
+     "year": "2012",
+     "wikidata": "Q20685974",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Dooriyan",
+     "by": "Amrinder Gill",
+     "year": "2009",
+     "wikidata": "Q5297233",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "The Next Level",
+     "by": "Diljit Dosanjh",
+     "year": "2009",
+     "wikidata": "Q7753987",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "CON.FI.DEN.TIAL",
+     "by": "Diljit Dosanjh",
+     "year": null,
+     "wikidata": "Q91861583",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Chocolate",
+     "by": "Diljit Dosanjh",
+     "year": null,
+     "wikidata": "Q91861569",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Dil",
+     "by": "Diljit Dosanjh",
+     "year": "2004",
+     "wikidata": "Q91860805",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ishq Da Uda Ada",
+     "by": "Diljit Dosanjh",
+     "year": "2000",
+     "wikidata": "Q91783272",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ishq Ho Gaya",
+     "by": "Diljit Dosanjh",
+     "year": "2008",
+     "wikidata": "Q91861566",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Sikh",
+     "by": "Diljit Dosanjh",
+     "year": "2012",
+     "wikidata": "Q91861574",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Smile",
+     "by": "Diljit Dosanjh",
+     "year": null,
+     "wikidata": "Q91861563",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Nachna Onda Nei",
+     "performer": "Tigerstyle",
+     "musicbrainz": "00971e89-f242-4427-8e1a-8c8f64cdd5f1",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Snake Charmer",
+     "performer": "Panjabi MC",
+     "musicbrainz": "60cef6db-d7d2-4565-9b95-37c027977267",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Mundian to bach ke",
+     "performer": "Panjabi MC",
+     "musicbrainz": "57895a88-3d30-492e-a7bc-c116e796f004",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Chitta Kukkad",
+     "performer": "Neha Kakkar & Gippy Grewal",
+     "musicbrainz": "d827fa50-931c-442a-a3a9-c2f692b05b39",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "El Sueño",
+     "performer": "Diljit Dosanjh & Tru‐Skool",
+     "musicbrainz": "71be2db3-3811-490a-8863-7350fe26fe19",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Slowly Slowly (From \"Slowly Slowly\")",
+     "performer": "Guru Randhawa & Pitbull",
+     "musicbrainz": "1f671c71-6594-44fd-a323-0066b642005d",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Do You Know",
+     "performer": "Diljit Dosanjh",
+     "musicbrainz": "3b8d90d2-f04f-4273-a832-9d70d2e8d470",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -207,9 +575,12 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
+   "state": "held",
    "value": [
-    "it is counted as teachers count the dance"
+    "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance",
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
    ],
    "witnesses": [
     "what this card holds twice"
@@ -226,5 +597,5 @@
   "the_tradition_is_named": "India, South Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

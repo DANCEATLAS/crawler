@@ -1,8 +1,8 @@
 # Ghoomar — episode pack
 
-*Status: withheld-chapters · built 2026-12-02 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-08 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A practitioner from a Rajasthani folk tradition
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Umbrella of Silk
 NARRATION: This is Ghoomar. Historical to modern.
-ON SCREEN: Hero video, first 10 seconds (9L7sQHXsvkU)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Title card: Ghoomar · India · Historical to modern
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance centers on turning and circular movement.
 NARRATION: Performers move in and out of a wide circle, executing pirouettes that cause their pleated skirts to flare.
 NARRATION: Dancers sing while performing.
 NARRATION: Watch for Ghoomna.
-ON SCREEN: Hero video full screen, 30–45 s (9L7sQHXsvkU)
+ON SCREEN: Hero video — MISSING
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -100,7 +100,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '9L7sQHXsvkU', 'checked_by_vision_model': True, 'title': None}
+Hero video: MISSING
 Images: 4 licensed — Kalpana / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); TrendSPLEND / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Ktorrespr / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Aali Jain / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: Ghoomar Dance by Rajmata Govardhan Kumari and Troupe — https://archive.org/details/dni.ncaa.ICCR-1758-VHS
 Motifs: Highly pleated ghaghara skirts, Ghoonghat veils, Circular formations

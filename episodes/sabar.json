@@ -1,0 +1,837 @@
+{
+ "slug": "sabar",
+ "name": "Sabar",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T02:55:09Z",
+ "researched_at": "2026-12-08T00:15:38Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A charismatic Wolof griot who emphasizes the 'conversation' between drum and body",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sabar",
+   "Wolof Sabar",
+   "Tannber",
+   "Mbalax (dance context)"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sabar",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Drum That Speaks",
+     "This is Sabar. Pre-colonial to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (H2g6WKH77pQ)",
+     "Title card: Sabar · Senegal · Pre-colonial to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Originating with the Serer and Wolof people, the Sabar is a centuries-old tradition maintained by the griot (gewel) caste.",
+     "Historically, the drums were used for long-distance communication between villages.",
+     "The modern ensemble was further refined in the 20th century, notably by Doudou N'Diaye Rose, who introduced the gorong yeguel to allow drummers to play while seated."
+    ],
+    "on_screen": [
+     "Map: Senegal · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Beyond celebrations, Sabar is essential to the Simb (lion ritual), traditional Senegalese wrestling matches, and the Ndëpp therapeutic rituals of the Lébou people.",
+     "It serves as a medium for social communication, praise, and community bonding.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed standing and is characterized by its high energy and sensuality.",
+     "Dancers typically enter a circle to perform short, intense bursts of movement that include high leg lifts, jumps, and rhythmic hip movements.",
+     "The dance is a direct response to the specific phrases played by the lead drummer, requiring a close connection between the percussionist and the performer.",
+     "Watch for High Leg Extension."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (H2g6WKH77pQ)",
+     "Captions name each signature move as it appears",
+     "Formation: Soloists perform inside a community circle"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The ensemble typically consists of seven drums: the N'der (leader), Mbëng-mbëng (basic accompaniment), Lambe (bass), Talmbat (tenor), Gorong yeguel, and the Khine (spiritual drum).",
+     "They are played with one hand and a tamarind wood stick (galan).",
+     "Listen for the N'der, Mbëng-mbëng, Lambe, Talmbat.",
+     "The pulse is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation at about 140 beats a minute.",
+     "A sharp, cracking percussion sound dominated by the 'galan' stick hitting goat-skin heads, underpinned by deep, muffled bass tones from the Lambe drum."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Sabar Wolof: Dance Drumming of Senegal — Mamadou Ly",
+     "Waveform or rhythm-pattern graphic: Interlocking parts between seven different drums using hand and stick"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Sabar is performed at 'tannbers' (street festivals), weddings, and baptisms.",
+     "While no specific liturgical costume is required, it is a festive occasion where participants often wear their finest traditional Senegalese attire.",
+     "The setting is usually an open-air circle formed by the community."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Doudou N'Diaye Rose is the most famous virtuoso and innovator of the Sabar.",
+     "Youssou N'Dour is credited with integrating Sabar rhythms into global pop music via the Mbalax style.",
+     "While centered in Senegal, it is also played in The Gambia (where Mandinka call similar sets 'tantango') and Mauritania.",
+     "The tradition is passed down through the griot (gewel) caste."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sabar is shares music of Mbalax: Sabar is the rhythmic foundation of this popular Senegalese music genre.",
+     "Sabar is variant of Simb: The 'fake lion' ritual which uses specific Sabar drumming and dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand facing the drummers to establish the connection",
+     "Listen for the 'bakk' (rhythmic phrase) to initiate movement",
+     "Count it: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how the Wolof people of Senegal turn percussion into a conversation through the high-octane world of Sabar.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Basic Pulse",
+   "level": "beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Basic Pulse.",
+      "Level: beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A charismatic Wolof griot who emphasizes the 'conversation' between drum and body"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible, ready for explosive vertical movement",
+      "Used for balance during jumps and to accentuate hip movements",
+      "Fluid and sensual hip movements are central to the female style"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.",
+      "Rhythm pattern: Interlocking parts between seven different drums using hand and stick.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand facing the drummers to establish the connection",
+      "Step 2: Listen for the 'bakk' (rhythmic phrase) to initiate movement",
+      "Footwork from the sources: Rapid, percussive steps and high-reaching leg extensions",
+      "Drill: Identify the sound of the galan stick"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute high leg extensions or jumps in sync with the stick strikes",
+      "Step 4: Incorporate rhythmic hip movements (sensual style)",
+      "Drill: Basic weight shift to the main beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Simple arm movements for balance"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Moving out of sync with the lead drummer's specific rhythmic phrases"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated",
+      "For children: A 'call and response' game where children mimic the drum sounds with their feet"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Basic Pulse.",
+      "Beyond celebrations, Sabar is essential to the Simb (lion ritual), traditional Senegalese wrestling matches, and the Ndëpp therapeutic rituals of the Lébou people.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Rhythmic Response",
+   "level": "intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Rhythmic Response.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A charismatic Wolof griot who emphasizes the 'conversation' between drum and body"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible, ready for explosive vertical movement",
+      "Used for balance during jumps and to accentuate hip movements",
+      "Fluid and sensual hip movements are central to the female style"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.",
+      "Rhythm pattern: Interlocking parts between seven different drums using hand and stick.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Exit the circle to allow the next dancer to enter",
+      "Drill: Matching a simple foot strike to a drum accent"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack",
+      "Drill: Introduction to hip rotations"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practicing the 'entry' into the circle"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Moving out of sync with the lead drummer's specific rhythmic phrases"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated",
+      "For children: A 'call and response' game where children mimic the drum sounds with their feet"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Soloists perform inside a community circle"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Rhythmic Response.",
+      "Doudou N'Diaye Rose is the most famous virtuoso and innovator of the Sabar.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Dialogue",
+   "level": "advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Dialogue.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A charismatic Wolof griot who emphasizes the 'conversation' between drum and body"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible, ready for explosive vertical movement",
+      "Used for balance during jumps and to accentuate hip movements",
+      "Fluid and sensual hip movements are central to the female style"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.",
+      "Rhythm pattern: Interlocking parts between seven different drums using hand and stick.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate rhythmic hip movements (sensual style)",
+      "Step 2: Exit the circle to allow the next dancer to enter",
+      "Drill: High leg extensions on the off-beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack",
+      "Drill: Improvising to a lead drummer's solo"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Executing a full 'bakk' sequence"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Moving out of sync with the lead drummer's specific rhythmic phrases"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated",
+      "For children: A 'call and response' game where children mimic the drum sounds with their feet"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Soloists perform inside a community circle"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Dialogue.",
+      "The tradition is passed down through the griot (gewel) caste.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": "Complex, often interpreted in 12/8 or 4/4 with heavy syncopation",
+  "rhythm_pattern": "Interlocking parts between seven different drums using hand and stick",
+  "instruments": [
+   "N'der",
+   "Mbëng-mbëng",
+   "Lambe",
+   "Talmbat",
+   "Gorong yeguel",
+   "Khine",
+   "Galan (tamarind stick)"
+  ],
+  "vocal_style": "Griot praise singing or call-and-response",
+  "musical_form": "Call and response between lead drum and ensemble/dancer",
+  "mood": [
+   "explosive",
+   "festive",
+   "sharp",
+   "rhythmic",
+   "communicative"
+  ],
+  "sound_description": "A sharp, cracking percussion sound dominated by the 'galan' stick hitting goat-skin heads, underpinned by deep, muffled bass tones from the Lambe drum.",
+  "listen_before_composing": [
+   "Sabar Wolof: Dance Drumming of Senegal — Mamadou Ly"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Sabar (Senegal). Meter Complex, often interpreted in 12/8 or 4/4 with heavy syncopation. Tempo about 140 bpm. Rhythm pattern: Interlocking parts between seven different drums using hand and stick. Instruments: N'der, Mbëng-mbëng, Lambe, Talmbat, Gorong yeguel, Khine, Galan (tamarind stick). Vocal style: Griot praise singing or call-and-response. Form: Call and response between lead drum and ensemble/dancer. Mood: explosive, festive, sharp, rhythmic, communicative. It should sound like this: A sharp, cracking percussion sound dominated by the 'galan' stick hitting goat-skin heads, underpinned by deep, muffled bass tones from the Lambe drum. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "H2g6WKH77pQ",
+   "checked_by_vision_model": false,
+   "title": "Sabar de l année Lou kherei khalei grand yoff @MolamineNdiayeRose"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Sabar is performed at 'tannbers' (street festivals), weddings, and baptisms. While no specific liturgical costume is required, it is a festive occasion where participants often wear their finest traditional Senegalese attire. The setting is usually an open-air circle formed by the community.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AM%27bung_M%27bung%27s.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMbeng_mbeng.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/M%27bung_M%27bung%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/17/M%27bung_M%27bung%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Michael Brouwer, Amsterdam, the Netherlands / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AM%27bung_M%27bung%27s.jpg",
+    "description": "Two Sabar drums from Senegal. On the left a Mbung Mbung Tungoné and on the right a Mbung Mbung Bal."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Mbeng_mbeng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mbeng_mbeng.jpg/1280px-Mbeng_mbeng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AbaDiop / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMbeng_mbeng.jpg",
+    "description": "Mbeng Mbeng sabar skinned using the traditional method with pegs and \"mes\" or webbing."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The seven wooden pegs of the drum",
+   "Dust rising from the feet of dancers in a circle",
+   "The thin, flexible tamarind stick (galan)",
+   "Vibrant Senegalese fabrics in motion"
+  ],
+  "costume_notes": "Sabar is performed at 'tannbers' (street festivals), weddings, and baptisms. While no specific liturgical costume is required, it is a festive occasion where participants often wear their finest traditional Senegalese attire. The setting is usually an open-air circle formed by the community.",
+  "setting_notes": "Beyond celebrations, Sabar is essential to the Simb (lion ritual), traditional Senegalese wrestling matches, and the Ndëpp therapeutic rituals of the Lébou people. It serves as a medium for social communication, praise, and community bonding.",
+  "map": {
+   "country": "Senegal",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
+  "counting": "count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sabar",
+  "https://www.wikidata.org/wiki/Q747604",
+  "https://fr.wikipedia.org/wiki/Sabar",
+  "https://es.wikipedia.org/wiki/Sabar",
+  "https://de.wikipedia.org/wiki/Sabar_(Trommel)",
+  "https://it.wikipedia.org/wiki/Sabar"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "1db367f71b1c378a4de7852a75ceafe69a2c24cd9aa1458b7a2c36b783291250",
+ "hero_checked": null
+}

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sabar",
  "name": "Sabar",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "SN"
@@ -11,7 +11,10 @@
   "slug": "sabar",
   "name": "Sabar",
   "country": "Senegal",
+  "country_code": "SN",
+  "flag_emoji": "🇸🇳",
   "region": "West Africa",
+  "family": "folk-circle",
   "era": "Wolof Senegambian griot tradition",
   "tagline": "Senegal's Wolof drum dance — the high-leaping, hip-driving, machine-gun sabar drum's signature dance, the soul of Dakar street celebrations.",
   "profile": "The sabar is a traditional drum from Senegal that is also played in Mauritania, The Gambia. It is associated with Wolof and Serer people. The drum is generally played with one hand and one stick or \"galan\". There are many different kinds of sabar, each with a different sound and a different role in the ensemble. Some common forms of sabar are n'der, thiol, goron, m'beng m'beng, toungoné, and xiin. The sabar is made from the wood of the dimb tree from the Senegambia region. The drums are carved by the laobé, or carvers, and generally skinned by the griot.",
@@ -21,7 +24,9 @@
    "Wolof Sabar",
    "Senegalese Sabar",
    "N'der Sabar",
-   "Mbalax"
+   "Mbalax",
+   "Tannber",
+   "Mbalax (dance context)"
   ],
   "related": [
    "alrnj",
@@ -32,7 +37,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Sabar",
-   "Source: Sabar on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Sabar"
+   "Source: Sabar on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Sabar",
+   "https://www.wikidata.org/wiki/Q747604",
+   "https://fr.wikipedia.org/wiki/Sabar",
+   "https://es.wikipedia.org/wiki/Sabar",
+   "https://de.wikipedia.org/wiki/Sabar_(Trommel)",
+   "https://it.wikipedia.org/wiki/Sabar"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sabar",
   "wikidata_qid": "Q747604",
@@ -128,6 +138,45 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T00:15:38Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Sabar tradition is an pillar of Wolof and Serer identity in Senegal and The Gambia, representing a complex intersection of percussion, movement, and social ritual. As an instrument, the sabar is not a single drum but a family of seven distinct membranophones, each carved from the wood of the dimb tree (poirier du Cayor) by the Laobé wood-carving caste and assembled by griots. These drums include the tall, slender N'der, which acts as the lead soloist, and the deep, barrel-shaped Lambe, often referred to as the 'grandfather' of the ensemble. The music is played using one bare hand and a thin, flexible tamarind stick called a galan, creating a sharp, cracking sound that can pierce through the air for miles. Historically, these instruments served as a sophisticated communication system, capable of transmitting specific linguistic phrases between villages separated by up to 15 kilometers.\n\nIn its physical form, Sabar dance is renowned for its intense energy and technical demand. It is performed in a circle (tannber), where dancers enter the center to engage in a brief but explosive dialogue with the drummers. The movement vocabulary is characterized by large, high-reaching leg extensions, rapid footwork, and a distinctive use of the hips. While the dance is a staple of joyful celebrations like weddings and baptisms, it also plays a critical role in more specialized rituals. These include the Simb, a theatrical 'fake lion' performance, and the Ndëpp, a therapeutic healing ritual practiced by the Lébou people of the Cap-Vert peninsula. The dance is highly improvisational, requiring the performer to have an intimate understanding of the rhythmic 'bakks' or musical phrases played by the ensemble.\n\nModern Sabar has evolved significantly, gaining international recognition through the work of master drummers like Doudou N'Diaye Rose, who expanded the ensemble's possibilities and even invented new drum variants like the gorong yeguel in the 1950s. It also forms the rhythmic backbone of Mbalax, Senegal's popular music genre popularized by artists like Youssou N'Dour. Despite its popularity, the dance has faced controversy; its contemporary 'sensual' iterations have occasionally been deemed indecent by authorities, leading to a temporary ban in Mali in 2001. Nevertheless, Sabar remains a vibrant, living tradition, taught globally and continuing to serve as the primary rhythmic language of Senegalese street celebrations and formal ceremonies alike.",
+  "album_candidates": [
+   {
+    "title": "Sabar Wolof: Dance Drumming of Senegal",
+    "artist": "Mamadou Ly",
+    "source": "https://fr.wikipedia.org/wiki/Sabar",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/M%27bung_M%27bung%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/17/M%27bung_M%27bung%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 615,
+    "height": 444,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Michael Brouwer, Amsterdam, the Netherlands / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AM%27bung_M%27bung%27s.jpg",
+    "description": "Two Sabar drums from Senegal. On the left a Mbung Mbung Tungoné and on the right a Mbung Mbung Bal."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Mbeng_mbeng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mbeng_mbeng.jpg/1280px-Mbeng_mbeng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 1920,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "AbaDiop / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMbeng_mbeng.jpg",
+    "description": "Mbeng Mbeng sabar skinned using the traditional method with pegs and \"mes\" or webbing."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "agbekor",
    "agbadza",
@@ -135,6 +184,268 @@
    "assiko"
   ]
  },
- "fingerprint": "9d68687c6b62f550",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Originating with the Serer and Wolof people, the Sabar is a centuries-old tradition maintained by the griot (gewel) caste. Historically, the drums were used for long-distance communication between villages. The modern ensemble was further refined in the 20th century, notably by Doudou N'Diaye Rose, who introduced the gorong yeguel to allow drummers to play while seated.",
+   "how_it_is_danced": "The dance is performed standing and is characterized by its high energy and sensuality. Dancers typically enter a circle to perform short, intense bursts of movement that include high leg lifts, jumps, and rhythmic hip movements. The dance is a direct response to the specific phrases played by the lead drummer, requiring a close connection between the percussionist and the performer.",
+   "music_and_instruments": "The ensemble typically consists of seven drums: the N'der (leader), Mbëng-mbëng (basic accompaniment), Lambe (bass), Talmbat (tenor), Gorong yeguel, and the Khine (spiritual drum). They are played with one hand and a tamarind wood stick (galan). The music is the foundation of the Mbalax genre.",
+   "costume_and_setting": "Sabar is performed at 'tannbers' (street festivals), weddings, and baptisms. While no specific liturgical costume is required, it is a festive occasion where participants often wear their finest traditional Senegalese attire. The setting is usually an open-air circle formed by the community.",
+   "occasions_and_meaning": "Beyond celebrations, Sabar is essential to the Simb (lion ritual), traditional Senegalese wrestling matches, and the Ndëpp therapeutic rituals of the Lébou people. It serves as a medium for social communication, praise, and community bonding.",
+   "notable_figures": "Doudou N'Diaye Rose is the most famous virtuoso and innovator of the Sabar. Youssou N'Dour is credited with integrating Sabar rhythms into global pop music via the Mbalax style.",
+   "regional_variants": "While centered in Senegal, it is also played in The Gambia (where Mandinka call similar sets 'tantango') and Mauritania. The Khine drum is specifically associated with the Baye Fall, a branch of the Mouride brotherhood.",
+   "lineage": "The tradition is passed down through the griot (gewel) caste. The physical construction of the drums involves a partnership between the Laobé (carvers) and the griots (assemblers)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stand facing the drummers to establish the connection",
+    "Listen for the 'bakk' (rhythmic phrase) to initiate movement",
+    "Execute high leg extensions or jumps in sync with the stick strikes",
+    "Incorporate rhythmic hip movements (sensual style)",
+    "Exit the circle to allow the next dancer to enter"
+   ],
+   "rhythm": "Complex polyrhythms based on the 7-drum ensemble",
+   "formation": "Open circle (tannber) with drummers at one end",
+   "level_notes": "Requires high cardiovascular fitness and rhythmic literacy."
+  },
+  "claims": [
+   {
+    "text": "Sabar is a traditional drum and dance from Senegal also found in The Gambia and Mauritania.",
+    "source": "https://en.wikipedia.org/wiki/Sabar"
+   },
+   {
+    "text": "The drum is played using one hand and a specific stick called a galan.",
+    "source": "https://en.wikipedia.org/wiki/Sabar"
+   },
+   {
+    "text": "The Sabar ensemble traditionally consists of seven different types of drums.",
+    "source": "https://fr.wikipedia.org/wiki/Sabar"
+   },
+   {
+    "text": "The drums were historically used for long-distance communication up to 15 kilometers.",
+    "source": "https://fr.wikipedia.org/wiki/Sabar"
+   },
+   {
+    "text": "The dance is associated with life events like weddings, baptisms, and wrestling matches.",
+    "source": "https://fr.wikipedia.org/wiki/Sabar"
+   },
+   {
+    "text": "Doudou N'Diaye Rose is a key figure who modernized the tradition and invented new drum forms.",
+    "source": "https://fr.wikipedia.org/wiki/Sabar"
+   },
+   {
+    "text": "The dance was banned in Mali in 2001 due to being considered indecent in its contemporary form.",
+    "source": "https://fr.wikipedia.org/wiki/Sabar"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:M'bung M'bung's.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/M%27bung_M%27bung%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/17/M%27bung_M%27bung%27s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 615,
+    "height": 444,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Michael Brouwer, Amsterdam, the Netherlands",
+    "description": "Two Sabar drums from Senegal. On the left a Mbung Mbung Tungoné and on the right a Mbung Mbung Bal.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AM%27bung_M%27bung%27s.jpg",
+    "attribution": "Michael Brouwer, Amsterdam, the Netherlands / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Mbeng mbeng.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Mbeng_mbeng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mbeng_mbeng.jpg/1280px-Mbeng_mbeng.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 1920,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AbaDiop",
+    "description": "Mbeng Mbeng sabar skinned using the traditional method with pegs and \"mes\" or webbing.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMbeng_mbeng.jpg",
+    "attribution": "AbaDiop / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific footwork counts (1, 2, 3 etc.) are not detailed in the text sources",
+   "Detailed descriptions of specific arm gestures are thin"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "Variable, often very fast (120-160+ BPM)",
+   "meter": "Complex, often interpreted in 12/8 or 4/4 with heavy syncopation",
+   "rhythm_pattern": "Interlocking parts between seven different drums using hand and stick",
+   "instruments": [
+    "N'der",
+    "Mbëng-mbëng",
+    "Lambe",
+    "Talmbat",
+    "Gorong yeguel",
+    "Khine",
+    "Galan (tamarind stick)"
+   ],
+   "vocal_style": "Griot praise singing or call-and-response",
+   "musical_form": "Call and response between lead drum and ensemble/dancer",
+   "mood_keywords": [
+    "explosive",
+    "festive",
+    "sharp",
+    "rhythmic",
+    "communicative"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Sabar Wolof: Dance Drumming of Senegal",
+     "artist": "Mamadou Ly"
+    }
+   ],
+   "sound_description": "A sharp, cracking percussion sound dominated by the 'galan' stick hitting goat-skin heads, underpinned by deep, muffled bass tones from the Lambe drum."
+  },
+  "movement_profile": {
+   "posture": "Upright but flexible, ready for explosive vertical movement",
+   "footwork": "Rapid, percussive steps and high-reaching leg extensions",
+   "arms_and_hands": "Used for balance during jumps and to accentuate hip movements",
+   "hips_and_torso": "Fluid and sensual hip movements are central to the female style",
+   "formation_and_space": "Soloists perform inside a community circle",
+   "partnering": "Dialogue between the dancer and the lead drummer (N'der player)",
+   "tempo_feel": "Highly energetic and driving",
+   "signature_moves": [
+    {
+     "name": "High Leg Extension",
+     "description": "A sharp, high kick or lift of the leg synchronized with a drum crack"
+    }
+   ],
+   "levels_and_jumps": "Frequent high jumps and vertical leaps",
+   "difficulty": "advanced",
+   "what_to_avoid": "Moving out of sync with the lead drummer's specific rhythmic phrases"
+  },
+  "episode_brief": {
+   "title_hook": "The Drum That Speaks",
+   "logline": "Discover how the Wolof people of Senegal turn percussion into a conversation through the high-octane world of Sabar.",
+   "beats": [
+    "A street in Dakar fills with the sound of the N'der drum",
+    "The Laobé carvers shape a dimb tree trunk into a drum body",
+    "A griot skins the drum with goat hide and seven wooden pegs",
+    "A dancer enters the circle, matching a 'bakk' phrase with a high leap",
+    "The Simb 'fake lion' ritual uses Sabar to create a trance-like atmosphere",
+    "Doudou N'Diaye Rose leads a massive ensemble of dozens of drummers"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Basic Pulse",
+     "drills": [
+      "Identify the sound of the galan stick",
+      "Basic weight shift to the main beat",
+      "Simple arm movements for balance"
+     ]
+    },
+    {
+     "level": "intermediate",
+     "goal": "Rhythmic Response",
+     "drills": [
+      "Matching a simple foot strike to a drum accent",
+      "Introduction to hip rotations",
+      "Practicing the 'entry' into the circle"
+     ]
+    },
+    {
+     "level": "advanced",
+     "goal": "The Dialogue",
+     "drills": [
+      "High leg extensions on the off-beat",
+      "Improvising to a lead drummer's solo",
+      "Executing a full 'bakk' sequence"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The seven wooden pegs of the drum",
+    "Dust rising from the feet of dancers in a circle",
+    "The thin, flexible tamarind stick (galan)",
+    "Vibrant Senegalese fabrics in motion"
+   ],
+   "instructor_persona": "A charismatic Wolof griot who emphasizes the 'conversation' between drum and body",
+   "music_cue": "A solo N'der intro that transitions into a full ensemble Mbalax rhythm"
+  },
+  "connections": [
+   {
+    "name": "Mbalax",
+    "relation": "shares_music",
+    "note": "Sabar is the rhythmic foundation of this popular Senegalese music genre."
+   },
+   {
+    "name": "Simb",
+    "relation": "variant",
+    "note": "The 'fake lion' ritual which uses specific Sabar drumming and dance."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on hand clapping and rhythmic torso swaying while seated",
+    "standing_version": "Small, rhythmic steps without the high jumps or leg extensions",
+    "tempo_and_range": "Reduced tempo; focus on the 4/4 pulse rather than complex syncopation",
+    "counts": "Simple 1-2-3-4 counts",
+    "avoid": [
+     "Jumps",
+     "High leg lifts",
+     "Rapid pivots"
+    ]
+   },
+   "children": {
+    "game_version": "A 'call and response' game where children mimic the drum sounds with their feet",
+    "duration_minutes": "15",
+    "counts": "Simple 4-beat phrases",
+    "avoid": [
+     "Overly sensual hip movements",
+     "Complex polyrhythms"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T00:15:38Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/sabar.json"
+ },
+ "fingerprint": "71175d295a062c11",
+ "updated": "2026-12-08"
 }

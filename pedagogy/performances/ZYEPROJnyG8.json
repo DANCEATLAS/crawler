@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "outdoor lawn at night in front of a building with illuminated windows and trees",
   "dancers": "four couples, mixed men and women",
@@ -53,5 +53,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:20:23Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "Reunion Island folk dance performance",
+    "why": "The group is from Reunion Island, which has a distinct folk dance tradition unrelated to the Guadeloupean Quadrille.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Reunionese folk dance performance",
+    "why": "The video shows a folkloric group from Réunion Island dancing on a lawn, which is a different region and dance tradition.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

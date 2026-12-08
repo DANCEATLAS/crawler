@@ -2,7 +2,7 @@
  "slug": "jazz-dance",
  "name": "Jazz dance",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-11-09T20:54:18Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -324,9 +324,9 @@
      "duration_s": 60,
      "narration": [
       "avoid turning feet out as in ballet; respect cultural origins and avoid appropriation",
+      "Teachers of this dance warn against: rounding over instead of keeping a flat back during stretches",
       "Teachers of this dance warn against: pitching forward during a sumo squat",
-      "Teachers of this dance warn against: leaning back during a sumo squat",
-      "Teachers of this dance warn against: crunched up back during a pyramid stretch"
+      "Teachers of this dance warn against: leaning back during a sumo squat"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -474,9 +474,9 @@
      "duration_s": 60,
      "narration": [
       "avoid turning feet out as in ballet; respect cultural origins and avoid appropriation",
+      "Teachers of this dance warn against: rounding over instead of keeping a flat back during stretches",
       "Teachers of this dance warn against: pitching forward during a sumo squat",
-      "Teachers of this dance warn against: leaning back during a sumo squat",
-      "Teachers of this dance warn against: crunched up back during a pyramid stretch"
+      "Teachers of this dance warn against: leaning back during a sumo squat"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -625,9 +625,9 @@
      "duration_s": 60,
      "narration": [
       "avoid turning feet out as in ballet; respect cultural origins and avoid appropriation",
+      "Teachers of this dance warn against: rounding over instead of keeping a flat back during stretches",
       "Teachers of this dance warn against: pitching forward during a sumo squat",
-      "Teachers of this dance warn against: leaning back during a sumo squat",
-      "Teachers of this dance warn against: crunched up back during a pyramid stretch"
+      "Teachers of this dance warn against: leaning back during a sumo squat"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -833,26 +833,26 @@
   "counting": "5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
+   "views used by most teachers: front, side, back",
    "tempo progression: full"
   ],
   "cues": [
-   "straight down",
-   "straight back up",
-   "find length in your spine",
-   "squeeze through your glute muscles",
+   "don't forget to breathe",
+   "drop your shoulders",
+   "keep a flat back",
    "step together step",
    "brush the foot",
    "arms open close in a circle",
-   "don't forget to breathe",
-   "drop your shoulders",
-   "keep a flat back"
+   "straight down",
+   "straight back up",
+   "find length in your spine",
+   "squeeze through your glute muscles"
   ],
   "common_mistakes": [
+   "rounding over instead of keeping a flat back during stretches",
    "pitching forward during a sumo squat",
    "leaning back during a sumo squat",
-   "crunched up back during a pyramid stretch",
-   "rounding over instead of keeping a flat back during stretches"
+   "crunched up back during a pyramid stretch"
   ],
   "segment_order": [
    "intro",
@@ -862,24 +862,19 @@
   ],
   "steps_as_taught": [
    {
-    "name": "Jumping Jacks",
-    "counts": "4-3-2-1",
-    "description": "A full-body exercise involving jumping with legs apart and arms overhead."
+    "name": "Jumping jacks",
+    "counts": "5-6-7-8",
+    "description": "Standard jumping jacks for cardio warm-up"
    },
    {
-    "name": "Plié",
-    "counts": "4-3-2-1",
-    "description": "A bending of the knees while keeping the back straight."
+    "name": "High knees",
+    "counts": "5-6-7-8",
+    "description": "Marching with high knees and heel kicks"
    },
    {
-    "name": "Sumo Squat",
-    "counts": "4-3-2-1",
-    "description": "A wide-stance squat with knees pointing outward."
-   },
-   {
-    "name": "Runner's Lunge",
-    "counts": "4-3-2-1",
-    "description": "A deep lunge with one leg forward and the other extended back."
+    "name": "Plie",
+    "counts": "1-2-3-4",
+    "description": "Bend knees in first and second position"
    },
    {
     "name": "Jazz Walks",
@@ -910,6 +905,11 @@
     "name": "Pirouette",
     "counts": "null",
     "description": "Turn on one leg."
+   },
+   {
+    "name": "Battement",
+    "counts": "null",
+    "description": "High kick with straight legs and pointed toes."
    }
   ]
  },
@@ -927,6 +927,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "2f29739249a3bc5694d47bdffdf125fe5acc443524a815f6e2b3a8650417ca6c",
+ "input_fingerprint": "e20afd166c8c232e3e16b82cd494e14950c92588a8ed92da1e4f924c44519d17",
  "hero_checked": "pass"
 }

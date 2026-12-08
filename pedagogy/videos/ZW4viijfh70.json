@@ -125,5 +125,94 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:08:15Z",
+  "window": {
+   "start_s": 10,
+   "end_s": 490,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group of students practicing a seated group dance/singing performance (Didong) outdoors, but there is no teacher breaking down steps or teaching in a tutorial format; they are perfor",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:10",
+      "name": "clapping",
+      "counts": "1-2-3-4",
+      "feet": "none, sitting cross-legged",
+      "body": "clapping hands together in rhythm"
+     },
+     {
+      "t": "0:32",
+      "name": "reaching",
+      "counts": "1-2-3-4",
+      "feet": "none, sitting cross-legged",
+      "body": "reaching arms forward and pulling back"
+     },
+     {
+      "t": "1:45",
+      "name": "clapping",
+      "counts": "1-2-3-4",
+      "feet": "none, sitting cross-legged",
+      "body": "clapping hands together in rhythm"
+     },
+     {
+      "t": "1:53",
+      "name": "clapping",
+      "counts": "1-2-3-4",
+      "feet": "none, sitting cross-legged",
+      "body": "clapping hands together in rhythm"
+     },
+     {
+      "t": "2:00",
+      "name": "clapping",
+      "counts": "1-2-3-4",
+      "feet": "none, sitting cross-legged",
+      "body": "clapping hands together in rhythm"
+     },
+     {
+      "t": "2:12",
+      "name": "clapping",
+      "counts": "1-2-3-4",
+      "feet": "none, sitting cross-legged",
+      "body": "clapping hands together in rhythm"
+     },
+     {
+      "t": "2:20",
+      "name": "clapping",
+      "counts": "1-2-3-4",
+      "feet": "none, sitting cross-legged",
+      "body": "clapping hands together in rhythm"
+     },
+     {
+      "t": "2:28",
+      "name": "clapping",
+      "counts": "1-2-3-4",
+      "feet": "none, sitting cross-legged",
+      "body": "clapping hands together in rhythm"
+     }
+    ],
+    "pattern": "The dancers sit in a circle and repeat a sequence of hand movements to a 4-count rhythm.",
+    "cannot_tell": "The video is a group of students practicing a dance, not a formal tutorial. The counting is done by the students themselves, not a teacher.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
  }
 }

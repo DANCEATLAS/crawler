@@ -1,0 +1,154 @@
+{
+ "youtube_id": "WNqGlpIqkJ4",
+ "slug": "kompa",
+ "dance": "Compas",
+ "title": "DAHANA 1ST KOMPA DANCE CLASS... BEGINNER LEVEL .. WITH CLAUDEL ... #KONPA #HAITI #ZOUK #DANCE #AYITI",
+ "channel": "Claudel Kompa Dance Instructor",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-08T00:56:31Z",
+ "url": "https://www.youtube.com/watch?v=WNqGlpIqkJ4",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates basic Kompa footwork and body movement solo and with a partner in a studio setting. He uses counts and rhythm cues while demonstrating steps.",
+  "language": "French",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Studio logo and intro"
+   },
+   {
+    "t": "0:12",
+    "segment": "other",
+    "note": "Instructor enters and stands across from the partner"
+   },
+   {
+    "t": "1:27",
+    "segment": "breakdown",
+    "note": "Solo movement demonstration and footwork"
+   },
+   {
+    "t": "3:01",
+    "segment": "follow_along",
+    "note": "Partner connection and basic step practice"
+   }
+  ],
+  "counting_scheme": "1-2-3-4 / 5-6-7-8",
+  "cues": [
+   "Number one",
+   "Number two",
+   "Sou kou là"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Kompa step",
+    "counts": "1-2-3-4",
+    "description": "Basic weight transfer and hip movement in place"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration of solo and partner positioning"
+   ],
+   "what_hinders": [
+    "Limited verbal breakdown of footwork mechanics"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:12",
+    "text": "Sou kou là"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 12,
+    "end_s": 35,
+    "topic": "movement",
+    "observation": "Instructor standing opposite student, demonstrating arm placement and posture",
+    "viewpoint": "front",
+    "cannot_infer": "exact foot placement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Alternating between solo demonstration facing the camera and partner practice to show connection."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:01:02Z",
+  "window": {
+   "start_s": 67,
+   "end_s": 547,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows the dancers practicing and dancing together with music playing, but there is no breakdown into individual steps or verbal counting instruction.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "1:33",
+      "name": "Basic step",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, shifting weight from one foot to the other",
+      "body": "Arms are extended to the sides, knees are bent"
+     },
+     {
+      "t": "2:01",
+      "name": "Basic step with arms crossed",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, shifting weight from one foot to the other",
+      "body": "Arms are crossed over the chest"
+     },
+     {
+      "t": "3:26",
+      "name": "Basic step in closed position",
+      "counts": "1-2-3-4",
+      "feet": "Step side to side, shifting weight from one foot to the other",
+      "body": "Partners are in a closed dance position, holding each other"
+     }
+    ],
+    "pattern": "The basic step is a side-to-side weight shift that repeats continuously.",
+    "cannot_tell": "The exact tempo of the music and the specific names of the steps beyond 'basic step' are not provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

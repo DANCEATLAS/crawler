@@ -133,5 +133,88 @@
   ],
   "distinctive_method": "Breaking down the move with emphasis on lead-follow timing and preventing injury by starting slow."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:07:53Z",
+  "window": {
+   "start_s": 11,
+   "end_s": 491,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:32",
+      "name": "Basic start",
+      "counts": "",
+      "feet": "Partner hold position",
+      "body": "Leader sends partner out and puts hand behind his back"
+     },
+     {
+      "t": "0:58",
+      "name": "Spaghetti wrap",
+      "counts": "",
+      "feet": "Stepping across",
+      "body": "Arms weaving over and under partner"
+     },
+     {
+      "t": "1:28",
+      "name": "Dip finish",
+      "counts": "",
+      "feet": "Partner dip",
+      "body": "Optional dip ending"
+     }
+    ],
+    "pattern": "From basic hold, send partner out, wrap arms around and under in a spaghetti pattern, and finish in a couple hold or optional dip.",
+    "cannot_tell": "Specific footwork counts and rhythms are not verbally counted or named.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "under-under-under-under",
+    "steps": [
+     {
+      "t": "0:53",
+      "name": "Send partner out",
+      "counts": "",
+      "feet": "Leader steps back with right foot, follower steps back with left foot",
+      "body": "Leader releases follower's right hand with his left, keeping hold of her left hand with his right"
+     },
+     {
+      "t": "0:54",
+      "name": "Hand behind back",
+      "counts": "",
+      "feet": "Leader steps across with left foot",
+      "body": "Leader brings his right hand behind his back, follower grabs it with her right hand"
+     },
+     {
+      "t": "0:59",
+      "name": "Under-under-under-under",
+      "counts": "",
+      "feet": "Follower steps under leader's left arm, then under his right arm; leader steps under follower's right arm, then under her left arm",
+      "body": "Leader lifts his left arm, then his right arm, then the follower lifts her right arm, then her left arm"
+     },
+     {
+      "t": "1:13",
+      "name": "End in a cuddle",
+      "counts": "",
+      "feet": "Both partners step together",
+      "body": "Partners end in a close embrace"
+     }
+    ],
+    "pattern": "The move starts from a basic step, proceeds through a series of under-arm turns, and ends in a cuddle position, which can be followed by a dip.",
+    "cannot_tell": "The exact footwork for the under-arm turns is partially obscured by the partners' bodies.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

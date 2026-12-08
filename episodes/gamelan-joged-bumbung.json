@@ -2,7 +2,7 @@
  "slug": "gamelan-joged-bumbung",
  "name": "gamelan joged bumbung",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-11-10T17:08:54Z",
  "qc_score": 9.15,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is gamelan joged bumbung. 20th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (A8EwaiCXnpg)",
      "Title card: gamelan joged bumbung · Indonesia · 20th century to present"
     ],
     "music": "theme (30 s)"
@@ -105,7 +105,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (A8EwaiCXnpg)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -717,7 +717,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "A8EwaiCXnpg",
+   "checked_by_vision_model": true,
+   "title": "TABUH JOGED BUMBUNG TERBAIK 2021"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -783,8 +787,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "213 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 213,
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -795,16 +799,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
-   "1-2-3-4-5-6-7-8",
-   "putar",
    "hop back",
-   "5-6-7-8",
    "1 2 3 4 5 6",
-   "step together step",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
    "hajmo zajedno",
-   "kanan",
-   "kiri"
+   "remate",
+   "step together step",
+   "up knee"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -822,7 +826,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "posture, arms and hands",
   "the how-it-is-danced section",
@@ -839,6 +842,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "0dd77fc341e604ac72a346e97bbbd5514824f36b24eb37f8ae4cb4d559bf8271",
- "hero_checked": null
+ "input_fingerprint": "a128da331a9e5d4965834c615698d2c0010410aef0669c5b8061832d76cc6a87",
+ "hero_checked": "pass"
 }

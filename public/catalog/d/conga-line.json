@@ -41,6 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Conga_line",
   "wikidata_qid": "Q1474245",
   "unesco": false,
+  "hero_video_youtube_id": "BiaPJOX0Cas",
+  "video_stack": [
+   {
+    "youtube_id": "BiaPJOX0Cas",
+    "role": "hero",
+    "title": "Conga-Comparsa Dance Routine - Grupo BanRara - Havana Cuba 2013",
+    "channel": "Boogalu Productions",
+    "hd": true
+   }
+  ],
   "lat": 20.0247,
   "lng": -75.8219,
   "tier": "content_ready",
@@ -100,9 +110,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-05T20:10:04Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-08T00:33:46Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -352,13 +363,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
@@ -369,11 +376,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/conga-line.json"
  },
- "fingerprint": "19100139eb4eaf49",
- "updated": "2026-12-06"
+ "fingerprint": "caf9c25ad6e932fa",
+ "updated": "2026-12-08"
 }

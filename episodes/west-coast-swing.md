@@ -1,6 +1,6 @@
 # West Coast Swing — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; the costume & setting section; two or more connections
 
@@ -76,7 +76,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Starter Step
 NARRATION: Side Pass
-NARRATION: Count it: walk-walk / trip-ple-step / 1-2-3-4.
+NARRATION: Count it: 1-2-3-and-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: walk-walk / trip-ple-step / 1-2-3-4. The meter is 4/4.
+NARRATION: Count: 1-2-3-and-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Smooth, grounded, no rhythmic bounce..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -120,14 +120,14 @@ NARRATION: Drill: Walking in the slot
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: walk-walk / trip-ple-step / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Push Break (Sugar Push)
 NARRATION: Drill: Basic connection practice
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: walk-walk / trip-ple-step / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-and-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +148,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Possible with focus on arm connection and upper body flow. · For children: Slot-based movement games to music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: walk-walk / trip-ple-step / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: walk-walk / trip-ple-step / 1-2-3-4. The meter is 4/4.
+NARRATION: Count: 1-2-3-and-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Smooth, grounded, no rhythmic bounce..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 2: Side Pass
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: walk-walk / trip-ple-step / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Push Break (Sugar Push)
@@ -201,7 +201,7 @@ NARRATION: Whip: An 8-count basic where the follower is led past the leader and 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: walk-walk / trip-ple-step / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-and-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -221,7 +221,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Possible with focus on arm connection and upper body flow. · For children: Slot-based movement games to music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: walk-walk / trip-ple-step / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Slotted: a long, thin, rectangular area.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: walk-walk / trip-ple-step / 1-2-3-4. The meter is 4/4.
+NARRATION: Count: 1-2-3-and-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Smooth, grounded, no rhythmic bounce..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,7 +265,7 @@ NARRATION: Step 2: Push Break (Sugar Push)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: walk-walk / trip-ple-step / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-and-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sugar Push: A 6-count move where the follower is led from the end of the slot to a hold and back.
@@ -273,7 +273,7 @@ NARRATION: Whip: An 8-count basic where the follower is led past the leader and 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: walk-walk / trip-ple-step / 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-and-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -293,7 +293,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Possible with focus on arm connection and upper body flow. · For children: Slot-based movement games to music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: walk-walk / trip-ple-step / 1-2-3-4.
+NARRATION: Count-in: 1-2-3-and-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Slotted: a long, thin, rectangular area.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: walk-walk / trip-ple-step / 1-2-3-4
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: anchor in place; come towards me; get out of the way; she comes towards me; something happens; cross; anchor and stretch
+Counting: 1-2-3-and-4
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: anchor in place; she comes towards me; something happens; come towards me; get out of the way; cross; anchor and stretch
 Common mistakes the studied teachers name: learning the sugar push as the only basic step; <learning the sugar push first>
 
 Sources (6): https://en.wikipedia.org/wiki/West_Coast_Swing; https://www.wikidata.org/wiki/Q1738733; https://es.wikipedia.org/wiki/West_coast_swing; https://fr.wikipedia.org/wiki/West_Coast_Swing; https://pt.wikipedia.org/wiki/West_Coast_Swing; https://de.wikipedia.org/wiki/West_Coast_Swing

@@ -1,6 +1,6 @@
 {
  "slug": "rougatsiarikos",
- "qc_at": "2026-11-28T18:47:59Z",
+ "qc_at": "2026-12-08T00:28:46Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": false,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'liturg']"
+   "detail": "sacred=True cues=['ritual', 'ceremon', 'liturg'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "review": "reject",
   "notes": "The profile lacks any concrete ethnographic content, relying entirely on statements that the information is not described in sources. It fails specificity and teaching value requirements."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "citations",
   "sources",

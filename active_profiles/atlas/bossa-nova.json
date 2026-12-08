@@ -1,13 +1,102 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex syncopated guitar theory",
+          "Long periods of stationary listening"
+        ],
+        "counts": "1-2-3-4",
+        "duration_minutes": "15",
+        "game_version": "The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid weight shifts",
+          "Deep knee bends"
+        ],
+        "counts": "1-2-3-4 (Step-Tap-Back-Together)",
+        "seated_version": "Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side.",
+        "standing_version": "Perform the 8-beat walk at a reduced range, holding a chair for balance during the 'tap' steps.",
+        "tempo_and_range": "Slow the tempo to 50 BPM; focus on gentle hip sways."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "One arm may be placed on the belly while the other waves at waist level; finger clicking is common.",
+      "difficulty": "beginner",
+      "footwork": "An 8-beat pattern involving forward steps, taps, and 'step-together' or 'replace' steps, often moving in a box or square.",
+      "formation_and_space": "Can be danced solo or in pairs; generally stays in a small footprint (box step).",
+      "hips_and_torso": "Sideways swaying motion with gentle hip sways that follow the syncopated rhythm.",
+      "levels_and_jumps": "Low levels, no jumps; the dance is grounded and smooth.",
+      "partnering": "Can be danced in a loose closed position or side-by-side.",
+      "posture": "Relaxed and upright but with 'soft' (slightly bent) knees to allow for fluid movement.",
+      "signature_moves": [
+        {
+          "description": "A side-to-side hip and torso movement enabled by soft, bouncing knees.",
+          "name": "Bossa Nova Sway"
+        },
+        {
+          "description": "One hand on the abdomen while the other waves at waist height in the direction of the step.",
+          "name": "The Belly Wave"
+        }
+      ],
+      "tempo_feel": "A 'swaying' side-to-side motion, contrasting with the 'front-to-back' feel of jazz.",
+      "what_to_avoid": "Avoid stiff knees, operatic or loud vocalizing if singing along, and 'swinging' the rhythm like traditional jazz."
+    },
+    "music_profile": {
+      "instruments": [
+        "Nylon-string classical guitar",
+        "Piano",
+        "Drums (with brushes)",
+        "Cabasa",
+        "Surdo (simulated on guitar or drum kit)"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "Relaxed",
+        "Sophisticated",
+        "Swaying",
+        "Intimate",
+        "Optimistic"
+      ],
+      "musical_form": "A-B or A-B-A with complex harmonic progressions and jazz-influenced disonances.",
+      "reference_recordings": [
+        {
+          "artist": "João Gilberto",
+          "title": "Chega de Saudade"
+        },
+        {
+          "artist": "Stan Getz and João Gilberto",
+          "title": "Garota de Ipanema"
+        }
+      ],
+      "rhythm_pattern": "Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.",
+      "sound_description": "A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove.",
+      "tempo_bpm": "60",
+      "vocal_style": "Quiet, nasal, intimate, 'canto-falado' (spoken-singing) without vibrato."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward with the left foot",
+        "Tap the right foot",
+        "Step back with the right foot",
+        "Step together with the left foot",
+        "Repeat the sequence starting with the right foot"
+      ],
+      "formation": "Solo or partner (closed or open position)",
+      "level_notes": "Beginners should focus on the 'soft knee' bounce and the 8-beat walking pattern before adding hip sways.",
+      "rhythm": "Syncopated 2/4 or 4/4 time with a swaying, non-swung feel"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "97525a081d1c9400b5677564b176826a559c73baf907cf28c45cb2af75707219",
+  "fingerprint": "cf2240ccd8933122e3600ea241bbf07262b02f5dd3de3e24850366908ec8c76c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +104,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'box steps of rhumba' that were adapted for Bossa Nova styling? Evidence needed: https://en.wikipedia.org/wiki/Bossa_nova"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +121,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of the 'ten various simple step patterns' published in the 1960s? Evidence needed: https://en.wikipedia.org/wiki/Bossa_nova"
     ]
   },
   "id": "atlas:bossa-nova",
@@ -45,8 +133,27 @@
   ],
   "music_options": [],
   "name": "Bossa Nova",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3fa9cad170aa212a",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bossa_nova",
+      "question": "Are there archival recordings of the 'ten various simple step patterns' published in the 1960s?",
+      "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+      "status": "candidate_unreviewed",
+      "why_needed": "The text mentions published patterns but does not describe all ten, which is necessary for a full instructional curriculum."
+    },
+    {
+      "domain": "research",
+      "id": "1f9a32fc20800ccd",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bossa_nova",
+      "question": "What are the specific 'box steps of rhumba' that were adapted for Bossa Nova styling?",
+      "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide precise footwork counts for the box step variant."
+    }
+  ],
+  "research_file": "research_results/bossa-nova.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +165,11 @@
   "slug": "bossa-nova",
   "sources": [
     "https://en.wikipedia.org/wiki/Bossa_nova",
-    "https://www.britannica.com/art/bossa-nova"
+    "https://www.wikidata.org/wiki/Q486263",
+    "https://pt.wikipedia.org/wiki/Bossa_nova",
+    "https://es.wikipedia.org/wiki/Bossa_nova",
+    "https://fr.wikipedia.org/wiki/Bossa_nova",
+    "https://de.wikipedia.org/wiki/Bossa_Nova"
   ],
   "state": "researching",
   "video_evidence": []

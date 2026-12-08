@@ -76,6 +76,19 @@
     "camera_ok"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "0aXZqG7M4uA",
+    "title": "ΦΙΓΟΎΡΕΣ ΖΕΪΜΠΈΚΙΚΟ / Practice Zeibekiko Lesson",
+    "channel": "GREEK S DANCE",
+    "level": "general",
+    "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "hasapiko",
    "tsifteteli",
@@ -378,6 +391,48 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "Oor6utsdtDo",
+   "url": "https://www.youtube.com/watch?v=Oor6utsdtDo",
+   "title": "ΖΕΪΜΠΈΚΙΚΟ / Zeibekiko Greek Dance Class",
+   "channel": "GREEK S DANCE",
+   "analysed_on": "2026-12-08",
+   "level": "mixed",
+   "language": "Greek",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "music_practice",
+     "note": "Students practice the dance routine to live music"
+    }
+   ],
+   "teacher_style": "The instructor leads the group through structured dance routines with music accompaniment. The teacher demonstrates steps clearly while performing alongside the students.",
+   "distinctive_method": "Practicing the entire choreography directly to music without prior verbal breakdown",
+   "what_works": [
+    "Clear visual demonstration by the instructor"
+   ],
+   "what_hinders": [
+    "No verbal breakdown of individual steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 326,
+     "topic": "movement",
+     "observation": "Group dancing together in a studio with music",
+     "viewpoint": "front",
+     "cannot_infer": "detailed footwork or weight shifts due to wide angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -441,6 +496,6 @@
   "polished": false,
   "file": "episodes/zeibekiko.json"
  },
- "fingerprint": "b7123b90593aa059",
- "updated": "2026-12-06"
+ "fingerprint": "d5e9e88882ae89cd",
+ "updated": "2026-12-08"
 }

@@ -1,6 +1,6 @@
 # Flexing (dance) — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed)
 
@@ -122,7 +122,7 @@ NARRATION: Step 1: Grooving: Establish a rhythmic bounce based on Jamaican dance
 NARRATION: Step 2: Gliding: Practice foot placement and weight shifting to create a sliding illusion.
 NARRATION: Footwork from the sources: Gliding and sliding techniques used to create illusions of air walking.
 NARRATION: Drill: Basic dancehall-style rhythmic bounce.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -192,7 +192,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bone-breaking: Gently explore rhythmic contortion movements (requires extreme flexibility).
 NARRATION: Drill: Practicing the 'Pauzn' frame-by-frame effect.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -264,7 +264,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Pausing: Move in a staccato fashion, stopping abruptly to mimic a frame-by-frame effect.
 NARRATION: Step 2: Bone-breaking: Gently explore rhythmic contortion movements (requires extreme flexibility).
 NARRATION: Drill: Safe rhythmic contortion techniques.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 135 tutorial(s) of the street-urban family studied · videos studied: 135
+Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; cross; jump at the same time; play with your arms; hit other people
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
 
 Sources (2): https://en.wikipedia.org/wiki/Flexing_(dance); https://www.wikidata.org/wiki/Q4491043

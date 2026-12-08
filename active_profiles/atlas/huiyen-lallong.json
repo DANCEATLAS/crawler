@@ -1,13 +1,65 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Sword and spear handling; sword movements symbolize protection or warding off evil.",
+      "difficulty": "beginner",
+      "footwork": "Stepping patterns; feet are about shoulder-width apart and form a 45-degree angle.",
+      "formation_and_space": "30-foot circular arena.",
+      "hips_and_torso": "Spear emphasizes 'phanba', an opening out of the body.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Sparring matches (phunaba ama and phunaba anishuba).",
+      "posture": "Lion posture: body leans forward with one leg stretched back and the other bent forward.",
+      "signature_moves": [
+        {
+          "description": "A coil stance enabling a springing action.",
+          "name": "Phidup"
+        },
+        {
+          "description": "Spear form simulating the expanse of the sky.",
+          "name": "Nongphan"
+        },
+        {
+          "description": "Spear form emulating the expanse of the ground.",
+          "name": "Leiphal"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "",
+      "mood_keywords": [],
+      "musical_form": "",
+      "reference_recordings": [],
+      "rhythm_pattern": "",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": ""
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stepping patterns",
+        "Basic sword strikes",
+        "Lion posture stance"
+      ],
+      "formation": "30-foot circular arena for sparring.",
+      "level_notes": "Training begins with stepping patterns and sword strikes; spear technique is taught after the sword; unarmed combat is taught only after competence in armed fighting.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ffef6f7ffeed9d5c0b15d0af2ece0c68f10cba3e871f9da80929255433f86ed6",
+  "fingerprint": "2469d074e2a5ae2ccec9bc3f74415538a2ab128621ad75d04cd4feb58c23dfb7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +67,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific musical instruments are used during the ritualistic and demonstration performances of Huyen Lallong? Evidence needed: Ethnomusicological studies of Manipuri performing arts."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +97,18 @@
   ],
   "music_options": [],
   "name": "Huyen Lallong",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "784b0c22900343b6",
+      "next_evidence": "Ethnomusicological studies of Manipuri performing arts.",
+      "question": "What specific musical instruments are used during the ritualistic and demonstration performances of Huyen Lallong?",
+      "source": "https://en.wikipedia.org/wiki/Huiyen_Lallong",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources mention hymns and sacred dances but do not identify the instrumentation required for a music profile."
+    }
+  ],
+  "research_file": "research_results/huiyen-lallong.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +119,10 @@
   },
   "slug": "huiyen-lallong",
   "sources": [
-    "https://en.wikipedia.org/wiki/Huyen_langlon",
-    "https://en.wikipedia.org/wiki/Dances_of_Manipur"
+    "https://en.wikipedia.org/wiki/Huiyen_Lallong",
+    "https://www.wikidata.org/wiki/Q3269682",
+    "https://es.wikipedia.org/wiki/Thang-ta"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

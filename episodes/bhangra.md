@@ -1,6 +1,6 @@
 # Bhangra — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check
 
@@ -327,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 8
-Cues: always smile; always hopping; shoulder movement; keep an unlocked knee; shift your weight onto your right leg; flex the foot; try it slow
+Cues: keep an unlocked knee; shift your weight onto your right leg; flex the foot; try it slow; always smile; always hopping; shoulder movement
 Common mistakes the studied teachers name: slams foot down with the entire foot, which can hurt the shin; leaving too much space in between feet during the dhamaal step
 
 Sources (3): https://en.wikipedia.org/wiki/Bhangra_(dance); https://www.wikidata.org/wiki/Q13479601; https://archive.org/details/celebrationoflif0000pani

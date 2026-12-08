@@ -42,6 +42,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cajun_music",
   "wikidata_qid": "Q1026089",
   "unesco": false,
+  "hero_video_youtube_id": "5EdMPTg73W8",
+  "video_stack": [
+   {
+    "youtube_id": "5EdMPTg73W8",
+    "role": "hero",
+    "title": "Cajun Dancers stole the show ",
+    "channel": "Patrick Smokey Terrain",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -148,6 +158,14 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-08T00:36:45Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "zydeco",
    "two-step",
@@ -466,37 +484,116 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Live Cajun Music at the Waterlife Museum in Houma, LA",
+    "url": "https://archive.org/details/tpcgla-Live_Cajun_Music_at_the_Waterlife_Museum_in_Houma_LA",
+    "year": 2017,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Come listen and dance to live Cajun Music at the Waterlife Museum in Houma, LA every Tuesdays, 1pm - 5pm and on the 1st and 3rd Wednesday of the month, 1pm - 4:30pm.",
+    "source": "archive"
+   },
+   {
+    "title": "How to Cajun Two Step",
+    "url": "https://archive.org/details/youtube-gF7OpI7TtwM",
+    "year": 2015,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Cajuns love to cook world famous Cajun food and play Cajun music. So to dance off those calories, Cajuns have their own style of dance. Watch and find out how to Cajun Two Step. Aaiee!!! http://www.visitlakecharles.org/cajun/ SOCIAL MEDIA Twitter: https://twitter.com/lakecharlescvb/ Facebook: https:",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-06T18:03:41Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "5EdMPTg73W8",
+   "url": "https://www.youtube.com/watch?v=5EdMPTg73W8",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "pub or indoor social venue with seated patrons at tables and a live band playing in the background",
+    "dancers": "one couple dancing, mixed man and woman, surrounded by seated patrons and musicians",
+    "formation_and_space": "dancing as a single couple in a small open floor space near tables and musicians",
+    "posture": "upright torso with soft knees, maintaining partner connection",
+    "footwork": "quick shifting steps and turns on the beat; specific weight transfer details cannot be seen clearly due to camera framing and motion",
+    "arms_and_hands": "partner hold with hands joined, occasionally raising one hand for turns and spins",
+    "hips_and_torso": "upright torso with natural motion accompanying the partner turns and steps",
+    "partnering": "social partner dance hold with lead and follow turns",
+    "levels_jumps_turns": "frequent rotational turns and spins, upright level with no jumps or floor work",
+    "costume_and_props": "man in dark t-shirt and trousers; woman in white sleeveless top and teal skirt; no props held by dancers",
+    "cannot_infer": "exact footwork details and weight shifts are obscured by camera angle and motion blur",
+    "music_heard": {
+     "instruments": [
+      "banjo",
+      "accordion",
+      "guitar"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 5,
+      "what": "partner spin under raised arm in a fast two-step turn"
+     },
+     {
+      "start_s": 18,
+      "end_s": 25,
+      "what": "continuous rapid spinning movement with hand hold raised overhead"
+     },
+     {
+      "start_s": 37,
+      "end_s": 44,
+      "what": "close partner dance frame with rotational travel around the floor"
+     },
+     {
+      "start_s": 58,
+      "end_s": 64,
+      "what": "underarm turn leading into a quick side-by-side transition"
+     },
+     {
+      "start_s": 100,
+      "end_s": 104,
+      "what": "partner twirl followed by stepping out of close embrace and back in"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cajun-music.json"
  },
- "fingerprint": "ec174d63d6e276a9",
- "updated": "2026-12-06"
+ "fingerprint": "13349f765eb0e78c",
+ "updated": "2026-12-08"
 }

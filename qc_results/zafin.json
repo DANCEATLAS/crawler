@@ -1,6 +1,6 @@
 {
  "slug": "zafin",
- "qc_at": "2026-11-02T21:14:05Z",
+ "qc_at": "2026-12-08T00:28:42Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'religious']"
+   "detail": "sacred=False cues=['ritual', 'sacred', 'ceremon', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and culturally respectful. Note that 'Zafin' is a variant spelling of the more commonly cited 'Zapin'; the profile correctly identifies this. The UNESCO nomination date in the evidence (2026) appears to be a future-dated projection or typo in the provided evidence, but the context remains clear."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "country",
-  "judge_score=9.1",
-  "sacred"
+  "judge_score=9.1"
  ],
  "citation": {
   "claims": 5,

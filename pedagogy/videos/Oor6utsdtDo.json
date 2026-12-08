@@ -1,0 +1,177 @@
+{
+ "youtube_id": "Oor6utsdtDo",
+ "slug": "zeibekiko",
+ "dance": "Zeibekiko",
+ "title": "ΖΕΪΜΠΈΚΙΚΟ / Zeibekiko Greek Dance Class",
+ "channel": "GREEK S DANCE",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-08T00:57:50Z",
+ "url": "https://www.youtube.com/watch?v=Oor6utsdtDo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor leads the group through structured dance routines with music accompaniment. The teacher demonstrates steps clearly while performing alongside the students.",
+  "language": "Greek",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "music_practice",
+    "note": "Students practice the dance routine to live music"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8-9",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration by the instructor"
+   ],
+   "what_hinders": [
+    "No verbal breakdown of individual steps"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "3:24",
+    "text": "Bravo"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 326,
+    "topic": "movement",
+    "observation": "Group dancing together in a studio with music",
+    "viewpoint": "front",
+    "cannot_infer": "detailed footwork or weight shifts due to wide angle",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Practicing the entire choreography directly to music without prior verbal breakdown"
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:02:57Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group performance and a follow-along to music, but no step-by-step breakdown or instruction by a teacher.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:18",
+      "name": "Step-touch",
+      "counts": "1-2",
+      "feet": "Step right foot to the side, touch left foot next to it",
+      "body": "Arms extended to the sides, slightly bent at elbows"
+     },
+     {
+      "t": "0:21",
+      "name": "Step-touch",
+      "counts": "3-4",
+      "feet": "Step left foot to the side, touch right foot next to it",
+      "body": "Arms extended to the sides, slightly bent at elbows"
+     },
+     {
+      "t": "0:45",
+      "name": "Kneel",
+      "counts": "1-2",
+      "feet": "Step forward with right foot, lower left knee to the floor",
+      "body": "Arms raised above head"
+     },
+     {
+      "t": "0:47",
+      "name": "Rise",
+      "counts": "3-4",
+      "feet": "Push off with right foot to stand up",
+      "body": "Arms lowered to sides"
+     },
+     {
+      "t": "0:52",
+      "name": "Step-touch",
+      "counts": "1-2",
+      "feet": "Step right foot to the side, touch left foot next to it",
+      "body": "Arms extended to the sides"
+     },
+     {
+      "t": "0:55",
+      "name": "Step-touch",
+      "counts": "3-4",
+      "feet": "Step left foot to the side, touch right foot next to it",
+      "body": "Arms extended to the sides"
+     },
+     {
+      "t": "1:09",
+      "name": "Step-touch",
+      "counts": "1-2",
+      "feet": "Step right foot to the side, touch left foot next to it",
+      "body": "Arms extended to the sides"
+     },
+     {
+      "t": "1:12",
+      "name": "Step-touch",
+      "counts": "3-4",
+      "feet": "Step left foot to the side, touch right foot next to it",
+      "body": "Arms extended to the sides"
+     },
+     {
+      "t": "1:35",
+      "name": "Kneel",
+      "counts": "1-2",
+      "feet": "Step forward with right foot, lower left knee to the floor",
+      "body": "Arms raised above head"
+     },
+     {
+      "t": "1:38",
+      "name": "Rise",
+      "counts": "3-4",
+      "feet": "Push off with right foot to stand up",
+      "body": "Arms lowered to sides"
+     }
+    ],
+    "pattern": "The dance consists of a sequence of step-touches followed by a kneeling move, which repeats throughout the song.",
+    "cannot_tell": "The exact tempo of the music and the specific names of the steps in Greek.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

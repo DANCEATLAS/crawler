@@ -1,0 +1,250 @@
+{
+ "youtube_id": "ReDVK4yUW7g",
+ "slug": "siva-tau",
+ "dance": "Siva Tau",
+ "title": "Pro Volleyballers learn the Siva Tau",
+ "channel": "Kam Family",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-08T00:57:28Z",
+ "url": "https://www.youtube.com/watch?v=ReDVK4yUW7g",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down the war dance step-by-step outdoors, combining clear verbal instructions with humorous encouragement. He demonstrates the routine alongside two learners and incorporates repetition to help them grasp the timing.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces the lesson with two learners outdoors."
+   },
+   {
+    "t": "0:01",
+    "segment": "breakdown",
+    "note": "Breaking down the initial claps and chants."
+   },
+   {
+    "t": "0:37",
+    "segment": "breakdown",
+    "note": "Teaching the next section with crouching and arm movements."
+   },
+   {
+    "t": "0:57",
+    "segment": "breakdown",
+    "note": "Teaching the knee lift portion of the chant."
+   },
+   {
+    "t": "2:18",
+    "segment": "music_practice",
+    "note": "Practicing the full routine with music."
+   }
+  ],
+  "counting_scheme": "chant-based",
+  "cues": [
+   "Patia",
+   "Lua pati",
+   "Le manu"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Patia clap sequence",
+    "counts": "chant-based",
+    "description": "Clapping sequence with rhythmic chants."
+   },
+   {
+    "name": "Knee lift and strike",
+    "counts": "chant-based",
+    "description": "Crouching and lifting alternate knees with arm punches."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Breaking the chant into smaller verbal and physical sections",
+    "Practicing slowly before adding music"
+   ],
+   "what_hinders": [
+    "Language barrier with the foreign words"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "Patia means clap."
+   },
+   {
+    "t": "0:38",
+    "text": "Le manu and when I say that you guys go."
+   },
+   {
+    "t": "1:06",
+    "text": "I can do something. You will speak, I can do."
+   },
+   {
+    "t": "1:28",
+    "text": "The language for me is problem."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates hand clapping gestures while speaking to learners in an outdoor setting.",
+    "viewpoint": "front",
+    "cannot_infer": "exact foot placement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 57,
+    "end_s": 75,
+    "topic": "movement",
+    "observation": "Teacher demonstrates knee raises and fist punches while chanting.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching a cultural war challenge outdoors in an informal, humorous setting with complete beginners."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T01:04:12Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:01",
+      "name": "Pati",
+      "counts": "",
+      "feet": "feet together, weight even",
+      "body": "hands clap together, then cross at chest level"
+     },
+     {
+      "t": "0:09",
+      "name": "Lua pati",
+      "counts": "",
+      "feet": "feet together, knees bent",
+      "body": "arms move down and out to sides, clapping or slapping thighs"
+     },
+     {
+      "t": "0:38",
+      "name": "Le manu",
+      "counts": "",
+      "feet": "standing together, then stepping and squatting",
+      "body": "hands held in front of face, then sweeping down"
+     },
+     {
+      "t": "0:51",
+      "name": "Soia",
+      "counts": "",
+      "feet": "squatting, then marching in place lifting knees high",
+      "body": "arms bent, punching or moving with rhythm"
+     },
+     {
+      "t": "1:22",
+      "name": "Le manu Samoa",
+      "counts": "",
+      "feet": "standing stance, stepping and squatting",
+      "body": "punching and sweeping arms across body"
+     },
+     {
+      "t": "1:33",
+      "name": "Balanced position",
+      "counts": "",
+      "feet": "wide stance, knees bent",
+      "body": "arms raised overhead, then sweeping down and crossing"
+     }
+    ],
+    "pattern": "The dance is taught in sequential sections (Pati, Lua pati, Le manu, Soia, Le manu Samoa) and then performed as a continuous routine.",
+    "cannot_tell": "The exact rhythmic counts used by the dancers, as no counts are spoken out loud.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:38",
+      "name": "Le manu",
+      "counts": "",
+      "feet": "feet apart, knees bent",
+      "body": "hands together in front of chest, then arms raised above head"
+     },
+     {
+      "t": "0:41",
+      "name": "Soia",
+      "counts": "",
+      "feet": "feet apart, knees bent, bouncing",
+      "body": "arms extended to the sides, then pulled in towards the chest"
+     },
+     {
+      "t": "0:57",
+      "name": "Le manu Samoa",
+      "counts": "",
+      "feet": "feet apart, knees bent, bouncing",
+      "body": "arms extended to the sides, then pulled in towards the chest"
+     },
+     {
+      "t": "1:07",
+      "name": "Le manu Samoa",
+      "counts": "",
+      "feet": "feet apart, knees bent, bouncing, lifting one knee at a time",
+      "body": "arms extended to the sides, then pulled in towards the chest"
+     },
+     {
+      "t": "1:22",
+      "name": "Le manu Samoa",
+      "counts": "",
+      "feet": "feet apart, knees bent, bouncing",
+      "body": "arms extended to the sides, then pulled in towards the chest, then arms raised above head"
+     },
+     {
+      "t": "1:33",
+      "name": "Le manu Samoa",
+      "counts": "",
+      "feet": "feet apart, knees bent, bouncing",
+      "body": "arms extended to the sides, then pulled in towards the chest, then arms raised above head"
+     }
+    ],
+    "pattern": "The dance consists of a series of rhythmic movements, including arm extensions, knee lifts, and squats, performed in a specific sequence that repeats.",
+    "cannot_tell": "The exact rhythm or counts, as the teacher does not count aloud, and the speed of the movements is variable.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

@@ -2,7 +2,7 @@
  "slug": "disco",
  "name": "Disco",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-12-02T04:02:04Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -270,7 +270,7 @@
       "Drill: Foot tapping on the quarter-note beat"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -419,7 +419,7 @@
       "Drill: Loose shoulder rolls to rhythm guitars"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -571,7 +571,7 @@
       "Drill: Basic side-to-side step counts"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -835,20 +835,23 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, back, mirror",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "push the hip",
    "hold here",
    "hit it",
    "try it again",
-   "duck walk"
+   "duck walk",
+   "one hold two hold three hold four step five six seven eight",
+   "touch step"
   ],
   "common_mistakes": [
    "losing the hitchhiker hand coordination",
@@ -880,6 +883,31 @@
     "name": "Hitchhiker Step",
     "counts": "1-2-3",
     "description": "Stepping forward and back with a thumb-over-shoulder hitchhiker gesture."
+   },
+   {
+    "name": "Step out pose",
+    "counts": "1-8",
+    "description": "Step right foot out with toe and knee out, right arm up pointing with finger."
+   },
+   {
+    "name": "Cuff links",
+    "counts": "1-4",
+    "description": "Sit to the right hip while pretending to buckle cuff links on wrists."
+   },
+   {
+    "name": "Belt buckle",
+    "counts": "5-8",
+    "description": "Roll shoulders and sit into legs with a plie."
+   },
+   {
+    "name": "Finger point scan",
+    "counts": "1-8",
+    "description": "Point finger to left shoulder, scan the room, and throw hand down on 8."
+   },
+   {
+    "name": "Touch step",
+    "counts": "1-8",
+    "description": "Touch left foot and step, alternating feet while walking to the corner."
    }
   ]
  },
@@ -901,6 +929,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1349a8964b4c2ba50df4f992532e218bdf792f658e79e723e554ffee7ecc6921",
+ "input_fingerprint": "c7af9704f8b86cc37e0c183d91ac7c668c24dc1f55fc6c639906100811857877",
  "hero_checked": null
 }

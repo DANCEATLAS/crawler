@@ -43,5 +43,24 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:18:38Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a choreographed folk or cultural performance routine",
+    "why": "The video shows a choreographed group performance with matching costumes, which differs from the ritualistic, spirit-possession nature of the Kromanti ceremony.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "this_dance",
+    "shows": "Kromanti dance ceremony outdoors with drumming and group movement",
+    "why": "The video shows a Kromanti dance with matching attire, drumming, and group movement that fits the Jamaican Maroon tradition.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "unsure"
+ }
 }

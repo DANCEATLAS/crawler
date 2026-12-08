@@ -1,8 +1,8 @@
 # Omal — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Pontian diaspora community instructor whose calm, grounded coaching emphasizes precision of touch, collective rhythm, and ancestral reverence.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Smooth Step of Pontos
 NARRATION: This is Omal. Ancient origins to 20th century diaspora.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ClKZoETnLVo)
 ON SCREEN: Title card: Omal · Greece · Ancient origins to 20th century diaspora
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Omal is performed by mixed groups of men and women dancing in a close
 NARRATION: Dancers link hands using the 'W' grip, clasping fingers with elbows bent.
 NARRATION: Characterized by simple, smooth steps without heavy stomping or jumps, the standard omal monon (or omal aplon) utilizes a six-step sequence.
 NARRATION: Watch for Omal Monon Step, W-Grip Hold.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ClKZoETnLVo)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Closed circle or line, moving counterclockwise or clockwise, expanding and shrinking uniformly
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -327,7 +327,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Omal is danced at large family dinners, weddings, marriage celebrations, birthdays, diaspora club events, and public commemorations. In Greece, it is integrated into school gym classes and performed at prominent gatherings, including the annual Panayía Soumelá pilgrimage on August 15 in the Vermio Mountains, where thousands assemble at the monastery. Attire ranges from ordinary social clothing at family events to traditional regional Pontic dress worn during formal stage and festival presentations.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ClKZoETnLVo', 'checked_by_vision_model': True, 'title': 'Greek Dances of Pontos Region "Omal, Kochari" by National Dance Ensemble "Romiosini"'}
 Images: 4 licensed — Sailko / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Υπουργείο Εξωτερικών / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Υπουργείο Εξωτερικών / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Juergen Weidner / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Interlocked hands raised in the uniform 'W' grip, The carved wooden body and bow of the Pontic lyra, Circling lines of dancers against the monastery stones of Panayía Soumelá, Feet stepping in smooth, simultaneous unison along polished floorboards
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
+Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
 
 Sources (2): https://en.wikipedia.org/wiki/Pontic_Greek_folk_dance; https://www.wikidata.org/wiki/Q120705787

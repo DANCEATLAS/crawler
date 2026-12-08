@@ -134,6 +134,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "RGAwoVUjqsQ",
+    "title": "LEARNING HOW TO VOGUE WITH AJA",
+    "channel": "Morphine Love Dion",
+    "level": "general",
+    "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "pFB7otywSTc",
     "title": "The Five Elements of Vogue Episode 1 - Catwalk",
     "channel": "Gravity Jacobs",
@@ -572,6 +583,94 @@
    }
   },
   {
+   "youtube_id": "mlYUWmEbrdQ",
+   "url": "https://www.youtube.com/watch?v=mlYUWmEbrdQ",
+   "title": "Learn to Vogue with NYC Parks: Hand Performance (2/6)",
+   "channel": "NYC Parks",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces himself and the lesson"
+    },
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "context",
+     "note": "Overview of the 5 elements of Vogue"
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "breakdown",
+     "note": "Explanation of hand performance"
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "breakdown",
+     "note": "Step-by-step demonstration of hand performance counts"
+    },
+    {
+     "t": "1:44",
+     "seconds": 104,
+     "segment": "music_practice",
+     "note": "Hand performance with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hand Performance",
+     "counts": "1 to 8",
+     "description": "Touching and framing sides, front, and diagonals with clean or fluid arm movements"
+    }
+   ],
+   "cues": [
+    "Keep your arms clean",
+    "Point your fingers to your ears",
+    "Point to the audience"
+   ],
+   "teacher_style": "The instructor explains foundational movements clearly with verbal counts and demonstrates variations. He breaks down hand performance step-by-step for easy replication.",
+   "distinctive_method": "Focusing solely on hand performance and framing space around the head and torso before combining into musical counts.",
+   "what_works": [
+    "Clear breakdown of arm and hand movements",
+    "Repetition of counts with demonstration"
+   ],
+   "what_hinders": [
+    "Limited camera angles"
+   ],
+   "evidence": [
+    {
+     "start_s": 22,
+     "end_s": 52,
+     "topic": "teaching",
+     "observation": "Instructor explains hand performance concepts while standing facing forward",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact muscular tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 53,
+     "end_s": 121,
+     "topic": "movement",
+     "observation": "Instructor demonstrates arm and hand positions count by count",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "pFB7otywSTc",
    "url": "https://www.youtube.com/watch?v=pFB7otywSTc",
    "title": "The Five Elements of Vogue Episode 1 - Catwalk",
@@ -843,6 +942,6 @@
   "polished": false,
   "file": "episodes/voguing.json"
  },
- "fingerprint": "79c31e9ee23f23c9",
- "updated": "2026-12-06"
+ "fingerprint": "e40b990159b00915",
+ "updated": "2026-12-08"
 }

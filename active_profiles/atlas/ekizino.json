@@ -1,0 +1,146 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Showcases strength and agility",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "enanga",
+        "amadinda"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "vigorous",
+        "energetic",
+        "resilient",
+        "communal"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by traditional Ugandan instruments including the resonant wooden keys of the amadinda xylophone and the plucked strings of the enanga trough zither, creating an energetic and rhythmic acoustic environment that underscores displays of strength.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "technique not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "5c64e4132d5a6532f4b376771962f3a48ddd776060c26aacf4115d4bdc87987d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the musical meter, rhythmic timeline, and typical tempo of Ekizino when played on the enanga and amadinda? Evidence needed: Ethnomusicological field recordings and score transcriptions of amadinda and enanga accompaniment for Ekizino."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific biomechanical foot strikes, jumping techniques, and arm movements that characterize Ekizino during Bakiga Nation performances? Evidence needed: Documentary or archival video footage from the Bakiga Nation festivals (2012-2024) analyzing Ekizino performers."
+    ]
+  },
+  "id": "atlas:ekizino",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Ekizino",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "bd8fe8dd20f5dbbe",
+      "next_evidence": "Documentary or archival video footage from the Bakiga Nation festivals (2012-2024) analyzing Ekizino performers.",
+      "question": "What are the specific biomechanical foot strikes, jumping techniques, and arm movements that characterize Ekizino during Bakiga Nation performances?",
+      "source": "https://en.wikipedia.org/wiki/Bakiga_Nation",
+      "status": "candidate_unreviewed",
+      "why_needed": "Choreographic execution, footwork ladders, and safety parameters cannot be documented or taught without visual verification of the dance steps."
+    },
+    {
+      "domain": "research",
+      "id": "3cdd453bff5968aa",
+      "next_evidence": "Ethnomusicological field recordings and score transcriptions of amadinda and enanga accompaniment for Ekizino.",
+      "question": "What is the musical meter, rhythmic timeline, and typical tempo of Ekizino when played on the enanga and amadinda?",
+      "source": "https://en.wikipedia.org/wiki/Bakiga_Nation",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow accurate musical instruction and accompaniment composition."
+    }
+  ],
+  "research_file": "research_results/ekizino.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "ekizino",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bakiga_Nation",
+    "https://www.wikidata.org/wiki/Q133264521"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

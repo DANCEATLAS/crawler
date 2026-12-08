@@ -59,5 +59,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:37:48Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the Peruvian Huaylarsh dance by a dance group.",
+    "why": "The video features the characteristic energetic jumping, stomping, and courtship-style partnering of the Huaylarsh, performed in traditional Mantaro Valley attire.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

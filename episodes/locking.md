@@ -1,6 +1,6 @@
 # Locking — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Lock: Bend slightly forward with curved arms downward as if lifting a heavy object.
 NARRATION: Up Lock: Draw arms up above shoulders in a flexed muscle pose and freeze.
-NARRATION: Count it: 5-6-7-8.
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated funk grooves emphasizing backbeats and strong horn or bass accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Lock: Bend slightly forward with curved arms downward as if l
 NARRATION: Step 2: Up Lock: Draw arms up above shoulders in a flexed muscle pose and freeze.
 NARRATION: Footwork from the sources: Exaggerated sliding steps, Pendulum Whichaway kicks, Scoo B Doo kick-steps, and Skeeter Rabbit shuffle sequences.
 NARRATION: Drill: Practice inward wrist rolls starting near the hips and traveling up past the shoulders.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Wrist Twirl: Roll the wrists inward and upward close to the torso while moving the arms.
@@ -133,7 +133,7 @@ NARRATION: Step 4: Uncle Sam Point: Rapidly extend the arm from the opposite sho
 NARRATION: Drill: Execute the downward Lock posture, curving arms as if lifting a heavy weight.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,6 +146,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing unpadded knee drops and deep ground splits on hard surfaces without knee protection.
+NARRATION: Teachers of this dance warn against: doing the arm movements differently or weirdly
+NARRATION: Teachers of this dance warn against: not flexing muscles enough
 NARRATION: Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair. · For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses.
@@ -153,7 +155,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair. · For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -184,7 +186,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated funk grooves emphasizing backbeats and strong horn or bass accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,10 +198,10 @@ NEEDS: tempo
 NARRATION: Step 1: Pacing: Execute a sharp horizontal jab to the side with a loose wrist and taut arm.
 NARRATION: Step 2: Leo Walk: Take an exaggerated directional step and slide the trailing foot smoothly across the floor to meet it.
 NARRATION: Drill: Execute the Leo Walk, exaggerating the lead step and sliding the back foot.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lock: Bending slightly forward with arms forming a circular downward shape as if lifting a heavy object.
@@ -208,7 +210,7 @@ NARRATION: Drill: Perform loose-wrist pacing jabs to the side on alternating cou
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -221,6 +223,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing unpadded knee drops and deep ground splits on hard surfaces without knee protection.
+NARRATION: Teachers of this dance warn against: doing the arm movements differently or weirdly
+NARRATION: Teachers of this dance warn against: not flexing muscles enough
 NARRATION: Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair. · For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses.
@@ -228,7 +232,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair. · For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo freestyle, cypher circles, or staged group choreography with coordinated routines and handshakes.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -259,7 +263,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8. The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated funk grooves emphasizing backbeats and strong horn or bass accents..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,10 +275,10 @@ NEEDS: tempo
 NARRATION: Step 1: Pacing: Execute a sharp horizontal jab to the side with a loose wrist and taut arm.
 NARRATION: Step 2: Leo Walk: Take an exaggerated directional step and slide the trailing foot smoothly across the floor to meet it.
 NARRATION: Drill: Execute the six-count Skeeter Rabbit kick-hop-shuffle sequence.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wrist Twirl: Twirling the wrists while bringing the hands and arms upward close to the torso.
@@ -284,7 +288,7 @@ NARRATION: Drill: Perform the Jimmy Scoo B Doo step-and-kick pattern returning t
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -297,6 +301,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid executing unpadded knee drops and deep ground splits on hard surfaces without knee protection.
+NARRATION: Teachers of this dance warn against: doing the arm movements differently or weirdly
+NARRATION: Teachers of this dance warn against: not flexing muscles enough
 NARRATION: Teachers of this dance warn against: the teacher mentions that the student might try to move both legs, but only one is needed
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair. · For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses.
@@ -304,7 +310,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform wrist rolls, Uncle Sam pointing gestures, pacing jabs, and upper-body locks while seated upright in a sturdy chair. · For children: Musical Freezes: Dance with continuous wrist rolls and funky walks, snapping instantly into an Up Lock or Uncle Sam Point when music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo freestyle, cypher circles, or staged group choreography with coordinated routines and handshakes.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -343,10 +349,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: muscle lock; point to the sky; lock your arms
-Common mistakes the studied teachers name: the teacher mentions that the student might try to move both legs, but only one is needed
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 4
+Cues: sit in your hip; pop your knee up; pin your hands to your hips; elbows are going to go forward; flex your muscles; muscle lock; point to the sky; lock your arms
+Common mistakes the studied teachers name: doing the arm movements differently or weirdly; not flexing muscles enough; the teacher mentions that the student might try to move both legs, but only one is needed
 
 Sources (7): https://en.wikipedia.org/wiki/Locking_(dance); https://www.wikidata.org/wiki/Q661609; https://es.wikipedia.org/wiki/Locking; https://fr.wikipedia.org/wiki/Locking; https://de.wikipedia.org/wiki/Locking_(Tanz); https://it.wikipedia.org/wiki/Locking_(danza); https://archive.org/details/ushanbornwithindependantmarseille

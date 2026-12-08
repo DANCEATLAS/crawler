@@ -1,13 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Back flips",
+          "Heavy regalia that might cause tripping"
+        ],
+        "counts": "Simple 1-2 double steps.",
+        "duration_minutes": "2",
+        "game_version": "Musical Statues: Dancers must freeze in a 'fancy' pose whenever the drum stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Spins",
+          "Splits",
+          "Jumps",
+          "Rapid direction changes"
+        ],
+        "counts": "Standard 1-2, 1-2 walking counts.",
+        "seated_version": "Focus on rhythmic arm movements and hand-held fan gestures while seated.",
+        "standing_version": "Perform the double step at a walking pace without the jumps or spins.",
+        "tempo_and_range": "Reduce tempo by 50%; limit foot lifts to a few inches off the ground."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Often holding feathered fans or sticks, moving in coordination with the torso",
+      "difficulty": "advanced",
+      "footwork": "Based on the standard double step of grass dances, involving the ball of the foot on beat 1 and the whole foot on beat 2",
+      "formation_and_space": "Individual freestyle within a circular arena; dancers move across the floor to show stamina",
+      "hips_and_torso": "Highly active, twisting and bending to accommodate spins and acrobatic moves",
+      "levels_and_jumps": "Includes mid-air stops, leaps, back flips, and splits",
+      "partnering": "None; solo competition",
+      "posture": "Upright but athletic, ready for rapid movement and leaps",
+      "signature_moves": [
+        {
+          "description": "Striking a pose with both feet on the ground or in a split exactly when the drum stops",
+          "name": "The Stop"
+        },
+        {
+          "description": "A specific rhythmic hopping step matching the crow hop drum beat",
+          "name": "Crow Hop"
+        }
+      ],
+      "tempo_feel": "Extremely fast and frantic, requiring high stamina",
+      "what_to_avoid": "Missing the final beat (overstepping the stop) is a primary deduction in competition."
+    },
+    "music_profile": {
+      "instruments": [
+        "Drum",
+        "Bells (worn by dancer)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "energetic",
+        "intense",
+        "competitive",
+        "rhythmic"
+      ],
+      "musical_form": "Mix-up or confusion songs with unpredictable tempo changes",
+      "reference_recordings": [],
+      "rhythm_pattern": "Medium war beat, ruffle, crow hop, and fast beat",
+      "sound_description": "The sound is dominated by a powerful, fast-paced drum pulse and the high-energy singing of the drum group. This is layered with the constant, rhythmic jingling of bells attached to the dancers' legs, creating a dense percussive texture that stops abruptly at the song's end.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Native American chanting/singing, often high-pitched or rhythmic to match the drum"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Double step: Two steps on each foot in a rhythmic pattern",
+        "High kicks: Lifting the knees and feet rapidly to the beat",
+        "Spins: Rapid 360-degree rotations while maintaining the footwork",
+        "The Stop: Striking a frozen pose exactly on the final drum beat"
+      ],
+      "formation": "Solo freestyle within a circular arena",
+      "level_notes": "Requires extreme cardiovascular stamina and leg strength for the fast tempo and acrobatic finishes.",
+      "rhythm": "Fast-paced, matching the drum's war beat or ruffle"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ba8ac9b95fa9b17eac40cdeda06268219420c8fff3928a8a4f8f484bf7036171",
+  "fingerprint": "1e574b9ab6946759a9eb053d6c20e7d339be12e52d22b63f33617f100a3da8a0",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +92,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific 'pose' requirements for the stop in modern competition beyond 'both feet on the ground'? Evidence needed: https://archive.org/details/ERIC_ED451021"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific visual markers of a 'crow hop' versus a 'ruffle' in terms of foot height and torso angle? Evidence needed: https://en.wikipedia.org/wiki/Fancy_dance"
     ]
   },
   "id": "atlas:fancy-dance",
@@ -45,8 +122,27 @@
   ],
   "music_options": [],
   "name": "Fancy dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "075fd2af780ddff5",
+      "next_evidence": "https://en.wikipedia.org/wiki/Fancy_dance",
+      "question": "What are the specific visual markers of a 'crow hop' versus a 'ruffle' in terms of foot height and torso angle?",
+      "source": "https://en.wikipedia.org/wiki/Fancy_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish between the different rhythmic sections of a 'mix-up' song for automated feedback."
+    },
+    {
+      "domain": "research",
+      "id": "243ad94e64e42353",
+      "next_evidence": "https://archive.org/details/ERIC_ED451021",
+      "question": "Are there specific 'pose' requirements for the stop in modern competition beyond 'both feet on the ground'?",
+      "source": "https://archive.org/details/ERIC_ED451021",
+      "status": "candidate_unreviewed",
+      "why_needed": "The ERIC source mentions both feet on the ground, but Wikipedia mentions splits and mid-air stops; clarity is needed for scoring logic."
+    }
+  ],
+  "research_file": "research_results/fancy-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +154,9 @@
   "slug": "fancy-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Fancy_dance",
-    "https://nationalcowboymuseum.org/explore/the-native-american-fancy-dance/"
+    "https://www.wikidata.org/wiki/Q5433706",
+    "https://archive.org/details/ERIC_ED451021"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

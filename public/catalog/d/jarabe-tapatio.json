@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "jarabe-tapatio",
  "name": "Jarabe Tapatio",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
@@ -163,6 +163,19 @@
    "checked_at": "2026-11-01T17:55:59Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "FmWQWDfhxdU",
+    "title": "Mexican Folk Dance - Aprende a bailar el Jarabe Tapatío - Clase para principiantes 1 de 3",
+    "channel": "Vive el Folklore",
+    "level": "general",
+    "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "danza-de-los-voladores",
    "salsa"
@@ -486,15 +499,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -567,6 +575,172 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "VfxKafFipa8",
+   "url": "https://www.youtube.com/watch?v=VfxKafFipa8",
+   "title": "Mexican Folk Dance - Aprende a bailar el Jarabe Tapatío - Clase para principiantes 3 de 3",
+   "channel": "Vive el Folklore",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the final part of the Jarabe Tapatío and encourages viewers to practice."
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the final sequence of the dance, starting with the footwork."
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "music_practice",
+     "note": "The teacher practices the steps with music, gradually increasing the speed."
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "breakdown",
+     "note": "The teacher explains and demonstrates the footwork for the next section, including the turn."
+    },
+    {
+     "t": "2:49",
+     "seconds": 169,
+     "segment": "music_practice",
+     "note": "The teacher practices the steps with music, focusing on the rhythm and timing."
+    },
+    {
+     "t": "5:50",
+     "seconds": 350,
+     "segment": "breakdown",
+     "note": "The teacher explains the final part of the dance, where the woman picks up the sombrero and the man performs a kick."
+    },
+    {
+     "t": "6:30",
+     "seconds": 390,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the final steps of the dance, including the footwork and the turn."
+    },
+    {
+     "t": "7:15",
+     "seconds": 435,
+     "segment": "music_practice",
+     "note": "The teacher practices the final sequence with music, ensuring the students are comfortable with the steps."
+    }
+   ],
+   "steps": [
+    {
+     "name": "remates",
+     "counts": "1-2-3-4",
+     "description": "alternating foot strikes, weight on the supporting foot; arms at sides",
+     "t": "0:52",
+     "seconds": 52
+    },
+    {
+     "name": "golpe y sale",
+     "counts": "2-3",
+     "description": "strike the floor with one foot, then step with the other; arms at sides",
+     "t": "4:16",
+     "seconds": 256
+    },
+    {
+     "name": "cepillos",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "brush the floor with the ball of the foot; arms at sides",
+     "t": "6:41",
+     "seconds": 401
+    }
+   ],
+   "cues": [
+    "Golpe",
+    "Punta",
+    "Cambio",
+    "Remate"
+   ],
+   "images": [
+    "Remates",
+    "Aviento"
+   ],
+   "common_mistakes": [
+    "Incorrect foot placement",
+    "Timing issues"
+   ],
+   "safety": [
+    "Advise to practice slowly to avoid injury"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement, often demonstrating the steps herself. She maintains a friendly and encouraging tone, frequently checking in with the students to ensure they are following along.",
+   "distinctive_method": "The teacher uses a combination of verbal cues and physical demonstration to teach the steps, and she also uses music to help students practice the rhythm and timing.",
+   "what_works": [
+    "Clear, step-by-step instructions",
+    "Repetition of steps",
+    "Use of music to practice"
+   ],
+   "what_hinders": [
+    "Fast pace of some sections",
+    "Lack of close-up shots for footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of two students, explaining the lesson.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 34,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork for the final sequence.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 146,
+     "end_s": 155,
+     "topic": "movement",
+     "observation": "The teacher practices the steps with music, demonstrating the rhythm.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 206,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork for the next section, including the turn.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.75,
+    "from_s": 14,
+    "to_s": 494,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -630,6 +804,6 @@
   "polished": false,
   "file": "episodes/jarabe-tapatio.json"
  },
- "fingerprint": "3e14d78fd61bbbf6",
- "updated": "2026-12-06"
+ "fingerprint": "13301c5e065e9720",
+ "updated": "2026-12-08"
 }

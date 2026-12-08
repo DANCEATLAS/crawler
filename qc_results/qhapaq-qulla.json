@@ -1,6 +1,6 @@
 {
  "slug": "qhapaq-qulla",
- "qc_at": "2026-11-21T19:16:28Z",
+ "qc_at": "2026-12-08T00:28:46Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'religious']"
+   "detail": "sacred=True cues=['ritual', 'ceremon', 'religious'] read=None"
   }
  ],
  "judge": {
@@ -103,9 +103,10 @@
   "verdict": "review",
   "notes": "The profile accurately reflects the sparse evidence provided, noting that choreography, music, and costume details are undocumented. However, due to the extreme lack of actionable data, its teaching value is very low."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "sections_filled",
   "judge_score=7.15",

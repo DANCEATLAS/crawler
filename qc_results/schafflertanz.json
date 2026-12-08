@@ -1,6 +1,6 @@
 {
  "slug": "schafflertanz",
- "qc_at": "2026-11-02T21:13:14Z",
+ "qc_at": "2026-12-08T00:28:42Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['trance', 'spirit']"
+   "detail": "sacred=False cues=['trance', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,14 @@
   "verdict": "publish",
   "notes": "Profile is well-supported by evidence and detailed with historical context, costume, music, and dance steps. No exoticizing or disrespect. Teaching notes and adaptations are clear and safe. Insight is concrete and unique."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
   "insight_concrete",
-  "judge_score=9.25",
-  "sacred"
+  "judge_score=9.25"
  ],
  "citation": {
   "claims": 3,

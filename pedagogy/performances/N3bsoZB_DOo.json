@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T01:17:58Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a traditional Macedonian folk dance performance of Kopachka",
+    "why": "The movements, formation, attire, and instrumentation described are consistent with the traditional Kopachka dance from the Pijanec region.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

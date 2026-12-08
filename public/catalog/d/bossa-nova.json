@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bossa-nova",
  "name": "Bossa Nova",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -12,7 +12,9 @@
   "name": "Bossa Nova",
   "country": "Brazil",
   "country_code": "BR",
+  "flag_emoji": "🇧🇷",
   "region": "South America",
+  "family": "folk-circle",
   "era": "Late 1950s",
   "tagline": "Rio's samba-jazz fusion - a music genre, not a dance.",
   "profile": "Bossa nova is a Brazilian music genre that evolved in Rio de Janeiro in the late 1950s from a union of samba and cool jazz, associated with Joao Gilberto and Antonio Carlos (Tom) Jobim. Per English Wikipedia, unlike samba it has no dance steps to accompany it and did not become dance music; it is primarily a listening/song form (e.g. 'Garota de Ipanema'). Britannica defines it as music evolving from samba and cool jazz.",
@@ -20,7 +22,9 @@
   "aliases": [
    "bossa",
    "samba-jazz",
-   "Brazilian jazz"
+   "Brazilian jazz",
+   "batida diferente",
+   "new wave"
   ],
   "related": [
    "samba",
@@ -29,21 +33,16 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bossa_nova",
-   "https://www.britannica.com/art/bossa-nova"
+   "https://www.britannica.com/art/bossa-nova",
+   "https://www.wikidata.org/wiki/Q486263",
+   "https://pt.wikipedia.org/wiki/Bossa_nova",
+   "https://es.wikipedia.org/wiki/Bossa_nova",
+   "https://fr.wikipedia.org/wiki/Bossa_nova",
+   "https://de.wikipedia.org/wiki/Bossa_Nova"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bossa_nova",
   "wikidata_qid": "Q486263",
   "unesco": false,
-  "hero_video_youtube_id": "_GanoEE7VUc",
-  "video_stack": [
-   {
-    "youtube_id": "01kRxGCiJqE",
-    "role": "hero",
-    "title": "Bossa Nova Dance Steps",
-    "channel": "ehow",
-    "viral_score": 2063
-   }
-  ],
   "image_significance": {
    "schema_version": "imgsig-v1",
    "status": "pending",
@@ -87,24 +86,85 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
-  "hero_source": "crawler:crowd_wisdom_confident",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T00:07:00Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bossa Nova, literally meaning 'new trend' or 'new wave,' emerged in the late 1950s as a sophisticated evolution of the Brazilian samba. The movement was born in the urban apartments of Rio de Janeiro’s South Zone, particularly the home of singer Nara Leão, where a group of young musicians sought a modern alternative to the melodramatic 'samba-canção' and the loud, percussion-heavy carnival sambas of the era. The genre’s definitive sound was established by the trio of Antônio Carlos Jobim, Vinícius de Moraes, and João Gilberto. Gilberto’s 1958 recording of 'Chega de Saudade' is widely cited as the movement's official starting point, introducing a minimalist guitar technique that mimicked the tamborim and surdo drums of a full samba battery through fingerstyle picking and syncopated thumb-work.\n\nTechnically, Bossa Nova is defined by its 'swaying' motion, a result of persistent syncopation where the rhythm moves 'side to side' rather than the 'front to back' feel of American jazz. Unlike the operatic vocal styles that preceded it, Bossa Nova singers adopted a quiet, almost whispered delivery, often described as 'canto-falado' or spoken-singing. This intimacy was paired with complex, 'ambiguous' harmonies and unconventional chord progressions that, while influenced by cool jazz and French impressionism, remained rooted in the traditional syncopation of Afro-Brazilian samba. The lyrical themes reflected the optimistic, apolitical atmosphere of the Juscelino Kubitschek era, focusing on nature, love, and the idyllic life of Rio’s coastal middle class.\n\nAs the music gained international fame through the 1962 Carnegie Hall concert and the global success of 'The Girl from Ipanema,' it briefly manifested as a fad dance. This dance style was characterized by 'soft' knees and a relaxed posture that allowed for subtle hip motions and sideways sways. Choreographically, it was less rigorous than the traditional samba, offering about ten simple step patterns that could be performed solo or in pairs. These included variations of the rumba box step and the nightclub two-step, often embellished with idiosyncratic gestures like clicking fingers or waving one hand at waist level while the other rested on the abdomen. Despite heavy promotion in the mid-1960s, the dance never achieved the enduring status of the music, which remains a foundational pillar of Brazilian identity and a global jazz standard.\n\nThe movement’s peak in Brazil was curtailed by the 1964 military coup, which shifted the cultural focus toward more politically charged music known as MPB (Música Popular Brasileira). However, Bossa Nova found a second home in Japan and Europe, where it continues to be celebrated as a symbol of Brazilian modernism. Today, the genre’s influence persists in contemporary pop, from the drum beats of 1960s rock to 21st-century hits by artists like Billie Eilish and Laufey, proving that the 'new trend' of 1958 has become a timeless global language.",
+  "albums": [
+   {
+    "title": "Canção do Amor Demais",
+    "artist": "Elizeth Cardoso",
+    "year": "1958",
+    "mbid": "70a17cb8-5493-3ce0-94d0-9140aa050f1c",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/70a17cb8-5493-3ce0-94d0-9140aa050f1c",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "verified": true
+   },
+   {
+    "title": "Chega de saudade",
+    "artist": "João Gilberto",
+    "year": "1959",
+    "mbid": "9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "verified": true
+   },
+   {
+    "title": "Getz/Gilberto #2",
+    "artist": "Stan Getz, João Gilberto",
+    "year": "1966",
+    "mbid": "1ae98569-1603-3f38-8bc3-158d9430ff78",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/1ae98569-1603-3f38-8bc3-158d9430ff78",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "verified": true
+   },
+   {
+    "title": "Jazz & Bossa",
+    "artist": "渡辺貞夫",
+    "year": "1967",
+    "mbid": "1041020f-39ab-431a-a2a4-b7a6b26cc150",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/1041020f-39ab-431a-a2a4-b7a6b26cc150",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Jarkko_Toivonen_Jumo_Jazz_Club_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jarkko_Toivonen_Jumo_Jazz_Club_1993.jpg/1280px-Jarkko_Toivonen_Jumo_Jazz_Club_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2420,
+    "height": 1660,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Kotivalo / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJarkko_Toivonen_Jumo_Jazz_Club_1993.jpg",
+    "description": "Finnish samba and bossa nova guitarist Jarkko Toivonen plays at Jumo Jazzclub, Helsinki, Finland in 1992."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-07T17:34:49Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-06T20:14:37Z",
    "soft_fail": []
   },
   "tutorials": [
    {
-    "youtube_id": "xfPzBIe2gRE",
-    "title": "Bosa Nova Line Dance (Dance & teach / Démo & explications / French & English)",
-    "channel": "Stéphane Beauchamp",
+    "youtube_id": "7YFw6YrNCDA",
+    "title": "Bosa Nova   Full Teach",
+    "channel": "Linedancekelowna",
     "level": "general",
-    "pos": 3,
+    "pos": 2,
     "neg": 0,
-    "ratio": 3.0,
+    "ratio": 2.0,
     "evidence": [
-     "Thank you so much for this great Bossa Nova class!",
-     "Hi Stephane You are absolutely amazing with your step by step easy to follow instructions for a total beginner like me. You definitely made sure everything is a"
+     "Love the way you teach so clearly and the repetition really helps to cement it in my old memory.",
+     "Judi, you are the best! Great teaching!! Thank you So much!🎉❤"
     ],
     "lesson_status": "in_review"
    }
@@ -113,6 +173,298 @@
    "samba"
   ]
  },
- "fingerprint": "0d6b2623c78a0821",
- "updated": "2026-12-06"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Bossa Nova originated in the late 1950s in Rio de Janeiro, Brazil, as a 'reformulation' of urban samba. It was driven by middle-class youth in the South Zone, particularly in the Beco das Garrafas alley in Copacabana. The landmark recording was the 1958 album 'Canção do Amor Demais' by Elizeth Cardoso, featuring João Gilberto's revolutionary guitar beat. The movement reached global heights in 1964 with the 'Getz/Gilberto' album, which won multiple Grammy Awards.",
+   "how_it_is_danced": "The dance is performed with 'soft' knees to facilitate a sideways swaying motion and hip movements. It features approximately ten simple step patterns, including a basic 8-beat sequence: step forward, tap, step back, step together, then repeat with the opposite foot. It can be danced solo or as a pair. A signature embellishment involves placing one arm on the belly while waving the other at waist level in the direction of the sway, sometimes accompanied by finger clicks.",
+   "music_and_instruments": "The primary instrument is the nylon-string classical guitar, played fingerstyle to mimic a samba percussion section. The thumb plays the bass (surdo) on beats 1 and 2, while other fingers pluck chords (tamborim) in syncopated patterns. Other key instruments include the piano, drums (often played with brushes), and the cabasa, which provides a steady sixteenth-note pattern. Vocals are typically quiet, nasal, and delivered without heavy vibrato.",
+   "costume_and_setting": "Historically associated with the beach culture and urban apartments of Rio's South Zone (Copacabana and Ipanema). The setting is intimate—nightclubs, small apartments, or quiet lounges—rather than large dance halls. There is no specific traditional costume, as it reflected the modern, casual-chic fashion of the 1950s and 60s Brazilian middle class.",
+   "occasions_and_meaning": "Bossa Nova represented a 'modern' and 'optimistic' Brazilian identity during a period of economic growth. Its lyrics typically focus on light, apolitical themes such as love, women, and the sea. It was a reaction against the melodramatic 'samba-canção' and provided a soundtrack for the 'easy life' of Rio's coastal residents.",
+   "notable_figures": "Key figures include João Gilberto (the 'Papa' of Bossa Nova), Antônio Carlos (Tom) Jobim (composer), and Vinícius de Moraes (lyrist). Other essential artists include Nara Leão, Carlos Lyra, Roberto Menescal, Astrud Gilberto, and Sylvia Telles.",
+   "regional_variants": "While born in Rio, the genre 'grew up' in São Paulo and found significant popularity in Japan, where artists like Lisa Ono and Sadao Watanabe helped create a massive 'Bossa boom.' In Europe, a 'New Bossa' emerged in the 1980s through artists like Sade.",
+   "lineage": "Bossa Nova is a direct descendant of samba, specifically influenced by the minimalist singing of Dick Farney and Lúcio Alves. It evolved into MPB (Música Popular Brasileira) in the mid-1960s and influenced the Tropicalismo movement."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step forward with the left foot",
+    "Tap the right foot",
+    "Step back with the right foot",
+    "Step together with the left foot",
+    "Repeat the sequence starting with the right foot"
+   ],
+   "rhythm": "Syncopated 2/4 or 4/4 time with a swaying, non-swung feel",
+   "formation": "Solo or partner (closed or open position)",
+   "level_notes": "Beginners should focus on the 'soft knee' bounce and the 8-beat walking pattern before adding hip sways."
+  },
+  "claims": [
+   {
+    "text": "Bossa Nova is a stylized simplification of the samba school rhythm for the guitar.",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova"
+   },
+   {
+    "text": "The dance was characterized by soft knees and sideways swaying.",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova"
+   },
+   {
+    "text": "A common 8-beat dance pattern involved stepping forward, tapping, and stepping back.",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova"
+   },
+   {
+    "text": "The term Bossa Nova was used for a 1957 concert featuring Sylvia Telles.",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova"
+   },
+   {
+    "text": "João Gilberto's guitar style mimics specific percussion instruments like the tamborim.",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova"
+   },
+   {
+    "text": "The dance included a signature move with one arm on the belly.",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova"
+   },
+   {
+    "text": "Bossa Nova is considered a living tradition that continues to influence modern pop.",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Canção do Amor Demais",
+    "artist": "Elizeth Cardoso",
+    "year": "1958",
+    "mbid": "70a17cb8-5493-3ce0-94d0-9140aa050f1c",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/70a17cb8-5493-3ce0-94d0-9140aa050f1c",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "verified": true
+   },
+   {
+    "title": "Chega de saudade",
+    "artist": "João Gilberto",
+    "year": "1959",
+    "mbid": "9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/9e4072b4-11c3-3fe6-be4f-4a607bbb94f9",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "verified": true
+   },
+   {
+    "title": "Getz/Gilberto #2",
+    "artist": "Stan Getz, João Gilberto",
+    "year": "1966",
+    "mbid": "1ae98569-1603-3f38-8bc3-158d9430ff78",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/1ae98569-1603-3f38-8bc3-158d9430ff78",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "verified": true
+   },
+   {
+    "title": "Jazz & Bossa",
+    "artist": "渡辺貞夫",
+    "year": "1967",
+    "mbid": "1041020f-39ab-431a-a2a4-b7a6b26cc150",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/1041020f-39ab-431a-a2a4-b7a6b26cc150",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Bossa_nova",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Jarkko Toivonen Jumo Jazz Club 1993.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Jarkko_Toivonen_Jumo_Jazz_Club_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Jarkko_Toivonen_Jumo_Jazz_Club_1993.jpg/1280px-Jarkko_Toivonen_Jumo_Jazz_Club_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2420,
+    "height": 1660,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Kotivalo",
+    "description": "Finnish samba and bossa nova guitarist Jarkko Toivonen plays at Jumo Jazzclub, Helsinki, Finland in 1992.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJarkko_Toivonen_Jumo_Jazz_Club_1993.jpg",
+    "attribution": "Kotivalo / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "60",
+   "meter": "2/4",
+   "rhythm_pattern": "Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2.",
+   "instruments": [
+    "Nylon-string classical guitar",
+    "Piano",
+    "Drums (with brushes)",
+    "Cabasa",
+    "Surdo (simulated on guitar or drum kit)"
+   ],
+   "vocal_style": "Quiet, nasal, intimate, 'canto-falado' (spoken-singing) without vibrato.",
+   "musical_form": "A-B or A-B-A with complex harmonic progressions and jazz-influenced disonances.",
+   "mood_keywords": [
+    "Relaxed",
+    "Sophisticated",
+    "Swaying",
+    "Intimate",
+    "Optimistic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Chega de Saudade",
+     "artist": "João Gilberto"
+    },
+    {
+     "title": "Garota de Ipanema",
+     "artist": "Stan Getz and João Gilberto"
+    }
+   ],
+   "sound_description": "A minimalist, transparent sound dominated by a syncopated nylon-string guitar and whispered vocals, underpinned by a steady, soft percussion groove."
+  },
+  "movement_profile": {
+   "posture": "Relaxed and upright but with 'soft' (slightly bent) knees to allow for fluid movement.",
+   "footwork": "An 8-beat pattern involving forward steps, taps, and 'step-together' or 'replace' steps, often moving in a box or square.",
+   "arms_and_hands": "One arm may be placed on the belly while the other waves at waist level; finger clicking is common.",
+   "hips_and_torso": "Sideways swaying motion with gentle hip sways that follow the syncopated rhythm.",
+   "formation_and_space": "Can be danced solo or in pairs; generally stays in a small footprint (box step).",
+   "partnering": "Can be danced in a loose closed position or side-by-side.",
+   "tempo_feel": "A 'swaying' side-to-side motion, contrasting with the 'front-to-back' feel of jazz.",
+   "signature_moves": [
+    {
+     "name": "Bossa Nova Sway",
+     "description": "A side-to-side hip and torso movement enabled by soft, bouncing knees."
+    },
+    {
+     "name": "The Belly Wave",
+     "description": "One hand on the abdomen while the other waves at waist height in the direction of the step."
+    }
+   ],
+   "levels_and_jumps": "Low levels, no jumps; the dance is grounded and smooth.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid stiff knees, operatic or loud vocalizing if singing along, and 'swinging' the rhythm like traditional jazz."
+  },
+  "episode_brief": {
+   "title_hook": "The Beat that Whispered to the World",
+   "logline": "Discover how a group of Rio students turned a drum circle into a global whisper and a swaying dance craze.",
+   "beats": [
+    "The Beco das Garrafas: A rainy night in a Rio alley where the 'different beat' was born.",
+    "João Gilberto's bathroom: The obsession with finding the perfect guitar syncopation.",
+    "The 1958 breakthrough: Elizeth Cardoso records the first Bossa track.",
+    "The Carnegie Hall debut: Brazil's 'new trend' meets the American jazz elite.",
+    "The Dance Fad: 1960s teenagers in Rio apartments trying the new 'soft knee' box step.",
+    "The Global Legacy: From 'The Girl from Ipanema' to modern lo-fi beats."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Pulse",
+     "goal": "Master the soft-knee bounce",
+     "drills": [
+      "Stationary knee softening on beats 1 and 2",
+      "Adding the side-to-side hip sway",
+      "Finger clicking on the syncopated 'off' beats"
+     ]
+    },
+    {
+     "level": "The Walk",
+     "goal": "Execute the 8-beat basic step",
+     "drills": [
+      "Step forward-tap-step back-together sequence",
+      "The 'Slow Samba Walk' variation",
+      "The Bossa Box (rumba-style adaptation)"
+     ]
+    },
+    {
+     "level": "The Flair",
+     "goal": "Incorporate signature arm gestures",
+     "drills": [
+      "The 'Belly and Wave' arm coordination",
+      "Solo swaying with waist-level hand circles",
+      "Partnered swaying in open position"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Nylon guitar strings vibrating in close-up",
+    "Black and white footage of Ipanema beach in 1960",
+    "The 'Alley of the Bottles' (Beco das Garrafas) neon signs",
+    "Shadows of dancers swaying against an apartment wall"
+   ],
+   "instructor_persona": "A cool, understated Carioca musician who speaks in a calm, rhythmic tone.",
+   "music_cue": "A solo nylon-string guitar playing the 'Chega de Saudade' rhythm pattern."
+  },
+  "connections": [
+   {
+    "name": "Samba",
+    "relation": "parent",
+    "note": "Bossa Nova is a 'simplification and stylization' of the samba school rhythm."
+   },
+   {
+    "name": "Cool Jazz",
+    "relation": "influence",
+    "note": "Influenced the harmonic structures and the relaxed, understated performance style."
+   },
+   {
+    "name": "MPB",
+    "relation": "child",
+    "note": "Música Popular Brasileira evolved from Bossa Nova, adding political and social themes."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side.",
+    "standing_version": "Perform the 8-beat walk at a reduced range, holding a chair for balance during the 'tap' steps.",
+    "tempo_and_range": "Slow the tempo to 50 BPM; focus on gentle hip sways.",
+    "counts": "1-2-3-4 (Step-Tap-Back-Together)",
+    "avoid": [
+     "Rapid weight shifts",
+     "Deep knee bends"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats.",
+    "duration_minutes": "15",
+    "counts": "1-2-3-4",
+    "avoid": [
+     "Complex syncopated guitar theory",
+     "Long periods of stationary listening"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T00:07:00Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/bossa-nova.json"
+ },
+ "fingerprint": "4e72a7a2968b8f5b",
+ "updated": "2026-12-08"
 }

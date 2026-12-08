@@ -2,7 +2,7 @@
  "slug": "cumbia",
  "name": "Cumbia",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:17Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-12-04T19:03:24Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Cumbia. 17th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (HN1PHJE1ZFE)",
      "Title card: Cumbia · Colombia · 17th century to present"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for El Alumbrado, Entrega del Sombrero."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (HN1PHJE1ZFE)",
      "Captions name each signature move as it appears",
      "Formation: Circular; couples move counter-clockwise around the musicians."
     ],
@@ -724,7 +724,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "HN1PHJE1ZFE",
+   "checked_by_vision_model": true,
+   "title": "Cumbia"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -856,8 +860,7 @@
   ]
  },
  "gaps": [
-  "a verified recording to listen to",
-  "a hero video"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
@@ -870,6 +873,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1d504a8e326c9d6ef195f34e6917993ddd085f90b8be54d8110845e2e9d17706",
- "hero_checked": "fail"
+ "input_fingerprint": "d5fc21535d2cf184058c200ce646bd686ef992c02e868a3c0470a13e7272b55e",
+ "hero_checked": "pass"
 }

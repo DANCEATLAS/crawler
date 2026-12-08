@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-extension of the lower back during hip sways"
+        ],
+        "counts": "1, 2, 3, 4, 5, 6",
+        "duration_minutes": "3",
+        "game_version": "Mimic the waves of the sea with arms while doing the 6/8 step."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid head tossing",
+          "Deep knee bends"
+        ],
+        "counts": "1-2-3, 4-5-6",
+        "seated_version": "Perform the shoulder shimmies and rhythmic hand clapping while seated.",
+        "standing_version": "Focus on the 6/8 stepping while holding a chair for balance.",
+        "tempo_and_range": "Reduce the speed of the shimmy to avoid neck strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms are often held out to the sides or used for rhythmic clapping; hands may mimic waves.",
+      "difficulty": "intermediate",
+      "footwork": "Steady rhythmic stepping in place or small traveling steps following the 6/8 pulse.",
+      "formation_and_space": "Usually a circular formation where dancers face inward, or an informal crowd at a celebration.",
+      "hips_and_torso": "Fluid hip swaying combined with rapid, vibrating shoulder shimmies.",
+      "levels_and_jumps": "Mostly low to medium level; no significant jumps.",
+      "partnering": "None; primarily a group social dance.",
+      "posture": "Grounded with slightly bent knees; weight centered over the balls of the feet.",
+      "signature_moves": [
+        {
+          "description": "Rapid alternating forward and back movements of the shoulders.",
+          "name": "Shoulder Shimmy"
+        },
+        {
+          "description": "Rhythmic swinging of the head to throw the hair from side to side.",
+          "name": "Hair Toss"
+        }
+      ],
+      "tempo_feel": "Driving and relentless; the 6/8 meter creates a swinging, bouncy feel.",
+      "what_to_avoid": "Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy."
+    },
+    "music_profile": {
+      "instruments": [
+        "Ney Anban",
+        "Tombak",
+        "Daf",
+        "Darbuka",
+        "Kasure"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "energetic",
+        "festive",
+        "maritime",
+        "rhythmic"
+      ],
+      "musical_form": "Strophic with repetitive rhythmic hooks and instrumental bagpipe solos.",
+      "reference_recordings": [
+        {
+          "artist": "Leila Forouhar",
+          "title": "Jooni Joonom"
+        },
+        {
+          "artist": "Shahrum Kashani",
+          "title": "Dokhtar Bandari"
+        }
+      ],
+      "rhythm_pattern": "DUM-tak-tak-DUM-tak-",
+      "sound_description": "A driving 6/8 percussion bed supports the continuous, reedy drone and trilling melodies of the ney-anban bagpipe.",
+      "tempo_bpm": "100-130",
+      "vocal_style": "High-energy, often call-and-response, sung in Southern Iranian dialects like Achomi or Luri."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain a grounded, slightly knees-bent posture.",
+        "Step on the beat of the 6/8 rhythm, alternating feet.",
+        "Initiate a rapid shimmy in the shoulders while keeping the arms relaxed.",
+        "Incorporate a rhythmic sway of the hips that follows the percussion.",
+        "Add rhythmic hand clapping on the 'and' beats of the 6/8 meter."
+      ],
+      "formation": "Communal circle or informal group gathering.",
+      "level_notes": "Beginners should focus on the 6/8 pulse before attempting the rapid shoulder shimmies.",
+      "rhythm": "6/8 time signature with a heavy emphasis on the first and fourth beats."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c18d54c48ebac07952f8250115695d7e1db85043688b6d1b2ad2e69ef9fca456",
+  "fingerprint": "53570a66119b1c745e40e9a6b0b5092d5d53f9db893f56156e8cd78403314ce2",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +102,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +118,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific footwork sequences that distinguish Bushehri Bandari from Abadani Bandari? Evidence needed: https://en.wikipedia.org/wiki/Bandari_music"
     ]
   },
   "id": "atlas:bandari-dance",
@@ -45,8 +130,18 @@
   ],
   "music_options": [],
   "name": "Bandari dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "91b15ed286215598",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bandari_music",
+      "question": "Are there specific footwork sequences that distinguish Bushehri Bandari from Abadani Bandari?",
+      "source": "https://en.wikipedia.org/wiki/Bandari_music",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate technical instruction for the 'regional_variants' section."
+    }
+  ],
+  "research_file": "research_results/bandari-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +153,8 @@
   "slug": "bandari-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Bandari_music",
-    "https://www.danceus.org/persian-dance/persian-dance-the-struggle-for-identity/"
+    "https://www.wikidata.org/wiki/Q3735422"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

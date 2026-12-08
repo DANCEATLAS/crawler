@@ -1,6 +1,6 @@
 # Cumbia (Colombia) — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; a hero video
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Smooth sliding step forward on the ball of the foot while keeping knees soft and posture erect
 NARRATION: Rhythmic counter-step dragging the rear foot in tempo with the chamador drum beat
-NARRATION: Count it: 1-2-3-5-6-7.
+NARRATION: Count it: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-5-6-7. The meter is 4/4.
+NARRATION: Count: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Binario subdivision with marked accents on 1 and 3, supported by offbeat conga strokes and continuous guiro or guache rasping..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,14 +121,14 @@ NARRATION: Drill: Practice sliding footwork in 4/4 timing at 90 bpm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Circular lateral glide around partner holding skirt height or candle bundle steady
 NARRATION: Drill: Isolate gentle hip swaying over grounded knees
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,13 +141,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid direct physical contact, abrupt upper body jerks, or loss of circular spatial path.
+NARRATION: Teachers of this dance warn against: confusing cumbia with salsa because steps are similar
+NARRATION: Teachers of this dance warn against: not using knees when moving the waist
+NARRATION: Teachers of this dance warn against: shifting entire body instead of just passing the weight during weight transfer
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper body swaying, arm sweeps holding a prop hat or fan, and seated heel-toe tap timing. · For children: The Candle Circle Game: Children dance in a circle avoiding letting the 'hat player' tag their skirts.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic upper body swaying, arm sweeps holding a prop hat or fan, and seated heel-toe tap timing. · For children: The Candle Circle Game: Children dance in a circle avoiding letting the 'hat player' tag their skirts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-5-6-7.
+NARRATION: Count-in: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 95 bpm
@@ -178,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-5-6-7. The meter is 4/4.
+NARRATION: Count: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Binario subdivision with marked accents on 1 and 3, supported by offbeat conga strokes and continuous guiro or guache rasping..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +195,7 @@ NARRATION: Drill: Practice holding skirt hem steady while executing circle glide
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Circular lateral glide around partner holding skirt height or candle bundle steady
@@ -202,7 +205,7 @@ NARRATION: Drill: Execute sombrero sweeping motions in rhythm with chamador beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -215,13 +218,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid direct physical contact, abrupt upper body jerks, or loss of circular spatial path.
+NARRATION: Teachers of this dance warn against: confusing cumbia with salsa because steps are similar
+NARRATION: Teachers of this dance warn against: not using knees when moving the waist
+NARRATION: Teachers of this dance warn against: shifting entire body instead of just passing the weight during weight transfer
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper body swaying, arm sweeps holding a prop hat or fan, and seated heel-toe tap timing. · For children: The Candle Circle Game: Children dance in a circle avoiding letting the 'hat player' tag their skirts.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic upper body swaying, arm sweeps holding a prop hat or fan, and seated heel-toe tap timing. · For children: The Candle Circle Game: Children dance in a circle avoiding letting the 'hat player' tag their skirts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-5-6-7.
+NARRATION: Count-in: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples progress counter-clockwise in a circular pathway around central musicians.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 95 bpm
@@ -252,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-5-6-7. The meter is 4/4.
+NARRATION: Count: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Binario subdivision with marked accents on 1 and 3, supported by offbeat conga strokes and continuous guiro or guache rasping..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,7 +272,7 @@ NARRATION: Drill: Perform complete circular orbits around central drum group
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Candle defense: Woman gently extends lit candle bundle to maintain non-contact boundaries while gliding.
@@ -275,7 +281,7 @@ NARRATION: Drill: Integrate candle positioning and sombrero placement cues
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,13 +294,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid direct physical contact, abrupt upper body jerks, or loss of circular spatial path.
+NARRATION: Teachers of this dance warn against: confusing cumbia with salsa because steps are similar
+NARRATION: Teachers of this dance warn against: not using knees when moving the waist
+NARRATION: Teachers of this dance warn against: shifting entire body instead of just passing the weight during weight transfer
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic upper body swaying, arm sweeps holding a prop hat or fan, and seated heel-toe tap timing. · For children: The Candle Circle Game: Children dance in a circle avoiding letting the 'hat player' tag their skirts.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic upper body swaying, arm sweeps holding a prop hat or fan, and seated heel-toe tap timing. · For children: The Candle Circle Game: Children dance in a circle avoiding letting the 'hat player' tag their skirts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-5-6-7.
+NARRATION: Count-in: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples progress counter-clockwise in a circular pathway around central musicians.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 95 bpm
@@ -333,9 +342,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-5-6-7
-Demonstration: views used by most teachers: back, front; tempo progression: slow → full
-Cues: pie izquierdo atrs; cruza derecho por adelante; abre pie izquierdo
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-and-2-and / 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: romper la bien duro; uno y dos y; pasar el peso; pie izquierdo atrs; cruza derecho por adelante; abre pie izquierdo
+Common mistakes the studied teachers name: confusing cumbia with salsa because steps are similar; not using knees when moving the waist; shifting entire body instead of just passing the weight during weight transfer
 
 Sources (6): https://en.wikipedia.org/wiki/Cumbia_(Colombia); https://www.wikidata.org/wiki/Q723418; https://es.wikipedia.org/wiki/Cumbia_(Colombia); https://fr.wikipedia.org/wiki/Cumbia; https://pt.wikipedia.org/wiki/Cúmbia; https://de.wikipedia.org/wiki/Cumbia

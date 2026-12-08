@@ -1,13 +1,73 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "performed by one or more dancers, men or women, in a free, Caucasian style",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "two men dance in order to win the favour of a woman",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "rapid",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "duduk",
+        "barrel organ"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "upbeat",
+        "energetic",
+        "rapid"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "fast-paced, upbeat style",
+      "sound_description": "A fast-paced, upbeat melody in 6/8 time signature performed with instruments like the duduk and barrel organ.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Performed by one or more dancers, including two men competing for a woman",
+      "level_notes": "not described in sources",
+      "rhythm": "6/8 time signature, fast-paced and upbeat"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "da96fbeb8e56c8178226c62baa40d2dfa58a704e6a8463363e5dd412266303c7",
+  "fingerprint": "6ccf8c1ffc04b31cd0b73ff77109e50c575ab8e9a20e45e52ab8411727a7adce",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +75,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +92,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact footwork counts and spatial patterns do regional ensemble instructors use when teaching Shalakho? Evidence needed: Fieldwork documentation or masterclass instructional videos from Caucasian dance academies."
     ]
   },
   "id": "atlas:shalakho",
@@ -45,8 +104,18 @@
   ],
   "music_options": [],
   "name": "Shalakho",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "13c7c1350267dfa2",
+      "next_evidence": "Fieldwork documentation or masterclass instructional videos from Caucasian dance academies.",
+      "question": "What exact footwork counts and spatial patterns do regional ensemble instructors use when teaching Shalakho?",
+      "source": "https://en.wikipedia.org/wiki/Shalakho",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise interactive teaching modules and movement profiles."
+    }
+  ],
+  "research_file": "research_results/shalakho.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +126,8 @@
   },
   "slug": "shalakho",
   "sources": [
-    "https://natakallam.com/blog/armenian-folk-dance/",
-    "https://en.wikipedia.org/wiki/Armenian_dance"
+    "https://en.wikipedia.org/wiki/Shalakho",
+    "https://www.wikidata.org/wiki/Q1588781"
   ],
   "state": "researching",
   "video_evidence": []

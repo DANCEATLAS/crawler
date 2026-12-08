@@ -1,0 +1,156 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex Emakhuwa lyrics (use simplified sounds)",
+          "Long periods of kneeling on hard surfaces"
+        ],
+        "counts": "4-count sways",
+        "duration_minutes": "10",
+        "game_version": "A 'statue' game where children must move only their top half when the drums play and freeze when they stop."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid head movements",
+          "Deep kneeling if knee issues exist (use chairs)"
+        ],
+        "counts": "Simple 1-2 side-to-side sways.",
+        "seated_version": "The dance is naturally suited for seniors as it was traditionally performed while kneeling; it can be easily adapted to a chair while focusing on the torso sways.",
+        "standing_version": "Focus on the upper body movements while keeping feet planted for stability.",
+        "tempo_and_range": "Reduce the range of the torso sway to maintain balance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "Traditionally none (kneeling); modern versions involve moving the whole body",
+      "formation_and_space": "Groups of 15-20 women in a collective formation",
+      "hips_and_torso": "Rhythmic movement of the top halves of the body; torso undulation",
+      "levels_and_jumps": "Primarily low level (kneeling) or ground-level standing; no jumps described",
+      "partnering": "None; group synchronization",
+      "posture": "Traditionally kneeling; modern versions involve standing with an upright but fluid upper body",
+      "signature_moves": [
+        {
+          "description": "The traditional method of dancing while kneeling, moving only the upper half of the body.",
+          "name": "Kneeling Torso Sway"
+        }
+      ],
+      "tempo_feel": "Rhythmic and steady",
+      "what_to_avoid": "Moving the lower body during the traditional kneeling sections"
+    },
+    "music_profile": {
+      "instruments": [
+        "Ad-duff (flat tambourine-like drums)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "celebratory",
+        "rhythmic",
+        "devotional",
+        "communal"
+      ],
+      "musical_form": "Oral transmission; songs composed by group poets",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic accompaniment by four flat tambourine-like drums",
+      "sound_description": "The sound is dominated by the collective voices of 15-20 women singing in harmony or call-and-response, punctuated by the sharp, rhythmic striking of four flat tambourines.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Choral singing with lead singers; lyrics in Emakhuwa, Arabic, or Portuguese"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Kneel on the ground with a straight back",
+        "Sway the upper torso rhythmically from side to side",
+        "Incorporate head tilts synchronized with the torso movement",
+        "Sing in call-and-response while maintaining the torso rhythm",
+        "Transition to standing (modern variant) while maintaining upper body undulation"
+      ],
+      "formation": "Group of 15-20 women, often in lines or a semi-circle",
+      "level_notes": "Beginners start with the kneeling upper-body movements to master the isolation of the torso from the hips.",
+      "rhythm": "Steady, driven by four flat tambourine drums"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "ecc880f3fb441b8fb1164153e00bb9e24cce881a4e2859a7d55be814a8307952",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'social or political themes' found in modern Tufo lyrics? Evidence needed: https://pt.wikipedia.org/wiki/Tufo_(dança)"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific rhythmic patterns played on the four ad-duff drums? Evidence needed: https://en.wikipedia.org/wiki/Tufo_(dance)"
+    ]
+  },
+  "id": "atlas:tufo-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Tufo",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6f4cc9c40959b59f",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tufo_(dance)",
+      "question": "What are the specific rhythmic patterns played on the four ad-duff drums?",
+      "source": "https://en.wikipedia.org/wiki/Tufo_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical accompaniment for teaching, as the sources only describe the instruments generically."
+    },
+    {
+      "domain": "research",
+      "id": "aaafcf99dbb0f9a2",
+      "next_evidence": "https://pt.wikipedia.org/wiki/Tufo_(dança)",
+      "question": "What are the specific 'social or political themes' found in modern Tufo lyrics?",
+      "source": "https://pt.wikipedia.org/wiki/Tufo_(dança)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the teaching material respects the contemporary cultural relevance and meaning of the dance."
+    }
+  ],
+  "research_file": "research_results/tufo-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "tufo-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tufo_(dance)",
+    "https://www.wikidata.org/wiki/Q7851509",
+    "https://pt.wikipedia.org/wiki/Tufo_(dança)"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

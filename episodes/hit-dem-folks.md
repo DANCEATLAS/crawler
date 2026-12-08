@@ -1,6 +1,6 @@
 # Hit Dem Folks — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
@@ -116,7 +116,7 @@ NARRATION: Step 1: Cross arms twice in front of the body
 NARRATION: Step 2: Raise arms in a 'U' shape
 NARRATION: Footwork from the sources: lifts one leg during the signature hit
 NARRATION: Drill: Cross arms twice smoothly in front of the chest
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -184,7 +184,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Cross arms twice in front of the body
 NARRATION: Step 2: Raise arms in a 'U' shape
 NARRATION: Drill: Bend arms inward toward the chest
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -254,7 +254,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Bend arms inward toward the center of the body into a flexing pose
 NARRATION: Step 2: Lift one leg simultaneously with the inward arm bend on the specific beat
 NARRATION: Drill: Execute Hit Dem Folks consecutively with varied phrasing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -321,9 +321,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 135 tutorial(s) of the street-urban family studied · videos studied: 135
+Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; cross; jump at the same time; play with your arms; hit other people
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
 
 Sources (2): https://en.wikipedia.org/wiki/Hit_Dem_Folks; https://www.wikidata.org/wiki/Q110921126

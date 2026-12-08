@@ -1,6 +1,6 @@
 # French Cancan — episode pack
 
-*Status: complete · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A veteran 'Meneuse de Revue' who demands military precision and infectious joy.

@@ -2,7 +2,7 @@
  "slug": "conga-line",
  "name": "Conga line",
  "pack_version": "e2",
- "built_at": "2026-12-06T20:49:16Z",
+ "built_at": "2026-12-08T02:55:08Z",
  "researched_at": "2026-12-03T12:37:03Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Conga line. 20th century (1930s craze)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (BiaPJOX0Cas)",
      "Title card: Conga line · Cuba · 20th century (1930s craze)"
     ],
     "music": "theme (30 s)"
@@ -114,7 +114,7 @@
      "Watch for One-Two-Three-Kick, Arrollado."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (BiaPJOX0Cas)",
      "Captions name each signature move as it appears",
      "Formation: Single-file line moving in a winding zig-zag or open serpentine circle through space."
     ],
@@ -719,7 +719,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "BiaPJOX0Cas",
+   "checked_by_vision_model": true,
+   "title": "Conga-Comparsa Dance Routine - Grupo BanRara - Havana Cuba 2013"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -796,8 +800,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "213 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 213,
+  "source": "218 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 218,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -808,16 +812,16 @@
   "cues": [
    "1-2-3-4",
    "1-2-3",
-   "1 2 3 4",
-   "1-2-3-4-5-6-7-8",
-   "putar",
    "hop back",
-   "5-6-7-8",
    "1 2 3 4 5 6",
-   "step together step",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
    "hajmo zajedno",
-   "kanan",
-   "kiri"
+   "remate",
+   "step together step",
+   "up knee"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -833,7 +837,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -846,6 +849,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a423706c4e69b04dc0e116b5f19f5d267aaf33ddde3c421b273ab78e14a4c0eb",
- "hero_checked": "fail"
+ "input_fingerprint": "ded0cafcde7e7c75c32e7cea81d456cf3661d358f75eeda20256ba040dba033b",
+ "hero_checked": "pass"
 }

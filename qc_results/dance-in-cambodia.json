@@ -1,0 +1,125 @@
+{
+ "slug": "dance-in-cambodia",
+ "qc_at": "2026-12-08T00:28:48Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 9.55,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Dance in Cambodia"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "77"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "145"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1960s Phnom Penh, choreographers created new folk dances for the stage while "
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "595"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3270"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "8/8 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Cambodia"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Southeast Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "codified"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"royal-ballet-cambodia\", \"score\": 1.0, \"via_alias\": \"Robam Preah Reach Trop\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 7,
+  "is_a_dance": false,
+  "factual_doubt": [],
+  "harm_or_disreset": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "reject",
+  "notes": "Subject is a national dance culture/tradition category ('Dance in Cambodia'), not an individual dance form. Fails is_a_dance criterion."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "royal-ballet-cambodia",
+  "score": 1.0,
+  "via_alias": "Robam Preah Reach Trop"
+ },
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "not_duplicate",
+  "judge_score=9.55",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 8,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-07T22:59:51Z"
+}

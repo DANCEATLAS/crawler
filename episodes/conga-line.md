@@ -1,8 +1,8 @@
 # Conga line — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic percussionist and dance historian who combines carnival enthusiasm with rhythmic clarity.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythmic Snake: How a Cuban Street Parade Conquered the World
 NARRATION: This is Conga line. 20th century (1930s craze).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (BiaPJOX0Cas)
 ON SCREEN: Title card: Conga line · Cuba · 20th century (1930s craze)
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is executed in a marching single-file line or open circular
 NARRATION: Participants place their hands on the shoulders or waist of the person directly ahead.
 NARRATION: Dancers advance in a binary 4/4 meter using three rhythmic shuffle steps on the beat, followed by an accented lateral leg lift or side kick on the fourth count (notated musically as a sixteenth note anticipating the fourth beat).
 NARRATION: Watch for One-Two-Three-Kick, Arrollado.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (BiaPJOX0Cas)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Single-file line moving in a winding zig-zag or open serpentine circle through space.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -323,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The conga originated as an open-air street processional performed during carnival season, Corpus Christi, and Sunday gatherings. Dancers historically dressed in vibrant comparsa festival attire. Following its introduction to New York by Eliseo Grenet in 1936 and its staging at Manhattan's La Conga nightclub on Broadway and 51st Street around 1929, the conga moved into indoor ballrooms, nightclubs, and private social events worldwide.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'BiaPJOX0Cas', 'checked_by_vision_model': True, 'title': 'Conga-Comparsa Dance Routine - Grupo BanRara - Havana Cuba 2013'}
 Images: 2 licensed — U.S. Navy photo by Mass Communication Specialist 2nd Class Derek J. Hurder / Wikimedia Commons / Public domain (Public domain); Stefan Oemisch / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:NärCon Sommar 2025 - conga line of furries.webm — https://upload.wikimedia.org/wikipedia/commons/0/01/N%C3%A4rCon_Sommar_2025_-_conga_line_of_furries.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Comparsa en Carnaval de Veracruz 2020.webm — https://upload.wikimedia.org/wikipedia/commons/5/5f/Comparsa_en_Carnaval_de_Veracruz_2020.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; File:Comparsa cantando, bailando y tocando en el Carnaval de Villa Rivero.webm — https://upload.wikimedia.org/wikipedia/commons/9/91/Comparsa_cantando%2C_bailando_y_tocando_en_el_Carnaval_de_Villa_Rivero.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Serpentine line moving through crowds, Close-ups of syncopated conga drum hands, Vintage Hollywood dance film reels
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
+Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
+Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
 
 Sources (5): https://en.wikipedia.org/wiki/Conga_line; https://www.wikidata.org/wiki/Q1474245; https://es.wikipedia.org/wiki/Conga_(baile); https://de.wikipedia.org/wiki/Conga_(Tanz); https://it.wikipedia.org/wiki/Conga_(danza)

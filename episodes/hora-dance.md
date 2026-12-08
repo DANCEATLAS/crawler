@@ -1,8 +1,8 @@
 # Hora (dance) — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, warm Balkan dance ethnographer who emphasizes communal connection and rhythm.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Circle That Unites the Balkans
 NARRATION: This is Hora (dance). 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (YGoOK5K4AsI)
 ON SCREEN: Title card: Hora (dance) · Romania · 19th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Movement mechanics and spatial patterns differ widely across regions 
 NARRATION: In the Romanian and Moldovan horă, dancers hold hands in a large open or closed circle, stepping diagonally forward and back as the entire circle rotates counterclockwise.
 NARRATION: A common sequence features three steps forward followed by one step back.
 NARRATION: Watch for Hora Spiral, Chair Lift.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (YGoOK5K4AsI)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Large closed or open circle moving counterclockwise or clockwise, spiraling inner loops, or serpentine open lines
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Hold hands or interlock arms in a large circle formation
 NARRATION: Step diagonally forward to the left with the right foot
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4 and-5-6-7-8-9-10-11-12.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/8, or complex Balkan additive meters.
+NARRATION: Count: 1-2-3-4 and-5-6-7-8-9-10-11-12. The meter is 2/4, 3/8, or complex Balkan additive meters.
 NARRATION: Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Hold hands or interlock arms in a large circle formation
 NARRATION: Step 2: Step diagonally forward to the left with the right foot
 NARRATION: Footwork from the sources: Three steps forward diagonally followed by one step back, or sequences ranging from 3-8 steps forward and 1-6 steps back
 NARRATION: Drill: Practice holding hand-to-hand connections in a stationary line
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 and-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Follow with the left foot
@@ -133,7 +133,7 @@ NARRATION: Step 4: Step back with the right foot
 NARRATION: Drill: Execute three steps forward diagonally to the left
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 and-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,13 +146,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking grip in fast lines or pulling down on neighbors' shoulders.
+NARRATION: Teachers of this dance warn against: mixing up the irregular beats and directional changes
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 and-5-6-7-8-9-10-11-12.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -183,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/8, or complex Balkan additive meters.
+NARRATION: Count: 1-2-3-4 and-5-6-7-8-9-10-11-12. The meter is 2/4, 3/8, or complex Balkan additive meters.
 NARRATION: Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +194,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Follow with the left foot to reset position while moving counterclockwise
 NARRATION: Drill: Travel continuously counterclockwise in a tight circle
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 and-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hora Spiral: The leader pulls the open line into a winding concentric spiral that tightens before unwinding.
@@ -205,7 +206,7 @@ NARRATION: Drill: Transition smooth footwork as tempo gradually accelerates
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 and-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,13 +218,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking grip in fast lines or pulling down on neighbors' shoulders.
+NARRATION: Teachers of this dance warn against: mixing up the irregular beats and directional changes
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 and-5-6-7-8-9-10-11-12.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large closed or open circle moving counterclockwise or clockwise, spiraling inner loops, or serpentine open lines
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -254,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/8, or complex Balkan additive meters.
+NARRATION: Count: 1-2-3-4 and-5-6-7-8-9-10-11-12. The meter is 2/4, 3/8, or complex Balkan additive meters.
 NARRATION: Rhythm pattern: Three steps forward, one step back, or limping triple gait transitioning to brisk duple meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,10 +267,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step back with the right foot
 NARRATION: Step 2: Follow with the left foot to reset position while moving counterclockwise
 NARRATION: Drill: Lead an open line into an inward spiral and unwind it
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 and-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hora Spiral: The leader pulls the open line into a winding concentric spiral that tightens before unwinding.
@@ -277,7 +279,7 @@ NARRATION: Drill: Perform complex Bulgarian regional footwork counts (7 steps fo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 and-5-6-7-8-9-10-11-12 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -289,13 +291,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid breaking grip in fast lines or pulling down on neighbors' shoulders.
+NARRATION: Teachers of this dance warn against: mixing up the irregular beats and directional changes
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm-holding connections and tap foot sequence (three steps forward tap, one step back tap) while seated in a supportive circle. · For children: Create a spinning spiral game where the lead dancer winds the group into a snail shape and unwinds them without breaking hands. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4 and-5-6-7-8-9-10-11-12.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large closed or open circle moving counterclockwise or clockwise, spiraling inner loops, or serpentine open lines
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -324,7 +327,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'YGoOK5K4AsI', 'checked_by_vision_model': True, 'title': 'Horă (dans popular românesc) - Ansamblul Dionisos'}
 Images: 4 licensed — Wikimedia Commons / Public domain (Public domain); Chajeshukarie (talk) / Wikimedia Commons / Public domain (Public domain); Ivan Mrkvička / Wikimedia Commons / Public domain (Public domain); Auteur anonyme - éditeur inidentifiable / Wikimedia Commons / Public domain (Public domain)
 Footage: The Blessing | Elevation Worship | Worship Flag Dance | Feat. June From Passion Flag — https://archive.org/details/the-blessing-elevation-worship-worship-flag-dance-feat.-june-from-passion-flag-360p; Hora Dance of Israel — https://archive.org/details/dni.ncaa.ICCR-1340-VHS; Zavilo Se Vito Horo [ 2020: 2021] [ Www. Etoile. App] — https://archive.org/details/zavilo-se-vito-horo-2020-2021-www.-etoile.-app; Hora Brasovului by Ciprian Porumbescu — https://archive.org/details/youtube-HoE3_IXonlo
 Motifs: Interlocked hands moving against open village backgrounds, Overhead shots of human circles spiraling inward, Dynamic close-ups of accordion keys and pan pipes
@@ -334,9 +337,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 213 tutorial(s) of the folk-circle family studied · videos studied: 213
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; putar; hop back; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno; kanan; kiri
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4 and-5-6-7-8-9-10-11-12
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: one two three four and; five six seven eight; nine ten eleven twelve
+Common mistakes the studied teachers name: mixing up the irregular beats and directional changes
 
 Sources (5): https://en.wikipedia.org/wiki/Hora_(dance); https://www.wikidata.org/wiki/Q653485; https://es.wikipedia.org/wiki/Hora_(baile); https://fr.wikipedia.org/wiki/Hora_(danse); https://de.wikipedia.org/wiki/Horo_(Tanz)

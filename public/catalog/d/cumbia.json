@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cumbia",
  "name": "Cumbia",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CO"
@@ -44,6 +44,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
   "wikidata_qid": "Q723418",
   "unesco": false,
+  "hero_video_youtube_id": "HN1PHJE1ZFE",
+  "video_stack": [
+   {
+    "youtube_id": "HN1PHJE1ZFE",
+    "role": "hero",
+    "title": "Cumbia",
+    "channel": "Alcaldía de Barranquilla",
+    "hd": true
+   },
+   {
+    "youtube_id": "pTqJ7yQfhRM",
+    "role": "rendition",
+    "title": "Pollera Colora - Cumbia colombiana",
+    "channel": "Danzas Sikioui",
+    "hd": true
+   },
+   {
+    "youtube_id": "57Z7uoXzJ8w",
+    "role": "rendition",
+    "title": "Cumbia, Colombia- América Baila",
+    "channel": "América Baila dance company",
+    "hd": false
+   },
+   {
+    "youtube_id": "7wym8B6nsx8",
+    "role": "rendition",
+    "title": "Cumbia Colombiana",
+    "channel": "Quilla Latín Dance",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "schema_version": "imgsig-v1",
    "status": "pending",
@@ -170,9 +201,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-05T20:11:17Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-08T00:34:51Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -514,14 +546,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
@@ -641,15 +667,73 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "HN1PHJE1ZFE",
+   "url": "https://www.youtube.com/watch?v=HN1PHJE1ZFE",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "outdoor paved plaza next to a body of water with palm trees and cityscape in the background",
+    "dancers": "mixed group of dancers (several couples of men and women) plus female backing singers and male musicians",
+    "formation_and_space": "group dancing in a circular or semi-circular formation, partners facing each other and moving around in proximity",
+    "posture": "upright posture with torso slightly inclined toward partners, natural knee bounce",
+    "footwork": "short sliding and stepping patterns on the beat, footwork details are largely obscured by long skirts",
+    "arms_and_hands": "women hold white and red tiered ruffled skirts and bundles of candles; men hold sombreros vueltiaos in one hand and extend arms toward partners",
+    "hips_and_torso": "gentle hip motion and torso turning as partners circle each other",
+    "partnering": "uncoupled interaction with no physical contact, facing and circling each other with flirtatious gestures",
+    "levels_jumps_turns": "frequent spinning turns of women in wide skirts and occasional playful ducking or pivoting by men",
+    "costume_and_props": "men wear white shirts with red vertical embroidery details, white trousers, red sashes, red neckerchiefs, and sombreros vueltiaos; women wear red-and-white checked and ruffled traditional dresses with floral hair ornaments and large hoop earrings; backing singers wear patterned dresses with yellow or red head wraps; props include lit candles and sombreros vueltiaos",
+    "cannot_infer": "exact footwork details are obscured by the wide ruffled skirts of the women; audio contains heavy wind and music mixing that makes specific acoustic identification of every percussion instrument uncertain",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "drum",
+      "maracas",
+      "shaker"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 14,
+      "end_s": 22,
+      "what": "dancers raise sombreros and skirts high overhead in a circular group pose while smiling at the camera"
+     },
+     {
+      "start_s": 50,
+      "end_s": 60,
+      "what": "couples circle each other with partners holding skirts wide and waving sombreros near each other's faces"
+     },
+     {
+      "start_s": 141,
+      "end_s": 150,
+      "what": "men guide women in spinning turns while holding sombreros aloft behind their partners"
+     },
+     {
+      "start_s": 248,
+      "end_s": 257,
+      "what": "couples raise bundles of white candles high in one hand while twirling their partners with the other"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cumbia.json"
  },
- "fingerprint": "3c16214b6cbe4a5e",
- "updated": "2026-12-06"
+ "fingerprint": "1f98b68262d13138",
+ "updated": "2026-12-08"
 }

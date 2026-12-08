@@ -1,8 +1,8 @@
 # Schuhplattler — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A traditionalist Bavarian dance master emphasizing precision and cultural heritage.
@@ -140,11 +140,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: leaning forward or to the sides instead of keeping core strong and centered
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2 / 1-2-3.
@@ -214,11 +214,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: leaning forward or to the sides instead of keeping core strong and centered
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2 / 1-2-3.
@@ -287,11 +287,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: leaning forward or to the sides instead of keeping core strong and centered
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated arm swinging and thigh tapping to reduced tempo music · For children: Simplified circle game with clapping and gentle foot stomps (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2 / 1-2-3.
@@ -333,9 +333,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 4 tutorial(s) of this dance studied · videos studied: 4
+Source: 5 tutorial(s) of this dance studied · videos studied: 5
 Counting: 1-2 / 1-2-3
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: lembrando que batida no p  sempre na sola do p; 1-2-3-4-5-6-7-8; eins zwei drei; thigh's and feet only; if you still don't know how to do it repeat the video
+Cues: lembrando que batida no p  sempre na sola do p; thigh's and feet only; if you still don't know how to do it repeat the video; 1-2-3-4-5-6-7-8; eins zwei drei; stomp lift; keep your balance; core strong
+Common mistakes the studied teachers name: leaning forward or to the sides instead of keeping core strong and centered
 
 Sources (7): https://en.wikipedia.org/wiki/Schuhplattler; https://www.wikidata.org/wiki/Q254866; https://de.wikipedia.org/wiki/Schuhplattler; https://es.wikipedia.org/wiki/Schuhplattler; https://fr.wikipedia.org/wiki/Schuhplattler; https://it.wikipedia.org/wiki/Schuhplattler; https://archive.org/details/ERIC_ED286362

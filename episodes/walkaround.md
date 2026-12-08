@@ -1,6 +1,6 @@
 # walkaround — episode pack
 
-*Status: draft · built 2026-12-06 · judge 9.45 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 9.45 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -118,7 +118,7 @@ NARRATION: Step 1: Stand from semicircle formation upon musical cue
 NARRATION: Step 2: Execute Juba body-patting (clapping and slapping body in 2/4 or 4/4 time)
 NARRATION: Footwork from the sources: Elaborate solo dance steps performed in 16-bar segments downstage.
 NARRATION: Drill: Practice hand clapping in fast 2/4 meter
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -188,7 +188,7 @@ NEEDS: tempo
 NARRATION: Step 1: Retreat back to semicircle while next soloist steps downstage
 NARRATION: Step 2: Break ranks with entire troupe to dance ensemble section
 NARRATION: Drill: Step downstage from semicircle formation on count
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -259,7 +259,7 @@ NEEDS: tempo
 NARRATION: Step 1: Retreat back to semicircle while next soloist steps downstage
 NARRATION: Step 2: Break ranks with entire troupe to dance ensemble section
 NARRATION: Drill: Perform complex footwork while maintaining call-and-response dynamics
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 135 tutorial(s) of the street-urban family studied · videos studied: 135
+Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; cross; jump at the same time; play with your arms; hit other people
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
 
 Sources (3): https://en.wikipedia.org/wiki/Walkaround; https://www.wikidata.org/wiki/Q7962157; https://fr.wikipedia.org/wiki/Walkaround

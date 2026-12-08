@@ -1,9 +1,9 @@
 {
  "slug": "bele",
- "qc_at": "2026-11-22T19:59:14Z",
+ "qc_at": "2026-12-08T00:28:46Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 9.25,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['ceremon', 'trance', 'funeral', 'ancestor']"
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon', 'trance', 'funeral', 'ancestor'] read=open"
   }
  ],
  "judge": {
@@ -103,14 +103,13 @@
   "verdict": "publish",
   "notes": "An excellent, well-researched profile. It accurately captures the cultural nuance of the 'coup de main' and the technical specifics of the tanbou bèlè. The distinction between regional variants is handled with appropriate care."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "sacred_handled",
-  "judge_score=9.25",
-  "sacred"
+  "judge_score=9.25"
  ],
  "citation": {
   "claims": 6,

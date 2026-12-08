@@ -1,8 +1,8 @@
 # Comic ballet — episode pack
 
-*Status: draft · built 2026-12-06 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An articulate dance historian and ballet master specializing in European court spectacles and classical narrative repertory.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Court of Comedy: 1581 and the Birth of Comic Ballet
 NARRATION: This is Comic ballet. 16th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (JfZRX-DNlqI)
 ON SCREEN: Title card: Comic ballet · France · 16th century to present
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (JfZRX-DNlqI)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -273,7 +273,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'JfZRX-DNlqI', 'checked_by_vision_model': False, 'title': 'Ballet Dances|Ballet Opera|Introduction to Ballet for beginers| Ballet Dancers | බැලට් නර්තනය'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: The Grand Salle of the Petit Bourbon in 1581, Allegorical depictions of Circe and mythological figures, Classical theatrical stages and ornate comic ballet costumes
@@ -286,6 +286,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
+Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core
 
 Sources (2): https://en.wikipedia.org/wiki/Comic_ballet; https://www.wikidata.org/wiki/Q5151780
