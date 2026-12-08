@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zeibekiko",
  "name": "Zeibekiko",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -83,6 +83,17 @@
     "channel": "GREEK S DANCE",
     "level": "general",
     "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "Oor6utsdtDo",
+    "title": "ΖΕΪΜΠΈΚΙΚΟ / Zeibekiko Greek Dance Class",
+    "channel": "GREEK S DANCE",
+    "level": "general",
+    "pos": 0,
     "neg": 0,
     "ratio": 0.5,
     "evidence": [],
@@ -297,20 +308,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
-   "signature_moves": "performance",
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -433,6 +436,147 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "phzD_CBCzmQ",
+   "url": "https://www.youtube.com/watch?v=phzD_CBCzmQ",
+   "title": "Βασικά Βήματα Ζεϊμπέκικου",
+   "channel": "Χριστούγεννα Ηλιούπολη 2020",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "Greek",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Teacher introduces basic steps for zeibekiko"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Counting and stepping in place without a pivot"
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "Demonstrating steps moving around a center point"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "breakdown",
+     "note": "Learning cross steps alternating left and right"
+    },
+    {
+     "t": "7:58",
+     "seconds": 478,
+     "segment": "music_practice",
+     "note": "Practicing with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Walking forward with crossings",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "description": "Walking forward, crossing right and left alternately; Arms open and moving naturally",
+     "t": "0:48",
+     "seconds": 48
+    },
+    {
+     "name": "Cross steps (stauromata) alternating",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "description": "Cross steps right-left and left-right; Arms open, rotating slightly",
+     "t": "1:49",
+     "seconds": 109
+    },
+    {
+     "name": "Cross step with stamp (stauroma me xtypima)",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "description": "Cross step ending with a stamp on 4; Arms slightly bent, body follows the stamp",
+     "t": "2:04",
+     "seconds": 124
+    },
+    {
+     "name": "Cross step starting with left foot",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "description": "Cross step starting with left foot over right; Arms open wide",
+     "t": "2:23",
+     "seconds": 143
+    },
+    {
+     "name": "Cross step with skip (skipsimo)",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "description": "Cross steps with a skip/hop element; Arms moving freely",
+     "t": "4:02",
+     "seconds": 242
+    },
+    {
+     "name": "Cross step with hands behind back",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "description": "Cross steps; Hands placed behind the back",
+     "t": "4:46",
+     "seconds": 286
+    }
+   ],
+   "cues": [
+    "1-2-3-4-5-6-7-8-9"
+   ],
+   "images": [
+    "glissandro"
+   ],
+   "common_mistakes": [
+    "losing the center reference point"
+   ],
+   "teacher_style": "The teacher breaks down basic steps slowly, demonstrating from the back with a dumbbell as a visual reference point. He encourages practice and explains how to add variations step by step.",
+   "distinctive_method": "Using a small physical object (a dumbbell) on the floor as a visual center point for spatial orientation during solo footwork.",
+   "what_works": [
+    "using a dumbbell as a physical marker to keep orientation",
+    "verbal counting along with the movement"
+   ],
+   "what_hinders": [
+    "frequent facing away from the camera during detailed steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 39,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates stepping in place while counting out loud",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 48,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Teacher walks in a circle around a dumbbell placed on the floor",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "precise foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.55,
+    "from_s": 10,
+    "to_s": 490,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -491,11 +635,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/zeibekiko.json"
  },
- "fingerprint": "d5e9e88882ae89cd",
+ "fingerprint": "fb6af3305342463f",
  "updated": "2026-12-08"
 }

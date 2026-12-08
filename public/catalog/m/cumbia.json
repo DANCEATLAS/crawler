@@ -5,15 +5,19 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 16,
-  "missing": 13
+  "held": 9,
+  "one_witness": 12,
+  "missing": 8
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Cumbia",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -49,9 +53,13 @@
     80
    ],
    "measured": [
-    97.7
+    92.0,
+    93.9,
+    97.7,
+    110.0,
+    115.8
    ],
-   "say_otherwise": 1
+   "say_otherwise": 4
   },
   "meter": {
    "state": "one witness",
@@ -100,13 +108,17 @@
    ]
   },
   "beat_grids": {
-   "state": "one witness",
-   "value": 1,
+   "state": "held",
+   "value": 5,
    "witnesses": [
-    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+    "a measure of the sound of 5 recordings by 5 performers (AcousticBrainz)"
    ],
    "recordings": [
-    "457e5e59-64ba-4df9-b2f1-b0cc2a3b9cd5"
+    "457e5e59-64ba-4df9-b2f1-b0cc2a3b9cd5",
+    "d5e374e3-dea7-4046-be8e-25e9e0389dd1",
+    "57e56b88-256b-4ce8-94ae-e0be71880493",
+    "d21a65fa-7287-41ea-8ee0-950a83ab801c",
+    "4c188382-eb95-43f4-9ae3-ebb8fe02f468"
    ]
   }
  },
@@ -136,16 +148,20 @@
    ]
   },
   "key_and_mode": {
-   "state": "one witness",
+   "state": "held",
    "value": {
-    "major": 1,
-    "minor": 0,
+    "major": 3,
+    "minor": 2,
     "keys": {
-     "G# major": 1
+     "G# major": 1,
+     "D minor": 1,
+     "F minor": 1,
+     "A# major": 1,
+     "C major": 1
     }
    },
    "witnesses": [
-    "a measure of the sound of 1 recordings (AcousticBrainz)"
+    "a measure of the sound of 5 recordings (AcousticBrainz)"
    ]
   },
   "harmony": {
@@ -164,29 +180,339 @@
    ]
   },
   "length": {
-   "state": "one witness",
+   "state": "held",
    "value": {
     "shortest": 173,
-    "middle": 173,
-    "longest": 173
+    "middle": 196,
+    "longest": 223
    },
    "witnesses": [
-    "the length of 1 real recordings"
+    "the length of 5 real recordings"
    ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Mi niña mujer",
+     "by": "Los Ángeles Azules",
+     "year": "1996",
+     "wikidata": "Q87250687",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mal de Amores",
+     "by": "Becky G",
+     "year": null,
+     "wikidata": "Q109255547",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Pachuco",
+     "by": "Kumbia Kings",
+     "year": "1991",
+     "wikidata": "Q7122074",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Parece Que Va a Llover",
+     "by": "Kumbia All Starz",
+     "year": "2007",
+     "wikidata": "Q7136619",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Por Ti Baby",
+     "by": "Kumbia All Starz",
+     "year": "2008",
+     "wikidata": "Q7229904",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Que Levante La Mano",
+     "by": "Américo",
+     "year": "2002",
+     "wikidata": "Q7269698",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Todavía",
+     "by": "Cruz Martínez",
+     "year": "2009",
+     "wikidata": "Q7812134",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Traicionera",
+     "by": "Américo",
+     "year": "2009",
+     "wikidata": "Q941566",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Blanco y Negro",
+     "by": "Kumbia All Starz",
+     "year": "2013",
+     "wikidata": "Q65058476",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Chiquilla",
+     "by": "Kumbia All Starz",
+     "year": "2006",
+     "wikidata": "Q5101758",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cumbia sobre el mar",
+     "by": "Rafael Mejia Romaní",
+     "year": "1962",
+     "wikidata": "Q113835039",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "El amor de mi vida",
+     "by": "Los Ángeles Azules",
+     "year": "2023",
+     "wikidata": "Q122814178",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La cumbia del coronavirus",
+     "by": "Mister Cumbia",
+     "year": "2020",
+     "wikidata": "Q90265761",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mami Anoche No Dormí",
+     "by": "Kumbia All Starz",
+     "year": "2007",
+     "wikidata": "Q6745632",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Na Na Na (Dulce Niña)",
+     "by": "Kumbia Kings",
+     "year": "2005",
+     "wikidata": "Q6956424",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cumbia sampuesana",
+     "by": "Los Gaiteros de San Jacinto",
+     "year": "1952",
+     "wikidata": "Q139763368",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Doy el primer paso",
+     "by": "Carlos Vives",
+     "year": "2017",
+     "wikidata": "Q38316393",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Amor Sin Escalas",
+     "by": "Tharyk",
+     "year": "2021",
+     "wikidata": "Q108862128",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Malas Intenciones",
+     "by": "Tharyk",
+     "year": "2020",
+     "wikidata": "Q108862196",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Celso Piña",
+     "musicbrainz": "2367fff3-4d28-4a3a-bae5-769186b85a1d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Los Ángeles Azules",
+     "musicbrainz": "dcb5e5c6-5f21-4266-b5b6-556f54a6b6b5",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Américo",
+     "musicbrainz": "5ec9ae1a-b318-4f65-bb47-0e2585e6257d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Carlos Vives",
+     "musicbrainz": "ac367c2e-7783-41e5-a184-131da6b0c166",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Grupo Fantasma",
+     "musicbrainz": "d1aed914-6a94-4643-9af4-b80682aa6c14",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Kumbia Kings",
+     "musicbrainz": "0fea436e-be7f-49b8-aec0-1f044e8eeb27",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Los Gaiteros de San Jacinto",
+     "musicbrainz": "2e574282-8fd1-4625-a6ce-eecad43232d8",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Los Hispanos",
+     "musicbrainz": "039f02d8-f111-45b8-bbed-36084bcd775f",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Rodolfo Aicardi",
+     "musicbrainz": "f70170e5-398a-4c7d-84a6-160ffbf951a9",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "La Sonora Dinamita",
+     "musicbrainz": "46a153df-a143-403b-948c-0131cb1a1067",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bomba Estéreo",
+     "musicbrainz": "aea8576d-7ad5-4430-bf2e-63725d80f05c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Chancha Vía Circuito",
+     "musicbrainz": "22c82e36-c32c-4206-8a49-6d350cce992f",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Damas Gratis",
+     "musicbrainz": "23fbd79b-2937-4140-b988-0865a9ba9ef6",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Grupo 5",
+     "musicbrainz": "7fd2e06a-bc95-48de-b14a-a50fcce7a153",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Lisandro Meza",
+     "musicbrainz": "5a162170-d306-4331-bddc-54365c52b3e5",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Así Es",
+     "by": "Américo",
+     "year": "2008",
+     "wikidata": "Q4812232",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Un Fuego de Sangre Pura",
+     "by": "Los Gaiteros de San Jacinto",
+     "year": "2006",
+     "wikidata": "Q7881968",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Que Chévere... Vol 2",
+     "by": "Los Hispanos",
+     "year": "1980",
+     "wikidata": "Q123924278",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Barrio Bravo",
+     "by": "Celso Piña",
+     "year": "2001",
+     "wikidata": "Q67090431",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "El Existential",
+     "by": "Grupo Fantasma",
+     "year": "2010",
+     "wikidata": "Q5351250",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "Cumbia sobre el mar",
@@ -194,10 +520,81 @@
      "musicbrainz": "457e5e59-64ba-4df9-b2f1-b0cc2a3b9cd5",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Mi niña mujer",
+     "performer": "Los Ángeles Azules",
+     "musicbrainz": "ee4db945-55ef-4a89-8296-5c8e9d9fe92d",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Mal de Amores",
+     "performer": "Sofía Reyes & Becky G",
+     "musicbrainz": "d8e1ad8d-3da5-4b0e-961f-e0892b344245",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Pachuco",
+     "performer": "A.B. Quintanilla III & Kumbia Kings",
+     "musicbrainz": "d5e374e3-dea7-4046-be8e-25e9e0389dd1",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Parece que va a llover",
+     "performer": "A.B. Quintanilla III & Kumbia All Starz",
+     "musicbrainz": "583714d4-7017-47a0-ae97-f40925722ca1",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Por ti baby",
+     "performer": "AB Quintanilla & Kumbia All Starz & Flex",
+     "musicbrainz": "57e56b88-256b-4ce8-94ae-e0be71880493",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Que levante la mano",
+     "performer": "Américo",
+     "musicbrainz": "d21a65fa-7287-41ea-8ee0-950a83ab801c",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Todavía",
+     "performer": "Cruz Martínez & Los Súper Reyes",
+     "musicbrainz": "15402c21-fc93-4ee3-a923-84ba11d90807",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Traicionera",
+     "performer": "Américo",
+     "musicbrainz": "870a63f6-aead-4dce-8c08-85c6065f2f86",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Chiquilla",
+     "performer": "A.B. Quintanilla III & Kumbia All Starz",
+     "musicbrainz": "4c188382-eb95-43f4-9ae3-ebb8fe02f468",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "El amor de mi vida",
+     "performer": "Los Ángeles Azules & María Becerra",
+     "musicbrainz": "4198572a-2659-4914-8591-fddcc1316edd",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
@@ -231,7 +628,14 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"

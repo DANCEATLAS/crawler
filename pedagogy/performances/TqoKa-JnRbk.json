@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:10:21Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Pontic Greek men performing the Atsiapat dance in a line",
+    "why": "The video shows men in a line performing characteristic Pontic steps, including the rhythmic side-stepping and movements associated with the Atsiapat-Serra sequence.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

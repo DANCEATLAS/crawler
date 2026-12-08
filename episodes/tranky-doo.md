@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned swing historian with a focus on rhythmic precision and joy.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance That Fooled History
 NARRATION: This is Tranky Doo. 1940s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (c4iwo6cxQww)
 ON SCREEN: Title card: Tranky Doo · USA · 1940s
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is a solo jazz routine performed in a group, usually in a l
 NARRATION: It begins with a 'Fall off the Log' (kick R on 8, L on 4) and moves through a series of 8-count patterns.
 NARRATION: Key movements include Apple Jacks, the Shorty George, and Suzie Q. The routine is structured around 32-bar swing phrasing and includes turns such as the Push Turn and the Eagle Slide.
 NARRATION: Watch for Fall off the Log, Shorty George, Apple Jacks.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (c4iwo6cxQww)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear and lateral movement; requires space for slides and forward/backward boogie steps.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Fall off the Log: Kick R on 8, L on 4
 NARRATION: Shuffles and side-press-lunges
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Swing eighth notes with emphasis on the backbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +121,10 @@ NARRATION: Step 1: Fall off the Log: Kick R on 8, L on 4
 NARRATION: Step 2: Shuffles and side-press-lunges
 NARRATION: Footwork from the sources: Kicks on 8 and 4, shuffles on +8+1, and twisting Apple Jacks.
 NARRATION: Drill: Kick on 8, step on 1
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Forward-press-lunges with claps
@@ -132,7 +132,7 @@ NARRATION: Step 4: Apple Jacks (2 8-counts)
 NARRATION: Drill: Weight shift practice for the 'fall'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the kicks and Apple Jacks while seated, focusing on ankle mobility. · For children: Follow the leader style, focusing on the 'Truckin' and 'Clap and Point' sections. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Swing eighth notes with emphasis on the backbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +193,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Shorty George
 NARRATION: Step 2: Suzie Q starting on count 8
 NARRATION: Drill: Heel-toe twisting for Apple Jacks
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Eagle Slide transition
@@ -207,7 +207,7 @@ NARRATION: Drill: Low-level knee shuffles for Shorty George
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -226,7 +226,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the kicks and Apple Jacks while seated, focusing on ankle mobility. · For children: Follow the leader style, focusing on the 'Truckin' and 'Clap and Point' sections. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear and lateral movement; requires space for slides and forward/backward boogie steps.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Swing eighth notes with emphasis on the backbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,10 +268,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Eagle Slide transition
 NARRATION: Step 2: Truckin' (2 8-counts)
 NARRATION: Drill: The Eagle Slide transition
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Apple Jacks: Inward and outward twisting of the feet while moving forward.
@@ -279,7 +279,7 @@ NARRATION: Drill: The Push Turn 360 rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -298,7 +298,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the kicks and Apple Jacks while seated, focusing on ankle mobility. · For children: Follow the leader style, focusing on the 'Truckin' and 'Clap and Point' sections. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear and lateral movement; requires space for slides and forward/backward boogie steps.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -327,7 +327,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'c4iwo6cxQww', 'checked_by_vision_model': True, 'title': 'TRANKY DOO - Nils and Bianca'}
 Images: 0 licensed
 Footage: File:Tranky Doo.webm — https://upload.wikimedia.org/wikipedia/commons/3/33/Tranky_Doo.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Black and white archival footage, Close-ups of rhythmic footwork, The pointing gesture of the Truckin' step
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: here we go; apple jacks; that's crazy again
 
 Sources (2): https://en.wikipedia.org/wiki/Tranky_Doo; https://www.wikidata.org/wiki/Q7833429

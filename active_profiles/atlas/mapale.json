@@ -1,13 +1,80 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "constant clapping, raising arms",
+      "difficulty": "advanced",
+      "footwork": "short steps",
+      "formation_and_space": "two rows, facing each other, or individual exhibition",
+      "hips_and_torso": "agitating shoulders and hips",
+      "levels_and_jumps": "jumping and falling",
+      "partnering": "confrontational and exhibitionist",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Rapid, strong, and frenetic movements mimicking a fish on land.",
+          "name": "Fish-out-of-water"
+        }
+      ],
+      "tempo_feel": "accelerated",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tambor alegre",
+        "tambor llamador",
+        "tambora",
+        "guache",
+        "maracas"
+      ],
+      "meter": "binary",
+      "mood_keywords": [
+        "frenetic",
+        "joyful",
+        "strong"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A high-tempo, percussion-heavy sound driven by the interplay of multiple drums and the constant, rhythmic clapping of the dancers.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Short, rapid steps while moving forward and backward in rows.",
+        "Constant handclapping in rhythm with the drums.",
+        "Individual exhibition movements by men to please partners.",
+        "Responsive, eroticized hip and shoulder movements by women."
+      ],
+      "formation": "Couples dancing apart or together, often starting in two facing rows.",
+      "level_notes": "The dance is considered very difficult, requiring high levels of strength, discipline, and body management.",
+      "rhythm": "Binary rhythm with intense percussion."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "90ddf7a514ebb43dd57dc0d2cd2fa1f8fbddd41d839c38a60197d4974320cac1",
+  "fingerprint": "601fc4b7b13865b8377aca5dff9e74225471525dd1f3f9681047d04c0a3688f6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +82,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "music_structure: rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns (time signatures/beats) of the tambor alegre and llamador in Mapale? Evidence needed: Musicological analysis of traditional Mapale recordings."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +112,18 @@
   ],
   "music_options": [],
   "name": "Mapale",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "608a7a2f50507be5",
+      "next_evidence": "Musicological analysis of traditional Mapale recordings.",
+      "question": "What are the specific rhythmic patterns (time signatures/beats) of the tambor alegre and llamador in Mapale?",
+      "source": "https://es.wikipedia.org/wiki/Mapalé",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate musical instruction for practitioners."
+    }
+  ],
+  "research_file": "research_results/mapale.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +135,8 @@
   "slug": "mapale",
   "sources": [
     "https://en.wikipedia.org/wiki/Mapal%C3%A9",
-    "https://soundsandcolours.com/"
+    "https://www.wikidata.org/wiki/Q1423598",
+    "https://es.wikipedia.org/wiki/Mapalé"
   ],
   "state": "researching",
   "video_evidence": []

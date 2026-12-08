@@ -519,7 +519,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -529,14 +529,101 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "n5woxIBKIrw",
+   "url": "https://www.youtube.com/watch?v=n5woxIBKIrw",
+   "title": "cours de danse traditionnelle :ASSIKO",
+   "channel": "Nacha kimby officiel",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "French",
+   "counting_scheme": "the teacher does not use a standard counting scheme, but emp",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the topic of the dance lesson."
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "context",
+     "note": "The teacher explains the basic step of Assiko, the 'one-mentoumbo'."
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "other",
+     "note": "The teacher shows her notebook and explains that dance is about timing."
+    }
+   ],
+   "steps": [
+    {
+     "name": "One-mentoumbo",
+     "description": "The basic step of the Assiko dance."
+    }
+   ],
+   "cues": [
+    "One-mentoumbo"
+   ],
+   "images": [
+    "The teacher describes timing as the 'great organizer' of dance."
+   ],
+   "teacher_style": "The teacher is energetic and uses a conversational, encouraging tone to engage her audience. She structures her lesson by breaking down concepts into small, manageable pieces for the viewer to practice.",
+   "distinctive_method": "The teacher uses a notebook to emphasize the theoretical aspects of the dance, suggesting a structured, academic approach to learning.",
+   "what_works": [
+    "The teacher breaks down the dance into small, digestible concepts.",
+    "The teacher's enthusiastic and encouraging tone makes the lesson engaging."
+   ],
+   "what_hinders": [
+    "The video lacks a clear, step-by-step demonstration of the dance moves.",
+    "The teacher spends more time talking about the dance than demonstrating it."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is speaking directly to the camera, explaining the lesson structure.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 29,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'one-mentoumbo' step by moving her hips and feet.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 102,
+     "end_s": 110,
+     "topic": "teaching",
+     "observation": "The teacher holds up a notebook to emphasize the importance of learning the theory of the dance.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -546,6 +633,6 @@
   "polished": false,
   "file": "episodes/assiko.json"
  },
- "fingerprint": "320dd5c5efdba414",
+ "fingerprint": "1b57ab697949a536",
  "updated": "2026-12-08"
 }

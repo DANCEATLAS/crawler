@@ -1,0 +1,178 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Distinguish between fluid, continuous undulating arm motions and rigid or fragmented arm paths during female dance sections.",
+          "source": "https://en.wikipedia.org/wiki/Janger_dance"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Execution of fluid, undulating arm movements performed by the female janger ensemble while maintaining choral singing.",
+          "source": "https://en.wikipedia.org/wiki/Janger_dance"
+        },
+        {
+          "description": "Establishment of spatial boundaries by twelve male kecak dancers sitting in two facing rows of six.",
+          "source": "https://en.wikipedia.org/wiki/Janger_dance"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to sustain seated floor positions and coordinate group singing while executing arm gestures.",
+          "source": "https://en.wikipedia.org/wiki/Janger_dance"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Ensemble performance consisting of twelve male kecak dancers and twelve female janger dancers interacting in facing rows of six.",
+          "source": "https://en.wikipedia.org/wiki/Janger_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid, undulating arm movements executed by the female janger dancers",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Twelve male dancers in two facing rows of six forming an outer boundary, enclosing twelve female dancers in two lines of six",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Seated floor positions in rows of six combined with upright standing dance lines; jumps not described in sources",
+      "partnering": "Non-contact group call-and-response spatial partnering between twelve male kecak and twelve female janger dancers",
+      "posture": "Static opening tableau vivant posture transitioning to seated rows and standing dance lines",
+      "signature_moves": [
+        {
+          "description": "Continuous flowing wave-like motions of the arms performed by female janger dancers while singing",
+          "name": "Fluid undulating arm movement"
+        },
+        {
+          "description": "A static ensemble pose held at the opening of the performance during the welcoming song",
+          "name": "Tableau vivant"
+        }
+      ],
+      "tempo_feel": "Slower tempo during the female arm dance contrasted with an elaborate male routine",
+      "what_to_avoid": "Breaking the spatial boundary formed by the seated male rows or rushing the undulating arm motions"
+    },
+    "music_profile": {
+      "instruments": [
+        "voice"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "flirtatious",
+        "infatuated",
+        "dramatic",
+        "lively"
+      ],
+      "musical_form": "Introductory welcoming song followed by folk songs accompanying choreographed dances and drama",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The sonic texture is characterized by collective group singing, moving from an opening welcoming song to folk melodies sung by female dancers over vocalizations grounded in the working songs of North Balinese horse drivers.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Welcoming songs and traditional folk songs performed by youth ensembles, derived from horse drivers' tunes"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Tableau vivant opening posture",
+        "Elaborate male kecak movement sequence",
+        "Two-row seated formation for male dancers",
+        "Slow female janger entrance with singing",
+        "Fluid, undulating arm movements",
+        "Perimeter seating forming theatrical playing boundary"
+      ],
+      "formation": "Two rows of six male dancers facing each other, female dancers entering and forming two rows of six within a perimeter boundary",
+      "level_notes": "Beginners start with static tableau alignment and the coordination of choral singing with fluid arm gestures.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "2e4ea13db148f884aa9e1b684c9fcea77dc8cbcef600ca2f1a9bfc2ae2f5ea82",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "Investigate: What specific gamelan or percussive instruments accompany the horse drivers' vocal melodies in contemporary practice? Evidence needed: Ethnomusicological recordings and performance scores of Balinese Janger ensembles."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific step mechanics and lower body postures used by the female janger dancers during their entrance? Evidence needed: Archival or field video documentation of village Janger performances in Menyali or Bali."
+    ]
+  },
+  "id": "atlas:janger",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Janger",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "e31219cea5b26dc3",
+      "next_evidence": "Archival or field video documentation of village Janger performances in Menyali or Bali.",
+      "question": "What are the specific step mechanics and lower body postures used by the female janger dancers during their entrance?",
+      "source": "https://en.wikipedia.org/wiki/Janger_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork details are missing from the documented text, preventing accurate movement instruction."
+    },
+    {
+      "domain": "research",
+      "id": "4541b9c1e1f9e327",
+      "next_evidence": "Ethnomusicological recordings and performance scores of Balinese Janger ensembles.",
+      "question": "What specific gamelan or percussive instruments accompany the horse drivers' vocal melodies in contemporary practice?",
+      "source": "https://en.wikipedia.org/wiki/Janger_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source only identifies vocal folk songs and horse driver chants without detailing musical instrumentation."
+    }
+  ],
+  "research_file": "research_results/janger.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "janger",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Janger_dance",
+    "https://www.wikidata.org/wiki/Q1195657"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

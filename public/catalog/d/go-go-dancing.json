@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "go-go-dancing",
  "name": "go-go dancing",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -433,31 +433,138 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "nbXqJ8-5ipo",
+   "url": "https://www.youtube.com/watch?v=nbXqJ8-5ipo",
+   "title": "10 Easy Gogo Dance Moves || Tutorial For Beginner & Intermediate Dancers",
+   "channel": "Nicole Cole",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the topic of the video."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "context",
+     "note": "The teacher explains the nature of go-go dancing, emphasizing the importance of big, visually appealing movements."
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates all 10 moves in sequence."
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the moves one by one, providing detailed instructions."
+    }
+   ],
+   "steps": [
+    {
+     "name": "hip circles with arm open",
+     "counts": "1-2-3-4",
+     "description": "stepping side and close; knees bent, hips moving in circles, opening shoulders and arms",
+     "t": "6:40",
+     "seconds": 400
+    },
+    {
+     "name": "arm sweep and pose",
+     "counts": "1-2-3-4",
+     "description": "stepping to the side; pushing hips to the side, sweeping one arm across the body and opening",
+     "t": "7:23",
+     "seconds": 443
+    }
+   ],
+   "cues": [
+    "soft on your toes",
+    "push your hips to the side",
+    "open the door",
+    "finish all the moves"
+   ],
+   "images": [
+    "stepping on grapes",
+    "opening a door"
+   ],
+   "common_mistakes": [
+    "moving too fast",
+    "overthinking the next move"
+   ],
+   "safety": [
+    "soft on your knees"
+   ],
+   "teacher_style": "The teacher is encouraging and emphasizes the importance of confidence and stage presence. She breaks down movements into simple, manageable steps, focusing on creating visually appealing lines.",
+   "distinctive_method": "The teacher emphasizes the importance of creating 'beautiful lines' and 'big moves' to compensate for the limited space in a nightclub setting.",
+   "what_works": [
+    "The teacher breaks down the moves into simple, manageable steps.",
+    "The teacher provides clear, repetitive verbal cues.",
+    "The teacher emphasizes the importance of confidence and stage presence."
+   ],
+   "what_hinders": [
+    "The video lacks multiple camera angles, which can make it difficult to see the movements from different perspectives."
+   ],
+   "evidence": [
+    {
+     "start_s": 207,
+     "end_s": 212,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the walking move, emphasizing soft knees and hip movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 213,
+     "end_s": 216,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the arm movement, sweeping arms across the body.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.29,
+    "from_s": 170,
+    "to_s": 650,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "ELxtDruXj70",
@@ -515,11 +622,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/go-go-dancing.json"
  },
- "fingerprint": "e8d44137c70269b4",
- "updated": "2026-12-03"
+ "fingerprint": "8a7f7857110d9bb7",
+ "updated": "2026-12-08"
 }

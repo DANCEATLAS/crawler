@@ -58,5 +58,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:08:46Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Professional stage performance of the Georgian Kintauri dance",
+    "why": "The performance features the characteristic black attire, light-footed movements, and scarf manipulation associated with the Kintauri dance of old Tbilisi.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

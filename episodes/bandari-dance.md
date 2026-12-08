@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Maintain a grounded, slightly knees-bent posture.
 NARRATION: Step on the beat of the 6/8 rhythm, alternating feet.
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: DUM-tak-tak-DUM-tak-.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,7 +124,7 @@ NARRATION: Drill: Clap the 6/8 rhythm (DUM-tak-tak-DUM-tak)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Initiate a rapid shimmy in the shoulders while keeping the arms relaxed.
@@ -132,7 +132,7 @@ NARRATION: Step 4: Incorporate a rhythmic sway of the hips that follows the perc
 NARRATION: Drill: March in place to the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,13 +145,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy.
+NARRATION: Teachers of this dance warn against: the teacher emphasizes that the hip movement is not just walking, but lifting the hip
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 115 bpm
@@ -182,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: DUM-tak-tak-DUM-tak-.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +196,7 @@ NARRATION: Drill: Slow shoulder rolls to the beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Shimmy: Rapid alternating forward and back movements of the shoulders.
@@ -204,7 +205,7 @@ NARRATION: Drill: Double-time shoulder shimmies
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,13 +218,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy.
+NARRATION: Teachers of this dance warn against: the teacher emphasizes that the hip movement is not just walking, but lifting the hip
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Usually a circular formation where dancers face inward, or an informal crowd at a celebration.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 115 bpm
@@ -254,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: DUM-tak-tak-DUM-tak-.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,7 +270,7 @@ NARRATION: Drill: Add hip swaying to the shimmy
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Shimmy: Rapid alternating forward and back movements of the shoulders.
@@ -277,7 +279,7 @@ NARRATION: Drill: Incorporate head movements and hair tosses
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,13 +292,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff upper body movements; the dance requires a relaxed torso to achieve the shimmy.
+NARRATION: Teachers of this dance warn against: the teacher emphasizes that the hip movement is not just walking, but lifting the hip
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the shoulder shimmies and rhythmic hand clapping while seated. · For children: Mimic the waves of the sea with arms while doing the 6/8 step. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Usually a circular formation where dancers face inward, or an informal crowd at a celebration.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 115 bpm
@@ -335,9 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
+Cues: tambourine hands down up side; cross and hip drop cross and shoulder roll; show me your ring and side steps; tambourine side steps and turn
+Common mistakes the studied teachers name: the teacher emphasizes that the hip movement is not just walking, but lifting the hip
 
 Sources (2): https://en.wikipedia.org/wiki/Bandari_music; https://www.wikidata.org/wiki/Q3735422

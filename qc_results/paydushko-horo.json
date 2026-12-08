@@ -1,0 +1,119 @@
+{
+ "slug": "paydushko-horo",
+ "qc_at": "2026-12-08T22:34:41Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 10.0,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Paydushko Horo"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "38"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "156"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "The name derives from the Turkish word 'paytak', meaning a person who limps, des"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "542"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1948"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,occasions_and_meaning,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "7/7 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Bulgaria"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 10,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 10,
+  "verdict": "publish",
+  "notes": "Exceptional, well-documented profile with accurate technical descriptions of the 5/8 rhythm and steps."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "judge_score=10.0"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 7,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-08T22:15:52Z"
+}

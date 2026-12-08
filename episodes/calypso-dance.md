@@ -121,7 +121,7 @@ NARRATION: Step 1: Approach the bar with feet akimbo (wide stance).
 NARRATION: Step 2: Extend knees forward while leaning the torso backward.
 NARRATION: Footwork from the sources: Small, rhythmic shuffling steps with feet spread wide (akimbo).
 NARRATION: Drill: Wide-stance weight shifting.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -192,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Recover to a standing position once the head has cleared the bar.
 NARRATION: Drill: Rhythmic shuffling while maintaining a 45-degree back angle.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -265,7 +265,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Shuffle forward using small, rhythmic steps to pass under the bar.
 NARRATION: Step 2: Recover to a standing position once the head has cleared the bar.
 NARRATION: Drill: Deep arch transitions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Demonstration: views used by most teachers: front, side; tempo progression: slow
+Cues: spread the legs apart; hands out; bend the back; take it one foot at a time
 
 Sources (6): https://en.wikipedia.org/wiki/Limbo_(dance); https://www.wikidata.org/wiki/Q1756379; https://es.wikipedia.org/wiki/Limbo_(juego); https://fr.wikipedia.org/wiki/Limbo_(danse); https://de.wikipedia.org/wiki/Limbo_(Tanz); https://it.wikipedia.org/wiki/Limbo_(ballo)

@@ -1,0 +1,138 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Women dance together holding hands in a linear line forming a circle, accompanied by male musicians.",
+          "source": "https://en.wikipedia.org/wiki/Janani_Jhumar"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Women hold each other's hands in a linear line",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Linear line formed into a circle within a courtyard",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group hand-holding in a line formation",
+      "posture": "Upright with feminine grace",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "mandar",
+        "dhol",
+        "bansi"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "graceful",
+        "devotional"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Percurssive beats of the mandar and dhol combined with melodic bansi flute accompaniment supporting female vocal singing.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Women singing in unison while dancing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a linear line holding hands with adjacent dancers",
+        "Step together while maintaining hand locks to move in a circle"
+      ],
+      "formation": "Linear line moving in a circle",
+      "level_notes": "Beginners focus on maintaining handholds and circular line cohesion while stepping in rhythm with the mandar and dhol.",
+      "rhythm": "Accompanying instruments include mandar, dhol, and bansi; meter not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "aaf94ca8f7f47ff2f99679200b87e58e0d00de3b7f74cfad940b8fc4529c729d",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns and body sway distinguish Lahasua from other Angnai varieties like Khemta or Thadauwa? Evidence needed: Video documentation or detailed choreographic recording of Lahasua performances in Jharkhand."
+    ]
+  },
+  "id": "atlas:lahasua",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Lahasua",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4b48c2032b23d407",
+      "next_evidence": "Video documentation or detailed choreographic recording of Lahasua performances in Jharkhand.",
+      "question": "What specific step patterns and body sway distinguish Lahasua from other Angnai varieties like Khemta or Thadauwa?",
+      "source": "https://en.wikipedia.org/wiki/Janani_Jhumar",
+      "status": "candidate_unreviewed",
+      "why_needed": "Source names Lahasua as a specific dancing style variant of Angnai but does not detail its precise step mechanics."
+    }
+  ],
+  "research_file": "research_results/lahasua.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "lahasua",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Janani_Jhumar",
+    "https://www.wikidata.org/wiki/Q60749913"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

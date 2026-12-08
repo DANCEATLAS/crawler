@@ -6,14 +6,14 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher shamiramdance, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Cross & Hip Drop, Cross & Shoulder Roll",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "shamiramdance",
+     "lesson": "Z1kVxUIUYRc"
+    },
+    {
+     "step": "Show Me Your Ring & Side Steps",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "shamiramdance",
+     "lesson": "Z1kVxUIUYRc"
+    },
+    {
+     "step": "Tambourine Side Steps & Turn",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "shamiramdance",
+     "lesson": "Z1kVxUIUYRc"
+    }
+   ],
+   "witnesses": [
+    "the teacher shamiramdance, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"

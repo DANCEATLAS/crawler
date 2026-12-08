@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "zeibekiko",
  "name": "Zeibekiko",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "held": 2,
+  "one_witness": 7,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,10 +49,11 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to nine",
    "witnesses": [
-    "the teacher GREEK S DANCE, in a filmed lesson"
+    "the teacher GREEK S DANCE, in a filmed lesson",
+    "the teacher Χριστούγεννα Ηλιούπολη 2020, in a filmed lesson"
    ],
    "count": 9,
    "say_otherwise": 0
@@ -64,17 +65,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Ζεϊμπέκικο",
      "counts": "1-9",
      "teacher": "GREEK S DANCE",
      "lesson": "0aXZqG7M4uA"
+    },
+    {
+     "step": "Walking forward with crossings",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "teacher": "Χριστούγεννα Ηλιούπολη 2020",
+     "lesson": "phzD_CBCzmQ"
+    },
+    {
+     "step": "Cross steps (stauromata) alternating",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "teacher": "Χριστούγεννα Ηλιούπολη 2020",
+     "lesson": "phzD_CBCzmQ"
+    },
+    {
+     "step": "Cross step with stamp (stauroma me xtypima)",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "teacher": "Χριστούγεννα Ηλιούπολη 2020",
+     "lesson": "phzD_CBCzmQ"
+    },
+    {
+     "step": "Cross step starting with left foot",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "teacher": "Χριστούγεννα Ηλιούπολη 2020",
+     "lesson": "phzD_CBCzmQ"
+    },
+    {
+     "step": "Cross step with skip (skipsimo)",
+     "counts": "1-2-3-4-5-6-7-8-9",
+     "teacher": "Χριστούγεννα Ηλιούπολη 2020",
+     "lesson": "phzD_CBCzmQ"
     }
    ],
    "witnesses": [
-    "the teacher GREEK S DANCE, in a filmed lesson"
+    "the teacher GREEK S DANCE, in a filmed lesson",
+    "the teacher Χριστούγεννα Ηλιούπολη 2020, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -137,6 +169,10 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2-3-4-5-6-7-8-9",
+     "teachers": 1
+    },
+    {
      "call": "κάτω",
      "teachers": 1
     },
@@ -158,7 +194,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -171,5 +213,5 @@
   "the_tradition_is_named": "Greece, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

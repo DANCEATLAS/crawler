@@ -54,5 +54,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:11:11Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A solo female performance of the traditional Uzbek Tanovar dance.",
+    "why": "The video features the characteristic lyrical arm movements, wrist rotations, and kneeling transitions associated with Mukarram Turgunbaeva's established choreography for the Tanovar dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

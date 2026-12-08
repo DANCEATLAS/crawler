@@ -1,0 +1,395 @@
+{
+ "slug": "ghost-dance",
+ "name": "Ghost Dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T23:40:51Z",
+ "researched_at": "2026-12-08T22:17:06Z",
+ "qc_score": 9.55,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respectful historian or community elder focusing on the gravity and sacredness of the movement.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ghost Dance",
+   "Nanissáanah",
+   "Spirit Dance",
+   "Ghost Dance of 1890",
+   "Dance In A Circle"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ghost Dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance that Scared an Empire",
+     "This is Ghost Dance. Late 19th century (1869–1890)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (cI0Jfdkq4z8)",
+     "Title card: Ghost Dance · United States · Late 19th century (1869–1890)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The movement began with the Northern Paiute in Nevada.",
+     "Wodziwob initiated the first wave in 1869, followed by Wovoka in 1889, who combined Paiute spiritualism with Christian elements.",
+     "It was a response to the destruction of traditional life and the eradication of the bison."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance was performed to secure happiness, reunite with the dead, and bring about a renewed Earth.",
+     "It was a millenarian movement seeking a return to life before European contact.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Sioux Ghost Dance (1894).webm (https://upload.wikimedia.org/wikipedia/commons/6/61/Sioux_Ghost_Dance_%281894%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers join hands in a large circle and move with a side-shuffle step to a long-short rhythm.",
+     "In the 1890 version, participants looked upward and shuffled clockwise for two to four days, often until they collapsed into a trance in the center of the circle.",
+     "Watch for Side-shuffle, Trance-fall."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (cI0Jfdkq4z8)",
+     "Captions name each signature move as it appears",
+     "Formation: A large, inward-facing circle moving clockwise"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The original Ghost Dance was accompanied only by vocal chants and songs, specifically excluding instruments like drums.",
+     "The songs often described visions of returning buffalo and the coming of a new nation.",
+     "Listen for the None (traditionally a cappella).",
+     "The pulse is 2/4 or 4/4 at about 60 beats a minute.",
+     "The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Ghost Dance Songs (1894 recordings) — Curated by James Mooney",
+     "Waveform or rhythm-pattern graphic: Long-short vocal cadence"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Participants often underwent purification in sweat lodges before dancing.",
+     "The Lakota variant featured 'ghost shirts' made of buckskin or cloth, painted with symbols such as stars, crescent moons, and thunderbirds, believed to offer spiritual protection."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Wovoka (Jack Wilson), the Northern Paiute prophet; Wodziwob, the 1869 visionary; Kicking Bear and Short Bull, Lakota leaders who spread the dance; and Sitting Bull, who was killed during the crackdown on the movement.",
+     "The original Paiute version was strictly pacifist.",
+     "Derived from the traditional Round Dance or Circle Dance of the Great Basin and Plains tribes."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ghost Dance is parent of Round Dance: The traditional social and ceremonial foundation for the Ghost Dance.",
+     "Ghost Dance is sibling of Prophet Dance: A similar visionary dance movement from the Columbia Plateau region."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "This is a religious ceremony of mourning and renewal; it is not a social performance. Outsiders should treat the history and practice with extreme reverence."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a pacifist vision of a restored Earth became the catalyst for the final, tragic confrontation of the American Indian Wars.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 60,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "Long-short vocal cadence",
+  "instruments": [
+   "None (traditionally a cappella)"
+  ],
+  "vocal_style": "Monotonous chanting, repetitive incantations",
+  "musical_form": "Repetitive strophic chants",
+  "mood": [
+   "solemn",
+   "trance-like",
+   "mournful",
+   "hopeful"
+  ],
+  "sound_description": "The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect.",
+  "listen_before_composing": [
+   "Ghost Dance Songs (1894 recordings) — Curated by James Mooney"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Ghost Dance (United States). Meter 2/4 or 4/4. Tempo about 60 bpm. Rhythm pattern: Long-short vocal cadence. Instruments: None (traditionally a cappella). Vocal style: Monotonous chanting, repetitive incantations. Form: Repetitive strophic chants. Mood: solemn, trance-like, mournful, hopeful. It should sound like this: The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 42
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 60
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "cI0Jfdkq4z8",
+   "checked_by_vision_model": false,
+   "title": "Paiute Native American Shaman Wovoka and the Ghost Dance"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Participants often underwent purification in sweat lodges before dancing. The Lakota variant featured 'ghost shirts' made of buckskin or cloth, painted with symbols such as stars, crescent moons, and thunderbirds, believed to offer spiritual protection.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGhost_Dance_at_Pine_Ridge.png",
+    "https://commons.wikimedia.org/wiki/File%3AGhost_Dance_shirt.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AArk_65665_m355d1628846744818bcc4c1aff13d616e.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Ghost_Dance_at_Pine_Ridge.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Ghost_Dance_at_Pine_Ridge.png/1280px-Ghost_Dance_at_Pine_Ridge.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhost_Dance_at_Pine_Ridge.png",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Ghost_Dance_shirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Ghost_Dance_shirt.jpg/1280px-Ghost_Dance_shirt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Cullen328 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGhost_Dance_shirt.jpg",
+    "description": "A painted buckskin Ghost Dance shirt. Arapaho c. 1890. On display at the Blackhawk Museum, Danville, California. Photo by Jim Heaphy."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ark_65665_m355d1628846744818bcc4c1aff13d616e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ark_65665_m355d1628846744818bcc4c1aff13d616e.jpg/1280px-Ark_65665_m355d1628846744818bcc4c1aff13d616e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Bureau Of American Ethnology / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArk_65665_m355d1628846744818bcc4c1aff13d616e.jpg",
+    "description": "Catalog number E165127-0, a Painting on Deerskin (Hide Painting), of the Southern Cheyenne (Tsitsistas, Suhtai) culture. It is part of the Anthropology Collections at the Smithsonian Institution National Museum of Natural History in Washington, DC.Collector, James Mooney, reported that the painting \"gives an excellent idea of the Ghost Dance...among the Cheyenne and Arapaho.\"Above retrieved from: "
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Sioux Ghost Dance (1894).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Sioux_Ghost_Dance_%281894%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "William Kennedy Dickson / Wikimedia Commons / Public domain"
+   }
+  ],
+  "motifs": [
+   "The circular path worn into the prairie grass",
+   "The painted symbols on a buckskin ghost shirt",
+   "The dust rising from hundreds of shuffling feet",
+   "The vast, open horizon of the South Dakota Badlands"
+  ],
+  "costume_notes": "Participants often underwent purification in sweat lodges before dancing. The Lakota variant featured 'ghost shirts' made of buckskin or cloth, painted with symbols such as stars, crescent moons, and thunderbirds, believed to offer spiritual protection.",
+  "setting_notes": "The dance was performed to secure happiness, reunite with the dead, and bring about a renewed Earth. It was a millenarian movement seeking a return to life before European contact.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "50 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 50,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "slow_practice",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ghost_Dance",
+  "https://www.wikidata.org/wiki/Q1295854",
+  "https://es.wikipedia.org/wiki/Danza_de_los_espíritus",
+  "https://fr.wikipedia.org/wiki/Danse_des_Esprits",
+  "https://pt.wikipedia.org/wiki/Dança_dos_Fantasmas",
+  "https://de.wikipedia.org/wiki/Geistertanz"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "5ab14240069deceb9bcb8bcb3d68a270bfb3f8a5b5aa8b5de135826614b2d2fc",
+ "hero_checked": null
+}

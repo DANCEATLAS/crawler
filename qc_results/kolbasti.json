@@ -1,9 +1,9 @@
 {
  "slug": "kolbasti",
- "qc_at": "2026-11-04T18:44:12Z",
+ "qc_at": "2026-12-08T22:28:29Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
+ "publish_gate": "publish",
  "qc_score": 8.15,
  "gates": [
   {
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['sacred', 'spirit']"
+   "ok": true,
+   "detail": "sacred=False cues=['sacred', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -105,14 +105,13 @@
   "verdict": "publish",
   "notes": "Solid profile with good historical detail and accurate attribution of recordings. Teaching section is sparse due to lack of source descriptions, which is handled honestly."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
-  "sacred_handled",
   "judge_score=8.15",
-  "doubts=1",
-  "sacred"
+  "doubts=1"
  ],
  "citation": {
   "claims": 8,

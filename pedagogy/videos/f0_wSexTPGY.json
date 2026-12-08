@@ -1,0 +1,97 @@
+{
+ "youtube_id": "f0_wSexTPGY",
+ "slug": "jhumair",
+ "dance": "Jhumair",
+ "title": "Jhumur dance- girls learning jhumur dance",
+ "channel": "APSORA CREATION BOUTIQUE",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-08T22:54:15Z",
+ "url": "https://www.youtube.com/watch?v=f0_wSexTPGY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor supervises the group of students while they dance in a row formation. He walks alongside them, holding notes and observing their footwork and synchronization.",
+  "language": "Assamese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "follow_along",
+    "note": "Group dances in a line outdoors with instructor walking nearby"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Jhumair line step",
+    "counts": "",
+    "description": "Performers stand in a row holding hands, swaying, and performing timed steps and jumps to the music."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Group practice with live musicians provides real-time musicality context"
+   ],
+   "what_hinders": [
+    "No verbal breakdown or step-by-step instruction is provided"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Instructor in pink shirt and gray trousers walks in front of a line of female dancers holding notebooks.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact verbal instruction",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Field-style group practice accompanied by live drummers rather than step-by-step studio breakdown."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T23:00:51Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The dancers form a line, holding hands, and move in a rhythmic, swaying, side-to-side step, often bending their knees and moving their arms in coordination with the music.",
+    "cannot_tell": "The video shows a group of girls performing a traditional dance, but there is no explicit breakdown of steps by a teacher. The movements are repetitive and fluid, making it difficult to isolate indivi",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

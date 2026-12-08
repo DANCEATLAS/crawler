@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "jaipongan",
  "name": "Jaipongan",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -12,7 +12,9 @@
   "name": "Jaipongan",
   "country": "Indonesia",
   "country_code": "ID",
+  "flag_emoji": "🇮🇩",
   "region": "West Java (Sundanese)",
+  "family": "folk-circle",
   "era": "Created by Gugum Gumbira; public debut 1974",
   "tagline": "Energetic Sundanese social dance born of cultural revival",
   "profile": "Jaipongan (Jaipong) is a popular Sundanese dance of West Java created by composer-choreographer Gugum Gumbira, drawing on the traditional ketuk tilu social-dance music, pencak silat martial-arts movements, and the masked Topeng Banjet theater (Wikipedia). After President Sukarno's 1961 ban on Western music and his call to revive indigenous arts, Gumbira studied rural dance and festival music for twelve years. Jaipongan made its public debut in 1974, its first known works being 'Daun Pulus Keser Bojong' and 'Rendeng Bojong.' The name imitates the sounds of the ensemble's drums. It features virtuosic kendang drumming, flirtatious singing by a sinden, and energetic hip and shoulder movements.",
@@ -21,7 +23,8 @@
    "Jaipong",
    "Tari Jaipong",
    "Jaipongan dance",
-   "Ketuk Tilu Perkembangan"
+   "Ketuk Tilu Perkembangan",
+   "Tari jaipongan"
   ],
   "related": [
    "gambyong",
@@ -31,9 +34,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Jaipongan",
-   "https://en.wikipedia.org/wiki/Gugum_Gumbira"
+   "https://en.wikipedia.org/wiki/Gugum_Gumbira",
+   "https://www.wikidata.org/wiki/Q3160589",
+   "https://fr.wikipedia.org/wiki/Jaipongan"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jaipongan",
+  "wikidata_qid": "Q3160589",
   "unesco": false,
   "hero_video_youtube_id": "zqPXaRD9mSE",
   "video_stack": [
@@ -123,12 +129,447 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-08T22:11:32Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "In 1961, Indonesian President Sukarno prohibited Western music genres like rock and roll, challenging musicians to revive indigenous arts. Responding to this call, Bandung composer and choreographer Gugum Gumbira spent twelve years studying rural festival dance music and village traditions across West Java. The result was Jaipongan, a dynamic performance genre that made its public debut in 1974 when Gumbira and his dancers performed in public. The name itself emerged from audiences mimicking the distinctive sounds of the ensemble's drums, shouting \"jaipong\" after specific rhythmic passages.\n\nJaipongan draws heavily on the instrumentation of traditional West Javan ketuk tilu ensembles, expanding them into a slicker, modern format. The musical core relies on pot-gongs, specifically three main kettle gongs known as ketuk, accompanied by a rebab spike fiddle, a hanging gong, iron plates, and barrel drums. Melodic and rhythmic textures also incorporate saron, a gegung L-shaped row of gong chimes, and a gambang xylophone, alongside modern additions like drum kits, bongos, electric guitars, and keyboards. The vocal component traditionally features a female singer, or sinden, whose expressive delivery complements the intricate cross-rhythms.\n\nThe choreography of Jaipongan combines traditional Sundanese folk aesthetics with the combative stances and fluid agility of pencak silat martial arts. Dancers execute dynamic, vibrant movements characterized by energetic hip and shoulder gestures, performing solo, in mixed couples, or as part of a troupe. The dance maintains a lively interplay between the female lead and her partners, drawing on the sensual village performance styles of its predecessor, ketuk tilu. Beginners encounter a lively tempo and syncopated rhythms, though precise footwork mechanics are not explicitly detailed in standard musicological source texts.\n\nWhen first introduced, Jaipongan resonated deeply across generations by combining traditional cultural values with youthful energy and sexuality, elevating the stories and struggles of the working class. However, its sensual choreography broke strict gender norms in Indonesia, leading to government efforts to curb its popularity and fundamentalist proposals in 2009 to ban it as a sensual art form. Despite these political pressures and attempts at suppression, Jaipongan survived through grassroots devotion, cassette releases on Gumbira's Jugala label, and widespread community practice.\n\nThe cassette boom of the 1970s and 1980s propelled Jaipongan beyond Sunda to greater Java, Asia, Europe, and America, supported by landmark recordings like the 1987 album 'Tonggeret' featuring singer Idjah Hadidjah. International ensembles, such as Harsanari in San Francisco, and choreographers like Gerard Mosterd, have since reinterpreted the form for global audiences. Today, Jaipongan endures as a vibrant living tradition in West Java's villages and cities, symbolising both regional identity and rebellious artistic power.",
+  "album_candidates": [
+   {
+    "title": "Tonggeret",
+    "artist": "Idjah Hadidjah and Gugum Gumbira's Jugala orchestra",
+    "source": "https://en.wikipedia.org/wiki/Jaipongan",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Traditional_indonesian_instruments04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Traditional_indonesian_instruments04.jpg/1280px-Traditional_indonesian_instruments04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1067,
+    "license": "GFDL 1.2",
+    "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "attribution": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Tamron 28-75mm f/2.8 / Wikimedia Commons / GFDL 1.2",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditional_indonesian_instruments04.jpg",
+    "description": "The gong group of the gamelan at the Indonesian Embassy in Australia"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Jaipongan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/26/Jaipongan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 728,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Christian Tandjung from Melbourne, Australia / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJaipongan.jpg",
+    "description": "Jaipongan, dance of  Sundanese, West Java, Indonesia."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Jaipongan_Bunga_Tanjung_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Jaipongan_Bunga_Tanjung_01.jpg/1280px-Jaipongan_Bunga_Tanjung_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2268,
+    "height": 1170,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJaipongan_Bunga_Tanjung_01.jpg",
+    "description": "The Sundanese Jaipongan Mojang Priangan dance performance in West Java Pavilion, Taman Mini Indonesia Indah, Jakarta."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jaipongan_Langit_Biru_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jaipongan_Langit_Biru_03.jpg/1280px-Jaipongan_Langit_Biru_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2268,
+    "height": 1509,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJaipongan_Langit_Biru_03.jpg",
+    "description": "The Sundanese Jaipongan Langit Biru dance performance in West Java Pavilion, Taman Mini Indonesia Indah, Jakarta."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3704,
+    "height": 2479,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 2432,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "related_slugs": [
    "gambyong",
    "bajidor-kahot",
    "kipas-pakarena"
   ]
  },
- "fingerprint": "1666b295130ad413",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Created by Gugum Gumbira in Bandung, West Java, following President Sukarno's 1961 ban on Western music and his challenge to revive indigenous arts. Gumbira spent twelve years studying rural festival music, culminating in Jaipongan's public debut in 1974.",
+   "how_it_is_danced": "Derived from ketuk tilu social dance and pencak silat martial arts. Performed solo, in mixed couples, or by troupes, featuring energetic hip, shoulder, and torso movements with flirtatious interaction between the female lead and partners.",
+   "music_and_instruments": "Expanded from ketuk tilu ensembles featuring three kettle gongs (ketuk), rebab spike fiddle, hanging gong, iron plates, and barrel drums, complemented by saron, gegung, gambang, and modern instruments like drum kits and keyboards, accompanied by a sinden vocalist.",
+   "costume_and_setting": "Traditional Sundanese performance attire worn in village celebrations, weddings, stage performances, and international dance festivals.",
+   "occasions_and_meaning": "Performed at weddings, cultural festivals, and theatrical events. It serves as a vehicle for grassroots expression, moral and social awareness, and regional Sundanese identity.",
+   "notable_figures": "Gugum Gumbira (creator/composer), Idjah Hadidjah (vocalist), Euis Komariah (singer/dancer), Gerard Mosterd (choreographer).",
+   "regional_variants": "Includes regional styles across West Java such as Jaipong Subang, alongside international adaptations in the United States and Europe.",
+   "lineage": "Directly descended from traditional ketuk tilu and infused with pencak silat martial arts movements, evolving into a modern classical and popular genre."
+  },
+  "teaching": {
+   "basic_steps": [
+    "pencak silat-derived martial arts stances",
+    "energetic hip movements",
+    "shoulder and torso gestures"
+   ],
+   "rhythm": "stratified polyphony structured around time cycles with slendro and pelog modes",
+   "formation": "solo, mixed couples, or dance troupe formation",
+   "level_notes": "beginner start involves learning syncopated drum rhythms and upper body posture; precise footwork counts not described in sources."
+  },
+  "claims": [
+   {
+    "text": "Jaipongan was created by Gugum Gumbira based on Ketuk Tilu music and pencak silat movements.",
+    "source": "https://en.wikipedia.org/wiki/Jaipongan"
+   },
+   {
+    "text": "President Sukarno prohibited Western music in 1961 and challenged musicians to revive indigenous arts.",
+    "source": "https://en.wikipedia.org/wiki/Jaipongan"
+   },
+   {
+    "text": "Jaipongan made its public debut in 1974 with Gugum Gumbira and his degung and dancers.",
+    "source": "https://en.wikipedia.org/wiki/Jaipongan"
+   },
+   {
+    "text": "The most widely accessible album outside Indonesia is Tonggeret by singer Idjah Hadidjah and the Jugala orchestra.",
+    "source": "https://en.wikipedia.org/wiki/Jaipongan"
+   },
+   {
+    "text": "Gugum Gumbira spent twelve years studying rural festival dance music to create jaipongan.",
+    "source": "https://en.wikipedia.org/wiki/Jaipongan"
+   },
+   {
+    "text": "Le jaipongan est un style de danse originaire du pays Sunda, dans la province indonésienne de Java occidental.",
+    "source": "https://fr.wikipedia.org/wiki/Jaipongan"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Traditional indonesian instruments04.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Traditional_indonesian_instruments04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Traditional_indonesian_instruments04.jpg/1280px-Traditional_indonesian_instruments04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1067,
+    "license": "GFDL 1.2",
+    "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "artist": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Tamron 28-75mm f/2.8",
+    "description": "The gong group of the gamelan at the Indonesian Embassy in Australia",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditional_indonesian_instruments04.jpg",
+    "attribution": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Tamron 28-75mm f/2.8 / Wikimedia Commons / GFDL 1.2"
+   },
+   {
+    "title": "File:Bali-Danse 0710a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "bali ubud danseur",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Jaipongan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Jaipongan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/26/Jaipongan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 800,
+    "height": 728,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Christian Tandjung from Melbourne, Australia",
+    "description": "Jaipongan, dance of  Sundanese, West Java, Indonesia.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJaipongan.jpg",
+    "attribution": "Christian Tandjung from Melbourne, Australia / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Jaipongan Bunga Tanjung 01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Jaipongan_Bunga_Tanjung_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Jaipongan_Bunga_Tanjung_01.jpg/1280px-Jaipongan_Bunga_Tanjung_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2268,
+    "height": 1170,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Gunawan Kartapranata",
+    "description": "The Sundanese Jaipongan Mojang Priangan dance performance in West Java Pavilion, Taman Mini Indonesia Indah, Jakarta.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJaipongan_Bunga_Tanjung_01.jpg",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Jaipongan Langit Biru 03.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jaipongan_Langit_Biru_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jaipongan_Langit_Biru_03.jpg/1280px-Jaipongan_Langit_Biru_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2268,
+    "height": 1509,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Gunawan Kartapranata",
+    "description": "The Sundanese Jaipongan Langit Biru dance performance in West Java Pavilion, Taman Mini Indonesia Indah, Jakarta.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJaipongan_Langit_Biru_03.jpg",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Tari Lengger.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3704,
+    "height": 2479,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Haridi123",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Seni Tari Piring.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 2432,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Goverment of Jakarta Special Capital Region",
+    "description": "Seni Tari Piring",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Sendratari gandrung sewu banyuwangi.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6000,
+    "height": 4000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ferry pepenk",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Exact footwork counts and step-by-step technical mechanics are not detailed in standard musicological source texts."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "stratified polyphony structured monotonically around time cycles",
+   "rhythm_pattern": "derived from ketuk tilu and barrel drums",
+   "instruments": [
+    "three kettle gongs (ketuk)",
+    "rebab",
+    "hanging gong",
+    "iron plates",
+    "barrel drums",
+    "saron",
+    "gegung",
+    "gambang",
+    "drum kit",
+    "bongo drums",
+    "electric guitars",
+    "classic guitars",
+    "keyboards"
+   ],
+   "vocal_style": "sinden female singer with flirtatious or expressive delivery",
+   "musical_form": "gong-chime performance genre with varied song repertoire",
+   "mood_keywords": [
+    "sensual",
+    "energetic",
+    "vibrant",
+    "amatory",
+    "rebellious"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Tonggeret",
+     "artist": "Idjah Hadidjah and Gugum Gumbira's Jugala orchestra"
+    }
+   ],
+   "sound_description": "An ensemble dominated by idiophones, metallophones, and knobbed gongs, propelled by virtuosic barrel drum patterns and soaring female vocals."
+  },
+  "movement_profile": {
+   "posture": "upright with combative stances derived from pencak silat",
+   "footwork": "not described in sources",
+   "arms_and_hands": "expressive gestures complementing shoulder and torso movement",
+   "hips_and_torso": "energetic hip and shoulder movements",
+   "formation_and_space": "solo mixed couples dance troupe performance",
+   "partnering": "flirtatious interaction between female lead or sinden and partners",
+   "tempo_feel": "lively and energetic",
+   "signature_moves": [
+    {
+     "name": "Ketuk Tilu adaptation",
+     "description": "Sensual village dance movements elevated into an elegant performance style"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Drumbeat That Defied a Presidential Ban",
+   "logline": "Discover how a West Javan choreographer fused village folk music and martial arts to create Jaipongan.",
+   "beats": [
+    "Scene 1: President Sukarno's 1961 ban on Western music and call to revive indigenous arts.",
+    "Scene 2: Gugum Gumbira's twelve-year study of rural ketuk tilu music.",
+    "Scene 3: The 1974 public debut and the sound of audiences shouting 'jaipong'.",
+    "Scene 4: The 1980s cassette boom and international reach through Jugala records.",
+    "Scene 5: Modern practice in West Java and global diaspora troupes."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Level 1",
+     "goal": "Master basic posture and shoulder isolations",
+     "drills": [
+      "Shoulder movement drills",
+      "Pencak silat stance alignment"
+     ]
+    },
+    {
+     "level": "Level 2",
+     "goal": "Integrate hip movements with drum rhythms",
+     "drills": [
+      "Hip isolation exercises to barrel drum beats"
+     ]
+    },
+    {
+     "level": "Level 3",
+     "goal": "Partner interaction and expressive phrasing",
+     "drills": [
+      "Sinden-led partner responsiveness drills"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Traditional barrel drums and pot-gongs",
+    "Vibrant performance costumes",
+    "Urban and village dancers in West Java"
+   ],
+   "instructor_persona": "A knowledgeable Sundanese cultural dance guide grounded in historical context.",
+   "music_cue": "A burst of virtuosic kendang drumming followed by the soaring vocals of a sinden."
+  },
+  "connections": [
+   {
+    "name": "ketuk-tilu",
+    "relation": "parent",
+    "note": "Traditional Sundanese musical and dance form that serves as the primary base for Jaipongan."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "seated upper-body and arm movement variations",
+    "standing_version": "supported standing balance with reduced hip range",
+    "tempo_and_range": "reduced tempo and minimized spinal twists",
+    "counts": "not derivable yet",
+    "avoid": [
+     "rapid hip drops",
+     "deep martial arts stances",
+     "sudden balance shifts"
+    ]
+   },
+   "children": {
+    "game_version": "rhythm-mimicking call-and-response drum game",
+    "duration_minutes": "3",
+    "counts": "simplified 4-count upper body patterns",
+    "avoid": [
+     "sensual interactions",
+     "complex martial arts drops"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:11:32Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 10,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/jaipongan.json"
+ },
+ "fingerprint": "026a1d121dead881",
+ "updated": "2026-12-08"
 }

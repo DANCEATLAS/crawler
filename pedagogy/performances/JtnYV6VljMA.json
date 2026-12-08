@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "indoor stage performance with a lit backdrop and theatrical lighting",
   "dancers": "mixed group of children and adults, roughly a dozen dancers",
@@ -53,5 +53,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:09:03Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a choreographed stage performance by a dance school in Tumkur",
+    "why": "The video is a local Indian dance school performance, not the Haitian Vodou Gede ritual dance described in the library entry.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "an Indian film song dance performance",
+    "why": "The video title and music indicate an Indian stage dance performance (Premalokadinda Banda), entirely unrelated to the Haitian Vodou Gede dance called Banda.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

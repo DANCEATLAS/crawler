@@ -35,16 +35,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Coco_(music)",
   "wikidata_qid": "Q502448",
   "unesco": false,
-  "hero_video_youtube_id": "YLrCywgsu0o",
-  "video_stack": [
-   {
-    "youtube_id": "s9z3GFLdyP0",
-    "role": "hero",
-    "title": "Coco Quebra Pedra - Pátio de São Pedro - Recife - Pernambuco",
-    "channel": "Júnior França",
-    "viral_score": 0
-   }
-  ],
   "lat": -9.57,
   "lng": -36.78,
   "tier": "content_ready",
@@ -65,10 +55,9 @@
   "qc_score": 10.0,
   "last_researched_at": "2026-12-02T07:55:00Z",
   "pipeline_version": "v3.3",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-07T17:40:25Z",
+   "verdict": "fail",
+   "checked_at": "2026-12-08T01:41:49Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -95,7 +84,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -127,6 +116,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -136,6 +129,6 @@
    }
   ]
  },
- "fingerprint": "ae0491142ad8798e",
+ "fingerprint": "7c73a6483c025f08",
  "updated": "2026-12-08"
 }

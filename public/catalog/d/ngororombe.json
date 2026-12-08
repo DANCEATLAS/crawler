@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ngororombe",
  "name": "Ngororombe",
- "state": "not_published",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZW",
@@ -12,7 +12,10 @@
   "slug": "ngororombe",
   "name": "Ngororombe",
   "country": "Zimbabwe/Mozambique",
+  "country_code": "ZW",
+  "flag_emoji": "🇿🇼",
   "region": "Zambezi",
+  "family": "folk-circle",
   "era": "traditional",
   "tagline": "Panpipe hocket circle dance",
   "profile": "Panpipe hocket circle dance — Ngororombe (Zimbabwe/Mozambique, Zambezi). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
@@ -25,16 +28,25 @@
    "gumboot",
    "adumu"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gangare",
+   "https://www.wikidata.org/wiki/Q5521072"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Gangare",
+  "wikidata_qid": "Q5521072",
   "unesco": false,
   "image_significance": "Panpipe hocket circle dance. A representative image shows drum-driven communal movement, often in a circle with vivid textiles — Zambezi, Zimbabwe/Mozambique.",
+  "lat": -19.9,
+  "lng": 31.833333333333,
   "tier": "content_ready",
   "_is_sacred": false,
-  "research_gate": "review",
+  "research_gate": "publish",
   "qc_score": 7.5,
   "last_researched_at": "2026-11-04T18:27:34Z",
   "pipeline_version": "v3.3",
-  "is_sacred": true,
-  "needs_eyes_on": true,
+  "profile_long": "Ngororombe is a traditional dance rooted in the Karanga community of Gangare, a ward in Bikita District of Masvingo Province, Zimbabwe. The dance is characterized by its use of panpipe hocketing, a musical technique involving interlocking melodies played by panpipes, which creates a distinctive soundscape for the dance. Ngororombe is performed in a circle formation, a common structure in many African communal dances, symbolizing unity and collective participation. The dance is integral to various significant social and cultural events, including Independence Day celebrations, ritual ceremonies, marriage ceremonies, and traditional beer gatherings, where it functions as a vital form of entertainment and cultural expression. The community of Gangare, predominantly Karanga, values Ngororombe as a cultural practice that fosters ubuntuism—a philosophy emphasizing human interconnectedness and community harmony. The dance is also incorporated into educational curricula in local schools, demonstrating its role in cultural transmission and youth engagement. Traditional leaders and chiefs in the area act as custodians of culture, promoting Ngororombe alongside other cultural practices to maintain ethical standards and social cohesion. While detailed descriptions of the dance's choreography, musical instruments, and costume are not provided in the sources, its prominence in community life and education underscores its living tradition status. The dance's performance context and teaching in schools highlight its importance in sustaining Karanga cultural identity within the Zambezi region of Zimbabwe.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "related_slugs": [
    "kizomba",
    "semba",
@@ -42,15 +54,192 @@
    "adumu"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Ngororombe originates from the Karanga people of Gangare in Bikita District, Zimbabwe. It is a traditional dance passed down through generations and remains a living cultural practice taught in schools and performed at major community events.",
+   "how_it_is_danced": "not described in sources",
+   "music_and_instruments": "Ngororombe features panpipe hocketing, a musical technique where multiple panpipes play interlocking melodies to create a complex, layered sound.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "Ngororombe is performed at important gatherings such as Independence Day, ritual ceremonies, marriage ceremonies, and traditional beer gatherings, serving as entertainment and a tool for fostering community unity and ubuntuism.",
+   "notable_figures": "Traditional chiefs and headmen in Gangare, such as Chief Mazungunye and Headman Nyange or Gomba, act as custodians of culture and promote Ngororombe alongside other cultural practices.",
+   "regional_variants": "not described in sources",
+   "lineage": "Ngororombe is part of the cultural heritage of the Karanga people in the Zambezi region of Zimbabwe, maintained through community practice and school education."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "not described in sources",
+   "formation": "circle",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Gangare is known for its richness in cultural practices that guarantees ubuntuism and unity.",
+    "source": "https://en.wikipedia.org/wiki/Gangare"
+   },
+   {
+    "text": "Traditional dance like Ngororombe are dominant in the community.",
+    "source": "https://en.wikipedia.org/wiki/Gangare"
+   },
+   {
+    "text": "The Gangare Ngororombe Traditional dance is popular and has been widely valued as an entertainment tool at various gatherings of great importance such as Independence Day, Field Day, ritual ceremonies, marriage ceremonies and traditional beer gatherings.",
+    "source": "https://en.wikipedia.org/wiki/Gangare"
+   },
+   {
+    "text": "Ngororombe as a traditional dance is also taught in schools.",
+    "source": "https://en.wikipedia.org/wiki/Gangare"
+   },
+   {
+    "text": "Gangare as small a community consists of the Karanga people, although they share different totems.",
+    "source": "https://en.wikipedia.org/wiki/Gangare"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 5,
+   "rate": 0.833
+  },
+  "gaps": [
+   "Detailed choreography and footwork of Ngororombe",
+   "Costume and visual appearance during performance",
+   "Specific musical tempo, meter, and vocal styles",
+   "Information on partnering or gender roles in the dance",
+   "Regional variants or historical evolution of Ngororombe",
+   "Recordings or named artists associated with Ngororombe music"
+  ],
+  "confidence": 0.8,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "panpipe hocketing with interlocking melodies",
+   "instruments": [
+    "panpipes"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "communal",
+    "celebratory",
+    "interlocking"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music features panpipes playing interlocking melodic lines in a hocket style, creating a layered and rhythmic soundscape typical of Karanga traditional music."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "circle formation",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": ""
+  },
+  "episode_brief": {
+   "title_hook": "Ngororombe: The Panpipe Dance of Unity in Zimbabwe",
+   "logline": "Explore Ngororombe, a vibrant Karanga circle dance from Gangare, Zimbabwe, where panpipe melodies and communal celebration intertwine.",
+   "beats": [
+    "Introduction to Gangare village and its Karanga community",
+    "Close-up of panpipe musicians performing hocket melodies",
+    "Circle dance formation with community members joining",
+    "Performance during Independence Day celebrations",
+    "Teaching Ngororombe in a local school setting",
+    "Interview with a traditional chief about cultural significance",
+    "Scenes from marriage and ritual ceremonies featuring the dance",
+    "Closing with a communal dance and celebration"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn basic circle formation and simple steps",
+     "drills": [
+      "Form a circle with peers",
+      "Practice stepping in place to a steady beat",
+      "Introduce simple hand claps or gestures",
+      "Coordinate movement with panpipe rhythm"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Integrate basic footwork with arm movements",
+     "drills": [
+      "Step forward and backward in the circle",
+      "Add coordinated arm raises and lowers",
+      "Practice moving clockwise and counterclockwise",
+      "Sync movements with panpipe hocket patterns"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform full Ngororombe sequence with musical interaction",
+     "drills": [
+      "Master complex footwork sequences",
+      "Incorporate expressive hand and torso gestures",
+      "Respond dynamically to changes in panpipe music",
+      "Perform in community event simulations"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "panpipes",
+    "circle dance",
+    "traditional attire (not described)",
+    "community gatherings"
+   ],
+   "instructor_persona": "A respected Karanga cultural leader and dance teacher from Gangare",
+   "music_cue": "Live or recorded panpipe hocket music"
+  },
+  "connections": [
+   {
+    "name": "kizomba",
+    "relation": "related",
+    "note": "Listed as related but no direct cultural link described"
+   },
+   {
+    "name": "semba",
+    "relation": "related",
+    "note": "Listed as related but no direct cultural link described"
+   },
+   {
+    "name": "gumboot",
+    "relation": "related",
+    "note": "Listed as related but no direct cultural link described"
+   },
+   {
+    "name": "adumu",
+    "relation": "related",
+    "note": "Listed as related but no direct cultural link described"
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-11-04T18:27:34Z",
+  "qc_score": 7.5
+ },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 4,
   "of": 15,
   "missing": [
-   {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
-   },
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
@@ -98,7 +287,15 @@
   ],
   "ritual_context": true
  },
- "teaching_withheld": "Sacred or restricted: the story is told, the dance is not taught.",
- "fingerprint": "c40d65a0db475bd8",
- "updated": "2026-11-21"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 12,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/ngororombe.json"
+ },
+ "fingerprint": "55f52df0d52de245",
+ "updated": "2026-12-08"
 }

@@ -330,7 +330,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 18 tutorial(s) of the latin-caribbean family studied · videos studied: 18
+Source: 19 tutorial(s) of the latin-caribbean family studied · videos studied: 19
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
 Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo

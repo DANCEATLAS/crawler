@@ -1,0 +1,161 @@
+{
+ "youtube_id": "gLBJwpGVJFs",
+ "slug": "dab",
+ "dance": "Dab",
+ "title": "DAB DANCE TUTORIAL | NikiNSammy",
+ "channel": "NikiNSammy",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-08T22:53:27Z",
+ "url": "https://www.youtube.com/watch?v=gLBJwpGVJFs",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teachers use a comedic, satirical approach to break down the steps while maintaining a casual banter. They combine demonstration with humorous commentary to keep the lesson entertaining.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction to the dance tutorial"
+   },
+   {
+    "t": "1:39",
+    "segment": "breakdown",
+    "note": "Breaking down step one of the dab"
+   },
+   {
+    "t": "1:58",
+    "segment": "breakdown",
+    "note": "Breaking down step two of the dab"
+   },
+   {
+    "t": "2:28",
+    "segment": "full_demo",
+    "note": "Demonstrating the dab motion"
+   },
+   {
+    "t": "3:17",
+    "segment": "music_practice",
+    "note": "Practicing the dab to music"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "dab",
+   "loose legs"
+  ],
+  "metaphors": [
+   "imagining a bird that's just shat on my shoulder",
+   "waffing a far away"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [
+   "Make sure you stretch every other part of your body first"
+  ],
+  "steps_taught": [
+   {
+    "name": "Loose legs",
+    "counts": "",
+    "description": "Stand with loose legs and drop head into elbow"
+   },
+   {
+    "name": "Arm placement",
+    "counts": "",
+    "description": "Extend one arm out while dropping head into the other elbow"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstration",
+    "Breaking the move into distinct steps"
+   ],
+   "what_hinders": [
+    "Humorous tangents and comedic interruptions"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:21",
+    "text": "So we're going to break this down into a few easy steps"
+   },
+   {
+    "t": "1:40",
+    "text": "Step one, loose legs"
+   },
+   {
+    "t": "2:30",
+    "text": "go, dab, dab"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 1,
+    "end_s": 4,
+    "topic": "teaching",
+    "observation": "Two teachers standing side by side talking to the camera",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 130,
+    "end_s": 136,
+    "topic": "movement",
+    "observation": "One teacher lifting and stretching leg while the other holds it",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "balance and weight transfer",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Infusing physical comedy and sarcastic instructions into a basic dance tutorial format."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T23:00:22Z",
+  "window": {
+   "start_s": 79,
+   "end_s": 559,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:46",
+      "name": "Head movement",
+      "counts": "",
+      "feet": "Standing still, feet shoulder-width apart.",
+      "body": "Tilt head to one side, as if a bird is on the shoulder."
+     }
+    ],
+    "pattern": "The steps are combined into a single, repeating movement sequence.",
+    "cannot_tell": "The video is in English, which I can follow. The speed is normal. The feet are visible throughout.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

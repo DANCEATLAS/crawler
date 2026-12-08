@@ -43,5 +43,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:10:12Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Two men performing the Stanky Legg dance in a studio setting.",
+    "why": "The description of dropping low into rhythmic leg movements matches the circular leg motion and hip-hop style characteristic of the Stanky Legg.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

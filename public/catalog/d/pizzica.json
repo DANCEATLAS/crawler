@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "pizzica",
  "name": "Pizzica",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IT"
@@ -11,7 +11,10 @@
   "slug": "pizzica",
   "name": "Pizzica",
   "country": "Italy",
+  "country_code": "IT",
+  "flag_emoji": "🇮🇹",
   "region": "Southern Europe",
+  "family": "folk-circle",
   "era": "Medieval ritual / Modern revival 1990s",
   "tagline": "Salento's healing dance — three forms, one driving 6/8 rhythm, revived in the 1990s as southern Italy’s cultural rebirth.",
   "profile": "Pizzica is a popular Italian folk dance, originally from the Salento peninsula, in Apulia, and later spreading throughout the rest of Apulia and the regions of Calabria and eastern Basilicata. It is part of the larger family of tarantella.",
@@ -24,7 +27,9 @@
    "بيتسيكا",
    "Ταραντέλα Πίτσικα",
    "ピッツィカ",
-   "Пиццика"
+   "Пиццика",
+   "pizzica pizzica",
+   "pizzica salentina"
   ],
   "related": [
    "ballet",
@@ -34,9 +39,14 @@
    "bacchu-ber"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Pizzica"
+   "https://en.wikipedia.org/wiki/Pizzica",
+   "https://www.wikidata.org/wiki/Q2036172",
+   "https://it.wikipedia.org/wiki/Pizzica",
+   "https://fr.wikipedia.org/wiki/Pizzica",
+   "https://de.wikipedia.org/wiki/Pizzica"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pizzica",
+  "wikidata_qid": "Q2036172",
   "unesco": false,
   "hero_video_youtube_id": "qgCPIAHME8s",
   "tier": "content_ready",
@@ -51,6 +61,33 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T22:11:03Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The origins of Pizzica are deeply rooted in the rural landscape of Salento, where field workers lived in close contact with the Lycosa tarantula. By the 14th century, a complex ritual had emerged to treat the 'tarantati'—those believed to be poisoned by the spider's bite. Musicians would rush to the victim's home with violins and tambourines, playing increasingly fast melodies to induce a trance-like state of dance. This 'pizzica tarantata' was a desperate, therapeutic act intended to save the sufferer from fever and madness through physical exertion and perspiration. While the medical phenomenon of tarantism faded by the late 20th century, the music and movement were preserved within family circles and festive community gatherings.\n\nIn its social form, known as 'pizzica pizzica,' the dance is typically performed by a couple. Unlike many European partner dances, it does not require physical contact; instead, the dancers communicate through proximity, gaze, and the waving of a white handkerchief. The movement is a dialogue of energy where the woman may invite or evade the man's advances, and the man demonstrates his physical prowess. In specific regions like Ostuni, a unique variant persists where two men dance together, one jokingly mimicking female roles or both engaging in a mock duel of agility and strength. This competitive aspect, sometimes called 'pizzica scherma,' uses fingers to represent knives in a stylized combat.\n\nThe music is the heartbeat of the tradition, dominated by the tamburello (tambourine) which provides a relentless, galloping triplet rhythm. Historically, the ensemble included the violin, mandolin, and the 'cupa cupa' friction drum, though modern groups often incorporate the organetto or accordion. The songs are sung in local Salentine dialects, often featuring themes of love, work, or the bite of the spider itself. During the therapeutic rituals, 'chromotherapy' was also employed, using colored ribbons called 'zagaredde' to stimulate the patient's senses.\n\nSince the mid-1990s, the dance has undergone a 'neo-pizzica' transformation. This modern revival has introduced new stylistic elements borrowed from flamenco and tango, emphasizing emotional expression and theatrical flair. While traditionalists maintain the serious, ritualistic posture of the peasantry, the new generation has turned Pizzica into a global symbol of Apulian identity. The Notte della Taranta festival in Melpignano now serves as the ultimate contemporary stage, where traditional orchestras collaborate with international rock and pop stars, ensuring the ancient rhythm of the spider continues to evolve.",
+  "albums": [
+   {
+    "title": "Focu d'amore",
+    "artist": "Canzoniere Grecanico Salentino",
+    "year": "2010",
+    "mbid": "77f932e0-df2c-43d0-b223-4395389a0d22",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/77f932e0-df2c-43d0-b223-4395389a0d22",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Pizzica",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "Santu Paulu",
+    "artist": "Officina Zoé",
+    "source": "https://en.wikipedia.org/wiki/Pizzica",
+    "verified": false
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -63,6 +100,231 @@
    "beguine",
    "bacchu-ber"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The earliest written records of the dance date to 1779 and 1797 in Taranto and Brindisi. Its roots are tied to the 14th-century phenomenon of tarantism, a ritualized cure for spider bites. While it was once a widespread rural practice across Apulia and Basilicata, it nearly disappeared in the 1970s before a major cultural revival in the 1990s.",
+   "how_it_is_danced": "It is primarily a couple dance without fixed gender roles; two women often dance together, while male-male pairings are often competitive or comedic. Dancers maintain a front-facing posture, performing basic steps and turns ('giro') without touching. A handkerchief is frequently used as a prop to animate the space between partners. The movement is energetic, involving rotations and mimetic gestures.",
+   "music_and_instruments": "The rhythmic foundation is provided by the tamburello (tambourine), often accompanied by the violin, which leads the melody. Other traditional instruments include the mandolin, chitarra battente, flute, and the 'cupa cupa' friction drum. Since the late 19th century, the organetto and accordion have become central to the ensemble.",
+   "costume_and_setting": "Historically performed in domestic courtyards or during field work, the dance now takes place in public squares and festival stages. Traditional elements include the use of 'zagaredde' (colored ribbons) and floral blankets during healing rituals. Dancers often use a white handkerchief to signal to their partner.",
+   "occasions_and_meaning": "Pizzica was both a 'ludic' dance for festive conviviality and a 'therapeutic' ritual for the tarantati. It represents themes of courtship, social solidarity, and the symbolic expulsion of 'poison'—whether literal venom or psychological distress.",
+   "notable_figures": "Key figures include the violinist Luigi Stifani, who documented the 'pizzica tarantata' melodies, and the dancer Alice Andrea Demarco. Influential groups include Officina Zoé, Canzoniere Grecanico Salentino, and I Tamburellisti di Torrepaduli.",
+   "regional_variants": "Variants exist in Ostuni (male-male comedic dance) and the Materano area (where the zampogna bagpipe is still used). The 'pizzica tarantata sorda' is a specific rhythmic variation used for healing, while 'neo-pizzica' refers to the modern, reinvented style popular since the 1990s.",
+   "lineage": "Pizzica belongs to the broader family of Southern Italian tarantellas. It shares historical links with other ancient dances like the moresca and spallata."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Frontal bounce: Maintain a rhythmic bounce in place following the tamburello triplets.",
+    "The Giro: Rotate around the partner or in a small individual circle.",
+    "Handkerchief wave: Use a white cloth to invite or signal the partner.",
+    "Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner.",
+    "The Duel: For male dancers, use fingers to simulate knife-fighting movements."
+   ],
+   "rhythm": "Fast, driving 6/8 or 12/8 triplet meter.",
+   "formation": "Couples (mixed or same-sex) or occasionally in a circle.",
+   "level_notes": "Beginners should focus on the relentless triplet pulse of the feet before adding arm gestures."
+  },
+  "claims": [
+   {
+    "text": "The term 'pizzica pizzica' was used in 1797 to describe a dance for King Ferdinand IV.",
+    "source": "https://it.wikipedia.org/wiki/Pizzica"
+   },
+   {
+    "text": "The dance was historically used as a therapeutic ritual for tarantula bites.",
+    "source": "https://de.wikipedia.org/wiki/Pizzica"
+   },
+   {
+    "text": "The tamburello is the fundamental rhythmic instrument of the dance.",
+    "source": "https://it.wikipedia.org/wiki/Pizzica"
+   },
+   {
+    "text": "In Ostuni, a variant exists where two men dance together, one mimicking a woman.",
+    "source": "https://en.wikipedia.org/wiki/Pizzica"
+   },
+   {
+    "text": "The 'neo-pizzica' of the 1990s introduced elements from tango and flamenco.",
+    "source": "https://it.wikipedia.org/wiki/Pizzica"
+   },
+   {
+    "text": "The dance involves a dialogue without physical contact, often using a handkerchief.",
+    "source": "https://de.wikipedia.org/wiki/Pizzica"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Focu d'amore",
+    "artist": "Canzoniere Grecanico Salentino",
+    "year": "2010",
+    "mbid": "77f932e0-df2c-43d0-b223-4395389a0d22",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/77f932e0-df2c-43d0-b223-4395389a0d22",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Pizzica",
+    "verified": true
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "140",
+   "meter": "6/8",
+   "rhythm_pattern": "Continuous triplets with heavy accents on the first beat.",
+   "instruments": [
+    "Tamburello",
+    "Violin",
+    "Organetto",
+    "Chitarra battente",
+    "Cupa cupa"
+   ],
+   "vocal_style": "Sung in Salentine dialect, often high-pitched and energetic.",
+   "musical_form": "Repetitive strophic cycles that increase in intensity.",
+   "mood_keywords": [
+    "hypnotic",
+    "frenetic",
+    "therapeutic",
+    "festive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Pizzica Tarantata",
+     "artist": "Luigi Stifani"
+    },
+    {
+     "title": "Notte della Taranta Live",
+     "artist": "Various Artists"
+    }
+   ],
+   "sound_description": "A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody."
+  },
+  "movement_profile": {
+   "posture": "Upright but grounded, reflecting a serious, ritualistic peasant attitude.",
+   "footwork": "Small, rapid steps that sync with the tamburello triplets; often involves a light hopping motion.",
+   "arms_and_hands": "Arms are often raised or used to manipulate a handkerchief; fingers may mimic knives in male duels.",
+   "hips_and_torso": "Generally stable, with energy directed into the limbs and feet.",
+   "formation_and_space": "Danced in a 'round' or face-to-face as a couple, moving in circular paths.",
+   "partnering": "No-contact dialogue; partners interact through gaze and proximity.",
+   "tempo_feel": "Extremely fast and driving, intended to induce exhaustion.",
+   "signature_moves": [
+    {
+     "name": "Pizzica Scherma",
+     "description": "A stylized duel between two men using hand gestures to represent knives."
+    },
+    {
+     "name": "The Handkerchief Invite",
+     "description": "Waving a white cloth to animate the partner and define the dance space."
+    }
+   ],
+   "levels_and_jumps": "Low to the ground; jumps are rare and usually small rhythmic hops.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid physical contact with the partner unless there is high familiarity; avoid overly 'balletic' or 'flamenco' postures in traditional contexts."
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm of the Spider",
+   "logline": "Discover how an ancient ritual to cure a spider's bite transformed into Italy's most explosive summer dance festival.",
+   "beats": [
+    "The sun-drenched olive groves of Salento where the tarantula hides.",
+    "A reconstruction of a 19th-century healing ritual with a violin and tambourine.",
+    "The archive of Luigi Stifani, the 'barber-musician' who recorded the healing tunes.",
+    "A village festival in Ostuni showing the comedic male-male variant.",
+    "The modern explosion: 100,000 people dancing at the Notte della Taranta.",
+    "A workshop with a local elder explaining the 'serious' posture of the peasant dance."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Pulse",
+     "goal": "Internalize the triplet rhythm",
+     "drills": [
+      "Clapping the 6/8 tamburello pattern",
+      "Walking in time with the beat",
+      "Adding a light bounce on every third count"
+     ]
+    },
+    {
+     "level": "The Dialogue",
+     "goal": "Partner interaction without touch",
+     "drills": [
+      "Maintaining eye contact while circling a partner",
+      "Using the handkerchief to 'lead' the space",
+      "The 'giro' turn while keeping the bounce"
+     ]
+    },
+    {
+     "level": "The Intensity",
+     "goal": "Sustaining the frantic tempo",
+     "drills": [
+      "Increasing step speed to match the violin",
+      "Incorporating mimetic arm gestures",
+      "The 'scherma' finger-knife duel"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The spinning tamburello",
+    "White handkerchiefs snapping in the air",
+    "Dust rising from feet on dry earth",
+    "Red and blue 'zagaredde' ribbons"
+   ],
+   "instructor_persona": "A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present.",
+   "music_cue": "A solo tamburello starts a slow triplet, joined by a frantic violin that accelerates to a fever pitch."
+  },
+  "connections": [
+   {
+    "name": "Tarantella",
+    "relation": "parent",
+    "note": "Pizzica is a specific regional variant within the broader tarantella family."
+   },
+   {
+    "name": "Bacchu-ber",
+    "relation": "sibling",
+    "note": "Both involve stylized sword or tool-based dueling movements."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion.",
+    "standing_version": "Reduce the bounce to a gentle weight shift; use a chair for balance during turns.",
+    "tempo_and_range": "Slow the music to 90-100 BPM; keep arm movements below shoulder height.",
+    "counts": "Focus on a simple 1-2-3 pulse.",
+    "avoid": [
+     "Rapid spinning",
+     "High-impact hopping",
+     "Sudden changes in direction"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe.",
+    "duration_minutes": "3",
+    "counts": "1-2-3, 1-2-3",
+    "avoid": [
+     "Complex courtship mimicry",
+     "Aggressive dueling gestures"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:11:03Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -121,6 +383,15 @@
    }
   }
  ],
- "fingerprint": "a484a07454cc9997",
- "updated": "2026-12-05"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/pizzica.json"
+ },
+ "fingerprint": "20a762f914feb61e",
+ "updated": "2026-12-08"
 }

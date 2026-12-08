@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 8.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; notable figures; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A senior Bakiga cultural practitioner sharing traditional music and dance from Kigezi.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rukundo Egumeho: The High-Altitude Strength of Ekizino
 NARRATION: This is Ekizino. Pre-colonial origin, ongoing practice in the 21st century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (boWvOG66G6U)
 ON SCREEN: Title card: Ekizino · Uganda · Pre-colonial origin, ongoing practice in the 21st century
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (boWvOG66G6U)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -273,7 +273,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed in communal and festival settings, accompanied by displays of traditional attire and local arts. A prominent modern venue is the Bakiga Nation festival held both in urban centers like Kampala and regional gatherings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'boWvOG66G6U', 'checked_by_vision_model': True, 'title': 'Enzamba!!! Another Kikiga dance from Kigezi'}
 Images: 3 licensed — Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); My own work / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Amadinda xylophone slats being struck with wooden mallets, Traditional Kiga attire displayed alongside woven crafts, Plucked enanga zither strings, Plates of traditional karo (millet bread) and eshabwe at community gatherings
@@ -283,7 +283,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 40 tutorial(s) of the african-diaspora family studied · videos studied: 40
+Source: 41 tutorial(s) of the african-diaspora family studied · videos studied: 41
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
 Cues: rock step; bend your knees; quick quick slow; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small

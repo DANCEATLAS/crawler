@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance That Slowed Down the World
 NARRATION: This is Boston. Late 19th to early 20th century.
-ON SCREEN: Hero video, first 10 seconds (I44_zbEwz_w)
+ON SCREEN: Hero video, first 10 seconds (Xh0GyxWgKPs)
 ON SCREEN: Title card: Boston · United States · Late 19th to early 20th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance is performed in a closed couple position.
 NARRATION: Dancers execute long, gliding steps, either moving in a straight line or turning.
 NARRATION: The rhythm is a slow 3/4 time, with a characteristic emphasis on the first beat of the measure.
 NARRATION: Watch for Boston Dip.
-ON SCREEN: Hero video full screen, 30–45 s (I44_zbEwz_w)
+ON SCREEN: Hero video full screen, 30–45 s (Xh0GyxWgKPs)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Straight lines or turning
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -314,7 +314,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was typically performed in formal ballroom settings, such as salons. It was associated with the elegant social life of the late 19th and early 20th centuries, often performed in spaces with carpets and heavy drapery.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'I44_zbEwz_w', 'checked_by_vision_model': False, 'title': 'Walk, Run, Crawl, RL Fun | Boston Dynamics | Atlas'}
+Hero video: {'youtube_id': 'Xh0GyxWgKPs', 'checked_by_vision_model': False, 'title': 'Stella Lefty - Boston'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Plush carpets, Heavy drapery, Dimly lit ballrooms, Couples in formal attire
@@ -324,7 +324,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 32 tutorial(s) of the ballroom-partner family studied · videos studied: 32
+Source: 30 tutorial(s) of the ballroom-partner family studied · videos studied: 30
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
 Cues: slow slow quick quick; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times

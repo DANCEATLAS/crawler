@@ -1,13 +1,95 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex zapateado"
+        ],
+        "counts": "Simple 1-2-3 counts.",
+        "duration_minutes": "3",
+        "game_version": "A call-and-response rhythm game using hand-clapping."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid footwork",
+          "Loss of balance"
+        ],
+        "counts": "Simplified 3/4 counts.",
+        "seated_version": "Perform arm movements and castanet clicking while seated.",
+        "standing_version": "Use a chair for balance while performing simplified footwork.",
+        "tempo_and_range": "Reduced tempo and limited range of motion."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms raised, hands clicking castanets or snapping fingers.",
+      "difficulty": "intermediate",
+      "footwork": "Zapateado (heel-tapping) to mark the rhythm.",
+      "formation_and_space": "Couples facing each other, maintaining distance.",
+      "hips_and_torso": "Fluid, expressive movements.",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Non-contact; dancers mirror or respond to each other's movements.",
+      "posture": "Upright, elegant, and expressive.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic heel-tapping against the floor.",
+          "name": "Zapateado"
+        }
+      ],
+      "tempo_feel": "Starts slow, increases in tempo.",
+      "what_to_avoid": "Physical contact between partners."
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "castanets",
+        "tambourine",
+        "viola",
+        "fiddle"
+      ],
+      "meter": "3/4 or 6/8",
+      "mood_keywords": [
+        "lively",
+        "voluptuous",
+        "festive"
+      ],
+      "musical_form": "Bipartite: instrumental introduction followed by variations.",
+      "reference_recordings": [
+        {
+          "artist": "Antonio Soler",
+          "title": "Fandango in D minor"
+        },
+        {
+          "artist": "Luigi Boccherini",
+          "title": "Quintet for strings and guitar 'Del Fandango'"
+        }
+      ],
+      "rhythm_pattern": "Characteristic Spanish rhythm with a descending harmonic progression (i-iv-V).",
+      "sound_description": "A rhythmic, guitar-led sound characterized by the sharp, percussive clicking of castanets and the driving, accelerating beat of the zapateado.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Often includes octosyllabic verses (coplas)."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Upright posture with arms raised or holding castanets.",
+        "Rhythmic heel-tapping (zapateado) to the triple meter beat.",
+        "Gradual acceleration of footwork tempo.",
+        "Maintaining spatial distance from the partner."
+      ],
+      "formation": "Couple dance, usually facing each other.",
+      "level_notes": "Beginner: Focus on basic triple meter step. Intermediate: Incorporate castanet clicking. Advanced: Fast-paced zapateado.",
+      "rhythm": "Triple meter (3/4 or 6/8)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bca40fa6566cb6572f1fbf509864dc3ad49828bf0399425b3b9515c107fa9087",
+  "fingerprint": "ac1bc0caddd340d83239f30cc12815adef19fdb824d9c2e1efcabb7dd619ec4b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +97,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific pedagogical steps for the Fandango Caiçara versus the Spanish Fandango? Evidence needed: Local dance manuals or instructional videos from the respective regions."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +125,18 @@
   ],
   "music_options": [],
   "name": "Fandango",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "19b2bb1f159d1773",
+      "next_evidence": "Local dance manuals or instructional videos from the respective regions.",
+      "question": "What are the specific pedagogical steps for the Fandango Caiçara versus the Spanish Fandango?",
+      "source": "https://pt.wikipedia.org/wiki/Fandango",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate teaching material for distinct regional styles."
+    }
+  ],
+  "research_file": "research_results/fandango.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +148,16 @@
   "slug": "fandango",
   "sources": [
     "https://en.wikipedia.org/wiki/Fandango",
-    "Source: Fandango on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Fandango"
+    "https://www.wikidata.org/wiki/Q1130969",
+    "https://es.wikipedia.org/wiki/Fandango_(baile)",
+    "https://pt.wikipedia.org/wiki/Fandango",
+    "https://fr.wikipedia.org/wiki/Fandango",
+    "https://de.wikipedia.org/wiki/Fandango",
+    "https://ich.unesco.org/en/Art18/00502",
+    "https://archive.org/details/elfandangobailes00unse_0",
+    "https://archive.org/details/elfandangobailes00unse",
+    "https://archive.org/details/hartley00535538"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

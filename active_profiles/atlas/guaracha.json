@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex picaresque themes",
+          "High-speed endurance drills"
+        ],
+        "counts": "1-2-3, 1-2-3 for the 6/8 sections.",
+        "duration_minutes": "15",
+        "game_version": "A 'mockery' game where children improvise funny lyrics in a call-and-response circle."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid meter changes",
+          "Fast footwork",
+          "Sudden turns"
+        ],
+        "counts": "Simple 1-2, 1-2 counts.",
+        "seated_version": "Focus on the call-and-response singing and upper body rhythmic swaying to the 2/4 beat.",
+        "standing_version": "Small rhythmic steps in place, maintaining the independent couple orientation without rapid travel.",
+        "tempo_and_range": "Reduce tempo by 30%; limit hip rotation."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Independent couples; not a sequence dance.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples dance independently of other pairs.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A rhythmic foot-striking style mentioned as an early Spanish influence on the genre.",
+          "name": "Zapateado"
+        }
+      ],
+      "tempo_feel": "Rapid and lively (enlevé).",
+      "what_to_avoid": "Avoid slow, lyrical movements; the dance requires a 'desenfadado' (carefree) and upbeat attitude."
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "Tres",
+        "Güiro",
+        "Maracas",
+        "Accordion"
+      ],
+      "meter": "6/8 and 2/4",
+      "mood_keywords": [
+        "satirical",
+        "picaresque",
+        "rapid",
+        "humorous",
+        "audacious"
+      ],
+      "musical_form": "Initial lyrical development followed by a traditional formula of an inspirational chorus.",
+      "reference_recordings": [
+        {
+          "artist": "Ñico Saquito",
+          "title": "Cuidaíto compay gallo"
+        },
+        {
+          "artist": "Celia Cruz",
+          "title": "Burundanga"
+        },
+        {
+          "artist": "Roberto Faz",
+          "title": "Píntate los Labios María"
+        }
+      ],
+      "rhythm_pattern": "Alternating triple and duple meters with a rhythm akin to old tango.",
+      "sound_description": "A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus.",
+      "tempo_bpm": "180",
+      "vocal_style": "Soloist-coro (call-and-response) with improvised, slang-filled lyrics."
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Independent couples",
+      "level_notes": "Requires high lyrical improvisation skills and the ability to maintain fast rhythmic timing.",
+      "rhythm": "Rapid tempo, alternating 6/8 and 2/4 meters"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "190072c70cdbb68b0eb36523b0254e7bfece8bc7b9d323173cb2d6d1aaf3b016",
+  "fingerprint": "e4559f5855e2bdf49c2f29d9572c1173a6bdb5cd4db1e9b72d9d2b2977c334a1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How did the 'tango' rhythm mentioned in sources specifically dictate the footwork of the early guaracha? Evidence needed: https://es.wikipedia.org/wiki/Guaracha"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +119,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival films of the Alhambra Theatre performances showing the specific 'guarachero' step? Evidence needed: https://en.wikipedia.org/wiki/Guaracha"
     ]
   },
   "id": "atlas:guaracha",
@@ -45,8 +131,27 @@
   ],
   "music_options": [],
   "name": "Guaracha",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "be1565e7c49fa858",
+      "next_evidence": "https://en.wikipedia.org/wiki/Guaracha",
+      "question": "Are there archival films of the Alhambra Theatre performances showing the specific 'guarachero' step?",
+      "source": "https://en.wikipedia.org/wiki/Guaracha",
+      "status": "candidate_unreviewed",
+      "why_needed": "To move beyond 'independent couples' to specific technical footwork."
+    },
+    {
+      "domain": "research",
+      "id": "ff994a3c81455896",
+      "next_evidence": "https://es.wikipedia.org/wiki/Guaracha",
+      "question": "How did the 'tango' rhythm mentioned in sources specifically dictate the footwork of the early guaracha?",
+      "source": "https://es.wikipedia.org/wiki/Guaracha",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source states it 'follows the same guidelines of tango' but doesn't explain the physical translation."
+    }
+  ],
+  "research_file": "research_results/guaracha.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +163,11 @@
   "slug": "guaracha",
   "sources": [
     "https://en.wikipedia.org/wiki/Guaracha",
-    "https://americanhistory.si.edu/explore/projects/smithsonian-jazz/collections-and-archives/latin-jazz/glossary"
+    "https://www.wikidata.org/wiki/Q1552806",
+    "https://es.wikipedia.org/wiki/Guaracha",
+    "https://fr.wikipedia.org/wiki/Guaracha",
+    "https://pt.wikipedia.org/wiki/Guaracha",
+    "https://de.wikipedia.org/wiki/Guaracha"
   ],
   "state": "researching",
   "video_evidence": []

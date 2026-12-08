@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "open outdoor paved courtyard in front of a white building with blue trim, with hills and water visible in the background",
   "dancers": "group of about fifteen adult men and women dancing together",
@@ -54,5 +54,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:09:35Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a group folk dance from the Monsang Naga people of Manipur, India",
+    "why": "The video features Monsang Naga traditional dress (phanek) and music, which is distinct from the East African-rooted Gulf Liwa drum dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Monsang Naga traditional circle dance (Liwa sarei village)",
+    "why": "The video features a Monsang Naga tribal folk dance from Northeast India with keyboard music and phanek skirts, not the Gulf Arabic Liwa.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

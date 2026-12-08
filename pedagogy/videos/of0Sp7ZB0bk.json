@@ -1,0 +1,144 @@
+{
+ "youtube_id": "of0Sp7ZB0bk",
+ "slug": "sewang-dance",
+ "dance": "Pendet dance",
+ "title": "Learn Balinese dance Tari Pendet dari belakang",
+ "channel": "Jane Ahlstrand",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-08T22:52:10Z",
+ "url": "https://www.youtube.com/watch?v=of0Sp7ZB0bk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor performs the dance from the back view without speaking, serving as a silent visual guide. The video relies purely on demonstration and music accompaniment without verbal instruction.",
+  "language": "",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "Demonstration of the Pendet dance from behind to traditional music"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear back view helps with mirroring movements"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation or breakdown makes it hard for absolute beginners"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "movement",
+    "observation": "Dancer stands on a rug performing introductory Balinese dance postures with a small bowl from behind",
+    "viewpoint": "back",
+    "cannot_infer": "exact foot placement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Silent, back-facing full demonstration accompanied by traditional Balinese music without verbal breakdown or instruction."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T22:58:35Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "none",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The teacher does not break down the steps or count aloud; she performs the dance routine continuously.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:00",
+      "name": "Basic stance",
+      "counts": "",
+      "feet": "feet together, knees bent, weight centered",
+      "body": "arms bent at elbows, hands holding small plates at chest level"
+     },
+     {
+      "t": "0:08",
+      "name": "Side-to-side weight shift",
+      "counts": "",
+      "feet": "weight shifts from one foot to the other, knees remain bent",
+      "body": "hips sway side to side, arms move slightly with the sway"
+     },
+     {
+      "t": "0:26",
+      "name": "Arm extension",
+      "counts": "",
+      "feet": "feet remain in place, knees bent",
+      "body": "arms extend to the side and pull back in, torso twists slightly"
+     },
+     {
+      "t": "1:26",
+      "name": "Low crouch",
+      "counts": "",
+      "feet": "feet together, knees bent deeply",
+      "body": "torso leans forward, arms move in a sweeping motion"
+     },
+     {
+      "t": "5:28",
+      "name": "Kneeling sequence",
+      "counts": "",
+      "feet": "kneeling on the floor",
+      "body": "arms move in fluid, circular motions, torso twists and leans"
+     },
+     {
+      "t": "6:45",
+      "name": "Walking step",
+      "counts": "",
+      "feet": "small, deliberate steps forward, knees bent",
+      "body": "arms held in a fixed position, torso remains upright"
+     }
+    ],
+    "pattern": "The dance consists of a series of repetitive movements, including weight shifts, arm extensions, and low crouches, which are performed in a continuous, flowing sequence.",
+    "cannot_tell": "The specific rhythm or count of the music is not provided, and the teacher does not count aloud. The exact names of the steps are not given by the teacher.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

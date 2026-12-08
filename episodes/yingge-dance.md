@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned Chaoshan folk dance master rooted in martial arts.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Thunder of Chaoshan: Inside the Yingge Dance
 NARRATION: This is Yingge dance. Mid-Ming dynasty.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (jvCF4BQ5qa8)
 ON SCREEN: Title card: Yingge dance · China · Mid-Ming dynasty
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: Performances involve 16 to 108 male dancers using even-numbered groupings.
 NARRATION: Dancers execute front stage routines involving cudgel strikes, hand drums, and formations driven by footwork and Southern Fist martial arts stances such as Da Zhan Ma.
 NARRATION: Watch for Cudgel striking.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (jvCF4BQ5qa8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: forming and transforming various formations to form various patterns
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -306,7 +306,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear general helmets, Luo hats, straw hats, headscarfs, hero robes, exaggerated robes, armor suits, and straw-soled shoes. Facial makeup includes ghost-face and opera-face styles representing Water Margin outlaws, with performers often wearing full beards.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'jvCF4BQ5qa8', 'checked_by_vision_model': True, 'title': 'Yingge Dance of Chaoshan China 中国潮汕英歌舞(Fowarded Video)'}
 Images: 6 licensed — No machine-readable author provided. Polar1 assumed (based on copyright claims). / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Chong Fat / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Chong Fat / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Chong Fat / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Chong Fat / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: File:北门英歌舞 Yingge Dance in Zhongshan.webm — https://upload.wikimedia.org/wikipedia/commons/b/b8/%E5%8C%97%E9%97%A8%E8%8B%B1%E6%AD%8C%E8%88%9E_Yingge_Dance_in_Zhongshan.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: Red-bearded First Hammer face paint, Black and red wooden cudgels colliding, Rows of dancers moving in square formations
@@ -316,7 +316,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 49 tutorial(s) of the ritual-sacred family studied · videos studied: 49
+Source: 50 tutorial(s) of the ritual-sacred family studied · videos studied: 50
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2

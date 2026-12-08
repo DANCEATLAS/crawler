@@ -2,7 +2,7 @@
  "slug": "yingge-dance",
  "name": "Yingge dance",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:09Z",
+ "built_at": "2026-12-08T23:40:52Z",
  "researched_at": "2026-11-06T17:16:00Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Yingge dance. Mid-Ming dynasty."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (jvCF4BQ5qa8)",
      "Title card: Yingge dance · China · Mid-Ming dynasty"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Cudgel striking."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (jvCF4BQ5qa8)",
      "Captions name each signature move as it appears",
      "Formation: forming and transforming various formations to form various patterns"
     ],
@@ -723,7 +723,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "jvCF4BQ5qa8",
+   "checked_by_vision_model": true,
+   "title": "Yingge Dance of Chaoshan China 中国潮汕英歌舞(Fowarded Video)"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -819,8 +823,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "49 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 49,
+  "source": "50 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 50,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -859,7 +863,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "two or more connections",
   "what to avoid / common mistakes"
  ],
@@ -870,6 +873,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a7c549215f97a9078303bb7848cd3f6bc74ecfd256a5d486850ecf97cc942437",
- "hero_checked": null
+ "input_fingerprint": "1c15b417a274329353f351248cb551cbc6a9cd0ab07ca8b442d97fa215fa63ff",
+ "hero_checked": "pass"
 }

@@ -1,0 +1,828 @@
+{
+ "slug": "pangalay",
+ "name": "Pangalay",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T23:40:51Z",
+ "researched_at": "2026-10-31T16:22:20Z",
+ "qc_score": 9.35,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Pangalay",
+   "Daling-Daling",
+   "Mengalai"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Pangalay",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Pangalay: The Dance of Celestial Fingers",
+     "This is Pangalay. pre-Islamic."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (lt6pSzfAPwk)",
+     "Title card: Pangalay · Philippines · pre-Islamic"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Pangalay originates from the Tausūg people of the Sulu Archipelago and the Bajau of Sabah, with roots in pre-Islamic and Buddhist concepts of celestial angels (Vidhyadhari/Biddadari).",
+     "It shares similarities with classical Balinese and Thai dances and incorporates martial arts influences.",
+     "The dance has been practiced historically at weddings and festive events, preserving cultural identity through its distinctive hand and arm movements enhanced by brass fingernails."
+    ],
+    "on_screen": [
+     "Map: Philippines · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Pangalay is performed mainly at weddings and other festive occasions, symbolizing grace and cultural identity.",
+     "Its movements evoke celestial angels from pre-Islamic and Buddhist traditions, reflecting spiritual and ancestral connections."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Janggay flutter, Shoulder wave."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (lt6pSzfAPwk)",
+     "Captions name each signature move as it appears"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional Pangalay music is often accompanied by vocal songs in the Sama language, such as Kiriring Pakiriring for the Pakiring variant.",
+     "Bamboo castanets may be used by Sama-Bajau performers instead of fingernails for percussive effect.",
+     "Listen for the Bamboo castanets (sometimes used by Sama-Bajau), Vocal singing in Sama language.",
+     "The music features gentle folk vocals in the Sama language, often accompanied by bamboo castanets producing a light percussive texture, creating a rhythmic yet delicate atmosphere that complements the dance's fluid arm and hand movements."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Dayang Dayang — Gaya Band; Kiriring Pakiriring — Nur-Ainun Pangilan (Hainun)",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Nur-Ainun Pangilan (stage name Hainun), a Sama Dilaut singer from Sitangkai, Tawi-Tawi, recorded the original Kiriring Pakiriring song in 1996, which inspired the popular Dayang Dayang track.",
+     "Pakiring is a variant emphasizing hip swaying (kiring-kiring), practiced in Mindanao, Sulu, and Sabah.",
+     "Pangalay is part of the Philippine folk dance tradition, related to the Sama-Bajau dances Umaral/Igal and influenced by pre-Islamic and Buddhist cultural concepts."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Pangalay is sibling of Umaral/Igal: Similar dances by the Sama-Bajau peoples using bamboo castanets instead of fingernails.",
+     "Pangalay is variant of Pakiring: Emphasizes hip swaying and uses Kiriring Pakiriring song.",
+     "Pangalay is shares movement of Classical Balinese dance: Similar arm and hand articulation and fluidity.",
+     "Pangalay is shares movement of Thai classical dance: Comparable delicate hand and wrist movements."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Attach brass fingernail extensions (janggay) to fingers",
+     "Stand with relaxed shoulders and arms at sides",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore the fluid, intricate finger and arm movements of Pangalay, the Tausūg dance that channels ancient celestial spirits through brass fingernails.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic arm and hand movements with janggay",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic arm and hand movements with janggay.",
+      "Level: Beginner. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.",
+      "Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright with relaxed shoulders; arms extended with fluid articulation",
+      "Emphasis on slow, controlled movements of shoulders, elbows, wrists, and fingers; use of brass fingernail extensions (janggay) to accentuate finger gestures",
+      "Minimal hip movement except in Pakiring variant which emphasizes sideways swaying (kiring-kiring)"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Attach brass fingernail extensions (janggay) to fingers",
+      "Step 2: Stand with relaxed shoulders and arms at sides",
+      "Drill: Practice slow wrist rotations"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Begin slow, fluid shoulder and elbow movements",
+      "Step 4: Articulate wrists and fingers with fluttering motions",
+      "Drill: Flutter fingers with brass extensions"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate shoulder rolls with elbow bends"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Outsiders should respect cultural context and avoid inappropriate use of sacred or ceremonial elements; no specific restrictions described"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic arm and hand movements with janggay.",
+      "Pangalay is performed mainly at weddings and other festive occasions, symbolizing grace and cultural identity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate fluid transitions and hip swaying (Pakiring)",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate fluid transitions and hip swaying (Pakiring).",
+      "Level: Intermediate. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.",
+      "Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright with relaxed shoulders; arms extended with fluid articulation",
+      "Emphasis on slow, controlled movements of shoulders, elbows, wrists, and fingers; use of brass fingernail extensions (janggay) to accentuate finger gestures",
+      "Minimal hip movement except in Pakiring variant which emphasizes sideways swaying (kiring-kiring)"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate sideways hip swaying for Pakiring variant",
+      "Drill: Combine shoulder waves with finger fluttering"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Janggay flutter: Delicate finger fluttering enhanced by brass fingernail extensions",
+      "Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures",
+      "Drill: Add sideways hip sway (kiring-kiring)"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Practice sequences with slow tempo changes"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Outsiders should respect cultural context and avoid inappropriate use of sacred or ceremonial elements; no specific restrictions described"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate fluid transitions and hip swaying (Pakiring).",
+      "Nur-Ainun Pangilan (stage name Hainun), a Sama Dilaut singer from Sitangkai, Tawi-Tawi, recorded the original Kiriring Pakiriring song in 1996, which inspired the popular Dayang Dayang track.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform Pangiluk with partner and incorporate martial-inspired movements",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform Pangiluk with partner and incorporate martial-inspired movements.",
+      "Level: Advanced. Difficulty of the dance overall: Intermediate due to required dexterity and flexibility.",
+      "Your instructor: A skilled Tausūg dancer and cultural bearer from the Sulu Archipelago, patient and precise, emphasizing respect for tradition"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright with relaxed shoulders; arms extended with fluid articulation",
+      "Emphasis on slow, controlled movements of shoulders, elbows, wrists, and fingers; use of brass fingernail extensions (janggay) to accentuate finger gestures",
+      "Minimal hip movement except in Pakiring variant which emphasizes sideways swaying (kiring-kiring)"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Articulate wrists and fingers with fluttering motions",
+      "Step 2: Incorporate sideways hip swaying for Pakiring variant",
+      "Drill: Synchronize movements with partner"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Janggay flutter: Delicate finger fluttering enhanced by brass fingernail extensions",
+      "Shoulder wave: Smooth, rolling shoulder movements coordinating with arm gestures",
+      "Drill: Add Pangasik martial arm gestures"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain fluidity under faster tempos"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Outsiders should respect cultural context and avoid inappropriate use of sacred or ceremonial elements; no specific restrictions described"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform Pangiluk with partner and incorporate martial-inspired movements.",
+      "Pangalay is part of the Philippine folk dance tradition, related to the Sama-Bajau dances Umaral/Igal and influenced by pre-Islamic and Buddhist cultural concepts.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "Bamboo castanets (sometimes used by Sama-Bajau)",
+   "Vocal singing in Sama language"
+  ],
+  "vocal_style": "Folk singing in Sama language",
+  "musical_form": "Traditional folk song form",
+  "mood": [
+   "graceful",
+   "fluid",
+   "festive"
+  ],
+  "sound_description": "The music features gentle folk vocals in the Sama language, often accompanied by bamboo castanets producing a light percussive texture, creating a rhythmic yet delicate atmosphere that complements the dance's fluid arm and hand movements.",
+  "listen_before_composing": [
+   "Dayang Dayang — Gaya Band",
+   "Kiriring Pakiriring — Nur-Ainun Pangilan (Hainun)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Pangalay (Philippines). Instruments: Bamboo castanets (sometimes used by Sama-Bajau), Vocal singing in Sama language. Vocal style: Folk singing in Sama language. Form: Traditional folk song form. Mood: graceful, fluid, festive. It should sound like this: The music features gentle folk vocals in the Sama language, often accompanied by bamboo castanets producing a light percussive texture, creating a rhythmic yet delicate atmosphere that complements the dance's fluid arm and hand movements. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "lt6pSzfAPwk",
+   "checked_by_vision_model": true,
+   "title": "BIANCA Umali & MIGUEL Tanfelix DANCE the ‘PANGALAY’ -- a traditional dance in the Sulu Archipelago!"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AParangal_Dance_Co._performing_Pangalay_at_14th_AF-AFC_2.JPG",
+    "https://commons.wikimedia.org/wiki/File%3ASemporna_Sabah_Regatta-Lepa-2015-09.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Parangal_Dance_Co._performing_Pangalay_at_14th_AF-AFC_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Parangal_Dance_Co._performing_Pangalay_at_14th_AF-AFC_2.JPG/1280px-Parangal_Dance_Co._performing_Pangalay_at_14th_AF-AFC_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "BrokenSphere / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AParangal_Dance_Co._performing_Pangalay_at_14th_AF-AFC_2.JPG",
+    "description": "Members of the San Francisco based Parangal Dance Company performing the Pangalay dance of the Tausug people of Jolo as part of their Bangsamoro suite of dances at the 14th Annual Fil-Am Friendship Celebration at Serramonte Center in Daly City, California."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Semporna_Sabah_Regatta-Lepa-2015-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Semporna_Sabah_Regatta-Lepa-2015-09.jpg/1280px-Semporna_Sabah_Regatta-Lepa-2015-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "CEphoto, Uwe Aranas / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASemporna_Sabah_Regatta-Lepa-2015-09.jpg",
+    "description": "Semporna, Sabah: A Bajau Igal dancer in the bow of a lepa (the traditional Bajau boat) during the Regatta Lepa event 2015. The janggay (metal \"fingernails\") are used to emphasize the dancer’s hand movements."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Close-ups of brass fingernails",
+   "Flowing arm waves",
+   "Colorful traditional costumes",
+   "Wedding celebrations",
+   "Hip swaying in Pakiring"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Pangalay is performed mainly at weddings and other festive occasions, symbolizing grace and cultural identity. Its movements evoke celestial angels from pre-Islamic and Buddhist traditions, reflecting spiritual and ancestral connections.",
+  "map": {
+   "country": "Philippines",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the how-it-is-danced section",
+  "the costume & setting section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pangalay",
+  "https://www.wikidata.org/wiki/Q12711151",
+  "https://fr.wikipedia.org/wiki/Pangalay"
+ ],
+ "claims_verified": 16,
+ "claims": 16,
+ "polished": false,
+ "input_fingerprint": "9e199e82132dbc9ace593f2cd913e9b837ef606dbf1a27ff0a21d9f1e2794b7c",
+ "hero_checked": "pass"
+}

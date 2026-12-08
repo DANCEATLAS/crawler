@@ -1,0 +1,831 @@
+{
+ "slug": "porro",
+ "name": "Porro",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T23:40:52Z",
+ "researched_at": "2026-12-08T22:22:28Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned 'maestro' from a Medellín dance school, blending technical ballroom precision with the warmth of Caribbean folklore.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Porro",
+   "porro pelayero",
+   "porro palitiao",
+   "porro tapao",
+   "porro sabanero"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Porro",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Brass of the Savanna",
+     "This is Porro. 19th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (K1qQHFOzw5w)",
+     "Title card: Porro · Colombia · 19th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Porro developed from the 19th-century fusion of indigenous gaita (flute) groups, African percussion, and European brass instruments introduced by military bands.",
+     "Records indicate wind bands were popular by the 1840s.",
+     "Key historical sites include El Carmen de Bolívar, where a tobacco boom (1850–1875) fostered musical exchange, and San Pelayo, where bands accompanied 'corraleja' festivals."
+    ],
+    "on_screen": [
+     "Map: Colombia · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Porro is a 'fiestero' (festive) rhythm used for celebrations, political events, and public holidays.",
+     "It serves as a marker of regional identity for the departments of Córdoba, Sucre, and Bolívar.",
+     "The music often features a responsorial dialogue between instruments, reflecting a communal social structure.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Originally a free-form dance, Porro evolved into a ballroom style for couples.",
+     "It is characterized by circular movements that repeat without a strictly defined choreography.",
+     "In urban settings like Medellín, the dance incorporates complex turns and body movements influenced by other Caribbean rhythms.",
+     "Watch for Circular repetition, Complex turns."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (K1qQHFOzw5w)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples moving in a circular path, often around a central band or space"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is played in 2/2 time (compás partido).",
+     "Traditional 'papayera' bands use trumpets, clarinets, trombones, bombardinos (euphoniums), tubas, and percussion including the bombo (bass drum), redoblante (snare), and cymbals.",
+     "Listen for the Trumpet, Clarinet, Trombone, Bombardino.",
+     "The pulse is 2/2 at about 105 beats a minute.",
+     "A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: María Varilla — Traditional / Alejandro Ramírez Ayazo; Pachito E'ché — Wolfano Alejandro Tovar García / Benny Moré; Lucho Bermúdez y Su Orquesta — Lucho Bermúdez (2011)",
+     "Waveform or rhythm-pattern graphic: Syncopated with strong emphasis on the off-beat in the percussion"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Folkloric Porro is traditionally performed in town squares and during patron saint festivals.",
+     "In San Pelayo, it is the centerpiece of the Festival del Porro.",
+     "While specific costumes are not detailed in the sources, the setting is typically festive and communal, ranging from rural 'corralejas' to urban ballrooms and dance schools."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Lucho Bermúdez and Pacho Galán, who orchestrated the genre for international audiences.",
+     "Other significant artists include Totó la Momposina, Alejandro Ramírez Ayazo (composer of 'María Varilla'), and Miguel Emiro Naranjo, director of the 19 de Marzo de Laguneta band.",
+     "The two primary types are Porro Palitiao (or Pelayero), associated with San Pelayo and the Sinú River, and Porro Tapao (or Sabanero), associated with El Carmen de Bolívar and the savannas of Sucre and Bolívar.",
+     "Porro is a subgenre of the Colombian Cumbia family. it shares roots with the Gaita and Fandango traditions and has influenced modern Latin American genres through its mid-century orchestral adaptations."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Porro is parent of Cumbia: Porro is described as a subgenre or rhythm derived from the Cumbia family.",
+     "Porro is sibling of Fandango: Both are festive Caribbean dances often played by the same brass bands.",
+     "Porro is parent of Gaita: The musical structure of Porro evolved directly from traditional gaita flute ensembles."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Establish a cadent, rhythmic bounce in 2/2 time",
+     "Maintain a close or semi-open couple hold",
+     "Count it: count the 2/2 bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how 19th-century military bands and indigenous flutes merged to create Porro, the syncopated soul of the Colombian Caribbean.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 2/2 compás partido",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 2/2 compás partido.",
+      "Level: The Pulse. Difficulty of the dance overall: beginner.",
+      "Your instructor: A seasoned 'maestro' from a Medellín dance school, blending technical ballroom precision with the warmth of Caribbean folklore."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed, allowing for a cadent bounce in the knees",
+      "Couple hold; in urban styles, arms lead complex turns",
+      "Fluid body movements, particularly in the Medellín style which is influenced by Antillean rhythms"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 bar out loud, then in pairs of bars. The meter is 2/2.",
+      "Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 73 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish a cadent, rhythmic bounce in 2/2 time",
+      "Step 2: Maintain a close or semi-open couple hold",
+      "Footwork from the sources: Circular walking steps that repeat; movements are described as 'cadencioso' (rhythmic/cadent)",
+      "Drill: Marching in place to the 2/2 beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute repetitive circular walking steps following the beat",
+      "Step 4: Incorporate complex turns (in urban/ballroom styles)",
+      "Drill: Clapping the syncopated off-beat of the redoblante"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'cadent' bounce: softening the knees on every beat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets.",
+      "For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 105 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 2/2 compás partido.",
+      "Porro is a 'fiestero' (festive) rhythm used for celebrations, political events, and public holidays.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Basic couple travel",
+   "level": "The Circle",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Basic couple travel.",
+      "Level: The Circle. Difficulty of the dance overall: beginner.",
+      "Your instructor: A seasoned 'maestro' from a Medellín dance school, blending technical ballroom precision with the warmth of Caribbean folklore."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed, allowing for a cadent bounce in the knees",
+      "Couple hold; in urban styles, arms lead complex turns",
+      "Fluid body movements, particularly in the Medellín style which is influenced by Antillean rhythms"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 bar out loud, then in pairs of bars. The meter is 2/2.",
+      "Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 73 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Respond to the 'palitiao' rim-strikes with increased energy",
+      "Drill: Walking in a counter-clockwise circle with a partner"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Circular repetition: Continuous movement in a circle without a fixed choreography",
+      "Complex turns: Intricate patterns of rotation between partners found in urban ballroom variants",
+      "Drill: Maintaining the couple frame while rotating"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Step-together-step patterns in time with the clarinet melody"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets.",
+      "For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Couples moving in a circular path, often around a central band or space"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 105 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Basic couple travel.",
+      "Key figures include Lucho Bermúdez and Pacho Galán, who orchestrated the genre for international audiences.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Introduction to turns",
+   "level": "The Flair",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Introduction to turns.",
+      "Level: The Flair. Difficulty of the dance overall: beginner.",
+      "Your instructor: A seasoned 'maestro' from a Medellín dance school, blending technical ballroom precision with the warmth of Caribbean folklore."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed, allowing for a cadent bounce in the knees",
+      "Couple hold; in urban styles, arms lead complex turns",
+      "Fluid body movements, particularly in the Medellín style which is influenced by Antillean rhythms"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 bar out loud, then in pairs of bars. The meter is 2/2.",
+      "Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 73 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate complex turns (in urban/ballroom styles)",
+      "Step 2: Respond to the 'palitiao' rim-strikes with increased energy",
+      "Drill: Simple under-arm turn for the follower"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Circular repetition: Continuous movement in a circle without a fixed choreography",
+      "Complex turns: Intricate patterns of rotation between partners found in urban ballroom variants",
+      "Drill: The 'Sabanero' sway: adding hip fluidity to the walk"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinating turns with the responsorial 'dialogue' in the music"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets. · For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets.",
+      "For children: Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Couples moving in a circular path, often around a central band or space"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 105 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduction to turns.",
+      "Porro is a subgenre of the Colombian Cumbia family. it shares roots with the Gaita and Fandango traditions and has influenced modern Latin American genres through its mid-century orchestral adaptations.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 105,
+  "meter": "2/2",
+  "rhythm_pattern": "Syncopated with strong emphasis on the off-beat in the percussion",
+  "instruments": [
+   "Trumpet",
+   "Clarinet",
+   "Trombone",
+   "Bombardino",
+   "Tuba",
+   "Bombo",
+   "Redoblante",
+   "Cymbals"
+  ],
+  "vocal_style": "Often instrumental; when vocal, it follows a 'baile cantado' or responsorial pattern",
+  "musical_form": "8-bar introduction followed by regular rhythmic sections with responsorial dialogues",
+  "mood": [
+   "festive",
+   "joyful",
+   "cadent",
+   "energetic"
+  ],
+  "sound_description": "A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare.",
+  "listen_before_composing": [
+   "María Varilla — Traditional / Alejandro Ramírez Ayazo",
+   "Pachito E'ché — Wolfano Alejandro Tovar García / Benny Moré",
+   "Lucho Bermúdez y Su Orquesta — Lucho Bermúdez (2011)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Porro (Colombia). Meter 2/2. Tempo about 105 bpm. Rhythm pattern: Syncopated with strong emphasis on the off-beat in the percussion. Instruments: Trumpet, Clarinet, Trombone, Bombardino, Tuba, Bombo, Redoblante, Cymbals. Vocal style: Often instrumental; when vocal, it follows a 'baile cantado' or responsorial pattern. Form: 8-bar introduction followed by regular rhythmic sections with responsorial dialogues. Mood: festive, joyful, cadent, energetic. It should sound like this: A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 73
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 105
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "K1qQHFOzw5w",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Folkloric Porro is traditionally performed in town squares and during patron saint festivals. In San Pelayo, it is the centerpiece of the Festival del Porro. While specific costumes are not detailed in the sources, the setting is typically festive and communal, ranging from rural 'corralejas' to urban ballrooms and dance schools.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABanda_14_de_Septiembre.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Banda_14_de_Septiembre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Banda_14_de_Septiembre.jpg/1280px-Banda_14_de_Septiembre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Lombana / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABanda_14_de_Septiembre.jpg",
+    "description": "Porro band at San Pelayo Music Festival, Colombia."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Gleaming brass instruments (trumpets, bombardinos)",
+   "The wooden rim of the bombo drum being struck",
+   "Circular formations of dancers in town squares",
+   "Vintage 1940s ballroom aesthetics vs. rural festival grit"
+  ],
+  "costume_notes": "Folkloric Porro is traditionally performed in town squares and during patron saint festivals. In San Pelayo, it is the centerpiece of the Festival del Porro. While specific costumes are not detailed in the sources, the setting is typically festive and communal, ranging from rural 'corralejas' to urban ballrooms and dance schools.",
+  "setting_notes": "Porro is a 'fiestero' (festive) rhythm used for celebrations, political events, and public holidays. It serves as a marker of regional identity for the departments of Córdoba, Sucre, and Bolívar. The music often features a responsorial dialogue between instruments, reflecting a communal social structure.",
+  "map": {
+   "country": "Colombia",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
+  "counting": "count the 2/2 bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Porro",
+  "https://www.wikidata.org/wiki/Q3069904",
+  "https://es.wikipedia.org/wiki/Porro_(música)",
+  "https://fr.wikipedia.org/wiki/Porro_(musique)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "d1cc6dbb7623f97dc9ab233327c11c53b1acdbb26bee70d87e6a6d4bd7842d2e",
+ "hero_checked": "pass"
+}

@@ -1,0 +1,856 @@
+{
+ "slug": "kochari",
+ "name": "Kochari",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T23:40:51Z",
+ "researched_at": "2026-12-08T22:19:13Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A community elder who emphasizes the strength of the grip and the historical weight of the steps.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kochari",
+   "Kotchari",
+   "Qochari",
+   "Kotsari",
+   "Köçəri"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kochari",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of the Mountain Rams",
+     "This is Kochari. Ancient to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (4xt11pOA-dg)",
+     "Title card: Kochari · Armenia · Ancient to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kochari originated in the Armenian Highlands and has been performed by Armenians for over a millennium.",
+     "Following the Armenian Genocide, the dance spread to Eastern Armenia.",
+     "It was formally recognized by UNESCO in 2017 as an element of intangible cultural heritage with an unbroken line of transmission."
+    ],
+    "on_screen": [
+     "Map: Armenia · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance provides a sense of shared identity and solidarity among Armenians.",
+     "It functions as a vessel for historical and ethnic memory, fostering mutual respect between generations during communal gatherings.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Պար Քոչարի - Dance Qochari (https://archive.org/details/youtube-AI4EXcT-2AE)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers stand abreast in a circle or line, holding hands.",
+     "The movement involves imitating jumping goats through high jumps and squats that mimic butting an opponent.",
+     "Modern versions include a 'tremolo step' where the dancer shakes their entire body.",
+     "Watch for Goat Imitation, Butting, Tremolo Step."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (4xt11pOA-dg)",
+     "Captions name each signature move as it appears",
+     "Formation: Circle dance; dancers stand abreast."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is performed to music that ranges from moderate to fast tempos.",
+     "While specific instruments are not detailed in the primary text, the Pontic Greek variant is noted for using an even 2/4 rhythm.",
+     "The pulse is 2/4 (for Pontic variant).",
+     "The music ranges from moderate to fast tempo, providing a rhythmic foundation for vigorous, imitative movements. In the Pontic tradition, it follows a steady, even meter."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Kochari is performed in diverse settings including weddings, festive celebrations, family ceremonies, and social events.",
+     "It is an open dance accessible to all participants regardless of age or social status."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Experienced practitioners play a key role in safeguarding the dance, particularly through the 'Our dances and we' initiative active since 2008.",
+     "Variants include the Pontic Greek 'Kotsari' (emphasizing heel-raising in 2/4 time) and the Azerbaijani 'Köçəri' (performed in Nakhchivan as part of the Yalli tradition).",
+     "The dance is a form of circle dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kochari is parent of Yalli: The Azerbaijani version of Kochari is considered a version of the Yalli dance.",
+     "Kochari is sibling of Tenzere: Often listed alongside Kochari in UNESCO inscriptions for Azerbaijani heritage."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand abreast with other dancers",
+     "Join hands with neighbors",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the thousand-year-old circle dance that uses the power of animal imitation to forge Armenian identity.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Establish the circle and connection",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Establish the circle and connection.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A community elder who emphasizes the strength of the grip and the historical weight of the steps."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Dancers stand abreast, holding hands.",
+      "Dancers hold each other's hands while standing side-by-side.",
+      "Includes a 'tremolo step' involving shaking the whole body."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (for Pontic variant).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand abreast with other dancers",
+      "Step 2: Join hands with neighbors",
+      "Footwork from the sources: Includes high jumps and raising the heel (in Pontic Greek versions).",
+      "Drill: Abreast standing alignment"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute jumping movements imitating a goat",
+      "Step 4: Perform deep squats",
+      "Drill: The hand-hold grip"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic side-stepping in a circle"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps.",
+      "For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish the circle and connection.",
+      "The dance provides a sense of shared identity and solidarity among Armenians.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Animal imitation and levels",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Animal imitation and levels.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A community elder who emphasizes the strength of the grip and the historical weight of the steps."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Dancers stand abreast, holding hands.",
+      "Dancers hold each other's hands while standing side-by-side.",
+      "Includes a 'tremolo step' involving shaking the whole body."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (for Pontic variant).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate the tremolo body shake",
+      "Drill: The 'butting' squat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Goat Imitation: Jumping movements that mimic the behavior of goats.",
+      "Butting: Squatting and moving as if butting an imagined opponent.",
+      "Drill: Low-to-high jump transitions"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Heel-raising steps"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps.",
+      "For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circle dance; dancers stand abreast."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Animal imitation and levels.",
+      "Experienced practitioners play a key role in safeguarding the dance, particularly through the 'Our dances and we' initiative active since 2008.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Advanced texture and speed",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Advanced texture and speed.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A community elder who emphasizes the strength of the grip and the historical weight of the steps."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Dancers stand abreast, holding hands.",
+      "Dancers hold each other's hands while standing side-by-side.",
+      "Includes a 'tremolo step' involving shaking the whole body."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (for Pontic variant).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform deep squats",
+      "Step 2: Incorporate the tremolo body shake",
+      "Drill: The tremolo body shake"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Tremolo Step: A modern addition involving shaking the entire body.",
+      "Drill: Increasing tempo from moderate to fast"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronized group 'butting' movements"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps.",
+      "For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circle dance; dancers stand abreast."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Advanced texture and speed.",
+      "The dance is a form of circle dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4 (for Pontic variant)",
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "vigorous",
+   "warlike",
+   "intimidating",
+   "festive"
+  ],
+  "sound_description": "The music ranges from moderate to fast tempo, providing a rhythmic foundation for vigorous, imitative movements. In the Pontic tradition, it follows a steady, even meter.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Kochari (Armenia). Meter 2/4 (for Pontic variant). Mood: vigorous, warlike, intimidating, festive. It should sound like this: The music ranges from moderate to fast tempo, providing a rhythmic foundation for vigorous, imitative movements. In the Pontic tradition, it follows a steady, even meter. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "4xt11pOA-dg",
+   "checked_by_vision_model": true,
+   "title": "Kochari, traditional group dance"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Kochari is performed in diverse settings including weddings, festive celebrations, family ceremonies, and social events. It is an open dance accessible to all participants regardless of age or social status.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AKochari_-_Armenian_folk_dance.png",
+    "https://commons.wikimedia.org/wiki/File%3AArmenian_National_Dance_in_Aznavour_Square_%283%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AArmenian_National_Dance_in_Aznavour_Square_%282%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kochari_-_Armenian_folk_dance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kochari_-_Armenian_folk_dance.png/1280px-Kochari_-_Armenian_folk_dance.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Hayordi / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKochari_-_Armenian_folk_dance.png",
+    "description": "Kochari dance - Yerevan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Armenian_National_Dance_in_Aznavour_Square_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Armenian_National_Dance_in_Aznavour_Square_%283%29.jpg/1280px-Armenian_National_Dance_in_Aznavour_Square_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Armineaghayan / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_National_Dance_in_Aznavour_Square_%283%29.jpg",
+    "description": "Armenian National Dance in Aznavour Square"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Armenian_National_Dance_in_Aznavour_Square_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Armenian_National_Dance_in_Aznavour_Square_%282%29.jpg/1280px-Armenian_National_Dance_in_Aznavour_Square_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Armineaghayan / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_National_Dance_in_Aznavour_Square_%282%29.jpg",
+    "description": "Armenian National Dance in Aznavour Square"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Armenian_National_Dance_in_Aznavour_Square_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Armenian_National_Dance_in_Aznavour_Square_%281%29.jpg/1280px-Armenian_National_Dance_in_Aznavour_Square_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Armineaghayan / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AArmenian_National_Dance_in_Aznavour_Square_%281%29.jpg",
+    "description": "Armenian National Dance in Aznavour Square"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Պար Քոչարի - Dance Qochari",
+    "url": "https://archive.org/details/youtube-AI4EXcT-2AE",
+    "year": 2012,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Interlocked hands",
+   "Dust rising from stamps",
+   "The silhouette of a jumping dancer",
+   "Circular group geometry"
+  ],
+  "costume_notes": "Kochari is performed in diverse settings including weddings, festive celebrations, family ceremonies, and social events. It is an open dance accessible to all participants regardless of age or social status.",
+  "setting_notes": "The dance provides a sense of shared identity and solidarity among Armenians. It functions as a vessel for historical and ethnic memory, fostering mutual respect between generations during communal gatherings.",
+  "map": {
+   "country": "Armenia",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "instruments",
+  "a verified recording to listen to",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kochari",
+  "https://www.wikidata.org/wiki/Q86659934",
+  "https://ich.unesco.org/en/RL/01295"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "6440b570cc09c1b7714f14dd6def056a0b09a42f3e0dbb5b4c343904be0936a5",
+ "hero_checked": "pass"
+}

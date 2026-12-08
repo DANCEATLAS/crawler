@@ -1,13 +1,106 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Formal ballroom holds",
+          "Complex technical turns",
+          "High-volume exposure to brass instruments for long periods"
+        ],
+        "counts": "1-2 (Left-Right) marching counts.",
+        "duration_minutes": "15",
+        "game_version": "Musical Statues: Dancers must move in a circle when the brass plays and freeze when the 'palitiao' rim-strike stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Complex turns",
+          "Rapid weight shifts",
+          "Extended periods of unsupported circular movement"
+        ],
+        "counts": "Simple 1-2, 1-2 marching counts.",
+        "seated_version": "Perform the 2/2 pulse using heel taps and knee bounces; use arms to mimic the 'dialogue' of the clarinets.",
+        "standing_version": "Slow-tempo walking in a circle with a stable partner or chair support; focus on the rhythmic 'cadence' rather than turns.",
+        "tempo_and_range": "Reduce tempo to 80 BPM; limit circular travel to small steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Couple hold; in urban styles, arms lead complex turns",
+      "difficulty": "beginner",
+      "footwork": "Circular walking steps that repeat; movements are described as 'cadencioso' (rhythmic/cadent)",
+      "formation_and_space": "Couples moving in a circular path, often around a central band or space",
+      "hips_and_torso": "Fluid body movements, particularly in the Medellín style which is influenced by Antillean rhythms",
+      "levels_and_jumps": "Primarily ground-level; no jumps described",
+      "partnering": "Couples dance together; can be ballroom-style or more open folkloric style",
+      "posture": "Upright but relaxed, allowing for a cadent bounce in the knees",
+      "signature_moves": [
+        {
+          "description": "Continuous movement in a circle without a fixed choreography",
+          "name": "Circular repetition"
+        },
+        {
+          "description": "Intricate patterns of rotation between partners found in urban ballroom variants",
+          "name": "Complex turns"
+        }
+      ],
+      "tempo_feel": "Vivid and festive (fiestero)",
+      "what_to_avoid": "Avoid rigid upper body posture; the dance requires a 'cadencioso' (rhythmic) flow"
+    },
+    "music_profile": {
+      "instruments": [
+        "Trumpet",
+        "Clarinet",
+        "Trombone",
+        "Bombardino",
+        "Tuba",
+        "Bombo",
+        "Redoblante",
+        "Cymbals"
+      ],
+      "meter": "2/2",
+      "mood_keywords": [
+        "festive",
+        "joyful",
+        "cadent",
+        "energetic"
+      ],
+      "musical_form": "8-bar introduction followed by regular rhythmic sections with responsorial dialogues",
+      "reference_recordings": [
+        {
+          "artist": "Traditional / Alejandro Ramírez Ayazo",
+          "title": "María Varilla"
+        },
+        {
+          "artist": "Wolfano Alejandro Tovar García / Benny Moré",
+          "title": "Pachito E'ché"
+        }
+      ],
+      "rhythm_pattern": "Syncopated with strong emphasis on the off-beat in the percussion",
+      "sound_description": "A bright, brass-heavy sound characterized by the 'dialogue' between the bombardino and clarinets, underpinned by a driving bass drum and syncopated snare.",
+      "tempo_bpm": "90-120",
+      "vocal_style": "Often instrumental; when vocal, it follows a 'baile cantado' or responsorial pattern"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Establish a cadent, rhythmic bounce in 2/2 time",
+        "Maintain a close or semi-open couple hold",
+        "Execute repetitive circular walking steps following the beat",
+        "Incorporate complex turns (in urban/ballroom styles)",
+        "Respond to the 'palitiao' rim-strikes with increased energy"
+      ],
+      "formation": "Couples in a circular path",
+      "level_notes": "Beginners focus on the 2/2 pulse and basic circular travel; advanced dancers add complex turns and Antillean-influenced body styling.",
+      "rhythm": "2/2 (compás partido)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b3452315ddf91ddb441c8ba9178e20ef1d4d73ed6ca0da7225fe5865419d3d61",
+  "fingerprint": "c5ad666371cfd3014318780d765a8c9fac08853e4342b989104d1264ee19876f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +108,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic differences between 'porro palitiao' and 'porro tapao' beyond the drum-striking technique? Evidence needed: https://es.wikipedia.org/wiki/Porro_(música)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +125,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific 'complex turns' taught in Medellín schools compared to the folkloric circular movement? Evidence needed: https://en.wikipedia.org/wiki/Porro"
     ]
   },
   "id": "atlas:porro",
@@ -45,8 +137,27 @@
   ],
   "music_options": [],
   "name": "Porro",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f06a4f28e4956634",
+      "next_evidence": "https://en.wikipedia.org/wiki/Porro",
+      "question": "What are the specific 'complex turns' taught in Medellín schools compared to the folkloric circular movement?",
+      "source": "https://en.wikipedia.org/wiki/Porro",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention urban schools teach 'complex turns' but do not describe the mechanics, which is essential for the intermediate lesson ladder."
+    },
+    {
+      "domain": "research",
+      "id": "6bf668ac6dbfe526",
+      "next_evidence": "https://es.wikipedia.org/wiki/Porro_(música)",
+      "question": "What are the specific rhythmic differences between 'porro palitiao' and 'porro tapao' beyond the drum-striking technique?",
+      "source": "https://es.wikipedia.org/wiki/Porro_(música)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a precise music_profile for composers, the internal rhythmic subdivisions of the two types must be clarified."
+    }
+  ],
+  "research_file": "research_results/porro.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +169,9 @@
   "slug": "porro",
   "sources": [
     "https://en.wikipedia.org/wiki/Porro",
-    "https://colombiaone.com/2023/10/16/porro-colombia-caribbean-music/"
+    "https://www.wikidata.org/wiki/Q3069904",
+    "https://es.wikipedia.org/wiki/Porro_(música)",
+    "https://fr.wikipedia.org/wiki/Porro_(musique)"
   ],
   "state": "researching",
   "video_evidence": []

@@ -1,13 +1,101 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "sensual interactions",
+          "complex martial arts drops"
+        ],
+        "counts": "simplified 4-count upper body patterns",
+        "duration_minutes": "3",
+        "game_version": "rhythm-mimicking call-and-response drum game"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid hip drops",
+          "deep martial arts stances",
+          "sudden balance shifts"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "seated upper-body and arm movement variations",
+        "standing_version": "supported standing balance with reduced hip range",
+        "tempo_and_range": "reduced tempo and minimized spinal twists"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "expressive gestures complementing shoulder and torso movement",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "solo mixed couples dance troupe performance",
+      "hips_and_torso": "energetic hip and shoulder movements",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "flirtatious interaction between female lead or sinden and partners",
+      "posture": "upright with combative stances derived from pencak silat",
+      "signature_moves": [
+        {
+          "description": "Sensual village dance movements elevated into an elegant performance style",
+          "name": "Ketuk Tilu adaptation"
+        }
+      ],
+      "tempo_feel": "lively and energetic",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "three kettle gongs (ketuk)",
+        "rebab",
+        "hanging gong",
+        "iron plates",
+        "barrel drums",
+        "saron",
+        "gegung",
+        "gambang",
+        "drum kit",
+        "bongo drums",
+        "electric guitars",
+        "classic guitars",
+        "keyboards"
+      ],
+      "meter": "stratified polyphony structured monotonically around time cycles",
+      "mood_keywords": [
+        "sensual",
+        "energetic",
+        "vibrant",
+        "amatory",
+        "rebellious"
+      ],
+      "musical_form": "gong-chime performance genre with varied song repertoire",
+      "reference_recordings": [
+        {
+          "artist": "Idjah Hadidjah and Gugum Gumbira's Jugala orchestra",
+          "title": "Tonggeret"
+        }
+      ],
+      "rhythm_pattern": "derived from ketuk tilu and barrel drums",
+      "sound_description": "An ensemble dominated by idiophones, metallophones, and knobbed gongs, propelled by virtuosic barrel drum patterns and soaring female vocals.",
+      "tempo_bpm": "",
+      "vocal_style": "sinden female singer with flirtatious or expressive delivery"
+    },
+    "teaching": {
+      "basic_steps": [
+        "pencak silat-derived martial arts stances",
+        "energetic hip movements",
+        "shoulder and torso gestures"
+      ],
+      "formation": "solo, mixed couples, or dance troupe formation",
+      "level_notes": "beginner start involves learning syncopated drum rhythms and upper body posture; precise footwork counts not described in sources.",
+      "rhythm": "stratified polyphony structured around time cycles with slendro and pelog modes"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e5cba5d84e0cf81af7e8aafdae2b30929d20b2f5157ef37d513161998f4253c9",
+  "fingerprint": "bfaf5f0136e13a31f6ece5396432882df7e4e4169ff3042968e3958758d53412",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +103,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +120,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do master instructors in Bandung physically break down Jaipongan hip and shoulder coordination for modern learners? Evidence needed: Instructional video documentation from Sundanese dance academies."
     ]
   },
   "id": "atlas:jaipongan",
@@ -45,8 +132,18 @@
   ],
   "music_options": [],
   "name": "Jaipongan",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5622bb582e9e4db8",
+      "next_evidence": "Instructional video documentation from Sundanese dance academies.",
+      "question": "How do master instructors in Bandung physically break down Jaipongan hip and shoulder coordination for modern learners?",
+      "source": "https://en.wikipedia.org/wiki/Jaipongan",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources note energetic hip and shoulder movements but lack step-by-step pedagogical breakdowns."
+    }
+  ],
+  "research_file": "research_results/jaipongan.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +155,8 @@
   "slug": "jaipongan",
   "sources": [
     "https://en.wikipedia.org/wiki/Jaipongan",
-    "https://en.wikipedia.org/wiki/Gugum_Gumbira"
+    "https://www.wikidata.org/wiki/Q3160589",
+    "https://fr.wikipedia.org/wiki/Jaipongan"
   ],
   "state": "researching",
   "video_evidence": []

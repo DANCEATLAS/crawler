@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "lion-dance",
  "name": "Lion Dance",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -12,7 +12,9 @@
   "name": "Lion Dance",
   "country": "China",
   "country_code": "CN",
+  "flag_emoji": "🇨🇳",
   "region": "East Asia",
+  "family": "ritual-sacred",
   "era": "Tang dynasty or earlier (by 3rd c. CE)",
   "tagline": "Two dancers animate an auspicious lion to martial drumming",
   "profile": "The lion dance (舞獅, wǔshī) is a traditional dance in which performers in a lion costume mimic a lion's movements for entertainment and to bring good fortune (English Wikipedia). It is normally performed by two dancers (head and tail) to vigorous drums, gongs and cymbals, with fundamental movements drawn from Chinese martial arts. The two main forms are the Northern Lion and Southern Lion; the lion was likely introduced via Central Asia.",
@@ -21,7 +23,9 @@
    "Wushi",
    "舞獅",
    "Shishi",
-   "Snow Lion Dance (Tibetan variant)"
+   "Snow Lion Dance (Tibetan variant)",
+   "Múa Lân",
+   "Shishi-mai"
   ],
   "related": [
    "Dragon Dance",
@@ -30,7 +34,14 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Lion_dance",
-   "https://www.newworldencyclopedia.org/entry/Lion_dance"
+   "https://www.newworldencyclopedia.org/entry/Lion_dance",
+   "https://www.wikidata.org/wiki/Q713866",
+   "https://es.wikipedia.org/wiki/Danza_del_león",
+   "https://fr.wikipedia.org/wiki/Danse_du_lion",
+   "https://pt.wikipedia.org/wiki/Dança_do_leão",
+   "https://de.wikipedia.org/wiki/Löwentanz",
+   "https://archive.org/details/chinesepapercutscatalogue",
+   "https://archive.org/details/19870404program"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lion_dance",
   "wikidata_qid": "Q713866",
@@ -130,10 +141,415 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T22:15:35Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Lion Dance is a cornerstone of Chinese festive culture, serving as a ritual of exorcism and a harbinger of good fortune. Though the lion is not native to China, the tradition emerged through Silk Road exchanges, with the Chinese term 'shi' likely derived from the Persian 'šer'. By the Tang Dynasty, the dance was a recognized court spectacle involving elaborate costumes with gilded eyes and silver teeth. Today, it is a living global tradition, particularly the Southern Lion style, which was carried across Southeast Asia and the West by the Cantonese diaspora. The performance is a physical dialogue between two dancers—the head and the tail—who must synchronize their movements to simulate the breathing, blinking, and predatory curiosity of a living beast.\n\nIn the Northern style (Bei Shi), the lions resemble Pekingese dogs with shaggy orange and yellow hair, often performing high-energy acrobatics such as balancing on giant balls or tiered platforms. The Southern style (Nan Shi), originating in Guangdong, is more symbolic and closely tied to martial arts schools. Southern lions are characterized by a single horn and are categorized into styles like Fut San, which uses powerful kung fu stances, and Hok San, which emphasizes cat-like grace. The dance is inseparable from its percussive soundtrack; a large drum, gongs, and cymbals dictate the lion's mood and pace. Beyond mere entertainment, the dance includes the 'Choy Chang' ritual, where the lion 'eats' lettuce and red envelopes to bring prosperity to businesses, a practice that historically served as a formal bond of protection between martial arts schools and the community.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Korean_dance-Bukcheong_Saja_Noreum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Korean_dance-Bukcheong_Saja_Noreum-01.jpg/1280px-Korean_dance-Bukcheong_Saja_Noreum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3456,
+    "height": 2304,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "hojusaram / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean_dance-Bukcheong_Saja_Noreum-01.jpg",
+    "description": "Bukcheong Saja Noreum (Lion mask play of Bukcheong) performed for Hi! Seoul Festival in May 2008."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Korean_mask_dance-Eunyul_talchum-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Korean_mask_dance-Eunyul_talchum-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1280,
+    "height": 960,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "by lismith28 at Flickr / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean_mask_dance-Eunyul_talchum-07.jpg",
+    "description": "Eunyul talchum, a Korean mask dance originated in Eunyul, Hwanghae Province, now North Korea"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Hasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg/1280px-Hasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4095,
+    "height": 2730,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "attribution": "663highland / Wikimedia Commons / CC BY 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg",
+    "description": "at the temple town of Hase-dera in Sakurai, Nara prefecture, Japan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Barong%2C_Batubulan_Village%2C_Bali_1601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Barong%2C_Batubulan_Village%2C_Bali_1601.jpg/1280px-Barong%2C_Batubulan_Village%2C_Bali_1601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Michael Gunther / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABarong%2C_Batubulan_Village%2C_Bali_1601.jpg",
+    "description": "The Barong makes its first appearance, posing on the steps that lead down to the stage."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lion_dance2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lion_dance2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 960,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Gap chuen / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALion_dance2015.jpg",
+    "description": "Lion dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hok_San_Association_Singapore_-_Lion_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hok_San_Association_Singapore_-_Lion_Dance.jpg/1280px-Hok_San_Association_Singapore_-_Lion_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2241,
+    "height": 1836,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Jnzl's Public Domain Photos / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHok_San_Association_Singapore_-_Lion_Dance.jpg",
+    "description": "Lion Dance at Hok San Association in Singapore"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/ChinNewYr-dragon2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/ChinNewYr-dragon2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 480,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Buchanan-Hermit (talk) (Uploads). / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChinNewYr-dragon2.jpg",
+    "description": "Chinese New Year's celebrations in Richmond, British Columbia, Canada (a suburb of Vancouver). Taken February 5th, 2006 by me (Buchanan-Hermit|)."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/2018_Asian_Games_opening_ceremony_22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/2018_Asian_Games_opening_ceremony_22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1050,
+    "height": 639,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Amir Hosseini / Wikimedia Commons / CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2018_Asian_Games_opening_ceremony_22_%28cropped%29.jpg",
+    "description": "2018 Asian Games opening ceremony"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "related_slugs": [
    "dragon-dance"
   ]
  },
- "fingerprint": "8384b83e36c56a61",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The lion was introduced to China via Central Asia, with the earliest 'lion acts' recorded around the 3rd century AD. During the Tang Dynasty, the 'Great Peace Music' featured five large lions of different colors, each led by two people on ropes. The Southern Lion is a later development from Guangdong, often linked to the legend of the monster Nian.",
+   "how_it_is_danced": "Performed by one or two dancers inside a costume. The head dancer manipulates the eyes, ears, and mouth using internal strings, while the tail dancer remains bent at the waist, holding the head dancer's belt. Movements are based on kung fu stances (Ma Bu). The lion mimics animal behaviors: sleeping, waking, scratching, and 'eating' (Choy Chang).",
+   "music_and_instruments": "The dance is driven by a percussive ensemble consisting of a large drum (Shigu), cymbals, and a gong. The drummer leads the performance, with the lion's movements synchronized to specific rhythmic patterns that signal changes in mood or action.",
+   "costume_and_setting": "Costumes feature a bamboo or aluminum frame head covered in papier-mâché and fur. Southern lions have a single horn and a mirror on the forehead to reflect evil. Northern lions have shaggy, long hair. Settings include street parades, temple courtyards, and business entrances during Lunar New Year.",
+   "occasions_and_meaning": "Performed during Lunar New Year, weddings, and business openings to ward off evil spirits and bring luck. The 'Choy Chang' (plucking the greens) ritual symbolizes the acquisition of wealth and prosperity.",
+   "notable_figures": "Feng Gengzhang founded the Hok San style to mimic cat-like movements; Li Yi Sheng introduced this style to Singapore in the 1920s. Historical figures like Liu Bei, Guan Gong, and Zhang Fei are represented by specific lion colors (yellow, red, and black).",
+   "regional_variants": "Northern Lion (Bei Shi) focuses on acrobatics; Southern Lion (Nan Shi) focuses on symbolism. Variants include the Japanese Shishi-mai, Vietnamese Múa Lân, and the Tibetan Snow Lion Dance. The Green Lion (Qing Shi) is associated with Hokkien anti-Manchu movements.",
+   "lineage": "The dance evolved from ancient masked animal dances and Buddhist processions. It is traditionally taught within martial arts (Kung Fu) schools, where only advanced students are permitted to perform the lion head."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Ma Bu (Horse Stance): Low, wide stance for stability",
+    "Lion Walk: A rhythmic, heavy-footed step mimicking a predator",
+    "Head Shake: Rapid side-to-side movement to show alertness",
+    "Blinking: Pulling internal strings to close the eyelids",
+    "The Bow: Lowering the head to show respect to elders or deities"
+   ],
+   "rhythm": "Vigorous, syncopated percussion led by the drum",
+   "formation": "Linear or circular path, often interacting with the audience",
+   "level_notes": "Beginners start as the tail to learn synchronization; head manipulation requires martial arts strength."
+  },
+  "claims": [
+   {
+    "text": "The lion dance is performed by two dancers, one for the head and one for the tail.",
+    "source": "https://en.wikipedia.org/wiki/Lion_dance"
+   },
+   {
+    "text": "Fundamental movements are derived from Chinese martial arts.",
+    "source": "https://en.wikipedia.org/wiki/Lion_dance"
+   },
+   {
+    "text": "The lion is not native to China and likely arrived via Central Asia.",
+    "source": "https://en.wikipedia.org/wiki/Lion_dance"
+   },
+   {
+    "text": "The Southern Lion style is associated with the legend of the monster Nian.",
+    "source": "https://en.wikipedia.org/wiki/Lion_dance"
+   },
+   {
+    "text": "The Northern Lion style often involves acrobatics like balancing on a ball.",
+    "source": "https://en.wikipedia.org/wiki/Lion_dance"
+   },
+   {
+    "text": "The tradition is currently living and practiced globally by the Chinese diaspora.",
+    "source": "https://en.wikipedia.org/wiki/Lion_dance"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Korean dance-Bukcheong Saja Noreum-01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Korean_dance-Bukcheong_Saja_Noreum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Korean_dance-Bukcheong_Saja_Noreum-01.jpg/1280px-Korean_dance-Bukcheong_Saja_Noreum-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3456,
+    "height": 2304,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "hojusaram",
+    "description": "Bukcheong Saja Noreum (Lion mask play of Bukcheong) performed for Hi! Seoul Festival in May 2008.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean_dance-Bukcheong_Saja_Noreum-01.jpg",
+    "attribution": "hojusaram / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Korean mask dance-Eunyul talchum-07.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Korean_mask_dance-Eunyul_talchum-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Korean_mask_dance-Eunyul_talchum-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1280,
+    "height": 960,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "by lismith28 at Flickr",
+    "description": "Eunyul talchum, a Korean mask dance originated in Eunyul, Hwanghae Province, now North Korea",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKorean_mask_dance-Eunyul_talchum-07.jpg",
+    "attribution": "by lismith28 at Flickr / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Hasedera monzenmachi Sakurai Nara pref Japan06bs.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Hasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Hasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg/1280px-Hasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4095,
+    "height": 2730,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "663highland",
+    "description": "at the temple town of Hase-dera in Sakurai, Nara prefecture, Japan",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHasedera_monzenmachi_Sakurai_Nara_pref_Japan06bs.jpg",
+    "attribution": "663highland / Wikimedia Commons / CC BY 2.5"
+   },
+   {
+    "title": "File:Barong, Batubulan Village, Bali 1601.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Barong%2C_Batubulan_Village%2C_Bali_1601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Barong%2C_Batubulan_Village%2C_Bali_1601.jpg/1280px-Barong%2C_Batubulan_Village%2C_Bali_1601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Michael Gunther",
+    "description": "The Barong makes its first appearance, posing on the steps that lead down to the stage.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABarong%2C_Batubulan_Village%2C_Bali_1601.jpg",
+    "attribution": "Michael Gunther / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Lion dance2015.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lion_dance2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Lion_dance2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 960,
+    "height": 960,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Gap chuen",
+    "description": "Lion dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALion_dance2015.jpg",
+    "attribution": "Gap chuen / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Hok San Association Singapore - Lion Dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hok_San_Association_Singapore_-_Lion_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Hok_San_Association_Singapore_-_Lion_Dance.jpg/1280px-Hok_San_Association_Singapore_-_Lion_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2241,
+    "height": 1836,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Jnzl's Public Domain Photos",
+    "description": "Lion Dance at Hok San Association in Singapore",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHok_San_Association_Singapore_-_Lion_Dance.jpg",
+    "attribution": "Jnzl's Public Domain Photos / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:ChinNewYr-dragon2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/ChinNewYr-dragon2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/ChinNewYr-dragon2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 480,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Buchanan-Hermit (talk) (Uploads).",
+    "description": "Chinese New Year's celebrations in Richmond, British Columbia, Canada (a suburb of Vancouver). Taken February 5th, 2006 by me (Buchanan-Hermit|).",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChinNewYr-dragon2.jpg",
+    "attribution": "Buchanan-Hermit (talk) (Uploads). / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:2018 Asian Games opening ceremony 22 (cropped).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/2018_Asian_Games_opening_ceremony_22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/2018_Asian_Games_opening_ceremony_22_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1050,
+    "height": 639,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Amir Hosseini",
+    "description": "2018 Asian Games opening ceremony",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2018_Asian_Games_opening_ceremony_22_%28cropped%29.jpg",
+    "attribution": "Amir Hosseini / Wikimedia Commons / CC BY 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Variable (80-160 BPM)",
+   "meter": "4/4 or free-form ritual timing",
+   "rhythm_pattern": "Heavy downbeats on the drum followed by rapid cymbal crashes",
+   "instruments": [
+    "Shigu (Large drum)",
+    "Cymbals",
+    "Gong"
+   ],
+   "vocal_style": "Shouts or chants from the troupe (optional)",
+   "musical_form": "Sectional, following the lion's narrative (waking, eating, sleeping)",
+   "mood_keywords": [
+    "energetic",
+    "festive",
+    "protective",
+    "martial"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Traditional Lion Dance Music",
+     "artist": "Hong Luck Kung Fu Club"
+    }
+   ],
+   "sound_description": "A wall of sound dominated by a deep, resonant barrel drum and piercing metallic crashes from cymbals and gongs."
+  },
+  "movement_profile": {
+   "posture": "Low-center of gravity, based on martial arts stances (Ma Bu)",
+   "footwork": "Heavy, deliberate steps; jumping between platforms (Jong) in advanced styles",
+   "arms_and_hands": "Head dancer holds the frame; tail dancer holds the head dancer's waist",
+   "hips_and_torso": "The tail dancer must mimic the lion's hindquarters through rhythmic swaying",
+   "formation_and_space": "Fluid, moving through streets or around a central 'green' (lettuce)",
+   "partnering": "Intense synchronization between head and tail dancers",
+   "tempo_feel": "Staccato and explosive",
+   "signature_moves": [
+    {
+     "name": "Choy Chang",
+     "description": "The lion 'eats' greens and spits them out to spread luck"
+    },
+    {
+     "name": "Jong Jumping",
+     "description": "Leaping between high metal poles (Southern style)"
+    }
+   ],
+   "levels_and_jumps": "Frequent level changes from low crouches to high shoulder-lifts",
+   "difficulty": "advanced",
+   "what_to_avoid": "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual"
+  },
+  "episode_brief": {
+   "title_hook": "The Spirit of the Lion",
+   "logline": "Discover how two dancers become one mythical beast to chase away evil and bring prosperity.",
+   "beats": [
+    "The awakening: A lion 'wakes up' in a temple courtyard",
+    "The Drummer's Signal: How the music controls the beast",
+    "The Tail's Burden: The unseen dancer providing the power",
+    "The Choy Chang: A high-stakes hunt for lettuce and luck",
+    "The Global Diaspora: Lion dancing from Guangzhou to San Francisco"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the Horse Stance",
+     "drills": [
+      "Static Ma Bu hold",
+      "Basic Lion Walk (3 steps forward, 1 back)",
+      "Cymbal rhythm matching"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Exploding firecrackers",
+    "Vibrant silk tails",
+    "The mirror reflecting sunlight",
+    "Sweat-drenched dancers emerging from the costume"
+   ],
+   "instructor_persona": "A seasoned Sifu (Master) from a traditional Kung Fu school",
+   "music_cue": "Sudden, loud drum roll transitioning into a steady 4/4 beat"
+  },
+  "connections": [
+   {
+    "name": "Dragon Dance",
+    "relation": "sibling",
+    "note": "Often performed at the same festivals but requires more dancers"
+   },
+   {
+    "name": "Kung Fu",
+    "relation": "parent",
+    "note": "Lion dance movements are fundamentally based on martial arts training"
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Manipulate a smaller lion mask while seated to focus on arm and eye movements",
+    "standing_version": "Gentle swaying and head movements without the low Ma Bu stance",
+    "tempo_and_range": "Reduced tempo; avoid deep squats",
+    "counts": "Simple 1-2-3-4 walking counts",
+    "avoid": [
+     "Jumping",
+     "Shoulder lifts",
+     "Rapid head shaking"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where children mimic the lion's curiosity",
+    "duration_minutes": "5",
+    "counts": "Simplified 4-count rhythms",
+    "avoid": [
+     "Heavy costumes",
+     "High-level acrobatics"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:15:35Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/lion-dance.json"
+ },
+ "fingerprint": "50965ba665cdaac7",
+ "updated": "2026-12-08"
 }

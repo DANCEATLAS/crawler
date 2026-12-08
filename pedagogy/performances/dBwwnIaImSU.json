@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:09:26Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Jamaican Quadrille performed by a group in traditional-style attire",
+    "why": "The formation, partnering, and attire are consistent with the Jamaican Quadrille's ballroom style, despite the modern outdoor setting and musical accompaniment.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

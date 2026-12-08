@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "candombe",
  "name": "Candombe",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -12,7 +12,9 @@
   "name": "Candombe",
   "country": "Argentina",
   "country_code": "AR",
+  "flag_emoji": "🇦🇷",
   "region": "South America",
+  "family": "african-diaspora",
   "era": "Colonial era; Afro-Argentine presence in Buenos Aires from c. 1580; documented 18th-19th c.",
   "tagline": "Afro-Argentine drum-and-dance heritage of Buenos Aires barrios.",
   "profile": "Candombe is an Afro-Río de la Plata music-and-dance tradition. The Argentine (porteño) form, centered in Buenos Aires neighborhoods such as Monserrat, San Telmo, and La Boca, is played on two main hand drums - the 'llamador' (bass) and 'repicador' (sharp) - and danced by comparsas in street parades (llamadas) (English Wikipedia). The Argentine variety became largely private due to demographic decline and carnival bans, but is reviving in public street parades.",
@@ -31,11 +33,17 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Candombe",
-   "https://turismo.buenosaires.gob.ar/en/article/discover-rhythm-city%E2%80%99s-roots"
+   "https://turismo.buenosaires.gob.ar/en/article/discover-rhythm-city%E2%80%99s-roots",
+   "https://www.wikidata.org/wiki/Q1033073",
+   "https://es.wikipedia.org/wiki/Candombe",
+   "https://fr.wikipedia.org/wiki/Candombe",
+   "https://pt.wikipedia.org/wiki/Candombe",
+   "https://de.wikipedia.org/wiki/Candombe",
+   "https://ich.unesco.org/en/RL/00182"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Candombe",
   "wikidata_qid": "Q1033073",
-  "unesco": false,
+  "unesco": true,
   "hero_video_youtube_id": "8NURzPZRNs8",
   "video_stack": [
    {
@@ -138,6 +146,100 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T22:24:05Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Candombe is an Afro-Río de la Plata music-and-dance tradition that traces its origins to present-day Angola and the kingdom of Kongo, brought to South America during the 17th and 18th centuries. In the vibrant neighborhoods of Montevideo, particularly Barrio Sur and Palermo, African-Uruguayan communities preserved these ancestral patterns, organizing regular gatherings and celebrations. The music is anchored by the cuerda, an ensemble of barrel-shaped drums called tamboriles categorized into the high-pitched chico, the medium improvisational repique, and the deep-toned piano. These drums are traditionally slung from the waist with a shoulder strap and played using one stick and one hand, often after being tuned over open street fires. Visually and choreographically, candombe comes alive during carnival season and weekly Sunday llamadas through comparsas. These troupes feature a colorful procession of dancers and stock characters representing colonial-era archetypes, such as La Mama Vieja, El Gramillero, and El Escobero, whose intricate broom-juggling displays highlight individual virtuosity. Beyond its immediate performance context, candombe shares deep historical roots with the milonga and tango, functioning as a foundational pillar of Rioplatense musical culture. Despite historical periods of suppression, demographic decline, and state-sponsored erasure in Argentina, candombe has experienced a powerful contemporary resurgence through public street parades, community associations, and global diasporic networks.",
+  "album_candidates": [
+   {
+    "title": "Candombe beat recordings",
+    "artist": "Eduardo Mateo",
+    "source": "https://en.wikipedia.org/wiki/Candombe",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dia_del_candombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dia_del_candombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 480,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "No machine-readable author provided. Nmoli~commonswiki assumed (based on copyright claims). / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADia_del_candombe.jpg",
+    "description": "Descripción: Circunvalación del Palacio Legislativo de Montevideo, Uruguay. Primera celebración del Día Nacional del Candombe.\nFuente: trabajo propio.\nFecha: 03/12/2006\nAutor: NeMo\n\nPermiso: Dominio Público"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Tamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg/1280px-Tamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1408,
+    "height": 895,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Cirio Pablo / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg",
+    "description": "Buenos Aires tamboreros of candombe in a celebration of the Misibamba Association. Afroargentina community of Buenos Aires."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Candombe-Figari-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Candombe-Figari-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 755,
+    "height": 525,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Pedro Figari / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACandombe-Figari-1921.jpg",
+    "description": "Representation of a Candombe dance in Montevideo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Candombe_Montevideo_Uruguay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Candombe_Montevideo_Uruguay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 704,
+    "height": 452,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Larrycox54 / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACandombe_Montevideo_Uruguay.jpg",
+    "description": "Candombe being played on the streets of its origins, Montevideo Uruguay."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Colonia_del_Sacramento_art_in_Uruguay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Colonia_del_Sacramento_art_in_Uruguay.JPG/1280px-Colonia_del_Sacramento_art_in_Uruguay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2848,
+    "height": 2134,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Roxyuru / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AColonia_del_Sacramento_art_in_Uruguay.JPG",
+    "description": "Candombe characters"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Afrolitoral.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Afrolitoral.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 624,
+    "height": 416,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Edipo yocasta (talk) / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAfrolitoral.jpeg",
+    "description": "Tambores del Litoral -a group of  afro-litoraleño argentine Candombe-"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -148,6 +250,292 @@
    "milonga",
    "tango"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The seeds of candombe originated in Angola and the Congo basin, arriving in the Río de la Plata region during the slave trade of the 17th and 18th centuries. African-Uruguayans and Afro-Argentines established distinct cultural spaces, such as 'tangós' and conventillos like Medio Mundo and Ansina in Montevideo, where religious, musical, and dance traditions were maintained. The term candombe itself derives from a Kikongo word meaning 'pertaining to blacks.' Over the centuries, despite pressures of cultural assimilation, carnival bans, and structural racism, the tradition persisted, culminating in its 2009 inscription on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity.",
+   "how_it_is_danced": "Candombe dancing is characterized by energetic, improvised movements performed within street parades called llamadas. The choreography is anchored by comparsas featuring a body of dancers alongside iconic stock characters: La Mama Vieja (the old mother), El Gramillero (the herb doctor in top hat and frock coat), and El Escobero (the broom dancer who performs complex feats of balance and juggling). Performers move fluidly to the shifting polyrhythms of the cuerda, combining upright posture with expressive arm gestures and responsive footwork.",
+   "music_and_instruments": "The musical core of candombe is the cuerda, an ensemble of barrel-shaped drums called tamboriles made from wood and animal skins. The three primary instruments are the chico (small and high-pitched, acting as a rhythmic pendulum), the repique (medium-sized, adding improvised phrases), and the piano (the largest bass drum). Drummers wear the drums with a shoulder strap called a talig and play with one stick and one hand. A key rhythmic figure is the 3-2 clave, frequently beaten on the side of the drum in a technique known as 'hacer madera'.",
+   "costume_and_setting": "Candombe takes place in urban streets, most famously during the February carnival celebrations and Sunday gatherings in Montevideo's Barrio Sur, Palermo, and Cordón districts. Performers and comparsa members wear elaborate costumes reflecting historical roots, including top hats, frock coats, colorful dresses, and feather-adorned garments for female vedettes. Drummers often tune their rope- or fire-tuned drums over open street fires prior to the march.",
+   "occasions_and_meaning": "Traditionally performed on Sundays, New Year's Eve, Christmas, and during the annual Carnival celebrations (such as Las Llamadas), candombe serves as a profound symbol of community identity, memory, and resistance. It fosters group cohesion among descendants of the African diaspora and draws former residents back to historical neighborhoods. In Argentina, it also forms part of religious feasts honoring San Baltasar, the folk patron saint of Black Argentines.",
+   "notable_figures": "Key historical and cultural figures associated with candombe include Martha Gularte, a pioneering female vedette and dancer; Eduardo Mateo and Rubén Rada, who integrated candombe with rock and pop to create candombe beat; Ventura Lynch, the 19th-century folklorist who documented Afro-Argentine dance influences; and Isidoro de María, who first recorded the term in writing.",
+   "regional_variants": "Candombe exhibits distinct regional expressions across South America. Uruguayan candombe is the most widely practiced, celebrated through large-scale comparsas in Montevideo. Argentine candombe (candombe porteño) historically retreated to private domestic spheres in the Buenos Aires periphery before experiencing a public revival by Afro-descendant associations like Misibamba. In Brazil, particularly Minas Gerais, candombe retains a distinct religious character.",
+   "lineage": "Candombe descends directly from Bantu and Kongo dance and drum traditions brought to South America. It forms a musical triptych alongside the milonga and tango, acting as a foundational rhythmic and cultural ancestor to Rioplatense popular music genres."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Steady forward marching step aligned with the pulse",
+    "Improvised weight shifts responding to the repique drum",
+    "Upright torso carriage with coordinated arm swings"
+   ],
+   "rhythm": "3-2 clave underlying a 2/2 or 4/4 polyrhythmic meter",
+   "formation": "Parading comparsa rows with drummers in a cuerda and dancers alongside",
+   "level_notes": "Intermediate level focusing on rhythmic synchronization and expressive upper-body freedom."
+  },
+  "claims": [
+   {
+    "text": "UNESCO inscribed candombe in 2009.",
+    "source": "https://en.wikipedia.org/wiki/Candombe"
+   },
+   {
+    "text": "Uruguayan candombe uses chico, repique, and piano drums.",
+    "source": "https://en.wikipedia.org/wiki/Candombe"
+   },
+   {
+    "text": "Played during February carnival in Montevideo at llamadas.",
+    "source": "https://en.wikipedia.org/wiki/Candombe"
+   },
+   {
+    "text": "Etymology from Kikongo meaning pertaining to blacks.",
+    "source": "https://en.wikipedia.org/wiki/Candombe"
+   },
+   {
+    "text": "First written occurrence by Isidoro de María.",
+    "source": "https://es.wikipedia.org/wiki/Candombe"
+   },
+   {
+    "text": "Found in several Argentine cities.",
+    "source": "https://pt.wikipedia.org/wiki/Candombe"
+   },
+   {
+    "text": "Drum calls enliven Sur, Palermo and Cordón districts.",
+    "source": "https://ich.unesco.org/en/RL/00182"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Dia del candombe.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dia_del_candombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dia_del_candombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 640,
+    "height": 480,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "No machine-readable author provided. Nmoli~commonswiki assumed (based on copyright claims).",
+    "description": "Descripción: Circunvalación del Palacio Legislativo de Montevideo, Uruguay. Primera celebración del Día Nacional del Candombe.\nFuente: trabajo propio.\nFecha: 03/12/2006\nAutor: NeMo\n\nPermiso: Dominio Público",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADia_del_candombe.jpg",
+    "attribution": "No machine-readable author provided. Nmoli~commonswiki assumed (based on copyright claims). / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Balafon Jamie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jamie Price",
+    "description": "And more love.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Tamboreros de candombe porteño en Asociación Misibamba.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Tamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Tamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg/1280px-Tamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1408,
+    "height": 895,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Cirio Pablo",
+    "description": "Buenos Aires tamboreros of candombe in a celebration of the Misibamba Association. Afroargentina community of Buenos Aires.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATamboreros_de_candombe_porte%C3%B1o_en_Asociaci%C3%B3n_Misibamba.jpg",
+    "attribution": "Cirio Pablo / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Candombe-Figari-1921.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Candombe-Figari-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Candombe-Figari-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 755,
+    "height": 525,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Pedro Figari",
+    "description": "Representation of a Candombe dance in Montevideo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACandombe-Figari-1921.jpg",
+    "attribution": "Pedro Figari / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Candombe Montevideo Uruguay.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Candombe_Montevideo_Uruguay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Candombe_Montevideo_Uruguay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 704,
+    "height": 452,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Larrycox54",
+    "description": "Candombe being played on the streets of its origins, Montevideo Uruguay.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACandombe_Montevideo_Uruguay.jpg",
+    "attribution": "Larrycox54 / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "File:Colonia del Sacramento art in Uruguay.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Colonia_del_Sacramento_art_in_Uruguay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Colonia_del_Sacramento_art_in_Uruguay.JPG/1280px-Colonia_del_Sacramento_art_in_Uruguay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2848,
+    "height": 2134,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Roxyuru",
+    "description": "Candombe characters",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AColonia_del_Sacramento_art_in_Uruguay.JPG",
+    "attribution": "Roxyuru / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Afrolitoral.jpeg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Afrolitoral.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Afrolitoral.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 624,
+    "height": 416,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Edipo yocasta (talk)",
+    "description": "Tambores del Litoral -a group of  afro-litoraleño argentine Candombe-",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAfrolitoral.jpeg",
+    "attribution": "Edipo yocasta (talk) / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "gaps": [
+   "Detailed technical footwork counts",
+   "Exact bpm values"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "2/2 or 4/4",
+   "rhythm_pattern": "3-2 clave",
+   "instruments": [
+    "chico",
+    "repique",
+    "piano"
+   ],
+   "vocal_style": "solo, responsorial, antiphonal or in group unison",
+   "musical_form": "call and response",
+   "mood_keywords": [
+    "vibrant",
+    "energetic",
+    "celebratory",
+    "percussive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Candombe",
+     "artist": "Eduardo Mateo"
+    }
+   ],
+   "sound_description": "Polyrythmic interplay of barrel-shaped tamboriles (chico, repique, piano) struck with one stick and one hand, featuring a 3-2 clave and skin tones warmed over open street fires."
+  },
+  "movement_profile": {
+   "posture": "energetic, upright posture with upper body engaged in marching or dynamic improvised movement",
+   "footwork": "improvised steps to suit the energetic rhythm of the comparsa",
+   "arms_and_hands": "expressive use of arms, hands, and props by stock characters including fans, brooms, and herb bags",
+   "hips_and_torso": "energetic torso and hip movements reflecting African-derived dance patterns",
+   "formation_and_space": "parading in street formations (llamadas) with drummers in rows (cuerda) and dancers alongside",
+   "partnering": "solo or group parade formations rather than closed-couple partnering",
+   "tempo_feel": "lively marching tempo",
+   "signature_moves": [
+    {
+     "name": "Escobero juggling",
+     "description": "extraordinary feats of juggling and balance performed with a broom by the escobero"
+    }
+   ],
+   "levels_and_jumps": "upright marching and dynamic street level movement",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Fire-Warmed Drums of Montevideo",
+   "logline": "Explore the vibrant streets of Montevideo where the thunderous cuerda of candombe drums drives a living Afro-Uruguayan heritage.",
+   "beats": [
+    "Gathering around the open fire to tune the tamboriles in Barrio Sur",
+    "The structural layers of chico, repique, and piano drums forming the cuerda",
+    "Stock characters taking the street: Gramillero, Mama Vieja, and the Escobero",
+    "The unstoppable energy of the comparsa marching in the Las Llamadas parade"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Understand the basic candombe rhythm and posture",
+     "drills": [
+      "Marching to a steady pulse",
+      "Basic arm swings",
+      "Clapping the 3-2 clave"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "barrel-shaped tamboriles over open flames",
+    "colorful comparsa costumes and top hats",
+    "street balconies packed with spectators"
+   ],
+   "instructor_persona": "A knowledgeable Afro-Uruguayan percussionist and comparsa dancer",
+   "music_cue": "The distinct 3-2 clave beaten on the side of the piano drum ('hacer madera')"
+  },
+  "connections": [
+   {
+    "name": "Tango",
+    "relation": "influence",
+    "note": "Candombe's rhythmic roots and early 'tangós' gatherings contributed directly to the genesis of tango."
+   },
+   {
+    "name": "Milonga",
+    "relation": "influence",
+    "note": "Afro-Argentine and Afro-Uruguayan dance elements shaped the development of the milonga."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements.",
+    "standing_version": "Gentle supported marching in place with reduced tempo and range.",
+    "tempo_and_range": "Reduced tempo, minimal lower body extension.",
+    "counts": "4/4 or 2/2 steady counts.",
+    "avoid": [
+     "rapid turns",
+     "heavy jumps",
+     "overexertion of knees and wrists"
+    ]
+   },
+   "children": {
+    "game_version": "A call-and-response rhythm game using handheld percussion and a simulated parade march.",
+    "duration_minutes": "15",
+    "counts": "Simple 4-count march.",
+    "avoid": [
+     "complex prop juggling",
+     "long continuous marching without breaks"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:24:05Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -199,6 +587,15 @@
    }
   }
  ],
- "fingerprint": "a518122b8879e5b0",
- "updated": "2026-11-25"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/candombe.json"
+ },
+ "fingerprint": "55b6e236aaff1f11",
+ "updated": "2026-12-08"
 }

@@ -379,28 +379,140 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Ikusgela-Nafarroako jota.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ikusgela-Nafarroako_jota.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Ikusgela / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Hona hemen Nafarroako jotari buruzko 8 datu.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIkusgela-Nafarroako_jota.webm",
+    "source": "commons"
+   },
+   {
+    "title": "JOTAS ARAGONESAS 1972 Agrupacion De Coros Y Danza De Educacion Y Descanso De Zaragoza",
+    "url": "https://archive.org/details/JOTASARAGONESAS1972AgrupacionDeCorosYDanzaDeEducacionYDescansoDeZaragoza",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "JOTAS ARAGONESAS 1972 Agrupacion de coros y danza de educacion y descanso de Zaragoza Cara A: 1 JOTA DE ALCAÑIZ (D.R.) 2 SEGUIDILLAS DE LECIÑENA (Popular) 3 LO QUE NUESTRA JOTA VALE (D.R.) 4 CUANDO LLORA UNA MUJER (D.R.) 5 EN TU BALCON O VENTANA (D.R.) 6 PORQUE VI UN CUADRO DE GOYA (D.R.) Cara B: 1 ",
+    "source": "archive"
+   },
+   {
+    "title": "JOTAS de Camarillas 2024 ALL",
+    "url": "https://archive.org/details/borrador-camarillas-utube-jotas-2024-all",
+    "year": 2024,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Jotas de Camarillas .- Teruel-Aragón-España-EU. + Info at: https://camarillasweb.wordpress.com/2015/07/20/camarillas/ Uploaded 2024-02-08 by pp4mnk JOTAS DE CAMARILLAS 2024 – ALL 🎶 Amigos de la Jota de Camarillas Una recopilación imprescindible para amantes del folclore aragonés y de la jota tradici",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-08T00:20:50Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "4NGkg7leVP8",
+   "url": "https://www.youtube.com/watch?v=4NGkg7leVP8",
+   "title": "🎶👣Aprende una jota asturiana paso a paso",
+   "channel": "ALADANZA educación y tradición",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3 y patada",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and Aladanza"
+    },
+    {
+     "t": "3:38",
+     "seconds": 218,
+     "segment": "music_practice",
+     "note": "Listening to the song to learn melody and structure"
+    },
+    {
+     "t": "6:48",
+     "seconds": 408,
+     "segment": "breakdown",
+     "note": "Breaking down the basic paseo step"
+    }
+   ],
+   "steps": [
+    {
+     "name": "paseo",
+     "counts": "1-2-3-patada",
+     "description": "three steps forward, then a light kick with the foot; arms loose by the sides",
+     "t": "7:10",
+     "seconds": 430
+    }
+   ],
+   "cues": [
+    "1 2 3 y patada"
+   ],
+   "images": [
+    "granito de arena"
+   ],
+   "teacher_style": "The teacher introduces herself and the background of the dance in a warm, conversational tone. She then demonstrates steps clearly while breaking them down with counting.",
+   "distinctive_method": "Integrating local oral history and song lyrics analysis before teaching the physical steps.",
+   "what_works": [
+    "Clear verbal explanations of song structure and step counts"
+   ],
+   "what_hinders": [
+    "Limited space in the room"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher standing in a room talking to the camera",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 388,
+    "to_s": 868,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "oWsr5CWK94o",
@@ -472,6 +584,6 @@
   "polished": false,
   "file": "episodes/jota.json"
  },
- "fingerprint": "24e91947d36cf767",
+ "fingerprint": "8e6f459f571958f4",
  "updated": "2026-12-08"
 }

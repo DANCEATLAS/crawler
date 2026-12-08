@@ -1,13 +1,93 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex scissor-steps",
+          "Long durations"
+        ],
+        "counts": "Quick-Slow",
+        "duration_minutes": "3",
+        "game_version": "The 'Limping Race': children must move sideways using the crossing step without losing the 2+3 rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid backward movement",
+          "High lifts"
+        ],
+        "counts": "1-2 (quick), 3-4-5 (slow)",
+        "seated_version": "Perform the crossing steps with feet while seated, tapping the 2+3 rhythm with hands on knees.",
+        "standing_version": "Reduce the lift-steps to simple weight shifts; use a chair for balance during the crossing sequence.",
+        "tempo_and_range": "Slow the 5/8 tempo; minimize the distance of the lateral travel."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The 5/8 Limp: Mastering the 2+3 weight distribution.",
+          "source": "https://en.wikipedia.org/wiki/Paydushko_horo"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Line dance with hand-holding, moving as a collective unit.",
+          "source": "https://en.wikipedia.org/wiki/Paydushko_horo"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding hands in a line.",
+      "difficulty": "beginner",
+      "footwork": "Lift-steps and crossing steps where the right foot moves in front of the left.",
+      "formation_and_space": "Line dance, moving right, then left, then backwards.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Lift-steps; optional scissor-steps.",
+      "partnering": "None; collective line dance.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Crossing the right foot in front of the left and transferring weight while moving the left foot to the right.",
+          "name": "Limping Cross"
+        }
+      ],
+      "tempo_feel": "Limping (asymmetrical)",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "5/8",
+      "mood_keywords": [
+        "limping",
+        "asymmetrical",
+        "rhythmic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Quick-Slow (2+3)",
+      "sound_description": "The music is defined by a 5-beat meter divided into a 2-beat 'quick' unit and a 3-beat 'slow' unit, creating an asymmetrical, limping pulse.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Four lift-steps moving to the right",
+        "Cross right foot in front of left",
+        "Transfer weight to right foot",
+        "Move left foot to the right",
+        "Repeat crossing sequence four times",
+        "Four lift-steps moving backwards"
+      ],
+      "formation": "Line dance, facing left, holding hands",
+      "level_notes": "The characteristic 'limping' weight transfer is the primary challenge for beginners.",
+      "rhythm": "5/8 meter (2+3 quick-slow)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "415c6fc06a8c448670e55eab01433f01ce7ddb5c50948d99b911aef8e26b679e",
+  "fingerprint": "fd5f55e52637f7c84ef8d92e650ed82671fdead5b1c99e6e9f95bdc94e6223a7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +95,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +112,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the specific hand-hold height and tension used in the Bulgarian vs. Macedonian variants? Evidence needed: https://en.wikipedia.org/wiki/Paydushko_horo"
     ]
   },
   "id": "atlas:paydushko-horo",
@@ -45,8 +124,18 @@
   ],
   "music_options": [],
   "name": "Paydushko Horo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4df3fbf3e57bad03",
+      "next_evidence": "https://en.wikipedia.org/wiki/Paydushko_horo",
+      "question": "What is the specific hand-hold height and tension used in the Bulgarian vs. Macedonian variants?",
+      "source": "https://en.wikipedia.org/wiki/Paydushko_horo",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions 'holding hands' but not the specific 'W' or 'V' position common in Balkan dance which affects posture."
+    }
+  ],
+  "research_file": "research_results/paydushko-horo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +147,8 @@
   "slug": "paydushko-horo",
   "sources": [
     "https://en.wikipedia.org/wiki/Paydushko_horo",
-    "https://folkdancefootnotes.org/dance/a-real-folk-dance-what-is-it/about/pajdusko/"
+    "https://www.wikidata.org/wiki/Q648545",
+    "https://it.wikipedia.org/wiki/Pajduško_horo"
   ],
   "state": "researching",
   "video_evidence": []

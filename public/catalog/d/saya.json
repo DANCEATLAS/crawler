@@ -296,28 +296,145 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Bailarin de saya respondiendo a entrevista durante ceremonia.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bailarin_de_saya_respondiendo_a_entrevista_durante_ceremonia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Ramses iturrizaga / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Saya dancer kindly responds to an interview during the national holiday ceremony",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailarin_de_saya_respondiendo_a_entrevista_durante_ceremonia.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-08T00:19:24Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "d_in8LAK_bk",
+   "url": "https://www.youtube.com/watch?v=d_in8LAK_bk",
+   "title": "Aprende a bailar Saya en una clase - Ballet Paso a Paso Bolivia",
+   "channel": "Ballet Paso a Paso",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "the teacher does not use a formal counting scheme, instead r",
+   "parts": [
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the series."
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "context",
+     "note": "The teacher explains the origins and cultural significance of Saya."
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "context",
+     "note": "The teacher provides a historical overview of the Afro-Bolivian community."
+    },
+    {
+     "t": "2:05",
+     "seconds": 125,
+     "segment": "context",
+     "note": "The teacher explains the difference between Saya and Caporal."
+    },
+    {
+     "t": "3:01",
+     "seconds": 181,
+     "segment": "context",
+     "note": "The teacher describes the characteristics of the dance."
+    },
+    {
+     "t": "3:59",
+     "seconds": 239,
+     "segment": "context",
+     "note": "The teacher details the traditional attire for men and women."
+    },
+    {
+     "t": "5:22",
+     "seconds": 322,
+     "segment": "context",
+     "note": "The teacher explains the musical instruments used in Saya."
+    },
+    {
+     "t": "6:03",
+     "seconds": 363,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic posture and arm positions."
+    },
+    {
+     "t": "6:21",
+     "seconds": 381,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the first step."
+    },
+    {
+     "t": "7:33",
+     "seconds": 453,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates and explains the second step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "description": "Moving feet from side to side to push the hips."
+    },
+    {
+     "name": "Paso 2",
+     "description": "Intercalating feet, with one foot on the floor and the other supporting with the toe."
+    }
+   ],
+   "cues": [
+    "Muevan los pies de un lado a otro",
+    "Empujar la cadera",
+    "Intercalamos los pies"
+   ],
+   "images": [
+    "El pecho hacia la tierra para lograr una conexión con la misma",
+    "La sangre derramada por sus antepasados",
+    "La alegría carajérica de los afrobolivianos"
+   ],
+   "teacher_style": "The teacher provides a structured, educational overview of the dance's history and cultural significance before demonstrating the steps. She uses a clear, instructional tone, breaking down movements into manageable parts for the viewer.",
+   "distinctive_method": "The teacher integrates a significant amount of historical and cultural education before teaching the physical steps, emphasizing the dance's identity as a form of cultural expression.",
+   "what_works": [
+    "The teacher provides clear, step-by-step instructions for each movement.",
+    "The historical and cultural context helps the viewer understand the meaning behind the dance."
+   ],
+   "what_hinders": [
+    "The lack of a formal counting scheme might make it difficult for some learners to follow the rhythm.",
+    "The video does not provide slow-motion demonstrations of the steps."
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -327,6 +444,6 @@
   "polished": false,
   "file": "episodes/saya.json"
  },
- "fingerprint": "52834146c7be14b0",
+ "fingerprint": "1bf232617ec6ae22",
  "updated": "2026-12-08"
 }

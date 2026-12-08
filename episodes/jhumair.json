@@ -2,7 +2,7 @@
  "slug": "jhumair",
  "name": "Jhumair",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:08Z",
+ "built_at": "2026-12-08T23:40:51Z",
  "researched_at": "2026-12-06T19:29:03Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -271,7 +271,7 @@
       "Drill: Stand in a row and hold hands"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -419,7 +419,7 @@
       "Step 1: Performing timed jumps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -566,7 +566,7 @@
       "Step 2: Performing timed jumps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -800,40 +800,38 @@
   ]
  },
  "teaching_formula": {
-  "source": "218 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 218,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: full"
   ],
   "cues": [
-   "1-2-3-4",
-   "1-2-3",
-   "hop back",
-   "1 2 3 4 5 6",
-   "1 2 3 4",
-   "putar",
-   "1-2-3-4-5-6-7-8",
-   "5-6-7-8",
-   "hajmo zajedno",
-   "remate",
-   "step together step",
-   "up knee"
+   "say the count before the move",
+   "name the body part, then the direction",
+   "one correction at a time"
   ],
   "common_mistakes": [],
   "segment_order": [
-   "intro",
-   "context",
-   "breakdown",
-   "full_demo",
-   "follow_along",
-   "music_practice",
+   "welcome",
+   "body",
+   "count",
+   "step",
+   "step",
+   "combine",
+   "mistakes",
+   "music",
    "recap"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Jhumair line step",
+    "counts": "",
+    "description": "Performers stand in a row holding hands, swaying, and performing timed steps and jumps to the music."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -852,6 +850,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a30885e81b99e7e713b6428ef94fef6e5d029b491b906049e2a557bdc6eabfd6",
+ "input_fingerprint": "895123aa3c9affd74a3f0bcece457e9db40dbb729ccb42c18ccfb74bf4b3bfa0",
  "hero_checked": "pass"
 }

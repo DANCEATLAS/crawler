@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythms of the East: Unlocking the Bar
 NARRATION: This is Bar. Traditional.
-ON SCREEN: Hero video, first 10 seconds (VM34LfIItA0)
+ON SCREEN: Hero video, first 10 seconds (swdZzVqNVEg)
 ON SCREEN: Title card: Bar · Turkey · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ NEEDS: occasions_and_meaning
 NARRATION: Dancers perform in groups in open spaces, standing side-by-side.
 NARRATION: The formation involves linking hands, shoulders, or arms.
 NARRATION: Men and women perform different versions of the dance.
-ON SCREEN: Hero video full screen, 30–45 s (VM34LfIItA0)
+ON SCREEN: Hero video full screen, 30–45 s (swdZzVqNVEg)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Side-by-side group formation in open spaces.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -284,7 +284,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance is performed in open-air settings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'VM34LfIItA0', 'checked_by_vision_model': False, 'title': 'LINE DANCE "A Bar Song (Tipsy)" | Choreography by Ben Murphy | Line Dancing for Beginners'}
+Hero video: {'youtube_id': 'swdZzVqNVEg', 'checked_by_vision_model': False, 'title': 'Coyote Piper bar dance VERY SEXY!!!!!'}
 Images: 1 licensed — Maximilian Dörrbecker (Chumwa) / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5)
 Footage: MISSING
 Motifs: Open-air landscapes of Eastern Anatolia, Close-up of davul and zurna, Side-by-side dancers linking arms
@@ -294,7 +294,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
 Counting: count the 5/8, 9/8, 6/8, 12/8 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee

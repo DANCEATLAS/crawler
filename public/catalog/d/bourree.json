@@ -34,16 +34,6 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bourr%C3%A9e",
   "wikidata_qid": "Q19721283",
   "unesco": false,
-  "hero_video_youtube_id": "kEYvm6YDlHg",
-  "video_stack": [
-   {
-    "youtube_id": "1hdHc1hJAWU",
-    "role": "hero",
-    "title": "Insight: Ballet glossary - Pas de bourrée",
-    "channel": "Royal Ballet and Opera",
-    "viral_score": 0
-   }
-  ],
   "lat": 45.7772,
   "lng": 3.087,
   "tier": "content_ready",
@@ -54,30 +44,11 @@
   "qc_score": 9.85,
   "last_researched_at": "2026-12-03T12:39:53Z",
   "pipeline_version": "v3.3",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-07T17:34:51Z",
-   "soft_fail": [
-    "not_talking_head"
-   ]
+   "verdict": "fail",
+   "checked_at": "2026-12-08T01:36:23Z",
+   "soft_fail": []
   },
-  "tutorials": [
-   {
-    "youtube_id": "kEYvm6YDlHg",
-    "title": "How to Do the Pas de Bourree Turn | Jazz Dance",
-    "channel": "Howcast",
-    "level": "general",
-    "pos": 2,
-    "neg": 0,
-    "ratio": 2.0,
-    "evidence": [
-     "Thank you so much this was very helpful",
-     "So clear! And I got it! Thank you!"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "gavotte",
    "rigaudon",
@@ -86,7 +57,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -114,11 +85,15 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
- "fingerprint": "1ecc4f9b04495e74",
+ "fingerprint": "9ce8a7944eb2b126",
  "updated": "2026-12-08"
 }

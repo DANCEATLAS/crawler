@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: Marfa was introduced to Hyderabad State in the 18th century by the Siddi community, who were of East African descent and served as cavalry guards for the Asaf Jahi Nizams.
 NARRATION: The Nizams, claiming Arab ancestry, patronized the music, which was adapted from the Afro-Arab traditions of Hadhramawt, Yemen.
 ON SCREEN: Map: India · South Asia
-ON SCREEN: Image 1 with attribution
+ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -54,7 +54,7 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performers often carry traditional weapons like the janbiya or talwar.
 NARRATION: The dance is performed in public squares, at weddings, and officially at the Red Fort in New Delhi during national holidays.
-ON SCREEN: Image gallery: 1 licensed images with attribution
+ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -315,7 +315,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'odxM6gSikJY', 'checked_by_vision_model': True, 'title': 'Dance Mohammed Siraj Hyderabadi Marfa'}
-Images: 1 licensed — Department of Language and Culture, Government of Telangana / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 0 licensed
 Footage: MISSING
 Motifs: Steel pots, Janbiya daggers, Wooden thapi strips, Siddi percussionists
 Costume notes: Performers often carry traditional weapons like the janbiya or talwar. The dance is performed in public squares, at weddings, and officially at the Red Fort in New Delhi during national holidays.

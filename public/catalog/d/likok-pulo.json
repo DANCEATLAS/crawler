@@ -128,6 +128,19 @@
    "checked_at": "2026-11-02T21:18:01Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "BDTQiJqGUR8",
+    "title": "Panduan Belajar Tari Aceh | Tari Likok Pulo",
+    "channel": "Java Dwipantara",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "saman",
    "indang",
@@ -388,7 +401,7 @@
   ],
   "via": {
    "signature_moves": "lesson",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "study_video": "lesson"
   }
  },
@@ -545,6 +558,75 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "WwuB1UvWEF0",
+   "url": "https://www.youtube.com/watch?v=WwuB1UvWEF0",
+   "title": "7/9 Tutorial Tari Likok Pulo -  Hai Laot Sah (Mirror)",
+   "channel": "Rampoe UGM",
+   "analysed_on": "2026-12-08",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "intro",
+     "note": "Instructor introduces Rampoe UGM and the tutorial"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "context",
+     "note": "Title card displaying i laot sah"
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "breakdown",
+     "note": "Demonstration of seated upper body and hand movements with counting"
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "music_practice",
+     "note": "Dance performance with vocal singing and clapping accompaniment"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Seated arm and body movement",
+     "counts": "1-8",
+     "description": "Seated group synchronized upper body, arm, and hand movements."
+    }
+   ],
+   "teacher_style": "The instructor demonstrates the seated Acehnese dance movements while counting aloud with three performers in traditional attire. Verbal instruction is minimal, relying primarily on visual demonstration and synchronized counting.",
+   "distinctive_method": "Teaching solely through group demonstration and synchronized counting without verbal breakdown of individual hand or body positions.",
+   "what_works": [
+    "Clear counting synchronized with movements",
+    "Multiple performers showing the formation"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation or breakdown of steps",
+    "No alternate camera angles shown"
+   ],
+   "evidence": [
+    {
+     "start_s": 28,
+     "end_s": 51,
+     "topic": "movement",
+     "observation": "Three performers kneeling side by side execute synchronized arm raises and upper body sways while counting aloud from one to eight",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact footwork or lower body positioning due to sitting posture",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -607,6 +689,6 @@
   "polished": false,
   "file": "episodes/likok-pulo.json"
  },
- "fingerprint": "d15574a1e5fe89f5",
+ "fingerprint": "c9ed32064ad986e4",
  "updated": "2026-12-08"
 }

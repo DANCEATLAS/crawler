@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; the how-it-is-danced section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An exacting court-dance preceptor balancing strict anatomical precision with theatrical storytelling.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Golden Masks of Ayutthaya
 NARRATION: This is Dance in Thailand. 8th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (04sfcOtG4u0)
 ON SCREEN: Title card: Dance in Thailand · Thailand · 8th century to present
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Slow march round, Khon combat posture.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (04sfcOtG4u0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular marches, paired double-dance lines, and staged combat formations
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -317,7 +317,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '04sfcOtG4u0', 'checked_by_vision_model': True, 'title': 'Traditional dance of Thailand.'}
 Images: 8 licensed — ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย / Wikimedia Commons / CC BY 2.5 (CC BY 2.5); Berlin Phonogramm-Archiv / Wikimedia Commons / Public domain (Public domain); malakoa / Wikimedia Commons / Public domain (Public domain); Sergio Piumatti / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Peter van der Sluijs / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Pointed gilded headpieces adorned with wood pendants and faux stones, Ornate Khon masks depicting mythical demons and beasts, Carved stone dance reliefs from Sukhothai and Dvaravati sites
@@ -327,7 +327,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 41 tutorial(s) of the classical-court family studied · videos studied: 41
+Source: 42 tutorial(s) of the classical-court family studied · videos studied: 42
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall

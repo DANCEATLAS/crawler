@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
+Source: 146 tutorial(s) of the street-urban family studied · videos studied: 146
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
+Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; here we go; anchor in place; lock your arms; dab; side step
 
 Sources (6): https://en.wikipedia.org/wiki/Charleston_(dance); https://www.wikidata.org/wiki/Q1066703; https://es.wikipedia.org/wiki/Charlestón; https://fr.wikipedia.org/wiki/Charleston_(danse); https://pt.wikipedia.org/wiki/Charleston_(dança); https://de.wikipedia.org/wiki/Charleston_(Tanz)

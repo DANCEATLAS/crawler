@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Join the open communal line by arranging in the designated social order, commonly organized by age.
 NARRATION: Follow the steady traveling pulse established by the group, maintaining connection as the line winds through the space.
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -118,9 +118,10 @@ NARRATION: Step 1: Join the open communal line by arranging in the designated so
 NARRATION: Step 2: Follow the steady traveling pulse established by the group, maintaining connection as the line winds through the space.
 NARRATION: Footwork from the sources: Varies from slow, heavy, deliberate steps in Epirus and Thessaly to light, jumping steps in Crete and the Aegean, two-step combinations (Dipodia), and sharp footwork in Pontic forms.
 NARRATION: Drill: Practice rhythmic walking in a curving line maintaining equal spacing with adjacent dancers.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step with deliberate weight into the ground, adapting step height to regional style (grounded and heavy for mainland; light and jumpy for island forms).
@@ -128,6 +129,7 @@ NARRATION: Step 4: Allow the line leader at the head of the chain to initiate im
 NARRATION: Drill: Execute the ancient Dipodia two-step pacing across slow four-count phrases.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +148,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -175,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -186,9 +188,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Join the open communal line by arranging in the designated social order, commonly organized by age.
 NARRATION: Step 2: Follow the steady traveling pulse established by the group, maintaining connection as the line winds through the space.
 NARRATION: Drill: Perform sustained slow steps requiring one-leg balance as seen in Epirus and Thessaly.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step with deliberate weight into the ground, adapting step height to regional style (grounded and heavy for mainland; light and jumpy for island forms).
@@ -199,6 +202,7 @@ NARRATION: Drill: Transition into the light, jumpy footwork and cardiovascular p
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,7 +221,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open line or curving chain following a designated leader; couples dancing in Aegean island styles; spatial arrangements strictly dictated by age or gender.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +250,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -257,9 +261,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Step with deliberate weight into the ground, adapting step height to regional style (grounded and heavy for mainland; light and jumpy for island forms).
 NARRATION: Step 2: Allow the line leader at the head of the chain to initiate improvised turns, variations, or tempo shifts while supporting dancers maintain the base cadence.
 NARRATION: Drill: Execute crisp, sharp footwork drills following the cadence of the Pontian lyra.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Strobilos: An ancient Greek whirling dance movement.
@@ -267,6 +272,7 @@ NARRATION: Drill: Lead the line through spatial curves while maintaining the und
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,7 +291,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic traveling step patterns and foot taps while seated in a chair, mimicking the heavy foot placements of mainland dances to maintain communal coordination. · For children: Follow-the-leader chain game where children organize strictly by age or height, taking turns as the front leader to improvise small hops or steps while the line follows. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open line or curving chain following a designated leader; couples dancing in Aegean island styles; spatial arrangements strictly dictated by age or gender.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -322,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4 / 1-2 / 1-2-3-4-5-6-7
+Demonstration: views used by most teachers: back; tempo progression: full
+Cues: slide to the right; forward tap brush kick; back kick twice; sway right left back and heel; toe out together
 
 Sources (2): https://en.wikipedia.org/wiki/Greek_dances; https://www.wikidata.org/wiki/Q17068067

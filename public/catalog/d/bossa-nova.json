@@ -43,6 +43,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bossa_nova",
   "wikidata_qid": "Q486263",
   "unesco": false,
+  "hero_video_youtube_id": "6EKspREtVZQ",
+  "video_stack": [
+   {
+    "youtube_id": "6EKspREtVZQ",
+    "role": "hero",
+    "title": "Soul Bossa Nova - Quincy Jones Sweet Charity 1969 #soulbossanova #quincyjones",
+    "channel": "Filmes Antigos",
+    "hd": true
+   },
+   {
+    "youtube_id": "qzf57tzXrO4",
+    "role": "rendition",
+    "title": "Bossa Nova - Saturday Night Live",
+    "channel": "Saturday Night Live",
+    "hd": true
+   },
+   {
+    "youtube_id": "Y-ZF89FnCkU",
+    "role": "rendition",
+    "title": "SOUL BOSSA NOVA",
+    "channel": "Miranda Stück",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "schema_version": "imgsig-v1",
    "status": "pending",
@@ -148,9 +172,10 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-12-06T20:14:37Z",
+   "checked_at": "2026-12-08T22:36:10Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -434,28 +459,160 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Ed's Little Bossa",
+    "url": "https://archive.org/details/eds-little-bossa",
+    "year": 2014,
+    "license": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Ladies from the '60s time-travel to 2007 and dance to a Bossa Nova tune by Only Ed and The Almost. Banned three times by YouTube's arbitrary and capricious Community Guidelines Committee, here is the original, uncensored video of Ed's Little Bossa . Ed's Little Bossa is Track 6 on the fourth Only Ed",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-08T00:07:00Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "7YFw6YrNCDA",
+   "url": "https://www.youtube.com/watch?v=7YFw6YrNCDA",
+   "title": "Bosa Nova   Full Teach",
+   "channel": "Linedancekelowna",
+   "analysed_on": "2026-12-08",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Instructor introduces herself and the dance"
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "context",
+     "note": "Instructor gives details about counts, wall, level, choreographer, and music"
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Instructor demonstrates and explains the steps counts 1-8 from the back"
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "layering",
+     "note": "Instructor explains how holds work on 4-count and 8-count sequences"
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "slow_practice",
+     "note": "Instructor practices the sequence from the top with counts"
+    },
+    {
+     "t": "4:34",
+     "seconds": 274,
+     "segment": "breakdown",
+     "note": "Instructor breaks down the next set of counts including rumba box and sailor quarter turn"
+    }
+   ],
+   "steps": [
+    {
+     "name": "sailor quarter turn",
+     "counts": "1-2-3-4",
+     "description": "left foot steps behind, right foot steps side, left foot steps side with a quarter turn; turns to the right",
+     "t": "4:24",
+     "seconds": 264
+    },
+    {
+     "name": "chase turn",
+     "counts": "1-2-3-4",
+     "description": "pivot half turn to the right, step forward, pivot half turn to the right, step forward; turns to the right",
+     "t": "8:06",
+     "seconds": 486
+    }
+   ],
+   "cues": [
+    "side together side touch",
+    "side together side kick",
+    "side cross side kick",
+    "behind side cross",
+    "rumba forward rumba back",
+    "sailor quarter turn",
+    "step lock step hold",
+    "diagonal lock steps"
+   ],
+   "teacher_style": "The instructor calmly reads through choreography notes, explains counts and footwork clearly, and demonstrates the dance from the back with verbal cues and repetition.",
+   "distinctive_method": "Reading directly from a printed choreography sheet to introduce technical details like counts, walls, and choreographer before breaking down the steps.",
+   "what_works": [
+    "Clear verbal counting matching footwork",
+    "Repeating sequences multiple times",
+    "Breaking the dance down into 8-count blocks"
+   ],
+   "what_hinders": [
+    "Reading from a paper sheet during the intro can feel detached",
+    "Camera angle is only from the back"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 42,
+     "topic": "teaching",
+     "observation": "Instructor stands in a room reading choreography notes from a paper.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "dance style verification",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Instructor demonstrates basic side-together-side steps and kicks facing away from the camera.",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "weight transfer on quick kicks",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.33,
+    "from_s": 24,
+    "to_s": 504,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -465,6 +622,6 @@
   "polished": false,
   "file": "episodes/bossa-nova.json"
  },
- "fingerprint": "4e72a7a2968b8f5b",
+ "fingerprint": "3d316b7eef6bcca2",
  "updated": "2026-12-08"
 }

@@ -2,7 +2,7 @@
  "slug": "hungarian-dance",
  "name": "Hungarian dance",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:08Z",
+ "built_at": "2026-12-08T23:40:51Z",
  "researched_at": "2026-12-08T00:01:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Hungarian dance. 10th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (ynCEvFaJCZg)",
      "Title card: Hungarian dance · Hungary · 10th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Csárdáslépés, Lippentős, Pont."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (ynCEvFaJCZg)",
      "Captions name each signature move as it appears",
      "Formation: Ranges from closed circles and chains to solo improvisational spaces and couple formations."
     ],
@@ -728,7 +728,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "ynCEvFaJCZg",
+   "checked_by_vision_model": false,
+   "title": "Gustavo Dudamel - Hungarian Dance No. 5 - Brahms"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -817,8 +821,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "218 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 218,
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -855,7 +859,7 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a hero video",
+  "the hero video's vision check",
   "licensed reference footage"
  ],
  "sources": [
@@ -867,6 +871,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "e3f2b57cd03222b1d288d9cb28039e933e6d8f767394b59e1dd500b90f94b6e4",
- "hero_checked": null
+ "input_fingerprint": "44eada72f36e10c307eaa9c277e1a21a8577f2f274364b85f4d6daa1faf08379",
+ "hero_checked": "fail"
 }

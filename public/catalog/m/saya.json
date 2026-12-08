@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 9,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -136,7 +136,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Empujar la cadera",
+     "teachers": 1
+    },
+    {
+     "call": "Intercalamos los pies",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"

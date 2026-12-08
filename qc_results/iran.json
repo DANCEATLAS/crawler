@@ -1,0 +1,122 @@
+{
+ "slug": "iran",
+ "qc_at": "2026-12-08T22:28:34Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 4.25,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Iran"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "76"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "127"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "On March 21, 1935, Reza Shah Pahlavi issued a decree requesting international di"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "519"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2215"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": false,
+   "detail": "origins_and_history,notable_figures"
+  },
+  {
+   "gate": "citations",
+   "ok": false,
+   "detail": "4/6 rate=0.667"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Iran"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Middle East"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 1,
+  "respect": 10,
+  "specificity": 5,
+  "teaching_value": 1,
+  "is_a_dance": false,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 2,
+  "verdict": "reject",
+  "notes": "The profile is about the country of Iran rather than a specific dance tradition. While factually accurate regarding history and geography, it fails the core requirement of being a dance profile."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "citations",
+  "sections_filled",
+  "judge_score=4.25",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 4,
+  "rate": 0.667
+ },
+ "researched_at": "2026-12-08T21:29:45Z"
+}

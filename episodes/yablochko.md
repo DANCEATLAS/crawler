@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Slow march entrance with wide arm gestures
 NARRATION: Line formation with hands on neighbors' shoulders
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Driving, repetitive eighth-note pulse with sharp accents on the downbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Slow march entrance with wide arm gestures
 NARRATION: Step 2: Line formation with hands on neighbors' shoulders
 NARRATION: Footwork from the sources: Rapid percussive tapping (chechotka) and deep-knee squats (prisiadka) with alternating leg kicks.
 NARRATION: Drill: Wide arm sweeps with 4-count steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid rhythmic stamps in place
@@ -133,7 +133,7 @@ NARRATION: Step 4: Prisiadka (deep-knee squats with leg extensions)
 NARRATION: Drill: Hands-behind-back stationary march
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the chechotka (tap) movements while seated, focusing on heel-toe rhythms; use arm sweeps and chest slaps for khlopushka. · For children: A 'follow the leader' game where the teacher performs a 'kolenko' (move) and children must copy it exactly. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Driving, repetitive eighth-note pulse with sharp accents on the downbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,10 +194,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Chechotka (percussive tap sequences)
 NARRATION: Step 2: Khlopushka (slapping thighs and boots in rhythm)
 NARRATION: Drill: Khlopushka: thigh-thigh-boot-boot pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Prisiadka: Deep-knee squats with legs kicking out to the front or side.
@@ -206,7 +206,7 @@ NARRATION: Drill: Half-squat leg extensions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -225,7 +225,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the chechotka (tap) movements while seated, focusing on heel-toe rhythms; use arm sweeps and chest slaps for khlopushka. · For children: A 'follow the leader' game where the teacher performs a 'kolenko' (move) and children must copy it exactly. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear formations (shoulder-to-shoulder) and solo circles for competitive displays.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -256,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Driving, repetitive eighth-note pulse with sharp accents on the downbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,10 +267,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Chechotka (percussive tap sequences)
 NARRATION: Step 2: Khlopushka (slapping thighs and boots in rhythm)
 NARRATION: Drill: Deep prisiadka with alternating kicks
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Khlopushka: Percussive strikes of the hands against the thighs, chest, and boot soles.
@@ -278,7 +278,7 @@ NARRATION: Drill: Rapid-fire chechotka tap battles
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -297,7 +297,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the chechotka (tap) movements while seated, focusing on heel-toe rhythms; use arm sweeps and chest slaps for khlopushka. · For children: A 'follow the leader' game where the teacher performs a 'kolenko' (move) and children must copy it exactly. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear formations (shoulder-to-shoulder) and solo circles for competitive displays.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (4): https://en.wikipedia.org/wiki/Yablochko; https://www.wikidata.org/wiki/Q4535968; https://fr.wikipedia.org/wiki/Yablotchko; https://pt.wikipedia.org/wiki/Yablochko

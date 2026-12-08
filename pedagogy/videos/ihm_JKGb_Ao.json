@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor guides students through each movement with precise verbal terminology and hand demonstrations. She combines professional dance experience with clear instruction focusing on classical ballet technique.",
   "language": "English",
@@ -127,5 +127,25 @@
   ],
   "distinctive_method": "Explaining and demonstrating every exercise with hands first before performing it to music."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:09:10Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a classical ballet technique class",
+    "why": "The video is a ballet class taught by an instructor named Nataliya Bondar-Shelest, not a Ukrainian folk circle dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A ballet technique class",
+    "why": "The video title and content feature a ballet class taught by Nataliya Bondar-Shelest, unrelated to the Ukrainian folk circle dance Bondar.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

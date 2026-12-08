@@ -64,5 +64,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:08:42Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Kılıç Kalkan sword and shield dance performance",
+    "why": "The video shows the traditional Bursa sword and shield dance; the presence of musical accompaniment does not negate the identity of the dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

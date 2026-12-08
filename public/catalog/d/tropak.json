@@ -41,6 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trepak",
   "wikidata_qid": "Q6524609",
   "unesco": false,
+  "hero_video_youtube_id": "di0RKRow574",
+  "video_stack": [
+   {
+    "youtube_id": "di0RKRow574",
+    "role": "hero",
+    "title": "NUTCRACKER - Trepak (Maria Lebedeva, Alisa Petrenko & Maxim Lynda - Mariinsky Ballet)",
+    "channel": "Notas de Ballet",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -75,6 +85,14 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-08T22:39:22Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "hopak",
    "kamarinskaya",
@@ -340,6 +358,6 @@
   "polished": false,
   "file": "episodes/tropak.json"
  },
- "fingerprint": "37e63cafc857e9de",
+ "fingerprint": "384bc7602f0c03f9",
  "updated": "2026-12-08"
 }

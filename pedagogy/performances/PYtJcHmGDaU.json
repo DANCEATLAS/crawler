@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "dance studio with a ballet barre",
   "dancers": "one woman, solo",
@@ -47,5 +47,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:11:36Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "ballet technique: pique turns",
+    "why": "The video demonstrates a specific ballet turn, whereas the library entry refers to a historical Trinidadian bele dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "ballet pique turns",
+    "why": "The video shows ballet pique turns in a dance studio, which is a ballet movement and not the Trinidadian bele dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

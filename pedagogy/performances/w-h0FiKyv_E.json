@@ -12,7 +12,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_the_dance",
  "observation": {
   "setting": "indoor stage with a large blue backdrop showing 'PRIX DE LAUSANNE'",
   "dancers": "one male solo dancer",
@@ -52,5 +52,25 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:09:12Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a classical ballet solo performance",
+    "why": "The video shows a classical ballet competition performance by a dancer named Sebastian Bondar, not the Ukrainian folk circle dance.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "A classical ballet solo performance at a competition",
+    "why": "The video features a ballet competitor named Sebastian Bondar performing a classical ballet solo, which is unrelated to the Ukrainian folk dance.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

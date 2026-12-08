@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "tranky-doo",
  "name": "Tranky Doo",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
-  "one_witness": 9,
-  "missing": 19
+  "one_witness": 12,
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Laura Glaess, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Apple Jacks",
+     "counts": "8-count",
+     "teacher": "Laura Glaess",
+     "lesson": "ynpK9Jf1dMU"
+    },
+    {
+     "step": "Rocks",
+     "counts": "8-count",
+     "teacher": "Laura Glaess",
+     "lesson": "ynpK9Jf1dMU"
+    },
+    {
+     "step": "Shorty George",
+     "counts": "8-count",
+     "teacher": "Laura Glaess",
+     "lesson": "ynpK9Jf1dMU"
+    },
+    {
+     "step": "Suzie Q",
+     "counts": "8-count",
+     "teacher": "Laura Glaess",
+     "lesson": "ynpK9Jf1dMU"
+    },
+    {
+     "step": "Lock Turn",
+     "counts": "8-count",
+     "teacher": "Laura Glaess",
+     "lesson": "ynpK9Jf1dMU"
+    },
+    {
+     "step": "Eagle Slide",
+     "counts": "8-count",
+     "teacher": "Laura Glaess",
+     "lesson": "ynpK9Jf1dMU"
+    }
+   ],
+   "witnesses": [
+    "the teacher Laura Glaess, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -162,7 +209,24 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "apple jacks",
+     "teachers": 1
+    },
+    {
+     "call": "here we go",
+     "teachers": 1
+    },
+    {
+     "call": "that's crazy again",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"

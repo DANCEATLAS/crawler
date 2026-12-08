@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 8.7 · 5/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the occasions & meaning section; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the occasions & meaning section; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An English country dance historian and caller focusing on contemporary choreography set to classic tunes.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Bridging Centuries in Longways
 NARRATION: This is Gambols. 2011.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (45oP-aSQib8)
 ON SCREEN: Title card: Gambols · United Kingdom · 2011
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 NEEDS: occasions_and_meaning
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (45oP-aSQib8)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Four couples longways set.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -271,7 +271,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '45oP-aSQib8', 'checked_by_vision_model': True, 'title': 'Gambols (4-couple English Country Dance)'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Four couples lined up in longways formation, Historical music prints from 18th-century Cheapside and St Paul's Churchyard
@@ -281,7 +281,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee

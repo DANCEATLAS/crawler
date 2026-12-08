@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A senior woman from a Nampula Tufo group, emphasizing precision in torso movement and the cultural pride of the capulana.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Rhythm of the Capulana
 NARRATION: This is Tufo. 1930s to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (VF5wbGJ83MU)
 ON SCREEN: Title card: Tufo · Mozambique · 1930s to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers traditionally perform while kneeling, focusing movement on th
 NARRATION: Modern variations include standing and moving the whole body.
 NARRATION: Groups of 15-20 women move in unison, often led by a lead singer while the rest of the group provides choral response and rhythmic movement.
 NARRATION: Watch for Kneeling Torso Sway.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (VF5wbGJ83MU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Groups of 15-20 women in a collective formation
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -315,7 +315,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear matching scarves and capulanas (printed cloth sarongs). A key cultural requirement is that a new capulana must be used for each dance. The setting ranges from religious festival grounds to political and social gatherings.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'VF5wbGJ83MU', 'checked_by_vision_model': True, 'title': 'Tufo Da Machaka'}
 Images: 1 licensed — JCPBFerreira / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Brightly colored printed capulana fabrics, Flat wooden tambourines (ad-duff), The contrast between the still lower body and moving upper body, The coastal landscape of the Island of Mozambique
@@ -325,7 +325,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee

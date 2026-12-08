@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor breaks down the choreography step-by-step, focusing on upper body movements, shoulder isolations, and footwork. She uses verbal cues and counts while demonstrating the movements from the front.",
   "language": "English",
@@ -112,5 +112,25 @@
   ],
   "distinctive_method": "Breaking down movements into separate upper body, foot, and head components before combining them into full counts."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:11:26Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "a modern pop choreography by the group KATSEYE",
+    "why": "The video teaches a specific pop music choreography for a song titled 'Animal' by KATSEYE, not the historical ragtime-era animal dance craze.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Pop song K-pop choreography tutorial",
+    "why": "The video teaches a viral K-pop dance choreography by Katseye, not the early 20th-century American ragtime animal dance craze.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

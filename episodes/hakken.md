@@ -145,7 +145,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid high jumps or aerial moves not typical of hakken Avoid overemphasis on arms that distracts from foot rhythm
-NARRATION: Teachers of this dance warn against: don't tense your legs
+NARRATION: Teachers of this dance warn against: tensing your legs
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -215,7 +215,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid high jumps or aerial moves not typical of hakken Avoid overemphasis on arms that distracts from foot rhythm
-NARRATION: Teachers of this dance warn against: don't tense your legs
+NARRATION: Teachers of this dance warn against: tensing your legs
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -286,7 +286,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid high jumps or aerial moves not typical of hakken Avoid overemphasis on arms that distracts from foot rhythm
-NARRATION: Teachers of this dance warn against: don't tense your legs
+NARRATION: Teachers of this dance warn against: tensing your legs
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -331,7 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: side, front; tempo progression: slow → full
-Cues: stap 1; stap 2; stap 3; stap 4; stap 5; stap 6; get your foot up to knee height; start with small steps at a walking pace; pump your arms to the beat; lift your foot; then kick your leg; stay smooth
-Common mistakes the studied teachers name: don't tense your legs
+Cues: stap 1; stap 2; stap 3; stap 4; stap 5; stap 6; get your foot up to knee height; start with small steps at a walking pace; pump your arms to the beat; lift your foot; then kick your leg; lift your other foot
+Common mistakes the studied teachers name: tensing your legs
 
 Sources (5): https://en.wikipedia.org/wiki/Hakken; https://www.wikidata.org/wiki/Q2054734; https://es.wikipedia.org/wiki/Hakken; https://fr.wikipedia.org/wiki/Hakken; https://it.wikipedia.org/wiki/Hakken

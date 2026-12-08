@@ -1,0 +1,151 @@
+{
+ "youtube_id": "WwuB1UvWEF0",
+ "slug": "likok-pulo",
+ "dance": "Likok Pulo",
+ "title": "7/9 Tutorial Tari Likok Pulo -  Hai Laot Sah (Mirror)",
+ "channel": "Rampoe UGM",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-08T22:54:02Z",
+ "url": "https://www.youtube.com/watch?v=WwuB1UvWEF0",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates the seated Acehnese dance movements while counting aloud with three performers in traditional attire. Verbal instruction is minimal, relying primarily on visual demonstration and synchronized counting.",
+  "language": "Indonesian",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:13",
+    "segment": "intro",
+    "note": "Instructor introduces Rampoe UGM and the tutorial"
+   },
+   {
+    "t": "0:23",
+    "segment": "context",
+    "note": "Title card displaying i laot sah"
+   },
+   {
+    "t": "0:27",
+    "segment": "breakdown",
+    "note": "Demonstration of seated upper body and hand movements with counting"
+   },
+   {
+    "t": "1:12",
+    "segment": "music_practice",
+    "note": "Dance performance with vocal singing and clapping accompaniment"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Seated arm and body movement",
+    "counts": "1-8",
+    "description": "Seated group synchronized upper body, arm, and hand movements."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting synchronized with movements",
+    "Multiple performers showing the formation"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation or breakdown of steps",
+    "No alternate camera angles shown"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:13",
+    "text": "Halo semuanya, kami dari Rampoe UGM."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 28,
+    "end_s": 51,
+    "topic": "movement",
+    "observation": "Three performers kneeling side by side execute synchronized arm raises and upper body sways while counting aloud from one to eight",
+    "viewpoint": "front view, unknown mirror status",
+    "cannot_infer": "exact footwork or lower body positioning due to sitting posture",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching solely through group demonstration and synchronized counting without verbal breakdown of individual hand or body positions."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T22:59:43Z",
+  "window": {
+   "start_s": 7,
+   "end_s": 487,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "No step-by-step breakdown is taught in this video clip; dancers demonstrate choreography to singing and counting without explanation.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:28",
+      "name": "Arm sweep",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "kneeling on the floor",
+      "body": "arms sweep from above the head down to the sides and back up"
+     },
+     {
+      "t": "0:51",
+      "name": "Hand claps",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "kneeling on the floor",
+      "body": "hands clap in front of the chest, then move to the sides"
+     },
+     {
+      "t": "1:01",
+      "name": "Arm extension",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "kneeling on the floor",
+      "body": "arms extend to the sides and then move in a circular motion"
+     }
+    ],
+    "pattern": "The dance consists of a series of repetitive arm and hand movements performed while kneeling, synchronized with the rhythm.",
+    "cannot_tell": "The exact speed of the dance and the specific meaning of the hand gestures.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

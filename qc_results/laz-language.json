@@ -1,0 +1,125 @@
+{
+ "slug": "laz-language",
+ "qc_at": "2026-12-08T22:30:56Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 7.8,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Laz language"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "57"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "183"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Forbidden in Turkish public spaces from 1980 to 1991, the Laz language survived "
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "434"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": false,
+   "detail": "1194"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,music_and_instruments,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": false,
+   "detail": "Turkey Georgia"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Middle East"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 0,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "Kazım Koyuncu arranged traditional Laz songs from 1995 until his death in 2005."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 4,
+  "verdict": "reject",
+  "notes": "The subject is a language, not a dance. While the historical and linguistic information is accurate and well-researched, it does not meet the criteria for the Dancing Atlas, which requires a dance tradition. The 'how_it_is_danced' section correctly identifies that no technique is described."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "country",
+  "profile_long_len",
+  "judge_score=7.8",
+  "doubts=1",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-08T21:55:27Z"
+}

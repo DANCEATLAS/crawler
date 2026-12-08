@@ -6,14 +6,17 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "one_witness": 13,
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "one witness",
+   "value": "Branle",
+   "witnesses": [
+    "one catalogue"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -91,6 +94,18 @@
      "counts": "1-2-3-4",
      "teacher": "The Creative Contessa",
      "lesson": "BFFRWa0Cdj4"
+    },
+    {
+     "step": "branle simple",
+     "counts": "1-2",
+     "teacher": "The Creative Contessa",
+     "lesson": "ax1WMexsdx8"
+    },
+    {
+     "step": "branle double",
+     "counts": "1-2-3-4",
+     "teacher": "The Creative Contessa",
+     "lesson": "ax1WMexsdx8"
     }
    ],
    "witnesses": [
@@ -160,7 +175,7 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 4
   }
  },
  "teaching": {
@@ -177,6 +192,10 @@
     },
     {
      "call": "step",
+     "teachers": 1
+    },
+    {
+     "call": "step, tap",
      "teachers": 1
     },
     {

@@ -1,42 +1,26 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-08T03:05:55Z",
+ "generated_at": "2026-12-08T23:41:52Z",
  "last_night": {
-  "date": "2026-12-07",
-  "started": "2026-12-07T22:59:03Z",
-  "finished": "2026-12-08T03:05:54Z",
-  "minutes": 247,
-  "questions": 661,
-  "unanswered": 5,
+  "date": "2026-12-08",
+  "started": "2026-12-08T21:26:44Z",
+  "finished": "2026-12-08T23:41:50Z",
+  "minutes": 135,
+  "questions": 526,
+  "unanswered": 2,
   "stages": 17,
   "errors": [],
   "trouble": [
-   "research: model trouble: waited_seconds 45, overloaded 12, day_quota_used_up 5, unusable_answer 3, model_gone 2",
-   "qc: model trouble: waited_seconds 58",
-   "hero_qc: model trouble: waited_seconds 60",
-   "teaching: model trouble: waited_seconds 5, model_gone 2, overloaded 1, timeout_or_network 1, rate_limited 1",
-   "pedagogy: model trouble: waited_seconds 90, overloaded 5, timeout_or_network 3, unusable_answer 1, model_gone 1",
-   "footage: model trouble: overloaded 2",
-   "pictures: model trouble: waited_seconds 66, overloaded 13, model_gone 2, timeout_or_network 1",
-   "episodes: model trouble: waited_seconds 131, overloaded 4, model_gone 2",
-   "translate: model trouble: waited_seconds 431, overloaded 13, model_gone 2, timeout_or_network 1"
+   "research: model trouble: overloaded 11, day_quota_used_up 5, model_gone 1, unusable_answer 1",
+   "qc: model trouble: overloaded 3, model_gone 2, timeout_or_network 1",
+   "hero_qc: model trouble: overloaded 3, model_gone 2, timeout_or_network 1",
+   "teaching: model trouble: overloaded 1",
+   "pedagogy: model trouble: waited_seconds 112, overloaded 9, model_gone 2, unusable_answer 1",
+   "footage: model trouble: overloaded 1",
+   "pictures: model trouble: overloaded 4"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-16",
-   "minutes": 163,
-   "questions": 312,
-   "unanswered": 71,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-17",
-   "minutes": 192,
-   "questions": 405,
-   "unanswered": 0,
-   "errors": 0
-  },
   {
    "date": "2026-11-18",
    "minutes": 215,
@@ -179,23 +163,30 @@
   },
   {
    "date": "2026-12-07",
-   "minutes": 247,
+   "minutes": 248,
    "questions": 661,
    "unanswered": 5,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-08",
+   "minutes": 135,
+   "questions": 526,
+   "unanswered": 2,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1577,
-  "researched": 1150,
-  "published": 994,
-  "active_ready": 139,
-  "one_short": 126,
-  "two_short": 95,
+  "listed": 1584,
+  "researched": 1173,
+  "published": 1022,
+  "active_ready": 146,
+  "one_short": 136,
+  "two_short": 102,
   "three_to_five_short": 214,
-  "story_ready_teaching_withheld": 119,
-  "lessons_studied": 622,
-  "performances_observed": 798
+  "story_ready_teaching_withheld": 123,
+  "lessons_studied": 644,
+  "performances_observed": 813
  },
  "line": [
   {
@@ -380,57 +371,57 @@
   },
   {
    "date": "2026-12-08",
-   "listed": 1577,
-   "researched": 1150,
-   "published": 994,
-   "active_ready": 139,
-   "lessons_studied": 622,
-   "performances_observed": 798
+   "listed": 1584,
+   "researched": 1173,
+   "published": 1022,
+   "active_ready": 146,
+   "lessons_studied": 644,
+   "performances_observed": 813
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 16.6,
-   "published": 27.6,
-   "active_ready": 7.6
+   "listed": 17.1,
+   "published": 29.6,
+   "active_ready": 8.1
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 513
+   "profiles": 527
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 316
+   "profiles": 326
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 290
+   "profiles": 294
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 260
+   "profiles": 259
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 222
+   "profiles": 227
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 186
+   "profiles": 190
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 160
+   "profiles": 159
   },
   {
    "key": "posture",
@@ -440,12 +431,12 @@
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 139
+   "profiles": 138
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 124
+   "profiles": 126
   },
   {
    "key": "sound",
@@ -455,7 +446,7 @@
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 100
+   "profiles": 103
   },
   {
    "key": "formation",
@@ -465,7 +456,7 @@
   {
    "key": "status",
    "label": "known to be living, revived or historical",
-   "profiles": 9
+   "profiles": 10
   }
  ],
  "closest": [
@@ -560,6 +551,16 @@
    ]
   },
   {
+   "slug": "bandari-dance",
+   "name": "Bandari dance",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
+   ]
+  },
+  {
    "slug": "barn-dance",
    "name": "Barn dance",
    "needs": [
@@ -582,6 +583,16 @@
   {
    "slug": "belly-dance",
    "name": "Belly dance",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
+   ]
+  },
+  {
+   "slug": "bossa-nova",
+   "name": "Bossa Nova",
    "needs": [
     "a hero video that passed the vision check"
    ],
@@ -810,6 +821,16 @@
    ]
   },
   {
+   "slug": "dance-in-thailand",
+   "name": "Dance in Thailand",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
    "slug": "dance-of-osman-taka",
    "name": "Dance of Osman Taka",
    "needs": [
@@ -838,36 +859,6 @@
    "need_keys": [
     "picture"
    ]
-  },
-  {
-   "slug": "dhemsa",
-   "name": "Dhemsa",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "disco",
-   "name": "Disco",
-   "needs": [
-    "a hero video that passed the vision check"
-   ],
-   "need_keys": [
-    "hero_video"
-   ]
-  },
-  {
-   "slug": "dutty-wine",
-   "name": "Dutty Wine",
-   "needs": [
-    "a licensed picture or licensed footage"
-   ],
-   "need_keys": [
-    "picture"
-   ]
   }
  ],
  "owner": {
@@ -877,35 +868,31 @@
  },
  "study": {
   "topics": 98,
-  "topics_read": 83,
+  "topics_read": 84,
   "first": {
    "topics": 32,
-   "read": 24
+   "read": 25
   },
-  "next": [
-   "familiar_music_and_movement",
-   "dance_and_its_music_together"
-  ],
-  "papers_read": 42,
-  "lessons_studied": 241,
-  "teachers_studied": 223,
-  "findings_checked": 366,
+  "papers_read": 45,
+  "lessons_studied": 251,
+  "teachers_studied": 232,
+  "findings_checked": 376,
   "practices": 43,
   "practices_in_dna": 36
  },
  "last_crawl": {
-  "at": "2026-12-07T21:54:26Z",
+  "at": "2026-12-08T20:25:25Z",
   "hero": {
-   "to_try": 43,
-   "tried": 43,
-   "found": 29
+   "to_try": 42,
+   "tried": 42,
+   "found": 22
   },
   "lessons": {
-   "due": 27,
-   "looked_at": 27,
-   "found": 18,
-   "second_looks": 0,
-   "one_more_lesson": 8,
+   "due": 24,
+   "looked_at": 24,
+   "found": 15,
+   "second_looks": 2,
+   "one_more_lesson": 5,
    "without_a_wider_articles_names": 0
   },
   "viral": {

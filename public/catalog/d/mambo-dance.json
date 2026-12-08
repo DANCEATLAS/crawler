@@ -92,21 +92,6 @@
   "tradition_status": "living",
   "tutorials": [
    {
-    "youtube_id": "WVcGJdTNVr4",
-    "title": "【Line Dance Tutorial】Mambo Italiano",
-    "channel": "Da Dance Academy",
-    "level": "general",
-    "pos": 3,
-    "neg": 0,
-    "ratio": 3.0,
-    "evidence": [
-     "so clear tutorial. thanks for sharing my friend. love it 🥰❤️",
-     "Thank you so much 👍👍👍",
-     "Wow 🤩Great. Thank you so much❤ I love it. ❤"
-    ],
-    "lesson_status": "in_review"
-   },
-   {
     "youtube_id": "IrCA8ogYDlo",
     "title": "MAMBO No. 8 - Dámaso Perez Prado | Paso a paso",
     "channel": "Memo Segovia",
@@ -403,20 +388,117 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "--jqOdifXrw",
+   "url": "https://www.youtube.com/watch?v=--jqOdifXrw",
+   "title": "How to Do a Mambo Forward & Back Step | Ballroom Dance",
+   "channel": "Howcast",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Instructors introduce themselves and the mambo step."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "full_demo",
+     "note": "Demonstration of the forward and back basic step."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Detailed solo breakdown of footwork counting 1-2-3-4."
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "context",
+     "note": "Explanation of foot differences between partners and keeping steps small."
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "context",
+     "note": "Discussion of different handholds used in mambo."
+    },
+    {
+     "t": "2:12",
+     "seconds": 132,
+     "segment": "breakdown",
+     "note": "Partnered demonstration and breakdown of the basic step."
+    },
+    {
+     "t": "2:39",
+     "seconds": 159,
+     "segment": "music_practice",
+     "note": "Practicing the basic step with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Mambo Forward & Back Basic Step",
+     "counts": "1-2-3-4"
+    }
+   ],
+   "cues": [
+    "Start with our left leg",
+    "Step forward",
+    "Replace our weight"
+   ],
+   "teacher_style": "The instructors present the dance clearly with structured verbal counts and alternating camera angles. They break down footwork step-by-step for solo practice before integrating a partner.",
+   "distinctive_method": "Breaking down solo footwork first before introducing partner handholds and connection.",
+   "what_works": [
+    "Clear solo footwork demonstration from the front and side angles",
+    "Breaking down solo practice before adding partner work"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 37,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates solo footwork facing front while counting aloud.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 41,
+     "end_s": 44,
+     "topic": "movement",
+     "observation": "Close-up footwork shot showing weight replacement.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "upper body tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -426,6 +508,6 @@
   "polished": false,
   "file": "episodes/mambo-dance.json"
  },
- "fingerprint": "61b136da55538a30",
+ "fingerprint": "1e326f6b92d7fa3f",
  "updated": "2026-12-08"
 }

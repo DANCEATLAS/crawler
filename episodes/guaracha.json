@@ -1,0 +1,824 @@
+{
+ "slug": "guaracha",
+ "name": "Guaracha",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T23:40:51Z",
+ "researched_at": "2026-12-08T22:21:52Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A witty, fast-talking Havana trovador who emphasizes rhythm and lyrical timing over rigid steps.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Guaracha",
+   "guaracha cubana",
+   "guaracha-son",
+   "guaracha (bufo)"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Guaracha",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance that Mocked Empires",
+     "This is Guaracha. Late 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (bChulCw-QeE)",
+     "Title card: Guaracha · Cuba · Late 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The guaracha emerged in Cuba during the late 18th century, with early mentions in the Gazeta de Barcelona (1789) and Mexican carols by Juan García de Céspedes.",
+     "It was originally a dance for the lower classes, often associated with 'bailes de cuna' where racial mixing occurred.",
+     "By the 1800s, it became the musical backbone of the bufo comic theatre, used to criticize Spanish colonial authorities."
+    ],
+    "on_screen": [
+     "Map: Cuba · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The guaracha is a vehicle for social commentary, satire, and picaresque humor.",
+     "It was used as a political weapon during the Cuban struggle for independence and remains a staple of festive occasions, including Christmas 'parrandas' in Puerto Rico.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Zapateado."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (bChulCw-QeE)",
+     "Captions name each signature move as it appears",
+     "Formation: Independent couples; not a sequence dance."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Traditional accompaniment featured the guitar and tres, later adding percussion like the güiro and maracas.",
+     "The music is characterized by a rapid tempo and a soloist-coro (call-and-response) structure.",
+     "Listen for the Guitar, Tres, Güiro, Maracas.",
+     "The pulse is 6/8 and 2/4 at about 180 beats a minute.",
+     "A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Cuidaíto compay gallo — Ñico Saquito; Burundanga — Celia Cruz; Píntate los Labios María — Roberto Faz",
+     "Waveform or rhythm-pattern graphic: Alternating triple and duple meters with a rhythm akin to old tango."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "In theatrical settings, male guaracheros wore colored shirts, white trousers, boots, and handkerchiefs on their heads; women wore white coats.",
+     "Historically, it was performed in musical theatres, working-class dance salons, and Havana's brothels."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include composers Jorge Anckermann and Ñico Saquito; singers Adolfo Colombo, Celia Cruz ('La Reina Guarachera'), Cascarita (Orlando Guerra), and Roberto Faz.",
+     "In Puerto Rico, the guaracha was adopted from Cuban bufo companies and integrated into local traditions like 'Rosarios Cantaos' and Christmas music.",
+     "The guaracha is a primary ancestor of modern salsa."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Guaracha is sibling of Son cubano: Fused with guaracha in the 20th century to create the guaracha-son.",
+     "Guaracha is child of Rumba flamenca: The Cuban guaracha influenced the development of this Spanish style in Andalusia.",
+     "Guaracha is child of Salsa: Guaracha is a foundational element of modern salsa music and dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 'dance for the rabble' became Cuba's sharpest political weapon and the high-speed heart of salsa.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 2/4 and 6/8 rhythmic shift",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 2/4 and 6/8 rhythmic shift.",
+      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Your instructor: A witty, fast-talking Havana trovador who emphasizes rhythm and lyrical timing over rigid steps."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 2/4.",
+      "Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 125 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Clapping the 2/4 pulse"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Clapping the 6/8 pulse"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Switching between meters on a vocal cue"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slow, lyrical movements; the dance requires a 'desenfadado' (carefree) and upbeat attitude."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the call-and-response singing and upper body rhythmic swaying to the 2/4 beat. · For children: A 'mockery' game where children improvise funny lyrics in a call-and-response circle."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the call-and-response singing and upper body rhythmic swaying to the 2/4 beat.",
+      "For children: A 'mockery' game where children improvise funny lyrics in a call-and-response circle."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 180 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 2/4 and 6/8 rhythmic shift.",
+      "The guaracha is a vehicle for social commentary, satire, and picaresque humor.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Call-and-Response Coordination",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Call-and-Response Coordination.",
+      "Level: 2. Difficulty of the dance overall: advanced.",
+      "Your instructor: A witty, fast-talking Havana trovador who emphasizes rhythm and lyrical timing over rigid steps."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 2/4.",
+      "Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 125 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Walking to the beat while responding to a lead singer's phrase"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Zapateado: A rhythmic foot-striking style mentioned as an early Spanish influence on the genre.",
+      "Drill: Maintaining independent couple space while moving"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slow, lyrical movements; the dance requires a 'desenfadado' (carefree) and upbeat attitude."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the call-and-response singing and upper body rhythmic swaying to the 2/4 beat. · For children: A 'mockery' game where children improvise funny lyrics in a call-and-response circle."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the call-and-response singing and upper body rhythmic swaying to the 2/4 beat.",
+      "For children: A 'mockery' game where children improvise funny lyrics in a call-and-response circle."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Independent couples; not a sequence dance."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 180 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Call-and-Response Coordination.",
+      "Key figures include composers Jorge Anckermann and Ñico Saquito; singers Adolfo Colombo, Celia Cruz ('La Reina Guarachera'), Cascarita (Orlando Guerra), and Roberto Faz.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Guaracha",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Guaracha.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A witty, fast-talking Havana trovador who emphasizes rhythm and lyrical timing over rigid steps."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 and 2/4.",
+      "Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 125 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Zapateado: A rhythmic foot-striking style mentioned as an early Spanish influence on the genre."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slow, lyrical movements; the dance requires a 'desenfadado' (carefree) and upbeat attitude."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the call-and-response singing and upper body rhythmic swaying to the 2/4 beat. · For children: A 'mockery' game where children improvise funny lyrics in a call-and-response circle."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the call-and-response singing and upper body rhythmic swaying to the 2/4 beat.",
+      "For children: A 'mockery' game where children improvise funny lyrics in a call-and-response circle."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Independent couples; not a sequence dance."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 180 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Guaracha.",
+      "The guaracha is a primary ancestor of modern salsa.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 180,
+  "meter": "6/8 and 2/4",
+  "rhythm_pattern": "Alternating triple and duple meters with a rhythm akin to old tango.",
+  "instruments": [
+   "Guitar",
+   "Tres",
+   "Güiro",
+   "Maracas",
+   "Accordion"
+  ],
+  "vocal_style": "Soloist-coro (call-and-response) with improvised, slang-filled lyrics.",
+  "musical_form": "Initial lyrical development followed by a traditional formula of an inspirational chorus.",
+  "mood": [
+   "satirical",
+   "picaresque",
+   "rapid",
+   "humorous",
+   "audacious"
+  ],
+  "sound_description": "A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus.",
+  "listen_before_composing": [
+   "Cuidaíto compay gallo — Ñico Saquito",
+   "Burundanga — Celia Cruz",
+   "Píntate los Labios María — Roberto Faz",
+   "Burundanga — Celia Cruz (2015)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Guaracha (Cuba). Meter 6/8 and 2/4. Tempo about 180 bpm. Rhythm pattern: Alternating triple and duple meters with a rhythm akin to old tango.. Instruments: Guitar, Tres, Güiro, Maracas, Accordion. Vocal style: Soloist-coro (call-and-response) with improvised, slang-filled lyrics.. Form: Initial lyrical development followed by a traditional formula of an inspirational chorus.. Mood: satirical, picaresque, rapid, humorous, audacious. It should sound like this: A fast-paced, driving sound characterized by the bright plucking of the tres and guitar, punctuated by the scratch of the güiro. The vocals are energetic and conversational, shifting between a lead improviser and a rhythmic, repetitive chorus. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 125
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 180
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "bChulCw-QeE",
+   "checked_by_vision_model": false,
+   "title": "Guaracha: Clases de baile por The Real Cuban Music"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "In theatrical settings, male guaracheros wore colored shirts, white trousers, boots, and handkerchiefs on their heads; women wore white coats. Historically, it was performed in musical theatres, working-class dance salons, and Havana's brothels.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AFemme_espagnole_dansant_la_quarache%2C_dans_la_Muette_de_Portici._Op%C3%A9ra%2C_Acad%C3%A9mie_Royale_de_Musique._Ballet_du_premier_acte_%28NYPL_b19589334-5238026%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Femme_espagnole_dansant_la_quarache%2C_dans_la_Muette_de_Portici._Op%C3%A9ra%2C_Acad%C3%A9mie_Royale_de_Musique._Ballet_du_premier_acte_%28NYPL_b19589334-5238026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Femme_espagnole_dansant_la_quarache%2C_dans_la_Muette_de_Portici._Op%C3%A9ra%2C_Acad%C3%A9mie_Royale_de_Musique._Ballet_du_premier_acte_%28NYPL_b19589334-5238026%29.jpg/1280px-Femme_espagnole_dansant_la_quarache%2C_dans_la_Muette_de_Portici._Op%C3%A9ra%2C_Acad%C3%A9mie_Royale_de_Musique._Ballet_du_premier_acte_%28NYPL_b19589334-5238026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Scan by NYPL / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFemme_espagnole_dansant_la_quarache%2C_dans_la_Muette_de_Portici._Op%C3%A9ra%2C_Acad%C3%A9mie_Royale_de_Musique._Ballet_du_premier_acte_%28NYPL_b19589334-5238026%29.jpg",
+    "description": ""
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The scratch of a wooden güiro",
+   "19th-century engravings of independent couples dancing",
+   "The colorful shirts and white trousers of the bufo guaracheros",
+   "The neon lights of the Alhambra Theatre"
+  ],
+  "costume_notes": "In theatrical settings, male guaracheros wore colored shirts, white trousers, boots, and handkerchiefs on their heads; women wore white coats. Historically, it was performed in musical theatres, working-class dance salons, and Havana's brothels.",
+  "setting_notes": "The guaracha is a vehicle for social commentary, satire, and picaresque humor. It was used as a political weapon during the Cuban struggle for independence and remains a staple of festive occasions, including Christmas 'parrandas' in Puerto Rico.",
+  "map": {
+   "country": "Cuba",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "the how-it-is-danced section",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Guaracha",
+  "https://www.wikidata.org/wiki/Q1552806",
+  "https://es.wikipedia.org/wiki/Guaracha",
+  "https://fr.wikipedia.org/wiki/Guaracha",
+  "https://pt.wikipedia.org/wiki/Guaracha",
+  "https://de.wikipedia.org/wiki/Guaracha"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "a2c21bdeeaa4d3d11623cfcc6d2002f3e36762a9cfb99e470cf92da19e755c76",
+ "hero_checked": "fail"
+}

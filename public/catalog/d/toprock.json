@@ -336,9 +336,181 @@
    "arms": "performance",
    "rhythm": "performance",
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "XZHszfU65Es",
+   "url": "https://www.youtube.com/watch?v=XZHszfU65Es",
+   "title": "B.yu Toprock Tutorial Pt.1 (Guide Only)",
+   "channel": "Barom Yu",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "none",
+   "parts": [
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "breakdown",
+     "note": "Basic kick side step"
+    },
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "breakdown",
+     "note": "Shuffle variation with samba influence"
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "breakdown",
+     "note": "Basic hip twists"
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "breakdown",
+     "note": "Emphasized kick step"
+    },
+    {
+     "t": "1:28",
+     "seconds": 88,
+     "segment": "breakdown",
+     "note": "Connecting slide step"
+    },
+    {
+     "t": "1:58",
+     "seconds": 118,
+     "segment": "breakdown",
+     "note": "Battle rock"
+    },
+    {
+     "t": "2:22",
+     "seconds": 142,
+     "segment": "breakdown",
+     "note": "Hand combos with kick step variation"
+    },
+    {
+     "t": "3:05",
+     "seconds": 185,
+     "segment": "breakdown",
+     "note": "Travelling walk/step variation"
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "full_demo",
+     "note": "Putting everything together"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic kick side step",
+     "description": "A rhythmic side-to-side stepping motion with a kick."
+    },
+    {
+     "name": "Shuffle variation",
+     "description": "A shuffling footwork pattern with a samba-inspired rhythm."
+    },
+    {
+     "name": "Basic hip twists",
+     "description": "A rhythmic twisting motion of the hips while stepping."
+    },
+    {
+     "name": "Emphasized kick step",
+     "description": "A kick step performed with more intensity and arm movement."
+    },
+    {
+     "name": "Connecting slide step",
+     "description": "A sliding movement used to transition between steps."
+    },
+    {
+     "name": "Battle rock",
+     "description": "A dynamic, aggressive-style step used for performance."
+    },
+    {
+     "name": "Hand combos",
+     "description": "Coordinated arm movements paired with kick steps."
+    },
+    {
+     "name": "Travelling walk/step",
+     "description": "A step pattern that moves across the floor."
+    }
+   ],
+   "teacher_style": "The teacher demonstrates each step clearly without verbal explanation. He relies on visual repetition to convey the movement patterns.",
+   "distinctive_method": "The teacher uses a purely visual, non-verbal approach, relying entirely on on-screen text labels to identify steps.",
+   "what_works": [
+    "Clear visual demonstration of each step",
+    "On-screen text labels for each move"
+   ],
+   "what_hinders": [
+    "Lack of verbal instruction or counting",
+    "No explanation of technique or weight transfer"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher uses on-screen text to label each step as he performs it.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 16,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teacher performs a side-to-side kick step with rhythmic arm swings.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 37,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher executes a shuffle-like step with a distinct rhythmic bounce.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 55,
+     "end_s": 65,
+     "topic": "movement",
+     "observation": "The teacher performs hip twists while maintaining a low, grounded stance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 108,
+     "end_s": 118,
+     "topic": "movement",
+     "observation": "The teacher performs an emphasized kick step with dynamic arm extensions.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 198,
+     "end_s": 208,
+     "topic": "movement",
+     "observation": "The teacher performs a battle rock step with wide, expressive arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "FCF1DUq1kUg",
@@ -409,6 +581,6 @@
   "polished": false,
   "file": "episodes/toprock.json"
  },
- "fingerprint": "7f2149f3ebc351d5",
- "updated": "2026-12-04"
+ "fingerprint": "3a68d4f0161d07a2",
+ "updated": "2026-12-08"
 }

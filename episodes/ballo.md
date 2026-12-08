@@ -331,7 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 41 tutorial(s) of the classical-court family studied · videos studied: 41
+Source: 42 tutorial(s) of the classical-court family studied · videos studied: 42
 Counting: count the variable across four misure (bassadanza structured as slow 64 or 32; quadernaria, saltarello, and piva at faster relative fractions) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall

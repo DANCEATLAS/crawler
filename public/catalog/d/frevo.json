@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "frevo",
  "name": "Frevo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -12,7 +12,9 @@
   "name": "Frevo",
   "country": "Brazil",
   "country_code": "BR",
+  "flag_emoji": "🇧🇷",
   "region": "South America",
+  "family": "folk-circle",
   "era": "Late 19th-early 20th century",
   "tagline": "Recife's frenetic carnival dance-music; UNESCO 2012.",
   "profile": "Frevo is a Brazilian music-and-dance form performed mainly during the Carnival of Recife, Pernambuco. Its fast, vigorous rhythm fuses marching music, Brazilian tango, polka, quadrille and classical pieces played by martial bands; the accompanying dance 'passo' draws on capoeira agility with over a hundred structured steps, high jumps and acrobatics, often with small colorful umbrellas. Inscribed on the UNESCO Representative List in 2012 (file 00603, 7.COM); IPHAN-registered 2007 (UNESCO; Paco do Frevo).",
@@ -30,7 +32,13 @@
   ],
   "sources": [
    "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603",
-   "https://en.wikipedia.org/wiki/Frevo"
+   "https://en.wikipedia.org/wiki/Frevo",
+   "https://www.wikidata.org/wiki/Q1455932",
+   "https://pt.wikipedia.org/wiki/Frevo",
+   "https://es.wikipedia.org/wiki/Frevo",
+   "https://fr.wikipedia.org/wiki/Frevo",
+   "https://de.wikipedia.org/wiki/Frevo",
+   "https://ich.unesco.org/en/RL/00603"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Frevo",
   "wikidata_qid": "Q1455932",
@@ -83,6 +91,45 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T22:18:08Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Frevo emerged in the late 19th century in Recife, Pernambuco, as a byproduct of intense competition between military bands and the urban working class. During Carnival, infantry and cavalry regiments like 'Espanha' and '14' paraded through the streets, playing martial marches and polkas at increasingly faster tempos to outdo one another. This 'boiling' atmosphere—from which the name 'frevo' (derived from the Portuguese 'ferver', to boil) originates—often led to physical clashes. To protect their bands, capoeira practitioners marched at the front, eventually replacing their traditional weapons with umbrellas to avoid police detection. Over time, these defensive maneuvers evolved into the highly technical and aesthetic dance known as 'passo'.\n\nHow it is danced depends on the setting: it can be the 'frevo de multidão', where the crowd moves in a spontaneous, ebullient mass, or the 'passo' performed by 'passistas' (specialist dancers). The technique is grueling, requiring immense strength in the legs and abdomen to execute over 120 cataloged movements. Dancers perform deep squats, high jumps, and rapid-fire leg movements while maintaining balance with a small, brightly colored umbrella. This umbrella, once a black wooden-handled weapon, is now a lightweight prop used for acrobatics, passed between legs or thrown into the air and caught mid-stride.\n\nMusic and instruments are categorized into three distinct styles. 'Frevo-de-rua' is purely instrumental and played by brass-heavy 'fanfarras' featuring trumpets, trombones, and saxophones over a driving marching percussion of snare and bass drums. 'Frevo-canção' introduces vocals and is similar to the Rio marchinha, while 'Frevo-de-bloco' uses string instruments like guitars and banjos, often accompanied by a choir. The tempo is famously fast, often compared to a syncopated polka or a fiery jazz big band.\n\nCostume and setting are central to the Carnival of Recife and Olinda. Passistas wear skimpy, colorful attire designed for maximum mobility and visibility within the dense crowds. The setting is the street, where the music acts as a catalyst for collective euphoria. The 'Galo da Madrugada' (Rooster of the Dawn) is the most iconic association, waking the city on Carnival Saturday to begin ten days of continuous celebration. Occasions and meaning are rooted in Pernambucan identity, representing resistance, independence, and the fusion of African, European, and Indigenous cultural elements.\n\nNotable figures include Master Nascimento do Passo, who founded the first frevo school in the 1990s and is credited with adding over 100 movements to the repertoire. Composers like Nelson Ferreira and Capiba defined the genre's golden age on the radio, while modern groups like the SpokFrevo Orquestra continue to tour the world. Regional variants include the 'frevo baiano' or 'frevo de trio', which adapted the Pernambucan rhythm for electric guitars and led to the creation of the 'trio elétrico' tradition in Bahia.",
+  "album_candidates": [
+   {
+    "title": "Passo de Anjo",
+    "artist": "SpokFrevo Orquestra",
+    "source": "https://en.wikipedia.org/wiki/Frevo",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Passistas_de_Frevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Passistas_de_Frevo.jpg/1280px-Passistas_de_Frevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3228,
+    "height": 3827,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Prefeitura de Olinda / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APassistas_de_Frevo.jpg",
+    "description": "Passistas de Frevo - Pernambuco, Brasil."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -95,6 +142,254 @@
    "maracatu",
    "capoeira"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Frevo developed in Recife at the end of the 19th century from military band parades. Rivalry between bands like the 14th Infantry Regiment led to faster tempos, while capoeiristas protected the groups by disguising martial arts as dance using umbrellas to avoid arrest.",
+   "how_it_is_danced": "The dance, called 'passo', involves acrobatic jumps, coordinated fast leg movements, and deep flexions. Dancers (passistas) use small umbrellas for balance and as props, passing them between legs or throwing them while performing jumps and tumbles.",
+   "music_and_instruments": "Instrumentation varies by style: 'Frevo-de-rua' uses brass (trumpets, trombones, saxophones) and marching percussion (snare, surdo); 'Frevo-de-bloco' features strings (guitars, banjos); 'Frevo-de-trio' uses electric guitars and bass.",
+   "costume_and_setting": "Passistas wear colorful, skimpy clothing for mobility. The primary prop is a small, multicolored umbrella. The dance is performed in the streets of Recife and Olinda during Carnival, notably led by the 'Galo da Madrugada' group.",
+   "occasions_and_meaning": "Primarily a Carnival tradition, Frevo represents Pernambucan identity and resistance. It is linked to the symbolic universe of practitioners' religions, with association colors often reflecting religious devotion.",
+   "notable_figures": "Master Nascimento do Passo added over 100 movements and founded the first school. Key composers include Nelson Ferreira and Capiba. Modern ambassadors include Maestro Duda and the SpokFrevo Orquestra.",
+   "regional_variants": "Variants include 'Frevo-de-rua' (instrumental), 'Frevo-canção' (sung), 'Frevo-de-bloco' (strings), and 'Frevo-de-trio' (Bahian electric adaptation).",
+   "lineage": "Frevo is a fusion of European polka, marching music, and Brazilian tango (maxixe), heavily influenced by the movements and defensive tactics of capoeira."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Hold a small umbrella in one hand for balance",
+    "Execute rapid, syncopated leg movements in a semi-squatting position",
+    "Perform deep knee flexions (crouching) while maintaining the rhythm",
+    "Incorporate high jumps or acrobatic leaps",
+    "Swing the umbrella from hand to hand or pass it under the legs"
+   ],
+   "rhythm": "Extremely fast, fiery tempo with syncopated marching beats",
+   "formation": "Individual virtuoso performance (passista) or spontaneous crowd mass (multidão)",
+   "level_notes": "Requires high endurance, flexibility, and leg strength; over 120 cataloged steps exist."
+  },
+  "claims": [
+   {
+    "text": "The name Frevo comes from the word for boil, describing the effect on dancers.",
+    "source": "https://en.wikipedia.org/wiki/Frevo"
+   },
+   {
+    "text": "The dance evolved from capoeira movements disguised to avoid police arrest.",
+    "source": "https://en.wikipedia.org/wiki/Frevo"
+   },
+   {
+    "text": "The first printed mention of the word Frevo occurred on February 9, 1907.",
+    "source": "https://pt.wikipedia.org/wiki/Frevo"
+   },
+   {
+    "text": "Nascimento do Passo added more than 100 movements to the dance.",
+    "source": "https://en.wikipedia.org/wiki/Frevo"
+   },
+   {
+    "text": "Frevo-de-rua is an instrumental style played with brass and marching percussion.",
+    "source": "https://en.wikipedia.org/wiki/Frevo"
+   },
+   {
+    "text": "The dance requires significant strength in the legs and abdomen.",
+    "source": "https://pt.wikipedia.org/wiki/Frevo"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Balafon Jamie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jamie Price",
+    "description": "And more love.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Passistas de Frevo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Passistas_de_Frevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Passistas_de_Frevo.jpg/1280px-Passistas_de_Frevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3228,
+    "height": 3827,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Prefeitura de Olinda",
+    "description": "Passistas de Frevo - Pernambuco, Brasil.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APassistas_de_Frevo.jpg",
+    "attribution": "Prefeitura de Olinda / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "150",
+   "meter": "2/4",
+   "rhythm_pattern": "Highly syncopated, binary marching rhythm with rapid brass flourishes",
+   "instruments": [
+    "Trumpet",
+    "Trombone",
+    "Saxophone",
+    "Tuba",
+    "Snare drum",
+    "Surdo",
+    "Bass drum"
+   ],
+   "vocal_style": "Energetic, choral singing in 'frevo-de-bloco' or solo in 'frevo-canção'",
+   "musical_form": "Sectional, often alternating between brass fanfares and melodic bridges",
+   "mood_keywords": [
+    "boiling",
+    "frenetic",
+    "euphoric",
+    "vigorous"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Vassourinhas",
+     "artist": "Matias da Rocha"
+    },
+    {
+     "title": "Evocação nº 1",
+     "artist": "Bloco Batutas de São José"
+    }
+   ],
+   "sound_description": "A high-energy brass-led sound characterized by rapid-fire staccato notes, loud fanfares, and a driving marching percussion that creates a 'boiling' atmosphere."
+  },
+  "movement_profile": {
+   "posture": "Low center of gravity, often in a deep squat or crouched position",
+   "footwork": "Fast, coordinated leg movements including kicks, flexions, and rapid weight shifts",
+   "arms_and_hands": "One hand typically holds an umbrella; arms are used for balance during acrobatics",
+   "hips_and_torso": "Highly active abdomen for stability during jumps and contortions",
+   "formation_and_space": "Individualistic and improvisational within a moving street parade",
+   "partnering": "None; primarily individual virtuosity",
+   "tempo_feel": "Endiablé (devilish) or frenetic; dancers must move at extreme speeds",
+   "signature_moves": [
+    {
+     "name": "Umbrella swing",
+     "description": "Swinging the small umbrella and passing it hand-to-hand while executing steps"
+    },
+    {
+     "name": "Capoeira disguise",
+     "description": "Acrobatic movements derived from martial arts, disguised as dance steps"
+    }
+   ],
+   "levels_and_jumps": "Frequent transitions between deep floor work (squats) and high, explosive jumps",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid using heavy or large umbrellas; avoid stiff upright posture which hinders balance"
+  },
+  "episode_brief": {
+   "title_hook": "The Boiling Streets of Recife",
+   "logline": "Discover how a forbidden martial art transformed into the world's fastest carnival dance using only a tiny umbrella and sheer agility.",
+   "beats": [
+    "Opening on the 'Galo da Madrugada' at dawn, showing the massive crowd in Recife.",
+    "Historical flashback to 19th-century military band rivalries and the 'boiling' tension.",
+    "The secret origin: showing capoeiristas hiding knives and using umbrellas to fight/dance.",
+    "Close-up on the umbrella: from a black weapon to a tiny, colorful balancing tool.",
+    "The Master's legacy: Nascimento do Passo demonstrating the technical complexity of 'passo'.",
+    "The music: a brass section playing 'Vassourinhas' at breakneck speed.",
+    "The modern stage: SpokFrevo Orquestra bringing the street sound to a global concert hall."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic bounce and umbrella balance",
+     "drills": [
+      "Marching in place to a 2/4 beat",
+      "Holding the umbrella while shifting weight",
+      "Basic low-squat bounce"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Introduce leg flexions and umbrella passes",
+     "drills": [
+      "Passing the umbrella under one leg while hopping",
+      "Rapid alternating kicks (tesoura)",
+      "Deep knee bends in rhythm"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Acrobatic jumps and speed",
+     "drills": [
+      "High jumps with mid-air leg tucks",
+      "Umbrella tosses and catches",
+      "Full-speed improvisation to 'Vassourinhas'"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The tiny multicolored umbrella spinning",
+    "Steam or heat waves (representing 'boiling')",
+    "The giant Rooster statue of Galo da Madrugada",
+    "Brass instruments gleaming in the sun"
+   ],
+   "instructor_persona": "A high-energy 'passista' veteran, wearing bright colors, emphasizing strength and the 'boiling' spirit.",
+   "music_cue": "The opening brass blast of 'Vassourinhas'."
+  },
+  "connections": [
+   {
+    "name": "Capoeira",
+    "relation": "parent",
+    "note": "Frevo's movements and umbrella use originated as a disguise for capoeira fighting."
+   },
+   {
+    "name": "Polka",
+    "relation": "influence",
+    "note": "The musical structure of frevo-de-rua is often compared to a fast, syncopated polka."
+   },
+   {
+    "name": "Trio Elétrico",
+    "relation": "child",
+    "note": "The Bahian trio elétrico tradition was born from an adaptation of Pernambucan frevo."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair.",
+    "standing_version": "Gentle marching in place while holding a chair for balance instead of an umbrella.",
+    "tempo_and_range": "Reduce tempo by 50%; limit leg movements to low heights.",
+    "counts": "Simple 1-2 marching counts.",
+    "avoid": [
+     "Deep squats",
+     "Jumps",
+     "Rapid weight shifts"
+    ]
+   },
+   "children": {
+    "game_version": "Umbrella Relay: Pass the umbrella between legs while moving to the music.",
+    "duration_minutes": "15",
+    "counts": "Simplified 1-2-3-4 counts.",
+    "avoid": [
+     "Complex acrobatics",
+     "High-impact tumbling"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:18:08Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -152,6 +447,15 @@
    }
   }
  ],
- "fingerprint": "e2967a8560811f0f",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/frevo.json"
+ },
+ "fingerprint": "a8dac2fca2679c69",
+ "updated": "2026-12-08"
 }

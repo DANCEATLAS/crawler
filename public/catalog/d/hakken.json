@@ -81,6 +81,17 @@
     "lesson_status": "candidate"
    },
    {
+    "youtube_id": "76rlWnmjJfI",
+    "title": "Gabber Tutorial \"Hakken\"",
+    "channel": "ThaBroodrooster",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "MKdlJgA07Fg",
     "title": "Hakken Tutorial: Frontstep ( In 1 minute! )",
     "channel": "Mindprinter Official",
@@ -572,7 +583,7 @@
    "url": "https://www.youtube.com/watch?v=MKdlJgA07Fg",
    "title": "Hakken Tutorial: Frontstep ( In 1 minute! )",
    "channel": "Mindprinter Official",
-   "analysed_on": "2026-11-05",
+   "analysed_on": "2026-12-08",
    "level": "beginner",
    "language": "en",
    "parts": [
@@ -580,51 +591,77 @@
      "t": "0:06",
      "seconds": 6,
      "segment": "intro",
-     "note": "Title screen showing Hakk Tutorial: The Frontstep"
+     "note": "Introduction to Hukk Tutorial: The Frontstep"
     },
     {
      "t": "0:13",
      "seconds": 13,
      "segment": "breakdown",
-     "note": "Breaking down lifting the foot and kicking the leg"
+     "note": "Step-by-step text cues for lifting and kicking"
     },
     {
      "t": "0:40",
      "seconds": 40,
-     "segment": "breakdown",
-     "note": "Tips on staying smooth and not tensing legs"
+     "segment": "other",
+     "note": "Tips on smoothness and leg tension"
     },
     {
-     "t": "0:57",
-     "seconds": 57,
-     "segment": "context",
-     "note": "Advice on training with slower hardcore around 160 bpm"
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "other",
+     "note": "Advice on training tempo and BPM"
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "recap",
+     "note": "Outro and thanks for watching"
     }
    ],
    "steps": [
     {
-     "name": "The Frontstep",
-     "description": "Lift your foot, kick your leg, and alternate when moving back."
+     "name": "Frontstep",
+     "description": "Lift foot, kick leg, and alternate while moving"
     }
    ],
    "cues": [
-    "lift your foot",
-    "then kick your leg",
-    "stay smooth",
-    "get a feeling for it",
-    "then get faster"
+    "LIFT YOUR FOOT",
+    "THEN KICK YOUR LEG",
+    "LIFT YOUR OTHER FOOT",
+    "STAY SMOOTH",
+    "DON'T TENSE YOUR LEGS",
+    "GET A FEELING FOR IT",
+    "THEN GET FASTER"
    ],
    "common_mistakes": [
-    "don't tense your legs"
+    "Tensing your legs"
    ],
-   "teacher_style": "The instructor uses silent demonstrations accompanied by clear on-screen text instructions to break down footwork. Step-by-step text overlays guide the learner through each phase of the frontstep.",
+   "safety": [
+    "Don't tense your legs"
+   ],
+   "teacher_style": "The teacher uses text overlays and demonstrations to break down the frontstep of hakken. Instructions are concise and delivered through onscreen text prompts.",
+   "distinctive_method": "Relying entirely on on-screen text prompts rather than verbal instruction for step breakdown.",
    "what_works": [
-    "concise on-screen text instructions"
+    "Clear text overlays guiding each phase of the footwork",
+    "Step-by-step breakdown from slow to fast"
    ],
    "what_hinders": [
-    "no spoken audio explanation or music during tutorial"
+    "Lack of audio voiceover leaves viewers dependent on reading text cues"
+   ],
+   "evidence": [
+    {
+     "start_s": 13,
+     "end_s": 22,
+     "topic": "movement",
+     "observation": "Demonstrating foot lifts and kicks with text instructions displayed on screen",
+     "viewpoint": "side, unknown if mirrored",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   }
@@ -679,6 +716,6 @@
   "polished": false,
   "file": "episodes/hakken.json"
  },
- "fingerprint": "3840eba20112c61f",
+ "fingerprint": "2f3edecdeaff9f4a",
  "updated": "2026-12-08"
 }

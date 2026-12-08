@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Greek dance researcher and musician
@@ -141,11 +141,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: losing the center reference point
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box
 MUSIC: silence
 OPTIONS: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9.
@@ -210,11 +210,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: losing the center reference point
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box
 MUSIC: silence
 OPTIONS: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9.
@@ -277,11 +277,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: losing the center reference point
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box
 MUSIC: silence
 OPTIONS: Seated or supported option: seated upper body swaying and rhythmic hand clapping · For children: following a leader's footsteps inside a marked one-meter square box (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8-9.
@@ -321,9 +321,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8-9
-Demonstration: views used by most teachers: front, back, mirror; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Cues: 1-2-3-4-5-6-7-8-9
+Common mistakes the studied teachers name: losing the center reference point
 
 Sources (4): https://en.wikipedia.org/wiki/Zeibekiko; https://www.wikidata.org/wiki/Q184718; https://fr.wikipedia.org/wiki/Zeimbekiko; https://de.wikipedia.org/wiki/Zeibekiko

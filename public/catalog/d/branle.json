@@ -522,6 +522,123 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "ax1WMexsdx8",
+   "url": "https://www.youtube.com/watch?v=ax1WMexsdx8",
+   "title": "A Medieval \"Christmas\" Dance Lesson! // Branle de l'Official (Official Bransle)",
+   "channel": "The Creative Contessa",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "intro",
+     "note": "The teacher introduces the topic of 16th-century dance."
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "context",
+     "note": "The teacher explains the meaning of the word 'branle'."
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'branle simple' and 'branle double' steps."
+    },
+    {
+     "t": "3:17",
+     "seconds": 197,
+     "segment": "breakdown",
+     "note": "The teacher introduces the 'branle de l'official' and explains its structure."
+    },
+    {
+     "t": "6:04",
+     "seconds": 364,
+     "segment": "breakdown",
+     "note": "The teacher explains the second part of the 'branle de l'official'."
+    }
+   ],
+   "steps": [
+    {
+     "name": "branle simple",
+     "counts": "1-2",
+     "description": "step left, tap right, step right, tap left"
+    },
+    {
+     "name": "branle double",
+     "counts": "1-2-3-4",
+     "description": "step left, close right, step left, tap right"
+    }
+   ],
+   "cues": [
+    "step, tap",
+    "step, close, step, tap"
+   ],
+   "images": [
+    "swaying motion",
+    "like the obarwoir"
+   ],
+   "common_mistakes": [
+    "changing partners"
+   ],
+   "teacher_style": "The teacher provides historical context and explains the mechanics of the steps with a focus on accuracy. She uses a mix of demonstration and verbal instruction to guide the student through the dance.",
+   "distinctive_method": "The teacher uses historical manuals to explain the steps and context of the dance.",
+   "what_works": [
+    "clear verbal instructions",
+    "demonstration from different angles"
+   ],
+   "what_hinders": [
+    "the pace of the lesson is a bit fast"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The dancers are performing a side-to-side swaying motion while holding hands.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 65,
+     "topic": "teaching",
+     "observation": "The teacher is demonstrating the 'branle simple' step by step.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 210,
+     "topic": "teaching",
+     "observation": "The teacher is demonstrating the 'branle double' step by step.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "The dancers are performing the 'branle de l'official' with a partner.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -533,6 +650,6 @@
   "polished": false,
   "file": "episodes/branle.json"
  },
- "fingerprint": "ed86e54f9b53d867",
+ "fingerprint": "131507762bbc2a01",
  "updated": "2026-12-08"
 }

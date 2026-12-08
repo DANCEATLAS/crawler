@@ -2,7 +2,7 @@
  "slug": "dance-in-thailand",
  "name": "Dance in Thailand",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:08Z",
+ "built_at": "2026-12-08T23:40:51Z",
  "researched_at": "2026-12-07T23:09:44Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Dance in Thailand. 8th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (04sfcOtG4u0)",
      "Title card: Dance in Thailand · Thailand · 8th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Slow march round, Khon combat posture."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (04sfcOtG4u0)",
      "Captions name each signature move as it appears",
      "Formation: Circular marches, paired double-dance lines, and staged combat formations"
     ],
@@ -728,7 +728,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "04sfcOtG4u0",
+   "checked_by_vision_model": true,
+   "title": "Traditional dance of Thailand."
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -832,8 +836,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "41 tutorial(s) of the classical-court family studied",
-  "videos_studied": 41,
+  "source": "42 tutorial(s) of the classical-court family studied",
+  "videos_studied": 42,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -872,7 +876,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "the how-it-is-danced section"
  ],
@@ -883,6 +886,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "51083fdf1c59c82a47ac79fe663f74a5db8fcf849086a425dc6b6fa55d10f4b2",
- "hero_checked": null
+ "input_fingerprint": "d751fbf3e125076fac48ba26c2c31593f259eb4946c64ef5e945161453e68dff",
+ "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "paydushko-horo",
  "name": "Paydushko Horo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BG"
@@ -12,7 +12,9 @@
   "name": "Paydushko Horo",
   "country": "Bulgaria",
   "country_code": "BG",
+  "flag_emoji": "🇧🇬",
   "region": "pan-Balkan",
+  "family": "folk-circle",
   "era": "Traditional folk",
   "tagline": "The pan-Balkan 'limping' dance in 5/8.",
   "profile": "A Balkan line dance in 5-beat meter divided 2+3 (quick-slow), particularly associated with Bulgaria and North Macedonia. Dancers face left holding hands; traditionally a men's dance, now often mixed. The basic footwork pairs 'step-hop' and 'step-step' patterns producing a characteristic limping gait. In southern Bulgaria, Macedonia and Greece the quick-slow is sometimes reversed to slow-quick (3+2) (English Wikipedia; Folkdance Footnotes).",
@@ -20,7 +22,10 @@
   "aliases": [
    "Pajdusko horo",
    "Payduska",
-   "Baidouska (Greek)"
+   "Baidouska (Greek)",
+   "Pajduško oro",
+   "Pajtushka",
+   "Baïdouska"
   ],
   "related": [
    "Pravo",
@@ -29,7 +34,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Paydushko_horo",
-   "https://folkdancefootnotes.org/dance/a-real-folk-dance-what-is-it/about/pajdusko/"
+   "https://folkdancefootnotes.org/dance/a-real-folk-dance-what-is-it/about/pajdusko/",
+   "https://www.wikidata.org/wiki/Q648545",
+   "https://it.wikipedia.org/wiki/Pajduško_horo"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Paydushko_horo",
   "wikidata_qid": "Q648545",
@@ -42,6 +49,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T22:15:52Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Paydushko Horo is a cornerstone of Balkan folk tradition, appearing under various linguistic iterations such as Pajduško oro in North Macedonia and Payduşka in Turkey. The dance is structurally defined by its 5/8 time signature, which is typically felt as a 'quick-slow' pulse (2+3). This rhythmic asymmetry gives the dance its name, which is rooted in the Turkish term for a person with uneven legs or a limp. Historically, the dance was a masculine display of coordination and stamina, though modern practice across the Balkans has transitioned into a social activity for both men and women.\n\nThe movement begins with the dancers joined in a line, traditionally facing left and holding hands. The choreography is built on three primary phases: a series of lift-steps moving to the right, a crossing sequence moving to the left, and a retreat moving backwards. The central 'limping' motif occurs during the leftward movement, where the right foot crosses in front of the left, followed by a weight transfer that pulls the left foot toward the right. This specific sequence is repeated four times, creating a rhythmic swaying motion that has earned the dance the nickname 'Pijano Oro' or 'Drunken Dance' in North Macedonian contexts.\n\nWhile the basic structure remains consistent, regional diversity is a hallmark of the tradition. In some villages, the simple crossing step is replaced by a more complex grapevine pattern, alternating front and back crosses. The backward movement phase is also a site for individual or regional expression; dancers may substitute the standard lift-steps with sharp scissor-steps or conclude the phrase with a pas-de-basque. One of the most recognized specific variants is the Jambolsko Pajduško, originating from the Yambol region of Bulgaria. The dance also maintains a significant presence in Turkey, preserved by communities of Macedonian descent who trace the dance's arrival back to the early Ottoman period.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
@@ -52,6 +66,242 @@
    "zonaradiko"
   ]
  },
- "fingerprint": "5cdb5c42e0f6611a",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance is believed to have been introduced to Turkey hundreds of years ago during the early stages of Ottoman rule in Macedonia. Its etymology is Turkish, derived from 'paytak' (limping), reflecting the linguistic and cultural exchange across the Ottoman Balkans. It remains a vital cultural marker for Turks of Macedonian ancestry.",
+   "how_it_is_danced": "Dancers form a line, facing left and holding hands. The sequence starts with four lift-steps moving to the right. This is followed by the signature move: crossing the right foot in front of the left and transferring weight while moving the left foot to the right, repeated four times. The cycle concludes with four lift-steps moving backwards.",
+   "music_and_instruments": "The music is played in a 5-beat meter, divided into a 2-beat 'quick' unit and a 3-beat 'slow' unit (2+3). The rhythm is designed to support the 'limping' gait of the dancers. Specific instruments are not described in sources, though it is noted as a traditional folk accompaniment.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "In North Macedonia, it is known as the 'Drunken Dance' (Pijano Oro). While traditionally a men's dance, it has evolved into a mixed-gender social dance performed in modern times.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Variants include the Jambolsko Pajduško from Bulgaria. Some versions use grapevine steps (front and back crossing) instead of simple front crosses, or replace backward lift-steps with scissor-steps and pas-de-basque movements.",
+   "lineage": "The dance is a subclass of the 'hora' (circle/line dance) family and is closely related across Bulgaria, North Macedonia, Turkey, Albania, and Greece."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Four lift-steps moving to the right",
+    "Cross right foot in front of left",
+    "Transfer weight to right foot",
+    "Move left foot to the right",
+    "Repeat crossing sequence four times",
+    "Four lift-steps moving backwards"
+   ],
+   "rhythm": "5/8 meter (2+3 quick-slow)",
+   "formation": "Line dance, facing left, holding hands",
+   "level_notes": "The characteristic 'limping' weight transfer is the primary challenge for beginners."
+  },
+  "claims": [
+   {
+    "text": "The name Paydushko comes from the Turkish word for a person who limps.",
+    "source": "https://en.wikipedia.org/wiki/Paydushko_horo"
+   },
+   {
+    "text": "The dance uses a 5-beat meter divided into quick and slow units.",
+    "source": "https://en.wikipedia.org/wiki/Paydushko_horo"
+   },
+   {
+    "text": "The dance is traditionally performed by men but is now often mixed.",
+    "source": "https://en.wikipedia.org/wiki/Paydushko_horo"
+   },
+   {
+    "text": "In North Macedonia, the dance is known as the Drunken Dance.",
+    "source": "https://en.wikipedia.org/wiki/Paydushko_horo"
+   },
+   {
+    "text": "The dance involves a specific crossing movement to the left.",
+    "source": "https://en.wikipedia.org/wiki/Paydushko_horo"
+   },
+   {
+    "text": "The dance is still practiced in Turkey by those of Macedonian descent.",
+    "source": "https://it.wikipedia.org/wiki/Pajduško_horo"
+   },
+   {
+    "text": "The dance is a traditional Balkan folk dance in 5 beats.",
+    "source": "https://it.wikipedia.org/wiki/Pajduško_horo"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific traditional costumes are not detailed in the sources.",
+   "Specific musical instruments (e.g., gaida, tapan) are not explicitly named in the sources.",
+   "BPM ranges are not provided."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "5/8",
+   "rhythm_pattern": "Quick-Slow (2+3)",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "limping",
+    "asymmetrical",
+    "rhythmic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is defined by a 5-beat meter divided into a 2-beat 'quick' unit and a 3-beat 'slow' unit, creating an asymmetrical, limping pulse."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Lift-steps and crossing steps where the right foot moves in front of the left.",
+   "arms_and_hands": "Holding hands in a line.",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Line dance, moving right, then left, then backwards.",
+   "partnering": "None; collective line dance.",
+   "tempo_feel": "Limping (asymmetrical)",
+   "signature_moves": [
+    {
+     "name": "Limping Cross",
+     "description": "Crossing the right foot in front of the left and transferring weight while moving the left foot to the right."
+    }
+   ],
+   "levels_and_jumps": "Lift-steps; optional scissor-steps.",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm of the Limp",
+   "logline": "Discover the 'Drunken Dance' of the Balkans, where a 5-beat asymmetrical pulse creates a unique communal gait.",
+   "beats": [
+    "Introduction to the 5/8 rhythm and the meaning of 'Paytak'.",
+    "Demonstration of the basic lift-step moving right.",
+    "The core 'limping' cross: breaking down the weight transfer.",
+    "The retreat: moving backwards with lifts or scissor-steps.",
+    "Regional spotlight: The Jambolsko variant and its grapevine variations.",
+    "The 'Drunken Dance' context in North Macedonia.",
+    "Closing: A large communal line performing the full cycle."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the 5/8 pulse",
+     "drills": [
+      "Clapping the 2+3 rhythm",
+      "Basic lift-steps in place to the 5/8 beat"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "The Sideways Travel",
+     "drills": [
+      "Four lift-steps moving right",
+      "The front-cross and weight transfer sequence"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Full Cycle",
+     "drills": [
+      "Combining right travel, left cross, and backward lifts",
+      "Adding scissor-step variations to the backward movement"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close-up of feet crossing in the 2+3 rhythm",
+    "The long, winding line of dancers holding hands",
+    "The swaying 'drunken' motion of the group"
+   ],
+   "instructor_persona": "A village elder or folk ensemble leader who emphasizes the rhythmic 'bounce' over rigid precision.",
+   "music_cue": "A traditional 5/8 Balkan melody with a clear quick-slow emphasis."
+  },
+  "connections": [
+   {
+    "name": "Hora",
+    "relation": "parent",
+    "note": "Paydushko is a subclass of the wider Balkan hora tradition."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the crossing steps with feet while seated, tapping the 2+3 rhythm with hands on knees.",
+    "standing_version": "Reduce the lift-steps to simple weight shifts; use a chair for balance during the crossing sequence.",
+    "tempo_and_range": "Slow the 5/8 tempo; minimize the distance of the lateral travel.",
+    "counts": "1-2 (quick), 3-4-5 (slow)",
+    "avoid": [
+     "Jumps",
+     "Rapid backward movement",
+     "High lifts"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Limping Race': children must move sideways using the crossing step without losing the 2+3 rhythm.",
+    "duration_minutes": "3",
+    "counts": "Quick-Slow",
+    "avoid": [
+     "Complex scissor-steps",
+     "Long durations"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:15:52Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 15,
+  "missing": [
+   {
+    "key": "story",
+    "label": "origins, meaning and occasions, dress and setting — written from sources"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 11,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/paydushko-horo.json"
+ },
+ "fingerprint": "66b8f175f5ca9989",
+ "updated": "2026-12-08"
 }

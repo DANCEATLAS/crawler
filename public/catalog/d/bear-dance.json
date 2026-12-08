@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bear-dance",
  "name": "Bear Dance",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -35,35 +35,35 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bear_Dance",
   "wikidata_qid": "Q55605087",
   "unesco": false,
-  "hero_video_youtube_id": "0nXsCGyFuz8",
+  "hero_video_youtube_id": "ccY_XAWIJGw",
   "video_stack": [
    {
-    "youtube_id": "0nXsCGyFuz8",
+    "youtube_id": "ccY_XAWIJGw",
     "role": "hero",
-    "title": "Laura Grizzlypaws BEAR DANCE @ Umatilla PW 2015",
-    "channel": "Amigo Kandu",
+    "title": "Living Earth Festival: Southern Ute Bear Dancers 1",
+    "channel": "SmithsonianNMAI",
     "hd": true
    },
    {
-    "youtube_id": "NT0ULsLT3ts",
+    "youtube_id": "2zLiLGEDatM",
     "role": "rendition",
-    "title": "Animal Roles in Ballet Ep.1: Bear Dance, Chicken Dance",
-    "channel": "DanceLine Ballet",
+    "title": "Living Earth Festival 2017 - Southern Ute Bear Dancers",
+    "channel": "SmithsonianNMAI",
     "hd": true
    },
    {
-    "youtube_id": "wKaLs7JhMpg",
+    "youtube_id": "Uso-6P8A7xY",
     "role": "rendition",
-    "title": "Southern Ute Bear Dance Pow Wow 2014 - Jr Boy's Grass - The cutest little guy gettin down",
-    "channel": "P. “Petee” Grant",
+    "title": "Northern Ute Bear Dance 2015 (Line Dance)",
+    "channel": "Janell Serawop",
+    "hd": true
+   },
+   {
+    "youtube_id": "iDqm5o4XGTQ",
+    "role": "rendition",
+    "title": "Bear Dance  Ceremony 2010",
+    "channel": "reeshard226",
     "hd": false
-   },
-   {
-    "youtube_id": "atmaZwBp7xE",
-    "role": "rendition",
-    "title": "Origin of the Bear Dance",
-    "channel": "Peter Bungart",
-    "hd": true
    }
   ],
   "tier": "content_ready",
@@ -94,10 +94,10 @@
   "sacred_note": "The Bear Dance is a sacred Ute ceremony involving spiritual respect for bear spirits; some traditions dictate that menstruating or pregnant women should not attend, and outsiders must respect community rules and ceremonial boundaries.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T00:34:23Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-08T22:36:08Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -233,25 +233,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "The Bear Dance is a sacred Ute ceremony involving spiritual respect for bear spirits; some traditions dictate that menstruating or pregnant women should not attend, and outsiders must respect community rules and ceremonial boundaries.",
  "episodes": {
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/bear-dance.json"
  },
- "fingerprint": "4e9e1d0bfa36646f",
+ "fingerprint": "1f027030c610b058",
  "updated": "2026-12-08"
 }

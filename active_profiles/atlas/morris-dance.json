@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy clogs",
+          "Metal swords",
+          "Complex interlocking figures"
+        ],
+        "counts": "Simple 1-2-3-hop counts.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' processional using brightly colored ribbons instead of sticks."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Capers",
+          "High jumps",
+          "Rapid pivoting"
+        ],
+        "counts": "Focus on a simple 1-2-3-4 march count.",
+        "seated_version": "Perform arm movements and handkerchief flicks while seated; tap feet rhythmically to simulate stepping.",
+        "standing_version": "Reduce the height of the hop; use a chair for balance during figures.",
+        "tempo_and_range": "Slow the music tempo; limit the range of travel in figures."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Handkerchiefs are flicked upward or outward; sticks are clashed against partners' sticks.",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic stepping, often involving a 'hop-step' or 'double step' (1-2-3-hop).",
+      "formation_and_space": "Sets of 6 or 8 in two lines; processional movement in North West style.",
+      "hips_and_torso": "Generally stable, with energy directed into the legs and arms.",
+      "levels_and_jumps": "Frequent jumps (capers) and high-stepping; mostly upright level.",
+      "partnering": "Dancers interact with a partner opposite them or move in figures around the whole set.",
+      "posture": "Upright and vigorous; arms often held high when using handkerchiefs.",
+      "signature_moves": [
+        {
+          "description": "A high, exaggerated leap or jump used for emphasis in the music.",
+          "name": "Caper"
+        },
+        {
+          "description": "In sword dances, the interlocking of blades to form a star or rose shape.",
+          "name": "The Lock"
+        }
+      ],
+      "tempo_feel": "Bouncy and precise, emphasizing the 'hop' in the step.",
+      "what_to_avoid": "Avoid limp wrist movements with handkerchiefs; ensure stick clashes are controlled to avoid injury."
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle",
+        "Melodeon",
+        "Accordion",
+        "Pipe",
+        "Tabor"
+      ],
+      "meter": "6/8 or 4/4",
+      "mood_keywords": [
+        "energetic",
+        "rhythmic",
+        "festive",
+        "driving"
+      ],
+      "musical_form": "AABB or verse-chorus structures corresponding to dance figures.",
+      "reference_recordings": [
+        {
+          "artist": "William Kimber",
+          "title": "Country Gardens"
+        }
+      ],
+      "rhythm_pattern": "Strongly accented downbeats to match the stepping and bell-ringing.",
+      "sound_description": "A bright, percussive sound dominated by the bellows of a melodeon or the sharp notes of a fiddle, punctuated by the constant rhythmic jingling of leg bells and the sharp 'clack' of wooden sticks.",
+      "tempo_bpm": "110",
+      "vocal_style": "Primarily instrumental; occasional folk songs or shouts."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Rhythmic stepping (often starting on the right foot)",
+        "Double step (step-step-step-hop)",
+        "Capers (high-energy jumping steps)",
+        "Handkerchief flicking or stick clashing on specific beats",
+        "Figures such as 'Foot Up', 'Half Gyp', and 'Cross Over'"
+      ],
+      "formation": "Usually a 'set' of 6 or 8 dancers in two parallel lines",
+      "level_notes": "Beginners start with basic stepping and simple figures like the 'Foot Up' before moving to complex stick-clashing or sword-interlocking.",
+      "rhythm": "Steady pulse in 6/8 or 4/4 time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "1c53b884b4d6eeb7a89801904be0fb078aa5c3fe8ac805ef3afef4460f73e60b",
+  "fingerprint": "c739f2e34a7ef33f48e8e1535e28454f142ce1b68a06dbeaff36d90c8a1ea0ae",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'maze' patterns used in North West processional dances? Evidence needed: https://en.wikipedia.org/wiki/Morris_dance"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +118,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand-flicking patterns for the 'Field Town' tradition compared to 'Bampton'? Evidence needed: https://en.wikipedia.org/wiki/Morris_dance"
     ]
   },
   "id": "atlas:morris-dance",
@@ -44,9 +129,28 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Morris Dance",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Morris dance",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "fb4e71f92e86f842",
+      "next_evidence": "https://en.wikipedia.org/wiki/Morris_dance",
+      "question": "What are the specific hand-flicking patterns for the 'Field Town' tradition compared to 'Bampton'?",
+      "source": "https://en.wikipedia.org/wiki/Morris_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention traditions but do not describe the specific hand-flicking mechanics required for accurate teaching."
+    },
+    {
+      "domain": "research",
+      "id": "e6998671d01831da",
+      "next_evidence": "https://en.wikipedia.org/wiki/Morris_dance",
+      "question": "What are the specific 'maze' patterns used in North West processional dances?",
+      "source": "https://en.wikipedia.org/wiki/Morris_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions 'intricate set of movements' but does not provide the spatial paths for a choreographer."
+    }
+  ],
+  "research_file": "research_results/morris-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +161,14 @@
   },
   "slug": "morris-dance",
   "sources": [
-    "https://en.wikipedia.org/wiki/Morris_dance"
+    "https://en.wikipedia.org/wiki/Morris_dance",
+    "https://www.wikidata.org/wiki/Q1900271",
+    "https://es.wikipedia.org/wiki/Danza_Morris",
+    "https://fr.wikipedia.org/wiki/Morris_dance",
+    "https://pt.wikipedia.org/wiki/Dança_Morris",
+    "https://it.wikipedia.org/wiki/Ballo_del_Morris",
+    "https://archive.org/details/AncientMysteriesDescribed",
+    "https://archive.org/details/alytellgesterob00rimbgoog"
   ],
   "state": "researching",
   "video_evidence": []

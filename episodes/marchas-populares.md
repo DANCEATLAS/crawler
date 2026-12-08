@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 9.7 · 5/5 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; signature moves; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -55,9 +55,10 @@ NEEDS: tempo, meter
 NARRATION: Costumes are handmade and elaborate, designed to reflect the year's specific theme while incorporating traditional Portuguese motifs.
 NARRATION: Common visual elements include the 'manjerico' plant and maritime symbols.
 NARRATION: The primary setting is the Avenida da Liberdade in Lisbon, which is lined with spectators, though preliminary judging occurs in closed stadiums like the Altice Arena.
-ON SCREEN: Image gallery: 6 licensed images with attribution
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
+NEEDS: images
 
 ### 7. The people (60 s) · `people`
 NARRATION: José Leitão de Barros is credited with creating the modern competitive format in 1932.
@@ -289,7 +290,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 6 licensed — Béria Lima de Rodríguez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Béria Lima de Rodríguez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Béria Lima de Rodríguez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Béria Lima de Rodríguez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Béria Lima de Rodríguez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
+Images: 1 licensed — Béria Lima de Rodríguez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 
 Costume notes: Costumes are handmade and elaborate, designed to reflect the year's specific theme while incorporating traditional Portuguese motifs. Common visual elements include the 'manjerico' plant and maritime symbols. The primary setting is the Avenida da Liberdade in Lisbon, which is lined with spectators, though preliminary judging occurs in closed stadiums like the Altice Arena.
@@ -298,7 +299,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee

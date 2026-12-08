@@ -1,0 +1,124 @@
+{
+ "slug": "malaguenas-flamenco-style",
+ "qc_at": "2026-12-08T22:31:47Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 7.3,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Malagueñas (flamenco style)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "68"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "171"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Diego Clavel documented 47 distinct styles of the malagueña, a 19th-century Anda"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "513"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1805"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": false,
+   "detail": "2/7 rate=0.286"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Spain"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 7,
+  "respect": 10,
+  "specificity": 7,
+  "teaching_value": 4,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "Specific towns like Álora as the single point of origin, while plausible, rely on unverified claims in the evidence block.",
+   "Claims regarding La Argentina and La Argentinita involve unsupported assertions about their specific repertoire and performance reception."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 7,
+  "verdict": "review",
+  "notes": "Rich cultural profile with good historical depth, but suffers from low teaching value due to 'technique not described in sources' gaps and minor mismatches with strict evidence bounds."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "citations",
+  "judge_score=7.3",
+  "doubts=2"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 2,
+  "rate": 0.286
+ },
+ "researched_at": "2026-12-08T22:03:22Z"
+}

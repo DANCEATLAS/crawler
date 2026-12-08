@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 2
+ "attempts": 2,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:09:41Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "children performing a traditional maypole dance with ribbons",
+    "why": "The video depicts the characteristic plaiting of ribbons around a central pole, which is the defining feature of the Jamaican Maypole Dance.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

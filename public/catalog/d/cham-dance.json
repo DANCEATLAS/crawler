@@ -36,6 +36,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cham_dance",
   "wikidata_qid": "Q138567",
   "unesco": false,
+  "hero_video_youtube_id": "GOKMp1BdnNo",
+  "video_stack": [
+   {
+    "youtube_id": "GOKMp1BdnNo",
+    "role": "hero",
+    "title": "CHAM DANCE || LAMA DANCE IN PAL KARMA ZURMANG SHEDUP CHOKHOR LING LINGDUM MONASTERY || Part - 1",
+    "channel": "Rupak Jyoti",
+    "hd": true
+   },
+   {
+    "youtube_id": "3K-yh7Jrnis",
+    "role": "rendition",
+    "title": "Cham Dance (2) at Rongwu Monastery, Repkong. Amdo Region.",
+    "channel": "Gustavo Thomas",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "schema_version": "imgsig-v1",
    "status": "pending",
@@ -71,12 +88,56 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-06T20:16:13Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-08T22:39:56Z",
    "soft_fail": []
   }
  },
- "fingerprint": "9449ab3faad89366",
+ "performances": [
+  {
+   "youtube_id": "GOKMp1BdnNo",
+   "url": "https://www.youtube.com/watch?v=GOKMp1BdnNo",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "Courtyard of a Buddhist monastery in Bhutan, during a festival.",
+    "dancers": "A large group of men, dressed as various deities and characters.",
+    "formation_and_space": "The dancers enter from a building, then form a large circle in the courtyard, moving in a counter-clockwise direction.",
+    "posture": "The torso is generally upright, but the dancers often bend their knees and maintain a low center of gravity, with a slight forward lean.",
+    "footwork": "The steps are rhythmic and heavy, often involving stomping or lifting the feet high, with a distinct emphasis on the beat. The exact footwork is difficult to see due to the long robes.",
+    "arms_and_hands": "The arms are held in various positions, often extended or bent at the elbows, and the hands hold ritual objects like swords, bells, or prayer wheels.",
+    "hips_and_torso": "The torso remains relatively stable, but there are occasional subtle shifts and turns as the dancers move.",
+    "partnering": "There is no direct physical contact between the dancers; they move in unison or in sequence as part of the group.",
+    "levels_jumps_turns": "The dancers perform jumps, spins, and occasional low-level movements, such as crouching or kneeling.",
+    "costume_and_props": "The dancers wear elaborate, colorful brocade robes, masks representing various deities, and hold ritual objects like swords, bells, and prayer wheels.",
+    "cannot_infer": "The long, heavy robes obscure the precise footwork and leg movements. The camera angles and distance make it difficult to see the details of the hand gestures and facial expressions.",
+    "music_heard": {
+     "instruments": [
+      "Drums",
+      "Cymbals",
+      "Long trumpets (dungchen)",
+      "Oboe-like instruments (gyaling)"
+     ],
+     "vocals": "none",
+     "tempo_feel": "varied",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 225,
+      "end_s": 235,
+      "what": "A dancer in a dark, horned mask performs a series of rhythmic, stomping steps while holding a sword."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "069e32da3a6e7153",
  "updated": "2026-12-08"
 }

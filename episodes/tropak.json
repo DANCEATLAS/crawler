@@ -2,7 +2,7 @@
  "slug": "tropak",
  "name": "tropak",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:09Z",
+ "built_at": "2026-12-08T23:40:52Z",
  "researched_at": "2026-11-25T19:28:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is tropak. 18th-19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (di0RKRow574)",
      "Title card: tropak · Ukraine, Russia · 18th-19th century"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Syncopated Stamp Walk, Hockschritte, Spagatsprünge."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (di0RKRow574)",
      "Captions name each signature move as it appears",
      "Formation: Circle layout; dancers occupy center space stationary or moving in dueling pathways."
     ],
@@ -715,7 +715,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "di0RKRow574",
+   "checked_by_vision_model": false,
+   "title": "NUTCRACKER - Trepak (Maria Lebedeva, Alisa Petrenko & Maxim Lynda - Mariinsky Ballet)"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -762,8 +766,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "218 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 218,
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -799,7 +803,7 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -814,6 +818,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "f050b68ab0f42d4b06b72d193081208b2cb33fee353e2bf075f44fef05409f1f",
- "hero_checked": null
+ "input_fingerprint": "aa654231e6e697cf746a1d2f983259aa00536372492e51c40ac924ec0d384d30",
+ "hero_checked": "fail"
 }

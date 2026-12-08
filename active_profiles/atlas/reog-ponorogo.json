@@ -1,13 +1,59 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Open arena with a central focus on the Warok.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "The Warok may carry an adolescent boy or girl on top of the lion mask.",
+      "posture": "Upright and balanced to support the weight of the mask.",
+      "signature_moves": [
+        {
+          "description": "The Warok supports the 30-50kg mask using only his teeth, relying on jaw, neck, and shoulder strength.",
+          "name": "Singo Barong carry"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "",
+      "mood_keywords": [
+        "mythical",
+        "powerful",
+        "mystical"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Open arena, with the Warok in the center and other dancers moving around him.",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "80b5dd0735aad58d8cc3ae2e137f1772075c69aed3a6c0b96cb147dc2ab4507e",
+  "fingerprint": "7970e2257a0a102d253d46abe79328e0a8c68c1f76e138582de541d1224b2652",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +61,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic structures or time signatures used in Reog Ponorogo music? Evidence needed: Musicological analysis of Reog ensembles."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +91,18 @@
   ],
   "music_options": [],
   "name": "Reog Ponorogo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f09e0b3a862355ed",
+      "next_evidence": "Musicological analysis of Reog ensembles.",
+      "question": "What are the specific rhythmic structures or time signatures used in Reog Ponorogo music?",
+      "source": "https://en.wikipedia.org/wiki/Reog",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow for accurate musical recreation or accompaniment."
+    }
+  ],
+  "research_file": "research_results/reog-ponorogo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +113,10 @@
   },
   "slug": "reog-ponorogo",
   "sources": [
-    "https://ich.unesco.org/en/USL/reog-ponorogo-performing-art-01969",
-    "https://en.antaranews.com/news/336945/indonesias-reog-ponorogo-inscribed-on-unesco-intangible-heritage-list"
+    "https://en.wikipedia.org/wiki/Reog",
+    "https://www.wikidata.org/wiki/Q5263743",
+    "https://ich.unesco.org/en/USL/01969"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

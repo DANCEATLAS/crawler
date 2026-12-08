@@ -118,7 +118,7 @@ NARRATION: Step 1: Jacking (torso rippling and swaying)
 NARRATION: Step 2: Footwork (standing weight transfers, shuffles, and steps)
 NARRATION: Footwork from the sources: fast and complex foot-oriented steps performed mostly standing up, following subtle rhythms and riffs
 NARRATION: Drill: Isolate the torso rippling motion
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
@@ -189,7 +189,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Jacking (torso rippling and swaying)
 NARRATION: Step 2: Footwork (standing weight transfers, shuffles, and steps)
 NARRATION: Drill: Practice weight transfers between feet
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
@@ -263,7 +263,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Footwork (standing weight transfers, shuffles, and steps)
 NARRATION: Step 2: Lofting (floor work and sweeps)
 NARRATION: Drill: Transition smoothly from standing footwork to floor
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 and 1-2-3-4 · repetitions: 3
@@ -332,9 +332,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 and 1-2-3-4
-Demonstration: views used by most teachers: front, back; tempo progression: full
+Demonstration: views used by most teachers: front, back; tempo progression: full; repetitions per step: about 4
 Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (6): https://en.wikipedia.org/wiki/House_dance; https://www.wikidata.org/wiki/Q4356517; https://pt.wikipedia.org/wiki/Dança_House; https://archive.org/details/GAT_1945110901; https://archive.org/details/GAT_1937103001; https://archive.org/details/GAT_1938022401

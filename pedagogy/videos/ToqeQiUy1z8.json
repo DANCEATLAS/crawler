@@ -77,5 +77,87 @@
   ],
   "distinctive_method": "Silent demonstration video without any verbal instruction or breakdown"
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T23:01:01Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:07",
+      "name": "Basic stance",
+      "counts": "",
+      "feet": "feet together, knees slightly bent",
+      "body": "arms extended to the sides, palms facing down, fingers spread"
+     },
+     {
+      "t": "0:12",
+      "name": "Arm movement",
+      "counts": "",
+      "feet": "stationary",
+      "body": "arms move up and down in a waving motion, palms facing forward"
+     },
+     {
+      "t": "0:37",
+      "name": "Side step",
+      "counts": "",
+      "feet": "step to the side with one foot, then bring the other foot to meet it",
+      "body": "arms continue waving motion"
+     },
+     {
+      "t": "0:56",
+      "name": "Knee bend",
+      "counts": "",
+      "feet": "bend knees while keeping feet in place",
+      "body": "arms continue waving motion"
+     },
+     {
+      "t": "1:32",
+      "name": "Cross step",
+      "counts": "",
+      "feet": "cross one foot over the other, then step back to the original position",
+      "body": "arms continue waving motion"
+     },
+     {
+      "t": "2:09",
+      "name": "Lunge",
+      "counts": "",
+      "feet": "step forward with one foot, bending the knee, then return to the original position",
+      "body": "arms move in a circular motion"
+     },
+     {
+      "t": "2:49",
+      "name": "Side-to-side sway",
+      "counts": "",
+      "feet": "sway hips from side to side",
+      "body": "arms held out to the sides, palms facing forward"
+     }
+    ],
+    "pattern": "The dance consists of a series of repetitive movements, including arm waves, side steps, knee bends, cross steps, lunges, and hip sways.",
+    "cannot_tell": "The video does not include any audio of the teacher counting or naming the steps, and the speed of the dance is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The teacher only demonstrates the dance performance without verbal breakdown or counts.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

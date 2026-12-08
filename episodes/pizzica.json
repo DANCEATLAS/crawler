@@ -1,0 +1,848 @@
+{
+ "slug": "pizzica",
+ "name": "Pizzica",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T23:40:52Z",
+ "researched_at": "2026-12-08T22:11:03Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Pizzica",
+   "pizzica pizzica",
+   "pizzica tarantata",
+   "pizzica salentina"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Pizzica",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of the Spider",
+     "This is Pizzica. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (qgCPIAHME8s)",
+     "Title card: Pizzica · Italy · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The earliest written records of the dance date to 1779 and 1797 in Taranto and Brindisi.",
+     "Its roots are tied to the 14th-century phenomenon of tarantism, a ritualized cure for spider bites.",
+     "While it was once a widespread rural practice across Apulia and Basilicata, it nearly disappeared in the 1970s before a major cultural revival in the 1990s."
+    ],
+    "on_screen": [
+     "Map: Italy · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Pizzica was both a 'ludic' dance for festive conviviality and a 'therapeutic' ritual for the tarantati.",
+     "It represents themes of courtship, social solidarity, and the symbolic expulsion of 'poison'—whether literal venom or psychological distress.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "It is primarily a couple dance without fixed gender roles; two women often dance together, while male-male pairings are often competitive or comedic.",
+     "Dancers maintain a front-facing posture, performing basic steps and turns ('giro') without touching.",
+     "A handkerchief is frequently used as a prop to animate the space between partners.",
+     "Watch for Pizzica Scherma, The Handkerchief Invite."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (qgCPIAHME8s)",
+     "Captions name each signature move as it appears",
+     "Formation: Danced in a 'round' or face-to-face as a couple, moving in circular paths."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The rhythmic foundation is provided by the tamburello (tambourine), often accompanied by the violin, which leads the melody.",
+     "Other traditional instruments include the mandolin, chitarra battente, flute, and the 'cupa cupa' friction drum.",
+     "Listen for the Tamburello, Violin, Organetto, Chitarra battente.",
+     "The pulse is 6/8 at about 140 beats a minute.",
+     "A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Pizzica Tarantata — Luigi Stifani; Notte della Taranta Live — Various Artists; Focu d'amore — Canzoniere Grecanico Salentino (2010)",
+     "Waveform or rhythm-pattern graphic: Continuous triplets with heavy accents on the first beat."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically performed in domestic courtyards or during field work, the dance now takes place in public squares and festival stages.",
+     "Traditional elements include the use of 'zagaredde' (colored ribbons) and floral blankets during healing rituals.",
+     "Dancers often use a white handkerchief to signal to their partner."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include the violinist Luigi Stifani, who documented the 'pizzica tarantata' melodies, and the dancer Alice Andrea Demarco.",
+     "Influential groups include Officina Zoé, Canzoniere Grecanico Salentino, and I Tamburellisti di Torrepaduli.",
+     "Variants exist in Ostuni (male-male comedic dance) and the Materano area (where the zampogna bagpipe is still used).",
+     "Pizzica belongs to the broader family of Southern Italian tarantellas."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Pizzica is parent of Tarantella: Pizzica is a specific regional variant within the broader tarantella family.",
+     "Pizzica is sibling of Bacchu-ber: Both involve stylized sword or tool-based dueling movements."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Frontal bounce: Maintain a rhythmic bounce in place following the tamburello triplets.",
+     "The Giro: Rotate around the partner or in a small individual circle.",
+     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how an ancient ritual to cure a spider's bite transformed into Italy's most explosive summer dance festival.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Internalize the triplet rhythm",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Internalize the triplet rhythm.",
+      "Level: The Pulse. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded, reflecting a serious, ritualistic peasant attitude.",
+      "Arms are often raised or used to manipulate a handkerchief; fingers may mimic knives in male duels.",
+      "Generally stable, with energy directed into the limbs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Continuous triplets with heavy accents on the first beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Frontal bounce: Maintain a rhythmic bounce in place following the tamburello triplets.",
+      "Step 2: The Giro: Rotate around the partner or in a small individual circle.",
+      "Footwork from the sources: Small, rapid steps that sync with the tamburello triplets; often involves a light hopping motion.",
+      "Drill: Clapping the 6/8 tamburello pattern"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Handkerchief wave: Use a white cloth to invite or signal the partner.",
+      "Step 4: Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner.",
+      "Drill: Walking in time with the beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Adding a light bounce on every third count"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid physical contact with the partner unless there is high familiarity; avoid overly 'balletic' or 'flamenco' postures in traditional contexts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion.",
+      "For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Internalize the triplet rhythm.",
+      "Pizzica was both a 'ludic' dance for festive conviviality and a 'therapeutic' ritual for the tarantati.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Partner interaction without touch",
+   "level": "The Dialogue",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Partner interaction without touch.",
+      "Level: The Dialogue. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded, reflecting a serious, ritualistic peasant attitude.",
+      "Arms are often raised or used to manipulate a handkerchief; fingers may mimic knives in male duels.",
+      "Generally stable, with energy directed into the limbs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Continuous triplets with heavy accents on the first beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: The Duel: For male dancers, use fingers to simulate knife-fighting movements.",
+      "Drill: Maintaining eye contact while circling a partner"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pizzica Scherma: A stylized duel between two men using hand gestures to represent knives.",
+      "The Handkerchief Invite: Waving a white cloth to animate the partner and define the dance space.",
+      "Drill: Using the handkerchief to 'lead' the space"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'giro' turn while keeping the bounce"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid physical contact with the partner unless there is high familiarity; avoid overly 'balletic' or 'flamenco' postures in traditional contexts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion.",
+      "For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Danced in a 'round' or face-to-face as a couple, moving in circular paths."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Partner interaction without touch.",
+      "Key figures include the violinist Luigi Stifani, who documented the 'pizzica tarantata' melodies, and the dancer Alice Andrea Demarco.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Sustaining the frantic tempo",
+   "level": "The Intensity",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Sustaining the frantic tempo.",
+      "Level: The Intensity. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A passionate Salentine local who balances the ritual gravity of the past with the festive energy of the present."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but grounded, reflecting a serious, ritualistic peasant attitude.",
+      "Arms are often raised or used to manipulate a handkerchief; fingers may mimic knives in male duels.",
+      "Generally stable, with energy directed into the limbs and feet."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Continuous triplets with heavy accents on the first beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner.",
+      "Step 2: The Duel: For male dancers, use fingers to simulate knife-fighting movements.",
+      "Drill: Increasing step speed to match the violin"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pizzica Scherma: A stylized duel between two men using hand gestures to represent knives.",
+      "The Handkerchief Invite: Waving a white cloth to animate the partner and define the dance space.",
+      "Drill: Incorporating mimetic arm gestures"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'scherma' finger-knife duel"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid physical contact with the partner unless there is high familiarity; avoid overly 'balletic' or 'flamenco' postures in traditional contexts."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion.",
+      "For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Danced in a 'round' or face-to-face as a couple, moving in circular paths."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Sustaining the frantic tempo.",
+      "Pizzica belongs to the broader family of Southern Italian tarantellas.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": "6/8",
+  "rhythm_pattern": "Continuous triplets with heavy accents on the first beat.",
+  "instruments": [
+   "Tamburello",
+   "Violin",
+   "Organetto",
+   "Chitarra battente",
+   "Cupa cupa"
+  ],
+  "vocal_style": "Sung in Salentine dialect, often high-pitched and energetic.",
+  "musical_form": "Repetitive strophic cycles that increase in intensity.",
+  "mood": [
+   "hypnotic",
+   "frenetic",
+   "therapeutic",
+   "festive"
+  ],
+  "sound_description": "A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody.",
+  "listen_before_composing": [
+   "Pizzica Tarantata — Luigi Stifani",
+   "Notte della Taranta Live — Various Artists",
+   "Focu d'amore — Canzoniere Grecanico Salentino (2010)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Pizzica (Italy). Meter 6/8. Tempo about 140 bpm. Rhythm pattern: Continuous triplets with heavy accents on the first beat.. Instruments: Tamburello, Violin, Organetto, Chitarra battente, Cupa cupa. Vocal style: Sung in Salentine dialect, often high-pitched and energetic.. Form: Repetitive strophic cycles that increase in intensity.. Mood: hypnotic, frenetic, therapeutic, festive. It should sound like this: A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "qgCPIAHME8s",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historically performed in domestic courtyards or during field work, the dance now takes place in public squares and festival stages. Traditional elements include the use of 'zagaredde' (colored ribbons) and floral blankets during healing rituals. Dancers often use a white handkerchief to signal to their partner.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADanza_delle_spade.JPG",
+    "https://commons.wikimedia.org/wiki/File%3APizzica_2007.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABrindisi_e_pizzica.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Danza_delle_spade.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Danza_delle_spade.JPG/1280px-Danza_delle_spade.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Salento81 / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADanza_delle_spade.JPG",
+    "description": "Danza delle spade a Torrepaduli di Ruffano (LE)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Pizzica_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Pizzica_2007.jpg/1280px-Pizzica_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Bruna Sardelli / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APizzica_2007.jpg",
+    "description": "due danzatori di pizzica durante un concerto dei Taricata"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Brindisi_e_pizzica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Brindisi_e_pizzica.jpg/1280px-Brindisi_e_pizzica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Whydigitalphoto / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABrindisi_e_pizzica.jpg",
+    "description": "Due ballerini di pizzica di fronte alla Cattedrale di Brindisi"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Pizzica_dance_in_Puglia.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Pizzica_dance_in_Puglia.jpg",
+    "attribution": "\"Pizzica dance in Puglia\" by Clamend is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. Source: https://commons.wikimedia.org/w/index.php?curid=146645037",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/w/index.php?curid=146645037",
+    "description": ""
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The spinning tamburello",
+   "White handkerchiefs snapping in the air",
+   "Dust rising from feet on dry earth",
+   "Red and blue 'zagaredde' ribbons"
+  ],
+  "costume_notes": "Historically performed in domestic courtyards or during field work, the dance now takes place in public squares and festival stages. Traditional elements include the use of 'zagaredde' (colored ribbons) and floral blankets during healing rituals. Dancers often use a white handkerchief to signal to their partner.",
+  "setting_notes": "Pizzica was both a 'ludic' dance for festive conviviality and a 'therapeutic' ritual for the tarantati. It represents themes of courtship, social solidarity, and the symbolic expulsion of 'poison'—whether literal venom or psychological distress.",
+  "map": {
+   "country": "Italy",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pizzica",
+  "https://www.wikidata.org/wiki/Q2036172",
+  "https://it.wikipedia.org/wiki/Pizzica",
+  "https://fr.wikipedia.org/wiki/Pizzica",
+  "https://de.wikipedia.org/wiki/Pizzica"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "2629257daddb1d78f2fb3d37928223f7352ae9c84450f5f40d9e90b57dc56e1f",
+ "hero_checked": "pass"
+}

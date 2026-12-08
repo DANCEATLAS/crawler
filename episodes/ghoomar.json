@@ -2,7 +2,7 @@
  "slug": "ghoomar",
  "name": "Ghoomar",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:08Z",
+ "built_at": "2026-12-08T23:40:51Z",
  "researched_at": "2026-12-02T07:41:36Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -68,7 +68,7 @@
      "This is Ghoomar. Historical to modern."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (OXjyeKwXp3o)",
      "Title card: Ghoomar · India · Historical to modern"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Ghoomna."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (OXjyeKwXp3o)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
@@ -269,7 +269,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "OXjyeKwXp3o",
+   "checked_by_vision_model": true,
+   "title": "Season Five -- Ghoomar | Choreography by Swati Tiwari | Instagram: @bostonbollywood"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -349,26 +353,32 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front",
-   "tempo progression: slow",
+   "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
-   "say the count before the move",
-   "name the body part, then the direction",
-   "one correction at a time"
+   "ghoomar",
+   "ghoomar ghoome"
   ],
   "common_mistakes": [],
   "segment_order": [
+   "full_demo",
    "intro",
-   "breakdown"
+   "breakdown",
+   "follow_along"
   ],
   "steps_as_taught": [
+   {
+    "name": "Ghoomar step",
+    "counts": "",
+    "description": "A circular, twirling movement with arms raised and skirt flaring."
+   },
    {
     "name": "Step 1",
     "counts": "1-2-3-4",
@@ -404,8 +414,7 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to",
-  "a hero video"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Ghoomar",
@@ -415,6 +424,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "2b7a016e675bc294380320f75564df0de800bd374a5ba2412f6d1647a4469cc4",
- "hero_checked": "fail"
+ "input_fingerprint": "3668b403ba0a9bc9a4a6f87e94050ed58cf107c2bc495475768345964fce76fd",
+ "hero_checked": "pass"
 }

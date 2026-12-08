@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:11:30Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Garifuna Charikawi dance featuring masked performers and rhythmic movement",
+    "why": "The video features masked dancers and rhythmic movement consistent with the traditional Garifuna Charikawi mimed dance, despite the informal setting.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

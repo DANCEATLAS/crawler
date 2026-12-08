@@ -1,13 +1,60 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Fluid and synchronized movements; hand gestures and clapping (cobo)",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "Lines or complex alignments; musicians seated in a circle on the ground",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Dancers may be seated or standing",
+      "partnering": "Rarely mixed; performed exclusively by men or women",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "Men's dances are dynamic and athletic; women's dances emphasize control and harmony",
+      "what_to_avoid": "Fusions of movements between different meke that lack cultural sense, and over-simplification for tourists ignorant of iTaukei culture."
+    },
+    "music_profile": {
+      "instruments": [
+        "lali (wooden idiophones)",
+        "derua (bamboo idiophones)",
+        "long wooden sticks",
+        "hand clapping (cobo)"
+      ],
+      "meter": "ternary",
+      "mood_keywords": [
+        "narrative",
+        "poetic",
+        "ceremonial",
+        "dynamic"
+      ],
+      "musical_form": "Harmonic organization based on seconds and fifths in ancient styles; triades in modern styles",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythm matched to the syllabic organization of sung texts",
+      "sound_description": "Static harmonic framework featuring seconds and fifths, accompanied by wooden lali percussions, bamboo derua, and hand claps following ternary syllable rhythms.",
+      "tempo_bpm": "",
+      "vocal_style": "laga (leading part), tagica (slightly delayed higher harmony), and druku (bass choir)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Lines or complex alignments for dancers; vakatara musicians seated in a circle on the ground",
+      "level_notes": "Men's dances are dynamic and athletic; women's dances emphasize control and harmony.",
+      "rhythm": "Ternary rhythm coordinated with sung syllable organization"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2941a2a70b652b82d32eb4ee1af8a4a845dd6a92a8f8f9c6bf47177b184d5ea6",
+  "fingerprint": "7759597fab38844dfc7ba7395e4f19bc8cc1fbe809576e4482e3d15fb7e8dc69",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +62,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the exact step-by-step footwork counts and posture alignments for matana performances? Evidence needed: Detailed Fijian dance ethnographies or master instructor manuals."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +91,18 @@
   ],
   "music_options": [],
   "name": "Meke",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a83401fcde56da37",
+      "next_evidence": "Detailed Fijian dance ethnographies or master instructor manuals.",
+      "question": "What are the exact step-by-step footwork counts and posture alignments for matana performances?",
+      "source": "https://fr.wikipedia.org/wiki/Meke",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for precise digital instruction and teaching frameworks."
+    }
+  ],
+  "research_file": "research_results/meke.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +114,9 @@
   "slug": "meke",
   "sources": [
     "https://en.wikipedia.org/wiki/Meke",
-    "https://www.fijitimes.com.fj/deities-dreams-and-traditional-dances/"
+    "https://www.wikidata.org/wiki/Q6810549",
+    "https://fr.wikipedia.org/wiki/Meke"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

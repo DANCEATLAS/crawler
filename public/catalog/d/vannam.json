@@ -384,32 +384,248 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "UHzZmSpdA2g",
+   "url": "https://www.youtube.com/watch?v=UHzZmSpdA2g",
+   "title": "Sawula Wannama (සැවුලා වන්නම ) - [Dancing Lesson E01] - Sandarashmi Naveesha",
+   "channel": "Sandarashmi Naveesha",
+   "analysed_on": "2026-12-08",
+   "level": "intermediate",
+   "language": "Sinhala",
+   "counting_scheme": "the teacher uses a rhythmic counting scheme, often repeating",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "other",
+     "note": "The teacher introduces the dance, including the rhythm and the drum beat."
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "full_demo",
+     "note": "The teacher performs the dance, showcasing the steps and movements."
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the dance into smaller segments, explaining each step."
+    },
+    {
+     "t": "1:05",
+     "seconds": 65,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    },
+    {
+     "t": "1:57",
+     "seconds": 117,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    },
+    {
+     "t": "2:47",
+     "seconds": 167,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    },
+    {
+     "t": "3:36",
+     "seconds": 216,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    },
+    {
+     "t": "4:36",
+     "seconds": 276,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    },
+    {
+     "t": "4:50",
+     "seconds": 290,
+     "segment": "breakdown",
+     "note": "The teacher continues to break down the dance, focusing on specific movements."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Tanam",
+     "counts": "2+4",
+     "description": "A foundational step involving rhythmic movements and gestures."
+    },
+    {
+     "name": "1 wana mathraya",
+     "counts": "2+4",
+     "description": "The first segment of the dance, focusing on specific rhythmic patterns."
+    },
+    {
+     "name": "1 wana kaviya",
+     "counts": "2+4",
+     "description": "The first verse of the dance, incorporating narrative elements."
+    },
+    {
+     "name": "2 wana mathraya",
+     "counts": "2+4",
+     "description": "The second segment of the dance, building on the previous steps."
+    },
+    {
+     "name": "2 wana kaviya",
+     "counts": "2+4",
+     "description": "The second verse of the dance, continuing the narrative."
+    },
+    {
+     "name": "3 wana mathraya",
+     "counts": "2+4",
+     "description": "The third segment of the dance, introducing new movements."
+    },
+    {
+     "name": "3 wana kaviya",
+     "counts": "2+4",
+     "description": "The third verse of the dance, further developing the narrative."
+    },
+    {
+     "name": "4 wana mathraya",
+     "counts": "2+4",
+     "description": "The fourth segment of the dance, adding complexity to the routine."
+    },
+    {
+     "name": "4 wana kaviya",
+     "counts": "2+4",
+     "description": "The fourth verse of the dance, concluding the narrative."
+    },
+    {
+     "name": "Kasthirama",
+     "counts": "2+4",
+     "description": "A specific sequence of steps, often used as a transition or a highlight."
+    },
+    {
+     "name": "Seerumaruwa",
+     "counts": "2+4",
+     "description": "A sequence of steps involving precise footwork and body movements."
+    },
+    {
+     "name": "Adawwa",
+     "counts": "2+4",
+     "description": "A final sequence of steps, bringing the dance to a close."
+    }
+   ],
+   "cues": [
+    "Tam tam dana tanam",
+    "Kunda gachi gata",
+    "Taku taku tari kitta"
+   ],
+   "teacher_style": "The teacher demonstrates the dance steps in a clear, structured manner, focusing on precise movements and rhythmic patterns. She provides visual cues through her performance, allowing students to follow along with the choreography.",
+   "distinctive_method": "The teacher uses a combination of rhythmic chanting and visual demonstration to teach the dance steps, which is a traditional approach in Kandyan dance.",
+   "what_works": [
+    "The teacher's clear demonstration and structured breakdown of the dance steps make it easy to follow."
+   ],
+   "what_hinders": [
+    "The lack of verbal explanations for the movements might make it challenging for beginners to understand the nuances of the dance."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher presents the rhythm and drum beat on the screen.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 12,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "The teacher performs the Tanam step, demonstrating the rhythmic movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The teacher breaks down the 1 wana mathraya step, showing the footwork and arm movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 106,
+     "end_s": 116,
+     "topic": "movement",
+     "observation": "The teacher performs the 1 wana kaviya step, incorporating narrative gestures.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 404,
+     "end_s": 414,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Kasthirama step, focusing on the rhythmic footwork.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 437,
+     "end_s": 447,
+     "topic": "movement",
+     "observation": "The teacher performs the Seerumaruwa step, showcasing the precise movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "wv5qKYpeqJc",
@@ -474,6 +690,6 @@
   "polished": false,
   "file": "episodes/vannam.json"
  },
- "fingerprint": "b35f790b9d65e724",
- "updated": "2026-12-05"
+ "fingerprint": "eeaa672c68f7f6c5",
+ "updated": "2026-12-08"
 }

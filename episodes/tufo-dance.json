@@ -2,7 +2,7 @@
  "slug": "tufo-dance",
  "name": "Tufo",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:09Z",
+ "built_at": "2026-12-08T23:40:52Z",
  "researched_at": "2026-12-02T03:45:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Tufo. 1930s to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (VF5wbGJ83MU)",
      "Title card: Tufo · Mozambique · 1930s to present"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Kneeling Torso Sway."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (VF5wbGJ83MU)",
      "Captions name each signature move as it appears",
      "Formation: Groups of 15-20 women in a collective formation"
     ],
@@ -722,7 +722,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "VF5wbGJ83MU",
+   "checked_by_vision_model": true,
+   "title": "Tufo Da Machaka"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -769,8 +773,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "218 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 218,
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -808,7 +812,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "two or more connections"
@@ -821,6 +824,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c2dd7172eec7d54327b3aafa448f74724218c016a8bb5e48401f2e64b511c1e4",
- "hero_checked": null
+ "input_fingerprint": "1d2161d74d08e9e5f6308e2a242d95678f4b7ab3c675dda574226338ba73b823",
+ "hero_checked": "pass"
 }

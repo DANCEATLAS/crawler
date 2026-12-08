@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Riding the 1960s Beat: The Pony Craze
 NARRATION: This is Pony. 1960s.
-ON SCREEN: Hero video, first 10 seconds (zUBdrL09hqo)
+ON SCREEN: Hero video, first 10 seconds (9FoM9JHXCWQ)
 ON SCREEN: Title card: Pony · United States · 1960s
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: The dancer attempts to look as if riding a horse.
 NARRATION: The beat is 1&2, 3&4.
 NARRATION: Dancers keep their feet comfortably together while executing arm and hand motions.
 NARRATION: Watch for Horse-riding bounce.
-ON SCREEN: Hero video full screen, 30–45 s (zUBdrL09hqo)
+ON SCREEN: Hero video full screen, 30–45 s (9FoM9JHXCWQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples generally face each other without touching; open floor with no line-of-dance; turns and chase positions allowed.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -314,7 +314,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Social dance halls and party settings. Later television and stage performances featured mid-century early 1960s outfits and hairstyles.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'zUBdrL09hqo', 'checked_by_vision_model': False, 'title': 'American Dad! Pony Dance Scene'}
+Hero video: {'youtube_id': '9FoM9JHXCWQ', 'checked_by_vision_model': False, 'title': 'MAGIC MIKE XXL - Pony - Oficial Warner Bros. Pictures'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Early 1960s outfits and hairstyles, Bouncing silhouettes mimicking horse riding, Couples facing each other on a dance floor without touching
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
+Source: 146 tutorial(s) of the street-urban family studied · videos studied: 146
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
+Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; here we go; anchor in place; lock your arms; dab; side step
 
 Sources (5): https://en.wikipedia.org/wiki/Pony_Time; https://www.wikidata.org/wiki/Q17000192; https://archive.org/details/childrensliterat0000curr; https://archive.org/details/rockymountainwon00mill; https://archive.org/details/folkstoriesfable0000unse

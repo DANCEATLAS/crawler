@@ -1,13 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "complex prop juggling",
+          "long continuous marching without breaks"
+        ],
+        "counts": "Simple 4-count march.",
+        "duration_minutes": "15",
+        "game_version": "A call-and-response rhythm game using handheld percussion and a simulated parade march."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "rapid turns",
+          "heavy jumps",
+          "overexertion of knees and wrists"
+        ],
+        "counts": "4/4 or 2/2 steady counts.",
+        "seated_version": "Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements.",
+        "standing_version": "Gentle supported marching in place with reduced tempo and range.",
+        "tempo_and_range": "Reduced tempo, minimal lower body extension."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "expressive use of arms, hands, and props by stock characters including fans, brooms, and herb bags",
+      "difficulty": "intermediate",
+      "footwork": "improvised steps to suit the energetic rhythm of the comparsa",
+      "formation_and_space": "parading in street formations (llamadas) with drummers in rows (cuerda) and dancers alongside",
+      "hips_and_torso": "energetic torso and hip movements reflecting African-derived dance patterns",
+      "levels_and_jumps": "upright marching and dynamic street level movement",
+      "partnering": "solo or group parade formations rather than closed-couple partnering",
+      "posture": "energetic, upright posture with upper body engaged in marching or dynamic improvised movement",
+      "signature_moves": [
+        {
+          "description": "extraordinary feats of juggling and balance performed with a broom by the escobero",
+          "name": "Escobero juggling"
+        }
+      ],
+      "tempo_feel": "lively marching tempo",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "chico",
+        "repique",
+        "piano"
+      ],
+      "meter": "2/2 or 4/4",
+      "mood_keywords": [
+        "vibrant",
+        "energetic",
+        "celebratory",
+        "percussive"
+      ],
+      "musical_form": "call and response",
+      "reference_recordings": [
+        {
+          "artist": "Eduardo Mateo",
+          "title": "Candombe"
+        }
+      ],
+      "rhythm_pattern": "3-2 clave",
+      "sound_description": "Polyrythmic interplay of barrel-shaped tamboriles (chico, repique, piano) struck with one stick and one hand, featuring a 3-2 clave and skin tones warmed over open street fires.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "solo, responsorial, antiphonal or in group unison"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Steady forward marching step aligned with the pulse",
+        "Improvised weight shifts responding to the repique drum",
+        "Upright torso carriage with coordinated arm swings"
+      ],
+      "formation": "Parading comparsa rows with drummers in a cuerda and dancers alongside",
+      "level_notes": "Intermediate level focusing on rhythmic synchronization and expressive upper-body freedom.",
+      "rhythm": "3-2 clave underlying a 2/2 or 4/4 polyrhythmic meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b45010faf0a059d45757e1d91203c9ff5ae912f9fcb02d64ab8782a971dbbd0a",
+  "fingerprint": "c94b6883f66da7cddbe77ed9baa1b23aa5f4c6baf324a997184dc1d6880f4ca8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +92,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise footwork step counts for stock characters during street comparsa parades? Evidence needed: Field ethnographies of Montevidean comparsa choreographies."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +121,18 @@
   ],
   "music_options": [],
   "name": "Candombe",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f3fed40ad4a183bf",
+      "next_evidence": "Field ethnographies of Montevidean comparsa choreographies.",
+      "question": "What are the precise footwork step counts for stock characters during street comparsa parades?",
+      "source": "https://en.wikipedia.org/wiki/Candombe",
+      "status": "candidate_unreviewed",
+      "why_needed": "To enable accurate interactive teaching units for step-by-step learning."
+    }
+  ],
+  "research_file": "research_results/candombe.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +144,13 @@
   "slug": "candombe",
   "sources": [
     "https://en.wikipedia.org/wiki/Candombe",
-    "https://turismo.buenosaires.gob.ar/en/article/discover-rhythm-city%E2%80%99s-roots"
+    "https://www.wikidata.org/wiki/Q1033073",
+    "https://es.wikipedia.org/wiki/Candombe",
+    "https://fr.wikipedia.org/wiki/Candombe",
+    "https://pt.wikipedia.org/wiki/Candombe",
+    "https://de.wikipedia.org/wiki/Candombe",
+    "https://ich.unesco.org/en/RL/00182"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -2,15 +2,15 @@
  "contract": "da_crossref_v1",
  "what_this_is": "For each dance, statements compared across witnesses that do not depend on each other, by rule. counted: how teachers of different channels count the dance aloud (what they say, not the meter). tempo: how fast its music is, by the dance's research and by the measured tempo of recordings offered for it. held is true when at least two witnesses agree and outnumber those who say otherwise; say_otherwise names the dissent. One witness is not a conclusion.",
  "counts": {
-  "dances_whose_teachers_count_aloud": 288,
+  "dances_whose_teachers_count_aloud": 296,
   "counted_and_held_by_two_teachers": 72,
-  "counted_by_one_teacher_waiting_for_a_second": 205,
+  "counted_by_one_teacher_waiting_for_a_second": 213,
   "counted_and_the_teachers_do_not_agree": 11,
   "counted_held_with_a_teacher_who_says_otherwise": 4,
-  "dances_with_a_tempo_from_the_research_or_a_measure": 191,
-  "tempo_held_by_two_witnesses": 19,
-  "tempo_with_one_witness_waiting_for_a_second": 157,
-  "tempo_where_the_measure_says_otherwise": 15
+  "dances_with_a_tempo_from_the_research_or_a_measure": 199,
+  "tempo_held_by_two_witnesses": 20,
+  "tempo_with_one_witness_waiting_for_a_second": 163,
+  "tempo_where_the_measure_says_otherwise": 16
  },
  "dances": {
   "abakua": {
@@ -269,31 +269,6 @@
     "say_otherwise": []
    },
    "name": "An Dro"
-  },
-  "animal-dance": {
-   "counted": {
-    "says": "teachers count it aloud to two, four or eight",
-    "count": 8,
-    "held_by": 2,
-    "against": 0,
-    "held": true,
-    "witnesses": [
-     {
-      "teacher": "Gustavo Krystal Dance",
-      "lesson": "gHkV4E5J1lM",
-      "says": "5-6-7-8 / 1-and-a-2-and-a",
-      "count": 8
-     },
-     {
-      "teacher": "Jessy🌙",
-      "lesson": "2IuNdyPk8aI",
-      "says": "5-6-7-8 / 1-2-and-3-4-5-6-and-7-8",
-      "count": 8
-     }
-    ],
-    "say_otherwise": []
-   },
-   "name": "Animal dance"
   },
   "argentine-cumbia": {
    "tempo": {
@@ -847,6 +822,22 @@
    "name": "Bambuco"
   },
   "bandari-dance": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "shamiramdance",
+      "lesson": "Z1kVxUIUYRc",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 100-130",
     "beats_a_minute": [
@@ -1463,25 +1454,6 @@
    },
    "name": "Bomba del Chota"
   },
-  "bondar": {
-   "counted": {
-    "says": "teachers count it aloud to two, four or eight",
-    "count": 8,
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "witnesses": [
-     {
-      "teacher": "Nataliya Bondar-Shelest",
-      "lesson": "ihm_JKGb_Ao",
-      "says": "1-2-3-4-5-6-7-8",
-      "count": 8
-     }
-    ],
-    "say_otherwise": []
-   },
-   "name": "Bondar"
-  },
   "boogie-woogie": {
    "tempo": {
     "says": "its music runs at 28-52 mpm (measures per minute)",
@@ -1514,6 +1486,22 @@
    "name": "Boogie-woogie"
   },
   "bossa-nova": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Linedancekelowna",
+      "lesson": "7YFw6YrNCDA",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 60",
     "beats_a_minute": [
@@ -1532,15 +1520,33 @@
       "recording": "5dfca6e0-fdeb-4767-8bd1-128dca46b3cb",
       "named_by": "research",
       "how": "at half"
+     },
+     {
+      "bpm": 126.0,
+      "performer": "João Gilberto",
+      "title": "Garota de Ipanema",
+      "recording": "6b9855bf-7ee5-45cb-92bd-34f66c318945",
+      "named_by": "catalogues",
+      "how": "at half"
      }
     ],
     "measured": [
-     120.1
+     120.1,
+     126.0,
+     153.6
     ],
-    "held_by": 2,
-    "against": 0,
+    "held_by": 3,
+    "against": 1,
     "held": true,
-    "say_otherwise": []
+    "say_otherwise": [
+     {
+      "bpm": 153.6,
+      "performer": "Stan Getz",
+      "title": "Samba de uma nota só",
+      "recording": "48624a29-35d2-451c-ada7-6ed73e072b7f",
+      "named_by": "catalogues"
+     }
+    ]
    },
    "name": "Bossa Nova"
   },
@@ -2959,10 +2965,14 @@
      }
     ],
     "measured": [
-     97.7
+     92.0,
+     93.9,
+     97.7,
+     110.0,
+     115.8
     ],
     "held_by": 1,
-    "against": 1,
+    "against": 5,
     "held": false,
     "say_otherwise": [
      {
@@ -2971,6 +2981,27 @@
       "title": "Cumbia sobre el mar",
       "recording": "457e5e59-64ba-4df9-b2f1-b0cc2a3b9cd5",
       "named_by": "research"
+     },
+     {
+      "bpm": 115.8,
+      "performer": "A.B. Quintanilla III & Kumbia Kings",
+      "title": "Pachuco",
+      "recording": "d5e374e3-dea7-4046-be8e-25e9e0389dd1",
+      "named_by": "catalogues"
+     },
+     {
+      "bpm": 93.9,
+      "performer": "AB Quintanilla & Kumbia All Starz & Flex",
+      "title": "Por ti baby",
+      "recording": "57e56b88-256b-4ce8-94ae-e0be71880493",
+      "named_by": "catalogues"
+     },
+     {
+      "bpm": 92.0,
+      "performer": "Américo",
+      "title": "Que levante la mano",
+      "recording": "d21a65fa-7287-41ea-8ee0-950a83ab801c",
+      "named_by": "catalogues"
      }
     ]
    },
@@ -3009,12 +3040,49 @@
      {
       "who": "the dance's research",
       "says": "80-110"
+     },
+     {
+      "bpm": 115.8,
+      "performer": "A.B. Quintanilla III & Kumbia Kings",
+      "title": "Pachuco",
+      "recording": "d5e374e3-dea7-4046-be8e-25e9e0389dd1",
+      "named_by": "catalogues",
+      "how": "as measured"
+     },
+     {
+      "bpm": 93.9,
+      "performer": "AB Quintanilla & Kumbia All Starz & Flex",
+      "title": "Por ti baby",
+      "recording": "57e56b88-256b-4ce8-94ae-e0be71880493",
+      "named_by": "catalogues",
+      "how": "as measured"
+     },
+     {
+      "bpm": 92.0,
+      "performer": "Américo",
+      "title": "Que levante la mano",
+      "recording": "d21a65fa-7287-41ea-8ee0-950a83ab801c",
+      "named_by": "catalogues",
+      "how": "as measured"
+     },
+     {
+      "bpm": 110.0,
+      "performer": "A.B. Quintanilla III & Kumbia All Starz",
+      "title": "Chiquilla",
+      "recording": "4c188382-eb95-43f4-9ae3-ebb8fe02f468",
+      "named_by": "catalogues",
+      "how": "as measured"
      }
     ],
-    "measured": [],
-    "held_by": 1,
+    "measured": [
+     92.0,
+     93.9,
+     110.0,
+     115.8
+    ],
+    "held_by": 5,
     "against": 0,
-    "held": false,
+    "held": true,
     "say_otherwise": []
    },
    "name": "Cumbia (Colombia)"
@@ -3154,27 +3222,52 @@
     "say_otherwise": []
    },
    "tempo": {
-    "says": "its music runs at about 82 beats a minute (or half, or double)",
+    "says": "its music runs at about 112 beats a minute (or half, or double)",
     "beats_a_minute": [
-     76,
-     89
+     103,
+     121
     ],
     "witnesses": [
+     {
+      "bpm": 106.8,
+      "performer": "Ne‐Yo & Bebe Rexha & Stefflon Don",
+      "title": "Push Back",
+      "recording": "f8e77ef1-9e7f-4693-b9f3-6cd3adb5f466",
+      "named_by": "catalogues"
+     },
+     {
+      "bpm": 118.0,
+      "performer": "Seeed",
+      "title": "Ding",
+      "recording": "13c35b19-9588-4764-a94e-b095e4b51df9",
+      "named_by": "catalogues"
+     }
+    ],
+    "measured": [
+     106.8,
+     118.0,
+     129.9,
+     164.7
+    ],
+    "held_by": 2,
+    "against": 2,
+    "held": false,
+    "say_otherwise": [
      {
       "bpm": 164.7,
       "performer": "Wayne Smith",
       "title": "Under Me Sleng Teng",
       "recording": "d5cc1086-e4c7-4ea0-bf59-4361f9e3dbd7",
       "named_by": "research"
+     },
+     {
+      "bpm": 129.9,
+      "performer": "Major Lazer",
+      "title": "Aerosol Can (Iambenji remix)",
+      "recording": "2f07bde6-0444-46f5-8496-955075ddc200",
+      "named_by": "catalogues"
      }
-    ],
-    "measured": [
-     164.7
-    ],
-    "held_by": 1,
-    "against": 0,
-    "held": false,
-    "say_otherwise": []
+    ]
    },
    "name": "Dancehall"
   },
@@ -3918,6 +4011,27 @@
    },
    "name": "French Cancan"
   },
+  "frevo": {
+   "tempo": {
+    "says": "its music runs at 150",
+    "beats_a_minute": [
+     150,
+     150
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "150"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Frevo"
+  },
   "funana": {
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -4024,6 +4138,25 @@
     "say_otherwise": []
    },
    "name": "Garrotín"
+  },
+  "gato-artform": {
+   "counted": {
+    "says": "teachers count it aloud to five",
+    "count": 5,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Canal Siete",
+      "lesson": "rPWb_49dOPU",
+      "says": "1-2-3 / 1-2-3-4-5",
+      "count": 5
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Gato (artform)"
   },
   "gay-gordons": {
    "counted": {
@@ -4153,6 +4286,25 @@
    },
    "name": "Gloving"
   },
+  "go-go-dancing": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Nicole Cole",
+      "lesson": "nbXqJ8-5ipo",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "go-go dancing"
+  },
   "goralski": {
    "counted": {
     "says": "teachers count it aloud to three or six",
@@ -4209,6 +4361,27 @@
     "say_otherwise": []
    },
    "name": "Grass dance"
+  },
+  "guaracha": {
+   "tempo": {
+    "says": "its music runs at 180",
+    "beats_a_minute": [
+     180,
+     180
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "180"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Guaracha"
   },
   "gumboot-dance": {
    "counted": {
@@ -4632,6 +4805,25 @@
     "say_otherwise": []
    },
    "name": "Hornpipe"
+  },
+  "horos": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 7,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Ira Weisburd",
+      "lesson": "qVm2ACdwajo",
+      "says": "1-2-3-4 / 1-2 / 1-2-3-4-5-6-7",
+      "count": 7
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Horos"
   },
   "house-dance": {
    "counted": {
@@ -5198,6 +5390,25 @@
     "say_otherwise": []
    },
    "name": "Jive"
+  },
+  "jota": {
+   "counted": {
+    "says": "teachers count it aloud to three or six",
+    "count": 3,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "ALADANZA educación y tradición",
+      "lesson": "4NGkg7leVP8",
+      "says": "1-2-3 y patada",
+      "count": 3
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Jota"
   },
   "jota-aragonesa": {
    "counted": {
@@ -5872,6 +6083,25 @@
    },
    "name": "Lezim"
   },
+  "likok-pulo": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Rampoe UGM",
+      "lesson": "WwuB1UvWEF0",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Likok Pulo"
+  },
   "lilin-dance": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -5890,6 +6120,27 @@
     "say_otherwise": []
    },
    "name": "Lilin dance"
+  },
+  "limbo-dance": {
+   "tempo": {
+    "says": "its music runs at 100",
+    "beats_a_minute": [
+     100,
+     100
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "100"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Limbo (dance)"
   },
   "lindy-hop": {
    "tempo": {
@@ -5994,6 +6245,27 @@
     "say_otherwise": []
    },
    "name": "Line dance"
+  },
+  "lion-dance": {
+   "tempo": {
+    "says": "its music runs at Variable (80-160 BPM)",
+    "beats_a_minute": [
+     80,
+     160
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "Variable (80-160 BPM)"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Lion Dance"
   },
   "litefeet": {
    "counted": {
@@ -6115,6 +6387,27 @@
     "say_otherwise": []
    },
    "name": "Lyrical dance"
+  },
+  "macarena-dance": {
+   "tempo": {
+    "says": "its music runs at 103",
+    "beats_a_minute": [
+     103,
+     103
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "103"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Macarena (dance)"
   },
   "madison": {
    "counted": {
@@ -6268,6 +6561,25 @@
     ]
    },
    "name": "Mambo"
+  },
+  "mambo-dance": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 4,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Howcast",
+      "lesson": "--jqOdifXrw",
+      "says": "1-2-3-4",
+      "count": 4
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Mambo (dance)"
   },
   "mangambeu": {
    "tempo": {
@@ -6634,6 +6946,27 @@
     "say_otherwise": []
    },
    "name": "morna"
+  },
+  "morris-dance": {
+   "tempo": {
+    "says": "its music runs at 110",
+    "beats_a_minute": [
+     110,
+     110
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "110"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Morris dance"
   },
   "moshing": {
    "counted": {
@@ -7301,6 +7634,27 @@
    },
    "name": "Petrunino Horo"
   },
+  "pizzica": {
+   "tempo": {
+    "says": "its music runs at 140",
+    "beats_a_minute": [
+     140,
+     140
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "140"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Pizzica"
+  },
   "plena": {
    "tempo": {
     "says": "its music runs at 90-120",
@@ -7505,6 +7859,27 @@
     "say_otherwise": []
    },
    "name": "Popping"
+  },
+  "porro": {
+   "tempo": {
+    "says": "its music runs at 90-120",
+    "beats_a_minute": [
+     90,
+     120
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "90-120"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Porro"
   },
   "progressive-double-two": {
    "counted": {
@@ -9653,6 +10028,22 @@
    "name": "Traditional Square Dance"
   },
   "tranky-doo": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Laura Glaess",
+      "lesson": "ynpK9Jf1dMU",
+      "says": "5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 140",
     "beats_a_minute": [
@@ -10379,6 +10770,22 @@
    "name": "Xibelani"
   },
   "yablochko": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "ЛРЦНК им. К.С. Мазлумяна",
+      "lesson": "d9SX54oi_xo",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 120",
     "beats_a_minute": [
@@ -10479,13 +10886,19 @@
    "counted": {
     "says": "teachers count it aloud to nine",
     "count": 9,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "GREEK S DANCE",
       "lesson": "0aXZqG7M4uA",
+      "says": "1-2-3-4-5-6-7-8-9",
+      "count": 9
+     },
+     {
+      "teacher": "Χριστούγεννα Ηλιούπολη 2020",
+      "lesson": "phzD_CBCzmQ",
       "says": "1-2-3-4-5-6-7-8-9",
       "count": 9
      }

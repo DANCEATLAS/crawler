@@ -48,5 +48,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:08:50Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A traditional Romanian folk dance performance by a dance ensemble.",
+    "why": "The video shows a traditional Romanian folk dance performed by an ensemble in traditional costume, which is consistent with the regional folk dance tradition.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

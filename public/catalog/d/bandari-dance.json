@@ -331,24 +331,143 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "Z1kVxUIUYRc",
+   "url": "https://www.youtube.com/watch?v=Z1kVxUIUYRc",
+   "title": "Persian/Iranian Bandari Dance Tutorial | \"Bigharar\" | معین - بیقرار",
+   "channel": "shamiramdance",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teachers perform the full dance routine to music."
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the dance style."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "breakdown",
+     "note": "The teachers break down the steps without music."
+    },
+    {
+     "t": "4:01",
+     "seconds": 241,
+     "segment": "music_practice",
+     "note": "The teachers practice the steps with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Cross & Hip Drop, Cross & Shoulder Roll",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping across and bouncing with hip drops and shoulder rolls; hands on hips and head crown, alternating sides",
+     "t": "1:27",
+     "seconds": 87
+    },
+    {
+     "name": "Show Me Your Ring & Side Steps",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping side to side while lifting and lowering hips; one hand on crown looking at ring, other hand on hip",
+     "t": "2:20",
+     "seconds": 140
+    },
+    {
+     "name": "Tambourine Side Steps & Turn",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping side to side and turning in place; shaking tambourine hands overhead and turning",
+     "t": "3:45",
+     "seconds": 225
+    }
+   ],
+   "cues": [
+    "Tambourine hands down, up, side",
+    "Cross and hip drop, cross and shoulder roll",
+    "Show me your ring and side steps",
+    "Tambourine side steps and turn"
+   ],
+   "images": [
+    "The hand movements represent playing tambourines."
+   ],
+   "common_mistakes": [
+    "The teacher emphasizes that the hip movement is not just walking, but lifting the hip."
+   ],
+   "teacher_style": "The teacher explains the steps clearly and breaks them down into manageable segments. She demonstrates the movements from the front, ensuring the students can follow along easily.",
+   "distinctive_method": "The teacher uses a specific, repetitive, and clear breakdown method, focusing on individual steps before combining them with music.",
+   "what_works": [
+    "Clear breakdown of steps",
+    "Repetition of steps",
+    "Demonstration with music"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teachers perform the full dance routine to music.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 55,
+     "end_s": 65,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the steps without music.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 401,
+     "end_s": 410,
+     "topic": "movement",
+     "observation": "The teachers practice the steps with music.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.75,
+    "from_s": 35,
+    "to_s": 515,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -358,6 +477,6 @@
   "polished": false,
   "file": "episodes/bandari-dance.json"
  },
- "fingerprint": "3d60456a7d7e3b4a",
+ "fingerprint": "175056938b0100e5",
  "updated": "2026-12-08"
 }

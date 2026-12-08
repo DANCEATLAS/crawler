@@ -32,13 +32,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/James_Makubuya",
   "wikidata_qid": "Q16212968",
   "unesco": false,
-  "hero_video_youtube_id": "62RyjZbBYGw",
+  "hero_video_youtube_id": "XYaUI14rTa0",
   "video_stack": [
    {
-    "youtube_id": "62RyjZbBYGw",
+    "youtube_id": "XYaUI14rTa0",
     "role": "hero",
-    "title": "Lovers of Akogo Atena please enjoy the original Emali song here by Mzee Atude",
-    "channel": "Akogo Festival",
+    "title": "UGANDA: 9 Most Amazing African Traditional Dances",
+    "channel": "ohAFRO",
+    "hd": true
+   },
+   {
+    "youtube_id": "KQ6-loWVn0U",
+    "role": "rendition",
+    "title": "Akogo cultural dance /@africannyako bringing you the Best #africa #villagelife #uganda #trending",
+    "channel": "African nyako",
     "hd": true
    }
   ],
@@ -81,10 +88,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T00:36:27Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-08T22:38:56Z",
    "soft_fail": []
   }
  },
@@ -264,28 +271,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 10,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -296,28 +291,59 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "XYaUI14rTa0",
+   "url": "https://www.youtube.com/watch?v=XYaUI14rTa0",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "outdoor, public, festive or ceremonial",
+    "dancers": "mixed group of men and women",
+    "formation_and_space": "circle",
+    "posture": "upright torso, knees slightly bent",
+    "footwork": "rhythmic stepping, stamping, and shuffling",
+    "arms_and_hands": "arms held out or up, some dancers hold long sticks or horns",
+    "hips_and_torso": "rhythmic hip and torso movement",
+    "partnering": "none",
+    "levels_jumps_turns": "some jumping and squatting",
+    "costume_and_props": "traditional skirts, some dancers wear headgear, some hold sticks or horns",
+    "cannot_infer": "exact footwork details due to camera distance and movement",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "horns"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    }
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/akogo.json"
  },
- "fingerprint": "b3fac8de6d812bd6",
+ "fingerprint": "96f2043179996496",
  "updated": "2026-12-08"
 }

@@ -2,7 +2,7 @@
 
 *Status: withheld-chapters · built 2026-12-08 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A practitioner from a Rajasthani folk tradition
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Umbrella of Silk
 NARRATION: This is Ghoomar. Historical to modern.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (OXjyeKwXp3o)
 ON SCREEN: Title card: Ghoomar · India · Historical to modern
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance centers on turning and circular movement.
 NARRATION: Performers move in and out of a wide circle, executing pirouettes that cause their pleated skirts to flare.
 NARRATION: Dancers sing while performing.
 NARRATION: Watch for Ghoomna.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (OXjyeKwXp3o)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -100,7 +100,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'OXjyeKwXp3o', 'checked_by_vision_model': True, 'title': 'Season Five -- Ghoomar | Choreography by Swati Tiwari | Instagram: @bostonbollywood'}
 Images: 4 licensed — Kalpana / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); TrendSPLEND / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Ktorrespr / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Aali Jain / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: Ghoomar Dance by Rajmata Govardhan Kumari and Troupe — https://archive.org/details/dni.ncaa.ICCR-1758-VHS
 Motifs: Highly pleated ghaghara skirts, Ghoonghat veils, Circular formations
@@ -110,9 +110,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front; tempo progression: slow; repetitions per step: about 4
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
+Cues: ghoomar; ghoomar ghoome
 
 Sources (3): https://en.wikipedia.org/wiki/Ghoomar; https://www.wikidata.org/wiki/Q5556922; https://archive.org/details/celebrationoflif0000pani

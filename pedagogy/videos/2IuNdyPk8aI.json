@@ -15,7 +15,7 @@
   "sampling": "provider default; not continuous motion capture",
   "human_verified": false
  },
- "status": "ok",
+ "status": "not_a_lesson",
  "extraction": {
   "teacher_style": "The instructor demonstrates the choreography silently while counting out loud. Progression moves from slow to full speed over multiple repetitions.",
   "language": "en",
@@ -72,5 +72,25 @@
   ],
   "distinctive_method": "Silent tutorial relying entirely on counted audio track and visual mirroring at varying speeds."
  },
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:11:20Z",
+  "readings": [
+   {
+    "verdict": "another",
+    "shows": "K-pop choreography for a song titled Animal",
+    "why": "The video teaches a modern K-pop dance routine, not the early 20th-century ragtime-era animal imitation dance described.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "verdict": "another",
+    "shows": "Pop music choreography tutorial",
+    "why": "The video title and content feature a choreography for a pop song by the group KATSEYE, not the early 20th-century animal dance craze.",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "verdict": "another"
+ },
+ "status_before_identity": "ok"
 }

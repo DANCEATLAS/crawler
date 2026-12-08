@@ -26,6 +26,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gambols",
   "wikidata_qid": "Q27848484",
   "unesco": false,
+  "hero_video_youtube_id": "45oP-aSQib8",
+  "video_stack": [
+   {
+    "youtube_id": "45oP-aSQib8",
+    "role": "hero",
+    "title": "Gambols (4-couple English Country Dance)",
+    "channel": "ECandSCDancer",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -38,7 +48,13 @@
   "pipeline_version": "v3.3",
   "profile_long": "Gambols is an English country dance created by choreographer Jenna Simpson for four couples arranged in a longways formation. Simpson first devised the dance in 2011 and later refined its structure in 2014 before publishing it in her 2017 dance collection titled Under the Influence. The choreography bridges modern English country dance invention with historical music publishing of late 18th-century London.\n\nThe dance is performed to an 18th-century tune known as 'The Shepherd and Shepherdess'. The melody appeared in an 1799 publication by Thompson, a publisher working out of St Paul's Churchyard in London. An earlier edition of the tune under the same title was issued by John Johnson, whose music printing business was situated on Cheapside facing Bow Church. The historic tune provides the structural rhythmic framework for the four-couple longways set.\n\nIn performance, four couples take their positions in a traditional longways set formation. Specific steps, figure progressions, hand holds, and footwork patterns for Gambols are not described in sources, though the structure remains formatted specifically for eight dancers. The costume and setting reflect conventional English country dance settings, utilizing standard social dance dress without specialized ceremonial regalia.\n\nAs a modern addition to the English country dance repertoire, Gambols continues to be listed and performed in contemporary folk dance contexts, including community listings by organizations such as the Cambridge Folk group. It represents the ongoing practice of setting new choreographies to historical 18th-century popular melodies.",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-08T22:39:09Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -156,7 +172,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -168,26 +184,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
@@ -196,28 +192,94 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "45oP-aSQib8",
+   "url": "https://www.youtube.com/watch?v=45oP-aSQib8",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "A large, bright, indoor room with wooden floors, likely a dance studio or community hall.",
+    "dancers": "Eight dancers, four men and four women, forming four couples.",
+    "formation_and_space": "Longways set, with couples facing each other in two lines. The group moves in a circle, and couples also interact with each other in their pairs.",
+    "posture": "Upright, relaxed, and natural.",
+    "footwork": "The dancers perform a variety of steps, including walking, skipping, and turning. The footwork is rhythmic and coordinated with the music. Specific details are difficult to see due to the camera angle and distance.",
+    "arms_and_hands": "Dancers hold hands with their partners and with other dancers in the circle. Arms are often extended or held at waist level.",
+    "hips_and_torso": "The torso remains relatively upright, with some natural movement during turns and steps.",
+    "partnering": "The dance involves frequent partner changes and interactions, including hand-holding and turning.",
+    "levels_jumps_turns": "The dancers perform turns and some light, rhythmic steps. There is no floor work or high jumps.",
+    "costume_and_props": "Casual, everyday clothing. No props are used.",
+    "cannot_infer": "Specific footwork details are difficult to see due to the camera angle and distance.",
+    "music_heard": {
+     "instruments": [
+      "fiddle",
+      "piano"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The dancers begin in a longways set and then move into a circle, holding hands."
+     },
+     {
+      "start_s": 10,
+      "end_s": 20,
+      "what": "Couples perform a turn, holding hands with their partners."
+     },
+     {
+      "start_s": 20,
+      "end_s": 30,
+      "what": "The dancers move in a circle, then break into pairs to perform a turn."
+     },
+     {
+      "start_s": 30,
+      "end_s": 40,
+      "what": "The dancers move in a circle again, then break into pairs to perform a turn."
+     },
+     {
+      "start_s": 40,
+      "end_s": 50,
+      "what": "The dancers move in a circle, then break into pairs to perform a turn."
+     },
+     {
+      "start_s": 50,
+      "end_s": 60,
+      "what": "The dancers move in a circle, then break into pairs to perform a turn."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 16,
+  "gaps": 15,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/gambols.json"
  },
- "fingerprint": "73400f0b858d8db2",
+ "fingerprint": "be85b5cb45cfb5b7",
  "updated": "2026-12-08"
 }

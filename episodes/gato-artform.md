@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Vuelta entera (full circle around partner space in 8 bars)
 NARRATION: Giro (small individual turn in 4 bars)
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count it: 1-2-3 / 1-2-3-4-5.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 syncopated folk meter.
+NARRATION: Count: 1-2-3 / 1-2-3-4-5. The meter is 3/4 or 6/8 syncopated folk meter.
 NARRATION: Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Vuelta entera (full circle around partner space in 8 bars)
 NARRATION: Step 2: Giro (small individual turn in 4 bars)
 NARRATION: Footwork from the sources: Rhythmic strikes and pirouettes (zapateo) performed during dedicated 8-bar sections, paired with travelling floor patterns during circular figures
 NARRATION: Drill: Practice the 8-bar Vuelta Entera circular floor path
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo (man's percussive footwork) and Zarandeo (woman's skirt swaying) over 8 bars
@@ -133,7 +133,7 @@ NARRATION: Step 4: Media vuelta (half circle to switch places in 4 bars)
 NARRATION: Drill: Practice responding immediately to the spoken calls of Adentro and Aura
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,13 +145,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact; maintain the open partner space and respond accurately to vocal commands.
+NARRATION: Teachers of this dance warn against: incorrect weight transfer during the basic step
+NARRATION: Teachers of this dance warn against: improper foot placement during the zapateo
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3 / 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -182,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 syncopated folk meter.
+NARRATION: Count: 1-2-3 / 1-2-3-4-5. The meter is 3/4 or 6/8 syncopated folk meter.
 NARRATION: Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +195,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Giro final (concluding turn into final position in 4 bars)
 NARRATION: Drill: Practice 8-bar basic Zapateo footwork patterns for men
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vuelta entera: An 8-bar full circular path danced around partner.
@@ -205,7 +207,7 @@ NARRATION: Drill: Practice 8-bar Zarandeo skirt movements and sways for women
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,13 +219,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact; maintain the open partner space and respond accurately to vocal commands.
+NARRATION: Teachers of this dance warn against: incorrect weight transfer during the basic step
+NARRATION: Teachers of this dance warn against: improper foot placement during the zapateo
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3 / 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Loose couples executing facing floor patterns including full circles (vuelta entera), half turns (media vuelta), and small turns (giro)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -253,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 6/8 syncopated folk meter.
+NARRATION: Count: 1-2-3 / 1-2-3-4-5. The meter is 3/4 or 6/8 syncopated folk meter.
 NARRATION: Rhythm pattern: AAB AAB AA structure with 7a5b7c5b poetic stanza meter.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,10 +269,10 @@ NEEDS: tempo
 NARRATION: Step 1: Media vuelta (half circle to switch places in 4 bars)
 NARRATION: Step 2: Giro final (concluding turn into final position in 4 bars)
 NARRATION: Drill: Combine the complete sequence (Vuelta, Giro, Zapateo/Zarandeo, Media Vuelta, Giro Final)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 5
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Media vuelta: A 4-bar half-circle path that changes spatial positions.
@@ -277,7 +281,7 @@ NARRATION: Drill: Integrate live vocal pauses and rapid dynamic pirouettes
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -289,13 +293,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact; maintain the open partner space and respond accurately to vocal commands.
+NARRATION: Teachers of this dance warn against: incorrect weight transfer during the basic step
+NARRATION: Teachers of this dance warn against: improper foot placement during the zapateo
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 8-bar Vuelta Entera using seated upper-body circular sways, and replace full zapateo floor strikes with seated alternate heel taps. · For children: The Cat and Mouse Chase: Children dance in facing pairs, taking turns playing the 'cat' during the zapateo count while listening for the shouted command '¡Adentro!' to switch positions. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: 1-2-3 / 1-2-3-4-5.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Loose couples executing facing floor patterns including full circles (vuelta entera), half turns (media vuelta), and small turns (giro)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -332,9 +338,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
-Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / 1-2-3-4-5
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 5
+Cues: adentro; aura; paso bsico; zapateo; zarandeo
+Common mistakes the studied teachers name: incorrect weight transfer during the basic step; improper foot placement during the zapateo
 
 Sources (5): https://en.wikipedia.org/wiki/Gato_(artform); https://www.wikidata.org/wiki/Q2494949; https://es.wikipedia.org/wiki/Gato_(danza); https://fr.wikipedia.org/wiki/Gato_(danse); https://pt.wikipedia.org/wiki/Gato_(dança)

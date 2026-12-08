@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kolbasti",
  "name": "Kolbastı",
- "state": "not_published",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TR"
@@ -11,13 +11,18 @@
   "slug": "kolbasti",
   "name": "Kolbastı",
   "country": "Turkey",
+  "country_code": "TR",
+  "flag_emoji": "🇹🇷",
   "region": "Trabzon",
+  "family": "folk-circle",
   "era": "1930s",
   "tagline": "Trabzon's fast defiant street dance",
   "profile": "Trabzon's fast defiant street dance — Kolbastı (Turkey, Trabzon). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
    "Kolbastı",
-   "kolbasti"
+   "kolbasti",
+   "Faroz Kesmesi",
+   "Hoptek"
   ],
   "related": [
    "raqs-sharqi",
@@ -25,17 +30,47 @@
    "dabke",
    "sufi-whirling"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kolbast%C4%B1",
+   "https://www.wikidata.org/wiki/Q1779051",
+   "https://es.wikipedia.org/wiki/Kolbastı",
+   "https://pt.wikipedia.org/wiki/Kolbastı",
+   "https://de.wikipedia.org/wiki/Kolbastı"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kolbast%C4%B1",
+  "wikidata_qid": "Q1779051",
   "unesco": false,
   "hero_video_youtube_id": "vnT-ABhpSww",
   "image_significance": "Trabzon's fast defiant street dance. A representative image shows a line or row formation, often with canes, swords or flowing veils — Trabzon, Turkey.",
   "tier": "content_ready",
   "_is_sacred": false,
-  "research_gate": "review",
+  "research_gate": "publish",
   "qc_score": 8.15,
   "last_researched_at": "2026-11-04T18:27:52Z",
   "pipeline_version": "v3.3",
-  "is_sacred": true,
-  "needs_eyes_on": true,
+  "profile_long": "Kolbastı emerged in the 1930s in the port city of Trabzon (historically Trebisonda) on Turkey's northeastern Black Sea coast. The dance's name is a contraction of the police auxiliary forces' warning call 'Kolluk kuvvetleri bastı!', which translates as 'The police are coming!' or 'Police raid!'. This warning was shouted during night patrols to disperse drunks and revelers, inspiring local youths to create a dance that embodied the defiant spirit of those encounters. The word 'bastı' derives from the Turkish verb 'basmak', meaning 'to raid' or 'to press'.\n\nKolbastı is performed solo or in groups, mainly by young men who use it to display energetic and flamboyant moves aimed at impressing others, particularly young women. The dance is fast-paced and lively, often featured at weddings and social gatherings. Despite its spread across Turkey in recent years, Kolbastı remains prevalent among Trabzon's youth.\n\nMusically, Kolbastı was compiled by Nejat Buhara in Trabzon, with the first recording by Piçoğlu Osman in 1943. The folk-rock group Üç Hürel recorded a version in 1974, and the song was popularized by singer İbrahim Tatlıses. In 2008, Sinan Yilmaz released a dance-pop version, reflecting the dance's evolving musical styles.\n\nThe dance is also known by other names such as Faroz Kesmesi and Hoptek. It is a street dance with roots in local social history rather than formal court traditions. Kolbastı's movements and music reflect the cultural identity of Trabzon's coastal youth and their historical resistance to authority during the early Republican era of Turkey.\n\nAlthough the dance has gained popularity nationwide, it is not considered sacred or restricted. It is a living tradition, actively practiced and evolving with contemporary influences.",
+  "album_candidates": [
+   {
+    "title": "Kolbastı",
+    "artist": "Piçoğlu Osman",
+    "source": "https://es.wikipedia.org/wiki/Kolbastı",
+    "verified": false
+   },
+   {
+    "title": "Kolbastı",
+    "artist": "Üç Hürel",
+    "source": "https://es.wikipedia.org/wiki/Kolbastı",
+    "verified": false
+   },
+   {
+    "title": "Kolbastı (dance-pop version)",
+    "artist": "Sinan Yilmaz",
+    "source": "https://es.wikipedia.org/wiki/Kolbastı",
+    "verified": false
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -51,59 +86,321 @@
    "sufi-whirling"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Kolbastı originated in the 1930s in Trabzon, Turkey, inspired by police auxiliary forces' raids on night gatherings. The name comes from the warning call 'Kolluk kuvvetleri bastı!' meaning 'Police are coming!'. It was created by youths reacting to these raids, with a song lyric 'Geldiler, bastılar, vurdular' ('They came, they caught us, they beat us'). The dance reflects defiance and youthful energy.",
+   "how_it_is_danced": "Kolbastı is performed solo or in groups, mainly by young men. It features fast, energetic, and showy movements designed to attract attention. The dance is popular at weddings and social events. Technique details such as footwork, arm gestures, or rhythm are not described in sources.",
+   "music_and_instruments": "The music was compiled by Nejat Buhara in Trabzon. The first recording was by Piçoğlu Osman in 1943. Üç Hürel recorded a folk-rock version in 1974. İbrahim Tatlıses popularized the song, and Sinan Yilmaz released a dance-pop version in 2008. Instruments and musical form are not detailed in sources.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "Kolbastı is mainly danced by youth at weddings and social gatherings to show off energetic moves and attract girls. It symbolizes youthful defiance and local identity in Trabzon. It is not sacred or restricted.",
+   "notable_figures": "Nejat Buhara (music compiler), Piçoğlu Osman (first recording, 1943), Üç Hürel (folk-rock group, 1974), İbrahim Tatlıses (popularizer), Sinan Yilmaz (dance-pop version, 2008).",
+   "regional_variants": "Known also as Faroz Kesmesi and Hoptek, danced mainly in Trabzon and Akçaabat. It has spread across Turkey but retains strong roots in Trabzon.",
+   "lineage": "A street dance originating from local social history and police encounters in 1930s Trabzon, not linked to classical or court traditions."
+  },
+  "teaching": {
+   "basic_steps": [
+    "not described in sources"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "solo or group, mainly young men",
+   "level_notes": "Energetic and showy; beginners start by observing and mimicking basic moves; no detailed technique described"
+  },
+  "claims": [
+   {
+    "text": "Kolbastı is a popular Turkish dance originally created in the 1930s in the seaport of Giresun on the Black Sea coast of north-eastern Turkey.",
+    "source": "https://en.wikipedia.org/wiki/Kolbast%C4%B1"
+   },
+   {
+    "text": "The name 'kolbastı' means 'caught red-handed by the police' and comes from police patrols rounding up drunks who made a song with the lyrics: 'They came, they caught us, they beat us'.",
+    "source": "https://en.wikipedia.org/wiki/Kolbast%C4%B1"
+   },
+   {
+    "text": "Another hypothesis states the dance originated when Turkish police auxiliary troops called Kolluk Kuvvetleri raided festivals, and the dance's name is an abbreviation of the warning call 'Kolluk kuvvetleri bastı!' meaning 'The police are coming!'",
+    "source": "https://es.wikipedia.org/wiki/Kolbastı"
+   },
+   {
+    "text": "The music Kolbastı was compiled by Nejat Buhara in Trabzon. The first recording was made in 1943 by Piçoğlu Osman.",
+    "source": "https://es.wikipedia.org/wiki/Kolbastı"
+   },
+   {
+    "text": "In 1974, the Turkish folk-rock group Üç Hürel recorded the song Kolbastı, which was popularized by singer İbrahim Tatlıses. In 2008, Sinan Yilmaz released a dance-pop version.",
+    "source": "https://es.wikipedia.org/wiki/Kolbastı"
+   },
+   {
+    "text": "Kolbastı is mostly used for weddings or by youngsters who like to show off energetic moves and attract girls.",
+    "source": "https://en.wikipedia.org/wiki/Kolbast%C4%B1"
+   },
+   {
+    "text": "Despite its spread outside the region, Kolbastı is still prevalent among youth in Trabzon today.",
+    "source": "https://en.wikipedia.org/wiki/Kolbast%C4%B1"
+   },
+   {
+    "text": "Kolbastı is a solo or group dance mainly performed in Trabzon and Akçaabat, and has gained popularity throughout Turkey.",
+    "source": "https://de.wikipedia.org/wiki/Kolbastı"
+   }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 8,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Detailed description of footwork, arm and body movements",
+   "Musical instruments used and precise rhythm or meter",
+   "Costume details and typical settings beyond weddings",
+   "Partnering techniques or variations",
+   "Exact tempo and difficulty levels"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "folk singing, later pop adaptations",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "lively",
+    "energetic",
+    "defiant"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Kolbastı",
+     "artist": "Piçoğlu Osman",
+     "source": "https://es.wikipedia.org/wiki/Kolbastı"
+    },
+    {
+     "title": "Kolbastı",
+     "artist": "Üç Hürel",
+     "source": "https://es.wikipedia.org/wiki/Kolbastı"
+    },
+    {
+     "title": "Kolbastı (dance-pop version)",
+     "artist": "Sinan Yilmaz",
+     "source": "https://es.wikipedia.org/wiki/Kolbastı"
+    }
+   ],
+   "sound_description": "Folk-rooted music with lively rhythms and energetic vocals, evolving into folk-rock and dance-pop styles over decades."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "solo or group formation, mainly young men",
+   "partnering": "not described in sources",
+   "tempo_feel": "fast and energetic",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "not described in sources",
+   "what_to_avoid": ""
+  },
+  "episode_brief": {
+   "title_hook": "Kolbastı: The Dance Born from Police Raids",
+   "logline": "Explore how 1930s Trabzon youths transformed police raids into a fast, defiant dance that still energizes Turkey today.",
+   "beats": [
+    "Opening shot of Trabzon's Black Sea coast harbor",
+    "Reenactment of 1930s police raids with youths reacting",
+    "Explanation of the phrase 'Kolluk kuvvetleri bastı!'",
+    "Young men performing Kolbastı at a wedding",
+    "Interview with a local dance instructor",
+    "Showcase of musical evolution from folk to pop",
+    "Demonstration of basic energetic moves",
+    "Closing with a group dance celebration"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Learn basic energetic moves and rhythm",
+     "drills": [
+      "Observe and mimic simple steps",
+      "Practice timing with music",
+      "Focus on posture and energy"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Add showy arm and body gestures",
+     "drills": [
+      "Combine footwork with arm movements",
+      "Increase tempo gradually",
+      "Practice group synchronization"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform full energetic routine with style",
+     "drills": [
+      "Master fast footwork",
+      "Add personal flair",
+      "Lead group formations"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Black Sea waves",
+    "police siren lights",
+    "youthful energy",
+    "traditional Turkish weddings"
+   ],
+   "instructor_persona": "A charismatic young male dancer from Trabzon, knowledgeable in local history and dance culture",
+   "music_cue": "Traditional Kolbastı folk music transitioning into modern pop remix"
+  },
+  "connections": [
+   {
+    "name": "raqs-sharqi",
+    "relation": "related",
+    "note": "Another energetic dance from the region, but classical and solo"
+   },
+   {
+    "name": "hora",
+    "relation": "related",
+    "note": "Circle dance from nearby cultures with communal spirit"
+   },
+   {
+    "name": "dabke",
+    "relation": "related",
+    "note": "Middle Eastern folk circle dance with rhythmic stamping"
+   },
+   {
+    "name": "sufi-whirling",
+    "relation": "related",
+    "note": "Spiritual dance from Turkey, different purpose and style"
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "footage": [
+   {
+    "title": "Crazy Turkish Dance - Kolbasti.flv",
+    "url": "https://archive.org/details/BArchive-----QaP8xTz7oMj1KbRvYlG4sW6uLwI2fH3NnV",
+    "year": 2010,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "This file was created on 2024-01-28. -------------------------------------------------- &gt;&gt;&gt; Item_ID: BArchive-----QaP8xTz7oMj1KbRvYlG4sW6uLwI2fH3NnV &gt;&gt;&gt; Description: This video shows the famous Turkish energetic \"kolbastı\" dance. --------------------------------------------------",
+    "source": "archive"
+   }
+  ],
+  "researched_at": "2026-11-04T18:27:52Z",
+  "qc_score": 8.15
+ },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
- "teaching_withheld": "Sacred or restricted: the story is told, the dance is not taught.",
- "fingerprint": "6d8dddafeb0d4ae8",
- "updated": "2026-11-24"
+ "performances": [
+  {
+   "youtube_id": "vnT-ABhpSww",
+   "url": "https://www.youtube.com/watch?v=vnT-ABhpSww",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "television studio, live performance",
+    "dancers": "group of 8, mixed gender",
+    "formation_and_space": "loose group, moving around the stage",
+    "posture": "upright, torso slightly bent forward during some movements",
+    "footwork": "fast, energetic steps, including jumps and quick weight shifts",
+    "arms_and_hands": "arms extended, waving, or held at the sides, often moving in sync with the music",
+    "hips_and_torso": "some torso movement, but mostly focused on arm and leg coordination",
+    "partnering": "none",
+    "levels_jumps_turns": "jumps, some floor work, and quick turns",
+    "costume_and_props": "casual, modern clothing; no props",
+    "cannot_infer": "low resolution makes it difficult to see precise footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "synthesizer",
+      "drums"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers moving in a group with energetic, synchronized arm and leg movements"
+     },
+     {
+      "start_s": 15,
+      "end_s": 20,
+      "what": "a dancer performing a quick, showy movement with arms extended"
+     },
+     {
+      "start_s": 35,
+      "end_s": 40,
+      "what": "dancers moving across the stage with fast, rhythmic steps"
+     },
+     {
+      "start_s": 105,
+      "end_s": 110,
+      "what": "dancers jumping and moving in a synchronized, energetic pattern"
+     },
+     {
+      "start_s": 210,
+      "end_s": 215,
+      "what": "dancers performing a quick, showy movement with arms extended"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 11,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kolbasti.json"
+ },
+ "fingerprint": "2dd44d13c04c12ff",
+ "updated": "2026-12-08"
 }

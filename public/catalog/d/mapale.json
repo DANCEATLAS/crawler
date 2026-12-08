@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mapale",
  "name": "Mapale",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CO"
@@ -12,11 +12,13 @@
   "name": "Mapale",
   "country": "Colombia",
   "country_code": "CO",
+  "flag_emoji": "🇨🇴",
   "region": "Caribbean coast",
+  "family": "african-diaspora",
   "era": "Colonial (16th c.) to present",
-  "tagline": "Fast, frenetic Afro-Colombian drum dance.",
-  "profile": "A fast, energetic Afro-Colombian dance of the Caribbean coast (Magdalena River banks, Cartagena, San Basilio de Palenque), named after the Cathorops mapale fish whose out-of-water movements inspired the steps (Wikipedia; Sounds and Colours). Driven by tambor alegre and tambora with handclaps and singing; emphasizes rapid hip and torso isolation and athletic improvisation. Originally a fishermen's night dance, later more sensual in character.",
-  "insight": "Declared Patrimonio Cultural Inmaterial de la Nacion via Ley 2520 of 2025, together with bullerengue and son de negro (Infobae; Congreso de Colombia).",
+  "tagline": "A fast, frenetic Afro-Colombian dance inspired by the movements of a landed fish.",
+  "profile": "Mapale is a high-tempo, athletic Afro-Colombian dance originating from the Caribbean coast and the Magdalena River banks. It features rapid hip and torso isolations, constant handclapping, and a mix of individual exhibition and partner confrontation. Historically rooted in the labor of enslaved African communities, it has evolved into a frenetic, celebratory performance style.",
+  "insight": "The dance mimics the rapid, convulsive movements of the Cathorops mapale fish when pulled from the water, evolving from a fisherman's work song into a high-energy display of eroticism and agility.",
   "aliases": [
    "mapale",
    "baile del mapale",
@@ -30,7 +32,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Mapal%C3%A9",
-   "https://soundsandcolours.com/"
+   "https://soundsandcolours.com/",
+   "https://www.wikidata.org/wiki/Q1423598",
+   "https://es.wikipedia.org/wiki/Mapalé"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mapal%C3%A9",
   "wikidata_qid": "Q1423598",
@@ -44,10 +48,30 @@
   },
   "lat": 10.39,
   "lng": -75.51,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 8.7,
+  "last_researched_at": "2026-12-08T22:23:29Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Mapale emerged as a work-related song and dance among enslaved African communities brought to the Colombian Caribbean coast, particularly in settlements like Palenque de San Basilio. The name derives from the Cathorops mapale, a fish whose rapid, thrashing movements on the beach when caught inspired the dance's signature agility and strength. Originally performed at night as a labor dance, it was accompanied by yamaró and quitambre drums, handclapping, and singing. Over time, the dance underwent a thematic shift, moving away from its purely labor-based roots to emphasize sexual rejoicing and a more frenetic, erotic character. The choreography reflects this evolution, maintaining African-derived rhythmic structures and simple, functional costumes that highlight the dancer's speed. Today, it is practiced across Colombia, Ecuador, and parts of Panama, serving as a vibrant expression of Afro-diasporic cultural identity. The dance is characterized by its high difficulty, requiring significant physical discipline and stamina to maintain the accelerated rhythm and constant, powerful movements. Performers often engage in a dynamic interplay of individual exhibition and partner-based confrontation, using their bodies to express strength and sensuality in equal measure. The presence of the machete, a tool used in the fishing industry, remains a symbolic element in some performances, linking the dance back to its origins in the daily lives of the coastal fishing communities.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cartagena_de_Indias.Septiembre_2007_786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cartagena_de_Indias.Septiembre_2007_786.jpg/1280px-Cartagena_de_Indias.Septiembre_2007_786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "P R / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACartagena_de_Indias.Septiembre_2007_786.jpg",
+    "description": "Danza del Mapale, Colombia"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -58,6 +82,207 @@
    "bullerengue",
    "cumbia"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Born from the cultural influence of enslaved Africans in the Colombian Caribbean, Mapale was initially a night-time labor dance for fishermen. It was established in communities like Palenque de San Basilio and spread along the Magdalena River. The dance has since transitioned from a work-based ritual to a performance-oriented genre emphasizing eroticism and speed.",
+   "how_it_is_danced": "Couples dance either apart or in close proximity, utilizing short, rapid steps and constant handclapping. Routines often begin with two rows facing each other, followed by forward and backward movements. Men perform individual exhibitions to please their partners, who respond in turn. The movement is characterized by jumping, falling, and intense shaking of the shoulders and hips.",
+   "music_and_instruments": "The music is defined by a binary rhythm and intense percussion. Traditional instruments include the tambor alegre, tambor llamador, tambora, and guache or maracas. Historically, the yamaró and quitambre drums were central to the performance.",
+   "costume_and_setting": "Men wear trousers reaching the heels, sometimes adorned with fringes or washers at the leg openings. Women wear short skirts with fringes or ruffles to emphasize hip movement, often paired with turbans. Dancers may perform barefoot or in flat shoes, and the costumes are described as extremely simple.",
+   "occasions_and_meaning": "Originally a nocturnal diversion for fishermen after a day's work, the dance now serves as a celebration of Afro-Colombian heritage. It represents the union between man and woman through eroticized, high-energy movement and is performed in festivals and community gatherings.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "While originating on the Colombian Caribbean coast, the dance is also popular in the Pacific region of Colombia and the coastal regions of Ecuador.",
+   "lineage": "The dance is an Afro-Colombian tradition with roots in the cultural heritage of enslaved Africans, specifically those from Angola."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Short, rapid steps while moving forward and backward in rows.",
+    "Constant handclapping in rhythm with the drums.",
+    "Individual exhibition movements by men to please partners.",
+    "Responsive, eroticized hip and shoulder movements by women."
+   ],
+   "rhythm": "Binary rhythm with intense percussion.",
+   "formation": "Couples dancing apart or together, often starting in two facing rows.",
+   "level_notes": "The dance is considered very difficult, requiring high levels of strength, discipline, and body management."
+  },
+  "claims": [
+   {
+    "text": "Mapale is an Afro-Colombian dance that originated from the labor of fishermen.",
+    "source": "https://en.wikipedia.org/wiki/Mapal%C3%A9"
+   },
+   {
+    "text": "The name of the dance comes from the Cathorops mapale fish.",
+    "source": "https://es.wikipedia.org/wiki/Mapalé"
+   },
+   {
+    "text": "The dance was historically accompanied by yamaró and quitambre drums.",
+    "source": "https://es.wikipedia.org/wiki/Mapalé"
+   },
+   {
+    "text": "The dance involves rapid, frenetic movements and constant handclapping.",
+    "source": "https://es.wikipedia.org/wiki/Mapalé"
+   },
+   {
+    "text": "The dance is characterized by its difficulty and the need for physical strength.",
+    "source": "https://es.wikipedia.org/wiki/Mapalé"
+   },
+   {
+    "text": "The dance is currently practiced in Colombia, Ecuador, and Panama.",
+    "source": "https://en.wikipedia.org/wiki/Mapal%C3%A9"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Cartagena de Indias.Septiembre 2007 786.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cartagena_de_Indias.Septiembre_2007_786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cartagena_de_Indias.Septiembre_2007_786.jpg/1280px-Cartagena_de_Indias.Septiembre_2007_786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "P R",
+    "description": "Danza del Mapale, Colombia",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACartagena_de_Indias.Septiembre_2007_786.jpg",
+    "attribution": "P R / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific tempo (BPM) is not provided in sources.",
+   "Specific pedagogical drills for seniors and children are not derivable from current movement descriptions.",
+   "Notable figures in the history of Mapale are not mentioned in the sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "binary",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "tambor alegre",
+    "tambor llamador",
+    "tambora",
+    "guache",
+    "maracas"
+   ],
+   "vocal_style": "singing",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "frenetic",
+    "joyful",
+    "strong"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A high-tempo, percussion-heavy sound driven by the interplay of multiple drums and the constant, rhythmic clapping of the dancers."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "short steps",
+   "arms_and_hands": "constant clapping, raising arms",
+   "hips_and_torso": "agitating shoulders and hips",
+   "formation_and_space": "two rows, facing each other, or individual exhibition",
+   "partnering": "confrontational and exhibitionist",
+   "tempo_feel": "accelerated",
+   "signature_moves": [
+    {
+     "name": "Fish-out-of-water",
+     "description": "Rapid, strong, and frenetic movements mimicking a fish on land."
+    }
+   ],
+   "levels_and_jumps": "jumping and falling",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm of the Catch",
+   "logline": "Discover the high-energy Afro-Colombian dance that turns the struggle of a fisherman into a celebration of life.",
+   "beats": [
+    "Introduction to the Magdalena River and the history of enslaved African communities.",
+    "Explanation of the Cathorops mapale fish and its influence on the dance.",
+    "Demonstration of the basic binary rhythm and drum patterns.",
+    "Breakdown of the two-row formation and the confrontation between partners.",
+    "Focus on the rapid hip and shoulder isolations.",
+    "Discussion on the evolution from labor dance to performance art."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic rhythm and handclapping.",
+     "drills": [
+      "Clapping to a steady binary beat.",
+      "Walking in place with short, quick steps."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Incorporate hip and shoulder movement.",
+     "drills": [
+      "Isolated shoulder shaking while maintaining footwork.",
+      "Hip isolations synced to the tambor alegre."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute the partner confrontation sequence.",
+     "drills": [
+      "Moving forward and backward in a line.",
+      "Individual exhibition movements."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The Magdalena River at dusk",
+    "Fringed skirts in motion",
+    "Close-ups of drum heads",
+    "The machete as a symbolic prop"
+   ],
+   "instructor_persona": "An experienced Afro-Colombian dance practitioner from the Caribbean coast.",
+   "music_cue": "High-tempo percussion featuring tambor alegre and llamador."
+  },
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:23:29Z",
+  "qc_score": 8.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -111,6 +336,15 @@
    }
   }
  ],
- "fingerprint": "d69276b958cf0a2d",
- "updated": "2026-11-29"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/mapale.json"
+ },
+ "fingerprint": "1117b4e7c48a141a",
+ "updated": "2026-12-08"
 }

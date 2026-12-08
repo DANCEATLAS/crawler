@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "ghoomar",
  "name": "Ghoomar",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -40,6 +40,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ghoomar",
   "wikidata_qid": "Q5556922",
   "unesco": false,
+  "hero_video_youtube_id": "OXjyeKwXp3o",
+  "video_stack": [
+   {
+    "youtube_id": "OXjyeKwXp3o",
+    "role": "hero",
+    "title": "Season Five -- Ghoomar | Choreography by Swati Tiwari | Instagram: @bostonbollywood",
+    "channel": "Boston Bollywood",
+    "hd": true
+   },
+   {
+    "youtube_id": "7jg_X01RMCQ",
+    "role": "rendition",
+    "title": "Ghoomar - Padmaavat | Choreography | Shreya Ghoshal | Deepika Padukone | Shadow Entertainment",
+    "channel": "Shadow Entertainment",
+    "hd": true
+   },
+   {
+    "youtube_id": "7qKOtGy9skU",
+    "role": "rendition",
+    "title": "Dance on: Ghoomar | Padmaavat",
+    "channel": "Elif Karaman",
+    "hd": true
+   },
+   {
+    "youtube_id": "c33rjtC3MMw",
+    "role": "rendition",
+    "title": "NEELAM WEDDING SANGEET BOLLYWOOD DANCE | Ghoomar, Ghar More Pardesiya, Chaka Chak, Saami, Dheeme",
+    "channel": "Neelam",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "schema_version": "imgsig-v1",
    "status": "pending",
@@ -149,9 +180,10 @@
   "sacred_note": "Originally performed to worship the goddess Saraswati.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-06T20:22:22Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-08T22:35:54Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -344,14 +376,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 6,
   "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
@@ -364,11 +390,11 @@
   "status": "withheld-chapters",
   "chapters": 0,
   "scenes": 10,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 9,
   "polished": false,
   "file": "episodes/ghoomar.json"
  },
- "fingerprint": "118143a313a11b66",
+ "fingerprint": "282bc9fa2768e908",
  "updated": "2026-12-08"
 }

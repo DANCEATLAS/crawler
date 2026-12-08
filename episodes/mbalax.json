@@ -1,0 +1,840 @@
+{
+ "slug": "mbalax",
+ "name": "Mbalax",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T23:40:51Z",
+ "researched_at": "2026-12-08T21:27:30Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Mbalax",
+   "mbalakh"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Mbalax",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Drum That Moves the City",
+     "This is Mbalax. 1970s."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Mbalax · Senegal · 1970s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Mbalax developed in urban Senegal in the early 1970s as musicians fused traditional Wolof sabar drumming with Western and African diasporic popular music, including American soul, jazz, R&B, rock, French varieté, Congolese rumba, and Cuban salsa.",
+     "Seeking an authentic urban Senegalese dance style, performers shifted from French to Wolof lyrics and incorporated the polyrhythmic patterns of indigenous sabar percussion."
+    ],
+    "on_screen": [
+     "Map: Senegal · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance functions as both widespread recreational social dance and an integral element of rites of passage.",
+     "Historically, music performance was reserved for gewel (griot) families responsible for oral genealogy, diplomacy, and history.",
+     "In contemporary life, mbalax songs and dances address moral instruction, social problems, family lineage, and devotion to Senegalese Sufi orders such as the Tijaniyya, Muridiyya, and Qadiriyya, bridging sacred heritage with modern urban celebration.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The foundational movement of mbalax dance revolves around pelvic gyrations and knee movements executed in close synchrony with the underlying sabar rhythms.",
+     "Specific dance crazes arise around popular songs, demanding rapid physical responses to sabar breaks.",
+     "Watch for ventilateur, xaj bi, moulaye chigin."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Open social dance floors, individual displays in front of musicians, or spontaneous circle formations at celebrations."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Mbalax music is powered by sabar percussion, featuring the nder (lead drum), the sabar rhythm drum, and the tama (underarm talking drum), occasionally supported by the balafon, djembe, and riti.",
+     "In Wolof gewel parlance, mbalax specifically refers to the accompaniment part played by the mbeng-mbeng drum within the sabar ensemble.",
+     "Listen for the sabar, nder, tama, mbeng-mbeng.",
+     "The pulse is polyrhythmic.",
+     "A dense, high-speed polyrhythmic percussion foundation driven by the sharp cracks of sabar drums and talking drum (tama), overlaid with bright, staccato funk electric guitar riffs, synthesizer pads, brass horns, and impassioned Wolof vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Seven Seconds — Youssou N'Dour and Neneh Cherry",
+     "Waveform or rhythm-pattern graphic: Interlocking sabar polyrhythms led by mbeng-mbeng accompaniment parts and punctuated by syncopated tama and nder breaks."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Mbalax is danced in secular urban nightclubs, social gatherings, concert halls, and traditional family and religious celebrations, including naming ceremonies, weddings, birthdays, and funerals.",
+     "Dancers gather in open circles or social dance floors facing musicians and percussionists.",
+     "Audience members actively engage with the performers, often tipping singers and dancers with cash in accordance with traditional griot praise-singing customs."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures who defined mbalax include Youssou N'Dour, who modernized sabar by introducing electric guitars, keyboards, and rock-pop elements; Habib Faye; Thione Seck and his band Raam Daan; Omar Pène and Super Diamono; El Hadji Faye; Alioune Mbaye Nder; Ismaël Lô; Coumba Gawlo Seck; Kiné Lam; Viviane N'Dour; Titi; Pape Diouf; and Yusupha Ngum.",
+     "Originating in Senegal and The Gambia, mbalax spread widely across West Africa into Mauritania, Mali, and Ivory Coast, as well as the Senegalese diaspora in France.",
+     "Mbalax descends directly from Wolof sabar dance and drumming traditions and Serer Njuup sacred music linked to the ndut rite."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Mbalax is parent of sabar: Traditional Wolof drum and dance gathering from which mbalax directly inherits its rhythm patterns, breaks, and dance moves.",
+     "Mbalax is parent of njuup: Religious Serer musical tradition from the ndut rite that contributed melodic and vocal foundations to modern mbalax.",
+     "Mbalax is child of salsa mbalax: Hybrid style merging Cuban salsa arrangements with Senegalese mbalax rhythm sections.",
+     "Mbalax is sibling of senerap: Senegalese hip-hop movement developing concurrently in Dakar since the 1990s, frequently collaborating with mbalax musicians."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Pelvic gyration: rotate and isolate hips in sync with mbeng-mbeng rhythm patterns.",
+     "Knee articulation: alternate knee lifts and bends matching the tempo of the tama and sabar.",
+     "Count it: count the polyrhythmic bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Senegalese youth turned centuries of sabar drum patterns into mbalax, a dizzying urban social dance driven by lightning-fast pelvic breaks and electric grooves.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic pelvic pulse and soft-knee bounce over mbalax tempo.",
+   "level": "Level 1: Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic pelvic pulse and soft-knee bounce over mbalax tempo..",
+      "Level: Level 1: Foundations. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet grounded stance with soft knees, allowing sudden pelvic gyrations and rapid weight shifts.",
+      "Upper arms bent at elbows moving in parallel side-to-side paths as in the jelkati, or balancing torso movements during pelvic isolations.",
+      "Rapid pelvic gyrations, suggestive buttocks swirling (ventilateur), and isolated pelvic hits on sabar breaks (moulaye chigin)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the polyrhythmic bar out loud, then in pairs of bars. The meter is polyrhythmic.",
+      "Rhythm pattern: Interlocking sabar polyrhythms led by mbeng-mbeng accompaniment parts and punctuated by syncopated tama and nder breaks..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pelvic gyration: rotate and isolate hips in sync with mbeng-mbeng rhythm patterns.",
+      "Step 2: Knee articulation: alternate knee lifts and bends matching the tempo of the tama and sabar.",
+      "Drill: Practice rhythmic knee bouncing while maintaining an upright, relaxed spine."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Moulaye chigin: coordinate rapid pelvic thrusts and knee pumps directly onto the drum break.",
+      "Step 4: Jelkati arm swing: bend both arms at the elbows and sweep forearms in parallel from left to right.",
+      "Drill: Execute continuous circular pelvic pulses in time with basic percussion."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate parallel jelkati arm sweeps from left to right with bent elbows."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, static hip posture and detached timing that ignores the lead sabar and tama drum breaks."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts.",
+      "For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the polyrhythmic bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic pelvic pulse and soft-knee bounce over mbalax tempo..",
+      "The dance functions as both widespread recreational social dance and an integral element of rites of passage.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate signature urban moves into steady rhythmic walking.",
+   "level": "Level 2: Dance Crazes",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate signature urban moves into steady rhythmic walking..",
+      "Level: Level 2: Dance Crazes. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet grounded stance with soft knees, allowing sudden pelvic gyrations and rapid weight shifts.",
+      "Upper arms bent at elbows moving in parallel side-to-side paths as in the jelkati, or balancing torso movements during pelvic isolations.",
+      "Rapid pelvic gyrations, suggestive buttocks swirling (ventilateur), and isolated pelvic hits on sabar breaks (moulaye chigin)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the polyrhythmic bar out loud, then in pairs of bars. The meter is polyrhythmic.",
+      "Rhythm pattern: Interlocking sabar polyrhythms led by mbeng-mbeng accompaniment parts and punctuated by syncopated tama and nder breaks..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Xaj bi: lift one bent leg outward from the hip in imitation of a dog during accentuated breaks.",
+      "Drill: Drill the ventilateur hip gyration while shifting weight between feet."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "ventilateur: Swirling pelvic and buttocks motion suggestive of an electric fan.",
+      "xaj bi: Lifting a bent leg outward in direct imitation of a dog.",
+      "Drill: Execute the xaj bi leg lift on dynamic rhythmic accents."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine jelkati arm motions with synchronized side steps."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, static hip posture and detached timing that ignores the lead sabar and tama drum breaks."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts.",
+      "For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the polyrhythmic bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Open social dance floors, individual displays in front of musicians, or spontaneous circle formations at celebrations."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate signature urban moves into steady rhythmic walking..",
+      "Key figures who defined mbalax include Youssou N'Dour, who modernized sabar by introducing electric guitars, keyboards, and rock-pop elements; Habib Faye; Thione Seck and his band Raam Daan; Omar Pène and Super Diamono; El Hadji Faye; Alioune Mbaye Nder; Ismaël Lô; Coumba Gawlo Seck; Kiné Lam; Viviane N'Dour; Titi; Pape Diouf; and Yusupha Ngum.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Hit sudden percussion stops and breaks using moulaye chigin isolations.",
+   "level": "Level 3: Sabar Breaks",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Hit sudden percussion stops and breaks using moulaye chigin isolations..",
+      "Level: Level 3: Sabar Breaks. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet grounded stance with soft knees, allowing sudden pelvic gyrations and rapid weight shifts.",
+      "Upper arms bent at elbows moving in parallel side-to-side paths as in the jelkati, or balancing torso movements during pelvic isolations.",
+      "Rapid pelvic gyrations, suggestive buttocks swirling (ventilateur), and isolated pelvic hits on sabar breaks (moulaye chigin)."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the polyrhythmic bar out loud, then in pairs of bars. The meter is polyrhythmic.",
+      "Rhythm pattern: Interlocking sabar polyrhythms led by mbeng-mbeng accompaniment parts and punctuated by syncopated tama and nder breaks..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Jelkati arm swing: bend both arms at the elbows and sweep forearms in parallel from left to right.",
+      "Step 2: Xaj bi: lift one bent leg outward from the hip in imitation of a dog during accentuated breaks.",
+      "Drill: Listen to spoken sabar mnemonics (tawran tej) and match foot taps to syllables."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "moulaye chigin: Pelvic and knee isolations matching the explosive breaks of sabar drums.",
+      "jelkati: Parallel side-to-side sweeping of the forearms with upper arms bent at the elbows.",
+      "tawran tej: Dance rhythm named after and matching the vocal mnemonics of sabar drumming.",
+      "Drill: Isolate sharp pelvic and knee accents into simulated drum breaks."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Chain three signature moves seamlessly inside an open circle format."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, static hip posture and detached timing that ignores the lead sabar and tama drum breaks."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts.",
+      "For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the polyrhythmic bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Open social dance floors, individual displays in front of musicians, or spontaneous circle formations at celebrations."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Hit sudden percussion stops and breaks using moulaye chigin isolations..",
+      "Mbalax descends directly from Wolof sabar dance and drumming traditions and Serer Njuup sacred music linked to the ndut rite.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "polyrhythmic",
+  "rhythm_pattern": "Interlocking sabar polyrhythms led by mbeng-mbeng accompaniment parts and punctuated by syncopated tama and nder breaks.",
+  "instruments": [
+   "sabar",
+   "nder",
+   "tama",
+   "mbeng-mbeng",
+   "balafon",
+   "riti",
+   "electric guitar",
+   "electric bass"
+  ],
+  "vocal_style": "Wolof griot praise-singing style, humming, chanting, and melodic vocal runs influenced by Arabic and African traditions.",
+  "musical_form": "Polyrhythmic call-and-response vocal verses and choruses interspersed with high-energy percussion breaks and improvised solo drum phrases.",
+  "mood": [
+   "energetic",
+   "driving",
+   "polyrhythmic",
+   "frenetic",
+   "celebratory",
+   "syncopated"
+  ],
+  "sound_description": "A dense, high-speed polyrhythmic percussion foundation driven by the sharp cracks of sabar drums and talking drum (tama), overlaid with bright, staccato funk electric guitar riffs, synthesizer pads, brass horns, and impassioned Wolof vocals.",
+  "listen_before_composing": [
+   "Seven Seconds — Youssou N'Dour and Neneh Cherry"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Mbalax (Senegal). Meter polyrhythmic. Rhythm pattern: Interlocking sabar polyrhythms led by mbeng-mbeng accompaniment parts and punctuated by syncopated tama and nder breaks.. Instruments: sabar, nder, tama, mbeng-mbeng, balafon, riti, electric guitar, electric bass. Vocal style: Wolof griot praise-singing style, humming, chanting, and melodic vocal runs influenced by Arabic and African traditions.. Form: Polyrhythmic call-and-response vocal verses and choruses interspersed with high-energy percussion breaks and improvised solo drum phrases.. Mood: energetic, driving, polyrhythmic, frenetic, celebratory, syncopated. It should sound like this: A dense, high-speed polyrhythmic percussion foundation driven by the sharp cracks of sabar drums and talking drum (tama), overlaid with bright, staccato funk electric guitar riffs, synthesizer pads, brass horns, and impassioned Wolof vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Mbalax is danced in secular urban nightclubs, social gatherings, concert halls, and traditional family and religious celebrations, including naming ceremonies, weddings, birthdays, and funerals. Dancers gather in open circles or social dance floors facing musicians and percussionists. Audience members actively engage with the performers, often tipping singers and dancers with cash in accordance with traditional griot praise-singing customs.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATamadrum_YoussouNdour.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Tamadrum_YoussouNdour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/Tamadrum_YoussouNdour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Kotoviski photograph by Henryk Kotowski / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATamadrum_YoussouNdour.jpg",
+    "description": "Tama drum player performing with Youssou N'dour in Warszawa, Poland during the 5th Cross Culture Festival"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Carved wooden sabar drums and curved wooden drumsticks.",
+   "Vibrant Dakar nightlife with colorful modern fashion and traditional boubous.",
+   "Close-ups of rapid hand and stick work on the tama underarm drum.",
+   "Dancers tipping paper banknotes to front-stage singers."
+  ],
+  "costume_notes": "Mbalax is danced in secular urban nightclubs, social gatherings, concert halls, and traditional family and religious celebrations, including naming ceremonies, weddings, birthdays, and funerals. Dancers gather in open circles or social dance floors facing musicians and percussionists. Audience members actively engage with the performers, often tipping singers and dancers with cash in accordance with traditional griot praise-singing customs.",
+  "setting_notes": "The dance functions as both widespread recreational social dance and an integral element of rites of passage. Historically, music performance was reserved for gewel (griot) families responsible for oral genealogy, diplomacy, and history. In contemporary life, mbalax songs and dances address moral instruction, social problems, family lineage, and devotion to Senegalese Sufi orders such as the Tijaniyya, Muridiyya, and Qadiriyya, bridging sacred heritage with modern urban celebration.",
+  "map": {
+   "country": "Senegal",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "146 tutorial(s) of the street-urban family studied",
+  "videos_studied": 146,
+  "counting": "count the polyrhythmic bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two three four",
+   "5-6-7-8",
+   "step touch",
+   "drop",
+   "bend your knees",
+   "cross",
+   "one and two",
+   "here we go",
+   "anchor in place",
+   "lock your arms",
+   "dab",
+   "side step"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mbalax",
+  "https://www.wikidata.org/wiki/Q556959",
+  "https://fr.wikipedia.org/wiki/Mbalax",
+  "https://es.wikipedia.org/wiki/Mbalax",
+  "https://de.wikipedia.org/wiki/Mbalax",
+  "https://it.wikipedia.org/wiki/Mbalax"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "95aa57e0c7494f2b0fc87004bbece042b61e1322c5a3e76384bb169a887e13d4",
+ "hero_checked": null
+}

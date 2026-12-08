@@ -1,0 +1,889 @@
+{
+ "slug": "jaipongan",
+ "name": "Jaipongan",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T23:40:51Z",
+ "researched_at": "2026-12-08T22:11:32Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A knowledgeable Sundanese cultural dance guide grounded in historical context.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Jaipongan",
+   "Jaipong",
+   "Tari Jaipong",
+   "Jaipongan dance",
+   "Ketuk Tilu Perkembangan"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Jaipongan",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Drumbeat That Defied a Presidential Ban",
+     "This is Jaipongan. 1974 debut."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (zqPXaRD9mSE)",
+     "Title card: Jaipongan · Indonesia · 1974 debut"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Created by Gugum Gumbira in Bandung, West Java, following President Sukarno's 1961 ban on Western music and his challenge to revive indigenous arts.",
+     "Gumbira spent twelve years studying rural festival music, culminating in Jaipongan's public debut in 1974."
+    ],
+    "on_screen": [
+     "Map: Indonesia · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed at weddings, cultural festivals, and theatrical events.",
+     "It serves as a vehicle for grassroots expression, moral and social awareness, and regional Sundanese identity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Derived from ketuk tilu social dance and pencak silat martial arts.",
+     "Performed solo, in mixed couples, or by troupes, featuring energetic hip, shoulder, and torso movements with flirtatious interaction between the female lead and partners.",
+     "Watch for Ketuk Tilu adaptation."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (zqPXaRD9mSE)",
+     "Captions name each signature move as it appears",
+     "Formation: solo mixed couples dance troupe performance"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Expanded from ketuk tilu ensembles featuring three kettle gongs (ketuk), rebab spike fiddle, hanging gong, iron plates, and barrel drums, complemented by saron, gegung, gambang, and modern instruments like drum kits and keyboards, accompanied by a sinden vocalist.",
+     "Listen for the three kettle gongs (ketuk), rebab, hanging gong, iron plates.",
+     "The pulse is stratified polyphony structured monotonically around time cycles.",
+     "An ensemble dominated by idiophones, metallophones, and knobbed gongs, propelled by virtuosic barrel drum patterns and soaring female vocals."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Tonggeret — Idjah Hadidjah and Gugum Gumbira's Jugala orchestra",
+     "Waveform or rhythm-pattern graphic: derived from ketuk tilu and barrel drums"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional Sundanese performance attire worn in village celebrations, weddings, stage performances, and international dance festivals."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Gugum Gumbira (creator/composer), Idjah Hadidjah (vocalist), Euis Komariah (singer/dancer), Gerard Mosterd (choreographer).",
+     "Includes regional styles across West Java such as Jaipong Subang, alongside international adaptations in the United States and Europe.",
+     "Directly descended from traditional ketuk tilu and infused with pencak silat martial arts movements, evolving into a modern classical and popular genre."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Jaipongan is parent of ketuk-tilu: Traditional Sundanese musical and dance form that serves as the primary base for Jaipongan."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. pencak silat-derived martial arts stances",
+     "energetic hip movements",
+     "Count it: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a West Javan choreographer fused village folk music and martial arts to create Jaipongan.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic posture and shoulder isolations",
+   "level": "Level 1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic posture and shoulder isolations.",
+      "Level: Level 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Sundanese cultural dance guide grounded in historical context."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "upright with combative stances derived from pencak silat",
+      "expressive gestures complementing shoulder and torso movement",
+      "energetic hip and shoulder movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars. The meter is stratified polyphony structured monotonically around time cycles.",
+      "Rhythm pattern: derived from ketuk tilu and barrel drums.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: pencak silat-derived martial arts stances",
+      "Step 2: energetic hip movements",
+      "Drill: Shoulder movement drills"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: shoulder and torso gestures",
+      "Drill: Pencak silat stance alignment"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: seated upper-body and arm movement variations",
+      "For children: rhythm-mimicking call-and-response drum game"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic posture and shoulder isolations.",
+      "Performed at weddings, cultural festivals, and theatrical events.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate hip movements with drum rhythms",
+   "level": "Level 2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate hip movements with drum rhythms.",
+      "Level: Level 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Sundanese cultural dance guide grounded in historical context."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "upright with combative stances derived from pencak silat",
+      "expressive gestures complementing shoulder and torso movement",
+      "energetic hip and shoulder movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars. The meter is stratified polyphony structured monotonically around time cycles.",
+      "Rhythm pattern: derived from ketuk tilu and barrel drums.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: pencak silat-derived martial arts stances",
+      "Step 2: energetic hip movements",
+      "Drill: Hip isolation exercises to barrel drum beats"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: shoulder and torso gestures",
+      "Ketuk Tilu adaptation: Sensual village dance movements elevated into an elegant performance style"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: seated upper-body and arm movement variations",
+      "For children: rhythm-mimicking call-and-response drum game"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: solo mixed couples dance troupe performance"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate hip movements with drum rhythms.",
+      "Gugum Gumbira (creator/composer), Idjah Hadidjah (vocalist), Euis Komariah (singer/dancer), Gerard Mosterd (choreographer).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Partner interaction and expressive phrasing",
+   "level": "Level 3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Partner interaction and expressive phrasing.",
+      "Level: Level 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A knowledgeable Sundanese cultural dance guide grounded in historical context."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "upright with combative stances derived from pencak silat",
+      "expressive gestures complementing shoulder and torso movement",
+      "energetic hip and shoulder movements"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars. The meter is stratified polyphony structured monotonically around time cycles.",
+      "Rhythm pattern: derived from ketuk tilu and barrel drums.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: energetic hip movements",
+      "Step 2: shoulder and torso gestures",
+      "Drill: Sinden-led partner responsiveness drills"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Ketuk Tilu adaptation: Sensual village dance movements elevated into an elegant performance style"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game"
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: seated upper-body and arm movement variations",
+      "For children: rhythm-mimicking call-and-response drum game"
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: solo mixed couples dance troupe performance"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Partner interaction and expressive phrasing.",
+      "Directly descended from traditional ketuk tilu and infused with pencak silat martial arts movements, evolving into a modern classical and popular genre.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "stratified polyphony structured monotonically around time cycles",
+  "rhythm_pattern": "derived from ketuk tilu and barrel drums",
+  "instruments": [
+   "three kettle gongs (ketuk)",
+   "rebab",
+   "hanging gong",
+   "iron plates",
+   "barrel drums",
+   "saron",
+   "gegung",
+   "gambang"
+  ],
+  "vocal_style": "sinden female singer with flirtatious or expressive delivery",
+  "musical_form": "gong-chime performance genre with varied song repertoire",
+  "mood": [
+   "sensual",
+   "energetic",
+   "vibrant",
+   "amatory",
+   "rebellious"
+  ],
+  "sound_description": "An ensemble dominated by idiophones, metallophones, and knobbed gongs, propelled by virtuosic barrel drum patterns and soaring female vocals.",
+  "listen_before_composing": [
+   "Tonggeret — Idjah Hadidjah and Gugum Gumbira's Jugala orchestra"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Jaipongan (Indonesia). Meter stratified polyphony structured monotonically around time cycles. Rhythm pattern: derived from ketuk tilu and barrel drums. Instruments: three kettle gongs (ketuk), rebab, hanging gong, iron plates, barrel drums, saron, gegung, gambang. Vocal style: sinden female singer with flirtatious or expressive delivery. Form: gong-chime performance genre with varied song repertoire. Mood: sensual, energetic, vibrant, amatory, rebellious. It should sound like this: An ensemble dominated by idiophones, metallophones, and knobbed gongs, propelled by virtuosic barrel drum patterns and soaring female vocals. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "zqPXaRD9mSE",
+   "checked_by_vision_model": false,
+   "title": "Duet from Ketuk Tilu, January Low and Raziman Sarbini. Choreography: Gerard Mosterd."
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Traditional Sundanese performance attire worn in village celebrations, weddings, stage performances, and international dance festivals.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ATraditional_indonesian_instruments04.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AJaipongan.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Traditional_indonesian_instruments04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Traditional_indonesian_instruments04.jpg/1280px-Traditional_indonesian_instruments04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Tamron 28-75mm f/2.8 / Wikimedia Commons / GFDL 1.2",
+    "license": "GFDL 1.2",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATraditional_indonesian_instruments04.jpg",
+    "description": "The gong group of the gamelan at the Indonesian Embassy in Australia"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Jaipongan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/26/Jaipongan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Christian Tandjung from Melbourne, Australia / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJaipongan.jpg",
+    "description": "Jaipongan, dance of  Sundanese, West Java, Indonesia."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Jaipongan_Bunga_Tanjung_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Jaipongan_Bunga_Tanjung_01.jpg/1280px-Jaipongan_Bunga_Tanjung_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJaipongan_Bunga_Tanjung_01.jpg",
+    "description": "The Sundanese Jaipongan Mojang Priangan dance performance in West Java Pavilion, Taman Mini Indonesia Indah, Jakarta."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Jaipongan_Langit_Biru_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jaipongan_Langit_Biru_03.jpg/1280px-Jaipongan_Langit_Biru_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJaipongan_Langit_Biru_03.jpg",
+    "description": "The Sundanese Jaipongan Langit Biru dance performance in West Java Pavilion, Taman Mini Indonesia Indah, Jakarta."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Tari_Lengger.jpg/1280px-Tari_Lengger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Haridi123 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATari_Lengger.jpg",
+    "description": "kesenian khas kabupaten wonosobo salah satunya adalah Tari lengger. kesenian ini hampir dimainkan di dalam berbagai acara budaya di setiap daerah di Wonosobo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Seni_Tari_Piring.jpg/1280px-Seni_Tari_Piring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASeni_Tari_Piring.jpg",
+    "description": "Seni Tari Piring"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sendratari_gandrung_sewu_banyuwangi.jpg/1280px-Sendratari_gandrung_sewu_banyuwangi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASendratari_gandrung_sewu_banyuwangi.jpg",
+    "description": "Tari Gandrung sendiri merupakan tarian khas Banyuwangi yang telah ditetapkan sebagai Warisan Budaya Tak Benda Indonesia. Disebut Gandrung Sewu karena dibawakan oleh seribu lebih penari Gandrung. \nEvent ini masuk dalam \"10 Best Calendar of Event Wonderful Indonesia\" Kemenpar. Artinya, Gandrung Sewu dinilai layak menjadi satu dari 10 terbaik atraksi wisata Indonesia.\nPada saat ini Gandrung Sewu suda"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Traditional barrel drums and pot-gongs",
+   "Vibrant performance costumes",
+   "Urban and village dancers in West Java"
+  ],
+  "costume_notes": "Traditional Sundanese performance attire worn in village celebrations, weddings, stage performances, and international dance festivals.",
+  "setting_notes": "Performed at weddings, cultural festivals, and theatrical events. It serves as a vehicle for grassroots expression, moral and social awareness, and regional Sundanese identity.",
+  "map": {
+   "country": "Indonesia",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
+  "counting": "count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed reference footage",
+  "two or more connections",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jaipongan",
+  "https://www.wikidata.org/wiki/Q3160589",
+  "https://fr.wikipedia.org/wiki/Jaipongan"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "fb4fe23a18ad9d8be83a3e066fd4a3d8c40fc89093a59491c8bcb965dffa3f46",
+ "hero_checked": null
+}

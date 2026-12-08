@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 3,
   "one_witness": 8,
-  "missing": 21
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "dangdut",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -120,10 +124,163 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Defri Juliant",
+     "musicbrainz": "603d877c-069d-4cc4-8ea6-f40c97c8828e",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Ikke Nurjanah",
+     "musicbrainz": "919a9b6d-78c1-448f-8e4b-ee6de88d9b85",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Inul Daratista",
+     "musicbrainz": "a949122b-b65c-40ea-ab8b-1f194ede21c0",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Rhoma Irama",
+     "musicbrainz": "52b05083-8e51-44bb-be29-704db4de1aac",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Mamas Plogger",
+     "musicbrainz": "d1538c14-30f5-45c4-b1d5-cc3a11ed4d2d",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Abiem Ngesti",
+     "musicbrainz": "24474391-ea4f-45a5-ab9e-09e15499b5b6",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Ayu Ting Ting",
+     "musicbrainz": "3ee6219c-ab9c-44e9-b77e-e88c84aae98f",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Ca 96",
+     "musicbrainz": "c48b93a6-4199-45b6-9077-6bd0f2514a61",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Caca Handika",
+     "musicbrainz": "ef888b55-b227-4b43-b094-632829785f86",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Cita Citata",
+     "musicbrainz": "f84c74d1-16cc-4afb-84ae-6dbfbafc8cae",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Didi Kempot",
+     "musicbrainz": "28275431-bd6f-456d-9511-3d7c783a259b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Dikdik Permana Azalia",
+     "musicbrainz": "648dbe87-ba74-4316-b23a-de910643e161",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Elvy Sukaesih",
+     "musicbrainz": "e3e16031-b737-4537-a3b8-8c2b9f8b364b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Hamdan ATT",
+     "musicbrainz": "a7aed284-073a-4c15-94ce-d142b5377e59",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Iis Dahlia",
+     "musicbrainz": "1b6ce9b8-8012-42fc-aa42-e2e1187a3bb8",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Dangdut Galau 2016",
+     "by": "Ikke Nurjanah",
+     "year": "2016",
+     "wikidata": "Q25470554",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "King of Dangdut",
+     "by": "Rhoma Irama",
+     "year": "1978",
+     "wikidata": "Q12507734",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Buaya Buntung",
+     "by": "Inul Daratista",
+     "year": "2012",
+     "wikidata": "Q12477345",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Dangdut",
+     "by": "Rhoma Irama",
+     "year": "1971",
+     "wikidata": "Q19751574",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Jagonya Dangdut",
+     "by": "various artists",
+     "year": "2019",
+     "wikidata": "Q97221598",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Jagonya Dangdut 2",
+     "by": "various artists",
+     "year": "2020",
+     "wikidata": "Q109437825",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Defri Juliant (album)",
+     "by": "Defri Juliant",
+     "year": "2022",
+     "wikidata": "Q111663985",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "missing"
@@ -159,5 +316,5 @@
   "the_tradition_is_named": "Indonesia, Southeast Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

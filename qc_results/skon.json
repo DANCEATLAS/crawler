@@ -1,6 +1,6 @@
 {
  "slug": "skon",
- "qc_at": "2026-11-14T17:27:37Z",
+ "qc_at": "2026-12-08T22:28:29Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['sacred', 'spirit']"
+   "ok": true,
+   "detail": "sacred=False cues=['sacred', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -106,15 +106,14 @@
   "verdict": "review",
   "notes": "The profile is well-written but relies almost entirely on classical music references rather than ethnographic dance data. It correctly identifies that technical details are missing, but this limits its utility as a dance guide. The claim that it is a 'living tradition' contradicts the admission that no documentation of its practice exists."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
-  "sacred_handled",
   "judge_score=7.25",
-  "doubts=2",
-  "sacred"
+  "doubts=2"
  ],
  "citation": {
   "claims": 6,

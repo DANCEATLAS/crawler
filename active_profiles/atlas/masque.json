@@ -1,0 +1,149 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "technique not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Processional entry descending from a raised stage into a central hall, expanding into social ballroom dancing.",
+      "hips_and_torso": "technique not described in sources",
+      "levels_and_jumps": "technique not described in sources",
+      "partnering": "Formal court pairing where disguised masquers select partners from the spectator company.",
+      "posture": "Upright, regal court posture suited for aristocratic revels and allegorical representation.",
+      "signature_moves": [
+        {
+          "description": "A ball section where masked dancers pick social partners from the assembled court.",
+          "name": "Main Dance"
+        },
+        {
+          "description": "The dramatic removal of visors or masks before the concluding general dance.",
+          "name": "Unmasking"
+        }
+      ],
+      "tempo_feel": "Stately and measured during main masques, turning unpredictable during anti-masque comic sections.",
+      "what_to_avoid": "Avoid clumsy, uncourtly posture or breaking character prior to the designated unmasking sequence."
+    },
+    "music_profile": {
+      "instruments": [
+        "Lute",
+        "Drums",
+        "Vocal ensemble"
+      ],
+      "meter": "Binary meter transitioning to ternary meter",
+      "mood_keywords": [
+        "stately",
+        "allegorical",
+        "festive",
+        "grotesque"
+      ],
+      "musical_form": "Sectional with prologue, vocal solos/choirs, dance entries, and grand binary/ternary finale",
+      "reference_recordings": [],
+      "rhythm_pattern": "Two binary sections followed by one ternary section; anti-masques feature abrupt tempo shifts",
+      "sound_description": "A refined mixture of renaissance and early baroque vocal declamation, lute airs, and regal instrumental dances that alternate with playful or jarring anti-masque interludes.",
+      "tempo_bpm": "",
+      "vocal_style": "Madrigals, solos, lute airs, and early stile recitativo"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Processional entry onto the stage area in character",
+        "Figured courtly group entry dance",
+        "Unmasking ritual to reveal performer identities",
+        "Main Dance social selection of partners from the audience",
+        "Final general dance with all court guests"
+      ],
+      "formation": "Processional lines and courtly ball pairings",
+      "level_notes": "Requires graceful court posture, spatial awareness for figure dancing, and formal partnering etiquette.",
+      "rhythm": "Two sections in binary meter followed by a final section in ternary meter"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "c6db11b224cc6bdbe9891138e463796e34316d262130057a92c8d3605e61dda1",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Which specific dance steps were used during the Main Dance in Stuart court masques? Evidence needed: Historical dance manuals or primary choreography manuscripts from 17th-century England."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:masque",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Masque",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "eef2a8e4547890ce",
+      "next_evidence": "Historical dance manuals or primary choreography manuscripts from 17th-century England.",
+      "question": "Which specific dance steps were used during the Main Dance in Stuart court masques?",
+      "source": "https://en.wikipedia.org/wiki/Masque",
+      "status": "candidate_unreviewed",
+      "why_needed": "Specific footwork and steps are unmentioned in the provided Wikipedia sources, preventing exact movement reconstruction."
+    }
+  ],
+  "research_file": "research_results/masque.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "masque",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Masque",
+    "https://www.wikidata.org/wiki/Q2207959",
+    "https://es.wikipedia.org/wiki/Mascarada",
+    "https://fr.wikipedia.org/wiki/Masque_(spectacle_baroque)",
+    "https://de.wikipedia.org/wiki/Masque",
+    "https://it.wikipedia.org/wiki/Masque_(genere_teatrale)"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

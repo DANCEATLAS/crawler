@@ -1,13 +1,104 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex acrobatics",
+          "High-impact tumbling"
+        ],
+        "counts": "Simplified 1-2-3-4 counts.",
+        "duration_minutes": "15",
+        "game_version": "Umbrella Relay: Pass the umbrella between legs while moving to the music."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep squats",
+          "Jumps",
+          "Rapid weight shifts"
+        ],
+        "counts": "Simple 1-2 marching counts.",
+        "seated_version": "Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair.",
+        "standing_version": "Gentle marching in place while holding a chair for balance instead of an umbrella.",
+        "tempo_and_range": "Reduce tempo by 50%; limit leg movements to low heights."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "One hand typically holds an umbrella; arms are used for balance during acrobatics",
+      "difficulty": "advanced",
+      "footwork": "Fast, coordinated leg movements including kicks, flexions, and rapid weight shifts",
+      "formation_and_space": "Individualistic and improvisational within a moving street parade",
+      "hips_and_torso": "Highly active abdomen for stability during jumps and contortions",
+      "levels_and_jumps": "Frequent transitions between deep floor work (squats) and high, explosive jumps",
+      "partnering": "None; primarily individual virtuosity",
+      "posture": "Low center of gravity, often in a deep squat or crouched position",
+      "signature_moves": [
+        {
+          "description": "Swinging the small umbrella and passing it hand-to-hand while executing steps",
+          "name": "Umbrella swing"
+        },
+        {
+          "description": "Acrobatic movements derived from martial arts, disguised as dance steps",
+          "name": "Capoeira disguise"
+        }
+      ],
+      "tempo_feel": "Endiablé (devilish) or frenetic; dancers must move at extreme speeds",
+      "what_to_avoid": "Avoid using heavy or large umbrellas; avoid stiff upright posture which hinders balance"
+    },
+    "music_profile": {
+      "instruments": [
+        "Trumpet",
+        "Trombone",
+        "Saxophone",
+        "Tuba",
+        "Snare drum",
+        "Surdo",
+        "Bass drum"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "boiling",
+        "frenetic",
+        "euphoric",
+        "vigorous"
+      ],
+      "musical_form": "Sectional, often alternating between brass fanfares and melodic bridges",
+      "reference_recordings": [
+        {
+          "artist": "Matias da Rocha",
+          "title": "Vassourinhas"
+        },
+        {
+          "artist": "Bloco Batutas de São José",
+          "title": "Evocação nº 1"
+        }
+      ],
+      "rhythm_pattern": "Highly syncopated, binary marching rhythm with rapid brass flourishes",
+      "sound_description": "A high-energy brass-led sound characterized by rapid-fire staccato notes, loud fanfares, and a driving marching percussion that creates a 'boiling' atmosphere.",
+      "tempo_bpm": "150",
+      "vocal_style": "Energetic, choral singing in 'frevo-de-bloco' or solo in 'frevo-canção'"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hold a small umbrella in one hand for balance",
+        "Execute rapid, syncopated leg movements in a semi-squatting position",
+        "Perform deep knee flexions (crouching) while maintaining the rhythm",
+        "Incorporate high jumps or acrobatic leaps",
+        "Swing the umbrella from hand to hand or pass it under the legs"
+      ],
+      "formation": "Individual virtuoso performance (passista) or spontaneous crowd mass (multidão)",
+      "level_notes": "Requires high endurance, flexibility, and leg strength; over 120 cataloged steps exist.",
+      "rhythm": "Extremely fast, fiery tempo with syncopated marching beats"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "039632512e46ff7f7018334a9827db4d0efc907f03332bd07d3f38f62e226ed0",
+  "fingerprint": "9d23c7b5b4955a1acd304e8354b4193bbd82953983e79808106d7eeff7a7cf28",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +106,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific religious embellishments and their meanings mentioned in the UNESCO profile? Evidence needed: Consult the IPHAN registration documents for 'Frevo, performing arts of the Carnival of Recife'."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +123,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific tutorials for the 120 cataloged steps mentioned by Nascimento do Passo? Evidence needed: Search for archives from the Frevo school founded by Nascimento do Passo in Recife."
     ]
   },
   "id": "atlas:frevo",
@@ -45,8 +135,27 @@
   ],
   "music_options": [],
   "name": "Frevo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "bb44bdc61c1a7968",
+      "next_evidence": "Search for archives from the Frevo school founded by Nascimento do Passo in Recife.",
+      "question": "Are there specific tutorials for the 120 cataloged steps mentioned by Nascimento do Passo?",
+      "source": "https://en.wikipedia.org/wiki/Frevo",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete curriculum for the 'lesson_ladder' beyond basic movements."
+    },
+    {
+      "domain": "research",
+      "id": "7ef31309e64cd89b",
+      "next_evidence": "Consult the IPHAN registration documents for 'Frevo, performing arts of the Carnival of Recife'.",
+      "question": "What are the specific religious embellishments and their meanings mentioned in the UNESCO profile?",
+      "source": "https://ich.unesco.org/en/RL/00603",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure cultural respect and avoid misusing sacred symbols in costumes or props."
+    }
+  ],
+  "research_file": "research_results/frevo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +166,13 @@
   },
   "slug": "frevo",
   "sources": [
-    "https://ich.unesco.org/en/RL/frevo-performing-arts-of-the-carnival-of-recife-00603",
-    "https://en.wikipedia.org/wiki/Frevo"
+    "https://en.wikipedia.org/wiki/Frevo",
+    "https://www.wikidata.org/wiki/Q1455932",
+    "https://pt.wikipedia.org/wiki/Frevo",
+    "https://es.wikipedia.org/wiki/Frevo",
+    "https://fr.wikipedia.org/wiki/Frevo",
+    "https://de.wikipedia.org/wiki/Frevo",
+    "https://ich.unesco.org/en/RL/00603"
   ],
   "state": "researching",
   "video_evidence": []

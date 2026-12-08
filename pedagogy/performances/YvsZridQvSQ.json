@@ -47,5 +47,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:11:07Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A group performance of the Sorsornet dance with drums and vocals.",
+    "why": "The video features the correct rhythm, traditional movement, and group participation associated with the Sorsornet dance of Guinea.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -1,6 +1,6 @@
 {
  "slug": "harsnapar",
- "qc_at": "2026-11-19T20:27:35Z",
+ "qc_at": "2026-12-08T22:28:29Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'religious']"
+   "detail": "sacred=False cues=['ritual', 'religious'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is highly accurate and respectful, relying on solid ethnographic foundations. However, it lacks teaching value because the actual movement vocabulary is not described in the sources. It is a well-researched cultural entry that correctly identifies the dance as a living tradition."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "sections_filled",
-  "judge_score=8.3",
-  "sacred"
+  "judge_score=8.3"
  ],
  "citation": {
   "claims": 6,

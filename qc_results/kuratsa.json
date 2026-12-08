@@ -1,6 +1,6 @@
 {
  "slug": "kuratsa",
- "qc_at": "2026-11-08T17:12:45Z",
+ "qc_at": "2026-12-08T22:28:29Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'religious']"
+   "detail": "sacred=True cues=['ritual', 'religious'] read=None"
   }
  ],
  "judge": {
@@ -106,9 +106,10 @@
   "verdict": "review",
   "notes": "The profile is almost entirely filler text. While the classification as a Philippine folk dance is accurate, the entry lacks any specific information regarding the dance's actual form, history, or technique. The 'insight' is generic and provides no value. It requires substantial research to be useful."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
   "citations",
   "sections_filled",

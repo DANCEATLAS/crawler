@@ -340,7 +340,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 41 tutorial(s) of the classical-court family studied · videos studied: 41
+Source: 42 tutorial(s) of the classical-court family studied · videos studied: 42
 Counting: count the duple or quadruple meter (2/2, 2/4, or 4/4), shifting to triple meter (3/4) in later 18th-century variants bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall

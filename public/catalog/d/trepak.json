@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "trepak",
  "name": "Trepak",
- "state": "not_published",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "UA"
@@ -11,7 +11,10 @@
   "slug": "trepak",
   "name": "Trepak",
   "country": "Ukraine",
+  "country_code": "UA",
+  "flag_emoji": "🇺🇦",
   "region": "Eastern Europe",
+  "family": "folk-circle",
   "era": "Ukrainian Cossack 16th century",
   "tagline": "Ukraine's Cossack squat-and-kick dance — the prysiadka leap immortalised by Tchaikovsky’s Nutcracker, Russian classical ballet, and every Slavic wedding.",
   "profile": "Trepak or tropak is a traditional East Slavic folk dance . The dance is included in the UNESCO Intangible Cultural Heritage List of the Xinjiang Uygur Autonomous Region, whose form is preserved in Tacheng.",
@@ -21,7 +24,9 @@
    "Russian Dance (Nutcracker)",
    "Ukrainian Cossack Dance",
    "Cossack Squat Dance",
-   "ട്രൊപാക്"
+   "ട്രൊപാക്",
+   "Russian Dance",
+   "Tropak"
   ],
   "related": [
    "hopak",
@@ -31,9 +36,16 @@
    "hora"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Trepak"
+   "https://en.wikipedia.org/wiki/Trepak",
+   "https://www.wikidata.org/wiki/Q6524609",
+   "https://es.wikipedia.org/wiki/Trepak",
+   "https://fr.wikipedia.org/wiki/Trepak",
+   "https://pt.wikipedia.org/wiki/Trepak",
+   "https://de.wikipedia.org/wiki/Trepak",
+   "https://archive.org/details/suitepetertschai0071unse"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trepak",
+  "wikidata_qid": "Q6524609",
   "unesco": false,
   "hero_video_youtube_id": "1_vP7M0Cock",
   "image_significance": {
@@ -71,12 +83,46 @@
    }
   ],
   "_is_sacred": false,
-  "research_gate": "review",
+  "research_gate": "publish",
   "qc_score": 9.85,
   "last_researched_at": "2026-11-20T19:35:56Z",
   "pipeline_version": "v3.3",
-  "is_sacred": true,
-  "needs_eyes_on": true,
+  "profile_long": "The Trepak, also known as the Tropak, is a traditional East Slavic folk dance originating from the Cossack communities of Russia and Ukraine. Historically, it functioned as a social dance performed during festive occasions, often accompanied by itinerant musicians known as kobzars, who played the bandura or kobza, or by village violinists in eastern Ukraine. The dance is deeply rooted in the cultural identity of the region, characterized by a high-energy, athletic performance style that emphasizes strength and endurance.\n\nThe choreography of the Trepak is marked by a distinct structure. According to the researcher Larisa Timoshenko, the dance typically begins with an 'entrance,' where a man steps into the center of the circle, stands with hands on hips or crossed over his chest, and tilts his head back to command the audience's attention. As the accordionists stretch their bellows, the dancer initiates the movement with a sharp, syncopated stamp of the foot. The dance progresses with the performer executing various knee movements, shoulder shimmies, and torso twists while remaining in place, or by spinning, throwing himself to his knees, and rushing through a series of squats and kicks. This performance is marked by enthusiasm and complete dedication.\n\nMusically, the Trepak is a brisk allegro in a 2/4 time signature, typically set in a major key. The accompaniment relies on the alternation of two primary chords: the tonic and the dominant. A defining feature of the music is its tendency to accelerate gradually throughout the performance, building tension and excitement. This rhythmic drive supports the physical demands of the dance, which include the 'prysiadka'—a signature squatting movement—and various jumps and balance-challenging leaps. While traditional choreography has largely faded in some regions, the fundamental elements of the simple walk with a syncopated stamp remain central to its execution.\n\nThe Trepak has transcended its folk origins to become a fixture in classical music and ballet. Pyotr Ilyich Tchaikovsky famously incorporated the dance into his ballet 'The Nutcracker' (1892), where it is often referred to as the 'Russian Dance.' Other notable classical representations include the third movement of Modest Mussorgsky’s 'Songs and Dances of Death' and the final movement of Tchaikovsky’s Violin Concerto in D major. These classical adaptations have helped preserve the name and spirit of the dance globally, even as the folk tradition continues to evolve.\n\nIn contemporary contexts, the Trepak remains a living tradition. It is included in the intangible cultural heritage list of the Xinjiang Uygur Autonomous Region in China, with its form preserved specifically in the city of Tacheng. Additionally, the dance has appeared in modern media, such as the American television show 'So You Think You Can Dance,' where it was interpreted as a competitive dance duel. Whether performed in a village square in Ukraine or on a global stage, the Trepak remains a testament to the athletic and rhythmic traditions of the East Slavic Cossacks.",
+  "albums": [
+   {
+    "title": "Pictures at an Exhibition / Songs and Dances of Death",
+    "artist": "Модест Петрович Мусоргский, Janos Solyom, Erik Sædén, Hans Pålsson",
+    "year": "1991",
+    "mbid": "15149f28-ddd0-4d66-a853-5daaae9f5b11",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/15149f28-ddd0-4d66-a853-5daaae9f5b11",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Trepak",
+    "verified": true
+   }
+  ],
+  "album_candidates": [
+   {
+    "title": "The Nutcracker, Op. 71",
+    "artist": "Pyotr Ilyich Tchaikovsky",
+    "source": "https://en.wikipedia.org/wiki/Trepak",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 941,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Р. К. Жуковский / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg",
+    "description": "Dance Trepak (“Dance children of trepak, do not spare bast shoes”)"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -91,39 +137,305 @@
    "hora"
   ]
  },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Trepak originated as a Cossack dance in the territories of western Russia and Sloboda-Ukraine. It was historically performed by itinerant musicians called kobzars and village violinists.",
+   "how_it_is_danced": "The dance begins with an entrance where the performer stands in a central circle, hands on hips, before initiating a syncopated stamp. The movement includes knee-based footwork, shoulder and torso movement, and athletic maneuvers like squats and leg kicks.",
+   "music_and_instruments": "The music is a brisk allegro in 2/4 time, typically featuring alternating tonic and dominant chords. Traditional instruments include the accordion, bandura, and kobza.",
+   "costume_and_setting": "not described in sources",
+   "occasions_and_meaning": "The dance was performed during festive occasions and social gatherings in Cossack communities.",
+   "notable_figures": "Pyotr Ilyich Tchaikovsky, Modest Mussorgsky, Anton Rubinstein, Zygmunt Noskowski, Nikolai Rimsky-Korsakov, Igor Stravinsky, and Louis Katzman.",
+   "regional_variants": "The dance is compared to the Hopak and Kozachok in Ukraine, and the Kamarinskaya or Barynya in Russia. A unique form is preserved in Tacheng, China.",
+   "lineage": "The Trepak is a subclass of Russian plyaska and Ukrainian folk dance."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Entrance: Stand in a circle, hands on hips, head tilted back.",
+    "Syncopated stamp: Strike the ground with the sole of the foot.",
+    "Squatting: Perform knee-based movements and deep squats.",
+    "Spinning: Rotate in place while maintaining rhythm."
+   ],
+   "rhythm": "Quick duple meter (2/4).",
+   "formation": "Solo or pair in a circle.",
+   "level_notes": "Requires high physical stamina and leg strength."
+  },
+  "claims": [
+   {
+    "text": "Trepak is a traditional East Slavic folk dance.",
+    "source": "https://en.wikipedia.org/wiki/Trepak"
+   },
+   {
+    "text": "The dance is included in China's list of intangible cultural heritage of the Xinjiang Uygur Autonomous Region.",
+    "source": "https://en.wikipedia.org/wiki/Trepak"
+   },
+   {
+    "text": "The dance typically begins with an entrance where the man steps into the middle of the circle.",
+    "source": "https://en.wikipedia.org/wiki/Trepak"
+   },
+   {
+    "text": "The dance is a brisk allegro in 2/4 time in a major key.",
+    "source": "https://en.wikipedia.org/wiki/Trepak"
+   },
+   {
+    "text": "The Trepak differs from the Hopak by the gradual acceleration of the tempo.",
+    "source": "https://fr.wikipedia.org/wiki/Trepak"
+   },
+   {
+    "text": "The Trepak was played by itinerant musicians called kobzars on banduras and kobzas.",
+    "source": "https://fr.wikipedia.org/wiki/Trepak"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Pictures at an Exhibition / Songs and Dances of Death",
+    "artist": "Модест Петрович Мусоргский, Janos Solyom, Erik Sædén, Hans Pålsson",
+    "year": "1991",
+    "mbid": "15149f28-ddd0-4d66-a853-5daaae9f5b11",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/15149f28-ddd0-4d66-a853-5daaae9f5b11",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Trepak",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Танец Трепак crop.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 941,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Р. К. Жуковский",
+    "description": "Dance Trepak (“Dance children of trepak, do not spare bast shoes”)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B0%D0%BD%D0%B5%D1%86_%D0%A2%D1%80%D0%B5%D0%BF%D0%B0%D0%BA_crop.jpg",
+    "attribution": "Р. К. Жуковский / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific costume requirements are not described in the sources.",
+   "Specific safety guidelines or what to avoid for beginners are not described in the sources.",
+   "Detailed counts for the footwork are not provided in the sources."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "2/4",
+   "rhythm_pattern": "Syncopated stamps on a quick duple meter.",
+   "instruments": [
+    "accordion",
+    "bandura",
+    "kobza",
+    "violin"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Allegro, alternating tonic and dominant chords.",
+   "mood_keywords": [
+    "brisk",
+    "fiery",
+    "enthusiastic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Trepak (Russian Dance)",
+     "artist": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+     "title": "Tropak",
+     "artist": "Louis Katzman"
+    }
+   ],
+   "sound_description": "A brisk, major-key allegro characterized by a driving, accelerating tempo and simple, alternating harmonic structure."
+  },
+  "movement_profile": {
+   "posture": "Upright, head tilted back, hands on hips or crossed over chest.",
+   "footwork": "Syncopated stamps, knee movements, and leg kicks.",
+   "arms_and_hands": "Arms waved widely, right arm often raised higher than the left.",
+   "hips_and_torso": "Shoulder shimmies and torso twists.",
+   "formation_and_space": "Solo or pair dancing in a circle.",
+   "partnering": "Can be performed as a solo or a dance duel.",
+   "tempo_feel": "Accelerating.",
+   "signature_moves": [
+    {
+     "name": "Prysiadka",
+     "description": "A deep squatting movement often involving leg kicks."
+    }
+   ],
+   "levels_and_jumps": "Includes deep squats, jumping, and floor-level movements.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Cossack Duel: Mastering the Trepak",
+   "logline": "Discover the explosive energy of the Trepak, a Cossack dance that travels from the Ukrainian steppe to the stages of the world.",
+   "beats": [
+    "Introduction to the Cossack origins of the dance.",
+    "The 'Entrance': How to command the stage.",
+    "Learning the syncopated stamp.",
+    "Technique breakdown of the prysiadka (squat).",
+    "The role of the accordion in driving the tempo.",
+    "Classical interpretations: From Tchaikovsky to the stage.",
+    "The living tradition in Tacheng, China."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the entrance and basic stamp.",
+     "drills": [
+      "Posture practice",
+      "Syncopated footwork rhythm"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Incorporate torso movement and squats.",
+     "drills": [
+      "Shoulder and torso isolation",
+      "Controlled squatting"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Accordion bellows",
+    "The circle of dancers",
+    "Boots striking the earth"
+   ],
+   "instructor_persona": "A high-energy folk dance specialist with a background in Eastern European traditions.",
+   "music_cue": "Tchaikovsky's Trepak from The Nutcracker."
+  },
+  "connections": [
+   {
+    "name": "Hopak",
+    "relation": "sibling",
+    "note": "Shares many musical and choreographic characteristics with the Trepak."
+   },
+   {
+    "name": "Kozachok",
+    "relation": "sibling",
+    "note": "Ukrainian researchers compare the Trepak to the Hopak with nuances of a Kozachok."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Not derivable yet",
+    "standing_version": "Not derivable yet",
+    "tempo_and_range": "Not derivable yet",
+    "counts": "Not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "Not derivable yet",
+    "duration_minutes": "Not derivable yet",
+    "counts": "Not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "footage": [
+   {
+    "title": "Window to the World: A Dance Mosaic",
+    "url": "https://archive.org/details/csfpal_00009",
+    "year": 1996,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Additional Title : Program III of III: Performed on June 21 and 22 (matinee performed on June 23 with separate cast) Description : Tape 1 of 5 Neva Russian Dance Ensemble (starts at 00:00:55) Miyagi Ryu Ohtori no Kai U.S.A. (starts at 00:09:10) Ballet Folklorico Ensambles de San Francisco (starts at",
+    "source": "archive"
+   }
+  ],
+  "researched_at": "2026-11-20T19:35:56Z",
+  "qc_score": 9.85
+ },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "published",
-    "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
- "teaching_withheld": "Sacred or restricted: the story is told, the dance is not taught.",
- "fingerprint": "97fe645f5cd8d7ac",
- "updated": "2026-11-21"
+ "performances": [
+  {
+   "youtube_id": "1_vP7M0Cock",
+   "url": "https://www.youtube.com/watch?v=1_vP7M0Cock",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "stage performance in a theater with painted backdrop",
+    "dancers": "two dancers, one female and one male",
+    "formation_and_space": "duet performing parallel and facing movements across the stage space",
+    "posture": "upright ballet posture with extended limbs",
+    "footwork": "fast ballet steps including kicks, extension leaps, and pointed toe steps",
+    "arms_and_hands": "arms held out to the sides or extended in classical ballet positions",
+    "hips_and_torso": "upright torso with controlled turns and jumps",
+    "partnering": "brief physical contact with turns and side-by-side coordinated choreography",
+    "levels_jumps_turns": "ballet leaps, turns, and high extensions",
+    "costume_and_props": "traditional stylized Russian/Ukrainian folk-ballet costumes with patterned tunics/dresses and headpieces",
+    "cannot_infer": "exact microphone setup or full backstage context",
+    "music_heard": {
+     "instruments": [
+      "orchestral strings",
+      "brass",
+      "woodwinds",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 8,
+      "what": "female dancer performs spinning leap with high leg extension"
+     },
+     {
+      "start_s": 22,
+      "end_s": 27,
+      "what": "dancers perform joint turn with raised leg and arm extension"
+     },
+     {
+      "start_s": 32,
+      "end_s": 41,
+      "what": "synchronized high leg kicks while traveling across the stage"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/trepak.json"
+ },
+ "fingerprint": "dc6153daea609434",
+ "updated": "2026-12-08"
 }

@@ -136,5 +136,63 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T23:04:32Z",
+  "window": {
+   "start_s": 4,
+   "end_s": 484,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:24",
+      "name": "Wall squat",
+      "counts": "",
+      "feet": "Feet hip-width apart, flat on the floor, knees bent",
+      "body": "Back against the wall, arms crossed in front of chest"
+     },
+     {
+      "t": "0:34",
+      "name": "Wall squat with leg extension",
+      "counts": "",
+      "feet": "One leg extends straight forward, then returns to the floor",
+      "body": "Back against the wall, arms crossed in front of chest"
+     },
+     {
+      "t": "0:40",
+      "name": "Squat with leg extension",
+      "counts": "",
+      "feet": "One leg extends straight forward, then returns to the floor",
+      "body": "Arms crossed in front of chest, torso upright"
+     },
+     {
+      "t": "0:47",
+      "name": "Chair-supported squat",
+      "counts": "",
+      "feet": "Both feet on the floor, knees bent, one leg extends forward",
+      "body": "Hands on the seat of a chair behind the body"
+     },
+     {
+      "t": "0:56",
+      "name": "Povzunets",
+      "counts": "",
+      "feet": "One leg extends forward, then the other, while in a deep squat",
+      "body": "Arms crossed in front of chest, torso upright"
+     }
+    ],
+    "pattern": "The steps are progressive exercises leading to the final Povzunets move, which is a continuous alternating leg extension while in a deep squat.",
+    "cannot_tell": "The video does not provide specific counts for the steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
  }
 }

@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Small close walks (shuffling steps)
 NARRATION: Lop-sided gliding walks
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: the teacher does not use a standard counting scheme, but emp.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: the teacher does not use a standard counting scheme, but emp. The meter is 4/4.
 NARRATION: Rhythm pattern: Pulsating metallic strikes on glass.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Small close walks (shuffling steps)
 NARRATION: Step 2: Lop-sided gliding walks
 NARRATION: Footwork from the sources: Successive small close walks; lop-sided walks that create a floating effect
 NARRATION: Drill: Isolate the lower back and hips in a circular motion
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a standard counting scheme, but emp · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Supple hip rotation (déhanché)
@@ -133,7 +133,7 @@ NARRATION: Step 4: Level change to crouch while moving
 NARRATION: Drill: Match the hip sway to the 'clink' of the bottle rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a standard counting scheme, but emp · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm. · For children: A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: the teacher does not use a standard counting scheme, but emp.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: the teacher does not use a standard counting scheme, but emp. The meter is 4/4.
 NARRATION: Rhythm pattern: Pulsating metallic strikes on glass.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +193,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Bottle balancing (advanced)
 NARRATION: Drill: Practice small, rapid steps keeping feet close to the ground
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a standard counting scheme, but emp · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Floating Walk: Small, rapid steps that make the dancer appear to glide
@@ -205,7 +205,7 @@ NARRATION: Drill: Combine the steps with the hip rotation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a standard counting scheme, but emp · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm. · For children: A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: the teacher does not use a standard counting scheme, but emp.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move across the stage or floor, often changing levels from standing to crouching
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: the teacher does not use a standard counting scheme, but emp. The meter is 4/4.
 NARRATION: Rhythm pattern: Pulsating metallic strikes on glass.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,10 +266,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Level change to crouch while moving
 NARRATION: Step 2: Bottle balancing (advanced)
 NARRATION: Drill: Slowly descend into a crouch while keeping the feet moving
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a standard counting scheme, but emp · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Floating Walk: Small, rapid steps that make the dancer appear to glide
@@ -278,7 +278,7 @@ NARRATION: Drill: Rise back to standing without breaking the rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: the teacher does not use a standard counting scheme, but emp · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -297,7 +297,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the hip rotations and arm balancing movements while seated; tap feet to the bottle rhythm. · For children: A 'follow the leader' game where children try to 'float' across the room and then 'freeze' in a crouch. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: the teacher does not use a standard counting scheme, but emp.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move across the stage or floor, often changing levels from standing to crouching
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher does not use a standard counting scheme, but emp
+Demonstration: views used by most teachers: front
+Cues: one-mentoumbo
 
 Sources (3): https://en.wikipedia.org/wiki/Assiko; https://www.wikidata.org/wiki/Q2867170; https://fr.wikipedia.org/wiki/Assiko

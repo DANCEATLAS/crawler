@@ -1,0 +1,124 @@
+{
+ "slug": "maanch",
+ "qc_at": "2026-12-08T22:31:25Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.3,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Maanch"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "73"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "145"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In the Malwa region of Madhya Pradesh, Maach all-night performances conclude at "
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "486"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1320"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "India"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "2 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"maach\", \"score\": 1.0, \"via_alias\": \"Maach\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['sacred', 'religious'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 7,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": "Maach",
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "Maanch is a well-documented folk theatre tradition. The profile accurately reflects its origins, musical structure, and performance conventions. The distinction between theatre and dance is handled appropriately, acknowledging that movement is integral to the dramatic performance. The content is respectful and factually sound."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "maach",
+  "score": 1.0,
+  "via_alias": "Maach"
+ },
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "not_duplicate",
+  "judge_score=9.3"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-08T21:59:41Z"
+}

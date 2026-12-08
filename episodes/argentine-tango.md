@@ -311,9 +311,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
+Source: 146 tutorial(s) of the street-urban family studied · videos studied: 146
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
+Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; here we go; anchor in place; lock your arms; dab; side step
 
 Sources (3): https://en.wikipedia.org/wiki/Argentine_tango; https://www.wikidata.org/wiki/Q25116; https://de.wikipedia.org/wiki/Tango_Argentino

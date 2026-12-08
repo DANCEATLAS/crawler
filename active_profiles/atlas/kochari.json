@@ -1,13 +1,105 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Strenuous tremolo for long periods",
+          "Aggressive butting contact"
+        ],
+        "counts": "Simple 1-2 counts for jumping.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game where children compete to see who can jump the highest like a goat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "High jumps",
+          "Deep squats",
+          "Rapid body shaking"
+        ],
+        "counts": "Standard 1-2-3-4 counts for stepping.",
+        "seated_version": "Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps.",
+        "standing_version": "Maintain the abreast formation but use chairs for balance during squats; reduce the depth of the knee bends.",
+        "tempo_and_range": "Keep the tempo at a consistent moderate pace; avoid the transition to fast."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Abreast Connection: Learning to stand side-by-side and maintain the hand-hold while moving.",
+          "source": "https://en.wikipedia.org/wiki/Kochari"
+        },
+        {
+          "description": "The Goat Jump: Executing a high jump from a squatting position.",
+          "source": "https://en.wikipedia.org/wiki/Kochari"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Closed or open circle formation where dancers stand abreast.",
+          "source": "https://en.wikipedia.org/wiki/Kochari"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Dancers hold each other's hands while standing side-by-side.",
+      "difficulty": "intermediate",
+      "footwork": "Includes high jumps and raising the heel (in Pontic Greek versions).",
+      "formation_and_space": "Circle dance; dancers stand abreast.",
+      "hips_and_torso": "Includes a 'tremolo step' involving shaking the whole body.",
+      "levels_and_jumps": "Features high jumps and low squats.",
+      "partnering": "Group synchronization through hand-holding.",
+      "posture": "Dancers stand abreast, holding hands.",
+      "signature_moves": [
+        {
+          "description": "Jumping movements that mimic the behavior of goats.",
+          "name": "Goat Imitation"
+        },
+        {
+          "description": "Squatting and moving as if butting an imagined opponent.",
+          "name": "Butting"
+        },
+        {
+          "description": "A modern addition involving shaking the entire body.",
+          "name": "Tremolo Step"
+        }
+      ],
+      "tempo_feel": "Ranges from moderate to fast.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "2/4 (for Pontic variant)",
+      "mood_keywords": [
+        "vigorous",
+        "warlike",
+        "intimidating",
+        "festive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Even rhythm",
+      "sound_description": "The music ranges from moderate to fast tempo, providing a rhythmic foundation for vigorous, imitative movements. In the Pontic tradition, it follows a steady, even meter.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand abreast with other dancers",
+        "Join hands with neighbors",
+        "Execute jumping movements imitating a goat",
+        "Perform deep squats",
+        "Incorporate the tremolo body shake"
+      ],
+      "formation": "Closed or open circle; dancers standing abreast",
+      "level_notes": "Accessible to all ages and genders; requires physical stamina for jumps and squats.",
+      "rhythm": "Even rhythm (2/4 in Pontic variants)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d14743aa912a8548d9164d0fbe9165f6609dbb4f523fff7780774677026fdd4b",
+  "fingerprint": "ad77ae44d21ee0ce842d3ad242b05117ba6d0667037df37f52f3689725d9f765",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +107,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: Which specific instruments are used in the 'Armenian sample' mentioned in the external links? Evidence needed: https://en.wikipedia.org/wiki/Kochari"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +125,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork counts for the Armenian 'tremolo step'? Evidence needed: https://en.wikipedia.org/wiki/Kochari"
     ]
   },
   "id": "atlas:kochari",
@@ -45,8 +137,27 @@
   ],
   "music_options": [],
   "name": "Kochari",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f2ea9e4245d63448",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kochari",
+      "question": "What are the specific footwork counts for the Armenian 'tremolo step'?",
+      "source": "https://en.wikipedia.org/wiki/Kochari",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions the step exists but does not provide the rhythmic breakdown needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "985286b2606f141a",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kochari",
+      "question": "Which specific instruments are used in the 'Armenian sample' mentioned in the external links?",
+      "source": "https://en.wikipedia.org/wiki/Kochari",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a complete music profile for composers."
+    }
+  ],
+  "research_file": "research_results/kochari.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +168,9 @@
   },
   "slug": "kochari",
   "sources": [
-    "https://ich.unesco.org/en/RL/kochari-traditional-group-dance-01295",
-    "https://en.wikipedia.org/wiki/Kochari"
+    "https://en.wikipedia.org/wiki/Kochari",
+    "https://www.wikidata.org/wiki/Q86659934",
+    "https://ich.unesco.org/en/RL/01295"
   ],
   "state": "researching",
   "video_evidence": []

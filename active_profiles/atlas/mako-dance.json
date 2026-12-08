@@ -1,0 +1,170 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Colliding during rapid floor rolls"
+        ],
+        "counts": "Fast 1-2-3-4 counts matching drum beats.",
+        "duration_minutes": "3",
+        "game_version": "A fast-paced movement game where children react to drum beats by pointing in target directions or freezing in a sit."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid drops to the ground",
+          "Floor rolling",
+          "Lying down",
+          "Fast running"
+        ],
+        "counts": "4-beat intervals for changing pointing directions.",
+        "seated_version": "Execute fast arm-pointing gestures in various directions while seated comfortably.",
+        "standing_version": "Perform standing arm-pointing and gentle directional steps without dropping to the floor.",
+        "tempo_and_range": "Moderate tempo with comfortable arm extension range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Rapid multi-directional hand pointing performed while moving.",
+          "source": "https://en.wikipedia.org/wiki/Mako_(dance)"
+        },
+        {
+          "description": "Fast-tempo multi-level transitions from standing to sitting, rolling, and lying down.",
+          "source": "https://en.wikipedia.org/wiki/Mako_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "High physical agility and capacity for rapid floorwork recovery.",
+          "source": "https://en.wikipedia.org/wiki/Mako_(dance)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Group performance by young men in quick succession.",
+          "source": "https://en.wikipedia.org/wiki/Mako_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Pointing rapidly in various directions",
+      "difficulty": "advanced",
+      "footwork": "Fast running and rapid re-orientation on the feet",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "Wild full-body gestures engaging the entire torso",
+      "levels_and_jumps": "Multi-level movement shifting rapidly between standing, sitting, rolling, and lying down",
+      "partnering": "none",
+      "posture": "Dynamic posture transitioning constantly between standing tall, ground rolls, and lying flat",
+      "signature_moves": [
+        {
+          "description": "Rapidly extending arms and hands to point in various directions during movement.",
+          "name": "Directional Pointing"
+        },
+        {
+          "description": "Dropping quickly from running or standing to sit, roll, or lie down in fast succession.",
+          "name": "Rapid Floor Transitions"
+        }
+      ],
+      "tempo_feel": "Extremely fast",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "drum",
+        "tin can"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "fast-paced",
+        "energetic",
+        "percussive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Extremely fast percussive rhythm",
+      "sound_description": "Extremely fast percussive beats on drums or tin cans accompanying rhythmic Tongan vocal refrains.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Tongan vocal singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Point rapidly in designated directions",
+        "Run in quick dynamic paths",
+        "Drop to a sitting position",
+        "Roll along the floor",
+        "Lie down flat and recover quickly to standing"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "Requires rapid transitions between high standing movements and floor-level rolls.",
+      "rhythm": "Extremely fast percussive meter"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f85ffa4f66a1f7bded9b263cfcef680e923b0b7686c5e36a3e6f83551442daec",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: formation_and_space, what_to_avoid",
+      "music_structure: meter",
+      "interaction: feedback_rules"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the exact spatial formation and choreography sequence used by young men performing Mako in ʻUvea and Tonga? Evidence needed: Archival audio-visual recordings of Mako performances in Tonga or ʻUvea."
+    ]
+  },
+  "id": "atlas:mako-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Mako (dance)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "83df4febc8c14361",
+      "next_evidence": "Archival audio-visual recordings of Mako performances in Tonga or ʻUvea.",
+      "question": "What is the exact spatial formation and choreography sequence used by young men performing Mako in ʻUvea and Tonga?",
+      "source": "https://en.wikipedia.org/wiki/Mako_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Current sources do not specify whether dancers perform in lines, circles, or solo rotations."
+    }
+  ],
+  "research_file": "research_results/mako-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "mako-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mako_(dance)",
+    "https://www.wikidata.org/wiki/Q6739827"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

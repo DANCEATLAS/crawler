@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "fandango",
  "name": "Fandango",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -11,7 +11,10 @@
   "slug": "fandango",
   "name": "Fandango",
   "country": "Spain",
+  "country_code": "ES",
+  "flag_emoji": "🇪🇸",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "18th century Iberian / Andalusian",
   "tagline": "Spain and Portugal — castanets, guitar, and a courtship danced for centuries. Manuel de Falla turned it into ballet in 1919.",
   "profile": "Fandango is a lively partner dance originating in Spain, usually in triple meter, traditionally accompanied by guitars, castanets, tambourine or hand-clapping. Fandango can both be sung and danced. Sung fandango is usually bipartite: it has an instrumental introduction followed by \"variaciones\". Sung fandango usually follows the structure of \"cante\" that consist of four or five octosyllabic verses (coplas) or musical phrases (tercios). Occasionally, the first copla is repeated. The meter of fandango is similar to that of the bolero and seguidilla.",
@@ -26,7 +29,11 @@
    "凡丹戈",
    "Fandango (baile)",
    "Fandango (danza)",
-   "Fandango (muziek)"
+   "Fandango (muziek)",
+   "fandanguillo",
+   "fandango flamenco",
+   "fandango andaluz",
+   "pandanggo"
   ],
   "related": [
    "flamenco",
@@ -35,7 +42,16 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Fandango",
-   "Source: Fandango on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Fandango"
+   "Source: Fandango on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Fandango",
+   "https://www.wikidata.org/wiki/Q1130969",
+   "https://es.wikipedia.org/wiki/Fandango_(baile)",
+   "https://pt.wikipedia.org/wiki/Fandango",
+   "https://fr.wikipedia.org/wiki/Fandango",
+   "https://de.wikipedia.org/wiki/Fandango",
+   "https://ich.unesco.org/en/Art18/00502",
+   "https://archive.org/details/elfandangobailes00unse_0",
+   "https://archive.org/details/elfandangobailes00unse",
+   "https://archive.org/details/hartley00535538"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Fandango",
   "wikidata_qid": "Q1130969",
@@ -80,6 +96,45 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-08T22:12:21Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The fandango is a multi-faceted dance and musical form that has traveled across continents, evolving from a 17th-century folk dance into a global phenomenon. In its traditional Spanish form, it is performed by couples who do not touch, utilizing castanets and rhythmic heel-tapping (zapateado) to punctuate the music. The dance is typically set in triple meter, with a structure that often begins slowly and accelerates in tempo, creating a sense of mounting excitement. Historically, the fandango was a source of controversy; ecclesiastical authorities in 18th-century Spain attempted to condemn it as a 'godless dance,' yet its popularity was so profound that it persisted, eventually finding its way into the works of classical composers like Mozart, Boccherini, and Scarlatti.\n\nBeyond the Iberian Peninsula, the fandango took root in various colonial contexts, transforming into distinct regional expressions. In the coastal communities of Brazil, the Fandango Caiçara is a deeply social tradition, often accompanied by the viola and fiddle, and has been recognized as a cultural heritage of Brazil. In Mexico, the term fandango refers to a community party where musicians and dancers gather around a wooden platform, or 'tarima,' to perform the Son Jarocho. In the Philippines, the dance evolved into the 'Pandanggo,' becoming a staple of rural folk life, often incorporating props like candles in the 'Pandanggo sa Ilaw.' Whether in the mining saloons of the California Gold Rush or the village squares of Huelva, the fandango has served as a vital social anchor, connecting communities through shared rhythm and movement.",
+  "album_candidates": [
+   {
+    "title": "Fandango para clavecín",
+    "artist": "Antonio Soler",
+    "source": "https://en.wikipedia.org/wiki/Fandango",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fandango-chasselat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fandango-chasselat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 740,
+    "height": 586,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Pierre Chasselat / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFandango-chasselat.jpg",
+    "description": "Picture of Spanish folk dance  by french painter Pierre Chasselat"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Fandango.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/The_Fandango.JPG/1280px-The_Fandango.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3738,
+    "height": 2505,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Charles Christian Nahl / Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Fandango.JPG",
+    "description": "The Fandango was commissioned as a pendant to Sunday Morning in the Mines and depicts life on a rancho in California during the Mexican era. It depicts Californios enjoying a fiesta. In the center foreground of the painting, a couple dances the Fandango, a dance, while vaqueros round up cattle in the background."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -91,6 +146,239 @@
    "paso-doble",
    "sardana"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The earliest musical notation for the fandango appears in the 1705 'Libro de diferentes cifras de guitarra.' The dance was first documented in a theatrical setting in Seville around 1720. Theories regarding its origin are diverse, with some scholars suggesting African or American roots, while others point to its development within Spanish folk traditions.",
+   "how_it_is_danced": "Couples dance without physical contact, utilizing castanets and rhythmic footwork. The dance often begins at a moderate tempo and gradually increases in speed. In Portuguese and Brazilian variants, dancers may alternate between solo displays of skill and synchronized movements.",
+   "music_and_instruments": "Traditionally accompanied by guitars, castanets, tambourines, and hand-clapping. In Brazil, the Fandango Caiçara utilizes the viola, fiddle, and frame drum. The music is typically in triple meter (3/4 or 6/8).",
+   "costume_and_setting": "Costumes vary by region; for instance, Portuguese 'Campinos' wear dark, traditional attire, while Mexican fandangos take place on a 'tarima' (wooden platform) in a community party setting.",
+   "occasions_and_meaning": "Historically a social and festive dance, it is also performed during religious celebrations, harvest festivals, and community gatherings. In some contexts, it serves as a form of courtship or a display of individual agility.",
+   "notable_figures": "Composers such as Luigi Boccherini, Antonio Soler, and Domenico Scarlatti integrated the fandango into their classical compositions.",
+   "regional_variants": "Variants include the Fandango de Huelva (Spain), Fandango Caiçara (Brazil), Pandanggo (Philippines), and the fandanguillo (a livelier, shorter form).",
+   "lineage": "The fandango is closely related to the jota, seguidilla, and various flamenco palos."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Upright posture with arms raised or holding castanets.",
+    "Rhythmic heel-tapping (zapateado) to the triple meter beat.",
+    "Gradual acceleration of footwork tempo.",
+    "Maintaining spatial distance from the partner."
+   ],
+   "rhythm": "Triple meter (3/4 or 6/8).",
+   "formation": "Couple dance, usually facing each other.",
+   "level_notes": "Beginner: Focus on basic triple meter step. Intermediate: Incorporate castanet clicking. Advanced: Fast-paced zapateado."
+  },
+  "claims": [
+   {
+    "text": "The earliest fandango melody is found in the anonymous 'Libro de diferentes cifras de guitarra' from 1705.",
+    "source": "https://en.wikipedia.org/wiki/Fandango"
+   },
+   {
+    "text": "Fandango is a lively partner dance originating in Spain, usually in triple metre, traditionally accompanied by guitars, castanets, tambourine or hand-clapping.",
+    "source": "https://en.wikipedia.org/wiki/Fandango"
+   },
+   {
+    "text": "The fandangos grandes (big fandangos) are normally danced by couples, which start out slowly with gradually increasing tempo.",
+    "source": "https://en.wikipedia.org/wiki/Fandango"
+   },
+   {
+    "text": "The dancers can be boy and girl, boy and boy (most frequent) or, rarely, two girls.",
+    "source": "https://en.wikipedia.org/wiki/Fandango"
+   },
+   {
+    "text": "The fandango's first sighting in a theatrical work was in Francisco de Leefadeal's entremés 'El novio de la aldeana' staged in Seville, ca. 1720.",
+    "source": "https://en.wikipedia.org/wiki/Fandango"
+   },
+   {
+    "text": "In 2011, the Fandango Caiçara received from the National Institute of Historic and Artistic Heritage (IPHAN), the title of Cultural Heritage of Brazil.",
+    "source": "https://pt.wikipedia.org/wiki/Fandango"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Fandango-chasselat.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fandango-chasselat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Fandango-chasselat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 740,
+    "height": 586,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Pierre Chasselat",
+    "description": "Picture of Spanish folk dance  by french painter Pierre Chasselat",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFandango-chasselat.jpg",
+    "attribution": "Pierre Chasselat / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:The Fandango.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/The_Fandango.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/The_Fandango.JPG/1280px-The_Fandango.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3738,
+    "height": 2505,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Charles Christian Nahl",
+    "description": "The Fandango was commissioned as a pendant to Sunday Morning in the Mines and depicts life on a rancho in California during the Mexican era. It depicts Californios enjoying a fiesta. In the center foreground of the painting, a couple dances the Fandango, a dance, while vaqueros round up cattle in the background.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Fandango.JPG",
+    "attribution": "Charles Christian Nahl / Wikimedia Commons / CC0"
+   }
+  ],
+  "gaps": [
+   "Specific technical footwork counts beyond general triple meter.",
+   "Detailed costume specifications for all regional variants.",
+   "Standardized pedagogical progression for all global variants."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "3/4 or 6/8",
+   "rhythm_pattern": "Characteristic Spanish rhythm with a descending harmonic progression (i-iv-V).",
+   "instruments": [
+    "guitar",
+    "castanets",
+    "tambourine",
+    "viola",
+    "fiddle"
+   ],
+   "vocal_style": "Often includes octosyllabic verses (coplas).",
+   "musical_form": "Bipartite: instrumental introduction followed by variations.",
+   "mood_keywords": [
+    "lively",
+    "voluptuous",
+    "festive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Fandango in D minor",
+     "artist": "Antonio Soler"
+    },
+    {
+     "title": "Quintet for strings and guitar 'Del Fandango'",
+     "artist": "Luigi Boccherini"
+    }
+   ],
+   "sound_description": "A rhythmic, guitar-led sound characterized by the sharp, percussive clicking of castanets and the driving, accelerating beat of the zapateado."
+  },
+  "movement_profile": {
+   "posture": "Upright, elegant, and expressive.",
+   "footwork": "Zapateado (heel-tapping) to mark the rhythm.",
+   "arms_and_hands": "Arms raised, hands clicking castanets or snapping fingers.",
+   "hips_and_torso": "Fluid, expressive movements.",
+   "formation_and_space": "Couples facing each other, maintaining distance.",
+   "partnering": "Non-contact; dancers mirror or respond to each other's movements.",
+   "tempo_feel": "Starts slow, increases in tempo.",
+   "signature_moves": [
+    {
+     "name": "Zapateado",
+     "description": "Rhythmic heel-tapping against the floor."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Physical contact between partners."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance the Church Couldn't Stop",
+   "logline": "Discover the fandango, a dance so infectious it turned a formal consistory into a dance hall.",
+   "beats": [
+    "Introduction to the fandango's global reach.",
+    "The 18th-century controversy and the Church's failed ban.",
+    "Demonstration of the basic triple meter rhythm.",
+    "The role of the guitar and castanets.",
+    "Regional variations from Huelva to the Philippines.",
+    "The social importance of the fandango in community life."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the triple meter step",
+     "drills": [
+      "Clapping in 3/4 time",
+      "Basic step-touch in 3/4",
+      "Posture alignment"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Incorporate castanets",
+     "drills": [
+      "Clicking castanets on beats 1 and 3",
+      "Coordinating footwork with castanet clicks"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Wooden platforms (tarimas)",
+    "Castanets",
+    "Guitars",
+    "Traditional regional dress"
+   ],
+   "instructor_persona": "An expert in Iberian folk dance with a focus on historical context.",
+   "music_cue": "A traditional guitar-led fandango track with a clear 3/4 beat."
+  },
+  "connections": [
+   {
+    "name": "Flamenco",
+    "relation": "influence",
+    "note": "Fandango is considered one of the fundamental palos of flamenco."
+   },
+   {
+    "name": "Jota",
+    "relation": "sibling",
+    "note": "Shares similar rhythmic and instrumental characteristics."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform arm movements and castanet clicking while seated.",
+    "standing_version": "Use a chair for balance while performing simplified footwork.",
+    "tempo_and_range": "Reduced tempo and limited range of motion.",
+    "counts": "Simplified 3/4 counts.",
+    "avoid": [
+     "Jumps",
+     "Rapid footwork",
+     "Loss of balance"
+    ]
+   },
+   "children": {
+    "game_version": "A call-and-response rhythm game using hand-clapping.",
+    "duration_minutes": "3",
+    "counts": "Simple 1-2-3 counts.",
+    "avoid": [
+     "Complex zapateado"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:12:21Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -134,6 +422,15 @@
    }
   }
  ],
- "fingerprint": "5bf6088f701acb8f",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/fandango.json"
+ },
+ "fingerprint": "dd98aabfa972e284",
+ "updated": "2026-12-08"
 }

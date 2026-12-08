@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-08T03:07:07Z_
+_Generated 2026-12-08T23:43:42Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -153,6 +153,7 @@ _Generated 2026-12-08T03:07:07Z_
 | arya-poonkani | reject | 9.0 | judge_score=9.0, not_a_dance, sacred |  |
 | cortina-tango | reject | 9.0 | judge_score=9.0, not_a_dance |  |
 | dance-science | reject | 9.0 | country, judge_score=9.0, not_a_dance |  |
+| lead-and-follow | reject | 9.0 | country, judge_score=9.0, not_a_dance |  |
 | la-danza | reject | 8.95 | sacred_handled, judge_score=8.95, not_a_dance, sacred |  |
 | divertissement | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | tea-dance | reject | 8.95 | judge_score=8.95, not_a_dance |  |
@@ -255,6 +256,12 @@ _Generated 2026-12-08T03:07:07Z_
 | georgian-language | reject | 8.65 | not_duplicate, judge_score=8.65, not_a_dance | georgian-folk-dance |
 | greek-language | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | index-of-dance-articles | reject | 8.65 | country, judge_score=8.65, not_a_dance |  |
+| israelis | reject | 8.65 | judge_score=8.65, not_a_dance |  |
+| jewish | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
+| karnataka | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
+| levant | reject | 8.65 | sections_filled, judge_score=8.65, not_a_dance |  |
+| malaysia | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
+| martinique | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | vallenato | reject | 8.6 | citations, judge_score=8.6, not_a_dance |  |
 | japan-dance-delight | reject | 8.6 | judge_score=8.6, doubts=1, not_a_dance |  |
 | ballet-folklorico-de-mexico | reject | 8.6 | citations, sacred_handled, judge_score=8.6, not_a_dance, sacred |  |
@@ -272,6 +279,7 @@ _Generated 2026-12-08T03:07:07Z_
 | animal-dance | reject | 8.45 | citations, judge_score=8.45, doubts=2, not_a_dance |  |
 | arja-theatre | reject | 8.45 | sections_filled, judge_score=8.45, not_a_dance, sacred |  |
 | prambanan-ramayana-ballet | reject | 8.45 | profile_long_len, sections_filled, judge_score=8.45, not_a_dance |  |
+| kalahandi | reject | 8.45 | judge_score=8.45, not_a_dance |  |
 | hotty-toddy | reject | 8.4 | judge_score=8.4, not_a_dance |  |
 | javotte-ballet | reject | 8.4 | sections_filled, judge_score=8.4, not_a_dance |  |
 | street-dance | reject | 8.4 | banned_phrasing, judge_score=8.4, not_a_dance |  |
@@ -295,14 +303,6 @@ _Generated 2026-12-08T03:07:07Z_
 | sasa | reject | 8.25 | judge_score=8.25, doubts=2, harm |  |
 | temple-dance | reject | 8.25 | not_duplicate, banned_phrasing, judge_score=8.25, not_a_dance, sacred | bharatanatyam-india |
 | neeliyar-bhagavathi | reject | 8.25 | citations, sources, judge_score=8.25, doubts=2, not_a_dance, sacred |  |
-| partner-dance | reject | 8.2 | country, judge_score=8.2, not_a_dance |  |
-| zandunga | reject | 8.2 | judge_score=8.2, not_a_dance |  |
-| kabir-panth | reject | 8.2 | judge_score=8.2, not_a_dance, sacred |  |
-| mohobelo | reject | 8.15 | profile_long_len, sections_filled, judge_score=8.15, not_a_dance |  |
-| calypso-tt | reject | 8.15 | judge_score=8.15, doubts=1, not_a_dance |  |
-| berber-people | reject | 8.15 | judge_score=8.15, not_a_dance |  |
-| medieval-dance | reject | 8.1 | country, not_duplicate, judge_score=8.1, doubts=1, not_a_dance, sacred | kolo-serbia |
-| sandiwara | reject | 8.1 | sacred_handled, judge_score=8.1, not_a_dance, sacred |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 
@@ -452,10 +452,11 @@ _Generated 2026-12-08T03:07:07Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (50) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (51) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| mashed-potato-dance | dance move/step/figure: The Mashed Potato is a dance move which was a popular dance craze of 1962. The dance m |
 | glossary-of-dance-moves | dance move/step/figure: This is an alphabetic list of dance moves.
 
 

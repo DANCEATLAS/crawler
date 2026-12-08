@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "harlem-shake",
  "name": "Harlem shake",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -35,35 +35,35 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Harlem_shake_(dance)",
   "wikidata_qid": "Q5169794",
   "unesco": false,
-  "hero_video_youtube_id": "3Vqo7Ek2tRo",
+  "hero_video_youtube_id": "NGoB96a4RAE",
   "video_stack": [
    {
-    "youtube_id": "3Vqo7Ek2tRo",
+    "youtube_id": "NGoB96a4RAE",
     "role": "hero",
-    "title": "Harlem Shake (Rez Style Edition)",
-    "channel": "Romeo Touchine (Sluggard01)",
+    "title": "Harlem Shake Challenge - Sonnedou(UFS) Partyfest Entry",
+    "channel": "PartyfestSA",
     "hd": true
    },
    {
-    "youtube_id": "Lwx4kM_fXtU",
+    "youtube_id": "fgbgcOzCwn0",
     "role": "rendition",
-    "title": "Harlem Shake - University High School Edition",
-    "channel": "RawProductions33",
+    "title": "Harlem Shake - 2013 Gathering of Nations Pow Wow - PowWows.com",
+    "channel": "PowWows.com",
     "hd": true
    },
    {
-    "youtube_id": "VoZERTCCQwE",
+    "youtube_id": "begMoF2r754",
     "role": "rendition",
-    "title": "Harlem shake Coast Guard Cutter",
-    "channel": "Steve Robbins",
+    "title": "Harlem Shake SEP State Champs",
+    "channel": "Michael Dailey",
     "hd": true
    },
    {
-    "youtube_id": "XS7qM1_qDoE",
+    "youtube_id": "LluoLFr3Jgk",
     "role": "rendition",
-    "title": "HARLEM SHAKE!! @2013 MSUBillings Pow Wow",
-    "channel": "mochedd",
-    "hd": false
+    "title": "Harlem Shake (Air Force & Marines - Afghanistan EXTENDED Edition)",
+    "channel": "Kellen Carr",
+    "hd": true
    }
   ],
   "tier": "content_ready",
@@ -136,10 +136,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T00:36:04Z",
+   "verdict": "pass",
+   "checked_at": "",
    "soft_fail": []
   },
   "tutorials": [
@@ -378,34 +378,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
    "signature_moves": "lesson",
    "rhythm": "lesson",
+   "sound": "performance",
    "lesson_plan": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
@@ -651,15 +633,61 @@
    }
   }
  ],
+ "performances": [
+  {
+   "youtube_id": "NGoB96a4RAE",
+   "url": "https://www.youtube.com/watch?v=NGoB96a4RAE",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "drive-thru of a fast-food restaurant",
+    "dancers": "mixed group of young adults and adults, around twenty people",
+    "formation_and_space": "initially a solo dancer on a pickup truck bed, then a large chaotic group in front of the restaurant",
+    "posture": "upright torso, slight knee bend",
+    "footwork": "indistinct, hopping or stepping in place; footwork cannot be clearly seen due to camera framing and clothing",
+    "arms_and_hands": "jerky, erratic arm movements, thrusting arms up and down and side to side",
+    "hips_and_torso": "jerky torso movements and hip shaking",
+    "partnering": "none",
+    "levels_jumps_turns": "some dancers lying on the ground, some kneeling, varying standing levels",
+    "costume_and_props": "costumes including wigs, skirts, helmets, and a scooter",
+    "cannot_infer": "exact footwork details cannot be seen due to group clustering, rapid cuts, and wide camera angles",
+    "music_heard": {
+     "instruments": [
+      "electronic drums",
+      "synthesizer"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 9,
+      "end_s": 23,
+      "what": "solo dancer on a pickup truck performs rapid, jerky shoulder and arm movements"
+     },
+     {
+      "start_s": 24,
+      "end_s": 32,
+      "what": "camera cuts to a large group suddenly bursting into chaotic, jerky dancing in front of the drive-thru"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/harlem-shake.json"
  },
- "fingerprint": "f92caf7fbb54f9e7",
+ "fingerprint": "c02d026235fdc149",
  "updated": "2026-12-08"
 }

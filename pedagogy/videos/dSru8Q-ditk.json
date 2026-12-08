@@ -1,0 +1,137 @@
+{
+ "youtube_id": "dSru8Q-ditk",
+ "slug": "salegy",
+ "dance": "Salegy",
+ "title": "kay tutoriel  mgodro - salegy n°02",
+ "channel": "Anis CHEBANI",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-08T22:53:06Z",
+ "url": "https://www.youtube.com/watch?v=dSru8Q-ditk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates the dance continuously to music with energetic movements and smiling expressions. No verbal instruction or breakdown is provided.",
+  "language": "malagasy",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "The teacher performs the salegy dance routine to music"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear full-body visibility of the dancer"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation, step breakdown, or counts"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 30,
+    "topic": "movement",
+    "observation": "Dancer moving hips, feet, and arms to music while wearing traditional patterned fabric",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "exact footwork details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Pure demonstration without speech or breakdown, relying entirely on visual imitation to music."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T23:01:14Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a continuous performance of the dance with no step breakdown or teaching.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:00",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "The feet alternate stepping in place, shifting weight from one foot to the other.",
+      "body": "The dancer holds a piece of fabric in one hand, moving it in a circular motion while the other arm moves in sync."
+     },
+     {
+      "t": "0:17",
+      "name": "Side-to-side step",
+      "counts": "",
+      "feet": "The feet step side-to-side, with the weight shifting to the side being stepped on.",
+      "body": "The dancer holds the fabric with both hands, moving it from side to side in front of the body."
+     },
+     {
+      "t": "0:32",
+      "name": "Fabric wave",
+      "counts": "",
+      "feet": "The feet remain in place, with the weight shifting slightly from side to side.",
+      "body": "The dancer holds the fabric with both hands and waves it up and down in front of the body."
+     },
+     {
+      "t": "0:43",
+      "name": "Spinning step",
+      "counts": "",
+      "feet": "The feet pivot and step in a circular motion.",
+      "body": "The dancer holds the fabric in one hand and spins it around the body while turning."
+     },
+     {
+      "t": "0:52",
+      "name": "Fabric wrap",
+      "counts": "",
+      "feet": "The feet remain in place, with the weight shifting slightly from side to side.",
+      "body": "The dancer wraps the fabric around the body and then unwraps it, moving the arms in a fluid motion."
+     }
+    ],
+    "pattern": "The steps are repeated in a sequence, with the dancer moving between the different steps throughout the dance.",
+    "cannot_tell": "The exact rhythm or count of the steps, as the teacher does not count aloud. The speed of the dance is also difficult to determine, as the video is a tutorial and the steps are shown at a slower pace ",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

@@ -1,0 +1,844 @@
+{
+ "slug": "limbo-dance",
+ "name": "Limbo (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-08T23:40:51Z",
+ "researched_at": "2026-12-08T21:59:06Z",
+ "qc_score": 9.5,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic Trinidadian cultural historian and master dancer.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Limbo (dance)"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Limbo (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "How Low Can You Go? The Story of Limbo",
+     "This is Limbo (dance). mid-to-late 19th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Limbo (dance) · Trinidad and Tobago · mid-to-late 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Limbo originated in Tobago and Trinidad in the mid-to-late 19th century as a ritual performed at wakes and traditional funeral observances.",
+     "Historically executed a week after a burial, the movement symbolized a spirit crossing into the afterlife or the triumph of life over death as dancers emerged on the far side of a lowered pole."
+    ],
+    "on_screen": [
+     "Map: Trinidad and Tobago · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally reflecting the cycle of life and death at funeral wakes, limbo transformed into Trinidad and Tobago's unofficial national game alongside steelpan and calypso.",
+     "In modern context, it serves both as a competitive folkloric display and as an international resort icebreaker for audience participation.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: “ JAMAICA ” 1974 TOURISM FILM w/ RAGGAE LEGEND BYRON LEE PORT ROYAL SCUBA DIVING 51304 (https://archive.org/details/51304-jamaica)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers move single-file toward a horizontal bar resting on two vertical supports.",
+     "Facing forward, performers bend their knees and lean their chest upward toward the sky, passing under the bar back-first.",
+     "Mechanics require balancing on feet akimbo with knees extended backwards without turning the head or neck to the side.",
+     "Watch for Limbo Arch."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Single-file approach along a linear path passing directly beneath a horizontal bar."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Limbo performance relies on Afro-Caribbean drum patterns, calypso rhythms, and soca arrangements.",
+     "In Jamaica during the 1950s, limbo mento tracks were structured around clave rhythms.",
+     "Listen for the Steelpan drums, Hand drums, Percussion.",
+     "The pulse is 4/4 at about 100 beats a minute.",
+     "Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Limbo Rock — Chubby Checker; Limbo Break — Brigo (Samuel Abrahams); Limbo — Lord Tickler and Calypsonians",
+     "Waveform or rhythm-pattern graphic: Afro-Caribbean calypso beat or Jamaican mento clave rhythm."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Limbo is performed on stage, in community spaces during Trinidadian Carnival, at the Prime Minister's Best Village Competition, in skating rinks, and on resort grounds.",
+     "Professional stage presentations established by Julia Edwards introduced theatrical elements including flaming limbo bars and bars formed by the limbs of fellow performers."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Julia Edwards ('First Lady of Limbo') introduced fire bars and human-limb obstacles while touring globally in the 1950s and 1960s.",
+     "Edric Connor revived the game in Trinidad in 1944.",
+     "In Trinidad and Tobago, traditional competitive limbo emphasizes foot akimbo balance and strict form without floor contact.",
+     "Originating from traditional West African movement roots such as the legba or legua game, limbo developed in 19th-century Tobago wakes, transitioned through 1940s Trinidadian revivals, and expanded into global popular culture and resort recreation."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Limbo (dance) is shares music of Calypso: Limbo dance is traditionally accompanied by Trinidadian calypso music.",
+     "Limbo (dance) is shares music of Soca: Modern limbo performances feature soca hits such as Brigo's 'Limbo Break'.",
+     "Limbo (dance) is shares music of Mento: Jamaican mento bands in the 1950s recorded clave-based limbo music."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand facing the horizontal bar with feet planted wider than hip-width (akimbo).",
+     "Bend knees forward while leaning the torso and head directly backward with chest facing upward.",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how an 19th-century Tobago wake ritual transformed into Trinidad's world-record-breaking national game.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master high-bar back clearance.",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master high-bar back clearance..",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Trinidadian cultural historian and master dancer."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.",
+      "Arms held extended outward or along the sides to maintain balance without touching the floor.",
+      "Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand facing the horizontal bar with feet planted wider than hip-width (akimbo).",
+      "Step 2: Bend knees forward while leaning the torso and head directly backward with chest facing upward.",
+      "Footwork from the sources: Small shuffling forward steps taken on the soles of feet akimbo with knees extended outward.",
+      "Drill: Practice wide stance akimbo with forward knee bend."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Shuffle feet slowly forward, advancing the hips under the bar without letting knees, hands, or back touch the floor.",
+      "Step 4: Pass chest and face completely under the bar without turning the neck to the side.",
+      "Drill: Execute chest-up backward lean leaning against a wall."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Shuffle forward under a bar at chest height."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward.",
+      "For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master high-bar back clearance..",
+      "Originally reflecting the cycle of life and death at funeral wakes, limbo transformed into Trinidad and Tobago's unofficial national game alongside steelpan and calypso.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Clear mid-level bar height.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Clear mid-level bar height..",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Trinidadian cultural historian and master dancer."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.",
+      "Arms held extended outward or along the sides to maintain balance without touching the floor.",
+      "Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Return torso to an upright standing position once clear of the bar.",
+      "Drill: Lower bar to waist height while sustaining backward arch."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Limbo Arch: Bending knees forward and leaning the chest fully backward to clear a horizontal pole.",
+      "Drill: Maintain rhythm while shuffling feet under low clearance."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward.",
+      "For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Single-file approach along a linear path passing directly beneath a horizontal bar."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Clear mid-level bar height..",
+      "Julia Edwards ('First Lady of Limbo') introduced fire bars and human-limb obstacles while touring globally in the 1950s and 1960s.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Clear low-clearance bar under 18 inches.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Clear low-clearance bar under 18 inches..",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic Trinidadian cultural historian and master dancer."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Torso arched deeply backward with chest facing upward toward the sky, knees bent sharply forward over feet akimbo.",
+      "Arms held extended outward or along the sides to maintain balance without touching the floor.",
+      "Hips pushed forward and up while torso arches backward into maximum thoracic and lumbar extension."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pass chest and face completely under the bar without turning the neck to the side.",
+      "Step 2: Return torso to an upright standing position once clear of the bar.",
+      "Drill: Deep quadriceps drop with spine parallel to ground."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Limbo Arch: Bending knees forward and leaning the chest fully backward to clear a horizontal pole.",
+      "Drill: Controlled low shuffle without touching hands or knees to ground."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid touching the floor with hands, back, or knees; avoid twisting the head or neck to the side."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward. · For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Sit upright in a chair and practice leaning the upper back against a cushion while extending arms forward.",
+      "For children: Set up a soft pool noodle bar held by two leaders, lowering it slightly after each child takes a turn passing under."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Single-file approach along a linear path passing directly beneath a horizontal bar."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Clear low-clearance bar under 18 inches..",
+      "Originating from traditional West African movement roots such as the legba or legua game, limbo developed in 19th-century Tobago wakes, transitioned through 1940s Trinidadian revivals, and expanded into global popular culture and resort recreation.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 100,
+  "meter": "4/4",
+  "rhythm_pattern": "Afro-Caribbean calypso beat or Jamaican mento clave rhythm.",
+  "instruments": [
+   "Steelpan drums",
+   "Hand drums",
+   "Percussion"
+  ],
+  "vocal_style": "Upbeat call-and-response vocal chants and lively calypso singing.",
+  "musical_form": "Strophic song structure with repeating rhythmic chorus sections.",
+  "mood": [
+   "festive",
+   "energetic",
+   "rhythmic",
+   "playful"
+  ],
+  "sound_description": "Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants.",
+  "listen_before_composing": [
+   "Limbo Rock — Chubby Checker",
+   "Limbo Break — Brigo (Samuel Abrahams)",
+   "Limbo — Lord Tickler and Calypsonians",
+   "Limbo — Denzil Laing & the Wrigglers",
+   "Limbo Rock — Chubby Checker (1962)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Limbo (dance) (Trinidad and Tobago). Meter 4/4. Tempo about 100 bpm. Rhythm pattern: Afro-Caribbean calypso beat or Jamaican mento clave rhythm.. Instruments: Steelpan drums, Hand drums, Percussion. Vocal style: Upbeat call-and-response vocal chants and lively calypso singing.. Form: Strophic song structure with repeating rhythmic chorus sections.. Mood: festive, energetic, rhythmic, playful. It should sound like this: Bright steelpan melodies and driven Afro-Caribbean hand drum syncopation anchored by steady percussion, frequently accompanied by call-and-response chants. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 70
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 100
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Limbo is performed on stage, in community spaces during Trinidadian Carnival, at the Prime Minister's Best Village Competition, in skating rinks, and on resort grounds. Professional stage presentations established by Julia Edwards introduced theatrical elements including flaming limbo bars and bars formed by the limbs of fellow performers.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ALimbo2.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AFolk_Music_%26_Limbo_Dance_C_IMG_2636.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AStreet_limbo_3.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Limbo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Limbo2.JPG/1280px-Limbo2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Mariegriffiths at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALimbo2.JPG",
+    "description": "Limbo Dancer attempting a lowered pole."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG/1280px-Folk_Music_%26_Limbo_Dance_C_IMG_2636.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Anneli Salo / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFolk_Music_%26_Limbo_Dance_C_IMG_2636.JPG",
+    "description": "Folk Music and Limbo Dance Performance at The Cityhall of Port of Spain in Trinidad"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Street_limbo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Street_limbo_3.jpg/1280px-Street_limbo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Endlisnis / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AStreet_limbo_3.jpg",
+    "description": "Street limbo 3"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Fairfax_County_School_sports_-_31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Fairfax_County_School_sports_-_31.JPG/1280px-Fairfax_County_School_sports_-_31.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jarek Tuszyński / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFairfax_County_School_sports_-_31.JPG",
+    "description": "Day of sports and games at elementary school in Fairfax County, Virginia."
+   }
+  ],
+  "footage": [
+   {
+    "title": "“ JAMAICA ” 1974 TOURISM FILM w/ RAGGAE LEGEND BYRON LEE PORT ROYAL SCUBA DIVING 51304",
+    "url": "https://archive.org/details/51304-jamaica",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Flaming limbo bar",
+   "Steelpan musicians performing live",
+   "Low angle view of dancer passing beneath horizontal pole"
+  ],
+  "costume_notes": "Limbo is performed on stage, in community spaces during Trinidadian Carnival, at the Prime Minister's Best Village Competition, in skating rinks, and on resort grounds. Professional stage presentations established by Julia Edwards introduced theatrical elements including flaming limbo bars and bars formed by the limbs of fellow performers.",
+  "setting_notes": "Originally reflecting the cycle of life and death at funeral wakes, limbo transformed into Trinidad and Tobago's unofficial national game alongside steelpan and calypso. In modern context, it serves both as a competitive folkloric display and as an international resort icebreaker for audience participation.",
+  "map": {
+   "country": "Trinidad and Tobago",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "233 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 233,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "hop back",
+   "1 2 3 4 5 6",
+   "1 2 3 4",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hajmo zajedno",
+   "remate",
+   "step together step",
+   "up knee"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a hero video"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Limbo_(dance)",
+  "https://www.wikidata.org/wiki/Q1756379",
+  "https://es.wikipedia.org/wiki/Limbo_(juego)",
+  "https://fr.wikipedia.org/wiki/Limbo_(danse)",
+  "https://de.wikipedia.org/wiki/Limbo_(Tanz)",
+  "https://it.wikipedia.org/wiki/Limbo_(ballo)"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "0eb81562dd09675e95409365074888d904c391d80bad29bef629fe3b2820aabd",
+ "hero_checked": null
+}

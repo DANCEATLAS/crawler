@@ -1,6 +1,6 @@
 {
  "slug": "singkil",
- "qc_at": "2026-11-02T14:49:10Z",
+ "qc_at": "2026-12-08T22:28:29Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'spirit']"
+   "detail": "sacred=False cues=['ritual', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -104,11 +104,11 @@
  },
  "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
-  "judge_score=9.1",
-  "sacred"
+  "judge_score=9.1"
  ],
  "citation": {
   "claims": 3,

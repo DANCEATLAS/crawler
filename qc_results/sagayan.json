@@ -1,6 +1,6 @@
 {
  "slug": "sagayan",
- "qc_at": "2026-11-22T20:02:47Z",
+ "qc_at": "2026-12-08T22:28:29Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -84,7 +84,7 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ancestor', 'spirit']"
+   "detail": "sacred=False cues=['ancestor', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -103,13 +103,13 @@
   "verdict": "publish",
   "notes": "The profile is well-researched and respectful. It accurately reflects the cultural significance of the Sagayan. While the teaching section is sparse due to a lack of documented technical choreography, the descriptive content provides a strong foundation for understanding the dance's narrative and visual elements."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "banned_phrasing",
-  "judge_score=8.25",
-  "sacred"
+  "judge_score=8.25"
  ],
  "citation": {
   "claims": 6,

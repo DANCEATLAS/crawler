@@ -1,0 +1,125 @@
+{
+ "slug": "khanchobany-dance",
+ "qc_at": "2026-12-08T22:30:37Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 7.45,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Khanchobany (dance)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "73"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "192"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Named after a tribe that settled in the Shirvan region in the 17th and 18th cent"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "341"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1493"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Azerbaijan"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Middle East"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "7 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"khanchobany\", \"score\": 1.0, \"via_alias\": \"Xan\\u00e7oban\\u0131\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['spirit'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 4,
+  "teaching_value": 3,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 6,
+  "verdict": "review",
+  "notes": "Profile is completely accurate to the sparse evidence provided, but lacks concrete movement, footwork, and musical details due to source limitations, leading to very low specificity and teaching value."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "khanchobany",
+  "score": 1.0,
+  "via_alias": "Xançobanı"
+ },
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "sections_filled",
+  "judge_score=7.45"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-08T21:52:28Z"
+}

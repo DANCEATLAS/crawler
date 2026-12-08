@@ -36,6 +36,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
   "wikidata_qid": "Q1162469",
   "unesco": false,
+  "hero_video_youtube_id": "ynCEvFaJCZg",
+  "video_stack": [
+   {
+    "youtube_id": "ynCEvFaJCZg",
+    "role": "hero",
+    "title": "Gustavo Dudamel - Hungarian Dance No. 5 - Brahms",
+    "channel": "medici.tv",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -117,6 +127,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-08T22:39:14Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "verbunk",
    "csardas",
@@ -454,6 +470,6 @@
   "polished": false,
   "file": "episodes/hungarian-dance.json"
  },
- "fingerprint": "41c05dccc5fc004e",
+ "fingerprint": "65489e9e071d2a42",
  "updated": "2026-12-08"
 }

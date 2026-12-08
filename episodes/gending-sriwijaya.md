@@ -323,7 +323,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 
 Demonstration: views used by most teachers: front; tempo progression: full
 Cues: gerak pembuka; gerak sembah; gerak kecubung bawah; gerak tolak balak; gerakan stupa; gerakan tabur bunga

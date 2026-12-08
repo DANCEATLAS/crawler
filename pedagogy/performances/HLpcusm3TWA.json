@@ -53,5 +53,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:09:25Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "a group of dancers performing the Maltese national dance, Il-Maltija",
+    "why": "The title and performance context in a Maltese square align with the traditional national dance, despite the use of modern musical accompaniment.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Assume a closed Latin frame facing partner in mirror position
 NARRATION: Execute basic 8-count footwork across 4/4 meter with directional changes
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -112,7 +112,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated rhythm with prominent emphasis on counts 2 and 4, utilizing Afro-Cuban percussion and son timing with pauses on 1 and 5.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,10 +125,10 @@ NARRATION: Step 1: Assume a closed Latin frame facing partner in mirror position
 NARRATION: Step 2: Execute basic 8-count footwork across 4/4 meter with directional changes
 NARRATION: Footwork from the sources: Mirrored foot patterns across 8 counts, stepping on 2-3-4 and 6-7-8 with directional break steps occurring on count 2 and rhythmic pauses on 1 and 5
 NARRATION: Drill: Clap to the 4/4 rhythm, vocalizing beats 2, 3, 4 and 6, 7, 8 while remaining silent on 1 and 5
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Incorporate the break step or direction change specifically on count 2
@@ -136,7 +136,7 @@ NARRATION: Step 4: Maintain rhythmic pauses on counts 1 and 5, stepping through 
 NARRATION: Drill: March in place matching weight transfers to counts 2-3-4 and 6-7-8
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -155,7 +155,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the basic footwork sequence seated on a sturdy chair, tapping feet forward and back on counts 2-3-4 and 6-7-8 while maintaining torso rhythm and gentle arm framing. · For children: Statue on 1: Children move freely to the energetic brass music on counts 2, 3, and 4, then freeze completely whenever count 1 or 5 is called. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -186,7 +186,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated rhythm with prominent emphasis on counts 2 and 4, utilizing Afro-Cuban percussion and son timing with pauses on 1 and 5.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,10 +197,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Integrate free-style solo footwork inspired by tap and jazz when breaking apart
 NARRATION: Drill: Step forward on count 2 with the left foot, replace weight on 3, and step back on 4
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Break on 2: A sharp directional change executed on the second count of the 4/4 musical measure.
@@ -209,7 +209,7 @@ NARRATION: Drill: Pause on count 5, step backward on count 6 with the right foot
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -228,7 +228,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the basic footwork sequence seated on a sturdy chair, tapping feet forward and back on counts 2-3-4 and 6-7-8 while maintaining torso rhythm and gentle arm framing. · For children: Statue on 1: Children move freely to the energetic brass music on counts 2, 3, and 4, then freeze completely whenever count 1 or 5 is called. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing on the spot or along tight slots within crowded ballroom spaces, alternating between closed partnering and independent solo work
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -259,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4. The meter is 4/4.
 NARRATION: Rhythm pattern: Syncopated rhythm with prominent emphasis on counts 2 and 4, utilizing Afro-Cuban percussion and son timing with pauses on 1 and 5.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,10 +271,10 @@ NEEDS: tempo
 NARRATION: Step 1: Maintain rhythmic pauses on counts 1 and 5, stepping through counts 2-3-4 and 6-7-8
 NARRATION: Step 2: Integrate free-style solo footwork inspired by tap and jazz when breaking apart
 NARRATION: Drill: Execute the basic partner frame with the lead hand positioned on follower's left hip
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Freestyle Shines: Solo improvisational footwork breaks derived from jazz and tap vocabulary.
@@ -282,7 +282,7 @@ NARRATION: Drill: Perform an open break release into independent solo shines on 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -301,7 +301,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the basic footwork sequence seated on a sturdy chair, tapping feet forward and back on counts 2-3-4 and 6-7-8 while maintaining torso rhythm and gentle arm framing. · For children: Statue on 1: Children move freely to the energetic brass music on counts 2, 3, and 4, then freeze completely whenever count 1 or 5 is called. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing on the spot or along tight slots within crowded ballroom spaces, alternating between closed partnering and independent solo work
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -340,9 +340,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 18 tutorial(s) of the latin-caribbean family studied · videos studied: 18
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: start with our left leg; step forward; replace our weight
 
 Sources (6): https://en.wikipedia.org/wiki/Mambo_(dance); https://www.wikidata.org/wiki/Q333002; https://es.wikipedia.org/wiki/Mambo_(baile); https://fr.wikipedia.org/wiki/Mambo; https://pt.wikipedia.org/wiki/Mambo; https://de.wikipedia.org/wiki/Mambo

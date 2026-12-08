@@ -80,7 +80,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stepping in time with the continuous drum rhythm
 NARRATION: Swaying hips and torso laterally
-NARRATION: Count it: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars.
+NARRATION: Count it: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars. The meter is Mix of 4/4 and 12/8.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r. The meter is Mix of 4/4 and 12/8.
 NARRATION: Rhythm pattern: Basstrommel (x x - - - -), Hohe Trommel (- - - x x -), Rassel (x x x x x x).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,17 +121,17 @@ NEEDS: tempo
 NARRATION: Step 1: Stepping in time with the continuous drum rhythm
 NARRATION: Step 2: Swaying hips and torso laterally
 NARRATION: Drill: Practice the 4/4 and 12/8 drum rhythm feel
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Executing fluid arm and hand movements
 NARRATION: Drill: Gentle hip swaying to the percussion
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars. The meter is Mix of 4/4 and 12/8.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r. The meter is Mix of 4/4 and 12/8.
 NARRATION: Rhythm pattern: Basstrommel (x x - - - -), Hohe Trommel (- - - x x -), Rassel (x x x x x x).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +193,10 @@ NEEDS: tempo
 NARRATION: Step 1: Stepping in time with the continuous drum rhythm
 NARRATION: Step 2: Swaying hips and torso laterally
 NARRATION: Drill: Walking in a troupe formation behind the guide
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Executing fluid arm and hand movements
@@ -205,7 +205,7 @@ NARRATION: Drill: Practicing call-and-response vocal cues
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,7 +224,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupe formation led by a tambor mayor and male/female guides
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -255,7 +255,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars. The meter is Mix of 4/4 and 12/8.
+NARRATION: Count: the teacher does not use a formal counting scheme, instead r. The meter is Mix of 4/4 and 12/8.
 NARRATION: Rhythm pattern: Basstrommel (x x - - - -), Hohe Trommel (- - - x x -), Rassel (x x x x x x).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,10 +267,10 @@ NEEDS: tempo
 NARRATION: Step 1: Swaying hips and torso laterally
 NARRATION: Step 2: Executing fluid arm and hand movements
 NARRATION: Drill: Executing regional style differences from Tocaña
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Guía movement: Guides leading the troupe with rattles or bells while turning and singing coplas
@@ -278,7 +278,7 @@ NARRATION: Drill: Expressing identity through movement dynamics
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, instead r · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -297,7 +297,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body rhythm practice with gentle arm and hand movements · For children: Call-and-response rhythm matching game in a circle (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher does not use a formal counting scheme, instead r.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Troupe formation led by a tambor mayor and male/female guides
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 40 tutorial(s) of the african-diaspora family studied · videos studied: 40
-Counting: count the Mix of 4/4 and 12/8 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; bend your knees; quick quick slow; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels; keep it small
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher does not use a formal counting scheme, instead r
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: muevan los pies de un lado a otro; empujar la cadera; intercalamos los pies
 
 Sources (6): https://en.wikipedia.org/wiki/Saya_(art_form); https://www.wikidata.org/wiki/Q63197384; https://es.wikipedia.org/wiki/Saya_afroboliviana; https://fr.wikipedia.org/wiki/Saya_afroboliviana; https://pt.wikipedia.org/wiki/Saya; https://de.wikipedia.org/wiki/Saya_afroboliviana

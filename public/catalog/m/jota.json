@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "one_witness": 9,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,7 +49,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher ALADANZA educación y tradición, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -58,7 +64,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "paseo",
+     "counts": "1-2-3-patada",
+     "teacher": "ALADANZA educación y tradición",
+     "lesson": "4NGkg7leVP8"
+    }
+   ],
+   "witnesses": [
+    "the teacher ALADANZA educación y tradición, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"

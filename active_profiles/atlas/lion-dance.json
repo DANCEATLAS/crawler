@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy costumes",
+          "High-level acrobatics"
+        ],
+        "counts": "Simplified 4-count rhythms",
+        "duration_minutes": "5",
+        "game_version": "A 'follow the leader' game where children mimic the lion's curiosity"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Shoulder lifts",
+          "Rapid head shaking"
+        ],
+        "counts": "Simple 1-2-3-4 walking counts",
+        "seated_version": "Manipulate a smaller lion mask while seated to focus on arm and eye movements",
+        "standing_version": "Gentle swaying and head movements without the low Ma Bu stance",
+        "tempo_and_range": "Reduced tempo; avoid deep squats"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Head dancer holds the frame; tail dancer holds the head dancer's waist",
+      "difficulty": "advanced",
+      "footwork": "Heavy, deliberate steps; jumping between platforms (Jong) in advanced styles",
+      "formation_and_space": "Fluid, moving through streets or around a central 'green' (lettuce)",
+      "hips_and_torso": "The tail dancer must mimic the lion's hindquarters through rhythmic swaying",
+      "levels_and_jumps": "Frequent level changes from low crouches to high shoulder-lifts",
+      "partnering": "Intense synchronization between head and tail dancers",
+      "posture": "Low-center of gravity, based on martial arts stances (Ma Bu)",
+      "signature_moves": [
+        {
+          "description": "The lion 'eats' greens and spits them out to spread luck",
+          "name": "Choy Chang"
+        },
+        {
+          "description": "Leaping between high metal poles (Southern style)",
+          "name": "Jong Jumping"
+        }
+      ],
+      "tempo_feel": "Staccato and explosive",
+      "what_to_avoid": "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual"
+    },
+    "music_profile": {
+      "instruments": [
+        "Shigu (Large drum)",
+        "Cymbals",
+        "Gong"
+      ],
+      "meter": "4/4 or free-form ritual timing",
+      "mood_keywords": [
+        "energetic",
+        "festive",
+        "protective",
+        "martial"
+      ],
+      "musical_form": "Sectional, following the lion's narrative (waking, eating, sleeping)",
+      "reference_recordings": [
+        {
+          "artist": "Hong Luck Kung Fu Club",
+          "title": "Traditional Lion Dance Music"
+        }
+      ],
+      "rhythm_pattern": "Heavy downbeats on the drum followed by rapid cymbal crashes",
+      "sound_description": "A wall of sound dominated by a deep, resonant barrel drum and piercing metallic crashes from cymbals and gongs.",
+      "tempo_bpm": "Variable (80-160 BPM)",
+      "vocal_style": "Shouts or chants from the troupe (optional)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Ma Bu (Horse Stance): Low, wide stance for stability",
+        "Lion Walk: A rhythmic, heavy-footed step mimicking a predator",
+        "Head Shake: Rapid side-to-side movement to show alertness",
+        "Blinking: Pulling internal strings to close the eyelids",
+        "The Bow: Lowering the head to show respect to elders or deities"
+      ],
+      "formation": "Linear or circular path, often interacting with the audience",
+      "level_notes": "Beginners start as the tail to learn synchronization; head manipulation requires martial arts strength.",
+      "rhythm": "Vigorous, syncopated percussion led by the drum"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bcd9dac16a558e4fb537c1db63860badaefd3948d3acbba1e25853123ac78d0f",
+  "fingerprint": "bc72ece4ad2cc40c951f2f927abbc2524413e0d2c2f046f2634eae5bd2316fb3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +98,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific drum patterns for the Hok San style? Evidence needed: https://en.wikipedia.org/wiki/Lion_dance"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +126,18 @@
   ],
   "music_options": [],
   "name": "Lion Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "0cd9b83a02fb91c3",
+      "next_evidence": "https://en.wikipedia.org/wiki/Lion_dance",
+      "question": "What are the specific drum patterns for the Hok San style?",
+      "source": "https://en.wikipedia.org/wiki/Lion_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions specific patterns were developed but does not transcribe them for teaching."
+    }
+  ],
+  "research_file": "research_results/lion-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +149,14 @@
   "slug": "lion-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Lion_dance",
-    "https://www.newworldencyclopedia.org/entry/Lion_dance"
+    "https://www.wikidata.org/wiki/Q713866",
+    "https://es.wikipedia.org/wiki/Danza_del_león",
+    "https://fr.wikipedia.org/wiki/Danse_du_lion",
+    "https://pt.wikipedia.org/wiki/Dança_do_leão",
+    "https://de.wikipedia.org/wiki/Löwentanz",
+    "https://archive.org/details/chinesepapercutscatalogue",
+    "https://archive.org/details/19870404program"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

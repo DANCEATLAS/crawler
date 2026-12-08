@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An intense, encouraging master of East Slavic folk dance who emphasizes explosive lower-body power and dramatic focus.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dueling Beats of the Cossack Tropak
 NARRATION: This is tropak. 18th-19th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (di0RKRow574)
 ON SCREEN: Title card: tropak · Ukraine, Russia · 18th-19th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The dance begins inside a circle of spectators.
 NARRATION: A dancer enters the center, stands still with head slightly tilted back and arms crossed or on hips to focus.
 NARRATION: A second dancer enters to face him in an identical stance.
 NARRATION: Watch for Syncopated Stamp Walk, Hockschritte, Spagatsprünge.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (di0RKRow574)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circle layout; dancers occupy center space stationary or moving in dueling pathways.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -322,7 +322,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: danced at social Cossack gatherings and festive village occasions, the tropak requires an open floor or central circle space. Wearers utilize East Slavic traditional clothing designed to endure low squats, sharp leg extension kicks, and ground contact movements.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'di0RKRow574', 'checked_by_vision_model': False, 'title': 'NUTCRACKER - Trepak (Maria Lebedeva, Alisa Petrenko & Maxim Lynda - Mariinsky Ballet)'}
 Images: 1 licensed — Р. К. Жуковский / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Accordion bellows stretching sharply, Boot heel striking the floor, Arms throwing wide with right hand high, Dust kicking up from fast squat steps
@@ -332,7 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee

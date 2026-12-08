@@ -142,6 +142,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "Q3Ob3o4-nJ4",
+    "title": "Tutorial Tari Gending Sriwijaya",
+    "channel": "VALINTANI CHANEL",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "o3khvkbDV3Y",
     "title": "TARI GENDING SRIWIJAYA (Palembang) | TUTORIAL TARI TRADISIONAL",
     "channel": "Kamubisatari",
@@ -449,6 +460,47 @@
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "IeyqmqEaTyw",
+   "url": "https://www.youtube.com/watch?v=IeyqmqEaTyw",
+   "title": "Tutorial Tari Gending Sriwijaya.",
+   "channel": "SAIRIN RAGIL (💃)",
+   "analysed_on": "2026-12-08",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The instructor performs the full Gending Sriwijaya dance routine from start to finish."
+    }
+   ],
+   "teacher_style": "The instructor performs the complete dance choreography from beginning to end without verbal instruction or pauses. He demonstrates the full routine accompanied by traditional vocal music.",
+   "distinctive_method": "Silent full-length demonstration video without verbal breakdown",
+   "what_works": [
+    "Clear full demonstration with music"
+   ],
+   "what_hinders": [
+    "No verbal breakdown, counts, or explanations"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "Dancer in white shirt and red pants performs traditional arm and foot movements facing the camera.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "Q3Ob3o4-nJ4",
    "url": "https://www.youtube.com/watch?v=Q3Ob3o4-nJ4",
@@ -806,6 +858,6 @@
   "polished": false,
   "file": "episodes/gending-sriwijaya.json"
  },
- "fingerprint": "77b48d19279a4361",
+ "fingerprint": "f25062aef0b41c09",
  "updated": "2026-12-08"
 }

@@ -1,0 +1,163 @@
+{
+ "youtube_id": "eG_GPTcNnYE",
+ "slug": "tautoga",
+ "dance": "Tautoga",
+ "title": "Tautoga 101 Series - Episode 1 (the basics) (Rotuma)",
+ "channel": "NZ Rotuman Fellowship Incorporated",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-08T22:53:01Z",
+ "url": "https://www.youtube.com/watch?v=eG_GPTcNnYE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teachers provide step-by-step instructions with clear visual demonstrations of how to wear traditional attire. They explain both the practical adjustments and cultural conventions for wearing the items correctly.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Welcome and introduction to Tautoga 101 mini-series"
+   },
+   {
+    "t": "0:33",
+    "segment": "context",
+    "note": "Overview of what is needed and introduction of instructors Levia and Jermayne"
+   },
+   {
+    "t": "1:00",
+    "segment": "breakdown",
+    "note": "Instruction on how women put on the ha'fali and or"
+   },
+   {
+    "t": "2:31",
+    "segment": "breakdown",
+    "note": "Instruction on how men put on the ha'fali and belt"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "Wrap it around your waist from the back",
+   "Make sure your two edges meet in the front",
+   "Adjust it correctly"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear dual demonstration for men and women",
+    "Step-by-step guidance on wrapping and tucking attire"
+   ],
+   "what_hinders": [
+    "No dancing steps covered in this episode"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:22",
+    "text": "When we put our sulus on, we just mindful of the length of the sulu."
+   },
+   {
+    "t": "2:08",
+    "text": "We usually say the sulus are tied on the right."
+   },
+   {
+    "t": "2:16",
+    "text": "It's more of a respectful manner when the ladies dance."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 100,
+    "end_s": 160,
+    "topic": "teaching",
+    "observation": "Instructor demonstrates wrapping a blue sulu around a younger helper on an outdoor deck",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact fabric tension",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Focusing an entire introductory episode solely on traditional clothing preparation and cultural etiquette before teaching any dance steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T23:01:31Z",
+  "window": {
+   "start_s": 40,
+   "end_s": 520,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "No dance steps are taught in this video clip; it focuses on clothing and preparation instructions instead.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:12",
+      "name": "Putting on the sarong",
+      "counts": "",
+      "feet": "Standing with feet together",
+      "body": "Wrap the sarong around the waist from the back, bringing the two edges to the front, then fold the left side in, then the right side in, and tuck the outer fold"
+     },
+     {
+      "t": "2:03",
+      "name": "Tying the belt",
+      "counts": "",
+      "feet": "Standing with feet together",
+      "body": "Wrap the belt around the waist and tie it on the right side."
+     },
+     {
+      "t": "2:37",
+      "name": "Putting on the sarong (male)",
+      "counts": "",
+      "feet": "Standing with feet together",
+      "body": "Wrap the sarong around the waist from the back, bring the two edges to the front, fold the left side in, then the right side in against the hip, and tuck the ou"
+     },
+     {
+      "t": "3:13",
+      "name": "Tying the belt (male)",
+      "counts": "",
+      "feet": "Standing with feet together",
+      "body": "Wrap the belt around the waist and tie it on the right side."
+     }
+    ],
+    "pattern": "The steps are for preparing the traditional attire for the dance.",
+    "cannot_tell": "The video does not show the actual dance steps, only the preparation of the attire.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

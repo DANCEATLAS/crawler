@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 6,
-  "missing": 23
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -54,7 +54,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Tanam",
+     "counts": "2+4",
+     "teacher": "Sandarashmi Naveesha",
+     "lesson": "UHzZmSpdA2g"
+    },
+    {
+     "step": "1 wana mathraya",
+     "counts": "2+4",
+     "teacher": "Sandarashmi Naveesha",
+     "lesson": "UHzZmSpdA2g"
+    },
+    {
+     "step": "1 wana kaviya",
+     "counts": "2+4",
+     "teacher": "Sandarashmi Naveesha",
+     "lesson": "UHzZmSpdA2g"
+    },
+    {
+     "step": "2 wana mathraya",
+     "counts": "2+4",
+     "teacher": "Sandarashmi Naveesha",
+     "lesson": "UHzZmSpdA2g"
+    },
+    {
+     "step": "2 wana kaviya",
+     "counts": "2+4",
+     "teacher": "Sandarashmi Naveesha",
+     "lesson": "UHzZmSpdA2g"
+    },
+    {
+     "step": "3 wana mathraya",
+     "counts": "2+4",
+     "teacher": "Sandarashmi Naveesha",
+     "lesson": "UHzZmSpdA2g"
+    }
+   ],
+   "witnesses": [
+    "the teacher Sandarashmi Naveesha, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -121,7 +162,16 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Kunda gachi gata",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -145,5 +195,5 @@
   "the_tradition_is_named": "Sri Lanka, Kandyan",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }

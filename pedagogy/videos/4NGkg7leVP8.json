@@ -1,0 +1,180 @@
+{
+ "youtube_id": "4NGkg7leVP8",
+ "slug": "jota",
+ "dance": "Jota",
+ "title": "🎶👣Aprende una jota asturiana paso a paso",
+ "channel": "ALADANZA educación y tradición",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-08T22:53:40Z",
+ "url": "https://www.youtube.com/watch?v=4NGkg7leVP8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher introduces herself and the background of the dance in a warm, conversational tone. She then demonstrates steps clearly while breaking them down with counting.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces herself and Aladanza"
+   },
+   {
+    "t": "3:38",
+    "segment": "music_practice",
+    "note": "Listening to the song to learn melody and structure"
+   },
+   {
+    "t": "6:48",
+    "segment": "breakdown",
+    "note": "Breaking down the basic paseo step"
+   }
+  ],
+  "counting_scheme": "1-2-3 y patada",
+  "cues": [
+   "1 2 3 y patada"
+  ],
+  "metaphors": [
+   "granito de arena"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "paseo",
+    "counts": "1-2-3-patada",
+    "description": "three steps forward, then a light kick with the foot; arms loose by the sides",
+    "t": "7:10"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal explanations of song structure and step counts"
+   ],
+   "what_hinders": [
+    "Limited space in the room"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:36",
+    "text": "animaros a cantar y a bailar conmigo"
+   },
+   {
+    "t": "4:06",
+    "text": "es una estructura de dos partes"
+   },
+   {
+    "t": "6:48",
+    "text": "el primer paso es uno de los pasos básicos"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Teacher standing in a room talking to the camera",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Integrating local oral history and song lyrics analysis before teaching the physical steps.",
+  "steps_first_study": [
+   {
+    "name": "Paseo",
+    "counts": "1-2-3 y patada",
+    "description": "Three steps followed by a light kick"
+   }
+  ]
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-08T22:58:46Z",
+  "window": {
+   "start_s": 388,
+   "end_s": 868,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "7:10",
+      "name": "paseo",
+      "counts": "1-2-3-patada",
+      "feet": "three steps forward, then a light kick with the foot",
+      "body": "arms loose by the sides"
+     }
+    ],
+    "pattern": "a 3-step walk forward followed by a light kick, repeating continuously",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3",
+    "steps": [
+     {
+      "t": "7:09",
+      "name": "Paseo",
+      "counts": "1-2-3",
+      "feet": "Three steps forward, starting with the right foot.",
+      "body": "Arms are relaxed at the sides."
+     },
+     {
+      "t": "7:13",
+      "name": "Patada",
+      "counts": "1-2-3",
+      "feet": "A light kick with the left foot.",
+      "body": "Arms are relaxed at the sides."
+     },
+     {
+      "t": "13:52",
+      "name": "Paseo",
+      "counts": "1-2-3",
+      "feet": "Three steps forward, starting with the right foot.",
+      "body": "Arms are raised to eye level, slightly bent."
+     },
+     {
+      "t": "13:56",
+      "name": "Patada",
+      "counts": "1-2-3",
+      "feet": "A light kick with the left foot.",
+      "body": "Arms are raised to eye level, slightly bent."
+     }
+    ],
+    "pattern": "The basic pattern consists of three steps followed by a light kick, repeated.",
+    "cannot_tell": "The speed of the dance and the exact footwork for the kick are not fully clear due to the camera angle.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "one_step"
+ }
+}

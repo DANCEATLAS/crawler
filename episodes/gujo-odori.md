@@ -57,7 +57,7 @@ NEEDS: tempo, meter
 NARRATION: The dance takes place in the streets of the Gujō Hachiman district in Gujō, Gifu.
 NARRATION: It is a summer festival where participants typically wear traditional summer attire.
 NARRATION: The setting is outdoors, utilizing the public streets as a communal dance floor.
-ON SCREEN: Image gallery: 6 licensed images with attribution
+ON SCREEN: Image gallery: 5 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
@@ -300,7 +300,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'sw2bBbEf2ok', 'checked_by_vision_model': False, 'title': 'Nishimonai Bon Odori: Music and Dance for the Spirits of the Departed | Nippon.com: Japan in Video'}
-Images: 6 licensed — 丸山徹 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); 丸山徹（虹博）http://kantan-blog.net/city/snap007/ / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jialiang Gao www.peace-on-earth.org / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); tsuda / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); 郡上市観光課 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
+Images: 5 licensed — 丸山徹 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jialiang Gao www.peace-on-earth.org / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); tsuda / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); 郡上市観光課 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); 丸山徹（虹博）http://kantan-blog.net/city/snap007/ / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Wooden geta sandals striking stone streets, The central wooden yagura stage illuminated by lanterns, A sea of yukata-clad dancers moving in a perfect circle, The narrow, historic waterways of Gujō Hachiman
 Costume notes: The dance takes place in the streets of the Gujō Hachiman district in Gujō, Gifu. It is a summer festival where participants typically wear traditional summer attire. The setting is outdoors, utilizing the public streets as a communal dance floor.
@@ -309,7 +309,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee

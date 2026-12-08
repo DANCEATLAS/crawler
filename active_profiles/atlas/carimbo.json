@@ -1,13 +1,79 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Side-to-side movements",
+      "formation_and_space": "Circular formation",
+      "hips_and_torso": "Frequent hip movements",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Flirtatious interaction involving a handkerchief",
+      "posture": "Loose and swaying",
+      "signature_moves": [
+        {
+          "description": "The male partner attempts to pick up a handkerchief from the floor using only his mouth.",
+          "name": "Handkerchief retrieval"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "curimbó drum",
+        "maracas",
+        "banjo",
+        "guitar",
+        "flute"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sensual",
+        "flirtatious",
+        "festive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Syncopated rhythm",
+      "sound_description": "A blend of African syncopated percussion, Indigenous maraca rhythms, and melodic guitar or flute lines.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Side-to-side swaying movement",
+        "Spinning while wearing a rounded skirt",
+        "Handkerchief retrieval game"
+      ],
+      "formation": "Circular formation",
+      "level_notes": "not described in sources",
+      "rhythm": "Syncopated rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9ee6cb27152fe5868959e269c79caaceb9bb31816fafdc06f95e5033519884be",
+  "fingerprint": "94f87b070c26e30e6aacc667073eaccfb902af99e185ae209b93a0353a92de6d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +81,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -44,9 +109,9 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Carimbo",
+  "name": "Carimbó",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/carimbo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +123,10 @@
   "slug": "carimbo",
   "sources": [
     "https://en.wikipedia.org/wiki/Carimb%C3%B3",
-    "https://www.wikidata.org/wiki/Q1036183"
+    "https://www.wikidata.org/wiki/Q1036183",
+    "https://pt.wikipedia.org/wiki/Carimbó",
+    "https://fr.wikipedia.org/wiki/Carimbo",
+    "https://de.wikipedia.org/wiki/Carimbó"
   ],
   "state": "researching",
   "video_evidence": []

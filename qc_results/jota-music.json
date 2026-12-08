@@ -1,0 +1,127 @@
+{
+ "slug": "jota-music",
+ "qc_at": "2026-12-08T22:30:08Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.65,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Jota (music)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "82"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "133"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Declared UNESCO Intangible Cultural Heritage on December 2, 2026, the jota trace"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "526"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "3319"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Spain"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "5 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"jota\", \"score\": 1.0, \"via_alias\": \"ixota\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon', 'funeral', 'religious'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 9,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 10,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "UNESCO declared the Jota Intangible Cultural Heritage of Humanity on December 2, 2026."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "review",
+  "notes": "Factual doubt regarding the future UNESCO date (2026) provided in the claims, which contradicts standard present/past verification."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "jota",
+  "score": 1.0,
+  "via_alias": "ixota"
+ },
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "not_duplicate",
+  "judge_score=9.65",
+  "doubts=1"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-08T21:43:54Z"
+}

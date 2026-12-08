@@ -6,7 +6,7 @@
  "teacher": "Kizomba Regina",
  "teacher_key": "kizomba-regina",
  "teacher_score": 52.3,
- "analysed_at": "2026-11-20T20:07:48Z",
+ "analysed_at": "2026-12-08T22:47:54Z",
  "url": "https://www.youtube.com/watch?v=MCaKDMMf-Cw",
  "comments_read": 60,
  "schema": 3,
@@ -17,56 +17,74 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces the basic stance and weight distribution principles for Kizomba, then systematically breaks down three fundamental steps (Basic 1, Basic 2, and Basic 3) from multiple angles and with music.",
-  "signature": "Emphasizing weight placement strictly on the balls of the feet rather than the heels, and prohibiting hip swinging or marching to maintain authentic Kizomba technique.",
+  "teacher_system": "The teacher begins by establishing a neutral, grounded posture with weight on the balls of the feet. She then breaks down three basic Kizomba steps, emphasizing the importance of hip movement and weight distribution. Finally, she demonstrates each step with music, providing both front and back views for clarity.",
+  "signature": "The teacher explicitly focuses on the 'energy flowing down' and the specific hip movement required for authentic Kizomba, which she notes is often missing in other tutorials.",
   "screen": {
    "views": [
     "front",
     "back",
-    "side",
     "feet_closeup"
    ],
    "on_screen": [
-    "captions"
+    "step_names"
    ],
-   "editing": []
+   "editing": [
+    "slow_motion"
+   ]
   },
   "practices": [
    {
+    "tag": "mirror_view",
+    "t": "0:12",
+    "what": "The teacher demonstrates the correct standing posture, emphasizing keeping the body neutral and weight on the balls of the feet."
+   },
+   {
     "tag": "chunking",
     "t": "1:28",
-    "what": "Explains and demonstrates the Basic 1 step with weight shifts and proper posture."
+    "what": "The teacher breaks down the first basic step, explaining the weight shift and the importance of keeping the feet on the ground."
    },
    {
     "tag": "tempo_ramp",
-    "t": "3:29",
-    "what": "Practices Basic 1 along with music at a slow tempo."
+    "t": "3:28",
+    "what": "The teacher practices the first basic step with music, starting slowly and then increasing the tempo."
    },
    {
     "tag": "chunking",
     "t": "3:54",
-    "what": "Breaks down Basic 2 stepping to the side and returning to a neutral center position."
+    "what": "The teacher breaks down the second basic step, focusing on the side step and the 'marca' (coming together)."
    },
    {
     "tag": "tempo_ramp",
     "t": "5:30",
-    "what": "Practices Basic 2 step along with music."
+    "what": "The teacher practices the second basic step with music, starting slowly and then increasing the tempo."
    },
    {
     "tag": "chunking",
     "t": "6:57",
-    "what": "Introduces and breaks down Basic 3 step involving two steps forward and a reset."
+    "what": "The teacher breaks down the third basic step, explaining the two forward steps followed by the 'marca'."
    },
    {
     "tag": "tempo_ramp",
     "t": "9:15",
-    "what": "Practices Basic 3 step along with music."
+    "what": "The teacher practices the third basic step with music, starting slowly and then increasing the tempo."
    }
   ],
-  "adaptations": [],
+  "adaptations": [
+   {
+    "t": "1:14",
+    "difficulty": "Feeling uncomfortable with a specific starting leg",
+    "adjustment": "Start with any leg that feels comfortable",
+    "kind": "mindset"
+   },
+   {
+    "t": "6:46",
+    "difficulty": "Partner dancing",
+    "adjustment": "Adapt to your partner's movement",
+    "kind": "other"
+   }
+  ],
   "entry_points": [
-   "feet_first",
-   "rhythm_first"
+   "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
@@ -87,7 +105,13 @@
      "about": "who_can_dance"
     }
    ],
-   "feelings": [],
+   "feelings": [
+    {
+     "t": "2:15",
+     "feeling": "frustrated",
+     "response": "The teacher explicitly contrasts the correct Kizomba movement with 'marching' to help learners avoid common mistakes."
+    }
+   ],
    "moments": [
     {
      "t": "0:01",
@@ -155,38 +179,53 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Getting humbled or confused by other mixed styles of kizomba",
+     "theme": "Difficulty finding authentic Kizomba tutorials",
      "tag": "other",
-     "count": 4
+     "count": 3
+    },
+    {
+     "theme": "Confusion about hip movement",
+     "tag": "other",
+     "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "Finally understanding authentic hip movement and foundation technique",
+     "theme": "Clear, step-by-step explanations",
      "tag": "other",
-     "count": 6
+     "count": 12
+    },
+    {
+     "theme": "Welcoming and positive energy",
+     "tag": "other",
+     "count": 4
     }
    ],
    "requests": [
     {
-     "theme": "Asking for more tutorials covering the entire dance",
+     "theme": "More lessons to learn the entire dance",
      "tag": "other",
-     "count": 3
+     "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Feeling confident to join dance groups and remove overwhelm",
+     "theme": "Feeling more confident to join a dance group",
      "tag": "other",
-     "count": 5
+     "count": 1
+    },
+    {
+     "theme": "Excitement to start learning",
+     "tag": "other",
+     "count": 3
     }
    ]
   },
-  "limits": "The video focuses entirely on solo beginner footwork and posture without a live partner demonstration of the full variations."
+  "limits": "The video does not show partner dancing, which the teacher mentions is a future step."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-20T20:10:11Z",
   "attempts": 1,

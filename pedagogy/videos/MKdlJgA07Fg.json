@@ -5,42 +5,58 @@
  "title": "Hakken Tutorial: Frontstep ( In 1 minute! )",
  "channel": "Mindprinter Official",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-05T19:24:42Z",
+ "analysed_at": "2026-12-08T22:53:11Z",
  "url": "https://www.youtube.com/watch?v=MKdlJgA07Fg",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The instructor uses silent demonstrations accompanied by clear on-screen text instructions to break down footwork. Step-by-step text overlays guide the learner through each phase of the frontstep.",
+  "teacher_style": "The teacher uses text overlays and demonstrations to break down the frontstep of hakken. Instructions are concise and delivered through onscreen text prompts.",
   "language": "en",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:06",
     "segment": "intro",
-    "note": "Title screen showing Hakk Tutorial: The Frontstep"
+    "note": "Introduction to Hukk Tutorial: The Frontstep"
    },
    {
     "t": "0:13",
     "segment": "breakdown",
-    "note": "Breaking down lifting the foot and kicking the leg"
+    "note": "Step-by-step text cues for lifting and kicking"
    },
    {
     "t": "0:40",
-    "segment": "breakdown",
-    "note": "Tips on staying smooth and not tensing legs"
+    "segment": "other",
+    "note": "Tips on smoothness and leg tension"
    },
    {
-    "t": "0:57",
-    "segment": "context",
-    "note": "Advice on training with slower hardcore around 160 bpm"
+    "t": "0:56",
+    "segment": "other",
+    "note": "Advice on training tempo and BPM"
+   },
+   {
+    "t": "1:08",
+    "segment": "recap",
+    "note": "Outro and thanks for watching"
    }
   ],
   "counting_scheme": "",
   "cues": [
-   "lift your foot",
-   "then kick your leg",
-   "stay smooth",
-   "get a feeling for it",
-   "then get faster"
+   "LIFT YOUR FOOT",
+   "THEN KICK YOUR LEG",
+   "LIFT YOUR OTHER FOOT",
+   "STAY SMOOTH",
+   "DON'T TENSE YOUR LEGS",
+   "GET A FEELING FOR IT",
+   "THEN GET FASTER"
   ],
   "metaphors": [],
   "demonstration": {
@@ -54,29 +70,45 @@
    "repetitions_per_step": null
   },
   "common_mistakes": [
-   "don't tense your legs"
+   "Tensing your legs"
   ],
-  "safety": [],
+  "safety": [
+   "Don't tense your legs"
+  ],
   "steps_taught": [
    {
-    "name": "The Frontstep",
+    "name": "Frontstep",
     "counts": "",
-    "description": "Lift your foot, kick your leg, and alternate when moving back."
+    "description": "Lift foot, kick leg, and alternate while moving"
    }
   ],
   "absorbability": {
    "what_works": [
-    "concise on-screen text instructions"
+    "Clear text overlays guiding each phase of the footwork",
+    "Step-by-step breakdown from slow to fast"
    ],
    "what_hinders": [
-    "no spoken audio explanation or music during tutorial"
+    "Lack of audio voiceover leaves viewers dependent on reading text cues"
    ]
   },
-  "quotes": []
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 13,
+    "end_s": 22,
+    "topic": "movement",
+    "observation": "Demonstrating foot lifts and kicks with text instructions displayed on screen",
+    "viewpoint": "side, unknown if mirrored",
+    "cannot_infer": "exact weight transfer details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Relying entirely on on-screen text prompts rather than verbal instruction for step breakdown."
  },
+ "attempts": 2,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-11-30T03:50:31Z",
+  "asked_at": "2026-12-08T23:00:16Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -93,39 +125,8 @@
       "t": "0:13",
       "name": "Lift your foot",
       "counts": "",
-      "feet": "Lift one foot slightly up from the ground, keeping weight on the other foot.",
-      "body": "Standing relaxed, lower body in view."
-     },
-     {
-      "t": "0:17",
-      "name": "Then kick your leg",
-      "counts": "",
-      "feet": "Kick the raised leg forward and upward, then bring it back down.",
-      "body": "Leg extends forward."
-     },
-     {
-      "t": "0:20",
-      "name": "Lift your other foot",
-      "counts": "",
-      "feet": "Shift weight and lift the opposite foot.",
-      "body": "Lower body movement reflecting weight transfer."
-     }
-    ],
-    "pattern": "Alternate lifting and kicking with each leg continuously while maintaining a smooth bouncing motion.",
-    "cannot_tell": "Upper body posture and arms are out of frame.",
-    "model": "gemini-3.5-flash-lite"
-   },
-   {
-    "teaches_steps": true,
-    "counts_aloud": false,
-    "counting": "",
-    "steps": [
-     {
-      "t": "0:14",
-      "name": "Lift your foot",
-      "counts": "",
       "feet": "Lift the right foot off the ground, keeping the left foot planted.",
-      "body": "The body remains upright."
+      "body": "The body is upright."
      },
      {
       "t": "0:16",
@@ -142,25 +143,11 @@
       "body": "The body remains upright."
      }
     ],
-    "pattern": "The steps alternate between lifting and kicking the right leg, then lifting the left leg, repeating the sequence continuously.",
-    "cannot_tell": "The video does not provide specific counts or rhythm, and the upper body movement is minimal and not explicitly instructed.",
+    "pattern": "The steps alternate between lifting and kicking with the right foot, then lifting and kicking with the left foot, creating a continuous, rhythmic motion.",
+    "cannot_tell": "The video does not provide specific counts or a tempo, and the upper body movement is minimal and not explicitly described.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "no_counts",
-  "likeness": 0.0
- },
- "identity": {
-  "version": 2,
-  "asked_at": "2026-12-04T20:51:24Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "A tutorial teaching the Hakken frontstep footwork.",
-    "why": "The video explicitly teaches the frontstep for Hakken, matching the rapid heel-driven footwork and 1990s rave style described.",
-    "model": "gemini-3.5-flash-lite"
-   }
-  ],
-  "verdict": "this_dance"
+  "status": "no_counts"
  }
 }

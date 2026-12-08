@@ -1,22 +1,24 @@
 {
  "contract": "da_dance_v1",
  "slug": "carimbo",
- "name": "Carimbo",
- "state": "listed",
+ "name": "Carimbó",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
  ],
  "card": {
   "slug": "carimbo",
-  "name": "Carimbo",
+  "name": "Carimbó",
   "country": "Brazil",
   "country_code": "BR",
+  "flag_emoji": "🇧🇷",
   "region": "Para (Amazon)",
+  "family": "ritual-sacred",
   "era": "17th century",
-  "tagline": "Afro-Indigenous circle dance and drum music of Para, Amazon.",
-  "profile": "Carimbo is a dance, drum and music genre originating in the 17th century in northern Brazil, centered on Para around Marajo Island and Belem. Named after the curimbo drum (Tupi for 'hollow stick that produces sound'), it blends African syncopation, Indigenous Amazonian circle dancing/maracas and Portuguese elements. The dance is loose and flirtatious: women in long rounded skirts spin while a man tries to retrieve a dropped handkerchief with his mouth. Registered as Intangible Cultural Heritage of Brazil by IPHAN on 9 November 2014 (English Wikipedia; IPHAN).",
-  "insight": "IPHAN registered carimbo as national heritage on 9 November 2014; the 'King of Carimbo' Pinduca is among its most popular performers (English Wikipedia).",
+  "tagline": "Afro-Indigenous circle dance and drum music from the Amazonian state of Pará, Brazil.",
+  "profile": "Carimbó is a traditional dance and musical genre originating in the 17th century within the northern Brazilian state of Pará. It blends African rhythmic syncopation, Indigenous Amazonian circular movement, and Portuguese melodic influences. The dance is characterized by its loose, flirtatious style, where women in rounded skirts spin while partners attempt to retrieve a handkerchief from the floor using their mouths. Today, it exists in both traditional 'pau e corda' and modernized 'estilizado' forms.",
+  "insight": "In 2014, IPHAN officially registered Carimbó as an 'Intangible Cultural Heritage of Brazil,' recognizing its deep roots in the Amazonian state of Pará.",
   "aliases": [
    "curimbo",
    "carimbo pastoril",
@@ -29,7 +31,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Carimb%C3%B3",
-   "https://www.wikidata.org/wiki/Q1036183"
+   "https://www.wikidata.org/wiki/Q1036183",
+   "https://pt.wikipedia.org/wiki/Carimbó",
+   "https://fr.wikipedia.org/wiki/Carimbo",
+   "https://de.wikipedia.org/wiki/Carimbó"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Carimb%C3%B3",
   "wikidata_qid": "Q1036183",
@@ -43,10 +48,38 @@
   },
   "lat": -1.46,
   "lng": -48.5,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-08T22:20:57Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Carimbó is a cultural manifestation from the Amazonian region of Brazil, specifically the state of Pará, encompassing dance, music, and percussion. Its origins date back to the 17th century, emerging from the syncretism of Afro-Brazilian, Indigenous Amazonian, and Portuguese traditions. The name is derived from the Tupi word 'korimbó,' meaning 'wood that produces sound,' referring to the primary drum used in the genre. Historically, the dance was a social celebration among friends and family following fishing or agricultural labor, though it faced periods of legal repression and criminalization in the 19th century, particularly in Belém.\n\nThe dance itself is performed in a circular formation, reflecting Indigenous roots. It is characterized by loose, sensual movements, including side-to-side swaying, rapid spins, and rhythmic hip movements by the female dancer, who typically wears a long, rounded skirt. A signature element of the performance involves the female dancer dropping a handkerchief, which her male partner must retrieve using only his mouth. The musical accompaniment is driven by the curimbó drum, a large instrument crafted from hollowed tree trunks covered with animal hide, played by a 'batedor' who sits atop the drum.\n\nOver the centuries, the genre has evolved into two primary streams: 'Carimbó de Raiz' (or 'pau e corda'), which utilizes traditional acoustic instruments like the banjo, maracas, and flute, and 'Carimbó Estilizado,' which incorporates modern electric instruments and jazz influences. The genre has served as a foundational rhythm for later styles such as the Lambada, Sirimbó, and Lari Lari. In 2014, the Brazilian National Institute of Historic and Artistic Heritage (IPHAN) recognized Carimbó as an Intangible Cultural Heritage of Brazil, cementing its status as a vital component of national identity. Today, it continues to be practiced not only as a traditional folk art but also as a platform for social activism and community identity.",
+  "album_candidates": [
+   {
+    "title": "not described in sources",
+    "artist": "Pinduca",
+    "source": "https://en.wikipedia.org/wiki/Carimb%C3%B3",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Grupo_Conquista_de_Carimb%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Grupo_Conquista_de_Carimb%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1280,
+    "height": 853,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Moisés Everton / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGrupo_Conquista_de_Carimb%C3%B3.jpg",
+    "description": "Estes são os representantes do Grupo Conquista de Carimbó, um grupo de dança regional da cidade de Santarém no Estado do Pará."
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -58,6 +91,196 @@
   "related_slugs": [
    "lambada"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Originating in the 17th century in the Amazonian region of Brazil, Carimbó formed through the interaction of enslaved Africans, Indigenous Tupinambá, and Portuguese settlers. It was historically a rural celebration of harvest and fishing. In 1880, the dance was criminalized in Belém under the 'Código de Posturas,' leading to its persecution by local authorities. It was later reclaimed and officially registered by IPHAN in 2014.",
+   "how_it_is_danced": "The dance is performed in a circular formation. It involves loose, side-to-side footwork and frequent spins. The female dancer utilizes a rounded skirt to accentuate her movements, while the male partner performs a flirtatious game of retrieving a handkerchief from the floor with his mouth.",
+   "music_and_instruments": "The core instrument is the curimbó drum, a hollowed log covered in animal hide. Traditional ensembles ('pau e corda') include maracas, banjo, guitar, and flute. Modernized versions incorporate electric instruments and brass sections.",
+   "costume_and_setting": "Women typically wear long, rounded skirts that flare during spins. Historically, men wore suits and ties, though modern performers may wear varied regional attire. Performances occur at saint feast days, harvest festivals, and community gatherings.",
+   "occasions_and_meaning": "Carimbó is heavily associated with the feast of Saint Benedict. It is also a centerpiece of 'entrudo' festivities held at the end of harvest or field work. It serves as a tool for community outreach and social activism.",
+   "notable_figures": "Pinduca (known as the 'King of Carimbó'), Dona Onete, and Fafá de Belém.",
+   "regional_variants": "Praieiro (coastal region), Pastoril (Marajó ranching fields), and Agrícola (agricultural and Amazonas region).",
+   "lineage": "Carimbó is considered a precursor to the Lambada, Sirimbó, Lari Lari, and Tecno-brega."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Side-to-side swaying movement",
+    "Spinning while wearing a rounded skirt",
+    "Handkerchief retrieval game"
+   ],
+   "rhythm": "Syncopated rhythm",
+   "formation": "Circular formation",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Carimbó is a Brazilian dance, a type of percussion instrument, and a genre of music.",
+    "source": "https://en.wikipedia.org/wiki/Carimb%C3%B3"
+   },
+   {
+    "text": "It originated in the 17th century in the northern region of Brazil.",
+    "source": "https://en.wikipedia.org/wiki/Carimb%C3%B3"
+   },
+   {
+    "text": "The dance is named after the drum that accompanies it, which is derived from the Tupi word Korimbó, translating to 'wood that produces sound'.",
+    "source": "https://en.wikipedia.org/wiki/Carimb%C3%B3"
+   },
+   {
+    "text": "In 2014, after years of campaigns, Carimbó was officially registered as an 'Intangible Cultural Heritage of Brazil' by IPHAN.",
+    "source": "https://en.wikipedia.org/wiki/Carimb%C3%B3"
+   },
+   {
+    "text": "The dance is loose and sensual, involving only side-to-side movements and many spins and hip movements by the female dancer.",
+    "source": "https://en.wikipedia.org/wiki/Carimb%C3%B3"
+   },
+   {
+    "text": "In this dance, a woman throws her handkerchief on the floor, and her male partner attempts to retrieve it using his mouth alone.",
+    "source": "https://en.wikipedia.org/wiki/Carimb%C3%B3"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Grupo Conquista de Carimbó.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Grupo_Conquista_de_Carimb%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Grupo_Conquista_de_Carimb%C3%B3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1280,
+    "height": 853,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Moisés Everton",
+    "description": "Estes são os representantes do Grupo Conquista de Carimbó, um grupo de dança regional da cidade de Santarém no Estado do Pará.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGrupo_Conquista_de_Carimb%C3%B3.jpg",
+    "attribution": "Moisés Everton / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific tempo (BPM) and musical meter are not provided in the sources.",
+   "Detailed pedagogical breakdown for seniors or children is not described in the sources.",
+   "Specific arm and hand gestures beyond the handkerchief game are not detailed."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Syncopated rhythm",
+   "instruments": [
+    "curimbó drum",
+    "maracas",
+    "banjo",
+    "guitar",
+    "flute"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "sensual",
+    "flirtatious",
+    "festive"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A blend of African syncopated percussion, Indigenous maraca rhythms, and melodic guitar or flute lines."
+  },
+  "movement_profile": {
+   "posture": "Loose and swaying",
+   "footwork": "Side-to-side movements",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Frequent hip movements",
+   "formation_and_space": "Circular formation",
+   "partnering": "Flirtatious interaction involving a handkerchief",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "Handkerchief retrieval",
+     "description": "The male partner attempts to pick up a handkerchief from the floor using only his mouth."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Drum of the Amazon",
+   "logline": "Discover the history and movement of Carimbó, the heartbeat of Pará.",
+   "beats": [
+    "Introduction to the curimbó drum and its Tupi origins.",
+    "The history of the dance as a rural celebration.",
+    "The influence of Afro-Brazilian and Indigenous cultures.",
+    "The handkerchief game: a demonstration of the flirtatious dance style.",
+    "Traditional vs. modern: Pau e Corda vs. Estilizado.",
+    "The legacy of Pinduca and the birth of the Lambada.",
+    "Carimbó today: activism and community identity."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Rounded skirts spinning",
+    "The curimbó drum being struck",
+    "Maracas shaking"
+   ],
+   "instructor_persona": "A local practitioner from Pará",
+   "music_cue": "Traditional Carimbó percussion"
+  },
+  "connections": [
+   {
+    "name": "Lambada",
+    "relation": "child",
+    "note": "Lambada arose from an appropriation of rhythms played in Belém, rooted in Carimbó."
+   },
+   {
+    "name": "Sirimbó",
+    "relation": "child",
+    "note": "A rhythm formed based on the Carimbó style."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:20:57Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -110,6 +333,15 @@
    }
   }
  ],
- "fingerprint": "750d68497b1b867d",
- "updated": "2026-11-25"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/carimbo.json"
+ },
+ "fingerprint": "152d29a03e45780b",
+ "updated": "2026-12-08"
 }

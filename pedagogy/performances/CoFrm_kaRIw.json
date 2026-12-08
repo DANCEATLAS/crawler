@@ -52,5 +52,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:09:17Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "Traditional Tuareg Guedra dance performed in a desert festival setting.",
+    "why": "The description of kneeling, finger fluttering, and the desert setting matches the traditional Tuareg Guedra dance perfectly.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

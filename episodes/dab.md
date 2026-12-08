@@ -1,6 +1,6 @@
 # Dab — episode pack
 
-*Status: draft · built 2026-12-05 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed reference footage
 
@@ -328,9 +328,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: look at my dab; imagine you are sneezing; put your arms out; bend this arm in; dab
+Cues: dab; look at my dab; imagine you are sneezing; loose legs; put your arms out; bend this arm in
 
 Sources (6): https://en.wikipedia.org/wiki/Dab_(dance); https://www.wikidata.org/wiki/Q23308964; https://es.wikipedia.org/wiki/Dab_(baile); https://fr.wikipedia.org/wiki/Dab; https://de.wikipedia.org/wiki/Dab_(Tanzfigur); https://it.wikipedia.org/wiki/Dab_(danza)

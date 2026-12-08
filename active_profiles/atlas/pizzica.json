@@ -1,13 +1,102 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex courtship mimicry",
+          "Aggressive dueling gestures"
+        ],
+        "counts": "1-2-3, 1-2-3",
+        "duration_minutes": "3",
+        "game_version": "The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid spinning",
+          "High-impact hopping",
+          "Sudden changes in direction"
+        ],
+        "counts": "Focus on a simple 1-2-3 pulse.",
+        "seated_version": "Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion.",
+        "standing_version": "Reduce the bounce to a gentle weight shift; use a chair for balance during turns.",
+        "tempo_and_range": "Slow the music to 90-100 BPM; keep arm movements below shoulder height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms are often raised or used to manipulate a handkerchief; fingers may mimic knives in male duels.",
+      "difficulty": "intermediate",
+      "footwork": "Small, rapid steps that sync with the tamburello triplets; often involves a light hopping motion.",
+      "formation_and_space": "Danced in a 'round' or face-to-face as a couple, moving in circular paths.",
+      "hips_and_torso": "Generally stable, with energy directed into the limbs and feet.",
+      "levels_and_jumps": "Low to the ground; jumps are rare and usually small rhythmic hops.",
+      "partnering": "No-contact dialogue; partners interact through gaze and proximity.",
+      "posture": "Upright but grounded, reflecting a serious, ritualistic peasant attitude.",
+      "signature_moves": [
+        {
+          "description": "A stylized duel between two men using hand gestures to represent knives.",
+          "name": "Pizzica Scherma"
+        },
+        {
+          "description": "Waving a white cloth to animate the partner and define the dance space.",
+          "name": "The Handkerchief Invite"
+        }
+      ],
+      "tempo_feel": "Extremely fast and driving, intended to induce exhaustion.",
+      "what_to_avoid": "Avoid physical contact with the partner unless there is high familiarity; avoid overly 'balletic' or 'flamenco' postures in traditional contexts."
+    },
+    "music_profile": {
+      "instruments": [
+        "Tamburello",
+        "Violin",
+        "Organetto",
+        "Chitarra battente",
+        "Cupa cupa"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "hypnotic",
+        "frenetic",
+        "therapeutic",
+        "festive"
+      ],
+      "musical_form": "Repetitive strophic cycles that increase in intensity.",
+      "reference_recordings": [
+        {
+          "artist": "Luigi Stifani",
+          "title": "Pizzica Tarantata"
+        },
+        {
+          "artist": "Various Artists",
+          "title": "Notte della Taranta Live"
+        }
+      ],
+      "rhythm_pattern": "Continuous triplets with heavy accents on the first beat.",
+      "sound_description": "A wall of sound dominated by the metallic jingle and skin-thump of multiple tambourines, overlaid with a frantic, repetitive violin melody.",
+      "tempo_bpm": "140",
+      "vocal_style": "Sung in Salentine dialect, often high-pitched and energetic."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Frontal bounce: Maintain a rhythmic bounce in place following the tamburello triplets.",
+        "The Giro: Rotate around the partner or in a small individual circle.",
+        "Handkerchief wave: Use a white cloth to invite or signal the partner.",
+        "Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner.",
+        "The Duel: For male dancers, use fingers to simulate knife-fighting movements."
+      ],
+      "formation": "Couples (mixed or same-sex) or occasionally in a circle.",
+      "level_notes": "Beginners should focus on the relentless triplet pulse of the feet before adding arm gestures.",
+      "rhythm": "Fast, driving 6/8 or 12/8 triplet meter."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f5c625927746ec7f5c8bea440143e827a43db68767de0408e0194e36694182fe",
+  "fingerprint": "6e4d2508eac4123199946a547d32c62576faf465e29e115cc35a1c161285a03f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +104,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific hand signals used in the 'pizzica scherma' duel? Evidence needed: https://it.wikipedia.org/wiki/Pizzica"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +121,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there visual recordings of the specific 'pizzica tarantata sorda' rhythm being danced? Evidence needed: https://it.wikipedia.org/wiki/Pizzica"
     ]
   },
   "id": "atlas:pizzica",
@@ -45,8 +133,27 @@
   ],
   "music_options": [],
   "name": "Pizzica",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3f4516bdfdd03bea",
+      "next_evidence": "https://it.wikipedia.org/wiki/Pizzica",
+      "question": "Are there visual recordings of the specific 'pizzica tarantata sorda' rhythm being danced?",
+      "source": "https://it.wikipedia.org/wiki/Pizzica",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish the therapeutic movement from the festive social dance for learners."
+    },
+    {
+      "domain": "research",
+      "id": "c4b9e2fdf635d86f",
+      "next_evidence": "https://it.wikipedia.org/wiki/Pizzica",
+      "question": "What are the specific hand signals used in the 'pizzica scherma' duel?",
+      "source": "https://it.wikipedia.org/wiki/Pizzica",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention a duel but do not detail the specific finger positions or 'knife' mimicry rules."
+    }
+  ],
+  "research_file": "research_results/pizzica.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +164,12 @@
   },
   "slug": "pizzica",
   "sources": [
-    "https://en.wikipedia.org/wiki/Pizzica"
+    "https://en.wikipedia.org/wiki/Pizzica",
+    "https://www.wikidata.org/wiki/Q2036172",
+    "https://it.wikipedia.org/wiki/Pizzica",
+    "https://fr.wikipedia.org/wiki/Pizzica",
+    "https://de.wikipedia.org/wiki/Pizzica"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

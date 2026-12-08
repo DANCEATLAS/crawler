@@ -67,8 +67,15 @@
  "attempts": 1,
  "identity": {
   "version": 2,
-  "asked_at": "2026-12-08T01:23:12Z",
-  "readings": [],
-  "verdict": "failed"
+  "asked_at": "2026-12-08T23:08:37Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the Peruvian Marinera Norteña dance.",
+    "why": "The video features the characteristic handkerchief courtship, traditional attire, and specific footwork associated with the Marinera Norteña.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
  }
 }

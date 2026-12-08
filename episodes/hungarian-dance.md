@@ -2,7 +2,7 @@
 
 *Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned Táncház leader who emphasizes 'enthusiasm over craft' and rhythmic precision.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Itching Soles of the Carpathian Basin
 NARRATION: This is Hungarian dance. 10th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ynCEvFaJCZg)
 ON SCREEN: Title card: Hungarian dance · Hungary · 10th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dances are characterized by improvisation within a small core reperto
 NARRATION: The Karikázó is a women-only circle dance with unison singing.
 NARRATION: The Legényes is a complex male solo dance where dancers perform intricate motifs to eight-measure musical periods.
 NARRATION: Watch for Csárdáslépés, Lippentős, Pont.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ynCEvFaJCZg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Ranges from closed circles and chains to solo improvisational spaces and couple formations.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -318,7 +318,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ynCEvFaJCZg', 'checked_by_vision_model': False, 'title': 'Gustavo Dudamel - Hungarian Dance No. 5 - Brahms'}
 Images: 6 licensed — József Bikkessy Heinbucher / Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); FOTO:Fortepan — ID 88685: Adományozó/Donor: Urbán Tamás. archive copy at the Wayback Machine / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Hajdugirl / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Koós Ildikó / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Dust rising from wooden floors, The glint of a shepherd's axe, Spinning skirts in a circle dance, Close-up of rhythmic boot-slapping
@@ -328,7 +328,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee

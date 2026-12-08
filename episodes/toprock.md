@@ -113,7 +113,7 @@ NARRATION: Step 1: Indian Step: A foundational step derived from tribal dance mo
 NARRATION: Step 2: Salsa Step: A step incorporating rhythmic patterns from salsa.
 NARRATION: Footwork from the sources: Intricate footwork including steps like the Indian Step, Salsa Step, and Cross Over.
 NARRATION: Drill: Slow-motion foot placement.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -181,7 +181,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Kick Step: A movement involving rhythmic leg extensions.
 NARRATION: Drill: Linking Indian Step to Salsa Step.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -251,7 +251,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Bronx Step: A localized variation of standing footwork.
 NARRATION: Step 2: Kick Step: A movement involving rhythmic leg extensions.
 NARRATION: Drill: Controlled descent from standing.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 141 tutorial(s) of the street-urban family studied · videos studied: 141
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; anchor in place; lock your arms; side step; slide to close; collect your legs
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (5): https://en.wikipedia.org/wiki/Toprock; https://www.wikidata.org/wiki/Q3993542; https://fr.wikipedia.org/wiki/Toprock; https://pt.wikipedia.org/wiki/Toprock; https://it.wikipedia.org/wiki/Toprock

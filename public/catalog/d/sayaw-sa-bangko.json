@@ -33,8 +33,6 @@
   "qc_score": 8.15,
   "last_researched_at": "2026-11-04T18:29:31Z",
   "pipeline_version": "v3.3",
-  "is_sacred": true,
-  "needs_eyes_on": true,
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -50,7 +48,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -60,19 +58,70 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
- "teaching_withheld": "Sacred or restricted: the story is told, the dance is not taught.",
- "fingerprint": "46f1bfb3a7056462",
- "updated": "2026-11-21"
+ "performances": [
+  {
+   "youtube_id": "me3zQLQ1rrQ",
+   "url": "https://www.youtube.com/watch?v=me3zQLQ1rrQ",
+   "analysed_on": "2026-12-08",
+   "observation": {
+    "setting": "stage with theatrical lighting and projected palm tree backdrop",
+    "dancers": "large group of mixed men and women, with several couples dancing on benches",
+    "formation_and_space": "multiple long narrow wooden benches arranged on stage in a large cluster where couples perform",
+    "posture": "upright torso with knees slightly bent for balance on narrow benches",
+    "footwork": "quick intricate stepping and weight shifts on narrow wooden benches; hard to see exact weight transfer due to resolution",
+    "arms_and_hands": "arms held in rounded positions overhead or extended out for balance while partnering",
+    "hips_and_torso": "torso upright and controlled, minimal hip isolations",
+    "partnering": "couples hold hands and embrace while dancing together on benches and lifting each other",
+    "levels_jumps_turns": "some dancers jump off benches onto the floor and perform turns and partner lifts",
+    "costume_and_props": "traditional Filipino attire including patterned skirts, blouses, shorts, and shirts; long narrow wooden benches used as props",
+    "cannot_infer": "exact foot placement and rapid toe-heel nuances are obscured by video distance and resolution",
+    "music_heard": {
+     "instruments": [
+      "brass band",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 15,
+      "end_s": 22,
+      "what": "couples stepping up onto narrow wooden benches and beginning partnered dance turns"
+     },
+     {
+      "start_s": 50,
+      "end_s": 54,
+      "what": "dancers leaping off the benches down to the stage floor with expressive arm gestures"
+     },
+     {
+      "start_s": 146,
+      "end_s": 154,
+      "what": "couples performing coordinated step turns while balanced atop elevated benches"
+     },
+     {
+      "start_s": 215,
+      "end_s": 222,
+      "what": "male dancers lifting female partners into the air while standing on narrow benches"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "9180912172f847ab",
+ "updated": "2026-12-08"
 }

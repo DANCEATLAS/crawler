@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yablochko",
  "name": "Yablochko",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "RU"
@@ -376,19 +376,145 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "d9SX54oi_xo",
+   "url": "https://www.youtube.com/watch?v=d9SX54oi_xo",
+   "title": "«Яблочко». урок-занятие от руководителя образцового ансамбля русского танца «Расея». А. Лоцманова.",
+   "channel": "ЛРЦНК им. К.С. Мазлумяна",
+   "analysed_on": "2026-12-08",
+   "level": "intermediate",
+   "language": "Russian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "intro",
+     "note": "Teacher introduces the lesson for Yablochko."
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "full_demo",
+     "note": "Full demonstration of the Yablochko routine to music."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "Counting and breaking down the first section of the dance slowly."
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "music_practice",
+     "note": "Demonstrating the sequence with music again."
+    },
+    {
+     "t": "2:45",
+     "seconds": 165,
+     "segment": "breakdown",
+     "note": "Breaking down the second variation of the routine slowly."
+    }
+   ],
+   "steps": [
+    {
+     "name": "yablochko sequence part 1",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping across right, left, right, left, right, left, right, left in place; arms open and close, rotating elbows",
+     "t": "1:01",
+     "seconds": 61
+    },
+    {
+     "name": "yablochko sequence part 2",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping on right foot, lifting left, heel touches, demi-plie; arms sweeping outwards and returning to center",
+     "t": "1:15",
+     "seconds": 75
+    },
+    {
+     "name": "yablochko sequence part 3",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "left foot steps back, heel clicks, demi-plie on 8; arms extended, punching motions",
+     "t": "1:40",
+     "seconds": 100
+    },
+    {
+     "name": "yablochko variation",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "plie, high knee raises, cartwheel, demi-plie; arms open, cartwheel support on hands, ending in plie",
+     "t": "2:12",
+     "seconds": 132
+    },
+    {
+     "name": "rope sequence variations",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "high knee lifts, single and double taps, step and set down; one hand on hip, other arm extending in arch",
+     "t": "2:56",
+     "seconds": 176
+    }
+   ],
+   "cues": [
+    "Яблочко",
+    "И раз, и два"
+   ],
+   "teacher_style": "The teacher demonstrates the routine with musical accompaniment and then breaks down the counts and steps slowly. He speaks calmly while explaining technical positioning of arms and legs.",
+   "distinctive_method": "Combining full choreography demonstration to traditional accordion/folk music followed immediately by a strict spoken count-by-count breakdown.",
+   "what_works": [
+    "Demonstrating full routines to music before breaking them down count by count helps set clear expectations.",
+    "Repeating counts verbally while demonstrating physically aids timing."
+   ],
+   "what_hinders": [
+    "Lack of close-up footwork angles makes intricate tap details harder to follow."
+   ],
+   "evidence": [
+    {
+     "start_s": 20,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Teacher demonstrates full dance routine incorporating jumps, squats, and arm gestures in a studio with mirrors.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact foot placement during fast turns",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 101,
+     "end_s": 110,
+     "topic": "teaching",
+     "observation": "Teacher walks through steps while counting out loud from 1 to 8, gesturing with arms.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "weight distribution details on rapid taps",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 36,
+    "to_s": 516,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "HAN5W1QttiE",
@@ -453,6 +579,6 @@
   "polished": false,
   "file": "episodes/yablochko.json"
  },
- "fingerprint": "d07cb66859cddbde",
+ "fingerprint": "3485911a0ddde9a2",
  "updated": "2026-12-08"
 }

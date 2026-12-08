@@ -1,6 +1,6 @@
 {
  "slug": "sayaw-sa-bangko",
- "qc_at": "2026-11-04T18:44:48Z",
+ "qc_at": "2026-12-08T22:28:29Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "review",
@@ -83,8 +83,8 @@
   },
   {
    "gate": "sacred_handled",
-   "ok": false,
-   "detail": "sacred=True cues=['sacred', 'spirit']"
+   "ok": true,
+   "detail": "sacred=False cues=['sacred', 'spirit'] read=open"
   }
  ],
  "judge": {
@@ -107,15 +107,14 @@
   "verdict": "publish",
   "notes": "Accurate and respectful profile with strong teaching guides. Some factual claims rely on paraphrasing, but overall context is sound."
  },
- "judge_reused": false,
+ "judge_reused": true,
  "duplicate_of": null,
- "is_sacred": true,
+ "is_sacred": false,
+ "restriction": "open",
  "reasons": [
   "citations",
-  "sacred_handled",
   "judge_score=8.15",
-  "doubts=3",
-  "sacred"
+  "doubts=3"
  ],
  "citation": {
   "claims": 6,

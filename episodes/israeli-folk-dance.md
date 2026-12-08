@@ -52,7 +52,7 @@ NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dances are performed publicly in towns and cities, notably on beachfronts and promenades (tayelets), as well as at kibbutzim, festivals, and communal gatherings.
-ON SCREEN: Image gallery: 6 licensed images with attribution
+ON SCREEN: Image gallery: 5 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
@@ -302,7 +302,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'qu-LaDQtwMg', 'checked_by_vision_model': True, 'title': 'Israeli folk dance with Israeli Dance Institute (Fitness, Faith & Feeling Good)'}
-Images: 6 licensed — https://www.flickr.com/people/69061470@N05 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jiří Sedláček / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Jiří Sedláček / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Jiří Sedláček / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Jiří Sedláček / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 5 licensed — https://www.flickr.com/people/69061470@N05 / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Jiří Sedláček / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Jiří Sedláček / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Jiří Sedláček / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Willem van de Poll / Wikimedia Commons / CC0 (CC0)
 Footage: Ensemble ADAR-KRAMIM — https://archive.org/details/EnsembleAdar-kramim_958; Jewish Hora Nirkoda Sixth Grade — https://archive.org/details/jewish-hora-nirkoda-sixth-grade; 5 Iconic Jewish Dances From Around The World — https://archive.org/details/youtube-dU3YgNln8ho
 Motifs: Dancers in a tight circle with arms over shoulders, Kibbutz gatherings and beachfront tayelets, Festival crowds in Galilee
 Costume notes: Dances are performed publicly in towns and cities, notably on beachfronts and promenades (tayelets), as well as at kibbutzim, festivals, and communal gatherings.
@@ -311,7 +311,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee

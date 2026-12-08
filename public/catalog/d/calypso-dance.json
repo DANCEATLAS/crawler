@@ -398,7 +398,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -408,14 +408,131 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "9YeUWCLG5WA",
+   "url": "https://www.youtube.com/watch?v=9YeUWCLG5WA",
+   "title": "Limbo lessons for Geoff Kirbyson",
+   "channel": "WinnipegFreePress",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "The teacher explains the initial stance and the movement of the legs and arms."
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates how to approach the bar and add style."
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "breakdown",
+     "note": "The teacher explains the back bend and the crawling motion."
+    },
+    {
+     "t": "2:09",
+     "seconds": 129,
+     "segment": "follow_along",
+     "note": "The student attempts the move while the teacher provides verbal guidance."
+    },
+    {
+     "t": "2:48",
+     "seconds": 168,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates a more advanced, lower version of the limbo."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Limbo approach",
+     "description": "Spread legs apart, extend arms, and bend the back while moving one foot at a time."
+    },
+    {
+     "name": "Limbo crawl",
+     "description": "Maintain a deep back bend while crawling under the bar."
+    }
+   ],
+   "cues": [
+    "spread the legs apart",
+    "hands out",
+    "bend the back",
+    "take it one foot at a time"
+   ],
+   "images": [
+    "keep the giant free"
+   ],
+   "safety": [
+    "The teacher advises the student to keep their back bent and to move one foot at a time to maintain balance."
+   ],
+   "teacher_style": "The teacher is a professional performer who uses a casual, encouraging tone to guide a beginner through the basics. He demonstrates the moves himself and provides simple, step-by-step instructions.",
+   "distinctive_method": "The teacher uses a conversational, informal approach, focusing on the student's experience rather than a formal, technical breakdown of the dance.",
+   "what_works": [
+    "The teacher breaks the movement down into simple, manageable steps.",
+    "The teacher provides clear, repetitive verbal cues."
+   ],
+   "what_hinders": [
+    "The lack of a structured count makes it difficult to time the movements.",
+    "The video focuses more on the interaction between the teacher and student than on detailed technical instruction."
+   ],
+   "evidence": [
+    {
+     "start_s": 48,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the bar and demonstrates the initial stance and the back bend.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 112,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the full movement, including the back bend and the crawling motion.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 209,
+     "end_s": 220,
+     "topic": "movement",
+     "observation": "The student attempts the limbo, following the teacher's instructions.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 248,
+     "end_s": 303,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a more advanced, lower version of the limbo.",
+     "viewpoint": "side",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -425,6 +542,6 @@
   "polished": false,
   "file": "episodes/calypso-dance.json"
  },
- "fingerprint": "5d2cb921a118043f",
- "updated": "2026-12-02"
+ "fingerprint": "40e3f938ea76b03d",
+ "updated": "2026-12-08"
 }

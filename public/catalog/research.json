@@ -3,28 +3,25 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 98,
-  "read": 83,
-  "next": 2,
+  "read": 84,
+  "next": 0,
   "waiting": 0,
-  "thin": 13,
+  "thin": 14,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 32,
-  "owner_read": 24,
-  "papers": 42,
-  "papers_shown": 42,
-  "findings_checked": 366,
+  "owner_read": 25,
+  "papers": 45,
+  "papers_shown": 45,
+  "findings_checked": 376,
   "searches": 58,
-  "searches_asked": 27
+  "searches_asked": 28
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
- "next": [
-  "familiar_music_and_movement",
-  "dance_and_its_music_together"
- ],
+ "next": [],
  "groups": [
   {
    "key": "ease",
@@ -1333,20 +1330,67 @@
     {
      "key": "familiar_music_and_movement",
      "name": "familiar music and movement",
-     "state": "next",
+     "state": "read",
      "tags": [
       "music_early",
       "feel_and_groove"
+     ],
+     "on": "2026-12-08",
+     "principle": "Familiar melodies and musical patterns facilitate rhythmic movement and synchronization, with musical training enhancing temporal flexibility and error correction.",
+     "for_the_teacher": [
+      "Use familiar melodies to help learners practice timing and rhythm in their movements.",
+      "Encourage learners to practice movement sequences at varying tempos to build temporal flexibility."
+     ],
+     "findings": [
+      {
+       "finding": "People can tap the rhythm of a familiar melody while hearing corresponding tones, and musicians synchronize more flexibly across rates than non-musicians.",
+       "quote": "in which participants tapped the rhythm of a familiar melody while hearing the corresponding melody tones",
+       "source": "https://europepmc.org/article/MED/29681872"
+      },
+      {
+       "finding": "Long-term motor learning of dance movements to music shows an inverted-U-shaped function in neural activation from early learning to expert performance.",
+       "quote": "motor learning and performance over the 34 weeks showed the typical inverted-U-shaped function of learning",
+       "source": "https://europepmc.org/article/MED/26824475"
+      },
+      {
+       "finding": "Humans recognize rhythmic patterns of familiar songs independently of the tempo at which they occur.",
+       "quote": "Humans readily recognize a rhythmic pattern, such as that of a familiar song, independently of the tempo at which it occurs",
+       "source": "https://europepmc.org/article/MED/34272278"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/29681872",
+       "title": "Tapping Into Rate Flexibility: Musical Training Facilitates Synchronization Around Spontaneous Production Rates",
+       "authors": "Scheurich R, Zamm A, Palmer C.",
+       "year": "2018",
+       "journal": "Frontiers in psychology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/26824475",
+       "title": "Tracking Plasticity: Effects of Long-Term Rehearsal in Expert Dancers Encoding Music to Movement",
+       "authors": "Bar RJ, DeSouza JF.",
+       "year": "2016",
+       "journal": "PloS one"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/34272278",
+       "title": "Vocal learning and flexible rhythm pattern perception are linked: Evidence from songbirds",
+       "authors": "Rouse AA, Patel AD, Kao MH.",
+       "year": "2021",
+       "journal": "Proceedings of the National Academy of Sciences of the United States of America"
+      }
      ]
     },
     {
      "key": "dance_and_its_music_together",
      "name": "dance and its music together",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "music_early",
       "counts_and_rhythm"
-     ]
+     ],
+     "on": "2026-12-08"
     }
    ]
   },
@@ -4665,6 +4709,129 @@
  ],
  "papers": [
   {
+   "key": "paper-med-24111947",
+   "title": "Examining elementary school children's level of enjoyment of traditional tag games vs. interactive dance games",
+   "on": "2026-12-08",
+   "tags": [
+    "fun_and_energy"
+   ],
+   "authors": "Gao Z, Zhang P, Podlog LW.",
+   "year": "2014",
+   "journal": "Psychology, health & medicine",
+   "url": "https://europepmc.org/article/MED/24111947",
+   "cited_by": 14,
+   "principle": "Interactive dance games can provide higher levels of enjoyment for elementary school children compared to traditional games like tag.",
+   "for_the_teacher": [
+    "Incorporate interactive dance game formats to maintain high enjoyment levels for young learners."
+   ],
+   "when_it_does_not_apply": "Results focus on third- through sixth-grade children participating in physical education classes.",
+   "findings": [
+    {
+     "finding": "Children reported significantly higher enjoyment scores during interactive dance games than during traditional games.",
+     "quote": "The results revealed that children reported significantly higher scores in enjoyment toward interactive dance games than they did toward traditional games",
+     "source": "https://europepmc.org/article/MED/24111947"
+    },
+    {
+     "finding": "Girls showed higher enjoyment levels toward interactive dance games than boys did.",
+     "quote": "Also, girls exhibited higher enjoyment toward interactive dance games than boys did",
+     "source": "https://europepmc.org/article/MED/24111947"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/24111947",
+     "title": "Examining elementary school children's level of enjoyment of traditional tag games vs. interactive dance games",
+     "authors": "Gao Z, Zhang P, Podlog LW.",
+     "year": "2014",
+     "journal": "Psychology, health & medicine"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-30999560",
+   "title": "Beyond Broadway: Analysis of Qualitative Characteristics of and Individual Responses to Creatively Able, a Music and Movement Intervention for Children with Autism",
+   "on": "2026-12-08",
+   "tags": [
+    "feel_and_groove",
+    "music_early",
+    "social_connection"
+   ],
+   "authors": "Lakes KD, Neville R, Neville R, Vazou S, Schuck SEB, Stavropoulos K, Krishnan K, Gonzalez I, Guzman K, Tavakoulnia A, Stehli A, Palermo A.",
+   "year": "2019",
+   "journal": "International journal of environmental research and public health",
+   "url": "https://europepmc.org/article/MED/30999560",
+   "cited_by": 14,
+   "principle": "Music and movement interventions designed to fit participants' needs and preferences can promote self-regulation and social engagement.",
+   "for_the_teacher": [
+    "Design movement and music activities that take into account the specific needs and preferences of the learners."
+   ],
+   "findings": [
+    {
+     "finding": "Music and movement represent natural social environments for physical activity that involve multiple features like motor learning and emotion.",
+     "quote": "Movement in response to music represents one of the natural social environments in which physical activity occurs.",
+     "source": "https://europepmc.org/article/MED/30999560"
+    },
+    {
+     "finding": "Program designs can be successfully informed by participants' needs and preferences to create an enriched environment.",
+     "quote": "illustrating how the program design and physical and social environment were informed by children's needs and preferences in order to provide an enriched environment",
+     "source": "https://europepmc.org/article/MED/30999560"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/30999560",
+     "title": "Beyond Broadway: Analysis of Qualitative Characteristics of and Individual Responses to Creatively Able, a Music and Movement Intervention for Children with Autism",
+     "authors": "Lakes KD, Neville R, Neville R, Vazou S, Schuck SEB, Stavropoulos K, Krishnan K, Gonzalez I, Guzman K, Tavakoulnia A, Stehli A, Palermo A.",
+     "year": "2019",
+     "journal": "International journal of environmental research and public health"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-37225728",
+   "title": "Multi-level meta-analysis of whether fostering creativity during physical activity interventions increases their impact on cognitive and academic outcomes during childhood",
+   "on": "2026-12-08",
+   "tags": [
+    "play_and_variation"
+   ],
+   "authors": "Vasilopoulos F, Jeffrey H, Wu Y, Dumontheil I.",
+   "year": "2023",
+   "journal": "Scientific reports",
+   "url": "https://europepmc.org/article/MED/37225728",
+   "cited_by": 22,
+   "principle": "Research shows that physical activities with greater task and environmental creativity do not necessarily yield greater beneficial effects on cognitive and academic outcomes.",
+   "for_the_teacher": [
+    "Do not rely solely on open-ended creative instructions; ensure learners also receive clear technical instruction and demonstration."
+   ],
+   "when_it_does_not_apply": "The research focuses specifically on children aged 5-12 years old.",
+   "findings": [
+    {
+     "finding": "Interventions were categorized as fostering creative physical activity based on four specific factors involving variety, open-endedness, and peer interaction.",
+     "quote": "Interventions were considered as fostering creative physical activity to a greater extent if (1) they were varied, (2) relied less on technical acquisition, instruction or demonstration, (3) involved open spaces, props, or open-ended instructions, and (4) involved interactions with peers.",
+     "source": "https://europepmc.org/article/MED/37225728"
+    },
+    {
+     "finding": "Creativity ratings of physical activity interventions did not show an association with greater beneficial effects on executive functions, academic achievement, or fluid intelligence.",
+     "quote": "Creativity ratings of physical activity interventions were varied but did not associate with greater beneficial effects on executive functions (k = 45), academic achievement (k = 47), or fluid intelligence (k = 8).",
+     "source": "https://europepmc.org/article/MED/37225728"
+    },
+    {
+     "finding": "A small group of studies fostering more creative physical activity showed a small significant negative summary effect on cognitive flexibility.",
+     "quote": "As a group, three studies that fostered more creative PA showed a small significant negative summary effect on cognitive flexibility.",
+     "source": "https://europepmc.org/article/MED/37225728"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/37225728",
+     "title": "Multi-level meta-analysis of whether fostering creativity during physical activity interventions increases their impact on cognitive and academic outcomes during childhood",
+     "authors": "Vasilopoulos F, Jeffrey H, Wu Y, Dumontheil I.",
+     "year": "2023",
+     "journal": "Scientific reports"
+    }
+   ]
+  },
+  {
    "key": "paper-med-29354050",
    "title": "Brain Network Modularity Predicts Exercise-Related Executive Function Gains in Older Adults",
    "on": "2026-12-08",
@@ -6438,6 +6605,6 @@
    ]
   }
  ],
- "fingerprint": "39eef89258b31959",
+ "fingerprint": "ec6ea48e418141a0",
  "updated": "2026-12-08"
 }

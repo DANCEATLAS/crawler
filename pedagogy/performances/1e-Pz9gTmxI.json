@@ -68,5 +68,18 @@
   ]
  },
  "verification": "model_candidate",
- "attempts": 1
+ "attempts": 1,
+ "identity": {
+  "version": 2,
+  "asked_at": "2026-12-08T23:10:00Z",
+  "readings": [
+   {
+    "verdict": "this_dance",
+    "shows": "A performance of the Norwegian Pols dance by a couple.",
+    "why": "The description of the couple's close hold, rhythmic walking-based steps, and continuous rotation is consistent with the characteristics of the Norwegian Pols.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "verdict": "this_dance"
+ }
 }

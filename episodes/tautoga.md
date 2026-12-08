@@ -121,7 +121,7 @@ NARRATION: Step 1: Stand in rectangular rows, men on one side, women on the othe
 NARRATION: Step 2: For the Sua: Lift hands from the sides and clasp them together in front of the waist.
 NARRATION: Footwork from the sources: Women: Subtle shuffling, feet together. Men: Wide stance, dramatic weight shifts, side-to-side jumps.
 NARRATION: Drill: Practice the knee-bend pulse in time with a 2/4 mat beat.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -192,7 +192,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections.
 NARRATION: Drill: Women: Practice the subtle weight-shift shuffle with feet touching.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -265,7 +265,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: For Women: Maintain a subtle shuffling movement, shifting weight from one foot to another with feet nearly together.
 NARRATION: Step 2: For Men: Adopt a crouching stance with legs apart, performing vigorous weight shifts or side-to-side jumps during the Tiap sections.
 NARRATION: Drill: Execute the split-row march from the back to the front.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 218 tutorial(s) of the folk-circle family studied · videos studied: 218
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: wrap it around your waist from the back; make sure your two edges meet in the front; adjust it correctly
 
 Sources (2): https://en.wikipedia.org/wiki/Tautoga; https://www.wikidata.org/wiki/Q107416022

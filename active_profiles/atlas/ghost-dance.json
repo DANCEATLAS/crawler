@@ -1,13 +1,75 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands held firmly with neighbors to form an unbroken circle",
+      "difficulty": "intermediate",
+      "footwork": "Side-shuffle step; a dragging or sliding motion of the feet",
+      "formation_and_space": "A large, inward-facing circle moving clockwise",
+      "hips_and_torso": "Stable and centered; movement is focused in the legs and feet",
+      "levels_and_jumps": "Low to the ground; no jumps; knees slightly bent",
+      "partnering": "Communal; the entire circle acts as a single unit",
+      "posture": "Upright, heads often tilted upward toward the sky",
+      "signature_moves": [
+        {
+          "description": "A rhythmic lateral step where one foot moves sideways and the other follows to close the gap.",
+          "name": "Side-shuffle"
+        },
+        {
+          "description": "A state of collapse into the center of the circle caused by exhaustion and spiritual intensity.",
+          "name": "Trance-fall"
+        }
+      ],
+      "tempo_feel": "Slow, steady, and persistent",
+      "what_to_avoid": "Avoid fast movements, drumming, or downward-facing gazes which are historically inaccurate and associated with colonial caricatures."
+    },
+    "music_profile": {
+      "instruments": [
+        "None (traditionally a cappella)"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "solemn",
+        "trance-like",
+        "mournful",
+        "hopeful"
+      ],
+      "musical_form": "Repetitive strophic chants",
+      "reference_recordings": [
+        {
+          "artist": "Curated by James Mooney",
+          "title": "Ghost Dance Songs (1894 recordings)"
+        }
+      ],
+      "rhythm_pattern": "Long-short vocal cadence",
+      "sound_description": "The sound is characterized by a cappella group chanting without percussion. The voices follow a steady, repetitive rhythm that mimics the side-shuffle of the feet, creating a hypnotic, droning effect.",
+      "tempo_bpm": "60",
+      "vocal_style": "Monotonous chanting, repetitive incantations"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Join hands with others to form a large circle",
+        "Face the center of the circle with heads tilted slightly upward",
+        "Execute a side-shuffle step (step-close) moving clockwise",
+        "Maintain a steady, rhythmic pace synchronized with vocal chanting",
+        "Continue the movement for extended periods to induce a meditative state"
+      ],
+      "formation": "Large circular group",
+      "level_notes": "The physical step is simple, but the endurance and spiritual focus required are advanced.",
+      "rhythm": "Long-short pattern"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "82e3002089e9e5485e4716155ef3e5dd1b8af4f94a1162bbdccff9bf7a699420",
+  "fingerprint": "998f5676a3f9a1468864818f11aef9e7cd7394ad62e004a9d7593d4f12fd7864",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +77,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific choreographic differences between the 1869 Wodziwob version and the 1889 Wovoka version? Evidence needed: https://pt.wikipedia.org/wiki/Dança_dos_Fantasmas"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +94,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there authentic contemporary recordings of the Caddo Ghost Dance that can be used to correct the historical inaccuracies of the 1894 Edison film? Evidence needed: https://en.wikipedia.org/wiki/Ghost_Dance"
     ]
   },
   "id": "atlas:ghost-dance",
@@ -45,8 +106,27 @@
   ],
   "music_options": [],
   "name": "Ghost Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5097bbf5a5bc0a6e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Ghost_Dance",
+      "question": "Are there authentic contemporary recordings of the Caddo Ghost Dance that can be used to correct the historical inaccuracies of the 1894 Edison film?",
+      "source": "https://en.wikipedia.org/wiki/Ghost_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The Edison film is noted as inaccurate (heads down, fast pace, drums), so authentic visual reference is needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "32c7bbbedaedd855",
+      "next_evidence": "https://pt.wikipedia.org/wiki/Dança_dos_Fantasmas",
+      "question": "What are the specific choreographic differences between the 1869 Wodziwob version and the 1889 Wovoka version?",
+      "source": "https://pt.wikipedia.org/wiki/Dança_dos_Fantasmas",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources mention the 1869 version moved left (counter-clockwise) while the 1890 version is often described as clockwise; clarification is needed for historical accuracy."
+    }
+  ],
+  "research_file": "research_results/ghost-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +138,12 @@
   "slug": "ghost-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Ghost_Dance",
-    "https://www.britannica.com/biography/Wovoka"
+    "https://www.wikidata.org/wiki/Q1295854",
+    "https://es.wikipedia.org/wiki/Danza_de_los_espíritus",
+    "https://fr.wikipedia.org/wiki/Danse_des_Esprits",
+    "https://pt.wikipedia.org/wiki/Dança_dos_Fantasmas",
+    "https://de.wikipedia.org/wiki/Geistertanz"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

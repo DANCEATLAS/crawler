@@ -30,6 +30,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tufo_(dance)",
   "wikidata_qid": "Q7851509",
   "unesco": false,
+  "hero_video_youtube_id": "VF5wbGJ83MU",
+  "video_stack": [
+   {
+    "youtube_id": "VF5wbGJ83MU",
+    "role": "hero",
+    "title": "Tufo Da Machaka",
+    "channel": "Associação Cultural Machaka",
+    "hd": true
+   },
+   {
+    "youtube_id": "8nbMwKuHG0U",
+    "role": "rendition",
+    "title": "The Traditional  Mozambique Women TUFO Dance |Rope skipping Dance",
+    "channel": "iDEASCOPE MEDIA",
+    "hd": true
+   },
+   {
+    "youtube_id": "6_qewxr7XTg",
+    "role": "rendition",
+    "title": "Danca tufo na Escola 2013",
+    "channel": "Tomas Pai",
+    "hd": false
+   },
+   {
+    "youtube_id": "RdXbiLTfiyI",
+    "role": "rendition",
+    "title": "Faces2Hearts | TUFO DANCE | Ellie Tomassi",
+    "channel": "Faces2Hearts",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -55,7 +86,13 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-08T22:39:29Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -259,7 +296,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -279,10 +316,6 @@
     "label": "tempo, meter or the teacher's count"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -293,11 +326,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tufo-dance.json"
  },
- "fingerprint": "e94f2fcc14dabb5f",
+ "fingerprint": "cccc9072662c548a",
  "updated": "2026-12-08"
 }

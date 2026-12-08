@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "horos",
  "name": "Horos",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -529,21 +529,170 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "qVm2ACdwajo",
+   "url": "https://www.youtube.com/watch?v=qVm2ACdwajo",
+   "title": "HOROS TOU SAKENA (Greece) Demo / Tutorial with Ira Weisburd",
+   "channel": "Ira Weisburd",
+   "analysed_on": "2026-12-08",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 1-2 / 1-2-3-4-5-6-7",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher and his partner perform the full dance sequence."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic steps of the dance."
+    },
+    {
+     "t": "3:17",
+     "seconds": 197,
+     "segment": "breakdown",
+     "note": "The teacher introduces the first variation, the crossover steps."
+    },
+    {
+     "t": "4:05",
+     "seconds": 245,
+     "segment": "breakdown",
+     "note": "The teacher introduces the second variation, the grapevine."
+    },
+    {
+     "t": "4:25",
+     "seconds": 265,
+     "segment": "breakdown",
+     "note": "The teacher introduces the third variation."
+    },
+    {
+     "t": "4:46",
+     "seconds": 286,
+     "segment": "breakdown",
+     "note": "The teacher explains the final sequence of the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2-3-4",
+     "description": "Slide right, step left, step right, touch left; Holding hands with partner, moving to the right",
+     "t": "2:47",
+     "seconds": 167
+    },
+    {
+     "name": "Crossover",
+     "counts": "1-2-3-4",
+     "description": "Cross right over left, step left, step right, step left; Moving to the right, then repeat to the left",
+     "t": "3:26",
+     "seconds": 206
+    },
+    {
+     "name": "Grapevine",
+     "counts": "1-2-3-4-5-6-7",
+     "description": "Step right, cross left over, step right, cross left behind, step right, cross left over, step right; Moving to the right, then repeat to the left",
+     "t": "4:08",
+     "seconds": 248
+    }
+   ],
+   "cues": [
+    "Slide to the right",
+    "Forward tap brush kick",
+    "Back kick twice",
+    "Sway right left back and heel",
+    "Toe out together"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements alongside a partner. He maintains a calm, encouraging tone and breaks down complex sequences into manageable parts.",
+   "distinctive_method": "The teacher uses a structured approach, breaking the dance into a basic step and three distinct variations, which he then teaches sequentially.",
+   "what_works": [
+    "The teacher breaks the dance into distinct, named variations.",
+    "The teacher demonstrates the steps clearly from the back, making it easy to follow."
+   ],
+   "what_hinders": [
+    "The video lacks a slow-motion breakdown of the steps.",
+    "The teacher does not provide verbal cues for every single step."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and his partner perform the dance in a synchronized manner, moving in a circle.",
+     "viewpoint": "back",
+     "cannot_infer": "The exact weight distribution is not clearly visible.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 245,
+     "end_s": 255,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the basic step by sliding to the right and touching.",
+     "viewpoint": "back",
+     "cannot_infer": "The exact foot placement is slightly obscured by the camera angle.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 317,
+     "end_s": 327,
+     "topic": "teaching",
+     "observation": "The teacher explains the crossover steps while demonstrating them.",
+     "viewpoint": "back",
+     "cannot_infer": "The exact timing of the steps is not perfectly clear.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 405,
+     "end_s": 415,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the grapevine step.",
+     "viewpoint": "back",
+     "cannot_infer": "The exact footwork is slightly obscured.",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 446,
+     "end_s": 456,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the final sequence of the dance.",
+     "viewpoint": "back",
+     "cannot_infer": "The exact timing of the steps is not perfectly clear.",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.75,
+    "from_s": 135,
+    "to_s": 615,
+    "asked_on": "2026-12-08",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "m_8pb2OkSls",
@@ -593,6 +742,6 @@
   "polished": false,
   "file": "episodes/horos.json"
  },
- "fingerprint": "502277393691210c",
+ "fingerprint": "328997cd13262be8",
  "updated": "2026-12-08"
 }

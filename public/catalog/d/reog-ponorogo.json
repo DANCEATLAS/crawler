@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "reog-ponorogo",
  "name": "Reog Ponorogo",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -12,7 +12,9 @@
   "name": "Reog Ponorogo",
   "country": "Indonesia",
   "country_code": "ID",
+  "flag_emoji": "🇮🇩",
   "region": "East Java",
+  "family": "ritual-sacred",
   "era": "Centuries-old; UNESCO-inscribed December 2024",
   "tagline": "East Javanese masked dance with the giant peacock-tiger mask",
   "profile": "Reog Ponorogo is a centuries-old theatrical dance from the Ponorogo District of East Java that blends dance, music and mythology (UNESCO; ANTARA). Performers dress as kings, war commanders, knights and horse-mounted warriors to narrate the story of the Bantarangin Kingdom and its king. Its iconic centerpiece is the Dadak Merak (Singo Barong), a huge mask resembling a tiger's head topped with peacock feathers. Traditionally performed at disaster-aversion ceremonies, village cleansings, weddings, circumcisions, thanksgivings, Islamic and national holidays and to welcome guests, it is a source of community pride embodying courage and solidarity.",
@@ -21,7 +23,9 @@
    "Reog",
    "Tari Reog",
    "Singo Barong",
-   "Dadak Merak"
+   "Dadak Merak",
+   "reyog ponorogo",
+   "barongan ponorogo"
   ],
   "related": [
    "kuda-lumping",
@@ -31,9 +35,13 @@
   ],
   "sources": [
    "https://ich.unesco.org/en/USL/reog-ponorogo-performing-art-01969",
-   "https://en.antaranews.com/news/336945/indonesias-reog-ponorogo-inscribed-on-unesco-intangible-heritage-list"
+   "https://en.antaranews.com/news/336945/indonesias-reog-ponorogo-inscribed-on-unesco-intangible-heritage-list",
+   "https://en.wikipedia.org/wiki/Reog",
+   "https://www.wikidata.org/wiki/Q5263743",
+   "https://ich.unesco.org/en/USL/01969"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Reog",
+  "wikidata_qid": "Q5263743",
   "unesco": true,
   "hero_video_youtube_id": "ZSQU5GFxIgo",
   "image_significance": "The peacock-tiger mask of Java. A representative image shows gilded costume, angular hand poses and a temple or court setting — East Java, Indonesia.",
@@ -43,6 +51,106 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.55,
+  "last_researched_at": "2026-12-08T22:23:05Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Reog Ponorogo is a centuries-old theatrical dance originating from the Ponorogo Regency in East Java, Indonesia. It serves as a vital cultural identity for the local community, blending dance, music, and mythology to narrate the story of the Bantarangin Kingdom. The performance is centered on the mythical battle between the King of Ponorogo and the Singo Barong, a lion-like creature. The dance is characterized by the Dadak Merak, a massive mask spanning over 2.5 meters, adorned with real peacock feathers and tiger or leopard skin. The lead dancer, known as a Warok, carries this mask—which can weigh between 30 and 50 kilograms—using only his teeth, a feat requiring immense jaw, neck, and shoulder strength. Historically, the dance has been linked to spiritual teachings and, according to some local traditions, served as a satire against the Majapahit Empire. Today, the dance is performed at weddings, circumcisions, and national holidays, though it faces significant challenges. In 2024, UNESCO inscribed the Reog Ponorogo performing art on the List of Intangible Cultural Heritage in Need of Urgent Safeguarding, citing a decline in practitioners and a lack of interest among younger generations. The performance structure typically involves three distinct segments: the opening dance by Bujang Ganong, the Jaran Kepang dance by Jathil, and the final, main attraction featuring the Warok and the Singo Barong mask.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/COLLECTIE_TROPENMUSEUM_Javaanse_dans_tijdens_een_feest_TMnr_60044992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/43/COLLECTIE_TROPENMUSEUM_Javaanse_dans_tijdens_een_feest_TMnr_60044992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 487,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Javaanse_dans_tijdens_een_feest_TMnr_60044992.jpg",
+    "description": "foto. Javaanse dans tijdens een feest"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/COLLECTIE_TROPENMUSEUM_Eerste_bedrijf_uit_een_dansvoorstelling_waarin_een_draak_met_vier_ruiters_wordt_opgevoerd_TMnr_10004817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8b/COLLECTIE_TROPENMUSEUM_Eerste_bedrijf_uit_een_dansvoorstelling_waarin_een_draak_met_vier_ruiters_wordt_opgevoerd_TMnr_10004817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 489,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Eerste_bedrijf_uit_een_dansvoorstelling_waarin_een_draak_met_vier_ruiters_wordt_opgevoerd_TMnr_10004817.jpg",
+    "description": "Repronegatif. Pertunjukan reog di Ponorogo pada sekitar tahun 1920-an. Penari bujangganong berdiri di sebelah kiri. Reog (atau Rajawana, \"raja hutan\") dimainkan oleh dua orang. Beberapa penari kuda kepang juga menyertai, lengkap dengan adegan kesurupan. Versi modern reog (rajawana) Ponorogo dimainkan oleh satu orang."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/GREBEG_SURO_PONOROGO_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/GREBEG_SURO_PONOROGO_1.jpg/1280px-GREBEG_SURO_PONOROGO_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4935,
+    "height": 3290,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Danikristianw / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGREBEG_SURO_PONOROGO_1.jpg",
+    "description": "Acara puncak Grebeg Suro Ponorogo 2018 yang digelar di halaman alun-alun kota Ponorogo sekaligus penampilan peserta festival reog nasional 2018."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Legendaris%2C_Kuda_Lumping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Legendaris%2C_Kuda_Lumping.jpg/1280px-Legendaris%2C_Kuda_Lumping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Akhmad fatikh / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALegendaris%2C_Kuda_Lumping.jpg",
+    "description": "Jathil—one of the Reog Ponorogo characters—performing their dance."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Reog_tanpa_mistis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Reog_tanpa_mistis.jpg/1280px-Reog_tanpa_mistis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 6000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Sudibyo Saputro / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AReog_tanpa_mistis.jpg",
+    "description": "Banyak yang mengira untuk mengangkat properti tari reog yaitu dadak merak memerlukan kekuatan mistis. tentu hal seperti ini wajar membuat masyarakat kagum karena bobot dadak merak kurang lebih 60kg dan dengan tinggi 4 sampai 6 meter. Namun pada kenyataannya adalah para penari dadak merak rutin melakukan latian agar fisik mereka kuat dikarenakan mengangkat dadak merak hanya menggunakan gigi dan tum"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Serangan_Terkahir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Serangan_Terkahir.jpg/1280px-Serangan_Terkahir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5184,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Deni Ganda Wijaya / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASerangan_Terkahir.jpg",
+    "description": "penampilan reog pada acara pawai obor yang diadakan di balaikota malang beberapa saat lalu. adegan ini merupakan serangan terakhir sebelum kekalahan \"pihak jahat\""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bujang_Ganong_di_lapangan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bujang_Ganong_di_lapangan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1100,
+    "height": 733,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABujang_Ganong_di_lapangan.jpg",
+    "description": "Bujang Ganong, one of the performer in Reog Ponorogo dance, East Java."
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "The dance contains mystical elements and is historically linked to traditional Kejawen spiritual teachings and strict rituals.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -55,58 +163,234 @@
    "javanese-dance"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "ZSQU5GFxIgo",
-   "url": "https://www.youtube.com/watch?v=ZSQU5GFxIgo",
-   "analysed_on": "2026-12-05",
-   "observation": {
-    "setting": "Large indoor stage with theatrical lighting and traditional Indonesian backdrop at the Grebeg Suro Festival in Ponorogo",
-    "dancers": "Large mixed group of male and female performers, including dancers wearing giant peacock masks (Dadak Merak), warriors, and horse-mounted performers",
-    "formation_and_space": "Dynamic group formations ranging from grand semicircles and horizontal lines to dispersed groups executing synchronized travelling patterns across the stage",
-    "posture": "Upright torso with deep knee bends, wide stances, and low crouching postures during athletic passages",
-    "footwork": "Strong, heavy steps, stomping, quick dynamic shifts, and pivoting turns coordinated with the percussion beat; precise footwork details are obscured by rapid group movement and wide stage framing",
-    "arms_and_hands": "Arms held in expressive classical Indonesian gestures, sweeping wide, holding props such as whips and fans, or balancing heavy mask structures",
-    "hips_and_torso": "Controlled torso shifts and alignment adjustments matching the dramatic character movements",
-    "partnering": "Group interaction and coordination with solo lead characters, but no close-contact partner dancing",
-    "levels_jumps_turns": "Frequent transitions between high standing postures and deep low squats or lunges on the floor, alongside sharp turns",
-    "costume_and_props": "Elaborate traditional costumes including black and red warrior attire, headbands, feathered or horned headdresses, and the iconic giant tiger-peacock mask (Dadak Merak) carried by performers",
-    "cannot_infer": "Exact foot placement and subtle weight transfers cannot be verified due to wide stage camera framing and fast group choreography.",
-    "music_heard": {
-     "instruments": [
-      "gamelan percussion",
-      "drums",
-      "wind instruments"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 35,
-      "end_s": 45,
-      "what": "Dancers with giant Dadak Merak masks sweep their massive feather fans forward as the large ensemble splits into dynamic formations."
-     },
-     {
-      "start_s": 117,
-      "end_s": 128,
-      "what": "Dancers execute synchronized wide-legged deep lunges while holding short props close to the ground."
-     },
-     {
-      "start_s": 216,
-      "end_s": 225,
-      "what": "A central royal character rises above crouching warriors while holding expressive arm positions."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Historians trace the dance's origins to the 15th century, viewing it as a satire on the incompetence of the Majapahit Empire. Another tradition credits Ki Ageng Kutu with founding a martial arts college to resist the Majapahit rulers, using the Reog performance as a vehicle for political messaging.",
+   "how_it_is_danced": "The dance is performed in an open arena and consists of three sets. The first features Bujang Ganong, a rough, youthful character in a red mask. The second is the Jaran Kepang, featuring Jathil dancers on bamboo horses. The third is the main act, where the Warok dances in the center, often carrying the Singo Barong mask with his teeth.",
+   "music_and_instruments": "not described in sources",
+   "costume_and_setting": "The Dadak Merak mask is the primary costume element, featuring a tiger or leopard head and a large fan of peacock feathers. Performers wear regal attire, red masks, or black costumes depending on their character role.",
+   "occasions_and_meaning": "Performed at weddings, village cleansing events, circumcisions, thanksgiving ceremonies, and national holidays. It is a source of pride for the Ponorogo community.",
+   "notable_figures": "Klono Sewandono (King of Ponorogo), Bujang Ganong, Jathil, and the Warok (the strongman/performer of the Singo Barong).",
+   "regional_variants": "Malaysian Barongan, which shares similarities with Reog but has been the subject of cultural ownership disputes.",
+   "lineage": "Related to Kuda Lumping, Barong, and general Javanese dance traditions."
+  },
+  "claims": [
+   {
+    "text": "Reog Ponorogo performing art was inscribed on the UNESCO list of Intangible cultural heritage in need of urgent safeguarding.",
+    "source": "https://en.wikipedia.org/wiki/Reog"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The dancer of the Singo Barong carries a mask weighing 30-40 kg using his teeth.",
+    "source": "https://en.wikipedia.org/wiki/Reog"
+   },
+   {
+    "text": "Historians trace the origin of Reog Ponorogo as a satire on the Majapahit rulers.",
+    "source": "https://en.wikipedia.org/wiki/Reog"
+   },
+   {
+    "text": "The leading figures in the performance include Klono Sewandono, Bujang Ganong, Jathil, and Warok.",
+    "source": "https://en.wikipedia.org/wiki/Reog"
+   },
+   {
+    "text": "Reog Ponorogo is a centuries-old theatrical dance performed on various occasions.",
+    "source": "https://ich.unesco.org/en/USL/01969"
+   },
+   {
+    "text": "The word 'reog' comes from the Javanese 'riyeg' or 'riyet' meaning noisy or crowded.",
+    "source": "https://en.wikipedia.org/wiki/Reog"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Bali-Danse 0710a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "bali ubud danseur",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:COLLECTIE TROPENMUSEUM Javaanse dans tijdens een feest TMnr 60044992.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/COLLECTIE_TROPENMUSEUM_Javaanse_dans_tijdens_een_feest_TMnr_60044992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/43/COLLECTIE_TROPENMUSEUM_Javaanse_dans_tijdens_een_feest_TMnr_60044992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 487,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Unknown authorUnknown author",
+    "description": "foto. Javaanse dans tijdens een feest",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Javaanse_dans_tijdens_een_feest_TMnr_60044992.jpg",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:COLLECTIE TROPENMUSEUM Eerste bedrijf uit een dansvoorstelling waarin een draak met vier ruiters wordt opgevoerd TMnr 10004817.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/COLLECTIE_TROPENMUSEUM_Eerste_bedrijf_uit_een_dansvoorstelling_waarin_een_draak_met_vier_ruiters_wordt_opgevoerd_TMnr_10004817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8b/COLLECTIE_TROPENMUSEUM_Eerste_bedrijf_uit_een_dansvoorstelling_waarin_een_draak_met_vier_ruiters_wordt_opgevoerd_TMnr_10004817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 489,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Unknown authorUnknown author",
+    "description": "Repronegatif. Pertunjukan reog di Ponorogo pada sekitar tahun 1920-an. Penari bujangganong berdiri di sebelah kiri. Reog (atau Rajawana, \"raja hutan\") dimainkan oleh dua orang. Beberapa penari kuda kepang juga menyertai, lengkap dengan adegan kesurupan. Versi modern reog (rajawana) Ponorogo dimainkan oleh satu orang.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Eerste_bedrijf_uit_een_dansvoorstelling_waarin_een_draak_met_vier_ruiters_wordt_opgevoerd_TMnr_10004817.jpg",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:GREBEG SURO PONOROGO 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/GREBEG_SURO_PONOROGO_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/GREBEG_SURO_PONOROGO_1.jpg/1280px-GREBEG_SURO_PONOROGO_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4935,
+    "height": 3290,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Danikristianw",
+    "description": "Acara puncak Grebeg Suro Ponorogo 2018 yang digelar di halaman alun-alun kota Ponorogo sekaligus penampilan peserta festival reog nasional 2018.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGREBEG_SURO_PONOROGO_1.jpg",
+    "attribution": "Danikristianw / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Legendaris, Kuda Lumping.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Legendaris%2C_Kuda_Lumping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Legendaris%2C_Kuda_Lumping.jpg/1280px-Legendaris%2C_Kuda_Lumping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 2000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Akhmad fatikh",
+    "description": "Jathil—one of the Reog Ponorogo characters—performing their dance.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALegendaris%2C_Kuda_Lumping.jpg",
+    "attribution": "Akhmad fatikh / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Reog tanpa mistis.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Reog_tanpa_mistis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Reog_tanpa_mistis.jpg/1280px-Reog_tanpa_mistis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 6000,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Sudibyo Saputro",
+    "description": "Banyak yang mengira untuk mengangkat properti tari reog yaitu dadak merak memerlukan kekuatan mistis. tentu hal seperti ini wajar membuat masyarakat kagum karena bobot dadak merak kurang lebih 60kg dan dengan tinggi 4 sampai 6 meter. Namun pada kenyataannya adalah para penari dadak merak rutin melakukan latian agar fisik mereka kuat dikarenakan mengangkat dadak merak hanya menggunakan gigi dan tum",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AReog_tanpa_mistis.jpg",
+    "attribution": "Sudibyo Saputro / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Serangan Terkahir.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Serangan_Terkahir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Serangan_Terkahir.jpg/1280px-Serangan_Terkahir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5184,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Deni Ganda Wijaya",
+    "description": "penampilan reog pada acara pawai obor yang diadakan di balaikota malang beberapa saat lalu. adegan ini merupakan serangan terakhir sebelum kekalahan \"pihak jahat\"",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASerangan_Terkahir.jpg",
+    "attribution": "Deni Ganda Wijaya / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Bujang Ganong di lapangan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bujang_Ganong_di_lapangan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Bujang_Ganong_di_lapangan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1100,
+    "height": 733,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "",
+    "description": "Bujang Ganong, one of the performer in Reog Ponorogo dance, East Java.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABujang_Ganong_di_lapangan.jpg",
+    "attribution": "Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific musical notation or rhythm patterns",
+   "Detailed step-by-step footwork instructions",
+   "Specific costume maintenance or preparation rituals"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "mythical",
+    "powerful",
+    "mystical"
+   ],
+   "reference_recordings": [],
+   "sound_description": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The 50kg Mask: The Strength of the Warok",
+   "logline": "An exploration of the mythic struggle and physical discipline behind Indonesia's Reog Ponorogo.",
+   "beats": [
+    "Introduction to the Ponorogo Regency landscape.",
+    "The history of the Bantarangin Kingdom and Ki Ageng Kutu.",
+    "The construction and weight of the Dadak Merak mask.",
+    "The physical training and spiritual discipline of the Warok.",
+    "The roles of Bujang Ganong and Jathil.",
+    "The current status of the dance and UNESCO safeguarding efforts."
+   ],
+   "visual_motifs": [
+    "Peacock feathers",
+    "Tiger skin",
+    "The Ponorogo town square",
+    "Bamboo horses"
+   ],
+   "music_cue": "not described in sources"
+  },
+  "connections": [
+   {
+    "name": "Kuda Lumping",
+    "relation": "sibling",
+    "note": "Shares the use of horse-shaped props and traditional Javanese performance roots."
+   },
+   {
+    "name": "Barong",
+    "relation": "sibling",
+    "note": "Shares the mythical lion-creature motif common in Indonesian dance."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-08T22:23:05Z",
+  "qc_score": 9.55
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "e9d88afb699cb9cb",
- "updated": "2026-12-05"
+ },
+ "teaching_withheld": "The dance contains mystical elements and is historically linked to traditional Kejawen spiritual teachings and strict rituals.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/reog-ponorogo.json"
+ },
+ "fingerprint": "15b5d68a2797be14",
+ "updated": "2026-12-08"
 }
