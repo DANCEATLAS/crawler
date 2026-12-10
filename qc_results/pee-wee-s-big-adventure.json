@@ -1,0 +1,123 @@
+{
+ "slug": "pee-wee-s-big-adventure",
+ "qc_at": "2026-12-10T01:16:37Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 9.35,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Pee-wee's Big Adventure"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "89"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "169"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In the 1985 film Pee-wee's Big Adventure, Paul Reubens defuses a lethal confront"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "607"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2873"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "United States"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "North America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "7 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 9,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 8,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "The profile states the dance is a real folk or traditional social dance, whereas it is a purely cinematic comedy performance from a feature film."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 6,
+  "verdict": "reject",
+  "notes": "While well-detailed, the profile describes a cinematic comedy scene from a movie rather than an actual traditional or established dance style. Therefore, is_a_dance is false."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "judge_score=9.35",
+  "doubts=1",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-10T00:43:07Z"
+}

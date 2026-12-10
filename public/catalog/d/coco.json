@@ -35,6 +35,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Coco_(music)",
   "wikidata_qid": "Q502448",
   "unesco": false,
+  "hero_video_youtube_id": "2ekFBmA_tjY",
+  "video_stack": [
+   {
+    "youtube_id": "2ekFBmA_tjY",
+    "role": "hero",
+    "title": "Danças Brasileiras - Coco Alagoano (2 de 3)",
+    "channel": "Campo de Mandinga",
+    "hd": false
+   },
+   {
+    "youtube_id": "JhQTAJ0pFfM",
+    "role": "rendition",
+    "title": "Danças Brasileiras - Coco Alagoano (3 de 3)",
+    "channel": "Campo de Mandinga",
+    "hd": false
+   }
+  ],
   "lat": -9.57,
   "lng": -36.78,
   "tier": "content_ready",
@@ -55,10 +72,13 @@
   "qc_score": 10.0,
   "last_researched_at": "2026-12-02T07:55:00Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T01:41:49Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-10T01:24:01Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "tutorials": [
    {
@@ -84,7 +104,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -96,39 +116,68 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "7c73a6483c025f08",
- "updated": "2026-12-08"
+ "performances": [
+  {
+   "youtube_id": "2ekFBmA_tjY",
+   "url": "https://www.youtube.com/watch?v=2ekFBmA_tjY",
+   "analysed_on": "2026-12-10",
+   "observation": {
+    "setting": "outdoor public space in a Brazilian village/settlement and covered porch areas, daytime",
+    "dancers": "mixed group of adults and children; men, women, and a boy; dancing in small groups and circles",
+    "formation_and_space": "small informal circles and clusters of people facing inwards",
+    "posture": "upright torso with slightly relaxed knees, bending forward slightly when stepping close to partner",
+    "footwork": "rhythmic stomping, shuffling, and weight shifting on the beats, particularly stamping with the balls of the feet and heels in place or moving slightly",
+    "arms_and_hands": "arms relaxed at sides, swinging naturally, or held out and grasping hands with a partner during close turns",
+    "hips_and_torso": "minimal isolated hip movements; slight torso lean and bobbing with the rhythm",
+    "partnering": "loose solo dancing transitioning into paired holding of hands and facing each other with rhythmic stomping",
+    "levels_jumps_turns": "low level, gentle stepping and stomping, no jumps or floor work, occasional turning in place",
+    "costume_and_props": "casual everyday clothing (pants, shirts, skirts, dresses, hats); one dancer holds a metal scraper/ganza and another a tambourine/pandeiro",
+    "cannot_infer": "exact foot placement details and precise weight distribution are obscured by low camera angles and video compression",
+    "music_heard": {
+     "instruments": [
+      "scraper",
+      "tambourine"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 54,
+      "end_s": 63,
+      "what": "dancers stomping in place with alternating feet on a dirt surface, keeping knees soft and upper body upright"
+     },
+     {
+      "start_s": 240,
+      "end_s": 252,
+      "what": "close-up of rhythmic foot stomping on the beat with slight heel lifts"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "02bdc0a3bb6f0dec",
+ "updated": "2026-12-10"
 }

@@ -1,6 +1,6 @@
 # Cadence-lypso — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -301,6 +301,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 19 tutorial(s) of the latin-caribbean family studied · videos studied: 19
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
+Cues: left right left; right left right; shift your weight; hands above the waist; one two three tap five six seven tap; one two three four five six seven eight; abre cierra abre tap; ancho de tus hombros; lado a lado siempre; march on the spot; walk forward; do it again
 
 Sources (3): https://en.wikipedia.org/wiki/Cadence-lypso; https://www.wikidata.org/wiki/Q2932658; https://fr.wikipedia.org/wiki/Cadence-lypso

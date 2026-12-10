@@ -1,0 +1,163 @@
+{
+ "youtube_id": "QiPEIupDjB8",
+ "slug": "tautoga",
+ "dance": "Tautoga",
+ "title": "Tautoga 101 Series - Episode 2 (Tautoga Breakdown) (Rotuma)",
+ "channel": "NZ Rotuman Fellowship Incorporated",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-10T01:34:30Z",
+ "url": "https://www.youtube.com/watch?v=QiPEIupDjB8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructors present structured educational slides detailing the history, roles, and types of songs within the Tautoga. They supplement the presentation with direct spoken explanations from a seated position, breaking down cultural components clearly.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "intro",
+    "note": "Introduction to Tautoga 101 mini series episode 2."
+   },
+   {
+    "t": "0:12",
+    "segment": "context",
+    "note": "Checklist of items needed for tautoga practice."
+   },
+   {
+    "t": "0:30",
+    "segment": "context",
+    "note": "Instructors introduce the roles of the purotu."
+   },
+   {
+    "t": "2:19",
+    "segment": "context",
+    "note": "Explanation of positions and structure of the tautoga."
+   },
+   {
+    "t": "2:36",
+    "segment": "context",
+    "note": "Explanation of the four types of songs in a tautoga."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "Move together, move in sync",
+   "The tune is carried from the back to the front"
+  ],
+  "metaphors": [
+   "Ha'e heta is known as the engine room"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Sua",
+    "counts": "various",
+    "description": "Slow in pace, repetitive chanting."
+   },
+   {
+    "name": "Tiap Hi'i",
+    "counts": "various",
+    "description": "Faster in pace, men start chanting while women sing."
+   },
+   {
+    "name": "Tiap Forau",
+    "counts": "various",
+    "description": "Upbeat, lines make their way from the back to the front."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual slides breaking down song types and roles",
+    "Step-by-step structural explanations of formations"
+   ],
+   "what_hinders": [
+    "Lack of live physical demonstration of steps during the slide breakdowns"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:31",
+    "text": "The role of the purotu in our Rotuman tautoga hafa..."
+   },
+   {
+    "t": "2:20",
+    "text": "If you have the obviously the men stand on the right hand side..."
+   },
+   {
+    "t": "5:18",
+    "text": "Ha'e heta known as the engine room."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 12,
+    "topic": "teaching",
+    "observation": "Title cards and introductory checklist displayed with voiceover.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 30,
+    "end_s": 40,
+    "topic": "teaching",
+    "observation": "Two instructors seated at a table explaining the role of purotu.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using detailed graphical slides outlining cultural roles, song types, and spatial layouts to teach the traditional context before physical practice."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-10T01:40:14Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "No steps or dance breakdown are taught in this part of the video.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video is a lecture on the structure and roles of the Tautoga dance, not a step-by-step tutorial.",
+    "cannot_tell": "The video does not break down any dance steps, it is a lecture.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

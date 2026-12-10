@@ -1594,7 +1594,7 @@
   "wikipedia": "",
   "country": "Haiti",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -2533,7 +2533,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Bondar_(dance)",
   "country": "",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -3580,7 +3580,9 @@
    "Caporales Bolivianos",
    "Caporales de La Paz",
    "Andean Caporales",
-   "كابوراليس"
+   "كابوراليس",
+   "Saya Caporales",
+   "Caporales de Bolivia"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Caporales",
   "country": "Bolivia",
@@ -4581,7 +4583,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Coco_(music)",
   "country": "Brazil",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -6109,13 +6111,16 @@
    "Eisa",
    "Okinawan Bon dance",
    "Eisa daiko",
-   "Eisaa"
+   "Eisaa",
+   "yensaa",
+   "yaisaa",
+   "ensaa"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Eisa_(dance)",
   "country": "Japan",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "eisa-dance",
@@ -7054,7 +7059,10 @@
    "Gang Gang Sullae",
    "Circle dance",
    "Korean circle dance",
-   "Sunu"
+   "Sunu",
+   "Ganggang suwollae",
+   "Gwanggwangsullae",
+   "Circle dance of Jeolla"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Ganggangsullae",
   "country": "South Korea",
@@ -8067,7 +8075,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Harlem_shake_(dance)",
   "country": "United States",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -9167,7 +9175,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Janger_dance",
   "country": "Indonesia",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -9475,7 +9483,11 @@
    "ホローポ",
    "호로포",
    "Хоропо",
-   "霍羅波"
+   "霍羅波",
+   "Musica llanera",
+   "Joropo llanero",
+   "Golpe llanero",
+   "Parranda"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Joropo",
   "country": "Venezuela",
@@ -10822,7 +10834,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Kuduro",
   "country": "Angola",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -11466,7 +11478,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Limbo_(dance)",
   "country": "Trinidad and Tobago",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -11597,7 +11609,7 @@
   "wikipedia": "",
   "country": "UAE/Gulf",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -12581,6 +12593,19 @@
   "is_sacred": false
  },
  {
+  "slug": "mazur-dance",
+  "name": "Mazur",
+  "aliases": [
+   "wielki",
+   "mazurek"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Mazur_(dance)",
+  "country": "Poland",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "mazurka",
   "name": "Mazurka",
   "aliases": [
@@ -13465,6 +13490,20 @@
   "is_sacred": false
  },
  {
+  "slug": "murga",
+  "name": "Murga",
+  "aliases": [
+   "Murga porteña",
+   "Murga uruguaya",
+   "Centro Murga"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Murga",
+  "country": "Uruguay, Argentina",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "musette",
   "name": "Musette (bal-musette)",
   "aliases": [
@@ -13531,6 +13570,18 @@
   "country": "Kenya",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "nacni",
+  "name": "Nacnī",
+  "aliases": [
+   "nachni"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Nacn%C4%AB",
+  "country": "India",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -14035,6 +14086,16 @@
   "is_sacred": true
  },
  {
+  "slug": "okayama-dance",
+  "name": "Okayama (dance)",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Okayama_(dance)",
+  "country": "Japan",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": true
+ },
+ {
   "slug": "okeme",
   "name": "Okeme",
   "aliases": [],
@@ -14399,6 +14460,16 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": true
+ },
+ {
+  "slug": "panthi",
+  "name": "Panthi",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Kabir_panth",
+  "country": "India",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
  },
  {
   "slug": "pantsula",
@@ -14888,7 +14959,7 @@
   "wikipedia": "",
   "country": "Trinidad & Tobago",
   "publish": true,
-  "has_hero": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -15026,6 +15097,22 @@
   "is_sacred": true
  },
  {
+  "slug": "pointe-technique",
+  "name": "Pointe technique",
+  "aliases": [
+   "en pointe",
+   "pointe work",
+   "trabajo en puntas",
+   "travail sur pointes",
+   "Spitzentanz"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Pointe_technique",
+  "country": "France, Italy",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "polka",
   "name": "Polka",
   "aliases": [
@@ -15099,6 +15186,21 @@
   "country": "Sweden",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "pom-squad",
+  "name": "Pom Squad",
+  "aliases": [
+   "dance team",
+   "dance squad",
+   "song team",
+   "song girls"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Dance_squad",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -16578,7 +16680,10 @@
   "aliases": [
    "Σαρδάνα",
    "Сардана",
-   "Sardane"
+   "Sardane",
+   "sardana llarga",
+   "sardana curta",
+   "Catalan circle dance"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Sardana",
   "country": "Spain",
@@ -18255,7 +18360,9 @@
    "Tal nori",
    "Mask dance drama",
    "Korean mask dance",
-   "Talnori"
+   "Talnori",
+   "Sandae noli",
+   "Yayu"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Talchum",
   "country": "South Korea",

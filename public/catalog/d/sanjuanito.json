@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sanjuanito",
  "name": "Sanjuanito",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "EC"
@@ -12,11 +12,13 @@
   "name": "Sanjuanito",
   "country": "Ecuador",
   "country_code": "EC",
+  "flag_emoji": "🇪🇨",
   "region": "Andean Sierra (Imbabura/Otavalo)",
+  "family": "folk-circle",
   "era": "Pre-Hispanic roots asserted; popularized from early 20th c. (origins contested)",
-  "tagline": "Festive Andean 2/4 dance-genre, an Ecuadorian national music.",
-  "profile": "Sanjuanito is an Indigenous and mestizo festive dance and music genre of the Ecuadorian Sierra, originating in Imbabura Province and associated with (though not exclusive to) the Otavalo people (English Wikipedia). Written in 2/4 with pentatonic melodies in minor mode, it is tied to the Fiestas de San Juan (24 June), coinciding with Inti Raymi. Indigenous versions feature dancers circling central musicians playing two flutes and a bombo; mestizo and Pan-Andean versions add guitar, rondador, bandolin, violin, accordion and quena (EcuadorUniversitario; La Hora).",
-  "insight": "Considered an Ecuadorian national rhythm, it should not be confused with the Colombian 'sanjuanero,' a distinct bambuco song from Huila (Q7418595). Ecuador's FUNPAE has petitioned the Ministry of Culture and INPC for national heritage status (English Wikipedia; La Hora).",
+  "tagline": "The binary-meter heartbeat of the Ecuadorian Andes.",
+  "profile": "Sanjuanito is a foundational music and dance genre of the Ecuadorian Sierra, particularly associated with the Imbabura province and the Otavalo people. It is characterized by pentatonic melodies, a binary 2/4 meter, and a preference for high-pitched timbres. The tradition exists in three distinct cultural expressions: indigenous ritual circles, mestizo festive partner dances, and Afro-Ecuadorian marimba interpretations. Historically marginalized as 'working class' music until the 1990s, it has since become a primary symbol of Ecuadorian national identity.",
+  "insight": "While named for St. John, this 2/4 rhythm is the pulse of Inti Raymi, where indigenous dancers circle central musicians to thank the Pachamama for the harvest.",
   "aliases": [
    "Sanjuan",
    "San Juanito",
@@ -30,7 +32,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Sanjuanito",
-   "https://ecuadoruniversitario.com/opinion/historia-del-sanjuanito/"
+   "https://ecuadoruniversitario.com/opinion/historia-del-sanjuanito/",
+   "https://www.wikidata.org/wiki/Q6120148",
+   "https://es.wikipedia.org/wiki/Sanjuanito"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sanjuanito",
   "wikidata_qid": "Q6120148",
@@ -44,10 +48,38 @@
   },
   "lat": 0.2333,
   "lng": -78.2667,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-10T01:07:35Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Sanjuanito serves as the rhythmic backbone of the Ecuadorian highlands, particularly during the June solstice. Its origins are a complex weave of pre-Hispanic Andean traditions and colonial influences. The name derives from the Fiestas de San Juan (Saint John's Eve) on June 24, a date that coincides with Inti Raymi, the ancient Incan ceremony of the sun. In its indigenous context, the dance is a ritual act of gratitude to Pachamama (Mother Earth). Dancers typically form a large circle, moving around a central group of musicians who play heterophonic melodies on flutes and the bombo drum. This circular formation reinforces the communal and ritual nature of the event.\n\nIn the early 20th century, the genre gained widespread popularity and evolved into a mestizo form. This version moved from the ritual circle into social festive settings, incorporating European-influenced instruments like the accordion, violin, and guitar. The mestizo Sanjuanito often features a rhythm similar to the cumbia and is influenced by the European contradanza. Despite its popularity, the genre faced social stratification; until the late 20th century, it was often dismissed by elites as 'chichera' music—a pejorative term linking the genre to lower-class indigeneity. Today, however, it is celebrated across social strata as 'musica nacional'.\n\nMusically, the Sanjuanito is defined by its 2/4 time signature and minor mode melodies. The instrumentation varies by community: indigenous groups favor the pinkillu, rondador, and bombo; Pan-Andean ensembles utilize the quena and charango; and Afro-Ecuadorian variants in Esmeraldas adapt the rhythm to the marimba using a call-and-response vocal structure. Modern iterations have further expanded the soundscape to include electric guitars, synthesizers, and drum kits, reflecting the contemporary experiences of the Ecuadorian diaspora and themes of indigenous pride.",
+  "album_candidates": [
+   {
+    "title": "El Conejito",
+    "artist": "Los Conquistadores",
+    "source": "https://en.wikipedia.org/wiki/Sanjuanito",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Sacre_du_folklore_1543260_Nukanchik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Sacre_du_folklore_1543260_Nukanchik.jpg/1280px-Sacre_du_folklore_1543260_Nukanchik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6424,
+    "height": 4103,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "G.Garitan / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASacre_du_folklore_1543260_Nukanchik.jpg",
+    "description": "troupe de l'Equateur lors des Sacre du folklore 2023."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -57,6 +89,227 @@
   "related_slugs": [
    "passacaglia"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The genre emerged from the fusion of indigenous Andean melodies and the Catholic liturgical calendar during the Real Audiencia de Quito. While the name honors St. John the Baptist, the timing aligns with the pre-Hispanic Inti Raymi. In the 20th century, it was reinterpreted to reclaim its indigenous ritual roots while simultaneously evolving into a mestizo social dance. For decades, it was associated with the working class and marginalized as 'chichera' music before being embraced as a national symbol.",
+   "how_it_is_danced": "In indigenous contexts, participants form a circle and dance around central musicians. The movement is ritualistic, often involving a rhythmic stepping that matches the binary 2/4 beat. In mestizo settings, it is performed as a festive social dance, sometimes influenced by the figures of the European contradanza. The Afro-Ecuadorian variant maintains a call-and-response structure between dancers and singers.",
+   "music_and_instruments": "The music is built on pentatonic scales and a binary 2/4 meter, typically in a minor key. Traditional instruments include the rondador (panpipe), quena (flute), pinkillu, and bombo (drum). Mestizo versions add the guitar, bandolin, violin, and accordion. Modern 'chichera' styles incorporate electric bass, synthesizers, and drum kits. High-pitched vocal timbres are a signature characteristic of the genre.",
+   "costume_and_setting": "The dance is most prominent during the Fiestas de San Juan and Inti Raymi in June, set in the plazas and communal spaces of the Andean Sierra. Indigenous dancers, particularly from Otavalo, often wear traditional dress including embroidered blouses, anacos (skirts), and ponchos. In Esmeraldas, the setting is defined by the presence of the marimba.",
+   "occasions_and_meaning": "Sanjuanito is a vehicle for expressing faith, love, and indigenous identity. It is a dance of gratitude to the Pachamama for agricultural blessings. While it carries Catholic names, its primary meaning for many is the celebration of the harvest and the solstice. Modern lyrics often address themes of international migration and indigenous unity.",
+   "notable_figures": "The genre's modern popularity was propelled by artists such as Angel Guaraca and Bayronn Caicedo. The group Los Conquistadores produced the hit 'El Conejito,' which became a landmark, albeit controversial, example of the 'chichera' style that brought the rhythm to urban audiences.",
+   "regional_variants": "Three primary variants exist: the Indigenous Sanjuanito (ritualistic, circular, Imbabura-focused), the Mestizo Sanjuanito (festive, 2/4 binary, popular throughout the Andes), and the Afro-Ecuadorian Sanjuanito (Esmeraldas-based, marimba-driven, call-and-response).",
+   "lineage": "The genre shares roots with the Peruvian Huayno and has influenced or been influenced by the Bomba del Chota and the European contradanza."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step forward on the beat in a 2/4 pulse",
+    "Maintain a slight bounce in the knees to reflect the binary rhythm",
+    "In indigenous versions, join the circular formation moving counter-clockwise",
+    "In mestizo versions, coordinate steps with a partner in a festive manner"
+   ],
+   "rhythm": "Binary 2/4 meter with a steady, driving pulse",
+   "formation": "Circle around musicians (indigenous) or partner/group festive formation (mestizo)",
+   "level_notes": "The basic step is accessible to beginners, focusing on the downbeat of the 2/4 meter."
+  },
+  "claims": [
+   {
+    "text": "Sanjuanito is an indigenous form of music and folkloric dance associated with the Sierra region.",
+    "source": "https://en.wikipedia.org/wiki/Sanjuanito"
+   },
+   {
+    "text": "The music is characterized by pentatonic melodies and a binary 2/4 meter.",
+    "source": "https://en.wikipedia.org/wiki/Sanjuanito"
+   },
+   {
+    "text": "Indigenous versions feature dancers in a circle around central musicians.",
+    "source": "https://en.wikipedia.org/wiki/Sanjuanito"
+   },
+   {
+    "text": "The dance is linked to Inti Raymi and the celebration of Pachamama.",
+    "source": "https://en.wikipedia.org/wiki/Sanjuanito"
+   },
+   {
+    "text": "There are three distinct types: mestizo, indigenous, and Afro-Ecuadorian.",
+    "source": "https://es.wikipedia.org/wiki/Sanjuanito"
+   },
+   {
+    "text": "The Afro-Ecuadorian version uses marimba and call-and-response.",
+    "source": "https://es.wikipedia.org/wiki/Sanjuanito"
+   },
+   {
+    "text": "Sanjuanito is considered a living tradition practiced today.",
+    "source": "https://es.wikipedia.org/wiki/Sanjuanito"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Sacre du folklore 1543260 Nukanchik.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Sacre_du_folklore_1543260_Nukanchik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Sacre_du_folklore_1543260_Nukanchik.jpg/1280px-Sacre_du_folklore_1543260_Nukanchik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6424,
+    "height": 4103,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "G.Garitan",
+    "description": "troupe de l'Equateur lors des Sacre du folklore 2023.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASacre_du_folklore_1543260_Nukanchik.jpg",
+    "attribution": "G.Garitan / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific footwork patterns beyond 'stepping' are not detailed in the sources.",
+   "Posture and arm positions are not described in the sources.",
+   "Specific tempo in BPM is not provided."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "2/4",
+   "rhythm_pattern": "Binary meter with repetitive pentatonic melodies",
+   "instruments": [
+    "Quena",
+    "Pinkillu",
+    "Bombo",
+    "Guitar",
+    "Rondador",
+    "Bandolin",
+    "Violin",
+    "Accordion"
+   ],
+   "vocal_style": "High-pitched vocal timbres; call-and-response in Afro-Ecuadorian variants",
+   "musical_form": "Heterophonic melodies repeated with slight variations",
+   "mood_keywords": [
+    "festive",
+    "ritual",
+    "melancholic",
+    "driving"
+   ],
+   "reference_recordings": [
+    {
+     "title": "El Conejito",
+     "artist": "Los Conquistadores"
+    }
+   ],
+   "sound_description": "A driving 2/4 beat anchored by the bombo drum, overlaid with high-pitched, often melancholic pentatonic melodies from flutes or panpipes. The sound is bright and piercing, often featuring the shimmering texture of the bandolin or accordion."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Rhythmic stepping in 2/4 time; indigenous versions involve circling musicians",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Indigenous: circular formation around central musicians. Mestizo: open festive space.",
+   "partnering": "Mestizo versions involve partner dancing influenced by contradanza",
+   "tempo_feel": "Binary and steady",
+   "signature_moves": [
+    {
+     "name": "The Ritual Circle",
+     "description": "Dancers move in a communal circle around the instrumentalists during Inti Raymi."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid confusing it with the Colombian Sanjuanero, which is a distinct 3/4 or 6/8 bambuco."
+  },
+  "episode_brief": {
+   "title_hook": "The Pulse of the Pachamama",
+   "logline": "Discover how an ancient harvest ritual transformed into Ecuador's national rhythm, bridging indigenous circles and modern synthesizers.",
+   "beats": [
+    "The sun rises over the Imbabura mountains for Inti Raymi.",
+    "Indigenous musicians strike the bombo and play the first pentatonic notes on the rondador.",
+    "A circle of dancers forms, moving in rhythm to thank the Earth.",
+    "Transition to a 20th-century urban festival where the accordion and violin take over.",
+    "The controversy of 'chichera' music: how 'El Conejito' shocked the elites but won the people.",
+    "Modern Otavalo youth dancing to Sanjuanito with electric guitars and synthesizers."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Pulse",
+     "goal": "Internalize the 2/4 binary beat",
+     "drills": [
+      "Marching in place to a steady 2/4 drum beat",
+      "Adding a slight knee bounce on every downbeat"
+     ]
+    },
+    {
+     "level": "The Circle",
+     "goal": "Master the communal formation",
+     "drills": [
+      "Walking in a circle while maintaining the 2/4 step",
+      "Coordinating the step with a neighbor's rhythm"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The circular movement of the dancers",
+    "The high-altitude Andean landscape",
+    "Close-ups of the rondador pipes and the bombo skin",
+    "Embroidered indigenous textiles"
+   ],
+   "instructor_persona": "An Otavalo cultural practitioner who emphasizes the connection between the step and the land.",
+   "music_cue": "A traditional indigenous Sanjuanito featuring two flutes and a bombo."
+  },
+  "connections": [
+   {
+    "name": "Huayno",
+    "relation": "influence",
+    "note": "One hypothesis suggests Sanjuanito is derived from the Peruvian Huayno."
+   },
+   {
+    "name": "Bomba del Chota",
+    "relation": "shares_region",
+    "note": "Mestizo Sanjuanito is often interpreted in festivals alongside the Bomba."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated.",
+    "standing_version": "Gentle marching in place with hand support if needed to maintain the binary rhythm.",
+    "tempo_and_range": "Reduce the tempo to a comfortable walking pace; limit circular travel.",
+    "counts": "1, 2, 1, 2",
+    "avoid": [
+     "Rapid turns",
+     "High-impact jumping"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' circle dance where the leader changes the height of the bounce.",
+    "duration_minutes": "3",
+    "counts": "1, 2, 1, 2",
+    "avoid": [
+     "Complex partner figures"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-10T01:07:35Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -105,6 +358,15 @@
    }
   }
  ],
- "fingerprint": "b342cf975c1d4b59",
- "updated": "2026-12-05"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/sanjuanito.json"
+ },
+ "fingerprint": "bcb5cc0918d28927",
+ "updated": "2026-12-10"
 }

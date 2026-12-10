@@ -431,6 +431,18 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Պար Քոչարի - Dance Qochari",
+    "url": "https://archive.org/details/youtube-AI4EXcT-2AE",
+    "year": 2012,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Director: Hrant Movsisyan SHARM Holding [ http://www.sharmholding.com/ ]",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-08T22:19:13Z",
   "qc_score": 10.0
  },
@@ -450,9 +462,104 @@
   ],
   "via": {
    "sound": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "u4ah4o_vWTE",
+   "url": "https://www.youtube.com/watch?v=u4ah4o_vWTE",
+   "title": "How to Dance the Armenian Kochari",
+   "channel": "Children of Armenia Fund",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "Armenian",
+   "counting_scheme": "step by step verbal description",
+   "parts": [
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "intro",
+     "note": "Introduction to the dance group teaching Kochari"
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "context",
+     "note": "Explanation of the history and meaning of Kochari"
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "full_demo",
+     "note": "Full demonstration of the dance sequence"
+    },
+    {
+     "t": "1:42",
+     "seconds": 102,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown at a slow tempo"
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "breakdown",
+     "note": "Demonstration at a faster tempo"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Explanation of hand holds and body posture during crossover step"
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "follow_along",
+     "note": "Group dance performance"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Crossover step",
+     "counts": "uncounted",
+     "description": "Turn to left bending knees and straightening out with a jump, then heel-toe-step with right foot and cross left over right."
+    }
+   ],
+   "cues": [
+    "step by step",
+    "a little bit faster"
+   ],
+   "images": [
+    "dance of the rams"
+   ],
+   "teacher_style": "The instructors explain the steps verbally while demonstrating in traditional costume on a stage. They break down the movement sequentially from slow to regular tempo.",
+   "distinctive_method": "Combining cultural history and translation of the dance's name directly into the instructional introduction.",
+   "what_works": [
+    "Clear step-by-step breakdown",
+    "Demonstration in traditional attire"
+   ],
+   "what_hinders": [
+    "No counts provided audibly"
+   ],
+   "evidence": [
+    {
+     "start_s": 142,
+     "end_s": 153,
+     "topic": "teaching",
+     "observation": "Instructors demonstrate slow step-by-step breakdown facing forward",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer detail",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "4xt11pOA-dg",
@@ -518,6 +625,6 @@
   "polished": false,
   "file": "episodes/kochari.json"
  },
- "fingerprint": "9f2426dd261106fa",
- "updated": "2026-12-08"
+ "fingerprint": "bc9b75b33cab0812",
+ "updated": "2026-12-10"
 }

@@ -1,13 +1,104 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex crossing steps",
+          "Long endurance sets"
+        ],
+        "counts": "Simplified 'Step, Hop, Step, Hop' vocal cues.",
+        "duration_minutes": "3",
+        "game_version": "A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid 360-degree turns",
+          "High-impact jumps",
+          "Fast direction changes"
+        ],
+        "counts": "Focus on a clear 1-2-3, 4-5-6 pulse.",
+        "seated_version": "Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine.",
+        "standing_version": "Perform the skipping steps with a reduced range of motion, keeping feet close to the floor to maintain balance.",
+        "tempo_and_range": "Reduce the tempo to a moderate 6/8; limit turns to 90-degree pivots."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Often raised high, sometimes playing castanets or a tambourine; used for balance during fast turns.",
+      "difficulty": "intermediate",
+      "footwork": "Characterized by 'skipping steps' (a step followed by a hop) and stationary steps where one leg is raised and crossed in front.",
+      "formation_and_space": "Danced in a circle (ronde) or as facing couples within a circle; involves advancing and retreating paths.",
+      "hips_and_torso": "Active and rhythmic, following the bounce of the skipping steps.",
+      "levels_and_jumps": "Frequent small hops and leaps; some variants include more vigorous jumping.",
+      "partnering": "No physical contact between partners; focus is on eye contact and mimicking or challenging the partner's movements.",
+      "posture": "Upright and agile, ready for rapid weight shifts and hops.",
+      "signature_moves": [
+        {
+          "description": "A hop preceded by a step, danced staccato.",
+          "name": "Skipping Step"
+        },
+        {
+          "description": "A competitive interaction where the dancer tries to outlast the drummer's speed.",
+          "name": "The Duel"
+        }
+      ],
+      "tempo_feel": "Prestissimo; a feeling of increasing urgency and endurance.",
+      "what_to_avoid": "Avoid physical contact with partners unless specified by a modern regional variant; do not lose the triplet feel of the 6/8 meter."
+    },
+    "music_profile": {
+      "instruments": [
+        "Tambourine",
+        "Mandolin",
+        "Guitar",
+        "Accordion",
+        "Castanets"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "frenetic",
+        "upbeat",
+        "agitated",
+        "joyful",
+        "therapeutic"
+      ],
+      "musical_form": "Binary form with alternating minor and major sections.",
+      "reference_recordings": [
+        {
+          "artist": "Gioachino Rossini",
+          "title": "La Danza"
+        },
+        {
+          "artist": "Alan Lomax (1954)",
+          "title": "Pizzica enregistrée à Galatone"
+        }
+      ],
+      "rhythm_pattern": "Continuous triplets with heavy accents on the first beat of each measure.",
+      "sound_description": "A driving, percussive sound dominated by the rapid-fire shaking and striking of tambourines, overlaid with bright, staccato mandolin or accordion melodies.",
+      "tempo_bpm": "140",
+      "vocal_style": "High-energy, often improvised lyrics, sometimes featuring a central singer."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step on right foot",
+        "Cross left foot raised in front",
+        "Hop on right foot",
+        "Repeat on opposite side",
+        "Execute 8 skipping steps (step-hop) advancing",
+        "Execute 8 skipping steps backward"
+      ],
+      "formation": "Circle or facing couples; usually no body contact.",
+      "level_notes": "Beginners should focus on the 'step-hop' skipping rhythm and maintaining the fast tempo without losing the beat.",
+      "rhythm": "Fast 6/8 or 12/8 time, often increasing in speed."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "671e925e810bab0b01e944aecf54dd50acbe194f2e68b505d8ed30cde936c2cd",
+  "fingerprint": "52a33d2a5bcdf61ac2a8cf54173d14d168ec6a30d35a6a16914331f5cd492205",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +106,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic variations of the 'irregular and frenetic' tammurriata compared to the 'regular' montemaranese? Evidence needed: https://fr.wikipedia.org/wiki/Tarentelle"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +123,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the 'agitated contortions' of the curative solo differ mechanically from the 'graceful' courtship steps in modern practice? Evidence needed: https://it.wikipedia.org/wiki/Tarantella"
     ]
   },
   "id": "atlas:tarantella",
@@ -45,8 +135,27 @@
   ],
   "music_options": [],
   "name": "Tarantella",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4fc65598b724d9f0",
+      "next_evidence": "https://it.wikipedia.org/wiki/Tarantella",
+      "question": "How do the 'agitated contortions' of the curative solo differ mechanically from the 'graceful' courtship steps in modern practice?",
+      "source": "https://en.wikipedia.org/wiki/Tarantella",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources distinguish the two styles but do not provide a frame-by-frame breakdown of the curative solo's specific movements."
+    },
+    {
+      "domain": "research",
+      "id": "0a27110c5b6bb2dc",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Tarentelle",
+      "question": "What are the specific rhythmic variations of the 'irregular and frenetic' tammurriata compared to the 'regular' montemaranese?",
+      "source": "https://fr.wikipedia.org/wiki/Tarentelle",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the regional variants, the specific percussion patterns (meter vs. syncopation) must be defined."
+    }
+  ],
+  "research_file": "research_results/tarantella.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +167,15 @@
   "slug": "tarantella",
   "sources": [
     "https://en.wikipedia.org/wiki/Tarantella",
-    "Source: Tarantella on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Tarantella"
+    "https://www.wikidata.org/wiki/Q324617",
+    "https://it.wikipedia.org/wiki/Tarantella",
+    "https://es.wikipedia.org/wiki/Tarantela",
+    "https://fr.wikipedia.org/wiki/Tarentelle",
+    "https://pt.wikipedia.org/wiki/Tarantela",
+    "https://archive.org/details/12etudesfordevel00macd",
+    "https://archive.org/details/dancesongsofnati00marz",
+    "https://archive.org/details/12etdenfrdas00macd"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -1,6 +1,6 @@
 # Tahtib (Tahteeb) — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
@@ -120,7 +120,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Flailing the four-foot stick (asa) in large figure-eight patterns across the body
 NARRATION: Step 2: Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead
 NARRATION: Drill: Hold the four-foot asa stick securely with both hands
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -141,6 +141,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)
+NARRATION: Teachers of this dance warn against: incorrect grip on the stick
+NARRATION: Teachers of this dance warn against: hand not positioned correctly in front
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane. · For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs.
 MUSIC: silence
@@ -190,7 +192,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Flailing the four-foot stick (asa) in large figure-eight patterns across the body
 NARRATION: Step 2: Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead
 NARRATION: Drill: Perform the formal bow with the left hand to the forehead
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -214,6 +216,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)
+NARRATION: Teachers of this dance warn against: incorrect grip on the stick
+NARRATION: Teachers of this dance warn against: hand not positioned correctly in front
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane. · For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs.
 MUSIC: silence
@@ -262,7 +266,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Greeting the public with an inclination and lowering sticks while placing the left hand to the forehead
 NARRATION: Step 2: Attacking or defending in alternate turns with precise control to avoid striking the partner
 NARRATION: Drill: Drill head-protection guards against incoming stick motions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -285,6 +289,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)
+NARRATION: Teachers of this dance warn against: incorrect grip on the stick
+NARRATION: Teachers of this dance warn against: hand not positioned correctly in front
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated stick-handling drill focusing on upper body figure-eight patterns with a lightweight cane. · For children: A playful mirroring game where children use lightweight foam sticks or twigs to mimic teacher-led figure-eight patterns in pairs.
 MUSIC: silence
@@ -328,9 +334,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 50 tutorial(s) of the ritual-sacred family studied · videos studied: 50
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: keep your hand in front; leave 2 cm at the end; stay steady
+Common mistakes the studied teachers name: incorrect grip on the stick; hand not positioned correctly in front
 
 Sources (6): https://en.wikipedia.org/wiki/Tahtib; https://www.wikidata.org/wiki/Q254093; https://es.wikipedia.org/wiki/Esgrima_con_palos_egipcia; https://fr.wikipedia.org/wiki/Tahtib; https://pt.wikipedia.org/wiki/Tahtib; https://de.wikipedia.org/wiki/Ägyptischer_Stockkampf

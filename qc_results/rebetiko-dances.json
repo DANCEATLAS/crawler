@@ -1,0 +1,121 @@
+{
+ "slug": "rebetiko-dances",
+ "qc_at": "2026-12-10T01:18:44Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.55,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Rebetiko dances"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "73"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "119"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1917, internee Konstandinos Kalamaras recorded bouzouki tracks in a German PO"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "684"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "4754"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "gate": "citations",
+   "ok": false,
+   "detail": "5/8 rate=0.625"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Greece"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "oriental"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "8 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 7,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "Solid, highly detailed profile accurately reflecting urban Greek dance forms and their historical development. Teaching section transparently handles un-described technical steps."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "citations",
+  "sections_filled",
+  "judge_score=9.55"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 5,
+  "rate": 0.625
+ },
+ "researched_at": "2026-12-10T00:57:43Z"
+}

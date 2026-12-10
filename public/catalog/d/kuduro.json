@@ -33,6 +33,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kuduro",
   "wikidata_qid": "Q1191544",
   "unesco": false,
+  "hero_video_youtube_id": "-9DoqAGtPc8",
+  "video_stack": [
+   {
+    "youtube_id": "-9DoqAGtPc8",
+    "role": "hero",
+    "title": "Afro Panico \"Matimba\" | Afro-House | Kuduro | Pantsula | AfroÐigital ←",
+    "channel": "Afro Digital",
+    "hd": true
+   },
+   {
+    "youtube_id": "aUktyJiOlUw",
+    "role": "rendition",
+    "title": "Angola Afrohouse/Kuduro",
+    "channel": "AfroConex",
+    "hd": true
+   },
+   {
+    "youtube_id": "UhSHOQEIp84",
+    "role": "rendition",
+    "title": "KUDURO DANCE ANGOLA | HAPPY NEW YEAR 2025",
+    "channel": "AfroKanza ",
+    "hd": true
+   },
+   {
+    "youtube_id": "39b3nreAPFw",
+    "role": "rendition",
+    "title": "JUNIOR NO BEAT || MAGIEIRO || AFRO HOUSE || KUDURO || ANGOLA || LUANDA || AFRO DANCE || URBAN AFRICA",
+    "channel": "AfroConex",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "schema_version": "imgsig-v1",
    "status": "pending",
@@ -97,9 +128,10 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T01:19:08Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-10T01:23:23Z",
    "soft_fail": []
   },
   "tutorials": [
@@ -124,6 +156,63 @@
    "kizomba"
   ]
  },
- "fingerprint": "060ecece056501f9",
- "updated": "2026-12-08"
+ "performances": [
+  {
+   "youtube_id": "-9DoqAGtPc8",
+   "url": "https://www.youtube.com/watch?v=-9DoqAGtPc8",
+   "analysed_on": "2026-12-10",
+   "observation": {
+    "setting": "an industrial ruins yard with graffiti and concrete pillars, next to a river with a bridge",
+    "dancers": "three young adult men",
+    "formation_and_space": "group dancing in loose alignment, occasionally walking in single file or side by side",
+    "posture": "torso upright or leaning slightly forward, knees bent in a wide squat position, weight shifting dynamically",
+    "footwork": "fast kicking, tapping, and stomping steps executed on the beat; quick foot switches and rapid leg extensions",
+    "arms_and_hands": "arms move actively with the rhythm, bent at elbows, sometimes gesturing or held outward for balance",
+    "hips_and_torso": "frequent hip thrusts, pelvic movements, and torso bounces",
+    "partnering": "none, solo dancing alongside each other",
+    "levels_jumps_turns": "frequent low squatting, explosive jumps, and sharp leg kicks",
+    "costume_and_props": "matching black t-shirts with red heart graphics and 'afro panico' text, later switching to colorful patterned shirts; red, blue, or black trousers; sneakers; sunglasses",
+    "cannot_infer": "exact tempo in bpm or precise weight transfer details due to video compression and editing cuts",
+    "music_heard": {
+     "instruments": [
+      "electronic drums",
+      "synthesizer bass",
+      "djembe"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 38,
+      "end_s": 48,
+      "what": "fast leg extension kick while maintaining a deep bounce in the standing leg"
+     },
+     {
+      "start_s": 108,
+      "end_s": 118,
+      "what": "rapid alternating knee lifts and fast stomping footwork in a low squat"
+     },
+     {
+      "start_s": 198,
+      "end_s": 210,
+      "what": "crouching low while one dancer holds a djembe and others bounce around him"
+     },
+     {
+      "start_s": 248,
+      "end_s": 256,
+      "what": "synchronized high leg kick followed by dropping into a low squat"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "d1cfa1ec0bf02646",
+ "updated": "2026-12-10"
 }

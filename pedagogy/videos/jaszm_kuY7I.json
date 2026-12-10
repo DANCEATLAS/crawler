@@ -5,66 +5,65 @@
  "title": "CARIÑOSA Dance Video Tutorial (Figures 1-8) #folkdancevideo #tutorialdance #cariñosa",
  "channel": "Ser Edgar's TV",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-09T21:51:41Z",
+ "analysed_at": "2026-12-10T01:33:21Z",
  "url": "https://www.youtube.com/watch?v=jaszm_kuY7I",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The video presents a demonstration of the traditional Philippine folk dance Cariñosa through on-screen titles introducing each figure while two dancers perform in traditional costume. No spoken instruction or vocal coaching is provided.",
-  "language": "en",
+  "teacher_style": "The teacher presents the dance through a series of labeled figures, demonstrating each step in a clear, straightforward manner. They perform the choreography alongside a partner, allowing viewers to see the interaction and spacing required for the dance.",
+  "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:01",
-    "segment": "intro",
-    "note": "Title card displaying Cariñosa Dance Tutorial"
-   },
-   {
-    "t": "0:04",
-    "segment": "full_demo",
+    "t": "0:05",
+    "segment": "breakdown",
     "note": "Figure 1: Three-step and Point"
    },
    {
-    "t": "0:23",
-    "segment": "full_demo",
+    "t": "0:24",
+    "segment": "breakdown",
     "note": "Figure 2: Touch Step"
    },
    {
-    "t": "0:42",
-    "segment": "full_demo",
+    "t": "0:43",
+    "segment": "breakdown",
     "note": "Figure 3: 3-Step Forward and Back to Back"
    },
    {
     "t": "1:01",
-    "segment": "full_demo",
+    "segment": "breakdown",
     "note": "Figure 4: Hide and Seek with Fan"
    },
    {
     "t": "1:20",
-    "segment": "full_demo",
+    "segment": "breakdown",
     "note": "Figure 5: Kneeling and Fanning"
    },
    {
-    "t": "1:38",
-    "segment": "full_demo",
+    "t": "1:39",
+    "segment": "breakdown",
     "note": "Figure 6: Hide and Seek w/ Handkerchief"
    },
    {
-    "t": "1:56",
-    "segment": "full_demo",
+    "t": "1:57",
+    "segment": "breakdown",
     "note": "Figure 7: Flirting w/ Handkerchief"
    },
    {
     "t": "2:15",
-    "segment": "full_demo",
+    "segment": "breakdown",
     "note": "Figure 8: Flirting"
-   },
-   {
-    "t": "2:36",
-    "segment": "recap",
-    "note": "Thank you for watching outro"
    }
   ],
-  "counting_scheme": "",
+  "counting_scheme": "1-2-3",
   "cues": [],
   "metaphors": [],
   "demonstration": {
@@ -81,66 +80,138 @@
   "steps_taught": [
    {
     "name": "Three-step and Point",
-    "counts": "",
-    "description": "Figure 1 three step and point movement"
+    "counts": "1-2-3",
+    "description": "Three steps followed by a point."
    },
    {
     "name": "Touch Step",
-    "counts": "",
-    "description": "Figure 2 touch step movement"
+    "counts": "1-2-3",
+    "description": "Step and touch the floor with the foot."
    },
    {
     "name": "3-Step Forward and Back to Back",
-    "counts": "",
-    "description": "Figure 3 three-step forward and back to back"
+    "counts": "1-2-3",
+    "description": "Three steps forward and turning back to back."
    },
    {
     "name": "Hide and Seek with Fan",
-    "counts": "",
-    "description": "Figure 4 hide and seek using a fan"
+    "counts": "1-2-3",
+    "description": "Using a fan to hide and reveal the face."
    },
    {
     "name": "Kneeling and Fanning",
-    "counts": "",
-    "description": "Figure 5 kneeling and fanning"
+    "counts": "1-2-3",
+    "description": "Kneeling while fanning."
    },
    {
     "name": "Hide and Seek w/ Handkerchief",
-    "counts": "",
-    "description": "Figure 6 hide and seek using a handkerchief"
+    "counts": "1-2-3",
+    "description": "Using a handkerchief to hide and reveal the face."
    },
    {
     "name": "Flirting w/ Handkerchief",
-    "counts": "",
-    "description": "Figure 7 flirting using a handkerchief"
+    "counts": "1-2-3",
+    "description": "Flirting movements using a handkerchief."
    },
    {
     "name": "Flirting",
-    "counts": "",
-    "description": "Figure 8 flirting figure"
+    "counts": "1-2-3",
+    "description": "General flirting movements."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear on-screen labels for each figure"
+    "Clear labeling of each figure",
+    "Demonstration with a partner"
    ],
    "what_hinders": [
-    "No spoken instruction, counts, or breakdown"
+    "Lack of verbal explanation or counting",
+    "No slow-motion or breakdown of footwork"
    ]
   },
-  "quotes": []
- },
- "identity": {
-  "version": 2,
-  "asked_at": "2026-11-30T04:49:54Z",
-  "readings": [
+  "quotes": [
    {
-    "verdict": "this_dance",
-    "shows": "A tutorial demonstrating the traditional Philippine folk dance Cariñosa.",
-    "why": "The video demonstrates the specific figures of the Cariñosa, including the fan and handkerchief hide-and-seek routines described in the library entry.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "0:05",
+    "text": "Figure 1: Three-step and Point"
+   },
+   {
+    "t": "0:24",
+    "text": "Figure 2: Touch Step"
+   },
+   {
+    "t": "0:43",
+    "text": "Figure 3: 3-Step Forward and Back to Back"
+   },
+   {
+    "t": "1:01",
+    "text": "Figure 4: Hide and Seek with Fan"
+   },
+   {
+    "t": "1:20",
+    "text": "Figure 5: Kneeling and Fanning"
+   },
+   {
+    "t": "1:39",
+    "text": "Figure 6: Hide and Seek w/ Handkerchief"
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 5,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "The dancers perform a three-step and point sequence while moving in a circle.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 25,
+    "end_s": 30,
+    "topic": "movement",
+    "observation": "The dancers perform a touch step sequence while facing each other.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 44,
+    "end_s": 49,
+    "topic": "movement",
+    "observation": "The dancers perform a three-step forward and back-to-back sequence.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 102,
+    "end_s": 107,
+    "topic": "movement",
+    "observation": "The female dancer uses a fan to hide and reveal her face while the male dancer watches.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 121,
+    "end_s": 126,
+    "topic": "movement",
+    "observation": "The female dancer kneels and fans herself while the male dancer walks around her.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 140,
+    "end_s": 145,
+    "topic": "movement",
+    "observation": "The dancers use a handkerchief to hide and reveal their faces.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The lesson is structured entirely around labeled figures without any verbal instruction or breakdown of the steps."
+ },
+ "attempts": 2
 }

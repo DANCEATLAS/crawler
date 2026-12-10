@@ -1,6 +1,6 @@
 # Kapa haka — episode pack
 
-*Status: withheld-chapters · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; two or more connections
 
@@ -110,9 +110,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 50 tutorial(s) of the ritual-sacred family studied · videos studied: 50
+Source: 53 tutorial(s) of the ritual-sacred family studied · videos studied: 53
 Counting: count the Triple meter (haka) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Cues: 1-2-3-4; uno dos; patia; lua pati; le manu; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; every time the blade faces down count; right left right right; left right left left; 5-6-7-8; kamu juga ikuti seperti ini; duduknya kaki seperti ini
 
 Sources (6): https://en.wikipedia.org/wiki/Kapa_haka; https://www.wikidata.org/wiki/Q3192842; https://es.wikipedia.org/wiki/Kapa_haka; https://fr.wikipedia.org/wiki/Kapa_haka; https://pt.wikipedia.org/wiki/Kapa_Haka; https://de.wikipedia.org/wiki/Kapa_Haka

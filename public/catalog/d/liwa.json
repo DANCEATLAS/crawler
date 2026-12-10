@@ -25,7 +25,6 @@
    "sufi-whirling"
   ],
   "unesco": false,
-  "hero_video_youtube_id": "Ou8U8K6Vj_g",
   "image_significance": "East-African-rooted Gulf drum dance. A representative image shows a line or row formation, often with canes, swords or flowing veils — coast, UAE/Gulf.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -33,11 +32,10 @@
   "qc_score": 7.3,
   "last_researched_at": "2026-11-01T17:34:23Z",
   "pipeline_version": "v3.3",
-  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "pass",
-   "checked_at": "2026-11-02T21:17:05Z",
-   "soft_fail": null
+   "verdict": "fail",
+   "checked_at": "2026-12-08T23:09:41Z",
+   "soft_fail": []
   },
   "related_slugs": [
    "raqs-sharqi",
@@ -48,7 +46,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 3,
   "of": 15,
   "missing": [
    {
@@ -88,6 +86,10 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -97,6 +99,6 @@
    }
   ]
  },
- "fingerprint": "1235f24a7affe639",
- "updated": "2026-12-08"
+ "fingerprint": "832137bcb3a41b66",
+ "updated": "2026-12-10"
 }

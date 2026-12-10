@@ -1,6 +1,6 @@
 # Java — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 30 tutorial(s) of the ballroom-partner family studied · videos studied: 30
+Source: 31 tutorial(s) of the ballroom-partner family studied · videos studied: 31
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times
+Cues: side together side; side close side; slow slow quick quick; triple step; back it up; walk walk; left together left; right together right; guys back right ladies back left; guys step into the side of the girl; guys step back left ladies pivot; guys step forward turning the girl
 
 Sources (9): https://en.wikipedia.org/wiki/Java_(dance); https://www.wikidata.org/wiki/Q1430334; https://fr.wikipedia.org/wiki/Java_(danse); https://es.wikipedia.org/wiki/Java_(baile); https://de.wikipedia.org/wiki/Java_(Tanz); https://it.wikipedia.org/wiki/Giava_(ballo); https://archive.org/details/ERIC_ED228446; https://archive.org/details/GAT_2013041001

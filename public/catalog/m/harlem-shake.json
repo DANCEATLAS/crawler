@@ -2,7 +2,7 @@
  "contract": "da_music_card_v1",
  "slug": "harlem-shake",
  "name": "Harlem shake",
- "on_the_starting_line": true,
+ "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
@@ -13,7 +13,7 @@
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -179,5 +179,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-10"
 }

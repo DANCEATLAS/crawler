@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
-  "one_witness": 12,
-  "missing": 15
+  "held": 12,
+  "one_witness": 9,
+  "missing": 8
  },
- "a_first_piece_could_be_asked_for": false,
+ "a_first_piece_could_be_asked_for": true,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Disco",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -39,16 +43,23 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
+   "state": "held",
    "value": "its music runs at 125",
    "witnesses": [
-    "the dance's research"
+    "the dance's research",
+    "a measure of Off the Wall, Michael Jackson",
+    "a measure of Y.M.C.A., Village People",
+    "a measure of Gimme! Gimme! Gimme! (A Man After Midnight), Cher"
    ],
    "beats_a_minute": [
     125,
     125
    ],
-   "measured": [],
+   "measured": [
+    118.9,
+    119.1,
+    130.4
+   ],
    "say_otherwise": 0
   },
   "meter": {
@@ -124,7 +135,16 @@
    ]
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "held",
+   "value": 3,
+   "witnesses": [
+    "a measure of the sound of 3 recordings by 3 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "f954d5d9-19e1-4353-94dc-086624a6894f",
+    "deea4bef-edbb-4288-a622-344f76c71a98",
+    "1a911345-0511-4f37-96a5-726720743dd1"
+   ]
   }
  },
  "sound": {
@@ -152,7 +172,19 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "major": 1,
+    "minor": 2,
+    "keys": {
+     "F# major": 1,
+     "F# minor": 1,
+     "D minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 3 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -170,21 +202,392 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "held",
+   "value": {
+    "shortest": 94,
+    "middle": 245,
+    "longest": 251
+   },
+   "witnesses": [
+    "the length of 3 real recordings"
+   ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Thriller",
+     "by": "Michael Jackson",
+     "year": "1982",
+     "wikidata": "Q380825",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Don't Stop 'Til You Get Enough",
+     "by": "Michael Jackson",
+     "year": "1978",
+     "wikidata": "Q49816",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "I Will Survive",
+     "by": "Gloria Gaynor",
+     "year": "1978",
+     "wikidata": "Q1067670",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Off the Wall",
+     "by": "Michael Jackson",
+     "year": "1979",
+     "wikidata": "Q49820",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Y.M.C.A.",
+     "by": "Village People",
+     "year": "1978",
+     "wikidata": "Q592696",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+     "by": "Cher",
+     "year": "1979",
+     "wikidata": "Q1123081",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ma Baker",
+     "by": "Boney M.",
+     "year": "1977",
+     "wikidata": "Q762235",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Daddy Cool",
+     "by": "Boney M.",
+     "year": null,
+     "wikidata": "Q1156952",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Night Fever",
+     "by": "Bee Gees",
+     "year": "1978",
+     "wikidata": "Q2659767",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Voulez-Vous",
+     "by": "ABBA",
+     "year": "1979",
+     "wikidata": "Q2001623",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Funkytown",
+     "by": "Lipps Inc.",
+     "year": "1980",
+     "wikidata": "Q1474712",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "I'm Every Woman",
+     "by": "Chaka Khan",
+     "year": "1978",
+     "wikidata": "Q1589449",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Angeleyes",
+     "by": "ABBA",
+     "year": "1978",
+     "wikidata": "Q2660582",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Don't Shut Me Down",
+     "by": "ABBA",
+     "year": "2021",
+     "wikidata": "Q108386526",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tragedy",
+     "by": "Bee Gees",
+     "year": "1979",
+     "wikidata": "Q2323852",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Dynamite",
+     "by": "BTS",
+     "year": "2020",
+     "wikidata": "Q98073193",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Rock with You",
+     "by": "Michael Jackson",
+     "year": "1979",
+     "wikidata": "Q49818",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "P.Y.T. (Pretty Young Thing)",
+     "by": "Michael Jackson",
+     "year": "1982",
+     "wikidata": "Q249419",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Get Lucky",
+     "by": "Nile Rodgers",
+     "year": "2013",
+     "wikidata": "Q11510350",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Rasputin",
+     "by": "Boney M.",
+     "year": "1978",
+     "wikidata": "Q3503685",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Hot Stuff",
+     "by": "Donna Summer",
+     "year": "1979",
+     "wikidata": "Q1523310",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Michael Jackson",
+     "musicbrainz": "f27ec8db-af05-4f36-916e-3d57f91ecf5e",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "ABBA",
+     "musicbrainz": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Bee Gees",
+     "musicbrainz": "bf0f7e29-dfe1-416c-b5c6-f9ebc19ea810",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Donna Summer",
+     "musicbrainz": "b60527cc-54f3-4bbe-a01b-dcf34c95ae14",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Boney M.",
+     "musicbrainz": "5403bf6e-bc1d-4e62-b31f-926a2bf66a14",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Village People",
+     "musicbrainz": "f19d3d49-be22-4ca6-9903-64d86984fbf2",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Gloria Gaynor",
+     "musicbrainz": "d5c51c36-ac67-4727-91ed-ee9f0df81a2d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Chaka Khan",
+     "musicbrainz": "900e9144-019d-4043-86cb-ec0e127c39d0",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Cher",
+     "musicbrainz": "bfcc6d75-a6a5-4bc6-8282-47aec8531818",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Earth, Wind & Fire",
+     "musicbrainz": "535afeda-2538-435d-9dd1-5e10be586774",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Blondie",
+     "musicbrainz": "4d2956d1-a3f7-44bb-9a41-67563e1a0c94",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Barry White",
+     "musicbrainz": "b904d624-9e05-4398-8f4f-88fbcf022f79",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Sister Sledge",
+     "musicbrainz": "1ed00158-c6a3-45cd-819c-2f91997fc480",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Chic",
+     "musicbrainz": "a4ed036b-5f18-439c-b1e1-96d205bab255",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Diana Ross",
+     "musicbrainz": "60d41417-feda-4734-bbbf-7dcc30e08a83",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Bad",
+     "by": "Michael Jackson",
+     "year": "1987",
+     "wikidata": "Q44142",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Off the Wall",
+     "by": "Michael Jackson",
+     "year": "1979",
+     "wikidata": "Q44289",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Invincible",
+     "by": "Michael Jackson",
+     "year": "2001",
+     "wikidata": "Q44376",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ben",
+     "by": "Michael Jackson",
+     "year": "1972",
+     "wikidata": "Q44185",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Forever, Michael",
+     "by": "Michael Jackson",
+     "year": "1975",
+     "wikidata": "Q44247",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Music & Me",
+     "by": "Michael Jackson",
+     "year": "1973",
+     "wikidata": "Q44209",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Voyage",
+     "by": "ABBA",
+     "year": "2021",
+     "wikidata": "Q108384663",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Super Trouper",
+     "by": "ABBA",
+     "year": "1980",
+     "wikidata": "Q832452",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Be",
+     "by": "BTS",
+     "year": "2020",
+     "wikidata": "Q99671345",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "I Feel Love",
@@ -199,10 +602,95 @@
      "musicbrainz": "334ea9cc-b063-4937-b1f1-4ad977ca3de7",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Thriller",
+     "performer": "Michael Jackson",
+     "musicbrainz": "b94a6556-71d9-4ff8-a149-b64e52e1ec0f",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Don't Stop 'Til You Get Enough",
+     "performer": "Michael Jackson",
+     "musicbrainz": "205841f8-3d46-4e17-8be8-273ccc50b532",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "I Will Survive",
+     "performer": "Gloria Gaynor",
+     "musicbrainz": "a3a170c7-95f6-4e3f-a9dc-1827c3fa7ef8",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Off the Wall",
+     "performer": "Michael Jackson",
+     "musicbrainz": "f954d5d9-19e1-4353-94dc-086624a6894f",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Y.M.C.A.",
+     "performer": "Village People",
+     "musicbrainz": "deea4bef-edbb-4288-a622-344f76c71a98",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+     "performer": "Cher",
+     "musicbrainz": "1a911345-0511-4f37-96a5-726720743dd1",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Ma Baker",
+     "performer": "Boney M.",
+     "musicbrainz": "89dbffa1-6587-4aaf-86f4-e11d53eec587",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Daddy Cool",
+     "performer": "Boney M.",
+     "musicbrainz": "4da0bacd-aad4-4177-afbe-ea91a90ac61f",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Saturday Night Fever: Night Fever",
+     "performer": "Bee Gees",
+     "musicbrainz": "9e6e84b2-3aa2-4aee-b1b5-163168cbccf8",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Voulez‐vous",
+     "performer": "ABBA",
+     "musicbrainz": "32f0f0a4-b727-4068-ac84-e6e6c54792ad",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Funkytown",
+     "performer": "Lipps, Inc.",
+     "musicbrainz": "1eae5dba-d10d-44ab-b9af-1e7d6188d8c4",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "I’m Every Woman",
+     "performer": "Chaka Khan",
+     "musicbrainz": "7093b73c-d48d-42b6-bdfc-91a4f09cd432",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
@@ -252,9 +740,12 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
+   "state": "held",
    "value": [
-    "it is counted as teachers count the dance"
+    "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance",
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
    ],
    "witnesses": [
     "what this card holds twice"
@@ -271,5 +762,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-10"
 }

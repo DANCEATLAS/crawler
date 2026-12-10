@@ -2,7 +2,7 @@
  "slug": "troika",
  "name": "Troika",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:09Z",
+ "built_at": "2026-12-10T02:10:10Z",
  "researched_at": "2026-11-06T17:39:11Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -179,7 +179,7 @@
     "narration": [
      "Before we go, one step. Trotting in a circle while holding hands",
      "Passing under the raised arms of the center dancer",
-     "Count it: 1-2-3-4-5-6-7-8.",
+     "Count it: 1-2-3-4-5-6-7-8 / left-right-left.",
      "Chapter 1 takes it slowly from here."
     ],
     "on_screen": [
@@ -242,7 +242,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4-5-6-7-8.",
+      "Count: 1-2-3-4-5-6-7-8 / left-right-left.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -269,7 +269,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
+     "counts": "1-2-3-4-5-6-7-8 / left-right-left",
      "repetitions": 3
     },
     {
@@ -285,7 +285,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
+     "counts": "1-2-3-4-5-6-7-8 / left-right-left",
      "repetitions": 3
     },
     {
@@ -322,7 +322,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Count-in: 1-2-3-4-5-6-7-8 / left-right-left.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -385,7 +385,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4-5-6-7-8.",
+      "Count: 1-2-3-4-5-6-7-8 / left-right-left.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -410,7 +410,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
+     "counts": "1-2-3-4-5-6-7-8 / left-right-left",
      "repetitions": 3
     },
     {
@@ -425,7 +425,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
+     "counts": "1-2-3-4-5-6-7-8 / left-right-left",
      "repetitions": 3
     },
     {
@@ -462,7 +462,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Count-in: 1-2-3-4-5-6-7-8 / left-right-left.",
       "Full tempo, the whole sequence, twice. Formation: Trios are placed one behind the other to form a circle moving counter-clockwise."
      ],
      "on_screen": [
@@ -525,7 +525,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4-5-6-7-8.",
+      "Count: 1-2-3-4-5-6-7-8 / left-right-left.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -551,7 +551,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
+     "counts": "1-2-3-4-5-6-7-8 / left-right-left",
      "repetitions": 3
     },
     {
@@ -566,7 +566,7 @@
       "Name of the signature move on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4-5-6-7-8",
+     "counts": "1-2-3-4-5-6-7-8 / left-right-left",
      "repetitions": 3
     },
     {
@@ -603,7 +603,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Count-in: 1-2-3-4-5-6-7-8 / left-right-left.",
       "Full tempo, the whole sequence, twice. Formation: Trios are placed one behind the other to form a circle moving counter-clockwise."
      ],
      "on_screen": [
@@ -732,10 +732,10 @@
  "teaching_formula": {
   "source": "3 tutorial(s) of this dance studied",
   "videos_studied": 3,
-  "counting": "1-2-3-4-5-6-7-8",
+  "counting": "1-2-3-4-5-6-7-8 / left-right-left",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, mirror",
+   "views used by most teachers: front, mirror, back",
    "tempo progression: slow → full"
   ],
   "cues": [
@@ -756,6 +756,16 @@
   ],
   "steps_as_taught": [
    {
+    "name": "Troika step",
+    "counts": "1-8",
+    "description": "Traveling steps in a circle of three dancers with alternating left and right leads."
+   },
+   {
+    "name": "Troika circle dance",
+    "counts": "",
+    "description": "Children hold hands in circles and move together to music."
+   },
+   {
     "name": "Шаг польки",
     "counts": "1-2-3-4",
     "description": "Polka step with alternating jumps and steps"
@@ -769,16 +779,6 @@
     "name": "Голубчики",
     "counts": "1-2-3-4",
     "description": "Gallop steps in trio formation"
-   },
-   {
-    "name": "Troika circle dance",
-    "counts": "",
-    "description": "Children hold hands in circles and move together to music."
-   },
-   {
-    "name": "Troika step",
-    "counts": "1-8",
-    "description": "Traveling steps in a circle of three dancers with alternating left and right leads."
    }
   ]
  },
@@ -800,6 +800,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8cef91767c5e7098390a66f2427484128eedd4fb10d3507ff08334410ebce4e6",
+ "input_fingerprint": "e333b64102d62490d193fe191215f6066817a3850755b03d8846dd0d8f49fe36",
  "hero_checked": "pass"
 }

@@ -1,6 +1,6 @@
 # Mongolian Tsam — episode pack
 
-*Status: withheld-chapters · built 2026-12-08 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-10 · judge 9.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; notable figures; two or more connections
 
@@ -103,9 +103,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 50 tutorial(s) of the ritual-sacred family studied · videos studied: 50
+Source: 53 tutorial(s) of the ritual-sacred family studied · videos studied: 53
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Cues: 1-2-3-4; uno dos; patia; lua pati; le manu; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; every time the blade faces down count; right left right right; left right left left; 5-6-7-8; kamu juga ikuti seperti ini; duduknya kaki seperti ini
 
 Sources (6): https://en.wikipedia.org/wiki/Cham_dance; https://www.wikidata.org/wiki/Q138567; https://es.wikipedia.org/wiki/Cham_(baile); https://fr.wikipedia.org/wiki/Cham_(danse); https://pt.wikipedia.org/wiki/Cham_(dança); https://de.wikipedia.org/wiki/Cham-Mysterien

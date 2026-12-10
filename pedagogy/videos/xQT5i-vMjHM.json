@@ -1,0 +1,182 @@
+{
+ "youtube_id": "xQT5i-vMjHM",
+ "slug": "trepak",
+ "dance": "Trepak",
+ "title": "Trepak Russian Dance from Nutcracker, A Fun Elementary Music Orff Lesson with Mr. S",
+ "channel": "Matthew Stensrud",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-10T01:33:58Z",
+ "url": "https://www.youtube.com/watch?v=xQT5i-vMjHM",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Mr. S introduces musical structure, movement sections, and props in a structured, classroom setting. He demonstrates sections and breaks down the musical form step by step.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:16",
+    "segment": "intro",
+    "note": "Mr. S introduces himself and his music classroom."
+   },
+   {
+    "t": "0:27",
+    "segment": "context",
+    "note": "Introduces the Nutcracker and the Trepak Russian Dance."
+   },
+   {
+    "t": "1:00",
+    "segment": "breakdown",
+    "note": "Explains the AABA musical and movement pattern."
+   },
+   {
+    "t": "2:20",
+    "segment": "other",
+    "note": "Discusses adding a scarf prop and concludes the lesson."
+   }
+  ],
+  "counting_scheme": "16 beats",
+  "cues": [
+   "A = 16 beats",
+   "B = 16 more beats"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "A Section",
+    "counts": "16 beats",
+    "description": "Musical pattern repeated twice with rhythmic movement."
+   },
+   {
+    "name": "B Section",
+    "counts": "16 beats",
+    "description": "16 more beats forming the bridge back to A."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of musical structure (AABA)",
+    "Demonstrating movement patterns alongside the music"
+   ],
+   "what_hinders": [
+    "Lack of detailed physical footwork instruction"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:25",
+    "text": "Today we're going to talk a little bit about The Nutcracker."
+   },
+   {
+    "t": "0:50",
+    "text": "The first piece that I introduce them to is the Trepak."
+   },
+   {
+    "t": "2:21",
+    "text": "The one thing that we're missing is, of course, a scarf."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 16,
+    "end_s": 25,
+    "topic": "teaching",
+    "observation": "Teacher stands facing camera in a classroom and introduces the lesson.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 115,
+    "end_s": 125,
+    "topic": "movement",
+    "observation": "Teacher demonstrates movement corresponding to section A with rhythmic arm/leg gestures.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact footwork details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Structuring the dance lesson entirely around the AABA form of the classical music piece."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-10T01:40:22Z",
+  "window": {
+   "start_s": 40,
+   "end_s": 520,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is an overview of a lesson plan with music forms and pedagogical explanations, without step-by-step dance instructions or footwork demonstrations.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "1:15",
+      "name": "A section",
+      "counts": "",
+      "feet": "bouncing on both feet, knees bent",
+      "body": "arms move up and down, then side to side"
+     },
+     {
+      "t": "1:39",
+      "name": "B section",
+      "counts": "",
+      "feet": "bouncing on both feet, knees bent",
+      "body": "arms move side to side, then up and down"
+     },
+     {
+      "t": "1:51",
+      "name": "Bridge",
+      "counts": "",
+      "feet": "bouncing on both feet, knees bent",
+      "body": "arms move up and down"
+     },
+     {
+      "t": "2:08",
+      "name": "Coda",
+      "counts": "",
+      "feet": "bouncing on both feet, knees bent",
+      "body": "arms move side to side, then up and down, ending with a jump"
+     }
+    ],
+    "pattern": "The dance follows an AABA form, with the A section repeating twice, followed by the B section, a bridge, and a return to the A section, ending with a coda.",
+    "cannot_tell": "The teacher does not count aloud, and the feet are not clearly visible in all shots.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

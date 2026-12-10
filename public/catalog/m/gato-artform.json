@@ -50,11 +50,11 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to five",
+   "value": "teachers count it aloud to three or six",
    "witnesses": [
     "the teacher Canal Siete, in a filmed lesson"
    ],
-   "count": 5,
+   "count": 3,
    "say_otherwise": 0
   },
   "rhythm_cell": {
@@ -70,6 +70,24 @@
   "where_the_steps_land": {
    "state": "one witness",
    "value": [
+    {
+     "step": "Paso básico",
+     "counts": "1-2-3",
+     "teacher": "Canal Siete",
+     "lesson": "2i37-yC1d3s"
+    },
+    {
+     "step": "Zapateo",
+     "counts": "1-2-3",
+     "teacher": "Canal Siete",
+     "lesson": "2i37-yC1d3s"
+    },
+    {
+     "step": "Zarandeo",
+     "counts": "1-2-3-4",
+     "teacher": "Canal Siete",
+     "lesson": "2i37-yC1d3s"
+    },
     {
      "step": "Paso básico",
      "counts": "1-2-3",
@@ -166,7 +184,15 @@
    "state": "one witness",
    "value": [
     {
+     "call": "1-2-3",
+     "teachers": 1
+    },
+    {
      "call": "Paso básico",
+     "teachers": 1
+    },
+    {
+     "call": "punta y quiebra",
      "teachers": 1
     },
     {
@@ -212,5 +238,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-10"
 }

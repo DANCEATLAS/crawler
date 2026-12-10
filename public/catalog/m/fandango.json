@@ -2,18 +2,22 @@
  "contract": "da_music_card_v1",
  "slug": "fandango",
  "name": "Fandango",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "held": 3,
+  "one_witness": 11,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Fandango",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -49,7 +53,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to three or six",
+   "witnesses": [
+    "the teacher Guillermina de Bedoya - Flamenco & Danza Española, in a filmed lesson"
+   ],
+   "count": 3,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +72,42 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Golpe",
+     "counts": "1-2-3",
+     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
+     "lesson": "M0M4JgAtyF8"
+    },
+    {
+     "step": "Palmas",
+     "counts": "1-2",
+     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
+     "lesson": "M0M4JgAtyF8"
+    },
+    {
+     "step": "Círculo",
+     "counts": "1-2-3-4-5-6",
+     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
+     "lesson": "M0M4JgAtyF8"
+    },
+    {
+     "step": "Paso-paso",
+     "counts": "1-2-3",
+     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
+     "lesson": "M0M4JgAtyF8"
+    },
+    {
+     "step": "Sostenido",
+     "counts": "1-2-3",
+     "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
+     "lesson": "M0M4JgAtyF8"
+    }
+   ],
+   "witnesses": [
+    "the teacher Guillermina de Bedoya - Flamenco & Danza Española, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -114,7 +159,22 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Fandango du Pays Basque",
+     "by": "Luis Mariano",
+     "year": null,
+     "wikidata": "Q131376530",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
    "state": "missing"
@@ -123,16 +183,46 @@
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Fandango du Pays Basque",
+     "performer": "Luis Mariano",
+     "musicbrainz": "f8fccc63-b3a2-4b0f-8de3-92487a052046",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 6
   }
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Dentro, fuera",
+     "teachers": 1
+    },
+    {
+     "call": "Paso, paso",
+     "teachers": 1
+    },
+    {
+     "call": "Uno, dos, tres",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -156,5 +246,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-10"
 }

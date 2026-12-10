@@ -1,6 +1,6 @@
 # Bèlè — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -83,7 +83,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Grand entrance: The Cavalier and Dam enter the space with ceremonious bows to the musicians and audience.
 NARRATION: Cavalier's Solo: The male dancer performs vigorous, rhythmic steps to demonstrate strength and prowess.
-NARRATION: Count it: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -112,7 +112,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars. The meter is Usually 2/4 or 4/4 with heavy syncopation..
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Usually 2/4 or 4/4 with heavy syncopation..
 NARRATION: Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,10 +125,10 @@ NARRATION: Step 1: Grand entrance: The Cavalier and Dam enter the space with cer
 NARRATION: Step 2: Cavalier's Solo: The male dancer performs vigorous, rhythmic steps to demonstrate strength and prowess.
 NARRATION: Footwork from the sources: A mix of graceful gliding steps (influenced by French court dance) and grounded, rhythmic African-style stepping.
 NARRATION: Drill: Clapping the basic 4/4 syncopated pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Dam's Response: The female dancer reacts with graceful, gliding steps and sweeping skirt movements.
@@ -136,7 +136,7 @@ NARRATION: Step 4: Dialogue: The couple dances toward and away from each other, 
 NARRATION: Drill: Walking in time with the 'ti-bwa' pulse
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,13 +149,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
+NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -186,7 +187,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars. The meter is Usually 2/4 or 4/4 with heavy syncopation..
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Usually 2/4 or 4/4 with heavy syncopation..
 NARRATION: Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,10 +198,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Wildest Part: A high-tempo finale where both dancers perform intense, synchronized rhythmic movements.
 NARRATION: Drill: Practicing the ceremonious bow
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cavalier's Prowess: A solo display of strength and rhythmic complexity by the male dancer.
@@ -209,7 +210,7 @@ NARRATION: Drill: The 'call and response' movement between partners
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -222,13 +223,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
+NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move within a circle of spectators or a square formation; involves grand entrances and exits.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -259,7 +261,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars. The meter is Usually 2/4 or 4/4 with heavy syncopation..
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is Usually 2/4 or 4/4 with heavy syncopation..
 NARRATION: Rhythm pattern: A steady 'ti-bwa' pattern on bamboo or drum shell, with the drum marking highlights and improvising..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,10 +273,10 @@ NEEDS: tempo
 NARRATION: Step 1: Dialogue: The couple dances toward and away from each other, mimicking a courtship ritual.
 NARRATION: Step 2: The Wildest Part: A high-tempo finale where both dancers perform intense, synchronized rhythmic movements.
 NARRATION: Drill: Increasing tempo while maintaining grounded steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cavalier's Prowess: A solo display of strength and rhythmic complexity by the male dancer.
@@ -283,7 +285,7 @@ NARRATION: Drill: Responding to the drum's improvisational highlights
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,13 +298,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff movements; the dance requires a 'dialogue' with the drum, not just following a fixed count.
+NARRATION: Teachers of this dance warn against: keeping knees straight limits hip movement
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'lavwa' call-and-response and use hand percussion (maracas) while seated; upper body swaying to the ti-bwa rhythm. · For children: A 'follow the leader' game where children mimic the Cavalier's prowess and the Dam's grace in a circle. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers move within a circle of spectators or a square formation; involves grand entrances and exits.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -341,9 +344,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
-Counting: count the Usually 2/4 or 4/4 with heavy syncopation. bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: heel and back; arms go close and open; bend a knee
+Common mistakes the studied teachers name: keeping knees straight limits hip movement
 
 Sources (3): https://en.wikipedia.org/wiki/B%C3%A9l%C3%A9; https://www.wikidata.org/wiki/Q2929369; https://fr.wikipedia.org/wiki/Bèlè

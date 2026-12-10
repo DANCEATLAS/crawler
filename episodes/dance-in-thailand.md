@@ -1,6 +1,6 @@
 # Dance in Thailand — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the how-it-is-danced section
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Assume balanced stance with controlled torso alignment
 NARRATION: Step 2: Execute slow circular walking march
 NARRATION: Footwork from the sources: Slow circular march in court dance; dynamic combat running and wide stances in Khon martial drama
 NARRATION: Drill: Practice balanced erect posture with soft knees
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -189,7 +189,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Assume balanced stance with controlled torso alignment
 NARRATION: Step 2: Execute slow circular walking march
 NARRATION: Drill: Coordinate arm bends with deliberate circular walking steps
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -261,7 +261,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Execute slow circular walking march
 NARRATION: Step 2: Perform deliberate, controlled contortions and extensions of arms and wrists
 NARRATION: Drill: Perform slow court rabam sequence with continuous fluid movement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the classical-court family studied · videos studied: 42
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (2): https://en.wikipedia.org/wiki/Dance_in_Thailand; https://www.wikidata.org/wiki/Q3015683

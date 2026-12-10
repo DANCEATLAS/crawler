@@ -2,7 +2,7 @@
  "slug": "tahtib",
  "name": "Tahtib (Tahteeb)",
  "pack_version": "e2",
- "built_at": "2026-12-08T23:40:52Z",
+ "built_at": "2026-12-10T02:10:10Z",
  "researched_at": "2026-12-06T19:28:01Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -284,7 +284,7 @@
       "Drill: Hold the four-foot asa stick securely with both hands"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -327,7 +327,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)"
+      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)",
+      "Teachers of this dance warn against: incorrect grip on the stick",
+      "Teachers of this dance warn against: hand not positioned correctly in front"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -434,7 +436,7 @@
       "Drill: Perform the formal bow with the left hand to the forehead"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -480,7 +482,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)"
+      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)",
+      "Teachers of this dance warn against: incorrect grip on the stick",
+      "Teachers of this dance warn against: hand not positioned correctly in front"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -586,7 +590,7 @@
       "Drill: Drill head-protection guards against incoming stick motions"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -631,7 +635,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)"
+      "Striking the opponent (in traditional form, hitting is prohibited and complete control must be shown)",
+      "Teachers of this dance warn against: incorrect grip on the stick",
+      "Teachers of this dance warn against: hand not positioned correctly in front"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -788,41 +794,42 @@
   ]
  },
  "teaching_formula": {
-  "source": "50 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 50,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: slow"
   ],
   "cues": [
-   "uno dos",
-   "1-2-3-4",
-   "call out strongly to your boys",
-   "count four times slap",
-   "show your muscles eyeball your foe",
-   "stretch one and two",
-   "lift three and four",
-   "shift your weight",
-   "tap body weight tap",
-   "keep it really basic",
-   "lift two three hop",
-   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+   "keep your hand in front",
+   "leave 2 cm at the end",
+   "stay steady"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "incorrect grip on the stick",
+   "hand not positioned correctly in front"
+  ],
   "segment_order": [
-   "intro",
-   "context",
-   "slow_practice",
    "full_demo",
+   "intro",
    "breakdown",
-   "follow_along",
-   "music_practice",
+   "slow_practice",
    "recap"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Basic grip",
+    "counts": "",
+    "description": "Holding the stick with 2 cm of space at the end."
+   },
+   {
+    "name": "Basic movement",
+    "counts": "",
+    "description": "Moving the stick in a controlled manner while keeping the hand in front."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -843,6 +850,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "6b69338e07717a292da5911e565c1b54e31dead6a466914e6d97ae946c4051f9",
+ "input_fingerprint": "283af4b222c173943393b5d51786ccede919e794295a05b791b8058d1c7f128c",
  "hero_checked": "pass"
 }

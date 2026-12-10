@@ -2,7 +2,7 @@
  "slug": "cajun-music",
  "name": "Cajun music",
  "pack_version": "e2",
- "built_at": "2026-12-08T23:40:50Z",
+ "built_at": "2026-12-10T02:10:09Z",
  "researched_at": "2026-12-06T18:03:41Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -276,7 +276,7 @@
       "Drill: Clap on the accordion downbeats and triangle accents"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -426,7 +426,7 @@
       "Drill: Lead-initiated outside turn while traveling"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -579,7 +579,7 @@
       "Drill: Solo waltz box and traveling progressive step"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -835,40 +835,32 @@
   ]
  },
  "teaching_formula": {
-  "source": "30 tutorial(s) of the ballroom-partner family studied",
-  "videos_studied": 30,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 3"
+   "views used by most teachers: back, front",
+   "tempo progression: full"
   ],
   "cues": [
-   "slow slow quick quick",
-   "side close side",
-   "side together side",
-   "triple step",
-   "heel heel ball ball flat",
-   "side together",
-   "gentlemen left lady right",
-   "step point step point",
-   "slow quick quick slow",
-   "rock step",
-   "side step",
-   "repeat many times"
+   "cross kick on the spot",
+   "shuffle forward half turn",
+   "grapevine to the left",
+   "kick ball change"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "mistakes",
-   "recap",
-   "music_practice"
+   "breakdown"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Cajun Moon basic",
+    "counts": "",
+    "description": "Cross, kick, shuffle, grapevine, and kick ball change sequence starting on the left foot."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)"
@@ -886,6 +878,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "d00bda918137ba7e872b78dd4ac93fad8b91f8ab61e510f03e1c9e3de48df769",
+ "input_fingerprint": "c11915758a00c345fd73bfe8a7b2966497f0512dcabd07d3a8ee1bb30f579dea",
  "hero_checked": "pass"
 }

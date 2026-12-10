@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher NZ Rotuman Fellowship Incorporated, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Sua",
+     "counts": "various",
+     "teacher": "NZ Rotuman Fellowship Incorporated",
+     "lesson": "QiPEIupDjB8"
+    },
+    {
+     "step": "Tiap Hi'i",
+     "counts": "various",
+     "teacher": "NZ Rotuman Fellowship Incorporated",
+     "lesson": "QiPEIupDjB8"
+    },
+    {
+     "step": "Tiap Forau",
+     "counts": "various",
+     "teacher": "NZ Rotuman Fellowship Incorporated",
+     "lesson": "QiPEIupDjB8"
+    }
+   ],
+   "witnesses": [
+    "the teacher NZ Rotuman Fellowship Incorporated, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -172,5 +201,5 @@
   "the_tradition_is_named": "Fiji, Rotuma",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-10"
 }

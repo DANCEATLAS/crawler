@@ -1,0 +1,865 @@
+{
+ "slug": "murga",
+ "name": "Murga",
+ "pack_version": "e2",
+ "built_at": "2026-12-10T02:10:10Z",
+ "researched_at": "2026-12-10T00:17:11Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A charismatic veteran murguero director from a Buenos Aires neighborhood club, blending infectious humor with deep working-class pride and sharp rhythmic precision.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Murga",
+   "Murga porteña",
+   "Murga uruguaya",
+   "Centro Murga"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Murga",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Street Theatre That Defied Dictators",
+     "This is Murga. Late 19th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Murga · Uruguay, Argentina · Late 19th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Murga emerged from a cross-pollination of southern Spanish carnival theatre and Afro-diasporic performance in the Río de la Plata.",
+     "Historical notices of murga in Montevideo appear as early as 1876 in the newspaper El Ferrocarril.",
+     "In 1906, the visiting Spanish zarzuela troupe La Gaditana marched through Montevideo's streets reciting satirical verses after failing to draw crowds in an indoor theatre."
+    ],
+    "on_screen": [
+     "Map: Uruguay, Argentina · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally staged during carnival season between late January and early March, murga today extends throughout the year into political protests, sports celebrations, neighborhood workshops, and street festivals.",
+     "Its central thematic purpose is collective catharsis and social chronicle: groups compose suites of songs that satirize the preceding year's political and social events.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Los amantes/la costurera (https://archive.org/details/Lacosturera)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Murga movement varies sharply between street parades and platform theatre.",
+     "Argentine murga porteña is fundamentally a dance of processional street lines and dynamic open-air staging.",
+     "Dancers move along corso parade routes with parodic bodily distortions, exaggerated arm sweeps, and rapid rhythmic stepping.",
+     "Watch for Matanza, Grotesque verrenkung."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Processional linear columns winding down street avenues (corsos) or compact tiered staging on platform tablados."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Murga music is driven by a distinctive percussion trio derived from military bands: the bombo (a shallow bass drum hung horizontally at the waist), the redoblante (snare drum), and platillos de entrechoque (hand-held clash cymbals, introduced in 1915).",
+     "In Argentine murga, whistles are ubiquitous, setting musical tempos and cueing choreographic shifts.",
+     "Listen for the Bombo (shallow bass drum worn at waist), Redoblante (snare drum), Platillos de entrechoque (hand clash cymbals), Whistle (sifflet / silbato).",
+     "The pulse is 4/4 or 2/4 at about 110 beats a minute.",
+     "A wall of brassy hand cymbals clashes over a dry, crackling military snare roll and the deep, resonant pulse of a waist-hung bass drum. In Uruguay, this rhythmic battery underpins a piercing choir of up to seventeen voices singing in loud, nasal five-part harmony. In Argentina, high-pitched referee whistles cut through the drum cascade as street crowds chant."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: El Matador — Los Fabulosos Cadillacs; Saludo Araca La Cana 1937 — Araca La Cana; La Murga de Panamá — Héctor Lavoe and Willie Colón",
+     "Waveform or rhythm-pattern graphic: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Murgueros wear vibrant, jester-like outfits influenced by the Venice Carnival and Commedia dell'arte, alongside satirical appropriations of formal evening wear.",
+     "In Buenos Aires, performers parade in hand-decorated silk tailcoats (frac), waistcoats, white gloves, top hats, and athletic sneakers—attire echoing enslaved people wearing aristocratic clothes in mockery of slaveholders.",
+     "Montevideo pioneer José 'Pepino' Ministeri popularized the director's uniform of frock coat and sneakers."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Pioneering Uruguayan figure José 'Pepino' Ministeri helped define murguero costuming and rhythmic instrumentation by introducing the bombo, cymbal, and snare drum format.",
+     "In Panama, musician Manuel Consuegra Gómez pioneered Panamanian murga in the mid-twentieth century by combining traditional carnival rhythms from Las Tablas and Chitré with large orchestral ensembles.",
+     "Murga divides into distinct geographical expressions.",
+     "Murga draws its heritage from the Spanish chirigota and zarzuela of Cádiz, intertwining with the Afro-Rioplatense rhythmic traditions of candombe and nineteenth-century black carnival comparsas."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Murga is influence of Candombe: Provided fundamental African-derived polyrhythms and comparsa street parade traditions that shaped Rioplatense murga.",
+     "Murga is parent of Chirigota: Spanish satirical carnival genre from Cádiz that inspired early twentieth-century Uruguayan murgas.",
+     "Murga is shares music of Tango: Shared key historical dancers in the Río de la Plata, with murga serving as a wild, cathartic release from tango's strict physical codes."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Marching corso step: rhythmic bouncing forward walk along the parade line in sync with the bombo pulse.",
+     "Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture.",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the tablados of Montevideo to the street corsos of Buenos Aires, discover how working-class communities turned military percussion and satirical leaps into South America's most defiant carnival dance.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic rhythmic march and drum-responsive pulse.",
+   "level": "Level 1: Fundamentals",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic rhythmic march and drum-responsive pulse..",
+      "Level: Level 1: Fundamentals. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic veteran murguero director from a Buenos Aires neighborhood club, blending infectious humor with deep working-class pride and sharp rhythmic precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright parade carriage alternating with loose, exaggerated caricatures of aristocratic posture.",
+      "Broad, sweeping gestures, rhythmic clapping, holding flags or props, and dramatic theatrical poses.",
+      "Grotesque, comedic contortions, rhythmic torso flexing, and expressive upper-body undulations."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Marching corso step: rhythmic bouncing forward walk along the parade line in sync with the bombo pulse.",
+      "Step 2: Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture.",
+      "Footwork from the sources: Rhythmic, bouncing marching steps shifting into quick, agile springing footwork during drum breaks.",
+      "Drill: Count the basic 4/4 pulse matching the bombo bass beat."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Matanza prep: rapid feet rebounds in place maintaining tempo with the redoblante snare roll.",
+      "Step 4: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.",
+      "Drill: Perform the parading corso walk with rhythmic knee bounce."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Incorporate hand clapping on cymbal off-beats."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, rigid military posture without comedic exaggeration; do not land heavily on heels during matanza leaps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm.",
+      "For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic rhythmic march and drum-responsive pulse..",
+      "Traditionally staged during carnival season between late January and early March, murga today extends throughout the year into political protests, sports celebrations, neighborhood workshops, and street festivals.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate parodic posture and comedic character gestures.",
+   "level": "Level 2: Theatrical Styling",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate parodic posture and comedic character gestures..",
+      "Level: Level 2: Theatrical Styling. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic veteran murguero director from a Buenos Aires neighborhood club, blending infectious humor with deep working-class pride and sharp rhythmic precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright parade carriage alternating with loose, exaggerated caricatures of aristocratic posture.",
+      "Broad, sweeping gestures, rhythmic clapping, holding flags or props, and dramatic theatrical poses.",
+      "Grotesque, comedic contortions, rhythmic torso flexing, and expressive upper-body undulations."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Marching corso step: rhythmic bouncing forward walk along the parade line in sync with the bombo pulse.",
+      "Step 2: Grotesque parodic contortion: comedic torso bending and shoulder rolling mocking aristocratic formal posture.",
+      "Drill: Practice exaggerated shoulder rolls and upper-torso caricatures."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Matanza prep: rapid feet rebounds in place maintaining tempo with the redoblante snare roll.",
+      "Step 4: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.",
+      "Matanza: High-energy airborne leap executed at the climax of the dance sequence over driving drum rolls.",
+      "Grotesque verrenkung: Comedic parodic posture contorting the torso and limbs in caricature of high-society manners.",
+      "Drill: Coordinate whistle-cue stops and directional transitions."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Execute fast footwork shuffles in place to snare rolls."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, rigid military posture without comedic exaggeration; do not land heavily on heels during matanza leaps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm.",
+      "For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Processional linear columns winding down street avenues (corsos) or compact tiered staging on platform tablados."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate parodic posture and comedic character gestures..",
+      "Pioneering Uruguayan figure José 'Pepino' Ministeri helped define murguero costuming and rhythmic instrumentation by introducing the bombo, cymbal, and snare drum format.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute the climactic leaps safely with full energy.",
+   "level": "Level 3: The Matanza Climax",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute the climactic leaps safely with full energy..",
+      "Level: Level 3: The Matanza Climax. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic veteran murguero director from a Buenos Aires neighborhood club, blending infectious humor with deep working-class pride and sharp rhythmic precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright parade carriage alternating with loose, exaggerated caricatures of aristocratic posture.",
+      "Broad, sweeping gestures, rhythmic clapping, holding flags or props, and dramatic theatrical poses.",
+      "Grotesque, comedic contortions, rhythmic torso flexing, and expressive upper-body undulations."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 or 2/4.",
+      "Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Matanza prep: rapid feet rebounds in place maintaining tempo with the redoblante snare roll.",
+      "Step 2: The matanza leap: explosive vertical jump into the air with limbs extended, landing softly back on the balls of the feet.",
+      "Drill: Drill explosive upward spring mechanics using arm swings."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Matanza: High-energy airborne leap executed at the climax of the dance sequence over driving drum rolls.",
+      "Grotesque verrenkung: Comedic parodic posture contorting the torso and limbs in caricature of high-society manners.",
+      "Drill: Practice soft ball-of-foot shock-absorbing landings."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Chain the continuous marching stride directly into the vertical matanza leap."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, rigid military posture without comedic exaggeration; do not land heavily on heels during matanza leaps."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm. · For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic marching stomps seated in an armless chair while mirroring upper-body comedic gestures and arm sweeps to the cymbal rhythm.",
+      "For children: 'Carnival Parade & Statue Jump': children march in a silly costume parade making funny faces, freezing on whistle blows and jumping high on the cymbal crash."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Processional linear columns winding down street avenues (corsos) or compact tiered staging on platform tablados."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the climactic leaps safely with full energy..",
+      "Murga draws its heritage from the Spanish chirigota and zarzuela of Cádiz, intertwining with the Afro-Rioplatense rhythmic traditions of candombe and nineteenth-century black carnival comparsas.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "4/4 or 2/4",
+  "rhythm_pattern": "Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls.",
+  "instruments": [
+   "Bombo (shallow bass drum worn at waist)",
+   "Redoblante (snare drum)",
+   "Platillos de entrechoque (hand clash cymbals)",
+   "Whistle (sifflet / silbato)"
+  ],
+  "vocal_style": "Nasal, loud, unvarying volume polyphony performed in up to five vocal parts.",
+  "musical_form": "Theatrical suite structured in three main parts: saludo (presentation/entrance), cuplés (satirical vignettes), and retirada or despedida (exit song).",
+  "mood": [
+   "Satirical",
+   "Festive",
+   "Cathartic",
+   "Defiant",
+   "Boisterous"
+  ],
+  "sound_description": "A wall of brassy hand cymbals clashes over a dry, crackling military snare roll and the deep, resonant pulse of a waist-hung bass drum. In Uruguay, this rhythmic battery underpins a piercing choir of up to seventeen voices singing in loud, nasal five-part harmony. In Argentina, high-pitched referee whistles cut through the drum cascade as street crowds chant.",
+  "listen_before_composing": [
+   "El Matador — Los Fabulosos Cadillacs",
+   "Saludo Araca La Cana 1937 — Araca La Cana",
+   "La Murga de Panamá — Héctor Lavoe and Willie Colón"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Murga (Uruguay, Argentina). Meter 4/4 or 2/4. Tempo about 110 bpm. Rhythm pattern: Driving marcha camión rhythm accented with syncopated cymbal crashes and continuous snare rolls.. Instruments: Bombo (shallow bass drum worn at waist), Redoblante (snare drum), Platillos de entrechoque (hand clash cymbals), Whistle (sifflet / silbato). Vocal style: Nasal, loud, unvarying volume polyphony performed in up to five vocal parts.. Form: Theatrical suite structured in three main parts: saludo (presentation/entrance), cuplés (satirical vignettes), and retirada or despedida (exit song).. Mood: Satirical, Festive, Cathartic, Defiant, Boisterous. It should sound like this: A wall of brassy hand cymbals clashes over a dry, crackling military snare roll and the deep, resonant pulse of a waist-hung bass drum. In Uruguay, this rhythmic battery underpins a piercing choir of up to seventeen voices singing in loud, nasal five-part harmony. In Argentina, high-pitched referee whistles cut through the drum cascade as street crowds chant. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Murgueros wear vibrant, jester-like outfits influenced by the Venice Carnival and Commedia dell'arte, alongside satirical appropriations of formal evening wear. In Buenos Aires, performers parade in hand-decorated silk tailcoats (frac), waistcoats, white gloves, top hats, and athletic sneakers—attire echoing enslaved people wearing aristocratic clothes in mockery of slaveholders. Montevideo pioneer José 'Pepino' Ministeri popularized the director's uniform of frock coat and sneakers. Uruguayan murga takes place on temporary open-air neighborhood stages called tablados with minimal scenery, while Argentine murga takes over urban avenues during street corsos, accompanied by jugglers, stilts, oversized flags, and celebratory spray-can snow battles.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMurgas_%28Vazquez%2C_Marzo_2005_-1%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A046CupolaSPietro.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AGiovanni_Domenico_Tiepolo_-_Carnival_Scene_%28The_Minuet%29_-_WGA22379.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Murgas_%28Vazquez%2C_Marzo_2005_-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Murgas_%28Vazquez%2C_Marzo_2005_-1%29.jpg/1280px-Murgas_%28Vazquez%2C_Marzo_2005_-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wikimedia Commons / CC BY 3.0 br",
+    "license": "CC BY 3.0 br",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMurgas_%28Vazquez%2C_Marzo_2005_-1%29.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "MarkusMark / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A046CupolaSPietro.jpg",
+    "description": "Città del Vaticano - Cupola della Basilica di S. Pietro"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Giovanni_Domenico_Tiepolo_-_Carnival_Scene_%28The_Minuet%29_-_WGA22379.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Giovanni_Domenico_Tiepolo_-_Carnival_Scene_%28The_Minuet%29_-_WGA22379.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Giovanni Domenico Tiepolo / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGiovanni_Domenico_Tiepolo_-_Carnival_Scene_%28The_Minuet%29_-_WGA22379.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/1280px-The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Harrison Schmitt / Apollo 17 / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Blue_Marble%2C_AS17-148-22727.jpg",
+    "description": "The Blue Marble, by Apollo 17, AS17-148-22727."
+   }
+  ],
+  "footage": [
+   {
+    "title": "Los amantes/la costurera",
+    "url": "https://archive.org/details/Lacosturera",
+    "year": 1996,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "MURGA 2008 Amberes - SPOT festival MURGA KICK OF",
+    "url": "https://archive.org/details/MURGA",
+    "year": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Vibrantly decorated silk tailcoats (frac) embroidered with neighborhood insignia",
+   "The shallow bass drum (bombo) played horizontally across the waist",
+   "Brass clash cymbals struck together in mid-air",
+   "Flurries of artificial aerosol foam snow against night street lights"
+  ],
+  "costume_notes": "Murgueros wear vibrant, jester-like outfits influenced by the Venice Carnival and Commedia dell'arte, alongside satirical appropriations of formal evening wear. In Buenos Aires, performers parade in hand-decorated silk tailcoats (frac), waistcoats, white gloves, top hats, and athletic sneakers—attire echoing enslaved people wearing aristocratic clothes in mockery of slaveholders. Montevideo pioneer José 'Pepino' Ministeri popularized the director's uniform of frock coat and sneakers. Uruguayan murga takes place on temporary open-air neighborhood stages called tablados with minimal scenery, while Argentine murga takes over urban avenues during street corsos, accompanied by jugglers, stilts, oversized flags, and celebratory spray-can snow battles.",
+  "setting_notes": "Traditionally staged during carnival season between late January and early March, murga today extends throughout the year into political protests, sports celebrations, neighborhood workshops, and street festivals. Its central thematic purpose is collective catharsis and social chronicle: groups compose suites of songs that satirize the preceding year's political and social events. During repressive regimes, such as the Uruguayan dictatorship of the 1970s and the Argentine military junta of 1976–1983, murga groups operated as vocal bastions of popular resistance, using subversive humor and community solidarity to challenge censorship.",
+  "map": {
+   "country": "Uruguay, Argentina",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "249 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 249,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "let's go",
+   "5-6-7-8",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "1 2 3 4 5 6",
+   "step by step",
+   "kanan",
+   "kiri"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "a hero video"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Murga",
+  "https://www.wikidata.org/wiki/Q1452181",
+  "https://es.wikipedia.org/wiki/Murga",
+  "https://fr.wikipedia.org/wiki/Murga_(musique)",
+  "https://pt.wikipedia.org/wiki/Murga",
+  "https://de.wikipedia.org/wiki/Murga"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "2fe90b69a8507793302973d1cd795cfcacbb6e581bd42040e091b55a3884bf4b",
+ "hero_checked": null
+}

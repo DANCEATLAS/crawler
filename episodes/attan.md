@@ -1,6 +1,6 @@
 # Attan — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Gather in a circle and take hands or prepare to revolve
 NARRATION: Step slowly in a circular path to the initial measured dohol beat
-NARRATION: Count it: 1-2.
+NARRATION: Count it: 3-2-1.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2.
+NARRATION: Count: 3-2-1.
 NARRATION: Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Step in circle to slow dohol beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring hands outward and clap inside the circle on the drumbeat
@@ -130,7 +130,7 @@ NARRATION: Step 4: Accelerate step speed and transition into multi-clap routines
 NARRATION: Drill: Extend arms outward
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2.
+NARRATION: Count-in: 3-2-1.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -181,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2.
+NARRATION: Count: 3-2-1.
 NARRATION: Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +196,7 @@ NARRATION: Drill: Practice 2 to 5 step sequences
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring hands outward and clap inside the circle on the drumbeat
@@ -207,7 +207,7 @@ NARRATION: Drill: Speed up footwork as tempo rises
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -227,7 +227,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2.
+NARRATION: Count-in: 3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large circle surrounding the musician, maintaining a continuous circular path
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -258,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2.
+NARRATION: Count: 3-2-1.
 NARRATION: Rhythm pattern: Consistent percussive pulse that starts slow and accelerates progressively.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -273,7 +273,7 @@ NARRATION: Drill: Practice full twists in place
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Spotting and twisting: Rapid turns using spotting techniques, often accentuated with handkerchiefs.
@@ -281,7 +281,7 @@ NARRATION: Drill: Add head snaps and hair flicks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -301,7 +301,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Seated circle upper-body and arm clapping routine following the rhythm without fast footwork. · For children: A joyful circle-clapping game where children step to a slow drum beat and clap on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2.
+NARRATION: Count-in: 3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large circle surrounding the musician, maintaining a continuous circular path
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -339,9 +339,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2
+Counting: 3-2-1
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: clap with the beat; put your left leg to the right side; right left left right; focus on the legs; 3 2 1; that's it; got it; now turn
+Cues: right left left right; focus on the legs; 3 2 1; that's it; got it; now turn; clap with the beat; put your left leg to the right side
 Common mistakes the studied teachers name: losing balance from too many spins
 
 Sources (3): https://en.wikipedia.org/wiki/Attan; https://www.wikidata.org/wiki/Q176076; https://de.wikipedia.org/wiki/Atan

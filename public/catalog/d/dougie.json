@@ -360,13 +360,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 11,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "posture",
     "label": "posture"
@@ -374,10 +370,6 @@
    {
     "key": "formation",
     "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "sound",
@@ -389,6 +381,8 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
@@ -444,9 +438,18 @@
    ],
    "steps": [
     {
-     "name": "The Dougie",
-     "counts": "1-2-3-4",
-     "description": "A hip-hop dance involving a side-to-side step with a dip and arm movement."
+     "name": "feet",
+     "counts": "5-6-7-8",
+     "description": "Step out right, step in left, step out right, step in left; Arms are loose at sides",
+     "t": "0:56",
+     "seconds": 56
+    },
+    {
+     "name": "arms",
+     "counts": "5-6-7-8",
+     "description": "Feet step out and dip; Arms push out to the side with each step",
+     "t": "3:25",
+     "seconds": 205
     }
    ],
    "cues": [
@@ -518,6 +521,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.4,
+    "from_s": 9,
+    "to_s": 489,
+    "asked_on": "2026-12-10",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -534,6 +549,6 @@
   "polished": false,
   "file": "episodes/dougie.json"
  },
- "fingerprint": "e05cc38c390cdc37",
- "updated": "2026-12-04"
+ "fingerprint": "79fd0d30147f3a31",
+ "updated": "2026-12-10"
 }

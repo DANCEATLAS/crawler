@@ -1,10 +1,10 @@
 {
  "slug": "mazur-dance",
- "qc_at": "2026-12-08T22:34:08Z",
+ "qc_at": "2026-12-10T01:15:13Z",
  "version": "v3.3",
  "judge_version": "j3",
- "publish_gate": "review",
- "qc_score": 0.0,
+ "publish_gate": "publish",
+ "qc_score": 9.6,
  "gates": [
   {
    "gate": "has_name",
@@ -78,8 +78,8 @@
   },
   {
    "gate": "not_duplicate",
-   "ok": false,
-   "detail": "{\"slug\": \"mazurka\", \"score\": 1.0}"
+   "ok": true,
+   "detail": ""
   },
   {
    "gate": "sacred_handled",
@@ -87,17 +87,28 @@
    "detail": "sacred=False cues=['spirit'] read=None"
   }
  ],
- "judge": null,
- "judge_reused": false,
- "duplicate_of": {
-  "slug": "mazurka",
-  "score": 1.0
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 9,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 10,
+  "verdict": "publish",
+  "notes": "The profile is exceptionally accurate, thoroughly adhering to the provided evidence claims, and correctly formats all required fields for a traditional European dance style."
  },
+ "judge_reused": false,
+ "duplicate_of": null,
  "is_sacred": false,
  "restriction": null,
  "reasons": [
-  "not_duplicate",
-  "no_judge"
+  "judge_score=9.6"
  ],
  "citation": {
   "claims": 7,

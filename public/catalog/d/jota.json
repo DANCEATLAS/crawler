@@ -148,6 +148,19 @@
    "checked_at": "2026-11-09T21:41:19Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "4NGkg7leVP8",
+    "title": "🎶👣Aprende una jota asturiana paso a paso",
+    "channel": "ALADANZA educación y tradición",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "flamenco",
    "sevillanas",
@@ -511,6 +524,101 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "FCrKNBHIt2U",
+   "url": "https://www.youtube.com/watch?v=FCrKNBHIt2U",
+   "title": "Easy Basque dance tutorial #5 -Fandango Jota",
+   "channel": "Wild West Ranch",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the Fandango Jota."
+    },
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "breakdown",
+     "note": "Breaks down the first step going right."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "breakdown",
+     "note": "Breaks down the tap-and-rock step with front and back views."
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "breakdown",
+     "note": "Breaks down pause turns."
+    },
+    {
+     "t": "2:05",
+     "seconds": 125,
+     "segment": "breakdown",
+     "note": "Breaks down the final 1-2-3 section."
+    },
+    {
+     "t": "4:10",
+     "seconds": 250,
+     "segment": "music_practice",
+     "note": "Performs the full dance sequence to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step cross",
+     "counts": "1-2-3",
+     "description": "Stepping and crossing going to the right or left."
+    },
+    {
+     "name": "Tap back step",
+     "counts": "1-2-3",
+     "description": "Tapping foot in front, rocking back, and doing 1-2-3 steps."
+    },
+    {
+     "name": "Pause turn",
+     "counts": "1-2-3",
+     "description": "Pausing on right and left then turning."
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "Tap in front of us, rock back",
+    "Pause right, pause left, and turn"
+   ],
+   "teacher_style": "The instructor demonstrates footwork methodically from both front and back angles while explaining counts and patterns step by step. She combines verbal breakdowns of complex transitions with slow demonstrations before executing movements to music.",
+   "distinctive_method": "Breaking down each section slowly while facing the camera first, then turning around to show the exact same footwork from behind.",
+   "what_works": [
+    "Showing both front and back views",
+    "Breaking down movements slowly before speeding up"
+   ],
+   "what_hinders": [
+    "Camera only shows feet and lower body during the tutorial"
+   ],
+   "evidence": [
+    {
+     "start_s": 6,
+     "end_s": 22,
+     "topic": "movement",
+     "observation": "Instructor demonstrates footwork facing forward from the lower leg down.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "upper body posture and arms",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -584,6 +692,6 @@
   "polished": false,
   "file": "episodes/jota.json"
  },
- "fingerprint": "8e6f459f571958f4",
- "updated": "2026-12-08"
+ "fingerprint": "104620f74fdcb326",
+ "updated": "2026-12-10"
 }

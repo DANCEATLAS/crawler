@@ -83,6 +83,19 @@
    "checked_at": "2026-11-14T17:41:27Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "eG_GPTcNnYE",
+    "title": "Tautoga 101 Series - Episode 1 (the basics) (Rotuma)",
+    "channel": "NZ Rotuman Fellowship Incorporated",
+    "level": "beginner",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "mak-sa-moa",
    "lakalaka",
@@ -291,23 +304,120 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "QiPEIupDjB8",
+   "url": "https://www.youtube.com/watch?v=QiPEIupDjB8",
+   "title": "Tautoga 101 Series - Episode 2 (Tautoga Breakdown) (Rotuma)",
+   "channel": "NZ Rotuman Fellowship Incorporated",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Introduction to Tautoga 101 mini series episode 2."
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "context",
+     "note": "Checklist of items needed for tautoga practice."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "context",
+     "note": "Instructors introduce the roles of the purotu."
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "context",
+     "note": "Explanation of positions and structure of the tautoga."
+    },
+    {
+     "t": "2:36",
+     "seconds": 156,
+     "segment": "context",
+     "note": "Explanation of the four types of songs in a tautoga."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Sua",
+     "counts": "various",
+     "description": "Slow in pace, repetitive chanting."
+    },
+    {
+     "name": "Tiap Hi'i",
+     "counts": "various",
+     "description": "Faster in pace, men start chanting while women sing."
+    },
+    {
+     "name": "Tiap Forau",
+     "counts": "various",
+     "description": "Upbeat, lines make their way from the back to the front."
+    }
+   ],
+   "cues": [
+    "Move together, move in sync",
+    "The tune is carried from the back to the front"
+   ],
+   "images": [
+    "Ha'e heta is known as the engine room"
+   ],
+   "teacher_style": "The instructors present structured educational slides detailing the history, roles, and types of songs within the Tautoga. They supplement the presentation with direct spoken explanations from a seated position, breaking down cultural components clearly.",
+   "distinctive_method": "Using detailed graphical slides outlining cultural roles, song types, and spatial layouts to teach the traditional context before physical practice.",
+   "what_works": [
+    "Clear visual slides breaking down song types and roles",
+    "Step-by-step structural explanations of formations"
+   ],
+   "what_hinders": [
+    "Lack of live physical demonstration of steps during the slide breakdowns"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 12,
+     "topic": "teaching",
+     "observation": "Title cards and introductory checklist displayed with voiceover.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "teaching",
+     "observation": "Two instructors seated at a table explaining the role of purotu.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "eG_GPTcNnYE",
    "url": "https://www.youtube.com/watch?v=eG_GPTcNnYE",
@@ -439,6 +549,6 @@
   "polished": false,
   "file": "episodes/tautoga.json"
  },
- "fingerprint": "b244d7abb000db8a",
- "updated": "2026-12-08"
+ "fingerprint": "027898f2649f1f98",
+ "updated": "2026-12-10"
 }

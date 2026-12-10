@@ -1,6 +1,6 @@
 # Lion Dance — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Ma Bu (Horse Stance): Low, wide stance for stability
 NARRATION: Step 2: Lion Walk: A rhythmic, heavy-footed step mimicking a predator
 NARRATION: Footwork from the sources: Heavy, deliberate steps; jumping between platforms (Jong) in advanced styles
 NARRATION: Drill: Static Ma Bu hold
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -144,6 +144,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual
+NARRATION: Teachers of this dance warn against: being out of sync and falling
+NARRATION: Teachers of this dance warn against: pushing from the back or arms instead of legs
+NARRATION: Teachers of this dance warn against: keeping legs back and risking kicking the partner
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements · For children: A 'follow the leader' game where children mimic the lion's curiosity
 MUSIC: silence
@@ -190,7 +193,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Bow: Lowering the head to show respect to elders or deities
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -213,6 +216,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual
+NARRATION: Teachers of this dance warn against: being out of sync and falling
+NARRATION: Teachers of this dance warn against: pushing from the back or arms instead of legs
+NARRATION: Teachers of this dance warn against: keeping legs back and risking kicking the partner
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements · For children: A 'follow the leader' game where children mimic the lion's curiosity
 MUSIC: silence
@@ -260,7 +266,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Blinking: Pulling internal strings to close the eyelids
 NARRATION: Step 2: The Bow: Lowering the head to show respect to elders or deities
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -283,6 +289,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual
+NARRATION: Teachers of this dance warn against: being out of sync and falling
+NARRATION: Teachers of this dance warn against: pushing from the back or arms instead of legs
+NARRATION: Teachers of this dance warn against: keeping legs back and risking kicking the partner
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements · For children: A 'follow the leader' game where children mimic the lion's curiosity
 MUSIC: silence
@@ -328,9 +337,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 50 tutorial(s) of the ritual-sacred family studied · videos studied: 50
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: prep jump is just a little jump; straight up like a rocket; make sure your legs are in sync
+Common mistakes the studied teachers name: being out of sync and falling; pushing from the back or arms instead of legs; keeping legs back and risking kicking the partner
 
 Sources (8): https://en.wikipedia.org/wiki/Lion_dance; https://www.wikidata.org/wiki/Q713866; https://es.wikipedia.org/wiki/Danza_del_león; https://fr.wikipedia.org/wiki/Danse_du_lion; https://pt.wikipedia.org/wiki/Dança_do_leão; https://de.wikipedia.org/wiki/Löwentanz; https://archive.org/details/chinesepapercutscatalogue; https://archive.org/details/19870404program

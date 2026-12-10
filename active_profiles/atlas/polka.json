@@ -1,13 +1,121 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex ballroom holds",
+          "Long durations of high-speed spinning"
+        ],
+        "counts": "1-&-2-hop!",
+        "duration_minutes": "15",
+        "game_version": "The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid rotations",
+          "High-speed tempos"
+        ],
+        "counts": "1-&-2 (Step-Close-Step), pausing on the '&' instead of hopping.",
+        "seated_version": "Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm.",
+        "standing_version": "Perform the chassis step without the hop to reduce impact on joints; use a chair for balance if needed.",
+        "tempo_and_range": "Reduce tempo to 80-90 bpm; keep steps small and within the frame of the body."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Basic Chassis: Mastering the step-close-step sequence without the hop.",
+          "source": "https://fr.wikipedia.org/wiki/Polka_(danse)"
+        },
+        {
+          "description": "The Sursaut: Adding the hop on the same foot to complete the polka step.",
+          "source": "https://fr.wikipedia.org/wiki/Polka_(danse)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Rotating couple dance in a circular path.",
+          "source": "https://en.wikipedia.org/wiki/Polka"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Standard ballroom hold (closed position) for couples; in folk variants, hands may be on hips or clapping.",
+      "difficulty": "intermediate",
+      "footwork": "Three quick steps followed by a hop; steps are small and 'half-sized' (půlka).",
+      "formation_and_space": "Couples travel counter-clockwise around the dance floor in a circular path.",
+      "hips_and_torso": "Torso remains relatively stable while the legs and feet execute rapid, sharp movements.",
+      "levels_and_jumps": "Low to medium; the 'hop' is a small lift rather than a high jump.",
+      "partnering": "Close partner hold; the leader guides the rotation and direction of travel.",
+      "posture": "Upright and formal in ballroom versions; more relaxed and grounded with slight knee flexion in folk versions.",
+      "signature_moves": [
+        {
+          "description": "A chassis step (step-close-step) followed by a hop.",
+          "name": "The Polka Step"
+        },
+        {
+          "description": "A full 360-degree turn executed over two measures of music.",
+          "name": "The Rotation"
+        }
+      ],
+      "tempo_feel": "Varies from the 'Polka Franze' (80 bpm) to the 'Schnellpolka' (160 bpm).",
+      "what_to_avoid": "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples."
+    },
+    "music_profile": {
+      "instruments": [
+        "Accordion",
+        "Trumpet",
+        "Tuba",
+        "Clarinet",
+        "Fiddle",
+        "Concertina"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "energetic",
+        "festive",
+        "bright",
+        "rhythmic",
+        "jocose"
+      ],
+      "musical_form": "Four-theme structure (1A, 1B, Trio, Intrada)",
+      "reference_recordings": [
+        {
+          "artist": "Johann Strauss II",
+          "title": "Tritsch-Tratsch-Polka"
+        },
+        {
+          "artist": "Frankie Yankovic",
+          "title": "Beer Barrel Polka"
+        },
+        {
+          "artist": "Chiquinha Gonzaga",
+          "title": "Atraente"
+        }
+      ],
+      "rhythm_pattern": "Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass.",
+      "sound_description": "A driving, repetitive 2/4 beat with a bright melodic line usually carried by an accordion or brass. The bass provides a steady 'one-two' pulse while the melody features rapid, articulated runs.",
+      "tempo_bpm": "120",
+      "vocal_style": "Often accompanied by 'chastushkas' (short folk verses) or lyrics praising local life/warriors."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward or sideways with the leading foot (Count 1)",
+        "Close the trailing foot to the leading foot (Count &)",
+        "Step forward or sideways again with the leading foot (Count 2)",
+        "Perform a small hop or lift on the leading foot while bringing the other leg through (Count &)"
+      ],
+      "formation": "Rotating couples moving in a circle (Line of Dance)",
+      "level_notes": "Beginners should focus on the 'step-close-step' chassis before adding the hop. Maintaining a consistent 2/4 pulse is more important than speed initially.",
+      "rhythm": "2/4 time, typically 'step-close-step-hop'"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "440aa1bdfe2e70d3891c94f19a29853047cbc9ad4fb995fcc2e14ecdfc9ac4b6",
+  "fingerprint": "66a165e5c29a12ab5a9a90faf9451205372bc952e3247254016b35b42c9f8c32",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +123,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: How does the 'hop' placement (before vs. after the chassis) affect the weight distribution in different European variants? Evidence needed: https://de.wikipedia.org/wiki/Polka"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +140,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific differences in foot placement between the 'Chicago Push' and the 'Slovenian-style' polka? Evidence needed: https://en.wikipedia.org/wiki/Polka"
     ]
   },
   "id": "atlas:polka",
@@ -45,8 +152,27 @@
   ],
   "music_options": [],
   "name": "Polka",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3ab9479d8942c585",
+      "next_evidence": "https://en.wikipedia.org/wiki/Polka",
+      "question": "What are the specific differences in foot placement between the 'Chicago Push' and the 'Slovenian-style' polka?",
+      "source": "https://en.wikipedia.org/wiki/Polka",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention these styles exist but do not detail the technical footwork variations required for interactive teaching."
+    },
+    {
+      "domain": "research",
+      "id": "226f934d337fe6b6",
+      "next_evidence": "https://de.wikipedia.org/wiki/Polka",
+      "question": "How does the 'hop' placement (before vs. after the chassis) affect the weight distribution in different European variants?",
+      "source": "https://de.wikipedia.org/wiki/Polka",
+      "status": "candidate_unreviewed",
+      "why_needed": "German sources note the hop is at the end, while others imply it starts the sequence; this is critical for sensor-based feedback."
+    }
+  ],
+  "research_file": "research_results/polka.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +184,13 @@
   "slug": "polka",
   "sources": [
     "https://en.wikipedia.org/wiki/Polka",
-    "Source: Polka on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Polka"
+    "https://www.wikidata.org/wiki/Q153071",
+    "https://es.wikipedia.org/wiki/Polca",
+    "https://fr.wikipedia.org/wiki/Polka_(danse)",
+    "https://pt.wikipedia.org/wiki/Polca",
+    "https://de.wikipedia.org/wiki/Polka",
+    "https://archive.org/details/danceman235",
+    "https://archive.org/details/concertinahowtop00devi"
   ],
   "state": "researching",
   "video_evidence": []

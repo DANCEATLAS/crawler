@@ -1,6 +1,6 @@
 # modern dance in the United States — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed); licensed reference footage
 
@@ -343,7 +343,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
 Counting: count the Variable bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
+Cues: split your legs; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; keep your feet pointed; use your core; lean your body back; side to side
 
 Sources (2): https://en.wikipedia.org/wiki/Modern_dance_in_the_United_States; https://www.wikidata.org/wiki/Q6888966

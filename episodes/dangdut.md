@@ -1,6 +1,6 @@
 # dangdut — episode pack
 
-*Status: draft · built 2026-12-08 · judge 8.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 8.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
@@ -297,9 +297,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
+Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
 
 Sources (4): https://en.wikipedia.org/wiki/Dangdut; https://www.wikidata.org/wiki/Q1159539; https://fr.wikipedia.org/wiki/Dangdut; https://de.wikipedia.org/wiki/Dangdut

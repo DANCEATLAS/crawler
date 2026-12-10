@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
-  "one_witness": 8,
-  "missing": 20
+  "held": 4,
+  "one_witness": 10,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Candombe",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -49,7 +53,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Maro Folk, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +72,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Movimiento base / Estribillo",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Maro Folk",
+     "lesson": "Hw3vGjJHGSc"
+    },
+    {
+     "step": "El encuentro",
+     "counts": "1-2-3-4",
+     "teacher": "Maro Folk",
+     "lesson": "Hw3vGjJHGSc"
+    },
+    {
+     "step": "Recorro la calle",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Maro Folk",
+     "lesson": "Hw3vGjJHGSc"
+    }
+   ],
+   "witnesses": [
+    "the teacher Maro Folk, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -115,10 +148,187 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Hugo Fattoruso",
+     "musicbrainz": "2d2152cc-8acd-43d7-a243-556c2f58b366",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Rubén Rada",
+     "musicbrainz": "5b032b22-6131-44c8-bccc-aae7006eec3a",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Afrocandombe",
+     "musicbrainz": "4b96b902-cd2b-4b9b-8fde-07aad6d21ca4",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Alfonso Bekes",
+     "musicbrainz": "74d0e190-e739-47c0-b4eb-b2af3a93b9d1",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Candombe de la Estación",
+     "musicbrainz": "a10b39e1-8265-4263-bf9f-85d91dab07ad",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Chichito Cabral",
+     "musicbrainz": "d211dd23-32bf-4498-9963-714c4bb67ce1",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Cruzando el Charco",
+     "musicbrainz": "a43cf96b-e149-4445-ac67-5aaad2b372e8",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Cumpa Música",
+     "musicbrainz": "0bddf53a-44ac-45d9-b181-dd6ffc354046",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Fernando Damián Núñez",
+     "musicbrainz": "fdd2bb6f-5358-4a83-bf39-ebf40335f319",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Fernando “Lobo” Núñez",
+     "musicbrainz": "d094fda4-c86e-42cf-9f92-b19c70a648aa",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Ladrones de Gallinas",
+     "musicbrainz": "3dc9d27a-c9d5-47d0-9b38-7a88937d128b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Los Nocheros",
+     "musicbrainz": "28d213ce-d892-4236-82c8-fc19181ad1b1",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Nova Candombe",
+     "musicbrainz": "ef627d80-6df5-437c-a4c1-3f016abdbbe2",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Osvaldo Fattoruso",
+     "musicbrainz": "2a6b3cb9-9bf1-456f-aaf7-f1384e5f10ac",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Raíces",
+     "musicbrainz": "8381baf3-b38d-4090-bbc1-cbe47627914a",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Alegre caballero",
+     "by": "Ruben Rada",
+     "year": "2002",
+     "wikidata": "Q106541056",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Quién va a cantar",
+     "by": "Ruben Rada",
+     "year": "2000",
+     "wikidata": "Q106860540",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "15 canciones en el tiempo",
+     "by": "Ruben Rada",
+     "year": "2003",
+     "wikidata": "Q97125341",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Adar Nebur",
+     "by": "Ruben Rada",
+     "year": "1984",
+     "wikidata": "Q97125296",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Botija de mi país",
+     "by": "Ruben Rada",
+     "year": "1987",
+     "wikidata": "Q97125307",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Buenos tiempos",
+     "by": "Ruben Rada",
+     "year": "2001",
+     "wikidata": "Q97125333",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Concierto por la vida",
+     "by": "Ruben Rada",
+     "year": "1994",
+     "wikidata": "Q97125319",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "En familia",
+     "by": "Ruben Rada",
+     "year": "1983",
+     "wikidata": "Q97125294",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La Rada",
+     "by": "Ruben Rada",
+     "year": "1981",
+     "wikidata": "Q97125299",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La cosa se pone negra",
+     "by": "Ruben Rada",
+     "year": "1983",
+     "wikidata": "Q97125298",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "held",
@@ -138,7 +348,7 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 1
   }
  },
  "teaching": {
@@ -167,5 +377,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-10"
 }

@@ -1,6 +1,6 @@
 # Grizzly Bear — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
@@ -340,9 +340,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 146 tutorial(s) of the street-urban family studied · videos studied: 146
+Source: 148 tutorial(s) of the street-urban family studied · videos studied: 148
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; here we go; anchor in place; lock your arms; dab; side step
+Cues: one two three four; 5-6-7-8; bend your knees; cross; dab; drop; one and two; step touch; anchor in place; here we go; lock your arms; apri sinistra
 
 Sources (6): https://en.wikipedia.org/wiki/Grizzly_Bear_(dance); https://www.wikidata.org/wiki/Q5609781; https://fr.wikipedia.org/wiki/Pas_de_l'ours; https://archive.org/details/cu31924030998680; https://archive.org/details/rockymountainwo02millgoog; https://archive.org/details/rockymountainwo00unkngoog

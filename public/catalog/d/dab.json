@@ -127,6 +127,17 @@
   "tradition_status": "living",
   "tutorials": [
    {
+    "youtube_id": "gLBJwpGVJFs",
+    "title": "DAB DANCE TUTORIAL | NikiNSammy",
+    "channel": "NikiNSammy",
+    "level": "general",
+    "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "AXQvMDfDg1U",
     "title": "HOW TO DAB DANCE TUTORIAL | @6BillionPeople",
     "channel": "MarQuis Trill",
@@ -474,6 +485,111 @@
    }
   },
   {
+   "youtube_id": "UqoszwFlXq8",
+   "url": "https://www.youtube.com/watch?v=UqoszwFlXq8",
+   "title": "How To Dab Dance For Dummies (Instructional Video)",
+   "channel": "Jamal The Creative",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Instructor introduces himself and his assistant Helen"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "warmup",
+     "note": "Step 1 stretching legs and arms"
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "breakdown",
+     "note": "Step 2 demonstrating arm movements"
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "Step 3 combining head and arm movements"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "follow_along",
+     "note": "Assistant demonstrates the dab"
+    },
+    {
+     "t": "2:42",
+     "seconds": 162,
+     "segment": "music_practice",
+     "note": "Dancing to music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Stretch",
+     "description": "Stretching legs and arms to warm up"
+    },
+    {
+     "name": "Arm movement",
+     "description": "Checking armpit or blocking sun rays"
+    },
+    {
+     "name": "Head butt",
+     "description": "Dropping the head into the crook of the arm"
+    }
+   ],
+   "cues": [
+    "Stretch",
+    "There you go",
+    "Switch arms"
+   ],
+   "images": [
+    "Look at your armpit",
+    "Block the sun rays out of your face",
+    "Feel sick, maybe like a sneeze"
+   ],
+   "teacher_style": "The instructor uses humor and an assistant to guide beginners through step-by-step movements in a relaxed, conversational manner. He breaks down the routine into manageable exercises while maintaining an upbeat and engaging tone.",
+   "distinctive_method": "Breaking down a viral dance gesture into comedic warm-up steps like checking an armpit or blocking the sun.",
+   "what_works": [
+    "Clear step-by-step numbering",
+    "Demonstration by both instructor and assistant"
+   ],
+   "what_hinders": [
+    "Lack of count-in or rhythm counting"
+   ],
+   "evidence": [
+    {
+     "start_s": 24,
+     "end_s": 46,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates leg and arm stretches while explaining warm-up exercises",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact muscle engagement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 53,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Assistant demonstrates looking at her armpit",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "gLBJwpGVJFs",
    "url": "https://www.youtube.com/watch?v=gLBJwpGVJFs",
    "title": "DAB DANCE TUTORIAL | NikiNSammy",
@@ -648,6 +764,6 @@
   "polished": false,
   "file": "episodes/dab.json"
  },
- "fingerprint": "96ddef04c1841c35",
- "updated": "2026-12-08"
+ "fingerprint": "7e239310caa5e1d5",
+ "updated": "2026-12-10"
 }

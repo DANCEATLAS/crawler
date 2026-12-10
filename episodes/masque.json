@@ -2,7 +2,7 @@
  "slug": "masque",
  "name": "Masque",
  "pack_version": "e2",
- "built_at": "2026-12-08T23:40:51Z",
+ "built_at": "2026-12-10T02:10:10Z",
  "researched_at": "2026-12-08T22:07:03Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Masque. 16th to 17th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (AEy3s75Plbk)",
      "Title card: Masque · England · 16th to 17th century"
     ],
     "music": "theme (30 s)"
@@ -112,7 +112,7 @@
      "Watch for Main Dance, Unmasking."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (AEy3s75Plbk)",
      "Captions name each signature move as it appears",
      "Formation: Processional entry descending from a raised stage into a central hall, expanding into social ballroom dancing."
     ],
@@ -703,7 +703,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "AEy3s75Plbk",
+   "checked_by_vision_model": false,
+   "title": "PLUS ULTRA - My Hero Academia at AX Masquerade 2019"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -738,8 +742,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "42 tutorial(s) of the classical-court family studied",
-  "videos_studied": 42,
+  "source": "46 tutorial(s) of the classical-court family studied",
+  "videos_studied": 46,
   "counting": "count the Binary meter transitioning to ternary meter bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -748,18 +752,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "one two",
-   "sindhet",
    "shoulders down",
-   "1",
-   "2",
-   "3",
-   "4",
-   "5",
-   "6",
-   "add the legs",
-   "use your back",
-   "reach to the wall"
+   "sindhet",
+   "one two",
+   "pull that belly button in",
+   "lift the chest",
+   "breathe inhale up",
+   "soft knees",
+   "1 2 3 start",
+   "keep your chin lifted",
+   "squeeze your butts and guts",
+   "keep your eye line forward",
+   "tumpang tali sembahan"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -777,7 +781,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -792,6 +796,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6d94ba4d2fd14519999917654930298710a9d2b1aaa0ecf414a8a7558c4f9f76",
- "hero_checked": null
+ "input_fingerprint": "cebc9041fe5391efd59dc395d59a608e52e7475fe1a45b73a2e16fbaec520237",
+ "hero_checked": "fail"
 }

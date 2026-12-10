@@ -1,6 +1,6 @@
 # Ndombolo — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -76,7 +76,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Pelvic oscillations
 NARRATION: Rapid leg maneuvers
-NARRATION: Count it: forwards, left, backwards, right.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: forwards, left, backwards, right.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -120,7 +120,7 @@ NARRATION: Drill: Upper body alignment drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: forwards, left, backwards, right · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Équerre (square) posture
@@ -128,7 +128,7 @@ NARRATION: Step 4: 180-degree body rotations
 NARRATION: Drill: Basic weight shifting
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: forwards, left, backwards, right · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,16 +140,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: obscene or overly provocative pelvic movements that drew government bans
+NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
 NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
-NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: forwards, left, backwards, right.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: forwards, left, backwards, right.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -193,7 +193,7 @@ NARRATION: Drill: Équerre geometry practice
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: forwards, left, backwards, right · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Équerre (Square): A choreographic posture creating a specific geometric body shape resembling a table.
@@ -202,7 +202,7 @@ NARRATION: Drill: Controlled leg isolation drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: forwards, left, backwards, right · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,16 +214,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: obscene or overly provocative pelvic movements that drew government bans
+NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
 NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
-NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: forwards, left, backwards, right.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: stage performances and group dance configurations in Kinshasa clubs
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: forwards, left, backwards, right.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -268,7 +268,7 @@ NARRATION: Drill: Rotation coordination drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: forwards, left, backwards, right · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Équerre (Square): A choreographic posture creating a specific geometric body shape resembling a table.
@@ -277,7 +277,7 @@ NARRATION: Drill: Full tempo sebene combination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: forwards, left, backwards, right · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -289,16 +289,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: obscene or overly provocative pelvic movements that drew government bans
+NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
 NARRATION: Teachers of this dance warn against: moving legs incorrectly during hip rotation instead of keeping the lower body stable
 NARRATION: Teachers of this dance warn against: confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
-NARRATION: Teachers of this dance warn against: dancing with straight legs, which makes it difficult to move the waist
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body version focusing on arm placements and torso undulations. · For children: A rhythm-following game focusing on geometric shapes like the square and playful animal-inspired postures. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: forwards, left, backwards, right.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: stage performances and group dance configurations in Kinshasa clubs
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: forwards, left, backwards, right
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
-Cues: forwards left backwards right; bend your knees; place your hands on your hips; keep your legs bent; engage your glutes; hit each point; bend and lean forward; same leg same arm; we never stay up
-Common mistakes the studied teachers name: moving legs incorrectly during hip rotation instead of keeping the lower body stable; confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes; dancing with straight legs, which makes it difficult to move the waist
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: keep your legs bent; engage your glutes; hit each point; bend and lean forward; same leg same arm; we never stay up; forwards left backwards right; bend your knees; place your hands on your hips
+Common mistakes the studied teachers name: dancing with straight legs, which makes it difficult to move the waist; moving legs incorrectly during hip rotation instead of keeping the lower body stable; confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 
 Sources (4): https://en.wikipedia.org/wiki/Ndombolo; https://www.wikidata.org/wiki/Q3337494; https://fr.wikipedia.org/wiki/Ndombolo; https://es.wikipedia.org/wiki/Ndombolo

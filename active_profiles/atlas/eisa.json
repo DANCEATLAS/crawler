@@ -1,13 +1,80 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Vigorous striking motions using bachi (drumsticks) or hands, often extending the arms fully",
+      "difficulty": "intermediate",
+      "footwork": "High-stepping marches, rhythmic stomps, and coordinated pivots",
+      "formation_and_space": "Linear parades or large circular formations; requires significant space for drum swinging",
+      "hips_and_torso": "Torso rotates to power the drum strikes; hips remain stable during footwork",
+      "levels_and_jumps": "Mostly low to medium levels; occasional small hops during transitions",
+      "partnering": "None; group synchronization is the focus",
+      "posture": "Grounded and athletic; knees often bent with a low center of gravity during drum strikes",
+      "signature_moves": [
+        {
+          "description": "A synchronized overhead or side strike of the drum accompanied by a shout",
+          "name": "Drum Strike"
+        },
+        {
+          "description": "Sharp, linear blocks and punches integrated into the dance sequence",
+          "name": "Karate-Eisa"
+        }
+      ],
+      "tempo_feel": "Varies from unhurried and solemn to fast and explosive",
+      "what_to_avoid": "Avoid casual or disrespectful behavior if performing in a community Obon context; ensure proper drum harness fit to prevent back strain"
+    },
+    "music_profile": {
+      "instruments": [
+        "Sanshin",
+        "Ōdaiko",
+        "Shimedaiko",
+        "Paarankuu",
+        "Yotsutake",
+        "Hand gongs"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "percussive",
+        "energetic",
+        "ancestral",
+        "celebratory"
+      ],
+      "musical_form": "Strophic songs often beginning with traditional chants and transitioning into faster folk or pop melodies",
+      "reference_recordings": [
+        {
+          "artist": "Hidekatsu",
+          "title": "Mirukumunari"
+        }
+      ],
+      "rhythm_pattern": "Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies",
+      "sound_description": "A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting.",
+      "tempo_bpm": "80-140",
+      "vocal_style": "Chanted nembutsu or folk singing with rhythmic exclamations (kakegoe)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hold the drum (ōdaiko, shimedaiko, or paarankuu) according to its specific grip",
+        "Execute the basic rhythmic strike while maintaining a wide, grounded stance",
+        "Perform high-knee marches in synchronization with the drum beat",
+        "Execute a 360-degree turn while continuing to strike the drum",
+        "Coordinate rhythmic vocal shouts (kakegoe) with the drum strikes"
+      ],
+      "formation": "Doubled lines or circles",
+      "level_notes": "Beginners usually start with the paarankuu (small hand drum) before moving to larger drums.",
+      "rhythm": "Varies by style; typically mid-tempo for Taiko Eisa and fast for Drumless Eisa"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "08deb2d38cb0fe6312f69110c10fffc28892ec25569d489832ab57d7d526c627",
+  "fingerprint": "3420274a898b512819d0ac189b9dc0bbd25a18a607dc773f2bac61893fc9760d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +82,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'screening criteria' used in the Zentō Eisa Contest that define 'correct' modern technique? Evidence needed: https://en.wikipedia.org/wiki/Eisa_(dance)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +99,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific differences in footwork between the 'unhurried' Paarankuu Eisa and the 'fast' Drumless Eisa? Evidence needed: https://en.wikipedia.org/wiki/Eisa_(dance)"
     ]
   },
   "id": "atlas:eisa",
@@ -45,8 +111,27 @@
   ],
   "music_options": [],
   "name": "Eisa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "f7cc9c5df09c5694",
+      "next_evidence": "https://en.wikipedia.org/wiki/Eisa_(dance)",
+      "question": "What are the specific differences in footwork between the 'unhurried' Paarankuu Eisa and the 'fast' Drumless Eisa?",
+      "source": "https://en.wikipedia.org/wiki/Eisa_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention tempo differences but do not detail if the step patterns change or just the speed."
+    },
+    {
+      "domain": "research",
+      "id": "2a630d43a5652a90",
+      "next_evidence": "https://en.wikipedia.org/wiki/Eisa_(dance)",
+      "question": "What are the specific 'screening criteria' used in the Zentō Eisa Contest that define 'correct' modern technique?",
+      "source": "https://en.wikipedia.org/wiki/Eisa_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate feedback in an interactive setting, the technical standards established by the 1956 contest are essential."
+    }
+  ],
+  "research_file": "research_results/eisa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +143,9 @@
   "slug": "eisa",
   "sources": [
     "https://en.wikipedia.org/wiki/Eisa_(dance)",
-    "https://www.mlit.go.jp/tagengo-db/en/R2-00914.html"
+    "https://www.wikidata.org/wiki/Q795532",
+    "https://fr.wikipedia.org/wiki/Eisa_(danse)"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

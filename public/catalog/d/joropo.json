@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "joropo",
  "name": "Joropo",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "VE"
@@ -11,7 +11,10 @@
   "slug": "joropo",
   "name": "Joropo",
   "country": "Venezuela",
+  "country_code": "VE",
+  "flag_emoji": "🇻🇪",
   "region": "South America",
+  "family": "folk-circle",
   "era": "1882",
   "tagline": "Venezuelan and Colombian plains — harp, cuatro, maracas, and a heel-toe stomp built for hard ground.",
   "profile": "The joropo, better known as Música Llanera, is a musical style resembling the fandango, and an accompanying dance. It originated in the Llanos of Colombia and Venezuela 300 years ago and it has African, European and Native South American influences. There are different joropo variants: tuyero, oriental, and llanero. It is a fundamental genre of Venezuelan música criolla. It is also the most popular \"folk rhythm\": the well-known song \"Alma Llanera\" is a joropo, considered the unofficial national anthem of Venezuela. In 1882 it became Venezuela's national dance and music.",
@@ -20,7 +23,11 @@
    "ホローポ",
    "호로포",
    "Хоропо",
-   "霍羅波"
+   "霍羅波",
+   "Musica llanera",
+   "Joropo llanero",
+   "Golpe llanero",
+   "Parranda"
   ],
   "related": [
    "fandango",
@@ -31,11 +38,17 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Joropo",
-   "Source: Joropo on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Joropo"
+   "Source: Joropo on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Joropo",
+   "https://www.wikidata.org/wiki/Q1202208",
+   "https://es.wikipedia.org/wiki/Joropo",
+   "https://fr.wikipedia.org/wiki/Joropo",
+   "https://de.wikipedia.org/wiki/Joropo",
+   "https://it.wikipedia.org/wiki/Joropo",
+   "https://ich.unesco.org/en/RL/02092"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Joropo",
   "wikidata_qid": "Q1202208",
-  "unesco": false,
+  "unesco": true,
   "hero_video_youtube_id": "uRP19qEfEQI",
   "video_stack": [
    {
@@ -120,6 +133,84 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-10T01:11:17Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Joropo originated approximately 300 years ago in the Llanos (plains) of Venezuela and Colombia, emerging from a transculturation process between Spanish missionaries, African rhythmic influences, and Indigenous sensibilities. Historically, the term 'joropo' referred to a festive social gathering or party rather than a specific rhythm. By the 18th century, the llaneros (plainsmen) adopted the word to replace 'fandango,' which had previously described their celebrations. In 1882, it was officially designated as Venezuela's national dance, and its most famous composition, 'Alma Llanera,' serves as the country's unofficial national anthem. In 2025, UNESCO recognized the Venezuelan joropo on the Representative List of the Intangible Cultural Heritage of Humanity.\n\nThe dance is a dialogue of skill and gallantry. It typically begins with the 'valsiao,' a waltz-like sequence where the couple moves in a closed position. As the music intensifies, the partners transition to the 'escobillao' and 'zapateo.' The man takes the lead, initiating figures that the woman follows with precision. The most striking visual element is the contrast in footwork: the man performs the zapateo, a vigorous stomping that often mimics the sound of a galloping horse, while the woman performs the escobillao, a rapid, sweeping motion where the feet slide across the floor as if brushing it. These movements are performed with the torso held relatively steady, focusing the energy in the lower body.\n\nMusically, joropo is defined by its use of hemiola—the constant tension between 3/4 and 6/8 time signatures. The traditional ensemble, known as the 'conjunto llanero,' consists of the llanera harp (with nylon strings), the cuatro (a small four-stringed guitar), and maracas. In regional variants like the Joropo Tuyero (Central), the harp uses metal strings for a sharper sound, and the singer often doubles as the maraquero. The lyrics are deeply rooted in the plains experience, featuring 'contrapunteos' (improvised vocal duels) that describe cattle ranching, local heroism, and the vast natural landscape. Today, the tradition is preserved through both oral transmission in rural communities and formal instruction in joropo schools for children.",
+  "album_candidates": [
+   {
+    "title": "Alma Llanera",
+    "artist": "Pedro Elias Gutierrez",
+    "source": "https://en.wikipedia.org/wiki/Joropo",
+    "verified": false
+   },
+   {
+    "title": "Ay Mi Llanura",
+    "artist": "Arnulfo Briceño",
+    "source": "https://en.wikipedia.org/wiki/Joropo",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Interpretaci%C3%B3n_de_Joropo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Interpretaci%C3%B3n_de_Joropo.jpg/1280px-Interpretaci%C3%B3n_de_Joropo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "attribution": "Guillermo Ramos Flamerich / Wikimedia Commons / CC BY 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AInterpretaci%C3%B3n_de_Joropo.jpg",
+    "description": "Interpretation of Joropo. Taken in a public presentation of Vidal Colmenares, Caracas, Venezuela."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Dario_Robayo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Dario_Robayo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 844,
+    "height": 1074,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Dario.robayo / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADario_Robayo.jpg",
+    "description": "Dario Robayo (Dario Robards) playing the harp, folk instrument of the Colombian-Venezuelan llanos."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Carbusk2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Carbusk2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1182,
+    "height": 1637,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Haroldarmitage / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACarbusk2.jpg",
+    "description": "Street musicians in Caracas, Venezuela, play joropo (a music genre) on the arpa llanera (Llanos harp) and other instruments."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Joropo_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Joropo_Miami.jpg/1280px-Joropo_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3672,
+    "height": 2066,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Ven-Lib / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJoropo_Miami.jpg",
+    "description": "Joropo presentation in Miami, Florida by Jesús Zambrano"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Image_2024-11-02_at_6.37.51_AM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Image_2024-11-02_at_6.37.51_AM.jpg/1280px-Image_2024-11-02_at_6.37.51_AM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4160,
+    "height": 2821,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Eder09 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AImage_2024-11-02_at_6.37.51_AM.jpg",
+    "description": "La imagen muestra a una pareja de jóvenes bailando joropo, un baile tradicional de los Llanos en Colombia y Venezuela. Él lleva un traje oscuro típico de la región llanera, con sombrero, mientras que ella viste un vestido brillante verde turquesa con vuelo, que se levanta mientras giran. Están en un espacio al aire libre decorado con banderines de colores, lo que sugiere que es un evento o festiva"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -135,6 +226,294 @@
    "cuban-rumba",
    "bolero"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Joropo traces its roots to the 17th and 18th centuries, evolving from Spanish fandangos and Andalusian melodies brought by Jesuit missionaries. These European forms merged with African rhythmic structures and Indigenous maraca techniques. The first recorded mention dates to April 10, 1749, when Governor Luis Francisco de Castellanos prohibited the 'joropo escobillado' due to its physical contact. Over time, it transitioned from a rural 'parranda' or party into a codified national symbol, officially recognized in Venezuela in 1882 and in Colombia as Cultural Heritage of the Nation in 2025.",
+   "how_it_is_danced": "The dance is performed by couples in two primary positions: 'punta de soga' (holding hands at a distance) and 'valseo' (waltz position). It begins with a slow or fast waltz step (valsiao) where feet slide smoothly without lifting. When the harpist performs a 'repique' (a rhythmic flourish), the man begins the zapateo, a vigorous stomping. Simultaneously, the woman performs the escobillao, a rapid back-and-forth sweeping motion with the feet. The man leads the figures, including hand turns and waltz rotations, while the woman follows his cues with elegance and agility.",
+   "music_and_instruments": "The core ensemble includes the llanera harp or bandola for melody, the cuatro for percussive harmonic accompaniment, and maracas. The music utilizes polyrhythmic patterns, specifically hemiola (alternating 3/4 and 6/8 meters). In the Joropo Tuyero (Central), a metal-stringed harp is used, and the ensemble is reduced to just the 'arpisto' and a singer-maraquero. Eastern variants may include the mandolin, violin, or a small accordion called the 'cuereta.'",
+   "costume_and_setting": "While specific costumes are not detailed in the primary sources, the dance is traditionally performed in the 'Llanos' (plains) during social events, family celebrations, and religious festivals. In modern contexts, it is featured in major competitions like the International Joropo Tournament in Villavicencio. The setting is often a 'parranda' where music, dance, and food are shared among the community.",
+   "occasions_and_meaning": "Joropo represents the 'Llanero' spirit and serves as an oral chronicle of the plains. It is played year-round for both spontaneous and planned events. The lyrics often tell stories of love, nature, and daily life. It is a source of regional pride and identity, strengthening community bonds through shared celebration. In Colombia, May 24 is celebrated as National Joropo Day.",
+   "notable_figures": "Key figures include Pedro Elias Gutierrez, composer of 'Alma Llanera'; Arnulfo Briceño, who wrote 'Ay Mi Llanura'; and Jose Antonio Oquendo (nicknamed 'Quirpa'), a 19th-century harpist. Modern innovators include Aldemaro Romero, who pioneered the orchestration of joropo for symphony orchestras, and David Parales Bello, who reintroduced the harp to Colombian joropo in the 1960s.",
+   "regional_variants": "Major variants include: 1. Llanero (the plains of both nations); 2. Tuyero/Central (Aragua and Miranda, featuring metal-stringed harps); 3. Oriental (Sucre and Nueva Esparta, using mandolin and accordion); 4. Guayanés (Ciudad Bolívar, using metal-stringed mandolin); 5. Larense/Golpe Tocuyano (Lara state, using various stringed instruments and the tambora drum).",
+   "lineage": "Joropo is a descendant of the Spanish fandango and is closely related to other ternary Caribbean genres like the Mexican son jarocho and son huasteco, as well as the Panamanian mejorana."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Valsiao: A sliding waltz step performed in a closed embrace.",
+    "Escobillao: A sweeping motion where the woman slides her feet back and forth as if brushing the floor.",
+    "Zapateo: Vigorous rhythmic stomping performed by the man in response to the harp's flourish.",
+    "Hand Turns: Coordinated turns while maintaining the couple's connection."
+   ],
+   "rhythm": "Polyrhythmic hemiola (alternating 3/4 and 6/8)",
+   "formation": "Couples in a circle or scattered across the floor",
+   "level_notes": "Requires high cardiovascular endurance and precise rhythmic timing between partners."
+  },
+  "claims": [
+   {
+    "text": "Joropo originated in the Llanos of Colombia and Venezuela approximately 300 years ago.",
+    "source": "https://en.wikipedia.org/wiki/Joropo"
+   },
+   {
+    "text": "In 1882, joropo was established as the national dance and music of Venezuela.",
+    "source": "https://en.wikipedia.org/wiki/Joropo"
+   },
+   {
+    "text": "The dance was banned in 1749 by the Governor of Venezuela due to its physical movements.",
+    "source": "https://es.wikipedia.org/wiki/Joropo"
+   },
+   {
+    "text": "The man performs the zapateo while the woman performs the escobillao.",
+    "source": "https://es.wikipedia.org/wiki/Joropo"
+   },
+   {
+    "text": "The music is characterized by the use of hemiola, alternating 3/4 and 6/8 meters.",
+    "source": "https://en.wikipedia.org/wiki/Joropo"
+   },
+   {
+    "text": "The song 'Alma Llanera' is considered the unofficial national anthem of Venezuela.",
+    "source": "https://en.wikipedia.org/wiki/Joropo"
+   },
+   {
+    "text": "UNESCO inscribed Venezuelan joropo on the Representative List in 2025.",
+    "source": "https://en.wikipedia.org/wiki/Joropo"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Interpretación de Joropo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Interpretaci%C3%B3n_de_Joropo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Interpretaci%C3%B3n_de_Joropo.jpg/1280px-Interpretaci%C3%B3n_de_Joropo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "Guillermo Ramos Flamerich",
+    "description": "Interpretation of Joropo. Taken in a public presentation of Vidal Colmenares, Caracas, Venezuela.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AInterpretaci%C3%B3n_de_Joropo.jpg",
+    "attribution": "Guillermo Ramos Flamerich / Wikimedia Commons / CC BY 2.5"
+   },
+   {
+    "title": "File:Dario Robayo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Dario_Robayo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Dario_Robayo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 844,
+    "height": 1074,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Dario.robayo",
+    "description": "Dario Robayo (Dario Robards) playing the harp, folk instrument of the Colombian-Venezuelan llanos.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADario_Robayo.jpg",
+    "attribution": "Dario.robayo / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Carbusk2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Carbusk2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Carbusk2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1182,
+    "height": 1637,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Haroldarmitage",
+    "description": "Street musicians in Caracas, Venezuela, play joropo (a music genre) on the arpa llanera (Llanos harp) and other instruments.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACarbusk2.jpg",
+    "attribution": "Haroldarmitage / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Joropo Miami.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Joropo_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Joropo_Miami.jpg/1280px-Joropo_Miami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3672,
+    "height": 2066,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ven-Lib",
+    "description": "Joropo presentation in Miami, Florida by Jesús Zambrano",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJoropo_Miami.jpg",
+    "attribution": "Ven-Lib / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Image 2024-11-02 at 6.37.51 AM.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Image_2024-11-02_at_6.37.51_AM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Image_2024-11-02_at_6.37.51_AM.jpg/1280px-Image_2024-11-02_at_6.37.51_AM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4160,
+    "height": 2821,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Eder09",
+    "description": "La imagen muestra a una pareja de jóvenes bailando joropo, un baile tradicional de los Llanos en Colombia y Venezuela. Él lleva un traje oscuro típico de la región llanera, con sombrero, mientras que ella viste un vestido brillante verde turquesa con vuelo, que se levanta mientras giran. Están en un espacio al aire libre decorado con banderines de colores, lo que sugiere que es un evento o festiva",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AImage_2024-11-02_at_6.37.51_AM.jpg",
+    "attribution": "Eder09 / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "152",
+   "meter": "3/4 and 6/8",
+   "rhythm_pattern": "Hemiola or sesquiáltero (3 against 2)",
+   "instruments": [
+    "Llanera harp",
+    "Cuatro",
+    "Maracas",
+    "Bandola",
+    "Mandolin"
+   ],
+   "vocal_style": "Syllabic singing (one note per syllable) with melismatic influences; often features improvised counterpoints.",
+   "musical_form": "Passage (sedate, two parts) or Golpe (faster, fixed harmonic patterns).",
+   "mood_keywords": [
+    "energetic",
+    "festive",
+    "rhythmic",
+    "proud"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Alma Llanera",
+     "artist": "Pedro Elias Gutierrez"
+    },
+    {
+     "title": "Ay Mi Llanura",
+     "artist": "Arnulfo Briceño"
+    }
+   ],
+   "sound_description": "A driving, percussive string sound dominated by the rapid plucking of the harp and the sharp, rhythmic strumming of the cuatro, punctuated by the crisp shaked of maracas."
+  },
+  "movement_profile": {
+   "posture": "Upright torso with slight knee flexion; energy is concentrated in the feet while the upper body remains stable.",
+   "footwork": "Sliding steps (valsiao) transitioning into rapid stomping (zapateo) or sweeping (escobillao).",
+   "arms_and_hands": "Partners hold hands at a distance (punta de soga) or in a waltz embrace; the man leads with the right hand on the woman's waist.",
+   "hips_and_torso": "Torso remains relatively still; no excessive hip swaying.",
+   "formation_and_space": "Couples move in a circular path (waltz turns) or stay in place for footwork displays.",
+   "partnering": "The man initiates all figures; the woman follows with agility and grace.",
+   "tempo_feel": "Fast and driving, ranging from 152 bpm (passage) to 192 bpm (golpe).",
+   "signature_moves": [
+    {
+     "name": "Zapateo",
+     "description": "The man stomps his feet in rapid succession, imitating a horse's gallop."
+    },
+    {
+     "name": "Escobillao",
+     "description": "The woman brushes her feet quickly against the floor with legs extended."
+    }
+   ],
+   "levels_and_jumps": "Feet stay close to the floor, though in the llanero variant, feet may rise slightly during zapateo.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid lifting the feet too high during the valsiao; avoid losing the 3-against-2 rhythmic tension."
+  },
+  "episode_brief": {
+   "title_hook": "The Gallop of the Plains",
+   "logline": "Discover how a banned 18th-century party dance became the thundering heartbeat of Venezuelan and Colombian identity.",
+   "beats": [
+    "A dusty 'parranda' in the Llanos where a harpist begins a rapid 'repique'.",
+    "The historical ban of 1749: an actor playing the Governor reads the decree against 'extreme movements'.",
+    "The anatomy of the harp: showing the difference between nylon (Llanero) and metal (Tuyero) strings.",
+    "The 'Zapateo' vs 'Escobillao' showdown: a split-screen view of the man's stomping and the woman's sweeping.",
+    "A 'contrapunteo' vocal duel between two singers in a rural village.",
+    "The grand finale: hundreds of couples performing 'Alma Llanera' at a national festival."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the Valsiao",
+     "drills": [
+      "Sliding the feet in 3/4 time without lifting them.",
+      "Maintaining the waltz embrace while moving in a circle.",
+      "Basic weight shifts on the beat."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "The Escobillao and Basic Zapateo",
+     "drills": [
+      "Women: Practice the 'brushing' motion with extended legs.",
+      "Men: Simple rhythmic stomps (1-2-3) mimicking the harp.",
+      "Transitioning from waltz to open position."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "High-Speed Polyrhythms",
+     "drills": [
+      "Executing the zapateo at 192 bpm.",
+      "Coordinating complex hand turns during the escobillao.",
+      "Improvising footwork patterns to the harp's 'repique'."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Dust rising from the floor during zapateo",
+    "The intricate strings of the llanera harp",
+    "Wide shots of the flat Llanos horizon",
+    "Close-ups of the 'cuatro' player's rapid hand movements"
+   ],
+   "instructor_persona": "A seasoned 'Llanero' cultor with a wide-brimmed hat and a deep respect for the rhythmic 'law' of the plains.",
+   "music_cue": "A high-speed 'Pajarillo' featuring a prominent harp solo."
+  },
+  "connections": [
+   {
+    "name": "Fandango",
+    "relation": "parent",
+    "note": "Joropo emerged as a local adaptation of the Spanish fandango."
+   },
+   {
+    "name": "Son Jarocho",
+    "relation": "sibling",
+    "note": "Shares a common lineage in the ternary music of the colonial Caribbean."
+   },
+   {
+    "name": "Waltz",
+    "relation": "influence",
+    "note": "The 'valsiao' step and closed embrace are derived from European waltz traditions."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility.",
+    "standing_version": "Perform the valsiao while holding onto a chair for balance, reducing the speed of the turns.",
+    "tempo_and_range": "Reduce tempo to 100 bpm; limit the force of the stomping to protect joints.",
+    "counts": "Focus on a simple 1-2-3 waltz count.",
+    "avoid": [
+     "Rapid spins",
+     "High-impact stomping",
+     "Sudden changes in direction"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music).",
+    "duration_minutes": "15",
+    "counts": "Use '1-2-3' for the waltz and 'stomp-stomp-stomp' for the zapateo.",
+    "avoid": [
+     "Complex partnering",
+     "Extended duration at high speeds"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-10T01:11:17Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -188,6 +567,15 @@
    }
   }
  ],
- "fingerprint": "38312d8668388694",
- "updated": "2026-11-28"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/joropo.json"
+ },
+ "fingerprint": "43c5e344dbbd2a15",
+ "updated": "2026-12-10"
 }

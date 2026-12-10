@@ -2,7 +2,7 @@
  "slug": "poco-poco",
  "name": "Poco-poco",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:09Z",
+ "built_at": "2026-12-10T02:10:10Z",
  "researched_at": "2026-11-12T17:47:00Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -813,13 +813,13 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "right foot open left foot close",
+   "open close open clap",
    "1-2-3",
    "tutup",
    "putar",
    "wave",
-   "satu dua tiga empat lima enam tujuh delapan",
-   "right foot open left foot close",
-   "open close open clap"
+   "satu dua tiga empat lima enam tujuh delapan"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -832,6 +832,16 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Side step",
+    "counts": "1-2-3-4",
+    "description": "Two small steps to the right and two small steps to the left."
+   },
+   {
+    "name": "Front and back step",
+    "counts": "1-2-3-4",
+    "description": "Stepping forward and backward in place."
+   },
    {
     "name": "step 3",
     "counts": "1-2-3-4",
@@ -878,16 +888,6 @@
     "name": "Poco-Poco Basic Step",
     "counts": "1-8",
     "description": "Stepping and turning through 8 counts in multiple directions."
-   },
-   {
-    "name": "Side step",
-    "counts": "1-2-3-4",
-    "description": "Two small steps to the right and two small steps to the left."
-   },
-   {
-    "name": "Front and back step",
-    "counts": "1-2-3-4",
-    "description": "Stepping forward and backward in place."
    }
   ]
  },
@@ -907,6 +907,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f809913b781d9dcc61048560222e0caf2c201748c78d7e2b96759b54796b443f",
+ "input_fingerprint": "5b8a4abd9355c856afd12fb9e190224d2bf1042fe6b81b15f252b1b294bb5beb",
  "hero_checked": "pass"
 }

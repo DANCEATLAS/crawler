@@ -1,6 +1,6 @@
 # Ballet — episode pack
 
-*Status: draft · built 2026-12-02 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; two or more connections
 
@@ -76,7 +76,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. first through fifth positions of the feet
 NARRATION: port de bras
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 8-7-6-5-4-3-2-1.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 8-7-6-5-4-3-2-1.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -120,14 +120,14 @@ NARRATION: Drill: Standing upright against alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: épaulement
 NARRATION: Drill: Practicing the five codified foot positions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,16 +140,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: unsupervised young children starting intense ballet training without proper posture preparation.
-NARRATION: Teachers of this dance warn against: pulling retire to the back of the knee instead of underneath
-NARRATION: Teachers of this dance warn against: weight not centered during plié
-NARRATION: Teachers of this dance warn against: rolling in (weight shifting forward)
+NARRATION: Teachers of this dance warn against: elbows drooping
+NARRATION: Teachers of this dance warn against: shoulders stressed
+NARRATION: Teachers of this dance warn against: hula dancing with hips
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 8-7-6-5-4-3-2-1.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 8-7-6-5-4-3-2-1.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -193,7 +193,7 @@ NARRATION: Step 2: port de bras
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: épaulement
@@ -201,7 +201,7 @@ NARRATION: pointe work: Ballerinas standing and dancing on the tips of reinforce
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,16 +213,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: unsupervised young children starting intense ballet training without proper posture preparation.
-NARRATION: Teachers of this dance warn against: pulling retire to the back of the knee instead of underneath
-NARRATION: Teachers of this dance warn against: weight not centered during plié
-NARRATION: Teachers of this dance warn against: rolling in (weight shifting forward)
+NARRATION: Teachers of this dance warn against: elbows drooping
+NARRATION: Teachers of this dance warn against: shoulders stressed
+NARRATION: Teachers of this dance warn against: hula dancing with hips
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 8-7-6-5-4-3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Geometric mixtures of persons dancing together, proscenium stage alignment.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -253,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8.
+NARRATION: Count: 8-7-6-5-4-3-2-1.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -266,14 +266,14 @@ NARRATION: Step 2: épaulement
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: pointe work: Ballerinas standing and dancing on the tips of reinforced toes.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 8-7-6-5-4-3-2-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,16 +285,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: unsupervised young children starting intense ballet training without proper posture preparation.
-NARRATION: Teachers of this dance warn against: pulling retire to the back of the knee instead of underneath
-NARRATION: Teachers of this dance warn against: weight not centered during plié
-NARRATION: Teachers of this dance warn against: rolling in (weight shifting forward)
+NARRATION: Teachers of this dance warn against: elbows drooping
+NARRATION: Teachers of this dance warn against: shoulders stressed
+NARRATION: Teachers of this dance warn against: hula dancing with hips
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper body port de bras and posture alignment exercises. · For children: Creative movement and non-demanding pre-ballet classes focusing on spatial awareness. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 8-7-6-5-4-3-2-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Geometric mixtures of persons dancing together, proscenium stage alignment.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -332,9 +332,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3-4-5-6-7-8
+Counting: 8-7-6-5-4-3-2-1
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 8
-Cues: shoulders down; grab some space; start with a nice tandu devant; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in; keep your chin lifted; squeeze your butts and guts; keep your eye line forward
-Common mistakes the studied teachers name: pulling retire to the back of the knee instead of underneath; weight not centered during plié; rolling in (weight shifting forward); elbows drooping; shoulders stressed; hula dancing with hips
+Cues: shoulders down; keep your chin lifted; squeeze your butts and guts; keep your eye line forward; grab some space; start with a nice tandu devant; half-toe full-toe half-toe down; suck your abs tummy in; don't roll in
+Common mistakes the studied teachers name: elbows drooping; shoulders stressed; hula dancing with hips; pulling retire to the back of the knee instead of underneath; weight not centered during plié; rolling in (weight shifting forward)
 
 Sources (10): https://en.wikipedia.org/wiki/Ballet; https://www.wikidata.org/wiki/Q41425; https://it.wikipedia.org/wiki/Balletto; https://es.wikipedia.org/wiki/Ballet; https://fr.wikipedia.org/wiki/Ballet; https://pt.wikipedia.org/wiki/Balé; https://ich.unesco.org/en/RL/00060; https://archive.org/details/gramaticadelale00bourgoog

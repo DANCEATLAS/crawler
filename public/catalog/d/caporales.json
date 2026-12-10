@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "caporales",
  "name": "Caporales",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BO"
@@ -11,7 +11,10 @@
   "slug": "caporales",
   "name": "Caporales",
   "country": "Bolivia",
+  "country_code": "BO",
+  "flag_emoji": "🇧🇴",
   "region": "Andes",
+  "family": "folk-circle",
   "era": "1969 La Paz · Modern Bolivian folkloric",
   "tagline": "Bolivia's most popular folkloric dance — choreographed in 1969, jingling bell-bottom boots, the modern Andean cultural identity dance.",
   "profile": "The Caporales is a traditional Peruvian and Bolivian dance originated in Los Yungas of La Paz. Caporales were created and presented to the public for the first time in 1969 by the Estrada Pacheco brothers, who were inspired in the character of the 'Caporal' who is the overseer of the black slaves and was usually mixed race, wore boots and held a whip, a dance that belongs to the region of the Yungas, Bolivia. The dance, however, has a prominent religious aspect. One supposedly dances for the Virgin of Socavón and promises to dance for three years of one's life.",
@@ -21,7 +24,9 @@
    "Caporales Bolivianos",
    "Caporales de La Paz",
    "Andean Caporales",
-   "كابوراليس"
+   "كابوراليس",
+   "Saya Caporales",
+   "Caporales de Bolivia"
   ],
   "related": [
    "diablada",
@@ -29,9 +34,14 @@
    "saya"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Caporales"
+   "https://en.wikipedia.org/wiki/Caporales",
+   "https://www.wikidata.org/wiki/Q536422",
+   "https://es.wikipedia.org/wiki/Caporales",
+   "https://pt.wikipedia.org/wiki/Caporales",
+   "https://it.wikipedia.org/wiki/Caporales"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Caporales",
+  "wikidata_qid": "Q536422",
   "unesco": false,
   "hero_video_youtube_id": "JLp4Ty-w-LQ",
   "image_significance": {
@@ -69,6 +79,34 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-10T01:03:36Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Caporales is a relatively modern addition to the Andean folkloric canon, having been formally presented for the first time in 1969 by the Estrada Pacheco brothers in La Paz. The dance was born from a creative reinterpretation of the 'caporal' character found in the Afro-Bolivian Saya tradition of the Yungas. While the Saya is a communal expression of the Afro-Bolivian community, Caporales was developed as a 'neo-folklore' stage performance that quickly captured the imagination of urban youth. The dance represents the mulatto overseer who commanded enslaved Africans during the colonial era, a figure of authority and intimidation whose presence is signaled by the rhythmic clatter of bells on his boots.\n\nIn the decades following its debut, Caporales evolved through distinct regional phases. The early 'Paceño' style (1969–1985) gave way to the 'Orureño' style, which gained international visibility through the Carnival of Oruro. By the late 1970s, the 'Cochabambino' style emerged, further modernizing the choreography and costumes. This evolution saw the dance move from its roots in popular neighborhoods to becoming a prestigious activity for university students and the middle class, eventually spreading to Peru, Chile, and Argentina. The dance is now protected by Bolivian law (Ley 137/2011) as Intangible Cultural Heritage, a move intended to assert its Bolivian origins amidst regional popularity.\n\nHow it is danced depends heavily on the gendered roles. Men perform with explosive energy, executing high kicks, spins, and acrobatic jumps that demonstrate physical prowess and 'macho' bravado. Their movements are punctuated by the sound of 'cascabeles' (large bells) attached to their heavy boots, which they use to mark the beat. Women, conversely, focus on stylized grace and sensuality. Their choreography involves rhythmic hip movements and the manipulation of short, vibrant skirts. Both groups typically dance in large, disciplined blocks or 'fraternidades,' moving in a progressive march style that fills the streets during 'entradas' (parades).\n\nThe music of Caporales is a fusion of African and European influences, often played by large brass bands. While frequently confused with Saya music, Caporales has a distinct, more martial rhythm and often incorporates modern elements like the American 'twist.' The costumes are equally striking: men wear military-style trousers and shirts with sequins, while women wear short 'pollera' skirts and bowler hats. This visual spectacle, combined with the infectious 2/4 rhythm, has made Caporales one of the most exported and recognizable cultural symbols of the Andes.",
+  "album_candidates": [
+   {
+    "title": "Caporales 100% Boliviano",
+    "artist": "Various Artists",
+    "source": "https://en.wikipedia.org/wiki/Caporales",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Caporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Caporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg/1280px-Caporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 1080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Diego argento / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACaporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg",
+    "description": "Caporales de Soldati (Buenos Aires) en el desfile Integración Cultural (Argentina) (10.10.2015)"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -95,6 +133,226 @@
    "tinku",
    "saya"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance was created in 1969 by Jorge and Ernesto Estrada Pacheco in La Paz, Bolivia. They were inspired by the Afro-Bolivian Saya dancers from the Yungas region, specifically the character of the overseer. It debuted at the Fiesta del Gran Poder and was later popularized by groups like 'Los Uros del Gran Poder' in 1972 and 'Centralistas' in 1975. It has since evolved from a local neighborhood dance to a global phenomenon practiced in the US, Spain, and across South America.",
+   "how_it_is_danced": "Men and women usually dance separately in a progressive march style. Men perform agile and athletic movements including spins, air kicks, and acrobatic jumps. Women focus on grace and sensuality, using rhythmic hip movements and shorter steps. The dance is highly active and involves frequent jumping. Dancers often form large fraternities that march in synchronized blocks during festivals.",
+   "music_and_instruments": "The music is a mixture of African and European origins, characterized by a martial rhythm. It is typically performed by brass bands (bandas) or folk groups using drums. While influenced by the Afro-Bolivian Saya and 'negritos' beats, the rhythm is distinct. Popular groups like Los Kjarkas have composed many of the most famous Caporales songs, sometimes leading to confusion between Caporales and 'Modern Saya'.",
+   "costume_and_setting": "Male dancers wear heeled boots with large bells (cascabeles), military-style trousers, a sash, a loose shirt, and a wide-brimmed hat. They often carry a whip. Women wear a minidress (an evolution of the longer pollera), skin-colored pantyhose, high-heeled shoes, and a round bowler-style hat pinned to their hair. Costumes are heavily decorated with sequins and embroidery, with colors specific to each fraternity.",
+   "occasions_and_meaning": "The dance has a strong religious component; participants often promise to dance for three years in honor of the Virgin of Socavón. It is a centerpiece of the Carnival of Oruro, the Fiesta del Gran Poder in La Paz, and the Fiesta de la Candelaria in Puno. It represents the colonial power dynamics between the overseer and the enslaved, though modern interpretations focus on youthful energy and national pride.",
+   "notable_figures": "The Estrada Pacheco brothers (Jorge and Ernesto) are credited as the creators. The group 'Los Uros del Gran Poder' was the first to perform it at the Gran Poder festival in 1972. The musical group 'Los Kjarkas' is central to the dance's musical evolution and international popularity.",
+   "regional_variants": "Sociologists identify three main stages: the Paceño style (original 1969), the Orureño style (1974), and the Cochabambino style (1979-present). While originating in Bolivia, it is now widely practiced in Peru (Puno, Juliaca), Chile (La Tirana), and Argentina, leading to international debates over its cultural heritage.",
+   "lineage": "Caporales is a 'neo-folklore' dance derived from the Afro-Bolivian Saya and the 'Tundiqui' (or Negritos) dances. It incorporates modern influences, including elements of the American twist, distinguishing it from the traditional communal Saya."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Marching step marking the beat with the heel to ring the bells",
+    "High forward kick (men)",
+    "Lateral hip sway with skirt manipulation (women)",
+    "Acrobatic spin or jump (men)",
+    "Coordinated group turn"
+   ],
+   "rhythm": "2/4 martial rhythm",
+   "formation": "Progressive march in separate gender blocks",
+   "level_notes": "Requires high cardiovascular fitness and leg strength for jumps and kicks."
+  },
+  "claims": [
+   {
+    "text": "The dance was created in 1969 by the Estrada Pacheco brothers in Bolivia.",
+    "source": "https://en.wikipedia.org/wiki/Caporales"
+   },
+   {
+    "text": "The character represents the overseer of enslaved people.",
+    "source": "https://en.wikipedia.org/wiki/Caporales"
+   },
+   {
+    "text": "Dancers wear boots with large bells known as cascabeles.",
+    "source": "https://en.wikipedia.org/wiki/Caporales"
+   },
+   {
+    "text": "The dance is a national heritage of Bolivia to prevent appropriation.",
+    "source": "https://en.wikipedia.org/wiki/Caporales"
+   },
+   {
+    "text": "Men perform jumps and athletic movements while women emphasize sensuality.",
+    "source": "https://pt.wikipedia.org/wiki/Caporales"
+   },
+   {
+    "text": "The dance evolved through Paceño, Orureño, and Cochabambino styles.",
+    "source": "https://es.wikipedia.org/wiki/Caporales"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Caporales de Soldati (Buenos Aires) en el desfile Integración Cultural 10.10.2015.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Caporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Caporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg/1280px-Caporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1920,
+    "height": 1080,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Diego argento",
+    "description": "Caporales de Soldati (Buenos Aires) en el desfile Integración Cultural (Argentina) (10.10.2015)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACaporales_de_Soldati_%28Buenos_Aires%29_en_el_desfile_Integraci%C3%B3n_Cultural_10.10.2015.jpg",
+    "attribution": "Diego argento / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "100",
+   "meter": "2/4",
+   "rhythm_pattern": "Strong downbeat emphasized by drums and boot bells",
+   "instruments": [
+    "Trumpets",
+    "Trombones",
+    "Tubas",
+    "Bombo (bass drum)",
+    "Snare drum",
+    "Charango (in folk versions)"
+   ],
+   "vocal_style": "Choral chanting, often repetitive and high-energy",
+   "musical_form": "Intro-Verse-Chorus with frequent brass fanfares",
+   "mood_keywords": [
+    "energetic",
+    "martial",
+    "festive",
+    "triumphant"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Llorando se fue",
+     "artist": "Los Kjarkas"
+    }
+   ],
+   "sound_description": "A driving, brass-heavy sound with a constant metallic jingle from the dancers' bells, punctuated by sharp drum hits."
+  },
+  "movement_profile": {
+   "posture": "Upright and proud; men with chest out, women with slight forward lean during hip movements",
+   "footwork": "Heavy heel strikes for men to activate bells; rhythmic stepping for women",
+   "arms_and_hands": "Men carry a hat in the left hand and sometimes a whip in the right; women hold the edges of their skirts",
+   "hips_and_torso": "Active hip swaying for women; torso contortions and twists for men during jumps",
+   "formation_and_space": "Linear blocks moving forward through streets; large-scale synchronized patterns",
+   "partnering": "None; dancers perform in gender-segregated rows",
+   "tempo_feel": "Driving and athletic",
+   "signature_moves": [
+    {
+     "name": "The Kick",
+     "description": "A high, powerful forward kick performed by men to show strength"
+    },
+    {
+     "name": "The Bell Strike",
+     "description": "Stamping the heel to create a synchronized rhythmic chime"
+    }
+   ],
+   "levels_and_jumps": "Frequent high jumps and floor-level contortions for men",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid confusing the rhythm with traditional Saya; ensure bells are securely fastened to avoid injury."
+  },
+  "episode_brief": {
+   "title_hook": "The Sound of the Overseer's Bells",
+   "logline": "Discover how a 1960s creative spark transformed a colonial figure into South America's most explosive street dance.",
+   "beats": [
+    "The streets of La Paz: A sea of sequins and the deafening sound of thousands of bells.",
+    "1969: The Estrada Pacheco brothers watch a Saya performance and see the potential for a new spectacle.",
+    "The Costume: Close-up on the 'cascabeles' and the meaning behind the whip and the military boots.",
+    "The Training: A young 'macha' breaks tradition to perform the athletic male steps.",
+    "The Promise: A dancer explains their three-year vow to the Virgin of Socavón.",
+    "The Global Stage: Caporales flash mobs in Madrid and Virginia."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic march and bell strike",
+     "drills": [
+      "Heel-toe march in 2/4 time",
+      "Synchronized hat wave",
+      "Basic hip sway"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Incorporate the signature kicks",
+     "drills": [
+      "Low forward kick with bell strike",
+      "Pivot turns while holding the hat",
+      "Skirt manipulation patterns"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute acrobatic jumps",
+     "drills": [
+      "The 'Caporal' jump-spin",
+      "High air-kicks with landing into a march",
+      "Rapid-fire heel work"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Glittering sequins in slow motion",
+    "Dust rising from heavy boot strikes",
+    "The spinning silhouettes of bowler hats",
+    "The contrast of the whip against the bright costumes"
+   ],
+   "instructor_persona": "A seasoned 'Caporal Mayor' from a historic La Paz fraternity, demanding precision and pride.",
+   "music_cue": "A sudden brass fanfare followed by a heavy, rhythmic drum beat."
+  },
+  "connections": [
+   {
+    "name": "Saya",
+    "relation": "parent",
+    "note": "The primary rhythmic and character inspiration for Caporales."
+   },
+   {
+    "name": "Tundiqui",
+    "relation": "influence",
+    "note": "A related Afro-Bolivian dance that influenced the 'negritos' style."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the heel strikes and arm movements while seated to maintain the rhythm without the impact of jumping.",
+    "standing_version": "March in place with reduced knee height; use a chair for balance during kicks.",
+    "tempo_and_range": "Reduce tempo by 20%; limit kicks to below knee height.",
+    "counts": "Focus on the 1-2 downbeat march.",
+    "avoid": [
+     "Jumps",
+     "Rapid spins",
+     "Deep contortions"
+    ]
+   },
+   "children": {
+    "game_version": "Follow-the-leader march where the leader chooses a 'macho' pose or a 'graceful' turn.",
+    "duration_minutes": "15",
+    "counts": "Simplified 1-2, 1-2-3 counts.",
+    "avoid": [
+     "Heavy boots (use light shoes)",
+     "Whips",
+     "High-heeled shoes"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-10T01:03:36Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -259,6 +517,15 @@
    }
   }
  ],
- "fingerprint": "29ecbc6a5eeef1ba",
- "updated": "2026-11-30"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/caporales.json"
+ },
+ "fingerprint": "51a8f5f023d27ee0",
+ "updated": "2026-12-10"
 }

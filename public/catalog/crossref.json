@@ -2,14 +2,14 @@
  "contract": "da_crossref_v1",
  "what_this_is": "For each dance, statements compared across witnesses that do not depend on each other, by rule. counted: how teachers of different channels count the dance aloud (what they say, not the meter). tempo: how fast its music is, by the dance's research and by the measured tempo of recordings offered for it. held is true when at least two witnesses agree and outnumber those who say otherwise; say_otherwise names the dissent. One witness is not a conclusion.",
  "counts": {
-  "dances_whose_teachers_count_aloud": 296,
-  "counted_and_held_by_two_teachers": 72,
-  "counted_by_one_teacher_waiting_for_a_second": 213,
+  "dances_whose_teachers_count_aloud": 309,
+  "counted_and_held_by_two_teachers": 75,
+  "counted_by_one_teacher_waiting_for_a_second": 223,
   "counted_and_the_teachers_do_not_agree": 11,
   "counted_held_with_a_teacher_who_says_otherwise": 4,
-  "dances_with_a_tempo_from_the_research_or_a_measure": 199,
-  "tempo_held_by_two_witnesses": 20,
-  "tempo_with_one_witness_waiting_for_a_second": 163,
+  "dances_with_a_tempo_from_the_research_or_a_measure": 209,
+  "tempo_held_by_two_witnesses": 21,
+  "tempo_with_one_witness_waiting_for_a_second": 172,
   "tempo_where_the_measure_says_otherwise": 16
  },
  "dances": {
@@ -1007,6 +1007,25 @@
     "say_otherwise": []
    },
    "name": "Batusi"
+  },
+  "bele": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "The Demouchets REACT",
+      "lesson": "O_AXXWbtkUA",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Bèlè"
   },
   "belly-dance": {
    "counted": {
@@ -2026,6 +2045,25 @@
    },
    "name": "Canadian stepdance"
   },
+  "candombe": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Maro Folk",
+      "lesson": "Hw3vGjJHGSc",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Candombe"
+  },
   "caporales": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -2043,19 +2081,62 @@
     ],
     "say_otherwise": []
    },
+   "tempo": {
+    "says": "its music runs at 100",
+    "beats_a_minute": [
+     100,
+     100
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "100"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
    "name": "Caporales"
+  },
+  "carimbo": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 2,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "kaká cordovil",
+      "lesson": "OEAMiPeW9DE",
+      "says": "1-2",
+      "count": 2
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Carimbó"
   },
   "carinosa": {
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 3,
-    "held_by": 2,
+    "held_by": 3,
     "against": 0,
     "held": true,
     "witnesses": [
      {
       "teacher": "JayRapiz",
       "lesson": "9oq19rYYFGw",
+      "says": "1-2-3",
+      "count": 3
+     },
+     {
+      "teacher": "Ser Edgar's TV",
+      "lesson": "jaszm_kuY7I",
       "says": "1-2-3",
       "count": 3
      },
@@ -2618,7 +2699,7 @@
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 6,
-    "held_by": 3,
+    "held_by": 2,
     "against": 0,
     "held": true,
     "witnesses": [
@@ -2626,12 +2707,6 @@
       "teacher": "Carolina Shag Dance Lessons by Becky & Gary Doran",
       "lesson": "EqwnLuaFo4o",
       "says": "1-and-2 3-and-4 5-6",
-      "count": 6
-     },
-     {
-      "teacher": "Live Collegiate Shag",
-      "lesson": "lZiKe04k_iw",
-      "says": "slow-slow-quick-quick / 1-2-3-4-5-6",
       "count": 6
      },
      {
@@ -3526,12 +3601,40 @@
      {
       "who": "the dance's research",
       "says": "125"
+     },
+     {
+      "bpm": 119.1,
+      "performer": "Michael Jackson",
+      "title": "Off the Wall",
+      "recording": "f954d5d9-19e1-4353-94dc-086624a6894f",
+      "named_by": "catalogues",
+      "how": "as measured"
+     },
+     {
+      "bpm": 130.4,
+      "performer": "Village People",
+      "title": "Y.M.C.A.",
+      "recording": "deea4bef-edbb-4288-a622-344f76c71a98",
+      "named_by": "catalogues",
+      "how": "as measured"
+     },
+     {
+      "bpm": 118.9,
+      "performer": "Cher",
+      "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "recording": "1a911345-0511-4f37-96a5-726720743dd1",
+      "named_by": "catalogues",
+      "how": "as measured"
      }
     ],
-    "measured": [],
-    "held_by": 1,
+    "measured": [
+     118.9,
+     119.1,
+     130.4
+    ],
+    "held_by": 4,
     "against": 0,
-    "held": false,
+    "held": true,
     "say_otherwise": []
    },
    "name": "Disco"
@@ -3810,6 +3913,25 @@
    },
    "name": "Fancy Shawl Dance"
   },
+  "fandango": {
+   "counted": {
+    "says": "teachers count it aloud to three or six",
+    "count": 3,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Guillermina de Bedoya - Flamenco & Danza Española",
+      "lesson": "M0M4JgAtyF8",
+      "says": "1-2-3",
+      "count": 3
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Fandango"
+  },
   "farruca": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -4074,13 +4196,19 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "Emiliana Arijani SANGGAR SENI SEKAR WILIS",
       "lesson": "Bp68n4FWznw",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Nunik Widiasih",
+      "lesson": "9yGJ7g7-ByI",
       "says": "1-2-3-4-5-6-7-8",
       "count": 8
      }
@@ -4114,6 +4242,27 @@
    },
    "name": "Gandrung"
   },
+  "ganggangsullae": {
+   "tempo": {
+    "says": "its music runs at 40-160 (variable acceleration)",
+    "beats_a_minute": [
+     40,
+     160
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "40-160 (variable acceleration)"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Ganggangsullae"
+  },
   "garrotin": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -4141,17 +4290,17 @@
   },
   "gato-artform": {
    "counted": {
-    "says": "teachers count it aloud to five",
-    "count": 5,
+    "says": "teachers count it aloud to three or six",
+    "count": 3,
     "held_by": 1,
     "against": 0,
     "held": false,
     "witnesses": [
      {
       "teacher": "Canal Siete",
-      "lesson": "rPWb_49dOPU",
-      "says": "1-2-3 / 1-2-3-4-5",
-      "count": 5
+      "lesson": "2i37-yC1d3s",
+      "says": "1-2-3",
+      "count": 3
      }
     ],
     "say_otherwise": []
@@ -5005,6 +5154,25 @@
    },
    "name": "Humppa"
   },
+  "hungarian-dance": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 2,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "uongchau",
+      "lesson": "tsFkzHUQStg",
+      "says": "1-2",
+      "count": 2
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Hungarian dance"
+  },
   "hustle": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -5391,18 +5559,45 @@
    },
    "name": "Jive"
   },
+  "joropo": {
+   "tempo": {
+    "says": "its music runs at 152",
+    "beats_a_minute": [
+     152,
+     152
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "152"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Joropo"
+  },
   "jota": {
    "counted": {
     "says": "teachers count it aloud to three or six",
     "count": 3,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "ALADANZA educación y tradición",
       "lesson": "4NGkg7leVP8",
       "says": "1-2-3 y patada",
+      "count": 3
+     },
+     {
+      "teacher": "Wild West Ranch",
+      "lesson": "FCrKNBHIt2U",
+      "says": "1-2-3",
       "count": 3
      }
     ],
@@ -6087,13 +6282,19 @@
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
     "count": 8,
-    "held_by": 1,
+    "held_by": 2,
     "against": 0,
-    "held": false,
+    "held": true,
     "witnesses": [
      {
       "teacher": "Rampoe UGM",
       "lesson": "WwuB1UvWEF0",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     },
+     {
+      "teacher": "Ronald Zumar",
+      "lesson": "jWKalMdLtMY",
       "says": "1-2-3-4-5-6-7-8",
       "count": 8
      }
@@ -6389,6 +6590,22 @@
    "name": "Lyrical dance"
   },
   "macarena-dance": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Sara Prada",
+      "lesson": "wBroZqTxhd8",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 103",
     "beats_a_minute": [
@@ -6601,6 +6818,25 @@
     "say_otherwise": []
    },
    "name": "mangambeu"
+  },
+  "mapale": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "angie motta",
+      "lesson": "wym7pLDDMo4",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Mapale"
   },
   "marfa": {
    "counted": {
@@ -7015,6 +7251,27 @@
    },
    "name": "moshing"
   },
+  "murga": {
+   "tempo": {
+    "says": "its music runs at 100-120 bpm",
+    "beats_a_minute": [
+     100,
+     120
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "100-120 bpm"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Murga"
+  },
   "ndombolo": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -7308,6 +7565,27 @@
     "say_otherwise": []
    },
    "name": "Pambiche"
+  },
+  "panthi": {
+   "tempo": {
+    "says": "its music runs at 90",
+    "beats_a_minute": [
+     90,
+     90
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "90"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Panthi"
   },
   "pantsula": {
    "counted": {
@@ -7792,6 +8070,69 @@
    },
    "name": "Pogonishte"
   },
+  "pointe-technique": {
+   "tempo": {
+    "says": "its music runs at 60-160 BPM",
+    "beats_a_minute": [
+     60,
+     160
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "60-160 BPM"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Pointe technique"
+  },
+  "polka": {
+   "tempo": {
+    "says": "its music runs at 120",
+    "beats_a_minute": [
+     120,
+     120
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "120"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Polka"
+  },
+  "pom-squad": {
+   "tempo": {
+    "says": "its music runs at 120-140 BPM",
+    "beats_a_minute": [
+     120,
+     140
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "120-140 BPM"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Pom Squad"
+  },
   "pony": {
    "tempo": {
     "says": "its music runs at 115-130",
@@ -7861,6 +8202,22 @@
    "name": "Popping"
   },
   "porro": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 2,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Luisa Fernanda Flórez Mesa",
+      "lesson": "LanJbnUHKIc",
+      "says": "1-2",
+      "count": 2
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 90-120",
     "beats_a_minute": [
@@ -8678,6 +9035,27 @@
    },
    "name": "Sammi"
   },
+  "sardana": {
+   "tempo": {
+    "says": "its music runs at 100",
+    "beats_a_minute": [
+     100,
+     100
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "100"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Sardana"
+  },
   "sasa": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -8847,6 +9225,25 @@
    },
    "name": "Sequence dance"
   },
+  "sevillanas": {
+   "counted": {
+    "says": "teachers count it aloud to three or six",
+    "count": 3,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Pilar Astola",
+      "lesson": "zzgF-D0CO6g",
+      "says": "1-2-3 / and-1-and-2 / five times",
+      "count": 3
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Sevillanas"
+  },
   "sewang-dance": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -8865,6 +9262,25 @@
     "say_otherwise": []
    },
    "name": "Pendet dance"
+  },
+  "shalakho": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Ani Keshishyan",
+      "lesson": "XC-_49DYtkQ",
+      "says": "1-2-3-4-5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Shalakho"
   },
   "shexani": {
    "counted": {
@@ -9704,6 +10120,27 @@
    },
    "name": "Tappa dance"
   },
+  "tarantella": {
+   "tempo": {
+    "says": "its music runs at 140",
+    "beats_a_minute": [
+     140,
+     140
+    ],
+    "witnesses": [
+     {
+      "who": "the dance's research",
+      "says": "140"
+     }
+    ],
+    "measured": [],
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "say_otherwise": []
+   },
+   "name": "Tarantella"
+  },
   "tarraxinha": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -9724,6 +10161,22 @@
    "name": "Tarraxinha"
   },
   "tautoga": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 8,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "NZ Rotuman Fellowship Incorporated",
+      "lesson": "QiPEIupDjB8",
+      "says": "5-6-7-8",
+      "count": 8
+     }
+    ],
+    "say_otherwise": []
+   },
    "tempo": {
     "says": "its music runs at 80",
     "beats_a_minute": [
@@ -10101,6 +10554,25 @@
    },
    "name": "Treble reel"
   },
+  "trepak": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 16,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Matthew Stensrud",
+      "lesson": "xQT5i-vMjHM",
+      "says": "16 beats",
+      "count": 16
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Trepak"
+  },
   "tribal-fusion-belly-dance": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -10393,6 +10865,25 @@
    },
    "name": "Uzundara"
   },
+  "vannam": {
+   "counted": {
+    "says": "teachers count it aloud to two, four or eight",
+    "count": 4,
+    "held_by": 1,
+    "against": 0,
+    "held": false,
+    "witnesses": [
+     {
+      "teacher": "Sandarashmi Naveesha",
+      "lesson": "EPfb51BIdBE",
+      "says": "4 + 4",
+      "count": 4
+     }
+    ],
+    "say_otherwise": []
+   },
+   "name": "Vannam"
+  },
   "viennese-waltz": {
    "counted": {
     "says": "teachers count it aloud to two, four or eight",
@@ -10560,7 +11051,7 @@
      {
       "teacher": "DanceWithAbby",
       "lesson": "Z5ZKDmc6sNE",
-      "says": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+      "says": "5-6-7-8",
       "count": 8
      },
      {
@@ -10927,5 +11418,5 @@
    "name": "Zydeco"
   }
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-10"
 }

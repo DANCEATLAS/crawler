@@ -1,6 +1,6 @@
 # Kerala Natanam — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -329,6 +329,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: tha-ka-di-ki-ta / tha-the-hi-tha
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: tha-ka-di-ki-ta; tha-the-hi-tha; kanna; thekkida thekkida; thei hitha hitha thei
+Cues: tha-ka-di-ki-ta; tha-the-hi-tha; thekkida thekkida; thei hitha hitha thei; kanna
 
 Sources (2): https://en.wikipedia.org/wiki/Kerala_Natanam; https://www.wikidata.org/wiki/Q3595273

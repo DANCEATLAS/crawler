@@ -34,6 +34,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bourr%C3%A9e",
   "wikidata_qid": "Q19721283",
   "unesco": false,
+  "hero_video_youtube_id": "aeOduz4hRFA",
+  "video_stack": [
+   {
+    "youtube_id": "aeOduz4hRFA",
+    "role": "hero",
+    "title": "Tombe- Pas de Bourree Instructional Video",
+    "channel": "LaShaundra Osborne",
+    "hd": false
+   },
+   {
+    "youtube_id": "eJLibS3ptY0",
+    "role": "rendition",
+    "title": "coupe pas de bourree",
+    "channel": "jsunnyland",
+    "hd": true
+   }
+  ],
   "lat": 45.7772,
   "lng": 3.087,
   "tier": "content_ready",
@@ -44,10 +61,13 @@
   "qc_score": 9.85,
   "last_researched_at": "2026-12-03T12:39:53Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-12-08T01:36:23Z",
-   "soft_fail": []
+   "checked_at": "2026-12-10T01:23:53Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
   "related_slugs": [
    "gavotte",
@@ -94,6 +114,6 @@
    }
   ]
  },
- "fingerprint": "9ce8a7944eb2b126",
- "updated": "2026-12-08"
+ "fingerprint": "7121059d11b780fe",
+ "updated": "2026-12-10"
 }

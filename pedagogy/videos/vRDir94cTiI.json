@@ -1,0 +1,101 @@
+{
+ "youtube_id": "vRDir94cTiI",
+ "slug": "dance-in-thailand",
+ "dance": "Dance in Thailand",
+ "title": "e_RMUTT การฝึกหัดนาฏศิลป์ไทยระดับช่วงชั้นที่ 2 ตอนที่ 2/6",
+ "channel": "RMUTT Channel",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-10T01:30:57Z",
+ "url": "https://www.youtube.com/watch?v=vRDir94cTiI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The video features a group of dancers performing a choreographed routine without any verbal instruction or teacher presence. It serves as a visual demonstration of the dance rather than a tutorial.",
+  "language": "none",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "full_demo",
+    "note": "The dancers perform the full choreography to music."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear, full-body view of the choreography."
+   ],
+   "what_hinders": [
+    "Lack of verbal instruction, breakdown, or slow-motion practice."
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 5,
+    "end_s": 480,
+    "topic": "movement",
+    "observation": "A group of dancers in traditional Thai attire perform a synchronized routine with deliberate, fluid arm movements and controlled steps.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The video is a pure performance demonstration without any pedagogical commentary or breakdown."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-10T01:38:05Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a full dance performance without any step breakdown or instruction.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video shows a group of dancers performing a choreographed Thai dance routine, which repeats several times throughout the video.",
+    "cannot_tell": "The video is a performance and does not break down the steps. The language is Thai, which I cannot understand.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

@@ -1,0 +1,881 @@
+{
+ "slug": "polka",
+ "name": "Polka",
+ "pack_version": "e2",
+ "built_at": "2026-12-10T02:10:10Z",
+ "researched_at": "2026-12-10T01:04:48Z",
+ "qc_score": 9.65,
+ "status": "complete",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Polka",
+   "pulka",
+   "polca",
+   "Bohemian polka",
+   "barn dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Polka",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance That Broke the Waltz",
+     "This is Polka. 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (ZrWJL8JZLT0)",
+     "Title card: Polka · Czech Republic · 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The polka originated around 1830 in Bohemia, with the first documented account appearing in 1844.",
+     "It is famously attributed to Anna Slezáková (Anna Chadimová) in Kostelec nad Labem.",
+     "The dance spread to Prague by 1835 and reached Paris in 1840 via dance instructor Johann Raab."
+    ],
+    "on_screen": [
+     "Map: Czech Republic · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a courtship dance, the polka became a symbol of national identity for Czechs and other Central Europeans.",
+     "In the US, it serves as a cultural anchor for Polish, German, and Slovenian immigrant communities.",
+     "In Paraguay, the 'Polka Paraguaya' is a foundational national rhythm used to express local identity through complex syncopation.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Zespół „U nas na Kurpiach Białych” polka galopka.webm (https://upload.wikimedia.org/wikipedia/commons/c/ce/Zesp%C3%B3%C5%82_%E2%80%9EU_nas_na_Kurpiach_Bia%C5%82ych%E2%80%9D_polka_galopka.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed by couples in a 2/4 meter.",
+     "The basic 'polka step' consists of three quick steps (step-close-step) followed by a hop or 'sursaut' on the same foot.",
+     "Couples typically move in a circular path around the room while rotating.",
+     "Watch for The Polka Step, The Rotation."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (ZrWJL8JZLT0)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples travel counter-clockwise around the dance floor in a circular path."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Polka music is characterized by a lively 2/4 time signature.",
+     "Common instruments include the accordion (piano, chromatic, or button box), fiddle, concertina, and brass instruments like the trumpet and tuba.",
+     "Listen for the Accordion, Trumpet, Tuba, Clarinet.",
+     "The pulse is 2/4 at about 120 beats a minute.",
+     "A driving, repetitive 2/4 beat with a bright melodic line usually carried by an accordion or brass. The bass provides a steady 'one-two' pulse while the melody features rapid, articulated runs."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Tritsch-Tratsch-Polka — Johann Strauss II; Beer Barrel Polka — Frankie Yankovic; Atraente — Chiquinha Gonzaga",
+     "Waveform or rhythm-pattern graphic: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically a ballroom dance for high society and a folk dance for peasants, it is now performed at formal balls, countryside festivals, and ethnic heritage events.",
+     "In Mexico, it became part of the northern folklore (Norteño), often associated with revolutionary 'soldada' figures.",
+     "In the US, it is a staple of 'Beer Barrel' culture in cities like Milwaukee."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Anna Slezáková (credited creator); Josef Neruda (first to document the tune); Johann Strauss II (prolific composer of 160 polkas); Frankie Yankovic ('America's Polka King'); Jimmy Sturr (18-time Grammy winner); and Bedřich Smetana (integrated polka into Czech opera).",
+     "Variants include the 'Polka française' (slow/graceful), 'Polka schnell' (fast galop), 'Chicago Push' (accordion-heavy), 'Slovenian-style' (fast, piano accordion), 'Polka Paraguaya' (syncopated with harp), and 'Irish Polka' (fast, off-beat accents).",
+     "The polka evolved as a quicker version of the waltz and was influenced by earlier dances like the 'Nimra' and 'Hopser'."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Polka is sibling of Waltz: Polka evolved as a faster, more energetic alternative to the waltz in 19th-century ballrooms.",
+     "Polka is child of Choro: The Brazilian Choro was created by mixing polka with African and European styles.",
+     "Polka is child of Norteño: Mexican Norteño music and dance are direct descendants of the polka brought by European immigrants."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step forward or sideways with the leading foot (Count 1)",
+     "Close the trailing foot to the leading foot (Count &)",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Trace the journey of a simple Bohemian 'half-step' from a rural village to the glittering ballrooms of Paris and the stadiums of Milwaukee.",
+     "Sources: 8 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic chassis step",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic chassis step.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and formal in ballroom versions; more relaxed and grounded with slight knee flexion in folk versions.",
+      "Standard ballroom hold (closed position) for couples; in folk variants, hands may be on hips or clapping.",
+      "Torso remains relatively stable while the legs and feet execute rapid, sharp movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward or sideways with the leading foot (Count 1)",
+      "Step 2: Close the trailing foot to the leading foot (Count &)",
+      "Footwork from the sources: Three quick steps followed by a hop; steps are small and 'half-sized' (půlka).",
+      "Drill: Side-close-side steps to a slow 2/4 beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step forward or sideways again with the leading foot (Count 2)",
+      "Step 4: Perform a small hop or lift on the leading foot while bringing the other leg through (Count &)",
+      "Drill: Walking the 'step-close-step' in a straight line"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Adding the 'and' count for the close"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm.",
+      "For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic chassis step.",
+      "Originally a courtship dance, the polka became a symbol of national identity for Czechs and other Central Europeans.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate the hop and rotation",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate the hop and rotation.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and formal in ballroom versions; more relaxed and grounded with slight knee flexion in folk versions.",
+      "Standard ballroom hold (closed position) for couples; in folk variants, hands may be on hips or clapping.",
+      "Torso remains relatively stable while the legs and feet execute rapid, sharp movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward or sideways with the leading foot (Count 1)",
+      "Step 2: Close the trailing foot to the leading foot (Count &)",
+      "Drill: Adding a small lift (hop) on the final '&' count"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step forward or sideways again with the leading foot (Count 2)",
+      "Step 4: Perform a small hop or lift on the leading foot while bringing the other leg through (Count &)",
+      "The Polka Step: A chassis step (step-close-step) followed by a hop.",
+      "The Rotation: A full 360-degree turn executed over two measures of music.",
+      "Drill: Practicing the step-hop while turning 90 degrees"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coupling up and maintaining a closed hold while moving"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm.",
+      "For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Couples travel counter-clockwise around the dance floor in a circular path."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate the hop and rotation.",
+      "Anna Slezáková (credited creator); Josef Neruda (first to document the tune); Johann Strauss II (prolific composer of 160 polkas); Frankie Yankovic ('America's Polka King'); Jimmy Sturr (18-time Grammy winner); and Bedřich Smetana (integrated polka into Czech opera).",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Speed and regional styling",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Speed and regional styling.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and formal in ballroom versions; more relaxed and grounded with slight knee flexion in folk versions.",
+      "Standard ballroom hold (closed position) for couples; in folk variants, hands may be on hips or clapping.",
+      "Torso remains relatively stable while the legs and feet execute rapid, sharp movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward or sideways again with the leading foot (Count 2)",
+      "Step 2: Perform a small hop or lift on the leading foot while bringing the other leg through (Count &)",
+      "Drill: Increasing tempo to 140+ bpm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Polka Step: A chassis step (step-close-step) followed by a hop.",
+      "The Rotation: A full 360-degree turn executed over two measures of music.",
+      "Drill: Executing full rotations while traveling the circle"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Adding regional flourishes like the 'heel-click' or 'stamp'"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid large, sweeping steps; the polka requires compact, precise footwork to maintain speed and avoid colliding with other couples."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm. · For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'step-close-step' using only the feet while seated, tapping toes to the 2/4 rhythm.",
+      "For children: The 'White Horse' game: children dance the polka step in a circle, and when the music stops, they must 'freeze' like a statue of a horse."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Couples travel counter-clockwise around the dance floor in a circular path."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Speed and regional styling.",
+      "The polka evolved as a quicker version of the waltz and was influenced by earlier dances like the 'Nimra' and 'Hopser'.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "2/4",
+  "rhythm_pattern": "Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass.",
+  "instruments": [
+   "Accordion",
+   "Trumpet",
+   "Tuba",
+   "Clarinet",
+   "Fiddle",
+   "Concertina"
+  ],
+  "vocal_style": "Often accompanied by 'chastushkas' (short folk verses) or lyrics praising local life/warriors.",
+  "musical_form": "Four-theme structure (1A, 1B, Trio, Intrada)",
+  "mood": [
+   "energetic",
+   "festive",
+   "bright",
+   "rhythmic",
+   "jocose"
+  ],
+  "sound_description": "A driving, repetitive 2/4 beat with a bright melodic line usually carried by an accordion or brass. The bass provides a steady 'one-two' pulse while the melody features rapid, articulated runs.",
+  "listen_before_composing": [
+   "Tritsch-Tratsch-Polka — Johann Strauss II",
+   "Beer Barrel Polka — Frankie Yankovic",
+   "Atraente — Chiquinha Gonzaga",
+   "Polkasonic — Brave Combo (1999)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Polka (Czech Republic). Meter 2/4. Tempo about 120 bpm. Rhythm pattern: Staccato eighth and sixteenth notes with a strong downbeat and 'oom-pah' bass.. Instruments: Accordion, Trumpet, Tuba, Clarinet, Fiddle, Concertina. Vocal style: Often accompanied by 'chastushkas' (short folk verses) or lyrics praising local life/warriors.. Form: Four-theme structure (1A, 1B, Trio, Intrada). Mood: energetic, festive, bright, rhythmic, jocose. It should sound like this: A driving, repetitive 2/4 beat with a bright melodic line usually carried by an accordion or brass. The bass provides a steady 'one-two' pulse while the melody features rapid, articulated runs. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "ZrWJL8JZLT0",
+   "checked_by_vision_model": true,
+   "title": "Polka Performance at Oktoberfest"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Historically a ballroom dance for high society and a folk dance for peasants, it is now performed at formal balls, countryside festivals, and ethnic heritage events. In Mexico, it became part of the northern folklore (Norteño), often associated with revolutionary 'soldada' figures. In the US, it is a staple of 'Beer Barrel' culture in cities like Milwaukee.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APrague_Street_Musicians_%28Polka_Band%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APolka_finnish_championship_Pispalan_Sottiisia.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATexas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Prague_Street_Musicians_%28Polka_Band%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Prague_Street_Musicians_%28Polka_Band%29.jpg/1280px-Prague_Street_Musicians_%28Polka_Band%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "genvessel / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APrague_Street_Musicians_%28Polka_Band%29.jpg",
+    "description": "Street musicians in Prague performing a Polka"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Polka_finnish_championship_Pispalan_Sottiisia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Polka_finnish_championship_Pispalan_Sottiisia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Piipari at fi.wikipedia / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APolka_finnish_championship_Pispalan_Sottiisia.jpg",
+    "description": "Polkan SM-kisat Pispalan Sottiisissa Tampereella 2006"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Texas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Texas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG/1280px-Texas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Billy Hathorn / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATexas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG",
+    "description": "I took photo of Texas Polka Museum in Schulenburg IMG_8217.JPG, with Canon camera"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Polka_%28NYPL_b12147626-5094855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Polka_%28NYPL_b12147626-5094855%29.jpg/1280px-Polka_%28NYPL_b12147626-5094855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Scan by NYPL / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APolka_%28NYPL_b12147626-5094855%29.jpg",
+    "description": "Polka, c. 1840"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/La_Polka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/La_Polka.jpg/1280px-La_Polka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Chaffee A-ii / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_Polka.jpg",
+    "description": "Dates / Origin\n   Date Issued: 1840 - 1849 (Questionable)\n   Place: Paris\n   Publisher: J. Riǵo et Cie\n   Publisher: Maison Martinet, Hautecoeur Frères\n\nTopics\n\n    Théâtre des variétés (Paris, France)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Berliner_Gramophone_3301Z.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Berliner_Gramophone_3301Z.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Arthur Pryor / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABerliner_Gramophone_3301Z.png",
+    "description": "One of the first trombone and polka records"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Zespół „U nas na Kurpiach Białych” polka galopka.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Zesp%C3%B3%C5%82_%E2%80%9EU_nas_na_Kurpiach_Bia%C5%82ych%E2%80%9D_polka_galopka.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 4.0",
+    "attribution": "Maria Weronika Kmoch / Wikimedia Commons / CC BY 4.0"
+   }
+  ],
+  "motifs": [
+   "A spinning blur of couples in a ballroom",
+   "The bellows of a squeezing accordion",
+   "Dust rising from a rural Czech dance floor",
+   "A vintage 19th-century 'polkamania' caricature"
+  ],
+  "costume_notes": "Historically a ballroom dance for high society and a folk dance for peasants, it is now performed at formal balls, countryside festivals, and ethnic heritage events. In Mexico, it became part of the northern folklore (Norteño), often associated with revolutionary 'soldada' figures. In the US, it is a staple of 'Beer Barrel' culture in cities like Milwaukee.",
+  "setting_notes": "Originally a courtship dance, the polka became a symbol of national identity for Czechs and other Central Europeans. In the US, it serves as a cultural anchor for Polish, German, and Slovenian immigrant communities. In Paraguay, the 'Polka Paraguaya' is a foundational national rhythm used to express local identity through complex syncopation.",
+  "map": {
+   "country": "Czech Republic",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "249 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 249,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "let's go",
+   "5-6-7-8",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "1 2 3 4 5 6",
+   "step by step",
+   "kanan",
+   "kiri"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Polka",
+  "https://www.wikidata.org/wiki/Q153071",
+  "https://es.wikipedia.org/wiki/Polca",
+  "https://fr.wikipedia.org/wiki/Polka_(danse)",
+  "https://pt.wikipedia.org/wiki/Polca",
+  "https://de.wikipedia.org/wiki/Polka",
+  "https://archive.org/details/danceman235",
+  "https://archive.org/details/concertinahowtop00devi"
+ ],
+ "claims_verified": 6,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "a9a9523351ace4976f9a5ebc27a10535d325df60f45b907ba6ac04f6fbafc6f7",
+ "hero_checked": "pass"
+}

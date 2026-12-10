@@ -1,6 +1,6 @@
 # Bossa Nova — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Beat that Whispered to the World
 NARRATION: This is Bossa Nova. Late 1950s to mid-1960s.
-ON SCREEN: Hero video, first 10 seconds (6EKspREtVZQ)
+ON SCREEN: Hero video, first 10 seconds (DWpKD4jTLFs)
 ON SCREEN: Title card: Bossa Nova · Brazil · Late 1950s to mid-1960s
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance is performed with 'soft' knees to facilitate a sideways swa
 NARRATION: It features approximately ten simple step patterns, including a basic 8-beat sequence: step forward, tap, step back, step together, then repeat with the opposite foot.
 NARRATION: It can be danced solo or as a pair.
 NARRATION: Watch for Bossa Nova Sway, The Belly Wave.
-ON SCREEN: Hero video full screen, 30–45 s (6EKspREtVZQ)
+ON SCREEN: Hero video full screen, 30–45 s (DWpKD4jTLFs)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step).
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -327,7 +327,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically associated with the beach culture and urban apartments of Rio's South Zone (Copacabana and Ipanema). The setting is intimate—nightclubs, small apartments, or quiet lounges—rather than large dance halls. There is no specific traditional costume, as it reflected the modern, casual-chic fashion of the 1950s and 60s Brazilian middle class.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': '6EKspREtVZQ', 'checked_by_vision_model': False, 'title': 'Soul Bossa Nova - Quincy Jones Sweet Charity 1969 #soulbossanova #quincyjones'}
+Hero video: {'youtube_id': 'DWpKD4jTLFs', 'checked_by_vision_model': False, 'title': 'Bosa Nova line dance(Beginner/Intermediate) Phil Dennington'}
 Images: 1 licensed — Kotivalo / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: Ed's Little Bossa — https://archive.org/details/eds-little-bossa
 Motifs: Nylon guitar strings vibrating in close-up, Black and white footage of Ipanema beach in 1960, The 'Alley of the Bottles' (Beco das Garrafas) neon signs, Shadows of dancers swaying against an apartment wall

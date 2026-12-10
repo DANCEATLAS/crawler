@@ -1,8 +1,8 @@
 # Mbalax — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Dakar-born dancer and percussion enthusiast who balances deep cultural respect for griot oral traditions with playful nightclub swagger.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Drum That Moves the City
 NARRATION: This is Mbalax. 1970s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (CshRBcXTexc)
 ON SCREEN: Title card: Mbalax · Senegal · 1970s
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The foundational movement of mbalax dance revolves around pelvic gyrations and knee movements executed in close synchrony with the underlying sabar rhythms.
 NARRATION: Specific dance crazes arise around popular songs, demanding rapid physical responses to sabar breaks.
 NARRATION: Watch for ventilateur, xaj bi, moulaye chigin.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (CshRBcXTexc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Open social dance floors, individual displays in front of musicians, or spontaneous circle formations at celebrations.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -329,7 +329,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'CshRBcXTexc', 'checked_by_vision_model': False, 'title': 'Le Mbalakh, la danse populaire du Sénégal *** BBC Afrique'}
 Images: 1 licensed — Kotoviski photograph by Henryk Kotowski / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Carved wooden sabar drums and curved wooden drumsticks., Vibrant Dakar nightlife with colorful modern fashion and traditional boubous., Close-ups of rapid hand and stick work on the tama underarm drum., Dancers tipping paper banknotes to front-stage singers.
@@ -339,9 +339,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 146 tutorial(s) of the street-urban family studied · videos studied: 146
+Source: 148 tutorial(s) of the street-urban family studied · videos studied: 148
 Counting: count the polyrhythmic bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; here we go; anchor in place; lock your arms; dab; side step
+Cues: one two three four; 5-6-7-8; bend your knees; cross; dab; drop; one and two; step touch; anchor in place; here we go; lock your arms; apri sinistra
 
 Sources (6): https://en.wikipedia.org/wiki/Mbalax; https://www.wikidata.org/wiki/Q556959; https://fr.wikipedia.org/wiki/Mbalax; https://es.wikipedia.org/wiki/Mbalax; https://de.wikipedia.org/wiki/Mbalax; https://it.wikipedia.org/wiki/Mbalax

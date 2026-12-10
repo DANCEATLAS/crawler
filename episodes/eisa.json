@@ -1,0 +1,428 @@
+{
+ "slug": "eisa",
+ "name": "Eisa",
+ "pack_version": "e2",
+ "built_at": "2026-12-10T02:10:09Z",
+ "researched_at": "2026-12-10T01:12:42Z",
+ "qc_score": 9.5,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A high-energy youth association leader who emphasizes both the rhythmic precision and the spiritual intent of the dance",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Eisa",
+   "Eisā",
+   "Okinawan Bon dance",
+   "Eisaa",
+   "yensaa"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Eisa",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The 1956 Koza contest under U.S. occupation turned a solemn ancestral rite into competitive showmanship, leading to the adoption of massive drum lines and the colorful turbans seen today.",
+     "This is Eisa. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (X6BVpAVTF4I)",
+     "Title card: Eisa · Japan · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance is rooted in nembutsu Buddhist chants, with the 1713 Ryūkyū-koku yuraiki attributing their introduction to the monk Taichū (1552–1639).",
+     "Another historical influence is the Chondaraa, a group of puppeteers and chanters who performed funeral services.",
+     "The name 'Eisa' likely derives from a rhythmic exclamation in the traditional song Mamauya Ninbuchi."
+    ],
+    "on_screen": [
+     "Map: Japan · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a ritual to honor ancestors during Obon, Eisa now serves as a symbol of Okinawan cultural identity and a form of popular entertainment.",
+     "It is performed at community festivals, international cultural events, and competitive showcases.",
+     "For the diaspora, it provides a connection to ancestral Ryukyuan languages and heritage.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Taiko Eisa at Kijimuna Theatre in Ryukyu Mura.webm (https://upload.wikimedia.org/wikipedia/commons/a/a8/Taiko_Eisa_at_Kijimuna_Theatre_in_Ryukyu_Mura.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers perform in doubled lines or circles, often led by male drummers followed by female or mixed-gender dancers.",
+     "The movement is percussive and synchronized, with drummers striking their instruments while executing high-stepping footwork and turns.",
+     "Creative variants often incorporate sharp, linear movements derived from karate.",
+     "Watch for Drum Strike, Karate-Eisa."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (X6BVpAVTF4I)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear parades or large circular formations; requires significant space for drum swinging"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary accompaniment is the sanshin (a three-stringed lute) and three types of drums: the large ōdaiko barrel drum, the medium shimedaiko, and the small hand-held paarankuu.",
+     "Performers also use yotsutake (bamboo castanets) and small hand gongs.",
+     "Listen for the Sanshin, Ōdaiko, Shimedaiko, Paarankuu.",
+     "The pulse is 4/4 at about 110 beats a minute.",
+     "A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Mirukumunari — Hidekatsu",
+     "Waveform or rhythm-pattern graphic: Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear brightly colored vests, leggings, and a characteristic knotted turban.",
+     "Costumes vary by local tradition and gender, though modern competition-style uniforms are increasingly luxurious.",
+     "The dance is traditionally performed outdoors during the Obon festival in August, but modern festivals and contests take place in stadiums and city streets."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The Jōdo sect monk Taichū is credited with introducing the foundational chants.",
+     "In the modern era, the artist Hidekatsu is central to the creative Eisa movement; his song 'Mirukumunari' is one of the most frequently performed pieces in the genre.",
+     "Four main forms exist: Taiko Eisa (central Okinawa, mid-tempo), Paarankuu Eisa (Uruma, unhurried tempo), Drumless Eisa (Motobu Peninsula, fast tempo in a circle), and Female Eisa (northern Okinawa, varying tempo performed solely by women).",
+     "Eisa is a subclass of Buddhist dance (nembutsu odori)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Eisa is sibling of Bon Odori: Both are ancestor-honoring dances performed during the Obon festival.",
+     "Eisa is influence of Ryukyu Buyo: Eisa shares the use of the sanshin and certain aesthetic elements with Okinawan classical dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Traditionally performed to honor ancestral spirits during Obon; community-based groups may view their specific village steps as sacred heritage."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 17th-century Buddhist chant transformed into a global percussive phenomenon that defines Okinawan identity.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "4/4",
+  "rhythm_pattern": "Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies",
+  "instruments": [
+   "Sanshin",
+   "Ōdaiko",
+   "Shimedaiko",
+   "Paarankuu",
+   "Yotsutake",
+   "Hand gongs"
+  ],
+  "vocal_style": "Chanted nembutsu or folk singing with rhythmic exclamations (kakegoe)",
+  "musical_form": "Strophic songs often beginning with traditional chants and transitioning into faster folk or pop melodies",
+  "mood": [
+   "percussive",
+   "energetic",
+   "ancestral",
+   "celebratory"
+  ],
+  "sound_description": "A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting.",
+  "listen_before_composing": [
+   "Mirukumunari — Hidekatsu"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Eisa (Japan). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies. Instruments: Sanshin, Ōdaiko, Shimedaiko, Paarankuu, Yotsutake, Hand gongs. Vocal style: Chanted nembutsu or folk singing with rhythmic exclamations (kakegoe). Form: Strophic songs often beginning with traditional chants and transitioning into faster folk or pop melodies. Mood: percussive, energetic, ancestral, celebratory. It should sound like this: A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "X6BVpAVTF4I",
+   "checked_by_vision_model": false,
+   "title": "Eisa Parade Okinawa Japan"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performers wear brightly colored vests, leggings, and a characteristic knotted turban. Costumes vary by local tradition and gender, though modern competition-style uniforms are increasingly luxurious. The dance is traditionally performed outdoors during the Obon festival in August, but modern festivals and contests take place in stadiums and city streets.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AEisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AEisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AEisa%2C_a_traditional_Okinawan_dance.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg/1280px-Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "HaeB / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg",
+    "description": "A member of the Tokeshi Youth Association (渡慶次青年會) from Yomitan-son (讀谷村) of Okinawa (沖繩), Japan performing a traditional Eisa dance at the 2016 Amis Music Festival (阿米斯音樂節) in Dulan Village (都蘭), Taitung County, Taiwan. [1]"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg/1280px-Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "HaeB / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg",
+    "description": "Members of the Tokeshi Youth Association (渡慶次青年會) from Yomitan-son (讀谷村) of Okinawa (沖繩), Japan performing a traditional Eisa dance at the 2016 Amis Music Festival (阿米斯音樂節) in Dulan Village (都蘭), Taitung County, Taiwan. [1]"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Eisa%2C_a_traditional_Okinawan_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Eisa%2C_a_traditional_Okinawan_dance.jpg/1280px-Eisa%2C_a_traditional_Okinawan_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "xiquinhosilva / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEisa%2C_a_traditional_Okinawan_dance.jpg",
+    "description": "Okinawa Island, the largest of the Okinawa Islands and the Ryukyu Islands of Japan, is known for its rich history and cultural heritage. With a subtropical climate, it offers a unique blend of natural beauty, from its sandy beaches to the lush Yanbaru forest in the north. \nThe island also holds significant historical importance due to its strategic location, which has been a critical point for mil"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Taiko Eisa at Kijimuna Theatre in Ryukyu Mura.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Taiko_Eisa_at_Kijimuna_Theatre_in_Ryukyu_Mura.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "李月文 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Mother’s Day Eisa Dance 2025 (963551).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Mother%E2%80%99s_Day_Eisa_Dance_2025_%28963551%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "U.S. Marine Corps video by Sgt. Frank Webb / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "EISA Dance at JICA Okinawa on 24th October,2019",
+    "url": "https://archive.org/details/2021-12-17_JICAChannel02_EISA_Dance_at_JICA_Okinawa_on_24th_October_2019",
+    "year": 2021,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Ryukyukoku Matsuri Daiko Massachusetts at Stow Town Hall",
+    "url": "https://archive.org/details/stvma-Ryukyukoku_Matsuri_Daiko_Massachusetts_at_Stow_Town_Hall",
+    "year": 2022,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "JICA OIC ICT (C) program participants performed EISA dance",
+    "url": "https://archive.org/details/2021-12-17_JICAChannel02_JICA_OIC_ICT_C_program_participants_performed_EISA_danc",
+    "year": 2021,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "The colorful knotted turban",
+   "Dust rising from synchronized stomping",
+   "The vibrating skin of the ōdaiko",
+   "The three strings of the sanshin"
+  ],
+  "costume_notes": "Performers wear brightly colored vests, leggings, and a characteristic knotted turban. Costumes vary by local tradition and gender, though modern competition-style uniforms are increasingly luxurious. The dance is traditionally performed outdoors during the Obon festival in August, but modern festivals and contests take place in stadiums and city streets.",
+  "setting_notes": "Originally a ritual to honor ancestors during Obon, Eisa now serves as a symbol of Okinawan cultural identity and a form of popular entertainment. It is performed at community festivals, international cultural events, and competitive showcases. For the diaspora, it provides a connection to ancestral Ryukyuan languages and heritage.",
+  "map": {
+   "country": "Japan",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "249 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 249,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "let's go",
+   "5-6-7-8",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "1 2 3 4 5 6",
+   "step by step",
+   "kanan",
+   "kiri"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Eisa_(dance)",
+  "https://www.wikidata.org/wiki/Q795532",
+  "https://fr.wikipedia.org/wiki/Eisa_(danse)"
+ ],
+ "claims_verified": 6,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "4b42c4273e37cb404ce8efe49df2554ecfc0a1085445df955bba56a63c846a5a",
+ "hero_checked": null
+}

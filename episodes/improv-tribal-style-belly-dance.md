@@ -1,6 +1,6 @@
 # Improv Tribal Style Belly Dance — episode pack
 
-*Status: draft · built 2026-12-01 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -141,9 +141,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing combinations without a leader's cue; avoid breaking the 'ground zero' position during stalls.
+NARRATION: Teachers of this dance warn against: locking out the knees which throws off posture
 NARRATION: Teachers of this dance warn against: having the elbow pointing down and having sloppy arms
 NARRATION: Teachers of this dance warn against: having the arm too low down
-NARRATION: Teachers of this dance warn against: body wave stops and stalls out
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform stall movements and arm-based cues while seated, focusing on torso isolations. · For children: A 'Follow the Leader' game where children take turns being the one to give the 'cue'.
 MUSIC: silence
@@ -214,9 +214,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing combinations without a leader's cue; avoid breaking the 'ground zero' position during stalls.
+NARRATION: Teachers of this dance warn against: locking out the knees which throws off posture
 NARRATION: Teachers of this dance warn against: having the elbow pointing down and having sloppy arms
 NARRATION: Teachers of this dance warn against: having the arm too low down
-NARRATION: Teachers of this dance warn against: body wave stops and stalls out
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform stall movements and arm-based cues while seated, focusing on torso isolations. · For children: A 'Follow the Leader' game where children take turns being the one to give the 'cue'.
 MUSIC: silence
@@ -287,9 +287,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid performing combinations without a leader's cue; avoid breaking the 'ground zero' position during stalls.
+NARRATION: Teachers of this dance warn against: locking out the knees which throws off posture
 NARRATION: Teachers of this dance warn against: having the elbow pointing down and having sloppy arms
 NARRATION: Teachers of this dance warn against: having the arm too low down
-NARRATION: Teachers of this dance warn against: body wave stops and stalls out
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform stall movements and arm-based cues while seated, focusing on torso isolations. · For children: A 'Follow the Leader' game where children take turns being the one to give the 'cue'.
 MUSIC: silence
@@ -336,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher does not use a formal counting scheme, instead u
 Demonstration: views used by most teachers: front, side; tempo progression: slow
-Cues: slide the ribcage forward; lift it up; engage all the core muscles; pelvis goes back to neutral; wrists are on the outside wall; bring them to the inside wall; feet are going to be flat; keep your knees soft; right hip goes down
-Common mistakes the studied teachers name: having the elbow pointing down and having sloppy arms; having the arm too low down; body wave stops and stalls out; locking out the knees which throws off posture
+Cues: feet are going to be flat; keep your knees soft; right hip goes down; slide the ribcage forward; lift it up; engage all the core muscles; pelvis goes back to neutral; wrists are on the outside wall; bring them to the inside wall
+Common mistakes the studied teachers name: locking out the knees which throws off posture; having the elbow pointing down and having sloppy arms; having the arm too low down; body wave stops and stalls out
 
 Sources (2): https://en.wikipedia.org/wiki/Improvisational_Team_Synchronization; https://www.wikidata.org/wiki/Q6007801

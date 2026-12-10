@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "fandango",
  "name": "Fandango",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -358,28 +358,187 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Tocando y bailando el pájaro cu en un fandango.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Tocando_y_bailando_el_p%C3%A1jaro_cu_en_un_fandango.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Koffermejia / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Tocando y bailando el pájaro cu en un fandango en Xalapa, Veracruz.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATocando_y_bailando_el_p%C3%A1jaro_cu_en_un_fandango.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Fandango en la estrella de oro.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Fandango_en_la_estrella_de_oro.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Koffermejia / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Fandango en la estrella de oro en Coatepec para celebrar diez años de soncoates.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFandango_en_la_estrella_de_oro.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Bailando el colás en un fandango.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bailando_el_col%C3%A1s_en_un_fandango.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Koffermejia / Wikimedia Commons / CC BY 4.0",
+    "description": "Bailando el colás en un fandango",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABailando_el_col%C3%A1s_en_un_fandango.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-08T22:12:21Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "M0M4JgAtyF8",
+   "url": "https://www.youtube.com/watch?v=M0M4JgAtyF8",
+   "title": "Fandango baile: Cómo bailar el Fandango de Huelva, primera parte",
+   "channel": "Guillermina de Bedoya - Flamenco & Danza Española",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the course and the dance style."
+    },
+    {
+     "t": "0:46",
+     "seconds": 46,
+     "segment": "context",
+     "note": "Explanation of the Fandango de Huelva, its rhythm, and cultural context."
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "full_demo",
+     "note": "Full demonstration of the first part of the dance."
+    },
+    {
+     "t": "2:53",
+     "seconds": 173,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the steps, including footwork and arm movements."
+    },
+    {
+     "t": "7:14",
+     "seconds": 434,
+     "segment": "recap",
+     "note": "Recap of the entire sequence taught in the lesson."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Golpe",
+     "counts": "1-2-3",
+     "description": "Right foot strikes the floor, then left foot steps twice; Arms are held behind the back",
+     "t": "3:21",
+     "seconds": 201
+    },
+    {
+     "name": "Palmas",
+     "counts": "1-2",
+     "description": "Left foot steps, right foot taps; Hands clap twice",
+     "t": "3:49",
+     "seconds": 229
+    },
+    {
+     "name": "Círculo",
+     "counts": "1-2-3-4-5-6",
+     "description": "Walking in a circle; Hands clap on each count",
+     "t": "4:22",
+     "seconds": 262
+    },
+    {
+     "name": "Paso-paso",
+     "counts": "1-2-3",
+     "description": "Two steps forward, then right foot twists on the floor; Arms move in a circular motion",
+     "t": "5:02",
+     "seconds": 302
+    },
+    {
+     "name": "Sostenido",
+     "counts": "1-2-3",
+     "description": "Right foot strikes the floor, then left foot steps twice; Arms are held behind the back",
+     "t": "6:10",
+     "seconds": 370
+    }
+   ],
+   "cues": [
+    "Uno, dos, tres",
+    "Dentro, fuera",
+    "Paso, paso"
+   ],
+   "images": [
+    "Montando a caballo (riding a horse)",
+    "Enroscamos la pierna (twisting the leg)"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions, breaking down complex movements into manageable parts. She maintains a professional and encouraging tone, frequently demonstrating the steps from different angles to ensure clarity.",
+   "distinctive_method": "The teacher uses the metaphor of riding a horse to explain the posture and movement quality of the 'salida' step.",
+   "what_works": [
+    "Clear, slow-paced demonstrations",
+    "Repetition of steps",
+    "Use of mirror for visual feedback"
+   ],
+   "what_hinders": [
+    "Lack of close-up shots for footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 209,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "The teacher performs a series of steps with a rhythmic kick, demonstrating the 'salida'.",
+     "viewpoint": "front, mirrored",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 321,
+     "end_s": 325,
+     "topic": "teaching",
+     "observation": "The teacher counts '1-2-3' while performing a 'golpe' step.",
+     "viewpoint": "front, mirrored",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.9,
+    "from_s": 153,
+    "to_s": 633,
+    "asked_on": "2026-12-10",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "5KoIXCtz8j0",
@@ -431,6 +590,6 @@
   "polished": false,
   "file": "episodes/fandango.json"
  },
- "fingerprint": "dd98aabfa972e284",
- "updated": "2026-12-08"
+ "fingerprint": "0d4bb61c32b263a2",
+ "updated": "2026-12-10"
 }

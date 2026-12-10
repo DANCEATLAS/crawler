@@ -330,29 +330,159 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "XC-_49DYtkQ",
+   "url": "https://www.youtube.com/watch?v=XC-_49DYtkQ",
+   "title": "MHWS Dance class learning Shalakho",
+   "channel": "Ani Keshishyan",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates and breaks down step 1"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "music_practice",
+     "note": "Class dances step 1 with music"
+    },
+    {
+     "t": "0:42",
+     "seconds": 42,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the second step"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "music_practice",
+     "note": "Class dances the second step with music"
+    },
+    {
+     "t": "2:10",
+     "seconds": 130,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the third step"
+    },
+    {
+     "t": "2:46",
+     "seconds": 166,
+     "segment": "music_practice",
+     "note": "Class dances the third step with music"
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "music_practice",
+     "note": "Full practice of combined steps with music"
+    },
+    {
+     "t": "4:32",
+     "seconds": 272,
+     "segment": "breakdown",
+     "note": "Teacher shows arms and hand placements"
+    },
+    {
+     "t": "5:01",
+     "seconds": 301,
+     "segment": "music_practice",
+     "note": "Practice with arm movements"
+    },
+    {
+     "t": "7:10",
+     "seconds": 430,
+     "segment": "breakdown",
+     "note": "Teacher explains holding partners and formation"
+    },
+    {
+     "t": "7:21",
+     "seconds": 441,
+     "segment": "music_practice",
+     "note": "Class practices in a line holding shoulders"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 1",
+     "counts": "1-8",
+     "description": "Stepping and hopping on place"
+    },
+    {
+     "name": "Step 2",
+     "counts": "1-8",
+     "description": "Under-leg cross step variation"
+    },
+    {
+     "name": "Step 3",
+     "counts": "1-8",
+     "description": "High knee extension step"
+    }
+   ],
+   "cues": [
+    "Good job",
+    "Let's go",
+    "Ready"
+   ],
+   "teacher_style": "The teacher demonstrates steps facing the class and provides verbal count-ins while students practice. She breaks down the choreography step-by-step and periodically runs sequences with music.",
+   "distinctive_method": "Teaching traditional line-based Caucasian folk dance steps by breaking down footwork and arm coordination separately before combining them.",
+   "what_works": [
+    "Breaking down steps slowly before adding music",
+    "Repeated practice with count-ins"
+   ],
+   "what_hinders": [
+    "Camera angle and classroom movement make some footwork hard to see clearly"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 12,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates footwork facing the students while they watch in a line.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement on floor",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 26,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "Students practice steps in a line to music with hands behind backs.",
+     "viewpoint": "front",
+     "cannot_infer": "individual weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "NmDWRBO6-YA",
@@ -409,6 +539,6 @@
   "polished": false,
   "file": "episodes/shalakho.json"
  },
- "fingerprint": "e2ede5082c5ab79e",
- "updated": "2026-12-08"
+ "fingerprint": "fcb867e8be710a3b",
+ "updated": "2026-12-10"
 }

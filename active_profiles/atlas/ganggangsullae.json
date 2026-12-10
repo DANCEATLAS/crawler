@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Stomping Roof Tile (safety risk)",
+          "Complex improvised lyrics"
+        ],
+        "counts": "Simple 4-beat or 8-beat walking patterns.",
+        "duration_minutes": "10",
+        "game_version": "Focus on the 'Gatekeeper' and 'Catching the Mouse' games."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Stomping Roof Tile game",
+          "High-knee running",
+          "Rapid spinning"
+        ],
+        "counts": "Focus on the 12/8 breath-based pulse.",
+        "seated_version": "Perform the call-and-response singing while swaying the upper body and mimicking hand-clapping rhythms.",
+        "standing_version": "Maintain the circle but replace the running phase with a steady, rhythmic walk.",
+        "tempo_and_range": "Keep the tempo at the jungmori (moderate) level; avoid the rapid jajinmori."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands joined; right hand palm down (back of hand up), left hand palm up.",
+      "difficulty": "beginner",
+      "footwork": "Heel-to-toe walking in slow sections; high-kneed running in fast sections.",
+      "formation_and_space": "Circular rotation (counterclockwise), transitioning into spirals and straight lines.",
+      "hips_and_torso": "Rhythmic forward and backward swaying of the upper body.",
+      "levels_and_jumps": "Mostly ground-level; some games involve standing on others' waists.",
+      "partnering": "Group-based; hands are linked to form a continuous chain.",
+      "posture": "Upright but relaxed, slightly swaying with the rhythm of breathing.",
+      "signature_moves": [
+        {
+          "description": "The primary counterclockwise circular spinning action.",
+          "name": "Wonmu"
+        },
+        {
+          "description": "Dancers bend over in a line while one person walks across their backs.",
+          "name": "Stomping Roof Tile"
+        }
+      ],
+      "tempo_feel": "Progressive acceleration (accelerando) throughout the performance.",
+      "what_to_avoid": "Opening legs too wide during the running phase; breaking the hand-link during transitions."
+    },
+    "music_profile": {
+      "instruments": [
+        "Janggu (hourglass drum)",
+        "Buk (barrel drum)",
+        "Vocals"
+      ],
+      "meter": "12/8 or 6/8 (typical of jangdan patterns)",
+      "mood_keywords": [
+        "communal",
+        "celebratory",
+        "poignant",
+        "energetic"
+      ],
+      "musical_form": "Strophic with accelerating tempo",
+      "reference_recordings": [
+        {
+          "artist": "National Gugak Center",
+          "title": "Ganggangsullae"
+        }
+      ],
+      "rhythm_pattern": "Jangdan (jinyangjo, jungmori, jajinmori)",
+      "sound_description": "The sound is defined by the absence of melodic instruments, relying on the rhythmic pulse of the janggu and the layered voices of women. It begins with a low, steady chant and builds into a high-energy, percussive vocal finale.",
+      "tempo_bpm": "40-160 (variable acceleration)",
+      "vocal_style": "Call and response (maegineun-sori and banneun-sori)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Wonmu: Form a circle and rotate counterclockwise.",
+        "Walking: Step forward placing the heel on the ground first.",
+        "Running: Increase speed, lifting knees high while keeping legs close together.",
+        "Call and Response: Lead singer chants a verse; group responds with 'Ganggangsullae'.",
+        "Game Interludes: Transition into mimetic shapes like 'tying herrings' or 'gatekeeper'."
+      ],
+      "formation": "Starts as a circle, transforms into spirals and lines, returns to a circle.",
+      "level_notes": "Beginners focus on the walking step and the refrain; advanced dancers lead the games and complex formations like the roof-tile walk.",
+      "rhythm": "Accelerating from slow (jinyangjo) to moderate (jungmori) to fast (jajinmori)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c6100ed851caeec6a95f3c0f6156cb84d80e68665fc053296e605f91a3f33638",
+  "fingerprint": "a55568035b916347ace58856ee91e45133a2ea17714d7c0d5841611c3c940d91",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +98,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific safety protocols or physical requirements for the 'Stomping Roof Tile' (Giwa-bapgi) movement? Evidence needed: https://en.wikipedia.org/wiki/Ganggangsullae"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +115,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How exactly is the transition from 'walking' to 'running' footwork handled in the transition between jungmori and jajinmori tempos? Evidence needed: https://en.wikipedia.org/wiki/Ganggangsullae"
     ]
   },
   "id": "atlas:ganggangsullae",
@@ -45,8 +127,27 @@
   ],
   "music_options": [],
   "name": "Ganggangsullae",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "76d6507bf8c6ed57",
+      "next_evidence": "https://en.wikipedia.org/wiki/Ganggangsullae",
+      "question": "How exactly is the transition from 'walking' to 'running' footwork handled in the transition between jungmori and jajinmori tempos?",
+      "source": "https://en.wikipedia.org/wiki/Ganggangsullae",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe the footwork for each but not the mechanical transition, which is critical for interactive teaching."
+    },
+    {
+      "domain": "research",
+      "id": "2b57f1671d2270b6",
+      "next_evidence": "https://en.wikipedia.org/wiki/Ganggangsullae",
+      "question": "What are the specific safety protocols or physical requirements for the 'Stomping Roof Tile' (Giwa-bapgi) movement?",
+      "source": "https://en.wikipedia.org/wiki/Ganggangsullae",
+      "status": "candidate_unreviewed",
+      "why_needed": "This move involves a person walking on others' backs/waists; precise instructions are needed to prevent injury in a learning environment."
+    }
+  ],
+  "research_file": "research_results/ganggangsullae.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +158,13 @@
   },
   "slug": "ganggangsullae",
   "sources": [
-    "https://ich.unesco.org/en/RL/ganggangsullae-00188",
-    "https://en.wikipedia.org/wiki/Ganggangsullae"
+    "https://en.wikipedia.org/wiki/Ganggangsullae",
+    "https://www.wikidata.org/wiki/Q499177",
+    "https://es.wikipedia.org/wiki/Ganggangsullae",
+    "https://fr.wikipedia.org/wiki/Ganggangsullae",
+    "https://de.wikipedia.org/wiki/Ganggangsullae",
+    "https://ich.unesco.org/en/RL/00188"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

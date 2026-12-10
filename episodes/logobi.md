@@ -1,6 +1,6 @@
 # logobi — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -320,9 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 146 tutorial(s) of the street-urban family studied · videos studied: 146
+Source: 148 tutorial(s) of the street-urban family studied · videos studied: 148
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; here we go; anchor in place; lock your arms; dab; side step
+Cues: one two three four; 5-6-7-8; bend your knees; cross; dab; drop; one and two; step touch; anchor in place; here we go; lock your arms; apri sinistra
 
 Sources (3): https://en.wikipedia.org/wiki/Logobi; https://www.wikidata.org/wiki/Q373982; https://fr.wikipedia.org/wiki/Logobi

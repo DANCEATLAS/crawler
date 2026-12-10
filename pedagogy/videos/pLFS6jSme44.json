@@ -1,0 +1,270 @@
+{
+ "youtube_id": "pLFS6jSme44",
+ "slug": "cajun-music",
+ "dance": "Cajun music",
+ "title": "Cajun Moon - lesson",
+ "channel": "The Cactus Club London",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-10T01:31:38Z",
+ "url": "https://www.youtube.com/watch?v=pLFS6jSme44",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides verbal instructions while demonstrating the footwork from behind and then from the front. The delivery is calm, clear, and direct with step-by-step narration.",
+  "language": "en",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:04",
+    "segment": "intro",
+    "note": "Title screen and introduction of Cajun Moon revision."
+   },
+   {
+    "t": "0:08",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown starting from the back view."
+   },
+   {
+    "t": "1:20",
+    "segment": "breakdown",
+    "note": "Demonstration repeated from the front view."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "cross kick on the spot",
+   "shuffle forward half turn",
+   "grapevine to the left",
+   "kick ball change"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "back",
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Cajun Moon basic",
+    "counts": "",
+    "description": "Cross, kick, shuffle, grapevine, and kick ball change sequence starting on the left foot."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear verbal narration accompanying each foot movement",
+    "Multiple camera angles showing back and front views"
+   ],
+   "what_hinders": [
+    "No music is played during the tutorial"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "This is a revision of Cajun Moon, starting on the left foot."
+   },
+   {
+    "t": "1:24",
+    "text": "Now Cajun Moon from the front, starting on the left foot."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 8,
+    "end_s": 22,
+    "topic": "teaching",
+    "observation": "Instructor demonstrates footwork from behind facing away from the camera.",
+    "viewpoint": "back, unknown",
+    "cannot_infer": "upper body posture and weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 124,
+    "end_s": 136,
+    "topic": "teaching",
+    "observation": "Instructor demonstrates the same routine facing the camera.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "upper body posture and weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "A purely spoken walkthrough of footwork without music or counting numbers, relying on descriptive action phrases."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-10T01:37:58Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:12",
+      "name": "cross kick",
+      "counts": "",
+      "feet": "cross left over right, kick right; cross right over left, kick left",
+      "body": "facing away from camera"
+     },
+     {
+      "t": "0:23",
+      "name": "shuffle forward",
+      "counts": "",
+      "feet": "shuffle forward left, step forward right and turn half; shuffle forward right, step forward left and turn half",
+      "body": "turning half on each shuffle"
+     },
+     {
+      "t": "0:39",
+      "name": "vine left",
+      "counts": "",
+      "feet": "left to left, left behind, left touch",
+      "body": "moving to the left"
+     },
+     {
+      "t": "0:45",
+      "name": "vine right with quarter turn",
+      "counts": "",
+      "feet": "right to right, right behind, quarter turn on right, touch left",
+      "body": "turning a quarter to the right"
+     },
+     {
+      "t": "0:56",
+      "name": "kick ball change",
+      "counts": "",
+      "feet": "step back left, touch right; kick ball change on right; cross right over left and unwind",
+      "body": "weight moves to right, then kick ball change on left"
+     },
+     {
+      "t": "1:30",
+      "name": "cross kick from front",
+      "counts": "",
+      "feet": "cross left over right, kick right; cross right over left, kick left",
+      "body": "facing the camera"
+     }
+    ],
+    "pattern": "The dance consists of cross kicks, shuffles with half turns, vines left and right with a quarter turn, and kick-ball-changes, repeated in a continuous sequence.",
+    "cannot_tell": "Music speed is not audible.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:13",
+      "name": "cross-kick",
+      "counts": "",
+      "feet": "left foot crosses over right, then kicks forward",
+      "body": "standing in place"
+     },
+     {
+      "t": "0:17",
+      "name": "cross-kick",
+      "counts": "",
+      "feet": "right foot crosses over left, then kicks forward",
+      "body": "standing in place"
+     },
+     {
+      "t": "0:24",
+      "name": "shuffle forward",
+      "counts": "",
+      "feet": "left foot steps forward, right foot closes, left foot steps forward",
+      "body": "moving forward"
+     },
+     {
+      "t": "0:26",
+      "name": "step-turn",
+      "counts": "",
+      "feet": "right foot steps forward, then pivots",
+      "body": "turning to the right"
+     },
+     {
+      "t": "0:32",
+      "name": "shuffle forward",
+      "counts": "",
+      "feet": "right foot steps forward, left foot closes, right foot steps forward",
+      "body": "moving forward"
+     },
+     {
+      "t": "0:35",
+      "name": "step-turn",
+      "counts": "",
+      "feet": "left foot steps forward, then pivots",
+      "body": "turning to the left"
+     },
+     {
+      "t": "0:40",
+      "name": "grapevine left",
+      "counts": "",
+      "feet": "left foot steps side, right foot steps behind, left foot steps side, right foot touches",
+      "body": "moving to the left"
+     },
+     {
+      "t": "0:50",
+      "name": "grapevine right",
+      "counts": "",
+      "feet": "right foot steps side, left foot steps behind, right foot steps side with a quarter turn, left foot touches",
+      "body": "moving to the right, turning"
+     },
+     {
+      "t": "0:55",
+      "name": "back-touch",
+      "counts": "",
+      "feet": "left foot steps back, right foot touches",
+      "body": "standing in place"
+     },
+     {
+      "t": "0:59",
+      "name": "kick-ball-change",
+      "counts": "",
+      "feet": "right foot kicks, right foot steps back, left foot steps in place",
+      "body": "standing in place"
+     },
+     {
+      "t": "1:03",
+      "name": "cross-wind",
+      "counts": "",
+      "feet": "right foot crosses over left, then weight shifts to right foot",
+      "body": "standing in place"
+     },
+     {
+      "t": "1:12",
+      "name": "kick-ball-change",
+      "counts": "",
+      "feet": "left foot kicks, left foot steps back, right foot steps in place",
+      "body": "standing in place"
+     }
+    ],
+    "pattern": "The dance is a sequence of cross-kicks, shuffles, turns, grapevines, and kick-ball-changes that repeats.",
+    "cannot_tell": "The speed of the dance and the music are not provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "orissa-india",
+ "qc_at": "2026-12-10T01:16:07Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 7.15,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Orissa, India"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "70"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "214"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "On 24 March 2011, India's Rajya Sabha passed the bill renaming the ancient kingd"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "578"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2389"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "7/7 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "India"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "testament to"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"odissi-india\", \"score\": 1.0, \"via_alias\": \"Orissi\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'temple', 'deity', 'worship', 'spirit', 'religious', 'devotional', 'offering'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 4,
+  "teaching_value": 1,
+  "is_a_dance": false,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 6,
+  "verdict": "reject",
+  "notes": "The profile is about a geographic region and state (Odisha) rather than a specific dance form, failing the is_a_dance check. While well-written and factually accurate regarding history, it lacks practical teaching content because the profile covers a state instead of a distinct dance."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "odissi-india",
+  "score": 1.0,
+  "via_alias": "Orissi"
+ },
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "judge_score=7.15",
+  "not_a_dance",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 7,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-10T00:35:39Z"
+}

@@ -2,7 +2,7 @@
  "slug": "janger",
  "name": "Janger",
  "pack_version": "e2",
- "built_at": "2026-12-08T23:40:51Z",
+ "built_at": "2026-12-10T02:10:09Z",
  "researched_at": "2026-12-08T21:36:03Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Janger. 1920s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (3ka7bd-ECsI)",
      "Title card: Janger · Indonesia · 1920s"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Fluid undulating arm movement, Tableau vivant."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (3ka7bd-ECsI)",
      "Captions name each signature move as it appears",
      "Formation: Twelve male dancers in two facing rows of six forming an outer boundary, enclosing twelve female dancers in two lines of six"
     ],
@@ -702,7 +702,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "3ka7bd-ECsI",
+   "checked_by_vision_model": true,
+   "title": "Tari Kreasi JANGER Bali | Tari Kreasi Bali gerakan mudah"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -806,8 +810,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "233 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 233,
+  "source": "249 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 249,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -816,25 +820,25 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "1-2-3-4",
    "1-2-3",
-   "hop back",
-   "1 2 3 4 5 6",
+   "1-2-3-4",
    "1 2 3 4",
-   "putar",
-   "1-2-3-4-5-6-7-8",
+   "hop back",
+   "let's go",
    "5-6-7-8",
-   "hajmo zajedno",
-   "remate",
-   "step together step",
-   "up knee"
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "1 2 3 4 5 6",
+   "step by step",
+   "kanan",
+   "kiri"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
-   "breakdown",
    "full_demo",
+   "breakdown",
    "follow_along",
    "music_practice",
    "recap"
@@ -845,7 +849,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "the music & instruments section",
   "the costume & setting section"
@@ -857,6 +860,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "c24680313092a32837c330800fe67353ef81f6b23a89c6c678d9b2190c31409b",
- "hero_checked": null
+ "input_fingerprint": "08f07b7036afa967e112ada9a79e529d6f1432f00b27d718a4fb7dc129d31810",
+ "hero_checked": "pass"
 }

@@ -1,0 +1,158 @@
+{
+ "youtube_id": "A4eKGpk8bNU",
+ "slug": "pangalay",
+ "dance": "Pangalay",
+ "title": "Pangalay Steps Tutorial I DARWIN RAMOS VLOGS",
+ "channel": "DARWIN RAMOS VLOGS",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-10T01:35:35Z",
+ "url": "https://www.youtube.com/watch?v=A4eKGpk8bNU",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor leads a group of students in practicing dance steps without verbal instruction or counts. The group performs continuous movement sequences synchronously to traditional percussion music.",
+  "language": "",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "music_practice",
+    "note": "Group dances to traditional Pangalay music inside a room."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstration by a group of dancers"
+   ],
+   "what_hinders": [
+    "No spoken instruction or breakdown"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "Five dancers stand in a row performing slow arm and hand articulations to music.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact footwork",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Silent group practice of traditional choreography entirely driven by music accompaniment."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-10T01:40:29Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group dancing without verbal instruction, a breakdown of steps, or counts.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:09",
+      "name": "Basic sway",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Swaying from side to side, shifting weight between feet",
+      "body": "Arms extended to the sides, hands moving in a wave-like motion"
+     },
+     {
+      "t": "0:25",
+      "name": "Arm rotation",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Swaying from side to side",
+      "body": "Arms extended to the sides, rotating hands in a circular motion"
+     },
+     {
+      "t": "0:43",
+      "name": "Turn",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Stepping and turning in place",
+      "body": "Arms extended to the sides, rotating hands while turning"
+     },
+     {
+      "t": "1:12",
+      "name": "Crouch and wave",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Crouching down while swaying",
+      "body": "Arms bent at elbows, hands waving in front of the body"
+     },
+     {
+      "t": "1:27",
+      "name": "Upward wave",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Swaying from side to side",
+      "body": "Arms moving from the sides to above the head, hands waving"
+     },
+     {
+      "t": "1:43",
+      "name": "Horizontal wave",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Swaying from side to side",
+      "body": "Arms extended to the sides, moving in a horizontal wave motion"
+     },
+     {
+      "t": "2:06",
+      "name": "Crouch and wave variation",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Crouching down while swaying",
+      "body": "Arms bent at elbows, hands waving in front of the body, slightly different angle"
+     },
+     {
+      "t": "2:20",
+      "name": "Turn with arm movement",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Stepping and turning in place",
+      "body": "Arms extended to the sides, hands waving while turning"
+     }
+    ],
+    "pattern": "The dance consists of a series of swaying movements, arm rotations, and turns, repeated in a sequence.",
+    "cannot_tell": "The exact speed of the music and the specific cultural context of the hand movements.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

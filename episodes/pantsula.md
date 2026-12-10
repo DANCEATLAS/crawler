@@ -1,8 +1,8 @@
 # Pantsula — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A community-based pantsula practitioner from a Johannesburg township.
@@ -50,10 +50,10 @@ MUSIC: the music brief's underscore at its own tempo; drop narration under the h
 NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
-ON SCREEN: Image gallery: 1 licensed images with attribution
+ON SCREEN: Image gallery: 4 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
-NEEDS: costume_and_setting, images
+NEEDS: costume_and_setting
 
 ### 7. The people (60 s) · `people`
 NARRATION: Bra Sello, 'Big Voice Jack' Lerole, Vincent Moloi, Warren Masemola, Rapulana Seiphemo.
@@ -72,7 +72,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Fast shuffling footwork
 NARRATION: Jumping movements
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -100,7 +100,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: Strong, sharp, and syncopated..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -116,14 +116,14 @@ NARRATION: Drill: Rhythmic weight shifting
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Popping and locking motions
 NARRATION: Drill: Basic foot slides
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,7 +141,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on arm and torso movements while seated. · For children: Simplified footwork game focusing on rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -171,7 +171,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: Strong, sharp, and syncopated..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -186,7 +186,7 @@ NARRATION: Drill: Western style torso hold
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Popping and locking motions
@@ -196,7 +196,7 @@ NARRATION: Drill: Syncopated step patterns
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,7 +214,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on arm and torso movements while seated. · For children: Simplified footwork game focusing on rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Groups move in and out of geometric formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -244,7 +244,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3.
+NARRATION: Count: 5-6-7-8.
 NARRATION: Rhythm pattern: Strong, sharp, and syncopated..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,7 +259,7 @@ NARRATION: Drill: Isolation of joints
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Charleston: A knock-kneed manoeuvre from American jazz.
@@ -268,7 +268,7 @@ NARRATION: Drill: Fluid-to-robotic transitions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -286,7 +286,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on arm and torso movements while seated. · For children: Simplified footwork game focusing on rhythm. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Groups move in and out of geometric formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -316,7 +316,7 @@ Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'BuvTclfJ8tA', 'checked_by_vision_model': True, 'title': None}
-Images: 1 licensed — Fongcwele / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 4 licensed — "Pantsula Dancing, Gauteng, South Africa" by South African Tourism is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/25779097@N08/19874147514 (CC BY 2.0); "Pantsula Dancing, Gauteng, South Africa" by South African Tourism is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/25779097@N08/20308948698 (CC BY 2.0); "Pantsula Dancing, Gauteng, South Africa" by South African Tourism is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/25779097@N08/19873885434 (CC BY 2.0); "Pantsula Dancing, Gauteng, South Africa" by South African Tourism is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/25779097@N08/20468338466 (CC BY 2.0)
 Footage: The Travel Show : BBCNEWS : January 8, 2022 10:30am-11:01am GMT — https://archive.org/details/BBCNEWS_20220108_103000_The_Travel_Show; The Travel Show : BBCNEWS : January 9, 2022 1:30am-2:01am GMT — https://archive.org/details/BBCNEWS_20220109_013000_The_Travel_Show; The Travel Show : BBCNEWS : January 13, 2022 1:30am-2:01am GMT — https://archive.org/details/BBCNEWS_20220113_013000_The_Travel_Show; The Travel Show : BBCNEWS : June 12, 2021 10:30am-11:01am BST — https://archive.org/details/BBCNEWS_20210612_093000_The_Travel_Show; The Travel Show : BBCNEWS : January 8, 2022 5:30am-6:01am GMT — https://archive.org/details/BBCNEWS_20220108_053000_The_Travel_Show; The Travel Show : BBCNEWS : January 12, 2022 2:30am-3:01am GMT — https://archive.org/details/BBCNEWS_20220112_023000_The_Travel_Show
 Motifs: Geometric floor patterns, Urban street backdrops, Fast-moving feet
 
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: 1-2-3
+Counting: 5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: 5-6-7-8; check it out; make sure this part of your ankle is facing left diagonal; kick bend release; one two three four; here we go
+Cues: 5-6-7-8; kick bend release; one two three four; here we go; check it out; make sure this part of your ankle is facing left diagonal
 Common mistakes the studied teachers name: not hearing the sound of the step harder on the floor
 
 Sources (2): https://en.wikipedia.org/wiki/Pantsula; https://www.wikidata.org/wiki/Q13035732

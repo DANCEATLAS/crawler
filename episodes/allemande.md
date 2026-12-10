@@ -1,6 +1,6 @@
 # Allemande — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -122,7 +122,7 @@ NARRATION: Step 1: Step forward with the left foot on beat one
 NARRATION: Step 2: Step forward with the right foot on beat two
 NARRATION: Footwork from the sources: Three walking steps forward followed by a grève or pied en l'air (lifting the free foot without a jump)
 NARRATION: Drill: Walk forward four even beats with upright posture
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the duple or quadruple meter (2/2, 2/4, or 4/4), shifting to triple meter (3/4) in later 18th-century variants bar out loud, then in pairs of bars · repetitions: 3
@@ -146,6 +146,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo, excessive modern synchronization, and ungrounded modern ballet extensions not supported by period treatises
+NARRATION: Teachers of this dance warn against: not giving enough weight on the turn
+NARRATION: Teachers of this dance warn against: noodle arms and wrist issues
+NARRATION: Teachers of this dance warn against: taking up too much space in a tight hall with elbows out
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm-turn variations and hand gestures while seated in a stable chair with upright posture. · For children: A playful processional line game where children hold hands and march forward in rhythm, swapping partners on cue.
 MUSIC: silence
@@ -195,7 +198,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward with the left foot on beat one
 NARRATION: Step 2: Step forward with the right foot on beat two
 NARRATION: Drill: Practice forearm grips with a partner
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the duple or quadruple meter (2/2, 2/4, or 4/4), shifting to triple meter (3/4) in later 18th-century variants bar out loud, then in pairs of bars · repetitions: 3
@@ -222,6 +225,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo, excessive modern synchronization, and ungrounded modern ballet extensions not supported by period treatises
+NARRATION: Teachers of this dance warn against: not giving enough weight on the turn
+NARRATION: Teachers of this dance warn against: noodle arms and wrist issues
+NARRATION: Teachers of this dance warn against: taking up too much space in a tight hall with elbows out
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm-turn variations and hand gestures while seated in a stable chair with upright posture. · For children: A playful processional line game where children hold hands and march forward in rhythm, swapping partners on cue.
 MUSIC: silence
@@ -271,7 +277,7 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward with the left foot on beat three
 NARRATION: Step 2: Raise the right foot slightly into a grève or pied en l'air on beat four without a jump
 NARRATION: Drill: Match footwork to imitative melodic entries in a harpsichord recording
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the duple or quadruple meter (2/2, 2/4, or 4/4), shifting to triple meter (3/4) in later 18th-century variants bar out loud, then in pairs of bars · repetitions: 3
@@ -295,6 +301,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid rushing the tempo, excessive modern synchronization, and ungrounded modern ballet extensions not supported by period treatises
+NARRATION: Teachers of this dance warn against: not giving enough weight on the turn
+NARRATION: Teachers of this dance warn against: noodle arms and wrist issues
+NARRATION: Teachers of this dance warn against: taking up too much space in a tight hall with elbows out
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm-turn variations and hand gestures while seated in a stable chair with upright posture. · For children: A playful processional line game where children hold hands and march forward in rhythm, swapping partners on cue.
 MUSIC: silence
@@ -340,9 +349,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 42 tutorial(s) of the classical-court family studied · videos studied: 42
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: count the duple or quadruple meter (2/2, 2/4, or 4/4), shifting to triple meter (3/4) in later 18th-century variants bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: reach out your other hand; keep your elbows in; don't be late
+Common mistakes the studied teachers name: not giving enough weight on the turn; noodle arms and wrist issues; taking up too much space in a tight hall with elbows out; being late and missing timing for the next figure
 
 Sources (9): https://en.wikipedia.org/wiki/Allemande; https://www.wikidata.org/wiki/Q214305; https://de.wikipedia.org/wiki/Allemande; https://es.wikipedia.org/wiki/Alemanda; https://fr.wikipedia.org/wiki/Allemande_(danse); https://it.wikipedia.org/wiki/Allemanda; https://archive.org/details/choixdelivresan00olscgoog; https://archive.org/details/danceman219

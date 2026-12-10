@@ -1,0 +1,830 @@
+{
+ "slug": "atsiagbekor",
+ "name": "Atsiagbekor",
+ "pack_version": "e2",
+ "built_at": "2026-12-10T02:10:08Z",
+ "researched_at": "2026-12-10T01:06:11Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A master drummer or lead dancer from the Ghana Dance Ensemble",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Atsiagbekor",
+   "Atsia",
+   "Atsiagbeko",
+   "Agbekor"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Atsiagbekor",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Drum That Commands the Warrior",
+     "This is Atsiagbekor. Modern form derived from historical Atamga."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (oak-Nnjawc8)",
+     "Title card: Atsiagbekor · Ghana · Modern form derived from historical Atamga"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance originated from the Atamga war dance in the Volta Region of Ghana.",
+     "It was historically used to commemorate triumphs in war and embody strategic battle formations used by Ewe warriors.",
+     "It has since evolved from a military ritual into a performance of cultural expression."
+    ],
+    "on_screen": [
+     "Map: Ghana · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Atsiagbekor functions as a living archive of Ewe values, specifically bravery, strategic unity, and communal solidarity.",
+     "It is performed at social gatherings and cultural festivals to celebrate Ewe identity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performance is structured into two main parts: a slow section and a fast section.",
+     "The slow section represents stealth and preparation, while the fast section represents battle.",
+     "Dancers move in platoon formations and must respond to specific rhythmic cues from the lead drum.",
+     "Watch for Reconnaissance, Combat Maneuvers."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (oak-Nnjawc8)",
+     "Captions name each signature move as it appears",
+     "Formation: Platoon formations reflecting battle maneuvers"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The ensemble is led by the Atimavu, the master drum.",
+     "It includes a group of drummers, dancers, and singers who create a polyrhythmic interplay.",
+     "Listen for the Atimavu (master drum), Supporting drums, Singers.",
+     "The pulse is Polyrhythmic.",
+     "A complex polyrhythmic soundscape where the deep, commanding tones of the Atimavu master drum lead an ensemble of drummers and singers in a call-and-response format."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Interplay between master drum cues and supporting drums"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional costumes were made of raffia, symbolizing battle readiness.",
+     "Modern versions include red cloths representing blood and sacrifice, and cowrie shells representing wealth and protection.",
+     "Performances occur at social events, festivals, and educational centers."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The Ghana Dance Ensemble at the University of Ghana is noted for showcasing the dance globally.",
+     "The Dagbe Cultural Center in Kopeyia is a key institution for teaching the dance's rhythms and movements.",
+     "The dance is practiced across the Ewe-speaking regions of Ghana, Togo, and Benin, with contemporary adaptations found in academic and professional dance ensembles.",
+     "Atsiagbekor is a direct descendant of the Atamga war dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Atsiagbekor is parent of Atamga: Atsiagbekor traces its origins to this earlier war dance.",
+     "Atsiagbekor is sibling of Agbekor: Shares similar rhythmic structures and cultural origins."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Slow section: Stealthy, deliberate movements representing reconnaissance",
+     "Fast section: High-intensity movements representing combat",
+     "Count it: count the Polyrhythmic bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how the Ewe people of Ghana transformed ancient battlefield tactics into a sophisticated display of rhythmic precision and communal bravery.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Understanding the Drum Cue",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Understanding the Drum Cue.",
+      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Your instructor: A master drummer or lead dancer from the Ghana Dance Ensemble"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Polyrhythmic bar out loud, then in pairs of bars. The meter is Polyrhythmic.",
+      "Rhythm pattern: Interplay between master drum cues and supporting drums.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Slow section: Stealthy, deliberate movements representing reconnaissance",
+      "Step 2: Fast section: High-intensity movements representing combat",
+      "Drill: Listen to the Atimavu call"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Drum response: Executing specific gestures in response to Atimavu cues",
+      "Step 4: Call-and-response: Participating in vocal chants with the leader",
+      "Drill: Identify the change in tempo between slow and fast sections"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic call-and-response vocal practice"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting.",
+      "For children: A 'follow the leader' game where children must change their movement based on different drum signals."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Understanding the Drum Cue.",
+      "Atsiagbekor functions as a living archive of Ewe values, specifically bravery, strategic unity, and communal solidarity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Atsiagbekor",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Atsiagbekor.",
+      "Level: intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A master drummer or lead dancer from the Ghana Dance Ensemble"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Polyrhythmic bar out loud, then in pairs of bars. The meter is Polyrhythmic.",
+      "Rhythm pattern: Interplay between master drum cues and supporting drums.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Slow section: Stealthy, deliberate movements representing reconnaissance",
+      "Step 2: Fast section: High-intensity movements representing combat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Drum response: Executing specific gestures in response to Atimavu cues",
+      "Step 4: Call-and-response: Participating in vocal chants with the leader",
+      "Reconnaissance: Slow, stealthy movements symbolizing preparation for battle",
+      "Combat Maneuvers: Fast, intense movements representing active fighting"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting.",
+      "For children: A 'follow the leader' game where children must change their movement based on different drum signals."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Platoon formations reflecting battle maneuvers"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Atsiagbekor.",
+      "The Ghana Dance Ensemble at the University of Ghana is noted for showcasing the dance globally.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Atsiagbekor",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Atsiagbekor.",
+      "Level: advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A master drummer or lead dancer from the Ghana Dance Ensemble"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the Polyrhythmic bar out loud, then in pairs of bars. The meter is Polyrhythmic.",
+      "Rhythm pattern: Interplay between master drum cues and supporting drums.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Drum response: Executing specific gestures in response to Atimavu cues",
+      "Step 2: Call-and-response: Participating in vocal chants with the leader"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Reconnaissance: Slow, stealthy movements symbolizing preparation for battle",
+      "Combat Maneuvers: Fast, intense movements representing active fighting"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the Polyrhythmic bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting. · For children: A 'follow the leader' game where children must change their movement based on different drum signals."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the upper body gestures of the slow section and the call-and-response chanting.",
+      "For children: A 'follow the leader' game where children must change their movement based on different drum signals."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the Polyrhythmic bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Platoon formations reflecting battle maneuvers"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Atsiagbekor.",
+      "Atsiagbekor is a direct descendant of the Atamga war dance.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Polyrhythmic",
+  "rhythm_pattern": "Interplay between master drum cues and supporting drums",
+  "instruments": [
+   "Atimavu (master drum)",
+   "Supporting drums",
+   "Singers"
+  ],
+  "vocal_style": "Call-and-response chants",
+  "musical_form": "Structured into slow and fast sections",
+  "mood": [
+   "martial",
+   "intense",
+   "communal",
+   "strategic"
+  ],
+  "sound_description": "A complex polyrhythmic soundscape where the deep, commanding tones of the Atimavu master drum lead an ensemble of drummers and singers in a call-and-response format.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Atsiagbekor (Ghana). Meter Polyrhythmic. Rhythm pattern: Interplay between master drum cues and supporting drums. Instruments: Atimavu (master drum), Supporting drums, Singers. Vocal style: Call-and-response chants. Form: Structured into slow and fast sections. Mood: martial, intense, communal, strategic. It should sound like this: A complex polyrhythmic soundscape where the deep, commanding tones of the Atimavu master drum lead an ensemble of drummers and singers in a call-and-response format. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "oak-Nnjawc8",
+   "checked_by_vision_model": false,
+   "title": "Atsiagbek) Dance from the Ewe Peoople of Volta Region, Ghana"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Traditional costumes were made of raffia, symbolizing battle readiness. Modern versions include red cloths representing blood and sacrifice, and cowrie shells representing wealth and protection. Performances occur at social events, festivals, and educational centers.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADance_3.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Dance_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Dance_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "JY midey / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADance_3.jpg",
+    "description": "This is an image of Cultural Fashion or Adornment from"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The Atimavu master drum",
+   "Raffia and red cloth textures",
+   "Platoon-style synchronized movement",
+   "Cowrie shell accessories"
+  ],
+  "costume_notes": "Traditional costumes were made of raffia, symbolizing battle readiness. Modern versions include red cloths representing blood and sacrifice, and cowrie shells representing wealth and protection. Performances occur at social events, festivals, and educational centers.",
+  "setting_notes": "Atsiagbekor functions as a living archive of Ewe values, specifically bravery, strategic unity, and communal solidarity. It is performed at social gatherings and cultural festivals to celebrate Ewe identity.",
+  "map": {
+   "country": "Ghana",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "249 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 249,
+  "counting": "count the Polyrhythmic bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "let's go",
+   "5-6-7-8",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "1 2 3 4 5 6",
+   "step by step",
+   "kanan",
+   "kiri"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Atsiagbekor",
+  "https://www.wikidata.org/wiki/Q131394585"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "b89d188feb3669f5adf9b783155cbcbc4a97cc62a28dfad9658430681ee99076",
+ "hero_checked": null
+}

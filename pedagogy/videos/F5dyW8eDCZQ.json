@@ -1,0 +1,240 @@
+{
+ "youtube_id": "F5dyW8eDCZQ",
+ "slug": "lion-dance",
+ "dance": "Lion Dance",
+ "title": "How to do basic lion dance tricks",
+ "channel": "EHS Lion Dance",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-10T01:36:22Z",
+ "url": "https://www.youtube.com/watch?v=F5dyW8eDCZQ",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Two young teachers demonstrate partner tricks outdoors, explaining mechanics and common mistakes together. They break down each lift step-by-step and show correct versus incorrect forms.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction to prep jumps"
+   },
+   {
+    "t": "0:08",
+    "segment": "breakdown",
+    "note": "Prep jump breakdown"
+   },
+   {
+    "t": "0:43",
+    "segment": "breakdown",
+    "note": "High jump breakdown"
+   },
+   {
+    "t": "5:04",
+    "segment": "breakdown",
+    "note": "One-leg trick breakdown"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "Prep jump is just a little jump",
+   "Straight up like a rocket",
+   "Make sure your legs are in sync"
+  ],
+  "metaphors": [
+   "Straight up like a rocket",
+   "Like cannonballs into a pool",
+   "Sitting in a chair"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Being out of sync and falling",
+   "Pushing from the back or arms instead of legs",
+   "Keeping legs back and risking kicking the partner"
+  ],
+  "safety": [
+   "Have someone spot you",
+   "Practice on grass or mats",
+   "Do not just drop them down"
+  ],
+  "steps_taught": [
+   {
+    "name": "Prep Jump",
+    "counts": "",
+    "description": "Small squat and jump together to prepare for larger lifts"
+   },
+   {
+    "name": "High Jump",
+    "counts": "",
+    "description": "Jumping vertically straight up while tail pushes up from waist"
+   },
+   {
+    "name": "Two Leg",
+    "counts": "",
+    "description": "Jump into the air with knees up like sitting in a chair"
+   },
+   {
+    "name": "One Leg",
+    "counts": "",
+    "description": "Lift one leg up while in arrow stance and jump"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Showing correct and incorrect variations side-by-side",
+    "Clear safety tips and spotting advice"
+   ],
+   "what_hinders": [
+    "Lack of formal counts or rhythm"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:11",
+    "text": "Prep jump is just a little jump that prepares you for the bigger things."
+   },
+   {
+    "t": "0:52",
+    "text": "The head cannot jump to the side and has to go straight up like a rocket."
+   },
+   {
+    "t": "1:11",
+    "text": "Making sure your legs are exactly in sync."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 8,
+    "end_s": 26,
+    "topic": "movement",
+    "observation": "Two demonstrators show a small synchronized squat and jump holding onto each other's waist.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using dual demonstrators to actively show correct form versus common mistakes simultaneously."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-10T01:42:23Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:17",
+      "name": "prep jump",
+      "counts": "",
+      "feet": "Both feet jump up and down in place",
+      "body": "Partner 1 holds Partner 2 around the waist, both bend knees and bounce up and down"
+     },
+     {
+      "t": "0:44",
+      "name": "high jump",
+      "counts": "",
+      "feet": "Both feet jump vertically upward",
+      "body": "Partner 2's arms reach straight up as high as possible, body jumps vertically"
+     },
+     {
+      "t": "3:26",
+      "name": "two leg",
+      "counts": "",
+      "feet": "Feet in horse stance, toes facing inwards",
+      "body": "Partner 2 pulls back slightly, head lands with feet facing inward"
+     },
+     {
+      "t": "5:35",
+      "name": "one leg",
+      "counts": "",
+      "feet": "One leg in lunge/arrow stance, other leg up",
+      "body": "Partner 1 lifts Partner 2 onto their shoulder with one leg resting on the shoulder"
+     }
+    ],
+    "pattern": "Basic lion dance jumps and lifts practiced in sequence from prep jump to high jump, two-leg, and one-leg.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:18",
+      "name": "Prep jump (straight up and down)",
+      "counts": "",
+      "feet": "Both feet jump straight up and land in the same spot",
+      "body": "The tail stands behind the head and holds them by the waist"
+     },
+     {
+      "t": "0:24",
+      "name": "Prep jump (moving forward)",
+      "counts": "",
+      "feet": "Both feet jump forward and land",
+      "body": "The tail stands behind the head and holds them by the waist"
+     },
+     {
+      "t": "1:03",
+      "name": "High jump",
+      "counts": "",
+      "feet": "Both feet jump straight up",
+      "body": "The tail pushes the head up by the waist, the head jumps vertically"
+     },
+     {
+      "t": "2:55",
+      "name": "Head set",
+      "counts": "",
+      "feet": "The head sits in a squat position",
+      "body": "The head looks up, the tail holds the head by the waist"
+     },
+     {
+      "t": "4:44",
+      "name": "Two leg",
+      "counts": "",
+      "feet": "The head jumps up, the tail lifts the head",
+      "body": "The tail pulls back slightly, the head lands with feet facing inwards"
+     },
+     {
+      "t": "5:42",
+      "name": "One leg",
+      "counts": "",
+      "feet": "The head jumps up, the tail lifts the head, one leg of the head rests on the tail's shoulder",
+      "body": "The tail is in an arrow stance, the head is in a one-leg stance"
+     }
+    ],
+    "pattern": "The steps are individual tricks that are performed as part of a larger routine.",
+    "cannot_tell": "The video does not provide specific counts for the steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

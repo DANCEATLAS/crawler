@@ -1,6 +1,6 @@
 # Macarena (dance) — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a hero video; licensed images (3 needed); two or more connections
 
@@ -76,7 +76,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Extend right arm forward, palm down (count 1)
 NARRATION: Extend left arm forward, palm down (count 2)
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Electronic dance pop beat utilizing a variant of the clave rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,10 +117,10 @@ NARRATION: Step 1: Extend right arm forward, palm down (count 1)
 NARRATION: Step 2: Extend left arm forward, palm down (count 2)
 NARRATION: Footwork from the sources: Stationary feet during upper body arm extensions (counts 1-12), gentle hip swaying (counts 13-14), ending with a small two-footed hop turning 90 degrees left (counts 15-16).
 NARRATION: Drill: Practice forward arm extensions and palm flips in 4 counts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Flip right palm up (count 3)
@@ -128,7 +128,7 @@ NARRATION: Step 4: Flip left palm up (count 4)
 NARRATION: Drill: Practice shoulder crossing and head touching in 4 counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform counts 1-14 using upper body arm gestures and hip sways while seated in a chair; replace the quarter-turn hop (counts 15-16) with a simple seated torso turn. · For children: Play 'Macarena Freeze': children dance the full sequence and freeze in position whenever the music stops during a quarter turn. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 103 bpm
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Electronic dance pop beat utilizing a variant of the clave rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,10 +188,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Cross right hand to left shoulder (count 5)
 NARRATION: Step 2: Cross left hand to right shoulder (count 6)
 NARRATION: Drill: Isolate touching opposite front hips and same back hips
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Place right hand behind head (count 7)
@@ -202,7 +202,7 @@ NARRATION: Drill: Add rhythmic hip sways on counts 13 and 14
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,7 +220,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform counts 1-14 using upper body arm gestures and hip sways while seated in a chair; replace the quarter-turn hop (counts 15-16) with a simple seated torso turn. · For children: Play 'Macarena Freeze': children dance the full sequence and freeze in position whenever the music stops during a quarter turn. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Individual dancers arranged in grid lines facing a common wall, executing quarter turns to face all four directions sequentially.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 103 bpm
@@ -251,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4.
 NARRATION: Rhythm pattern: Electronic dance pop beat utilizing a variant of the clave rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,10 +262,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Cross right hand to left front hip (count 9)
 NARRATION: Step 2: Cross left hand to right front hip (count 10)
 NARRATION: Drill: Practice the vertical quarter-turn jump isolated on counts 15-16
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Place right hand on right back hip (count 11)
@@ -276,7 +276,7 @@ NARRATION: Drill: Execute full 16-count routine across all four walls continuous
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform counts 1-14 using upper body arm gestures and hip sways while seated in a chair; replace the quarter-turn hop (counts 15-16) with a simple seated torso turn. · For children: Play 'Macarena Freeze': children dance the full sequence and freeze in position whenever the music stops during a quarter turn. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Individual dancers arranged in grid lines facing a common wall, executing quarter turns to face all four directions sequentially.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 103 bpm
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 146 tutorial(s) of the street-urban family studied · videos studied: 146
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; here we go; anchor in place; lock your arms; dab; side step
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 8
+Cues: mueve la cadera; manos al frente; palmas arriba
 
 Sources (6): https://en.wikipedia.org/wiki/Macarena; https://www.wikidata.org/wiki/Q1149738; https://es.wikipedia.org/wiki/Macarena_(canción); https://fr.wikipedia.org/wiki/Macarena_(chanson_de_Los_del_Río); https://pt.wikipedia.org/wiki/Macarena_(canção); https://de.wikipedia.org/wiki/Macarena_(Lied)

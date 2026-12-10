@@ -1,6 +1,6 @@
 # Xuc — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
+Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
 
 Sources (4): https://en.wikipedia.org/wiki/Xuc; https://www.wikidata.org/wiki/Q6169362; https://es.wikipedia.org/wiki/Xuc; https://pt.wikipedia.org/wiki/Xuc

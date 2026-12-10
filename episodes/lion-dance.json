@@ -2,7 +2,7 @@
  "slug": "lion-dance",
  "name": "Lion Dance",
  "pack_version": "e2",
- "built_at": "2026-12-08T23:40:51Z",
+ "built_at": "2026-12-10T02:10:10Z",
  "researched_at": "2026-12-08T22:15:35Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -274,7 +274,7 @@
       "Drill: Static Ma Bu hold"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -318,7 +318,10 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual"
+      "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual",
+      "Teachers of this dance warn against: being out of sync and falling",
+      "Teachers of this dance warn against: pushing from the back or arms instead of legs",
+      "Teachers of this dance warn against: keeping legs back and risking kicking the partner"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -419,7 +422,7 @@
       "Step 1: The Bow: Lowering the head to show respect to elders or deities"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -462,7 +465,10 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual"
+      "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual",
+      "Teachers of this dance warn against: being out of sync and falling",
+      "Teachers of this dance warn against: pushing from the back or arms instead of legs",
+      "Teachers of this dance warn against: keeping legs back and risking kicking the partner"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -564,7 +570,7 @@
       "Step 2: The Bow: Lowering the head to show respect to elders or deities"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -607,7 +613,10 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual"
+      "Do not touch the lion's horn or mirror; do not cross the lion's path during a ritual",
+      "Teachers of this dance warn against: being out of sync and falling",
+      "Teachers of this dance warn against: pushing from the back or arms instead of legs",
+      "Teachers of this dance warn against: keeping legs back and risking kicking the partner"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -868,41 +877,50 @@
   ]
  },
  "teaching_formula": {
-  "source": "50 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 50,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
   ],
   "cues": [
-   "uno dos",
-   "1-2-3-4",
-   "call out strongly to your boys",
-   "count four times slap",
-   "show your muscles eyeball your foe",
-   "stretch one and two",
-   "lift three and four",
-   "shift your weight",
-   "tap body weight tap",
-   "keep it really basic",
-   "lift two three hop",
-   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+   "prep jump is just a little jump",
+   "straight up like a rocket",
+   "make sure your legs are in sync"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "being out of sync and falling",
+   "pushing from the back or arms instead of legs",
+   "keeping legs back and risking kicking the partner"
+  ],
   "segment_order": [
    "intro",
-   "context",
-   "slow_practice",
-   "full_demo",
-   "breakdown",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "breakdown"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Prep Jump",
+    "counts": "",
+    "description": "Small squat and jump together to prepare for larger lifts"
+   },
+   {
+    "name": "High Jump",
+    "counts": "",
+    "description": "Jumping vertically straight up while tail pushes up from waist"
+   },
+   {
+    "name": "Two Leg",
+    "counts": "",
+    "description": "Jump into the air with knees up like sitting in a chair"
+   },
+   {
+    "name": "One Leg",
+    "counts": "",
+    "description": "Lift one leg up while in arrow stance and jump"
+   }
+  ]
  },
  "gaps": [
   "a verified recording to listen to",
@@ -921,6 +939,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a7b950f735cba566565920d3d05ef898d3ec05f1ac0785cea9549f6cf39fad7d",
+ "input_fingerprint": "68d6a379c553743c47f498db851e79d38ae87cd4a62959724de6f863783b7065",
  "hero_checked": null
 }

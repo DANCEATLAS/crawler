@@ -2,7 +2,7 @@
  "slug": "gay-gordons",
  "name": "Gay Gordons",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:42Z",
+ "built_at": "2026-12-10T02:10:09Z",
  "researched_at": "2026-11-20T17:59:19Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -318,8 +318,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way",
-      "Teachers of this dance warn against: starting on the wrong foot"
+      "Teachers of this dance warn against: starting on the wrong foot",
+      "Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -468,8 +468,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way",
-      "Teachers of this dance warn against: starting on the wrong foot"
+      "Teachers of this dance warn against: starting on the wrong foot",
+      "Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -616,8 +616,8 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way",
-      "Teachers of this dance warn against: starting on the wrong foot"
+      "Teachers of this dance warn against: starting on the wrong foot",
+      "Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -776,15 +776,15 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "forwards 2 3 turn around",
-   "backwards 2 3 stop",
    "left right left right",
    "tap",
-   "step turn"
+   "step turn",
+   "forwards 2 3 turn around",
+   "backwards 2 3 stop"
   ],
   "common_mistakes": [
-   "getting mixed up with hands and twisted round in the wrong way",
-   "starting on the wrong foot"
+   "starting on the wrong foot",
+   "getting mixed up with hands and twisted round in the wrong way"
   ],
   "segment_order": [
    "intro",
@@ -793,11 +793,6 @@
    "music_practice"
   ],
   "steps_as_taught": [
-   {
-    "name": "Forward and backward steps",
-    "counts": "1-2-3-4",
-    "description": "Three steps forward and turn around, then three steps backward and stop"
-   },
    {
     "name": "Walking steps",
     "counts": "1-2-3-4",
@@ -812,6 +807,11 @@
     "name": "Waltz",
     "counts": "1-2-3",
     "description": "Waltz steps in ballroom hold"
+   },
+   {
+    "name": "Forward and backward steps",
+    "counts": "1-2-3-4",
+    "description": "Three steps forward and turn around, then three steps backward and stop"
    }
   ]
  },
@@ -828,6 +828,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "620cab2bc8a353c6e688c7303e2b68d5bd4b019e7113f20cc5cc1290f770277c",
+ "input_fingerprint": "f29be2cc31d69ca8343c69c0558bb0a9c3f1e2f92708364a2fc35314a426177a",
  "hero_checked": "pass"
 }

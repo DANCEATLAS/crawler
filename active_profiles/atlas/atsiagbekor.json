@@ -1,13 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex polyrhythms",
+          "Heavy costumes"
+        ],
+        "counts": "Simplified rhythmic patterns",
+        "duration_minutes": "10",
+        "game_version": "A 'follow the leader' game where children must change their movement based on different drum signals."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid directional changes",
+          "High-intensity fast sections"
+        ],
+        "counts": "Use simplified 4/4 counts to align with the primary drum beat.",
+        "seated_version": "Focus on the upper body gestures of the slow section and the call-and-response chanting.",
+        "standing_version": "Perform the slow section maneuvers with reduced range of motion; avoid the high-intensity fast section.",
+        "tempo_and_range": "Maintain a steady, slow tempo throughout."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Platoon formations reflecting battle maneuvers",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; communal platoon structure",
+      "posture": "Martial and alert",
+      "signature_moves": [
+        {
+          "description": "Slow, stealthy movements symbolizing preparation for battle",
+          "name": "Reconnaissance"
+        },
+        {
+          "description": "Fast, intense movements representing active fighting",
+          "name": "Combat Maneuvers"
+        }
+      ],
+      "tempo_feel": "Transitions from slow/stealthy to fast/intense",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Atimavu (master drum)",
+        "Supporting drums",
+        "Singers"
+      ],
+      "meter": "Polyrhythmic",
+      "mood_keywords": [
+        "martial",
+        "intense",
+        "communal",
+        "strategic"
+      ],
+      "musical_form": "Structured into slow and fast sections",
+      "reference_recordings": [],
+      "rhythm_pattern": "Interplay between master drum cues and supporting drums",
+      "sound_description": "A complex polyrhythmic soundscape where the deep, commanding tones of the Atimavu master drum lead an ensemble of drummers and singers in a call-and-response format.",
+      "tempo_bpm": "",
+      "vocal_style": "Call-and-response chants"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Slow section: Stealthy, deliberate movements representing reconnaissance",
+        "Fast section: High-intensity movements representing combat",
+        "Drum response: Executing specific gestures in response to Atimavu cues",
+        "Call-and-response: Participating in vocal chants with the leader"
+      ],
+      "formation": "Platoon formations",
+      "level_notes": "Requires high physical stamina for the fast section and rhythmic precision to follow the master drum.",
+      "rhythm": "Polyrhythmic interplay led by the master drum"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4780eb0f93dbdf7a526b3aad7117c958deaffa935bf06ca963aed3ecfc108ed6",
+  "fingerprint": "566a33ef43e06d6abb9c6d63ddeb42facba14d86fc298320926e871f46d68add",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +92,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific call-and-response chants used in the performance? Evidence needed: https://en.wikipedia.org/wiki/Atsiagbekor"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns and arm gestures corresponding to the Atimavu drum cues? Evidence needed: https://en.wikipedia.org/wiki/Atsiagbekor"
     ]
   },
   "id": "atlas:atsiagbekor",
@@ -45,8 +122,27 @@
   ],
   "music_options": [],
   "name": "Atsiagbekor",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a8d88ac76963a405",
+      "next_evidence": "https://en.wikipedia.org/wiki/Atsiagbekor",
+      "question": "What are the specific footwork patterns and arm gestures corresponding to the Atimavu drum cues?",
+      "source": "https://en.wikipedia.org/wiki/Atsiagbekor",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention that movements correspond to rhythmic cues but do not describe the physical mechanics needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "6f8ec4a3433d81bd",
+      "next_evidence": "https://en.wikipedia.org/wiki/Atsiagbekor",
+      "question": "What are the specific call-and-response chants used in the performance?",
+      "source": "https://en.wikipedia.org/wiki/Atsiagbekor",
+      "status": "candidate_unreviewed",
+      "why_needed": "To recreate the vocal component of the music profile accurately."
+    }
+  ],
+  "research_file": "research_results/atsiagbekor.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +154,8 @@
   "slug": "atsiagbekor",
   "sources": [
     "https://en.wikipedia.org/wiki/Atsiagbekor",
-    "https://en.wikipedia.org/wiki/Agbekor"
+    "https://www.wikidata.org/wiki/Q131394585"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

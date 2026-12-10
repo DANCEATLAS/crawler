@@ -1,6 +1,6 @@
 # Striptease — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.35 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.35 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed reference footage
 
@@ -332,7 +332,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
+Cues: split your legs; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; keep your feet pointed; use your core; lean your body back; side to side
 
 Sources (5): https://en.wikipedia.org/wiki/Striptease; https://www.wikidata.org/wiki/Q152213; https://es.wikipedia.org/wiki/Striptease; https://fr.wikipedia.org/wiki/Striptease; https://pt.wikipedia.org/wiki/Striptease

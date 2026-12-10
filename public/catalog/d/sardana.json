@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sardana",
  "name": "Sardana",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -11,7 +11,10 @@
   "slug": "sardana",
   "name": "Sardana",
   "country": "Spain",
+  "country_code": "ES",
+  "flag_emoji": "🇪🇸",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "19th century",
   "tagline": "Catalonia — danced in circles holding hands. Banned under Franco. Symbol of resistance.",
   "profile": "The sardana (Catalan pronunciation: [səɾˈðanə]; plural sardanes in Catalan) is a Catalan musical genre typical of Catalan culture and danced in circle following a set of steps. The dance was originally from the Empordà region, but started gaining popularity throughout Catalonia from the late 19th century to beginning of the 20th century after the modernisation done by Josep Maria Ventura i Casas.",
@@ -19,7 +22,10 @@
   "aliases": [
    "Σαρδάνα",
    "Сардана",
-   "Sardane"
+   "Sardane",
+   "sardana llarga",
+   "sardana curta",
+   "Catalan circle dance"
   ],
   "related": [
    "armenian-dance",
@@ -29,7 +35,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Sardana",
-   "Source: Sardana on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Sardana"
+   "Source: Sardana on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Sardana",
+   "https://www.wikidata.org/wiki/Q1413570",
+   "https://es.wikipedia.org/wiki/Sardana",
+   "https://fr.wikipedia.org/wiki/Sardane",
+   "https://pt.wikipedia.org/wiki/Sardana",
+   "https://de.wikipedia.org/wiki/Sardana"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sardana",
   "wikidata_qid": "Q1413570",
@@ -83,6 +94,21 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.65,
+  "last_researched_at": "2026-12-10T01:08:52Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The sardana is the preeminent national dance of Catalonia, characterized by its egalitarian structure and precise mathematical execution. Dancers form a closed circle, alternating men and women where possible, and hold hands to perform a series of steps that correspond to the specific measures of the music. The dance is divided into two primary movements: the 'curts' (short steps), performed with arms lowered, and the 'llargs' (long steps), performed with arms raised to shoulder height. This structure was formalized in the mid-19th century by musician Josep Maria 'Pep' Ventura and choreographer Miquel Pardàs, who evolved the older 'sardana curta' into the modern 'sardana llarga'.\n\nCentral to the tradition is the cobla, a unique eleven-member wind ensemble. The cobla produces a distinctive, piercing sound through traditional Catalan instruments like the tenora and tible (double-reed woodwinds) and the flabiol (a small flute played with one hand while the other beats a small drum called the tamborí). The music is not merely an accompaniment but a complex genre with over 26,000 registered compositions, ranging from folk melodies to sophisticated concert pieces. During a performance, an experienced dancer often leads the circle, counting the measures to ensure the group finishes the final movement exactly on the last beat of the music, known as the 'cop final'.\n\nBeyond its technical requirements, the sardana carries deep socio-political weight. During the 20th century, particularly under the dictatorships of Primo de Rivera and Francisco Franco, the dance became a vehicle for peaceful protest and cultural survival. Because it allows anyone to join—regardless of age, class, or background—it is frequently cited as a symbol of Catalan democracy and brotherhood. In modern times, while professional 'colles' (dance groups) compete in rigorous championships, the 'ballades' (public dances) in town squares remain a common sight, where the act of joining hands continues to signify solidarity with Catalan identity.",
+  "album_candidates": [
+   {
+    "title": "La Santa Espina",
+    "artist": "Various Coblas",
+    "source": "https://en.wikipedia.org/wiki/Sardana",
+    "verified": false
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -95,6 +121,223 @@
    "ballu-tundu",
    "govend"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "While legends link the dance to Ancient Greece or 16th-century prohibitions in Olot, the modern sardana llarga was an 'invented tradition' of the 19th-century Renaixença. It was developed in the Empordà region by Andreu Toron, Miquel Pardàs, and Pep Ventura to stabilize cultural anchors during rapid industrial change. By 1860, it had spread to Barcelona, eventually becoming a national myth promoted by poets like Joan Maragall.",
+   "how_it_is_danced": "Dancers join hands in a circle, facing inward. The dance alternates between 'curts' (short steps) with arms down and 'llargs' (long steps) with arms at shoulder level. Steps are taken sideways, alternating direction. A leader counts the measures to ensure the circle completes the sequence on the 'cop final' (final beat). In public 'rotllanes obertes' (open circles), anyone can join, provided they do not split a male-female pair.",
+   "music_and_instruments": "The music is played by a cobla, an 11-person band featuring 12 instruments: one flabiol and tamborí (played by one person), two tibles, two tenores, two trumpets, two fiscorns, one trombone, and one double bass. The tenora and tible provide the signature sharp, double-reed sound of the genre.",
+   "costume_and_setting": "Most social dancing occurs in everyday clothes. For exhibitions, men wear the barretina (red cap), faixa (waist sash), and white shirt, while women wear hairnets (xarxa). The traditional footwear is the espardenya, a flexible shoe made of esparto grass with fabric strips tied around the ankle, though trainers are now common.",
+   "occasions_and_meaning": "Sardanes are performed at 'aplecs' (festivals) and 'ballades' (brief public dances), often on Sunday mornings outside churches. It represents Catalan values of harmony and democracy. In 2010, it was added to the Catàleg del Patrimoni Festiu de Catalunya as a festivity of national interest.",
+   "notable_figures": "Josep Maria 'Pep' Ventura (1817–1875) is the primary architect of the modern cobla and rhythm. Enric Morera composed 'La Santa Espina', a patriotic anthem. Miquel Pardàs published the first method book in 1850. Modern composers include Anna Fort i Comas and Max Havart.",
+   "regional_variants": "The 'empordanesa' and 'selvatana' are the two primary styles of marking steps. While most circles are closed, the 'Sardana del Alcalde' in Amer is danced in an open spiral. The 'sardana revessa' is a challenging variant where the meter is hidden, requiring dancers to decipher the 'tirage' from subtle musical cues.",
+   "lineage": "The sardana evolved from the 'contrapàs', a religious dance, and the 'sardana curta'. It shares circle-dance characteristics with Mediterranean traditions but is unique in its specific instrumentation and the mathematical 'tirage' system of counting measures."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Join hands in a circle, alternating men and women",
+    "Curts: Point-step-step-cross to the right with arms down",
+    "Curts: Point-step-step-cross to the left with arms down",
+    "Llargs: Raise arms to shoulder height",
+    "Llargs: Perform four-measure patterns with dactyl rhythms and slight jumps",
+    "Cop final: A unified final beat with arms thrown forward"
+   ],
+   "rhythm": "6/8 or 2/4 meter",
+   "formation": "Closed circle (rotllana)",
+   "level_notes": "Beginners should join open circles and follow the leader's count; advanced dancers join 'colles' for competition."
+  },
+  "claims": [
+   {
+    "text": "The sardana was modernized by Pep Ventura who fixed the cobla at 11 musicians.",
+    "source": "https://en.wikipedia.org/wiki/Sardana"
+   },
+   {
+    "text": "The dance features two main step types: curts and llargs.",
+    "source": "https://en.wikipedia.org/wiki/Sardana"
+   },
+   {
+    "text": "Dancers hold hands with arms down during curts and raised during llargs.",
+    "source": "https://en.wikipedia.org/wiki/Sardana"
+   },
+   {
+    "text": "The cobla includes unique instruments like the tenora and tible.",
+    "source": "https://de.wikipedia.org/wiki/Sardana"
+   },
+   {
+    "text": "The dance is a symbol of Catalan identity and democracy.",
+    "source": "https://en.wikipedia.org/wiki/Sardana"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 5,
+   "rate": 0.833
+  },
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "100",
+   "meter": "6/8",
+   "rhythm_pattern": "Dactyl rhythm (long-short-short) in the llargs section",
+   "instruments": [
+    "tenora",
+    "tible",
+    "flabiol",
+    "tamborí",
+    "trumpet",
+    "fiscorn",
+    "trombone",
+    "double bass"
+   ],
+   "vocal_style": "Primarily instrumental for dancing; some versions have choral parts",
+   "musical_form": "Introit, followed by alternating sections of curts and llargs, ending with a contrapunt and cop final",
+   "mood_keywords": [
+    "solemn",
+    "disciplined",
+    "lyrical",
+    "communal"
+   ],
+   "reference_recordings": [
+    {
+     "title": "La Santa Espina",
+     "artist": "Enric Morera"
+    },
+    {
+     "title": "Toc d'Oració",
+     "artist": "Pep Ventura"
+    }
+   ],
+   "sound_description": "A bright, piercing woodwind melody led by the tenora, supported by a brassy volume and the constant, high-pitched chirping of the flabiol and the steady tap of the tamborí."
+  },
+  "movement_profile": {
+   "posture": "Upright and concentrated; serious expression",
+   "footwork": "Meticulously counted sideways movements. Curts use a two-measure pattern; Llargs use a four-measure pattern with slight jumps.",
+   "arms_and_hands": "Arms down during curts; arms raised to shoulder level during llargs. Hands held throughout.",
+   "hips_and_torso": "Stable and facing the center of the circle.",
+   "formation_and_space": "Closed circle (rotllana). Circles may split if they become too large.",
+   "partnering": "Alternating men and women; the man's partner is on his right.",
+   "tempo_feel": "Slow and concentrated during curts (112-120 bpm); more lively but with a slower musical tempo during llargs (100-108 bpm).",
+   "signature_moves": [
+    {
+     "name": "Curts",
+     "description": "Short steps performed with arms down in a two-measure pattern."
+    },
+    {
+     "name": "Llargs",
+     "description": "Long steps performed with arms raised in a four-measure pattern."
+    },
+    {
+     "name": "Cop final",
+     "description": "A sudden, unified movement of the arms forward to mark the final note."
+    }
+   ],
+   "levels_and_jumps": "Slight jumps are performed during the llargs section.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Do not split a man and his partner when joining; do not break the count as it disrupts the entire circle."
+  },
+  "episode_brief": {
+   "title_hook": "The Forbidden Circle",
+   "logline": "Discover how a 19th-century village dance became the ultimate symbol of Catalan resistance and democratic unity.",
+   "beats": [
+    "A Sunday morning in front of the Barcelona Cathedral: a circle forms.",
+    "The sound of the tenora: Pep Ventura's 1850s musical revolution.",
+    "The math of the dance: A leader counts the 'tirage' to hit the final beat.",
+    "Archive footage: Dancing the sardana as a silent protest during the Franco era.",
+    "The 'Colla' competition: Precision jumping and synchronized movement.",
+    "The open circle: A stranger drops their bag and joins the hands of a local."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the Curts",
+     "drills": [
+      "Holding hands at hip level",
+      "The point-step-step-cross sequence",
+      "Alternating directions every two measures"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Transition to Llargs",
+     "drills": [
+      "Raising arms to shoulder height on the musical cue",
+      "The four-measure dactyl step",
+      "Adding the slight jump on the beat"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Final Beat",
+     "drills": [
+      "Counting the measures (tiratge)",
+      "Executing the contrapunt pause",
+      "The synchronized cop final arm thrust"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "A pile of bags and coats in the center of a sunlit square",
+    "The intricate lacing of espardenyes",
+    "The unique double-reed mouthpiece of the tenora",
+    "Hands clasped tight against a backdrop of Gothic architecture"
+   ],
+   "instructor_persona": "A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'.",
+   "music_cue": "The opening flabiol introit followed by the bright, brassy entrance of the full cobla."
+  },
+  "connections": [
+   {
+    "name": "Contrapàs",
+    "relation": "parent",
+    "note": "A religious dance that preceded the sardana and influenced its step structure."
+   },
+   {
+    "name": "Sardana Curta",
+    "relation": "parent",
+    "note": "The historical 24-measure version of the dance before the 19th-century modernization."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm.",
+    "standing_version": "Dance with hands on the back of a chair for balance instead of holding other dancers; eliminate the jumps in the llargs.",
+    "tempo_and_range": "Reduce the lateral travel of the steps; maintain a steady walk rather than a point-step.",
+    "counts": "Focus on the 2-measure and 4-measure phrasing without the complex 'tirage' counting.",
+    "avoid": [
+     "Jumps",
+     "Rapid sideways crossing",
+     "Extended periods with arms raised if shoulder mobility is limited"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm.",
+    "duration_minutes": "3",
+    "counts": "Simple 1-2 (curts) and 1-2-3-4 (llargs) counts.",
+    "avoid": [
+     "Complex tirage calculations",
+     "Heavy brass instruments (use a recording)",
+     "Strict gender alternating if group is uneven"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-10T01:08:52Z",
+  "qc_score": 9.65
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -162,6 +405,15 @@
    }
   }
  ],
- "fingerprint": "3e4e4b415232e7fb",
- "updated": "2026-12-05"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/sardana.json"
+ },
+ "fingerprint": "a8c1b0a4df04f2c3",
+ "updated": "2026-12-10"
 }

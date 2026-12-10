@@ -1,0 +1,162 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner holds",
+          "Extended duration"
+        ],
+        "counts": "Short-short-long-long",
+        "duration_minutes": "3",
+        "game_version": "Follow the Leader: Children must mimic the 'wodzirej' and change their accent from beat 2 to beat 3 when signaled."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid pivots",
+          "Heavy stomping"
+        ],
+        "counts": "1-and-2-3",
+        "seated_version": "Perform the rhythmic hand-clapping pattern (two short, two long) while seated to maintain the 3/4 meter.",
+        "standing_version": "March in place to the 3/4 rhythm, emphasizing the second beat with a slight knee lift instead of a heavy accent.",
+        "tempo_and_range": "Reduce tempo to a moderate walking pace; limit lateral movement."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Rhythmic Identification: Distinguishing the Mazur's 3/4 accent from a standard Waltz.",
+          "source": "https://en.wikipedia.org/wiki/Mazur_(dance)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Led group partner dance where a 'wodzirej' directs the sequence.",
+          "source": "https://en.wikipedia.org/wiki/Mazur_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "A rhythmic figure of a 4-syllable group, consisting of two quavers and two crotchets.",
+      "formation_and_space": "Partner dance led by a 'wodzirej'.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couples following a central leader.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "The man leading the Mazur directs the figures and flow of the dance.",
+          "name": "Wodzirej lead"
+        }
+      ],
+      "tempo_feel": "Lively and dynamic.",
+      "what_to_avoid": "Avoid accenting the first beat exclusively, as the dance requires emphasis on the second or third beats."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "3/4 or 3/8",
+      "mood_keywords": [
+        "joyful",
+        "dynamic",
+        "lively"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Two quavers followed by two crotchets",
+      "sound_description": "A lively triple-meter composition characterized by a driving four-note rhythmic cell and unpredictable accents on the second or third beats.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Identify the 3/4 or 3/8 meter",
+        "Locate the accent on the second or third beat",
+        "Execute the four-syllable rhythmic step (two short, two long)",
+        "Follow the lead of the wodzirej"
+      ],
+      "formation": "Partner dance, often in a group led by a leader",
+      "level_notes": "Requires strong rhythmic timing due to off-beat accents.",
+      "rhythm": "Triple meter (3/4 or 3/8) with accents on beats 2 or 3"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "5aa6a383bbaac7db788e2758613c1f35b43d6f46ba02fe9a542a4ba83d1dba1a",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture",
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What are the specific names of the figures or patterns led by the wodzirej? Evidence needed: https://en.wikipedia.org/wiki/Mazur_(dance)"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand and arm gestures used by the wodzirej to signal changes? Evidence needed: https://en.wikipedia.org/wiki/Mazur_(dance)"
+    ]
+  },
+  "id": "atlas:mazur-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Mazur",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "19738275f253ac71",
+      "next_evidence": "https://en.wikipedia.org/wiki/Mazur_(dance)",
+      "question": "What are the specific hand and arm gestures used by the wodzirej to signal changes?",
+      "source": "https://en.wikipedia.org/wiki/Mazur_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions the leader but not the visual cues needed for interactive teaching."
+    },
+    {
+      "domain": "research",
+      "id": "62c65d65cea60ec7",
+      "next_evidence": "https://en.wikipedia.org/wiki/Mazur_(dance)",
+      "question": "What are the specific names of the figures or patterns led by the wodzirej?",
+      "source": "https://en.wikipedia.org/wiki/Mazur_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To create a structured lesson plan, the specific 'calls' or patterns must be identified."
+    }
+  ],
+  "research_file": "research_results/mazur-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "mazur-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mazur_(dance)",
+    "https://www.wikidata.org/wiki/Q6799044"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

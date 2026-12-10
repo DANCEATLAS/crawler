@@ -1,0 +1,121 @@
+{
+ "slug": "okayama-dance",
+ "qc_at": "2026-12-10T01:15:59Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 8.95,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Okayama (dance)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "75"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "198"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Preserved in a single Bunroku manuscript, this Muromachi dance drama follows the"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "557"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2283"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,costume_and_setting,occasions_and_meaning,notable_figures,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "8/8 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Japan"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "East Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": false,
+   "detail": "sacred=True cues=['ritual', 'ceremon', 'initiation', 'religious', 'monk'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 3,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "Exceptionally accurate profile based entirely on the provided evidence. Teaching value is low due to source limitations on choreography, which is handled honestly."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "sacred_handled",
+  "judge_score=8.95",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 8,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-10T00:33:48Z"
+}

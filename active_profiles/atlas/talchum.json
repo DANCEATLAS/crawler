@@ -1,13 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex satirical dialogue",
+          "Heavy papier-mâché masks"
+        ],
+        "counts": "Simple 1-2-3-4 counts.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' game where children mimic the walks of different animals or characters."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Rapid head movements while wearing heavy masks"
+        ],
+        "counts": "Standard 4-count rhythms.",
+        "seated_version": "Focus on the 'hansam' sleeve movements and upper body gestures while seated.",
+        "standing_version": "Simplified rhythmic stepping without the jumps or rapid turns.",
+        "tempo_and_range": "Reduced tempo to allow for clear articulation of gestures."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Extensive use of 'hansam' (long white sleeve bands) which are jerked or tossed.",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic stepping coordinated with drum beats; includes jumping in the lion dance.",
+      "formation_and_space": "Flat floor or open field; audience surrounds the performers in a circle.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Jumping is specifically mentioned for the 'Juji' (imaginary creatures) and lion dancers.",
+      "partnering": "Interaction between characters (e.g., monk and concubine) and ensemble coordination in the lion dance.",
+      "posture": "Varies by character; monks often have a stooped or rhythmic bounce, while yangban are caricatured.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic flicking and tossing of long sleeve extensions to emphasize gestures.",
+          "name": "Hansam-nori"
+        },
+        {
+          "description": "A two-person lion dance mimicking the movements of a beast.",
+          "name": "Sajachum"
+        }
+      ],
+      "tempo_feel": "Shifts between slow ritualistic movements and fast, energetic satirical scenes.",
+      "what_to_avoid": "Avoid performing without the appropriate mask for the specific character role."
+    },
+    "music_profile": {
+      "instruments": [
+        "Janggu (hourglass drum)",
+        "Jing (gong)",
+        "Bamboo flute (six-holed)",
+        "Traditional drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "satirical",
+        "humorous",
+        "energetic",
+        "ritualistic"
+      ],
+      "musical_form": "Sectional, following the seven or eight acts of the drama.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Traditional drum-led folk rhythms",
+      "sound_description": "A blend of rhythmic percussion and melodic wind instruments accompanying spoken satire and folk songs.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Dramatic dialogue, lyrical songs, and traditional chants."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Sangjwachum (Ritual purification dance)",
+        "Hansam-nori (Flicking long sleeve extensions)",
+        "Mime-based character walks",
+        "Sajachum (Coordinated lion movement)"
+      ],
+      "formation": "Circular or open-square with audience surrounding the performers.",
+      "level_notes": "Beginners start with basic sleeve movements and learning the specific rhythmic steps of the 'monk' characters.",
+      "rhythm": "Varies by act; includes traditional drum patterns for satire and ritual."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "888100988dd3f6541222227ed5b36c0f8438551cbe288412fb1fe903964f8133",
+  "fingerprint": "f5c20e972defcddfa2cec75c7f1f0fabc2f20b01bf72dd3c1205734efbd2ed28",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +92,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical meters (jangdan) used in the different acts of Talchum? Evidence needed: https://ich.unesco.org/en/RL/01742"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns for the 'eight monk dance' in Bongsan Talchum? Evidence needed: https://en.wikipedia.org/wiki/Talchum"
     ]
   },
   "id": "atlas:talchum",
@@ -45,8 +122,27 @@
   ],
   "music_options": [],
   "name": "Talchum",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6602205cedbfc0a0",
+      "next_evidence": "https://en.wikipedia.org/wiki/Talchum",
+      "question": "What are the specific footwork patterns for the 'eight monk dance' in Bongsan Talchum?",
+      "source": "https://en.wikipedia.org/wiki/Talchum",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention the dance but do not provide the specific counts or steps needed for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "0c5cf342c7248aa6",
+      "next_evidence": "https://ich.unesco.org/en/RL/01742",
+      "question": "What are the specific musical meters (jangdan) used in the different acts of Talchum?",
+      "source": "https://ich.unesco.org/en/RL/01742",
+      "status": "candidate_unreviewed",
+      "why_needed": "To recreate the music accurately, the specific rhythmic cycles must be identified."
+    }
+  ],
+  "research_file": "research_results/talchum.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +153,12 @@
   },
   "slug": "talchum",
   "sources": [
-    "https://ich.unesco.org/en/RL/talchum-mask-dance-drama-in-the-republic-of-korea-01742",
-    "https://en.wikipedia.org/wiki/Talchum"
+    "https://en.wikipedia.org/wiki/Talchum",
+    "https://www.wikidata.org/wiki/Q905351",
+    "https://de.wikipedia.org/wiki/Talchum",
+    "https://it.wikipedia.org/wiki/Talchum",
+    "https://ich.unesco.org/en/RL/01742"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

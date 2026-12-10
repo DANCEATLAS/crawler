@@ -1,0 +1,148 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Staged rural interaction between a female singer-dancer representing Radha, a male partner representing Krishna, and male ḍhulkī and nagarā drummers who move dynamically across the stage floor.",
+          "source": "https://en.wikipedia.org/wiki/Nacn%C4%AB"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Staged rural performance where the nacnī and her male partner occupy the performance space alongside mobile drummers who actively traverse the stage around her",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Paired with a male dancing partner who represents Krishna while the nacnī embodies Radha",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "ḍhulkī",
+        "nagarā",
+        "vocals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "rural",
+        "devotional",
+        "transgressive",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The sonic signature is driven by the dynamic acoustic presence of ḍhulkī and nagarā drums played by male musicians who move with the dancer across the stage. Over these rolling, percussive rhythms, the nacnī delivers live lead vocals, projecting her singing across rural open-air gathering spaces.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Professional vocal delivery sung directly by the female dancer"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "Central female dancer-singer paired with a male partner, surrounded by mobile drummers moving across the stage",
+      "level_notes": "technique not described in sources",
+      "rhythm": "Rhythmic accompaniment provided by ḍhulkī and nagarā drums; specific meter not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "a066d0cf109a0f714651e2b47737236f8cd4824fd80074a8f083dbeb93469061",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What specific song repertories, melodic modes, and rhythmic talas govern the nacnī's vocal performance and drum accompaniment? Evidence needed: Consult regional ethnomusicological studies such as Chakravarti (2001) or Sengupta and Narasimhan (2020) for transcriptions and rhythmic meters."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the spatial paths of the mobile drummers and the partner interaction between Radha and Krishna manifest in physical choreography? Evidence needed: Field video recordings of living nacnī performances in rural Purulia (West Bengal) or Jharkhand."
+    ]
+  },
+  "id": "atlas:nacni",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Nacnī",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "8ae3d6fa5b271d96",
+      "next_evidence": "Consult regional ethnomusicological studies such as Chakravarti (2001) or Sengupta and Narasimhan (2020) for transcriptions and rhythmic meters.",
+      "question": "What specific song repertories, melodic modes, and rhythmic talas govern the nacnī's vocal performance and drum accompaniment?",
+      "source": "https://en.wikipedia.org/wiki/Nacn%C4%AB",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate reconstruction or teaching requires the specific musical and rhythmic structures executed by the ḍhulkī and nagarā players."
+    },
+    {
+      "domain": "video",
+      "id": "34c3c2f71d78344b",
+      "next_evidence": "Field video recordings of living nacnī performances in rural Purulia (West Bengal) or Jharkhand.",
+      "question": "How do the spatial paths of the mobile drummers and the partner interaction between Radha and Krishna manifest in physical choreography?",
+      "source": "https://en.wikipedia.org/wiki/Nacn%C4%AB",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement units, body posture, and partnering cues cannot be taught without visual confirmation of staging mechanics."
+    }
+  ],
+  "research_file": "research_results/nacni.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "nacni",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nacn%C4%AB",
+    "https://www.wikidata.org/wiki/Q6957294"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

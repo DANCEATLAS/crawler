@@ -1,6 +1,6 @@
 # Morris dance — episode pack
 
-*Status: complete · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned 'Squire' of a Morris side, wearing a tattered top hat and baldrick, blending historical authority with a sense of fun.
@@ -329,9 +329,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
+Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
 
 Sources (8): https://en.wikipedia.org/wiki/Morris_dance; https://www.wikidata.org/wiki/Q1900271; https://es.wikipedia.org/wiki/Danza_Morris; https://fr.wikipedia.org/wiki/Morris_dance; https://pt.wikipedia.org/wiki/Dança_Morris; https://it.wikipedia.org/wiki/Ballo_del_Morris; https://archive.org/details/AncientMysteriesDescribed; https://archive.org/details/alytellgesterob00rimbgoog

@@ -261,27 +261,126 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "OEAMiPeW9DE",
+   "url": "https://www.youtube.com/watch?v=OEAMiPeW9DE",
+   "title": "APRENDA DANÇAR CARIMBÓ PASSO A PASSO • DESBLOGADA",
+   "channel": "kaká cordovil",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "intro",
+     "note": "Introduction to the Carimbó dance video"
+    },
+    {
+     "t": "0:42",
+     "seconds": 42,
+     "segment": "context",
+     "note": "Explaining outfit and skirt choices for the dance look"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Breaking down basic footwork step-by-step"
+    },
+    {
+     "t": "3:23",
+     "seconds": 203,
+     "segment": "breakdown",
+     "note": "Teaching hip movements and torso rhythm"
+    },
+    {
+     "t": "4:22",
+     "seconds": 262,
+     "segment": "breakdown",
+     "note": "Discussing styling differences for men and women"
+    },
+    {
+     "t": "6:27",
+     "seconds": 387,
+     "segment": "music_practice",
+     "note": "Practicing the steps and movements with music and dog partner"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Passo básico de pé",
+     "counts": "1-2"
+    },
+    {
+     "name": "Movimento de quadril",
+     "counts": "1-2"
+    }
+   ],
+   "cues": [
+    "Pé para frente e pé para trás",
+    "Mexe o quadril"
+   ],
+   "images": [
+    "É tipo ralar na boca da garrafa"
+   ],
+   "teacher_style": "The teacher uses a casual, humorous tone with personal anecdotes and self-deprecating jokes while demonstrating steps. She explains styling, clothing choices, and breaks down footwork and hip movements step-by-step.",
+   "distinctive_method": "Combining informal humor and pet interactions directly into a traditional dance tutorial.",
+   "what_works": [
+    "Clear visual demonstration of foot and hip placement",
+    "Humorous and engaging presentation style"
+   ],
+   "what_hinders": [
+    "Frequent tangents and loose structuring",
+    "Distractions from the pet dog in the room"
+   ],
+   "evidence": [
+    {
+     "start_s": 216,
+     "end_s": 230,
+     "topic": "movement",
+     "observation": "Teacher demonstrates stepping forward and back with hands on waist while standing in a room facing front",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight transfer technique",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 334,
+     "end_s": 355,
+     "topic": "movement",
+     "observation": "Teacher shifts hips side to side while holding skirt waistline",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "subtle pelvic articulation",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "79CaS6OTz4I",
@@ -342,6 +441,6 @@
   "polished": false,
   "file": "episodes/carimbo.json"
  },
- "fingerprint": "152d29a03e45780b",
- "updated": "2026-12-08"
+ "fingerprint": "31ca758503c299bc",
+ "updated": "2026-12-10"
 }

@@ -1,13 +1,111 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex tirage calculations",
+          "Heavy brass instruments (use a recording)",
+          "Strict gender alternating if group is uneven"
+        ],
+        "counts": "Simple 1-2 (curts) and 1-2-3-4 (llargs) counts.",
+        "duration_minutes": "3",
+        "game_version": "The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid sideways crossing",
+          "Extended periods with arms raised if shoulder mobility is limited"
+        ],
+        "counts": "Focus on the 2-measure and 4-measure phrasing without the complex 'tirage' counting.",
+        "seated_version": "Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm.",
+        "standing_version": "Dance with hands on the back of a chair for balance instead of holding other dancers; eliminate the jumps in the llargs.",
+        "tempo_and_range": "Reduce the lateral travel of the steps; maintain a steady walk rather than a point-step."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms down during curts; arms raised to shoulder level during llargs. Hands held throughout.",
+      "difficulty": "intermediate",
+      "footwork": "Meticulously counted sideways movements. Curts use a two-measure pattern; Llargs use a four-measure pattern with slight jumps.",
+      "formation_and_space": "Closed circle (rotllana). Circles may split if they become too large.",
+      "hips_and_torso": "Stable and facing the center of the circle.",
+      "levels_and_jumps": "Slight jumps are performed during the llargs section.",
+      "partnering": "Alternating men and women; the man's partner is on his right.",
+      "posture": "Upright and concentrated; serious expression",
+      "signature_moves": [
+        {
+          "description": "Short steps performed with arms down in a two-measure pattern.",
+          "name": "Curts"
+        },
+        {
+          "description": "Long steps performed with arms raised in a four-measure pattern.",
+          "name": "Llargs"
+        },
+        {
+          "description": "A sudden, unified movement of the arms forward to mark the final note.",
+          "name": "Cop final"
+        }
+      ],
+      "tempo_feel": "Slow and concentrated during curts (112-120 bpm); more lively but with a slower musical tempo during llargs (100-108 bpm).",
+      "what_to_avoid": "Do not split a man and his partner when joining; do not break the count as it disrupts the entire circle."
+    },
+    "music_profile": {
+      "instruments": [
+        "tenora",
+        "tible",
+        "flabiol",
+        "tamborí",
+        "trumpet",
+        "fiscorn",
+        "trombone",
+        "double bass"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "solemn",
+        "disciplined",
+        "lyrical",
+        "communal"
+      ],
+      "musical_form": "Introit, followed by alternating sections of curts and llargs, ending with a contrapunt and cop final",
+      "reference_recordings": [
+        {
+          "artist": "Enric Morera",
+          "title": "La Santa Espina"
+        },
+        {
+          "artist": "Pep Ventura",
+          "title": "Toc d'Oració"
+        }
+      ],
+      "rhythm_pattern": "Dactyl rhythm (long-short-short) in the llargs section",
+      "sound_description": "A bright, piercing woodwind melody led by the tenora, supported by a brassy volume and the constant, high-pitched chirping of the flabiol and the steady tap of the tamborí.",
+      "tempo_bpm": "100",
+      "vocal_style": "Primarily instrumental for dancing; some versions have choral parts"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Join hands in a circle, alternating men and women",
+        "Curts: Point-step-step-cross to the right with arms down",
+        "Curts: Point-step-step-cross to the left with arms down",
+        "Llargs: Raise arms to shoulder height",
+        "Llargs: Perform four-measure patterns with dactyl rhythms and slight jumps",
+        "Cop final: A unified final beat with arms thrown forward"
+      ],
+      "formation": "Closed circle (rotllana)",
+      "level_notes": "Beginners should join open circles and follow the leader's count; advanced dancers join 'colles' for competition.",
+      "rhythm": "6/8 or 2/4 meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "37191401dfb106b24f6c506a870ac3d90d44c50d1d714bb7f0e9d8a784dc1f28",
+  "fingerprint": "40ef5c72c221bf57a4e0f6a4b66d9eb901850596496dc2e64464615b3c11ad3d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +113,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork differences between the 'empordanesa' and 'selvatana' styles mentioned in the sources? Evidence needed: https://es.wikipedia.org/wiki/Sardana"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +130,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there visual recordings of the 'Sardana del Alcalde' in Amer to compare the spiral formation with the standard closed circle? Evidence needed: https://es.wikipedia.org/wiki/Sardana"
     ]
   },
   "id": "atlas:sardana",
@@ -45,8 +142,27 @@
   ],
   "music_options": [],
   "name": "Sardana",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "099d142dbaa5b920",
+      "next_evidence": "https://es.wikipedia.org/wiki/Sardana",
+      "question": "Are there visual recordings of the 'Sardana del Alcalde' in Amer to compare the spiral formation with the standard closed circle?",
+      "source": "https://es.wikipedia.org/wiki/Sardana",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a visual reference for the only cited regional variant that breaks the closed circle formation."
+    },
+    {
+      "domain": "research",
+      "id": "9382711e651f7500",
+      "next_evidence": "https://es.wikipedia.org/wiki/Sardana",
+      "question": "What are the specific footwork differences between the 'empordanesa' and 'selvatana' styles mentioned in the sources?",
+      "source": "https://es.wikipedia.org/wiki/Sardana",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources name these styles but do not detail the technical footwork differences required for a choreographer."
+    }
+  ],
+  "research_file": "research_results/sardana.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +174,11 @@
   "slug": "sardana",
   "sources": [
     "https://en.wikipedia.org/wiki/Sardana",
-    "Source: Sardana on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Sardana"
+    "https://www.wikidata.org/wiki/Q1413570",
+    "https://es.wikipedia.org/wiki/Sardana",
+    "https://fr.wikipedia.org/wiki/Sardane",
+    "https://pt.wikipedia.org/wiki/Sardana",
+    "https://de.wikipedia.org/wiki/Sardana"
   ],
   "state": "researching",
   "video_evidence": []

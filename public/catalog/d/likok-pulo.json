@@ -139,6 +139,17 @@
     "ratio": 0.5,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "WwuB1UvWEF0",
+    "title": "7/9 Tutorial Tari Likok Pulo -  Hai Laot Sah (Mirror)",
+    "channel": "Rampoe UGM",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -387,19 +398,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
@@ -627,6 +635,174 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "jWKalMdLtMY",
+   "url": "https://www.youtube.com/watch?v=jWKalMdLtMY",
+   "title": "Tutorial Tarian Likok Pulo Aceh STTC || Part I",
+   "channel": "Ronald Zumar",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces himself and the Likok Pulo dance tutorial."
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "context",
+     "note": "Introduction of three dancers showing sitting posture."
+    },
+    {
+     "t": "0:37",
+     "seconds": 37,
+     "segment": "breakdown",
+     "note": "Demonstration of Movement 1 with counts 1 to 8."
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "slow_practice",
+     "note": "Movement 1 practiced at slow tempo with counts."
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "music_practice",
+     "note": "Movement 1 performed with traditional song 'Saleum' and counts."
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "breakdown",
+     "note": "Demonstration of Movement 2 with counts 1 to 8."
+    },
+    {
+     "t": "2:17",
+     "seconds": 137,
+     "segment": "slow_practice",
+     "note": "Movement 2 practiced at slow tempo with counts."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "music_practice",
+     "note": "Movement 2 performed with song 'Aneuk Nyoe Laheun'."
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "recap",
+     "note": "Outro and call to action by the instructor."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gerakan I",
+     "counts": "1-8",
+     "description": "Dancers start in a kneeling (duduk) position with legs folded under; Hands placed on knees, clapping and swaying upper body left and right with alternating shoulder movements",
+     "t": "0:39",
+     "seconds": 39
+    },
+    {
+     "name": "Gerakan II",
+     "counts": "1-8",
+     "description": "Kneeling position on the floor; Bowing forward with hands near the floor, then sitting up and extending arms/pointing to the side on counts 7 and 8",
+     "t": "1:52",
+     "seconds": 112
+    }
+   ],
+   "cues": [
+    "Kuy, Praktekkin bareng",
+    "Ikuti gerakan pemain"
+   ],
+   "teacher_style": "The instructor introduces the video tutorial in an upbeat manner while three seated demonstrators perform the traditional steps step-by-step. The lesson progresses from counts to slow tempo practice and finally full song accompaniment with dancers.",
+   "distinctive_method": "Structuring the tutorial purely around visual demonstrations with on-screen text overlays for counts and song titles while the instructor brackets the lesson with intro and outro remarks.",
+   "what_works": [
+    "Clear progression from counts to slow practice to full song",
+    "On-screen text indicating movement numbers and song names"
+   ],
+   "what_hinders": [
+    "Instructor only talks at the beginning and end; demonstrators do not speak"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Instructor speaks to the camera in front of a green wall, introducing the tutorial.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "underlying body posture",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 33,
+     "end_s": 37,
+     "topic": "movement",
+     "observation": "Close-up of dancers' feet in seated kneeling position.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "full body alignment",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 39,
+     "end_s": 52,
+     "topic": "movement",
+     "observation": "Three dancers seated in a row demonstrating hand gestures to counts.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact rhythm relative to audio beat",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 113,
+     "end_s": 149,
+     "topic": "movement",
+     "observation": "Dancers performing movements while singing and clapping.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "acoustic quality of live percussion",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 193,
+     "end_s": 216,
+     "topic": "movement",
+     "observation": "Dancers bowing forward and pointing to the sides during movement 2.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "precise weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 306,
+     "end_s": 327,
+     "topic": "teaching",
+     "observation": "Instructor returns to screen to give closing remarks and request channel engagement.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "viewer response",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 17,
+    "to_s": 497,
+    "asked_on": "2026-12-10",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -689,6 +865,6 @@
   "polished": false,
   "file": "episodes/likok-pulo.json"
  },
- "fingerprint": "c9ed32064ad986e4",
- "updated": "2026-12-08"
+ "fingerprint": "b7fc35da20b5b2eb",
+ "updated": "2026-12-10"
 }

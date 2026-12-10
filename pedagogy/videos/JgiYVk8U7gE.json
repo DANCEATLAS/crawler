@@ -72,9 +72,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Koftos basic steps",
-    "counts": "1 to 22",
-    "description": "Step sequence starting with the right leg in a circle with a sudden stop and arms up every 22 steps"
+    "name": "Basic step",
+    "counts": "1-2-3-4-5-6",
+    "description": "Step right, step left, step right, step left, step right, step left; Moving to the right in a circle",
+    "t": "1:25"
+   },
+   {
+    "name": "Final step",
+    "counts": "1-2-3",
+    "description": "Step right, step left, step right, then tap left foot; Arms raised above head",
+    "t": "1:46"
    }
   ],
   "absorbability": {
@@ -131,7 +138,14 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Combines a lecture-style introduction with slides, diagrams, slow motion partner demonstration, and a full group dance."
+  "distinctive_method": "Combines a lecture-style introduction with slides, diagrams, slow motion partner demonstration, and a full group dance.",
+  "steps_first_study": [
+   {
+    "name": "Koftos basic steps",
+    "counts": "1 to 22",
+    "description": "Step sequence starting with the right leg in a circle with a sudden stop and arms up every 22 steps"
+   }
+  ]
  },
  "attempts": 1,
  "identity": {
@@ -146,5 +160,82 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-10T01:42:49Z",
+  "window": {
+   "start_s": 55,
+   "end_s": 535,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6",
+    "steps": [
+     {
+      "t": "1:25",
+      "name": "Basic step part 1",
+      "counts": "1-2-3-4-5-6",
+      "feet": "stepping right, left, right, left, right, left",
+      "body": "moving right in a line"
+     },
+     {
+      "t": "1:32",
+      "name": "Basic step part 2",
+      "counts": "1-2-3-4-5-6",
+      "feet": "stepping right, left, right, left, right, left",
+      "body": "moving right in a line"
+     },
+     {
+      "t": "1:39",
+      "name": "Basic step part 3",
+      "counts": "1-2-3-4-5-6",
+      "feet": "stepping right, left, right, left, right, left",
+      "body": "moving right in a line"
+     },
+     {
+      "t": "1:46",
+      "name": "Basic step ending",
+      "counts": "1-2-3",
+      "feet": "stepping right, left, right and heel touch left",
+      "body": "hands up saying opa"
+     }
+    ],
+    "pattern": "Line dance moving right with 18 steps and a heel touch ending, repeated",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6",
+    "steps": [
+     {
+      "t": "1:25",
+      "name": "Basic step",
+      "counts": "1-2-3-4-5-6",
+      "feet": "Step right, step left, step right, step left, step right, step left",
+      "body": "Moving to the right in a circle"
+     },
+     {
+      "t": "1:46",
+      "name": "Final step",
+      "counts": "1-2-3",
+      "feet": "Step right, step left, step right, then tap left foot",
+      "body": "Arms raised above head"
+     }
+    ],
+    "pattern": "The basic step is repeated twice, followed by the final step, then the sequence repeats.",
+    "cannot_tell": "The speed of the dance is not specified, and the language spoken by the teacher is not English.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "same_moments"
  }
 }

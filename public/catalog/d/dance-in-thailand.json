@@ -489,10 +489,53 @@
   ],
   "via": {
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "vRDir94cTiI",
+   "url": "https://www.youtube.com/watch?v=vRDir94cTiI",
+   "title": "e_RMUTT การฝึกหัดนาฏศิลป์ไทยระดับช่วงชั้นที่ 2 ตอนที่ 2/6",
+   "channel": "RMUTT Channel",
+   "analysed_on": "2026-12-10",
+   "level": "mixed",
+   "language": "none",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "full_demo",
+     "note": "The dancers perform the full choreography to music."
+    }
+   ],
+   "teacher_style": "The video features a group of dancers performing a choreographed routine without any verbal instruction or teacher presence. It serves as a visual demonstration of the dance rather than a tutorial.",
+   "distinctive_method": "The video is a pure performance demonstration without any pedagogical commentary or breakdown.",
+   "what_works": [
+    "Clear, full-body view of the choreography."
+   ],
+   "what_hinders": [
+    "Lack of verbal instruction, breakdown, or slow-motion practice."
+   ],
+   "evidence": [
+    {
+     "start_s": 5,
+     "end_s": 480,
+     "topic": "movement",
+     "observation": "A group of dancers in traditional Thai attire perform a synchronized routine with deliberate, fluid arm movements and controlled steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "04sfcOtG4u0",
@@ -553,6 +596,6 @@
   "polished": false,
   "file": "episodes/dance-in-thailand.json"
  },
- "fingerprint": "b87233e118b23136",
- "updated": "2026-12-08"
+ "fingerprint": "f1db72a19d3fb348",
+ "updated": "2026-12-10"
 }

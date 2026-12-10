@@ -1,6 +1,6 @@
 # Poco-poco — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; two or more connections; what to avoid / common mistakes
 
@@ -329,6 +329,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: 1-2-3; tutup; putar; wave; satu dua tiga empat lima enam tujuh delapan; right foot open left foot close; open close open clap
+Cues: right foot open left foot close; open close open clap; 1-2-3; tutup; putar; wave; satu dua tiga empat lima enam tujuh delapan
 
 Sources (4): https://en.wikipedia.org/wiki/Poco-poco; https://www.wikidata.org/wiki/Q3392977; https://fr.wikipedia.org/wiki/Poco-poco; https://pt.wikipedia.org/wiki/Poco-poco

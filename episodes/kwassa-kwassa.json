@@ -1,0 +1,826 @@
+{
+ "slug": "kwassa-kwassa",
+ "name": "Kwassa kwassa",
+ "pack_version": "e2",
+ "built_at": "2026-12-10T02:10:09Z",
+ "researched_at": "2026-12-10T01:03:09Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kwassa kwassa",
+   "kwasa kwasa",
+   "kwassa-kwassa",
+   "kwasakwasa"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kwassa kwassa",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Mechanic's Groove",
+     "This is Kwassa kwassa. 1980s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (WpVTHiVUUZg)",
+     "Title card: Kwassa kwassa · DR Congo · 1980s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance was created in 1986 by Jeanora, a mechanic in Kinshasa, who based the movements on the action of shifting gears in a car.",
+     "It rose to prominence during a period of intense competition between Congolese rumba groups like Zaïko Langa Langa and Viva La Musica.",
+     "Jeanora popularized the style through national television appearances and by teaching in Kinshasa's bars and ngandas."
+    ],
+    "on_screen": [
+     "Map: DR Congo · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The name comes from the Kikongo language meaning 'I'm working.' While it began as a social dance, it became a symbol of Congolese cultural export, breaking the tradition of bands having 'exclusive' dances as all groups adopted it.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dancer moves their hips in a continuous back-and-forth motion.",
+     "The hands are held out and move in coordination with the hips, following their path as if tracking the movement.",
+     "The style is described as highly rhythmic and 'saccadée' (jerky).",
+     "Watch for The Gearshift."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (WpVTHiVUUZg)",
+     "Captions name each signature move as it appears",
+     "Formation: Often performed in bars, ngandas, or for television/music video stages"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Kwassa kwassa is inseparable from the 1980s soukous sound, which featured fast tempos and prominent electric guitar solos.",
+     "Musicians like Kanda Bongo Man restructured songs to include guitar-heavy sections specifically for these dance steps.",
+     "Listen for the Electric guitar, Drums, Bass guitar, Vocals.",
+     "The pulse is 4/4.",
+     "A high-tempo evolution of Congolese rumba characterized by bright, interlocking electric guitar lines and a driving percussion section that emphasizes the dance's jerky rhythm."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Kwassa Kwassa — Kanda Bongo Man; Kwassa Kwassa — Kanda Bongo Man (1989)",
+     "Waveform or rhythm-pattern graphic: Fast-paced soukous beat with frequent guitar solos"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance originated in the urban bars and ngandas of Kinshasa.",
+     "It was widely disseminated through music videos, which often featured professional dancers in vibrant 1980s Congolese fashion performing in synchronized groups."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Jeanora is the credited creator and a mechanic from Kinshasa.",
+     "Kanda Bongo Man is the primary musical figure who popularized the dance globally.",
+     "In the Comoros, the term 'kwassa-kwassa' refers to small, unstable fishing boats that mimic the dance's rocking motion.",
+     "Kwassa kwassa is a descendant of Congolese rumba and a precursor to the more aggressive Ndombolo style that emerged in the 1990s."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kwassa kwassa is shares music of Soukous: Kwassa kwassa is the primary dance style associated with 1980s soukous.",
+     "Kwassa kwassa is parent of Congolese rumba: Kwassa kwassa emerged from the competitive Kinshasa rumba scene.",
+     "Kwassa kwassa is child of Ndombolo: Ndombolo succeeded Kwassa kwassa as the dominant Congolese dance craze."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Establish a rhythmic back-and-forth sway in the hips",
+     "Bring hands up to waist level",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a Kinshasa mechanic's gearshift imitation became the dance that united Congolese music and defined a decade of African pop.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Isolate the hips",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Isolate the hips.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible in the midsection",
+      "Hands move to follow the hips",
+      "Hips move back and forth in a jerky, rhythmic motion"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Fast-paced soukous beat with frequent guitar solos.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish a rhythmic back-and-forth sway in the hips",
+      "Step 2: Bring hands up to waist level",
+      "Drill: Practice a rhythmic back-and-forth pelvic tilt"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Move hands in synchronization with the hip sway, following the pelvic motion",
+      "Step 4: Increase tempo to match the soukous 'seben' (fast section)",
+      "Drill: Maintain a steady 4/4 pulse"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level.",
+      "For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Isolate the hips.",
+      "The name comes from the Kikongo language meaning 'I'm working.' While it began as a social dance, it became a symbol of Congolese cultural export, breaking the tradition of bands having 'exclusive' dances as all groups adopted it.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Add the hands",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Add the hands.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible in the midsection",
+      "Hands move to follow the hips",
+      "Hips move back and forth in a jerky, rhythmic motion"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Fast-paced soukous beat with frequent guitar solos.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish a rhythmic back-and-forth sway in the hips",
+      "Step 2: Bring hands up to waist level",
+      "Drill: Place hands near the hips"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Move hands in synchronization with the hip sway, following the pelvic motion",
+      "Step 4: Increase tempo to match the soukous 'seben' (fast section)",
+      "The Gearshift: A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever",
+      "Drill: Coordinate hand movement to track the hip sway exactly"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level.",
+      "For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Often performed in bars, ngandas, or for television/music video stages"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Add the hands.",
+      "Jeanora is the credited creator and a mechanic from Kinshasa.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Gearshift Feel",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Gearshift Feel.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A charismatic Kinshasa 'vedette' (star) who emphasizes the mechanical precision and rhythmic joy of the movement."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but flexible in the midsection",
+      "Hands move to follow the hips",
+      "Hips move back and forth in a jerky, rhythmic motion"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Fast-paced soukous beat with frequent guitar solos.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Move hands in synchronization with the hip sway, following the pelvic motion",
+      "Step 2: Increase tempo to match the soukous 'seben' (fast section)",
+      "Drill: Increase tempo to 'saccadée' (jerky) speed"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Gearshift: A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever",
+      "Drill: Apply the movement to a fast soukous seben track"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available",
+      "Options card: Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level. · For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level.",
+      "For children: The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Often performed in bars, ngandas, or for television/music video stages"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Gearshift Feel.",
+      "Kwassa kwassa is a descendant of Congolese rumba and a precursor to the more aggressive Ndombolo style that emerged in the 1990s.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "Fast-paced soukous beat with frequent guitar solos",
+  "instruments": [
+   "Electric guitar",
+   "Drums",
+   "Bass guitar",
+   "Vocals"
+  ],
+  "vocal_style": "Melodic Congolese rumba style transitioning into high-energy shouting or chanting during the dance sections",
+  "musical_form": "Verse followed by extended guitar-led 'seben' sections",
+  "mood": [
+   "energetic",
+   "rhythmic",
+   "joyful",
+   "mechanical"
+  ],
+  "sound_description": "A high-tempo evolution of Congolese rumba characterized by bright, interlocking electric guitar lines and a driving percussion section that emphasizes the dance's jerky rhythm.",
+  "listen_before_composing": [
+   "Kwassa Kwassa — Kanda Bongo Man",
+   "Kwassa Kwassa — Kanda Bongo Man (1989)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kwassa kwassa (DR Congo). Meter 4/4. Rhythm pattern: Fast-paced soukous beat with frequent guitar solos. Instruments: Electric guitar, Drums, Bass guitar, Vocals. Vocal style: Melodic Congolese rumba style transitioning into high-energy shouting or chanting during the dance sections. Form: Verse followed by extended guitar-led 'seben' sections. Mood: energetic, rhythmic, joyful, mechanical. It should sound like this: A high-tempo evolution of Congolese rumba characterized by bright, interlocking electric guitar lines and a driving percussion section that emphasizes the dance's jerky rhythm. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "WpVTHiVUUZg",
+   "checked_by_vision_model": false,
+   "title": "Nostalgie - Leçon de danse kwasa kwasa"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance originated in the urban bars and ngandas of Kinshasa. It was widely disseminated through music videos, which often featured professional dancers in vibrant 1980s Congolese fashion performing in synchronized groups.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "A manual car gearshift",
+   "Brightly lit 1980s television sets",
+   "Interlocking electric guitar strings",
+   "Rocking boats in the Indian Ocean"
+  ],
+  "costume_notes": "The dance originated in the urban bars and ngandas of Kinshasa. It was widely disseminated through music videos, which often featured professional dancers in vibrant 1980s Congolese fashion performing in synchronized groups.",
+  "setting_notes": "The name comes from the Kikongo language meaning 'I'm working.' While it began as a social dance, it became a symbol of Congolese cultural export, breaking the tradition of bands having 'exclusive' dances as all groups adopted it.",
+  "map": {
+   "country": "DR Congo",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "148 tutorial(s) of the street-urban family studied",
+  "videos_studied": 148,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two three four",
+   "5-6-7-8",
+   "bend your knees",
+   "cross",
+   "dab",
+   "drop",
+   "one and two",
+   "step touch",
+   "anchor in place",
+   "here we go",
+   "lock your arms",
+   "apri sinistra"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kwassa_kwassa",
+  "https://www.wikidata.org/wiki/Q3200833",
+  "https://fr.wikipedia.org/wiki/Kwassa_kwassa_(Comores)"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "62dc277c05f4c9829f9e6bc96f3697613320fec14253f52e4bc46d6df8c88107",
+ "hero_checked": null
+}

@@ -1,0 +1,834 @@
+{
+ "slug": "sanjuanito",
+ "name": "Sanjuanito",
+ "pack_version": "e2",
+ "built_at": "2026-12-10T02:10:10Z",
+ "researched_at": "2026-12-10T01:07:35Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An Otavalo cultural practitioner who emphasizes the connection between the step and the land.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sanjuanito",
+   "Sanjuan",
+   "San Juanito",
+   "Saltashpa"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sanjuanito",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Pulse of the Pachamama",
+     "This is Sanjuanito. Early 20th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (wxuZAvr2DUo)",
+     "Title card: Sanjuanito · Ecuador · Early 20th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The genre emerged from the fusion of indigenous Andean melodies and the Catholic liturgical calendar during the Real Audiencia de Quito.",
+     "While the name honors St. John the Baptist, the timing aligns with the pre-Hispanic Inti Raymi.",
+     "In the 20th century, it was reinterpreted to reclaim its indigenous ritual roots while simultaneously evolving into a mestizo social dance."
+    ],
+    "on_screen": [
+     "Map: Ecuador · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Sanjuanito is a vehicle for expressing faith, love, and indigenous identity.",
+     "It is a dance of gratitude to the Pachamama for agricultural blessings.",
+     "While it carries Catholic names, its primary meaning for many is the celebration of the harvest and the solstice.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "In indigenous contexts, participants form a circle and dance around central musicians.",
+     "The movement is ritualistic, often involving a rhythmic stepping that matches the binary 2/4 beat.",
+     "In mestizo settings, it is performed as a festive social dance, sometimes influenced by the figures of the European contradanza.",
+     "Watch for The Ritual Circle."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (wxuZAvr2DUo)",
+     "Captions name each signature move as it appears",
+     "Formation: Indigenous: circular formation around central musicians. Mestizo: open festive space."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is built on pentatonic scales and a binary 2/4 meter, typically in a minor key.",
+     "Traditional instruments include the rondador (panpipe), quena (flute), pinkillu, and bombo (drum).",
+     "Listen for the Quena, Pinkillu, Bombo, Guitar.",
+     "The pulse is 2/4.",
+     "A driving 2/4 beat anchored by the bombo drum, overlaid with high-pitched, often melancholic pentatonic melodies from flutes or panpipes. The sound is bright and piercing, often featuring the shimmering texture of the bandolin or accordion."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: El Conejito — Los Conquistadores",
+     "Waveform or rhythm-pattern graphic: Binary meter with repetitive pentatonic melodies"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The dance is most prominent during the Fiestas de San Juan and Inti Raymi in June, set in the plazas and communal spaces of the Andean Sierra.",
+     "Indigenous dancers, particularly from Otavalo, often wear traditional dress including embroidered blouses, anacos (skirts), and ponchos.",
+     "In Esmeraldas, the setting is defined by the presence of the marimba."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The genre's modern popularity was propelled by artists such as Angel Guaraca and Bayronn Caicedo.",
+     "The group Los Conquistadores produced the hit 'El Conejito,' which became a landmark, albeit controversial, example of the 'chichera' style that brought the rhythm to urban audiences.",
+     "Three primary variants exist: the Indigenous Sanjuanito (ritualistic, circular, Imbabura-focused), the Mestizo Sanjuanito (festive, 2/4 binary, popular throughout the Andes), and the Afro-Ecuadorian Sanjuanito (Esmeraldas-based, marimba-driven, call-and-response).",
+     "The genre shares roots with the Peruvian Huayno and has influenced or been influenced by the Bomba del Chota and the European contradanza."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sanjuanito is influence of Huayno: One hypothesis suggests Sanjuanito is derived from the Peruvian Huayno.",
+     "Sanjuanito is shares region of Bomba del Chota: Mestizo Sanjuanito is often interpreted in festivals alongside the Bomba."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step forward on the beat in a 2/4 pulse",
+     "Maintain a slight bounce in the knees to reflect the binary rhythm",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how an ancient harvest ritual transformed into Ecuador's national rhythm, bridging indigenous circles and modern synthesizers.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Internalize the 2/4 binary beat",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Internalize the 2/4 binary beat.",
+      "Level: The Pulse. Difficulty of the dance overall: beginner.",
+      "Your instructor: An Otavalo cultural practitioner who emphasizes the connection between the step and the land."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Binary meter with repetitive pentatonic melodies.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward on the beat in a 2/4 pulse",
+      "Step 2: Maintain a slight bounce in the knees to reflect the binary rhythm",
+      "Footwork from the sources: Rhythmic stepping in 2/4 time; indigenous versions involve circling musicians",
+      "Drill: Marching in place to a steady 2/4 drum beat"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: In indigenous versions, join the circular formation moving counter-clockwise",
+      "Step 4: In mestizo versions, coordinate steps with a partner in a festive manner",
+      "Drill: Adding a slight knee bounce on every downbeat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid confusing it with the Colombian Sanjuanero, which is a distinct 3/4 or 6/8 bambuco."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated.",
+      "For children: A 'follow the leader' circle dance where the leader changes the height of the bounce."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Internalize the 2/4 binary beat.",
+      "Sanjuanito is a vehicle for expressing faith, love, and indigenous identity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Master the communal formation",
+   "level": "The Circle",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Master the communal formation.",
+      "Level: The Circle. Difficulty of the dance overall: beginner.",
+      "Your instructor: An Otavalo cultural practitioner who emphasizes the connection between the step and the land."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Binary meter with repetitive pentatonic melodies.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward on the beat in a 2/4 pulse",
+      "Step 2: Maintain a slight bounce in the knees to reflect the binary rhythm",
+      "Drill: Walking in a circle while maintaining the 2/4 step"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: In indigenous versions, join the circular formation moving counter-clockwise",
+      "Step 4: In mestizo versions, coordinate steps with a partner in a festive manner",
+      "The Ritual Circle: Dancers move in a communal circle around the instrumentalists during Inti Raymi.",
+      "Drill: Coordinating the step with a neighbor's rhythm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid confusing it with the Colombian Sanjuanero, which is a distinct 3/4 or 6/8 bambuco."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated.",
+      "For children: A 'follow the leader' circle dance where the leader changes the height of the bounce."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Indigenous: circular formation around central musicians. Mestizo: open festive space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the communal formation.",
+      "The genre's modern popularity was propelled by artists such as Angel Guaraca and Bayronn Caicedo.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Sanjuanito",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Sanjuanito.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: An Otavalo cultural practitioner who emphasizes the connection between the step and the land."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Binary meter with repetitive pentatonic melodies.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: In indigenous versions, join the circular formation moving counter-clockwise",
+      "Step 2: In mestizo versions, coordinate steps with a partner in a festive manner"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The Ritual Circle: Dancers move in a communal circle around the instrumentalists during Inti Raymi."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid confusing it with the Colombian Sanjuanero, which is a distinct 3/4 or 6/8 bambuco."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated.",
+      "For children: A 'follow the leader' circle dance where the leader changes the height of the bounce."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Indigenous: circular formation around central musicians. Mestizo: open festive space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Sanjuanito.",
+      "The genre shares roots with the Peruvian Huayno and has influenced or been influenced by the Bomba del Chota and the European contradanza.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4",
+  "rhythm_pattern": "Binary meter with repetitive pentatonic melodies",
+  "instruments": [
+   "Quena",
+   "Pinkillu",
+   "Bombo",
+   "Guitar",
+   "Rondador",
+   "Bandolin",
+   "Violin",
+   "Accordion"
+  ],
+  "vocal_style": "High-pitched vocal timbres; call-and-response in Afro-Ecuadorian variants",
+  "musical_form": "Heterophonic melodies repeated with slight variations",
+  "mood": [
+   "festive",
+   "ritual",
+   "melancholic",
+   "driving"
+  ],
+  "sound_description": "A driving 2/4 beat anchored by the bombo drum, overlaid with high-pitched, often melancholic pentatonic melodies from flutes or panpipes. The sound is bright and piercing, often featuring the shimmering texture of the bandolin or accordion.",
+  "listen_before_composing": [
+   "El Conejito — Los Conquistadores"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Sanjuanito (Ecuador). Meter 2/4. Rhythm pattern: Binary meter with repetitive pentatonic melodies. Instruments: Quena, Pinkillu, Bombo, Guitar, Rondador, Bandolin, Violin, Accordion. Vocal style: High-pitched vocal timbres; call-and-response in Afro-Ecuadorian variants. Form: Heterophonic melodies repeated with slight variations. Mood: festive, ritual, melancholic, driving. It should sound like this: A driving 2/4 beat anchored by the bombo drum, overlaid with high-pitched, often melancholic pentatonic melodies from flutes or panpipes. The sound is bright and piercing, often featuring the shimmering texture of the bandolin or accordion. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "wxuZAvr2DUo",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "The dance is most prominent during the Fiestas de San Juan and Inti Raymi in June, set in the plazas and communal spaces of the Andean Sierra. Indigenous dancers, particularly from Otavalo, often wear traditional dress including embroidered blouses, anacos (skirts), and ponchos. In Esmeraldas, the setting is defined by the presence of the marimba.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASacre_du_folklore_1543260_Nukanchik.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Sacre_du_folklore_1543260_Nukanchik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Sacre_du_folklore_1543260_Nukanchik.jpg/1280px-Sacre_du_folklore_1543260_Nukanchik.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "G.Garitan / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASacre_du_folklore_1543260_Nukanchik.jpg",
+    "description": "troupe de l'Equateur lors des Sacre du folklore 2023."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The circular movement of the dancers",
+   "The high-altitude Andean landscape",
+   "Close-ups of the rondador pipes and the bombo skin",
+   "Embroidered indigenous textiles"
+  ],
+  "costume_notes": "The dance is most prominent during the Fiestas de San Juan and Inti Raymi in June, set in the plazas and communal spaces of the Andean Sierra. Indigenous dancers, particularly from Otavalo, often wear traditional dress including embroidered blouses, anacos (skirts), and ponchos. In Esmeraldas, the setting is defined by the presence of the marimba.",
+  "setting_notes": "Sanjuanito is a vehicle for expressing faith, love, and indigenous identity. It is a dance of gratitude to the Pachamama for agricultural blessings. While it carries Catholic names, its primary meaning for many is the celebration of the harvest and the solstice. Modern lyrics often address themes of international migration and indigenous unity.",
+  "map": {
+   "country": "Ecuador",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "249 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 249,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "let's go",
+   "5-6-7-8",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "1 2 3 4 5 6",
+   "step by step",
+   "kanan",
+   "kiri"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "posture, arms and hands"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sanjuanito",
+  "https://www.wikidata.org/wiki/Q6120148",
+  "https://es.wikipedia.org/wiki/Sanjuanito"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "8c97bb2cff854a3bedb37b692771dd01d27ec2a1dd9ff4e7a9d1462a049198e4",
+ "hero_checked": "pass"
+}

@@ -395,19 +395,110 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "ydBLBAxe4gY",
+   "url": "https://www.youtube.com/watch?v=ydBLBAxe4gY",
+   "title": "Contra Dance Flourishes: How to Do a Hand-Over-Hand Allemande",
+   "channel": "contrasyncretist",
+   "analysed_on": "2026-12-10",
+   "level": "intermediate",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the Allemande flourish"
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "full_demo",
+     "note": "Demonstration of the Allemande flourish by both teachers"
+    },
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "breakdown",
+     "note": "Detailed explanation of hand connection and turning mechanics"
+    },
+    {
+     "t": "2:37",
+     "seconds": 157,
+     "segment": "full_demo",
+     "note": "Second demonstration of the Allemande flourish"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hand-Over-Hand Allemande",
+     "description": "A continuous turning figure where partners alternately connect and switch hands while turning."
+    }
+   ],
+   "cues": [
+    "Reach out your other hand",
+    "Keep your elbows in",
+    "Don't be late"
+   ],
+   "common_mistakes": [
+    "Not giving enough weight on the turn",
+    "Noodle arms and wrist issues",
+    "Taking up too much space in a tight hall with elbows out",
+    "Being late and missing timing for the next figure"
+   ],
+   "safety": [
+    "Make sure you're not forcing their wrist into something really uncomfortable",
+    "Careful of giving weight so you're not forcing their wrist"
+   ],
+   "teacher_style": "The male and female instructors demonstrate the move together before breaking down the hand-over-hand technique. They focus heavily on connection, weight transfer, and timing between partners.",
+   "distinctive_method": "Emphasizing partner communication and weight-sharing mechanics as the primary prerequisite for executing the turn smoothly.",
+   "what_works": [
+    "Demonstrating the move at full speed first before explaining the details",
+    "Addressing partner connection and common pitfalls like timing"
+   ],
+   "what_hinders": [
+    "Lack of slow-tempo breakdown with counts"
+   ],
+   "evidence": [
+    {
+     "start_s": 17,
+     "end_s": 24,
+     "topic": "movement",
+     "observation": "Both dancers perform a hand-over-hand turning sequence holding hands and rotating together.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact footwork details due to long skirts and dark clothing",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "Male instructor gestures with his hands to show how to reach out and grab the partner's hand.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact pressure applied in the grip",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -417,6 +508,6 @@
   "polished": false,
   "file": "episodes/allemande.json"
  },
- "fingerprint": "e589f32864d42299",
- "updated": "2026-12-08"
+ "fingerprint": "e203e7aa977fdc01",
+ "updated": "2026-12-10"
 }

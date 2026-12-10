@@ -1,0 +1,830 @@
+{
+ "slug": "panthi",
+ "name": "Panthi",
+ "pack_version": "e2",
+ "built_at": "2026-12-10T02:10:10Z",
+ "researched_at": "2026-12-10T00:42:12Z",
+ "qc_score": 9.25,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A master Chhattisgarhi folk dancer demonstrating both spiritual reverence and acrobatic precision.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Panthi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Panthi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Rhythms of Purity: The Panthi Dancers of Chhattisgarh",
+     "This is Panthi. 20th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Panthi · India · 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore",
+    "needs": [
+     "origins_and_history"
+    ]
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore",
+    "needs": [
+     "occasions_and_meaning"
+    ]
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Jaitkhamb Circle, Human Pyramid."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Concentric circular path evolving into stacked spatial pyramids"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Listen for the mandar, dholak, jhanjh.",
+     "The pulse is 4/4 at about 90 beats a minute.",
+     "A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Accelerating rhythmic pattern driven by mandar drum beats"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures",
+     "lineage"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Circular stepping pattern synchronized with percussion",
+     "Dynamic torso bends with arm extensions",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how male devotional dancers in Chhattisgarh blend sacred singing, intense percussion, and high-flying human pyramids.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic circular stepping and cymbal-clap rhythm",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic circular stepping and cymbal-clap rhythm.",
+      "Level: Beginner. Difficulty of the dance overall: advanced.",
+      "Your instructor: A master Chhattisgarhi folk dancer demonstrating both spiritual reverence and acrobatic precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright dynamic posture with quick ground contacts and chest-open extensions",
+      "Symmetrical arm swings reaching upward during rhythmic climaxes",
+      "Flexible torso flexing forward and sideways in sync with drum beats"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Circular stepping pattern synchronized with percussion",
+      "Step 2: Dynamic torso bends with arm extensions",
+      "Footwork from the sources: Rhythmic stepping shifting into fast leaps and high-knee lifts",
+      "Drill: 4-count basic circle step"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Rapid spin and leap into tight circular alignment",
+      "Step 4: Human pyramid base assembly and climbing technique",
+      "Drill: Torso dip in unison with drum beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Uncoordinated pyramid climbing without proper base support."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats.",
+      "For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic circular stepping and cymbal-clap rhythm.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute rapid spin transitions and high-knee leaps",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute rapid spin transitions and high-knee leaps.",
+      "Level: Intermediate. Difficulty of the dance overall: advanced.",
+      "Your instructor: A master Chhattisgarhi folk dancer demonstrating both spiritual reverence and acrobatic precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright dynamic posture with quick ground contacts and chest-open extensions",
+      "Symmetrical arm swings reaching upward during rhythmic climaxes",
+      "Flexible torso flexing forward and sideways in sync with drum beats"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Circular stepping pattern synchronized with percussion",
+      "Step 2: Dynamic torso bends with arm extensions",
+      "Drill: Spin-to-leap rhythm drill"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Rapid spin and leap into tight circular alignment",
+      "Step 4: Human pyramid base assembly and climbing technique",
+      "Jaitkhamb Circle: Group circular movement surrounding the central pole while singing.",
+      "Human Pyramid: Multi-tiered structural balance formed by dancers locking shoulders and climbing.",
+      "Drill: Accelerated footwork combinations"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Uncoordinated pyramid climbing without proper base support."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats.",
+      "For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Concentric circular path evolving into stacked spatial pyramids"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute rapid spin transitions and high-knee leaps.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Safely build base support for group acrobatic structures",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Safely build base support for group acrobatic structures.",
+      "Level: Advanced. Difficulty of the dance overall: advanced.",
+      "Your instructor: A master Chhattisgarhi folk dancer demonstrating both spiritual reverence and acrobatic precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright dynamic posture with quick ground contacts and chest-open extensions",
+      "Symmetrical arm swings reaching upward during rhythmic climaxes",
+      "Flexible torso flexing forward and sideways in sync with drum beats"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Rapid spin and leap into tight circular alignment",
+      "Step 2: Human pyramid base assembly and climbing technique",
+      "Drill: Base-tier shoulder lock stance"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Jaitkhamb Circle: Group circular movement surrounding the central pole while singing.",
+      "Human Pyramid: Multi-tiered structural balance formed by dancers locking shoulders and climbing.",
+      "Drill: Second-tier climbing and balance entry"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Uncoordinated pyramid climbing without proper base support."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats. · For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated rhythmic arm movements and chest taps mimicking drum beats.",
+      "For children: Follow-the-leader circular movement game accelerating to a gentle freeze pose."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Concentric circular path evolving into stacked spatial pyramids"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Safely build base support for group acrobatic structures.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 90,
+  "meter": "4/4",
+  "rhythm_pattern": "Accelerating rhythmic pattern driven by mandar drum beats",
+  "instruments": [
+   "mandar",
+   "dholak",
+   "jhanjh"
+  ],
+  "vocal_style": "Call-and-response devotional singing (Panthi geet)",
+  "musical_form": "Strophic devotional song escalating in tempo",
+  "mood": [
+   "devotional",
+   "energetic",
+   "ecstatic",
+   "rhythmic"
+  ],
+  "sound_description": "A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Panthi (India). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Accelerating rhythmic pattern driven by mandar drum beats. Instruments: mandar, dholak, jhanjh. Vocal style: Call-and-response devotional singing (Panthi geet). Form: Strophic devotional song escalating in tempo. Mood: devotional, energetic, ecstatic, rhythmic. It should sound like this: A driving rhythmic landscape dominated by traditional percussion and brass cymbals, accompanied by unison devotional singing that continuously accelerates in speed. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 62
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 90
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APainting_of_bhagat_Kabir_%28seated_near_the_centre_of_the_frame%29%2C_his_son_Kamal_%28fly-whisk_attendant%3B_standing_to_the_right%29%2C_and_two_of_his_disciples_Surat_Gopal_%28seated_left%29_and_Dharam_Das_%28seated_right%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APainting_of_a_Kabirpanthi_from_a_folio_of_a_manuscript_of_the_Silsilah-i-Jogiyan%2C_ca.1800.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKabir_panth.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Painting_of_bhagat_Kabir_%28seated_near_the_centre_of_the_frame%29%2C_his_son_Kamal_%28fly-whisk_attendant%3B_standing_to_the_right%29%2C_and_two_of_his_disciples_Surat_Gopal_%28seated_left%29_and_Dharam_Das_%28seated_right%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/82/Painting_of_bhagat_Kabir_%28seated_near_the_centre_of_the_frame%29%2C_his_son_Kamal_%28fly-whisk_attendant%3B_standing_to_the_right%29%2C_and_two_of_his_disciples_Surat_Gopal_%28seated_left%29_and_Dharam_Das_%28seated_right%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APainting_of_bhagat_Kabir_%28seated_near_the_centre_of_the_frame%29%2C_his_son_Kamal_%28fly-whisk_attendant%3B_standing_to_the_right%29%2C_and_two_of_his_disciples_Surat_Gopal_%28seated_left%29_and_Dharam_Das_%28seated_right%29.jpg",
+    "description": "Painting of bhagat Kabir (seated near the centre of the frame), his son Kamal (fly-whisk attendant; standing to the right), and two of his disciples kneeling at the left, them namely being Surat Gopal (kneeling left) and Dharam Das (kneeling right) [alt. rendered as 'Dharamdas' with no space]. The artwork was located at the Kabir Chaura at Banaras (Varanasi). Photographed in the early 1900's.\nAn i"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Painting_of_a_Kabirpanthi_from_a_folio_of_a_manuscript_of_the_Silsilah-i-Jogiyan%2C_ca.1800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/86/Painting_of_a_Kabirpanthi_from_a_folio_of_a_manuscript_of_the_Silsilah-i-Jogiyan%2C_ca.1800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Sital Singh / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APainting_of_a_Kabirpanthi_from_a_folio_of_a_manuscript_of_the_Silsilah-i-Jogiyan%2C_ca.1800.jpg",
+    "description": "Painting of a Kabirpanthi [Kabir Panthi/Kabirpanth/Kabir Panthi] from a folio of a manuscript of the Silsilah-i-Jogiyan, ca.1800.\na Persian account of 48 different ascetic orders in Benares (Varanasi), commissioned in 1800 by the accountant of the Raja of Benares. It includes three depictions of different kinds of \"Nanakshahis\" (Sikhs).\nSpecifically found in a section of the manuscript on \"The six"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Kabir_panth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Kabir_panth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jitendra pl / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKabir_panth.jpg",
+    "description": "A prominent pilgrimage site of Kabirpanth — Kabir Dharmanagar, Damakheda (District Baloda Bazar), showcasing a grand complex that reflects devotion, spiritual heritage, and the legacy of Kabir tradition."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "White dhotis against red earth ground",
+   "Tall Jaitkhamb flag reaching into the sky",
+   "Rapidly spinning feet kicking up dust",
+   "Hands clasped atop human pyramids"
+  ],
+  "costume_notes": null,
+  "setting_notes": null,
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "249 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 249,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "let's go",
+   "5-6-7-8",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "1 2 3 4 5 6",
+   "step by step",
+   "kanan",
+   "kiri"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage",
+  "the origins & history section",
+  "the occasions & meaning section",
+  "the how-it-is-danced section",
+  "the music & instruments section",
+  "the costume & setting section",
+  "notable figures",
+  "lineage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kabir_panth",
+  "https://www.wikidata.org/wiki/Q6344230",
+  "https://fr.wikipedia.org/wiki/Kabir_panthi"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "9432828cea84ee482ce37e1e6918dd0671b404e3816d59b3298aaf703cb58372",
+ "hero_checked": null
+}

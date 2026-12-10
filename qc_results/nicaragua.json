@@ -1,0 +1,121 @@
+{
+ "slug": "nicaragua",
+ "qc_at": "2026-12-10T01:15:51Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 8.65,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Nicaragua"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "59"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "195"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Catalogued as a dance tradition, Nicaragua is in fact Central America's largest "
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "601"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2160"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": false,
+   "detail": "origins_and_history,notable_figures"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "9"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Nicaragua"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Central America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 1,
+  "is_a_dance": false,
+  "factual_doubt": [],
+  "harm_or_disreferct": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 1,
+  "verdict": "reject",
+  "notes": "The profile correctly identifies that Nicaragua is a country and not a dance tradition, but since it is not a dance, it must be rejected from the dance catalogue."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "sections_filled",
+  "judge_score=8.65",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-10T00:29:44Z"
+}

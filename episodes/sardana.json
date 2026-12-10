@@ -1,0 +1,860 @@
+{
+ "slug": "sardana",
+ "name": "Sardana",
+ "pack_version": "e2",
+ "built_at": "2026-12-10T02:10:10Z",
+ "researched_at": "2026-12-10T01:08:52Z",
+ "qc_score": 9.65,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Sardana",
+   "sardana llarga",
+   "sardana curta",
+   "Catalan circle dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Sardana",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Forbidden Circle",
+     "This is Sardana. 19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (nIsaK53Nqug)",
+     "Title card: Sardana · Spain · 19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "While legends link the dance to Ancient Greece or 16th-century prohibitions in Olot, the modern sardana llarga was an 'invented tradition' of the 19th-century Renaixença.",
+     "It was developed in the Empordà region by Andreu Toron, Miquel Pardàs, and Pep Ventura to stabilize cultural anchors during rapid industrial change.",
+     "By 1860, it had spread to Barcelona, eventually becoming a national myth promoted by poets like Joan Maragall."
+    ],
+    "on_screen": [
+     "Map: Spain · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Sardanes are performed at 'aplecs' (festivals) and 'ballades' (brief public dances), often on Sunday mornings outside churches.",
+     "It represents Catalan values of harmony and democracy.",
+     "In 2010, it was added to the Catàleg del Patrimoni Festiu de Catalunya as a festivity of national interest.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Sardana in Barcelona 2026-06-23.webm (https://upload.wikimedia.org/wikipedia/commons/c/c3/Sardana_in_Barcelona_2026-06-23.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers join hands in a circle, facing inward.",
+     "The dance alternates between 'curts' (short steps) with arms down and 'llargs' (long steps) with arms at shoulder level.",
+     "Steps are taken sideways, alternating direction.",
+     "Watch for Curts, Llargs, Cop final."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (nIsaK53Nqug)",
+     "Captions name each signature move as it appears",
+     "Formation: Closed circle (rotllana). Circles may split if they become too large."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is played by a cobla, an 11-person band featuring 12 instruments: one flabiol and tamborí (played by one person), two tibles, two tenores, two trumpets, two fiscorns, one trombone, and one double bass.",
+     "The tenora and tible provide the signature sharp, double-reed sound of the genre.",
+     "Listen for the tenora, tible, flabiol, tamborí.",
+     "The pulse is 6/8 at about 100 beats a minute.",
+     "A bright, piercing woodwind melody led by the tenora, supported by a brassy volume and the constant, high-pitched chirping of the flabiol and the steady tap of the tamborí."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: La Santa Espina — Enric Morera; Toc d'Oració — Pep Ventura",
+     "Waveform or rhythm-pattern graphic: Dactyl rhythm (long-short-short) in the llargs section"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Most social dancing occurs in everyday clothes.",
+     "For exhibitions, men wear the barretina (red cap), faixa (waist sash), and white shirt, while women wear hairnets (xarxa).",
+     "The traditional footwear is the espardenya, a flexible shoe made of esparto grass with fabric strips tied around the ankle, though trainers are now common."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Josep Maria 'Pep' Ventura (1817–1875) is the primary architect of the modern cobla and rhythm.",
+     "Enric Morera composed 'La Santa Espina', a patriotic anthem.",
+     "The 'empordanesa' and 'selvatana' are the two primary styles of marking steps.",
+     "The sardana evolved from the 'contrapàs', a religious dance, and the 'sardana curta'."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Sardana is parent of Contrapàs: A religious dance that preceded the sardana and influenced its step structure.",
+     "Sardana is parent of Sardana Curta: The historical 24-measure version of the dance before the 19th-century modernization."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Join hands in a circle, alternating men and women",
+     "Curts: Point-step-step-cross to the right with arms down",
+     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 19th-century village dance became the ultimate symbol of Catalan resistance and democratic unity.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the Curts",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the Curts.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and concentrated; serious expression",
+      "Arms down during curts; arms raised to shoulder level during llargs. Hands held throughout.",
+      "Stable and facing the center of the circle."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Dactyl rhythm (long-short-short) in the llargs section.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Join hands in a circle, alternating men and women",
+      "Step 2: Curts: Point-step-step-cross to the right with arms down",
+      "Footwork from the sources: Meticulously counted sideways movements. Curts use a two-measure pattern; Llargs use a four-measure pattern with slight jumps.",
+      "Drill: Holding hands at hip level"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Curts: Point-step-step-cross to the left with arms down",
+      "Step 4: Llargs: Raise arms to shoulder height",
+      "Drill: The point-step-step-cross sequence"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Alternating directions every two measures"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not split a man and his partner when joining; do not break the count as it disrupts the entire circle."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm. · For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm.",
+      "For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the Curts.",
+      "Sardanes are performed at 'aplecs' (festivals) and 'ballades' (brief public dances), often on Sunday mornings outside churches.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Transition to Llargs",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Transition to Llargs.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and concentrated; serious expression",
+      "Arms down during curts; arms raised to shoulder level during llargs. Hands held throughout.",
+      "Stable and facing the center of the circle."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Dactyl rhythm (long-short-short) in the llargs section.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Llargs: Perform four-measure patterns with dactyl rhythms and slight jumps",
+      "Step 2: Cop final: A unified final beat with arms thrown forward",
+      "Drill: Raising arms to shoulder height on the musical cue"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Curts: Short steps performed with arms down in a two-measure pattern.",
+      "Llargs: Long steps performed with arms raised in a four-measure pattern.",
+      "Drill: The four-measure dactyl step"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Adding the slight jump on the beat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not split a man and his partner when joining; do not break the count as it disrupts the entire circle."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm. · For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm.",
+      "For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Closed circle (rotllana). Circles may split if they become too large."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Transition to Llargs.",
+      "Josep Maria 'Pep' Ventura (1817–1875) is the primary architect of the modern cobla and rhythm.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Final Beat",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Final Beat.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned 'sardanista' from a local colla, emphasizing precision, history, and the 'spirit of brotherhood'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and concentrated; serious expression",
+      "Arms down during curts; arms raised to shoulder level during llargs. Hands held throughout.",
+      "Stable and facing the center of the circle."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.",
+      "Rhythm pattern: Dactyl rhythm (long-short-short) in the llargs section.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Llargs: Perform four-measure patterns with dactyl rhythms and slight jumps",
+      "Step 2: Cop final: A unified final beat with arms thrown forward",
+      "Drill: Counting the measures (tiratge)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Cop final: A sudden, unified movement of the arms forward to mark the final note.",
+      "Drill: Executing the contrapunt pause"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The synchronized cop final arm thrust"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Do not split a man and his partner when joining; do not break the count as it disrupts the entire circle."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm. · For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the arm movements (lowered for curts, raised for llargs) while seated, tapping feet to the 6/8 rhythm.",
+      "For children: The 'Bag in the Middle' game: children must place an object in the center and join the circle without breaking the rhythm."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Closed circle (rotllana). Circles may split if they become too large."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Final Beat.",
+      "The sardana evolved from the 'contrapàs', a religious dance, and the 'sardana curta'.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 100,
+  "meter": "6/8",
+  "rhythm_pattern": "Dactyl rhythm (long-short-short) in the llargs section",
+  "instruments": [
+   "tenora",
+   "tible",
+   "flabiol",
+   "tamborí",
+   "trumpet",
+   "fiscorn",
+   "trombone",
+   "double bass"
+  ],
+  "vocal_style": "Primarily instrumental for dancing; some versions have choral parts",
+  "musical_form": "Introit, followed by alternating sections of curts and llargs, ending with a contrapunt and cop final",
+  "mood": [
+   "solemn",
+   "disciplined",
+   "lyrical",
+   "communal"
+  ],
+  "sound_description": "A bright, piercing woodwind melody led by the tenora, supported by a brassy volume and the constant, high-pitched chirping of the flabiol and the steady tap of the tamborí.",
+  "listen_before_composing": [
+   "La Santa Espina — Enric Morera",
+   "Toc d'Oració — Pep Ventura"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Sardana (Spain). Meter 6/8. Tempo about 100 bpm. Rhythm pattern: Dactyl rhythm (long-short-short) in the llargs section. Instruments: tenora, tible, flabiol, tamborí, trumpet, fiscorn, trombone, double bass. Vocal style: Primarily instrumental for dancing; some versions have choral parts. Form: Introit, followed by alternating sections of curts and llargs, ending with a contrapunt and cop final. Mood: solemn, disciplined, lyrical, communal. It should sound like this: A bright, piercing woodwind melody led by the tenora, supported by a brassy volume and the constant, high-pitched chirping of the flabiol and the steady tap of the tamborí. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 70
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 100
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "nIsaK53Nqug",
+   "checked_by_vision_model": true,
+   "title": "El Testament d'Amelia"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Most social dancing occurs in everyday clothes. For exhibitions, men wear the barretina (red cap), faixa (waist sash), and white shirt, while women wear hairnets (xarxa). The traditional footwear is the espardenya, a flexible shoe made of esparto grass with fabric strips tied around the ankle, though trainers are now common.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A%27Festa_major%27_La_Massana_2005.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AAjuntament_d%27Hostalets_de_Pierola_i_sardanes.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A079_Sardanes_a_la_pla%C3%A7a_Major_%28Llan%C3%A7%C3%A0%29.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%27Festa_major%27_La_Massana_2005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%27Festa_major%27_La_Massana_2005.JPG/1280px-%27Festa_major%27_La_Massana_2005.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Belgian man / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%27Festa_major%27_La_Massana_2005.JPG",
+    "description": "'Festa major' in La Massana (2005), Andorra"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ajuntament_d%27Hostalets_de_Pierola_i_sardanes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ajuntament_d%27Hostalets_de_Pierola_i_sardanes.jpg/1280px-Ajuntament_d%27Hostalets_de_Pierola_i_sardanes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Els Hostalets de Pierola / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAjuntament_d%27Hostalets_de_Pierola_i_sardanes.jpg",
+    "description": "Sardanes a la plaça Cal Figueres, davant l'ajuntament d'Els Hostalets de Pierola"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/079_Sardanes_a_la_pla%C3%A7a_Major_%28Llan%C3%A7%C3%A0%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/079_Sardanes_a_la_pla%C3%A7a_Major_%28Llan%C3%A7%C3%A0%29.JPG/1280px-079_Sardanes_a_la_pla%C3%A7a_Major_%28Llan%C3%A7%C3%A0%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Enfo / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A079_Sardanes_a_la_pla%C3%A7a_Major_%28Llan%C3%A7%C3%A0%29.JPG",
+    "description": "Sardanes a la plaça Major (Llançà)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/160_Fira_Modernista_de_Terrassa_2026%2C_ballant_sardanes_al_raval_de_Montserrat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/160_Fira_Modernista_de_Terrassa_2026%2C_ballant_sardanes_al_raval_de_Montserrat.jpg/1280px-160_Fira_Modernista_de_Terrassa_2026%2C_ballant_sardanes_al_raval_de_Montserrat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Enric / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A160_Fira_Modernista_de_Terrassa_2026%2C_ballant_sardanes_al_raval_de_Montserrat.jpg",
+    "description": "Fira Modernista de Terrassa 2026, ballant sardanes al raval de Montserrat"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Sardana in Barcelona 2026-06-23.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Sardana_in_Barcelona_2026-06-23.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "Eraevsky / Wikimedia Commons / CC0"
+   }
+  ],
+  "motifs": [
+   "A pile of bags and coats in the center of a sunlit square",
+   "The intricate lacing of espardenyes",
+   "The unique double-reed mouthpiece of the tenora",
+   "Hands clasped tight against a backdrop of Gothic architecture"
+  ],
+  "costume_notes": "Most social dancing occurs in everyday clothes. For exhibitions, men wear the barretina (red cap), faixa (waist sash), and white shirt, while women wear hairnets (xarxa). The traditional footwear is the espardenya, a flexible shoe made of esparto grass with fabric strips tied around the ankle, though trainers are now common.",
+  "setting_notes": "Sardanes are performed at 'aplecs' (festivals) and 'ballades' (brief public dances), often on Sunday mornings outside churches. It represents Catalan values of harmony and democracy. In 2010, it was added to the Catàleg del Patrimoni Festiu de Catalunya as a festivity of national interest.",
+  "map": {
+   "country": "Spain",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "249 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 249,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "let's go",
+   "5-6-7-8",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "1 2 3 4 5 6",
+   "step by step",
+   "kanan",
+   "kiri"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sardana",
+  "https://www.wikidata.org/wiki/Q1413570",
+  "https://es.wikipedia.org/wiki/Sardana",
+  "https://fr.wikipedia.org/wiki/Sardane",
+  "https://pt.wikipedia.org/wiki/Sardana",
+  "https://de.wikipedia.org/wiki/Sardana"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "7af2febdca72ec4c5f497dc9c353d4431ad3bb04188747369739d97cc04be4f0",
+ "hero_checked": "pass"
+}

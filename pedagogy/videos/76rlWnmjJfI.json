@@ -176,5 +176,130 @@
   ],
   "distinctive_method": "Silent tutorial relying exclusively on on-screen text overlays and pop-up tips to guide the learner through each step."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-10T01:40:45Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:29",
+      "name": "Basic hakken (stappen)",
+      "counts": "",
+      "feet": "Lifting legs alternately, kicking forward and backward while hopping on the supporting foot.",
+      "body": "Upright posture, arms relaxed by the sides."
+     },
+     {
+      "t": "1:20",
+      "name": "Het overstapje",
+      "counts": "",
+      "feet": "Crossing feet over one another in a stepping motion.",
+      "body": "Upright posture."
+     },
+     {
+      "t": "2:13",
+      "name": "Voetje tikken",
+      "counts": "",
+      "feet": "Tapping feet alternately on the floor.",
+      "body": "Upright posture."
+     },
+     {
+      "t": "2:35",
+      "name": "De Cripple",
+      "counts": "",
+      "feet": "Limping or dragging foot movement alternating legs.",
+      "body": "Upright posture."
+     },
+     {
+      "t": "3:53",
+      "name": "Gevorderde basis",
+      "counts": "",
+      "feet": "Stepping back, lifting the other foot, and switching legs simultaneously.",
+      "body": "Upright posture."
+     },
+     {
+      "t": "5:37",
+      "name": "Gevorderde move 1 (voet weg trappen)",
+      "counts": "",
+      "feet": "Kicking or pushing foot away to the side or front.",
+      "body": "Upright posture."
+     }
+    ],
+    "pattern": "Basic hakken variations taught progressively from basic steps to advanced variations, repeating each movement pattern as demonstrated.",
+    "cannot_tell": "The exact musical counts and tempo mapping are not spoken or displayed explicitly.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:28",
+      "name": "Basic Hakken",
+      "counts": "",
+      "feet": "Alternate lifting knees and kicking feet forward, weight shifts between feet",
+      "body": "Upright posture, arms relaxed at sides"
+     },
+     {
+      "t": "1:20",
+      "name": "Overstapje",
+      "counts": "",
+      "feet": "Cross one foot over the other, then step to the side",
+      "body": "Upper body remains stable"
+     },
+     {
+      "t": "2:13",
+      "name": "Voetje tikken",
+      "counts": "",
+      "feet": "Lift one foot and tap the toe on the ground, then switch",
+      "body": "Upright"
+     },
+     {
+      "t": "2:35",
+      "name": "Cripple",
+      "counts": "",
+      "feet": "Step and drag the trailing foot",
+      "body": "Slight lean"
+     },
+     {
+      "t": "4:48",
+      "name": "Advanced Step 1",
+      "counts": "",
+      "feet": "Bring foot back, lift other foot, step back with right, left foot forward",
+      "body": "Dynamic movement"
+     },
+     {
+      "t": "5:36",
+      "name": "Advanced Step 2",
+      "counts": "",
+      "feet": "Kick foot forward, then step",
+      "body": "Upright"
+     },
+     {
+      "t": "6:09",
+      "name": "Advanced Step 3",
+      "counts": "",
+      "feet": "Tap right foot against left, step left foot twice to the side, then place behind right foot",
+      "body": "Upright"
+     }
+    ],
+    "pattern": "The steps are individual moves that can be combined into a continuous, rhythmic sequence.",
+    "cannot_tell": "The video does not use specific counts, and the speed varies throughout the tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

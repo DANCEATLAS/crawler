@@ -520,9 +520,86 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "pLFS6jSme44",
+   "url": "https://www.youtube.com/watch?v=pLFS6jSme44",
+   "title": "Cajun Moon - lesson",
+   "channel": "The Cactus Club London",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "en",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Title screen and introduction of Cajun Moon revision."
+    },
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown starting from the back view."
+    },
+    {
+     "t": "1:20",
+     "seconds": 80,
+     "segment": "breakdown",
+     "note": "Demonstration repeated from the front view."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Cajun Moon basic",
+     "description": "Cross, kick, shuffle, grapevine, and kick ball change sequence starting on the left foot."
+    }
+   ],
+   "cues": [
+    "cross kick on the spot",
+    "shuffle forward half turn",
+    "grapevine to the left",
+    "kick ball change"
+   ],
+   "teacher_style": "The teacher provides verbal instructions while demonstrating the footwork from behind and then from the front. The delivery is calm, clear, and direct with step-by-step narration.",
+   "distinctive_method": "A purely spoken walkthrough of footwork without music or counting numbers, relying on descriptive action phrases.",
+   "what_works": [
+    "Clear verbal narration accompanying each foot movement",
+    "Multiple camera angles showing back and front views"
+   ],
+   "what_hinders": [
+    "No music is played during the tutorial"
+   ],
+   "evidence": [
+    {
+     "start_s": 8,
+     "end_s": 22,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates footwork from behind facing away from the camera.",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "upper body posture and weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 124,
+     "end_s": 136,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates the same routine facing the camera.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "upper body posture and weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "5EdMPTg73W8",
@@ -594,6 +671,6 @@
   "polished": false,
   "file": "episodes/cajun-music.json"
  },
- "fingerprint": "13349f765eb0e78c",
- "updated": "2026-12-08"
+ "fingerprint": "2684d01ca087392c",
+ "updated": "2026-12-10"
 }

@@ -62,6 +62,19 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "tutorials": [
+   {
+    "youtube_id": "rPWb_49dOPU",
+    "title": "Bailemos el Gato cuyano (San Luis) - Tutorial 2 de 23",
+    "channel": "Canal Siete",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "chacarera",
    "cueca"
@@ -303,6 +316,115 @@
  },
  "lessons": [
   {
+   "youtube_id": "2i37-yC1d3s",
+   "url": "https://www.youtube.com/watch?v=2i37-yC1d3s",
+   "title": "Bailemos Gato riojano (La Rioja) - Tutorial 3 de 23",
+   "channel": "Canal Siete",
+   "analysed_on": "2026-12-10",
+   "level": "intermediate",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Introduction to Gato Riojano"
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "breakdown",
+     "note": "First figure: Giro (4 compasses)"
+    },
+    {
+     "t": "0:32",
+     "seconds": 32,
+     "segment": "breakdown",
+     "note": "Zapateo y Zarandeo (4 compasses)"
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "Vuelta entera (8 compasses)"
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "breakdown",
+     "note": "Paso básico breakdown"
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "breakdown",
+     "note": "Zapateo breakdown"
+    },
+    {
+     "t": "5:48",
+     "seconds": 348,
+     "segment": "breakdown",
+     "note": "Zarandeo breakdown"
+    },
+    {
+     "t": "7:03",
+     "seconds": 423,
+     "segment": "breakdown",
+     "note": "Castañetas breakdown"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico",
+     "counts": "1-2-3",
+     "description": "Three-movement basic step starting with left foot"
+    },
+    {
+     "name": "Zapateo",
+     "counts": "1-2-3",
+     "description": "Footwork percussion for men"
+    },
+    {
+     "name": "Zarandeo",
+     "counts": "1-2-3-4",
+     "description": "Skirt movement for women forming a diamond shape"
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "punta y quiebra"
+   ],
+   "images": [
+    "forma de rombo"
+   ],
+   "teacher_style": "The instructor explains folk dance steps with structured count breakdowns and counts. Visual overlays complement verbal descriptions of body positions and footwork.",
+   "distinctive_method": "Combining professional full-duo performances with isolated footwork close-ups and instructional voiceovers",
+   "what_works": [
+    "Clear graphic text on screen indicating step names and counts",
+    "Close-ups on feet during instruction"
+   ],
+   "what_hinders": [
+    "Fast transitions between figures"
+   ],
+   "evidence": [
+    {
+     "start_s": 216,
+     "end_s": 225,
+     "topic": "teaching",
+     "observation": "Instructor stands alongside dancer demonstrating basic steps while text overlays display terminology",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "rPWb_49dOPU",
    "url": "https://www.youtube.com/watch?v=rPWb_49dOPU",
    "title": "Bailemos el Gato cuyano (San Luis) - Tutorial 2 de 23",
@@ -431,6 +553,6 @@
   "polished": false,
   "file": "episodes/gato-artform.json"
  },
- "fingerprint": "cbca2895c0d7ca32",
- "updated": "2026-12-08"
+ "fingerprint": "97932199bcf425aa",
+ "updated": "2026-12-10"
 }

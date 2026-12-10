@@ -6,7 +6,7 @@
  "teacher": "VideoLecturesChannel",
  "teacher_key": "videolectureschannel",
  "teacher_score": 4.1,
- "analysed_at": "2026-12-08T00:41:43Z",
+ "analysed_at": "2026-12-10T01:25:24Z",
  "url": "https://www.youtube.com/watch?v=p-B_E3loAto",
  "comments_read": 22,
  "schema": 3,
@@ -16,6 +16,119 @@
   "resolution": "low",
   "human_verified": false
  },
- "status": "failed",
- "attempts": 1
+ "method": {
+  "teacher_system": "The speaker introduces Rudolf Laban's historical context and key figures in movement analysis, then breaks down the four main pillars of Laban Movement Analysis (body, shape, space, and effort) with slide diagrams and conceptual explanations.",
+  "signature": "Connects abstract movement notation and choreography theory directly to everyday human gestures and spatial affinities.",
+  "screen": {
+   "views": [
+    "front",
+    "split_screen"
+   ],
+   "on_screen": [
+    "captions"
+   ],
+   "editing": []
+  },
+  "practices": [],
+  "adaptations": [],
+  "entry_points": [
+   "story_first"
+  ],
+  "pace": {
+   "talk_vs_move": "mostly_talk",
+   "seconds_before_first_movement": null,
+   "pieces_taught": null
+  },
+  "mentor": {
+   "voice": [
+    "calm",
+    "precise",
+    "patient"
+   ],
+   "beliefs": [
+    {
+     "t": "2:12",
+     "belief": "Movement is open and complex, so creating a language around observing and documenting it is essential for understanding.",
+     "about": "how_people_learn"
+    }
+   ],
+   "feelings": [],
+   "moments": [
+    {
+     "t": "0:01",
+     "moment": "opening",
+     "says": "The teacher introduces the concepts of Rudolf Laban to the learners.",
+     "tag": "other"
+    },
+    {
+     "t": "5:19",
+     "moment": "check_in",
+     "says": "The teacher asks the audience to stop him if they have any questions.",
+     "tag": "checks_in"
+    }
+   ]
+  },
+  "learner_voice": {
+   "struggles": [
+    {
+     "theme": "Complex concepts explained in a didactic and clear way",
+     "tag": "other",
+     "count": 2
+    },
+    {
+     "theme": "Confusion about time direction in the dimensional scale",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "Difficulty hearing words clearly at the end of sentences",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "Disagreement with arbitrary assumptions like up is light",
+     "tag": "other",
+     "count": 1
+    }
+   ],
+   "clicked": [
+    {
+     "theme": "Helped understand Laban basics and actor training applications",
+     "tag": "other",
+     "count": 5
+    }
+   ],
+   "requests": [
+    {
+     "theme": "Seeking sources for Chamo movement notation in Korea",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "Asking who Laban's teacher was",
+     "tag": "other",
+     "count": 1
+    }
+   ],
+   "meant": [
+    {
+     "theme": "Expressed deep appreciation and love for the teaching style",
+     "tag": "other",
+     "count": 3
+    }
+   ]
+  },
+  "limits": "The video is an academic lecture on movement theory rather than a physical dance lesson, so no physical exercises or demonstrations by learners are shown."
+ },
+ "kind": "movement_talk",
+ "status": "ok",
+ "attempts": 2,
+ "mentor_look": {
+  "at": "2026-12-10T01:29:46Z",
+  "attempts": 1,
+  "status": "ok",
+  "moments": 2,
+  "beliefs": 0,
+  "feelings": 0
+ }
 }

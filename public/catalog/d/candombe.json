@@ -248,7 +248,8 @@
   },
   "related_slugs": [
    "milonga",
-   "tango"
+   "tango",
+   "murga"
   ]
  },
  "profile": {
@@ -514,29 +515,163 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "' NEGRO' ( Documental Dir Pablo Di Leva, 2016)",
+    "url": "https://archive.org/details/negro-documental-dir-pablo-di-leva-2016",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Negro' indaga las raíces de la cultura del candombe. Tratando de entender el porqué y el cómo del resultado de una cultura que está presente en el paisaje sonoro de la ciudad de Montevideo, como también en el resto de Uruguay. De la mano de figuras referentes del mundo del candombe, entenderemos que",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-08T22:24:05Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "Hw3vGjJHGSc",
+   "url": "https://www.youtube.com/watch?v=Hw3vGjJHGSc",
+   "title": "CANDOMBE PARA EL 25 DE MAYO FÁCIL Y RÁPIDO DE APRENDER!! Ideal para trabajarlo en la escuela",
+   "channel": "Maro Folk",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Welcome and introduction of the channel and group"
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Explanation of grouping the dancers into two lines"
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "breakdown",
+     "note": "Teaching the base movement and estribillo"
+    },
+    {
+     "t": "2:37",
+     "seconds": 157,
+     "segment": "breakdown",
+     "note": "Teaching two rondas formation"
+    },
+    {
+     "t": "3:33",
+     "seconds": 213,
+     "segment": "breakdown",
+     "note": "Adding pair rotation during the ronda"
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "breakdown",
+     "note": "Teaching the encounter step"
+    },
+    {
+     "t": "6:26",
+     "seconds": 386,
+     "segment": "breakdown",
+     "note": "Teaching the street walking figure"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Movimiento base / Estribillo",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Shoulder movements alternating sides while traveling or turning"
+    },
+    {
+     "name": "El encuentro",
+     "counts": "1-2-3-4",
+     "description": "Dancers walk forward and jump up with arms raised together"
+    },
+    {
+     "name": "Recorro la calle",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Dancers travel forward through the space and return to their line"
+    }
+   ],
+   "cues": [
+    "Hombros para un lado, hombros para el otro",
+    "Y giro para un lado y giro para el otro",
+    "Un, dos, tres, ¡salto!"
+   ],
+   "images": [
+    "como si se estuviesen arremangando",
+    "el capitán de la locomotora"
+   ],
+   "teacher_style": "The teacher leads a group in a studio setting, breaking down the routine step by step with spoken instructions. He demonstrates the choreography clearly while interacting with and directing the group of dancers.",
+   "distinctive_method": "Using group roles like 'the locomotive captain' to manage traffic flow during large circular formations.",
+   "what_works": [
+    "Clear visual division of the group into lines and circles",
+    "Repetition of counts and movements with verbal cues"
+   ],
+   "what_hinders": [
+    "The studio is crowded, which can make some spatial transitions harder to see"
+   ],
+   "evidence": [
+    {
+     "start_s": 7,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a group of dancers in a studio, welcoming viewers.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 202,
+     "end_s": 225,
+     "topic": "movement",
+     "observation": "Teacher demonstrates shoulder shifts and turns while counting out loud.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 348,
+     "end_s": 370,
+     "topic": "movement",
+     "observation": "Dancers move into small circles and rotate while others crouch down.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "8NURzPZRNs8",
@@ -596,6 +731,6 @@
   "polished": false,
   "file": "episodes/candombe.json"
  },
- "fingerprint": "55b6e236aaff1f11",
- "updated": "2026-12-08"
+ "fingerprint": "275a875c5d2e460c",
+ "updated": "2026-12-10"
 }

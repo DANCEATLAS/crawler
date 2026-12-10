@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy boots (use light shoes)",
+          "Whips",
+          "High-heeled shoes"
+        ],
+        "counts": "Simplified 1-2, 1-2-3 counts.",
+        "duration_minutes": "15",
+        "game_version": "Follow-the-leader march where the leader chooses a 'macho' pose or a 'graceful' turn."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid spins",
+          "Deep contortions"
+        ],
+        "counts": "Focus on the 1-2 downbeat march.",
+        "seated_version": "Perform the heel strikes and arm movements while seated to maintain the rhythm without the impact of jumping.",
+        "standing_version": "March in place with reduced knee height; use a chair for balance during kicks.",
+        "tempo_and_range": "Reduce tempo by 20%; limit kicks to below knee height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Men carry a hat in the left hand and sometimes a whip in the right; women hold the edges of their skirts",
+      "difficulty": "advanced",
+      "footwork": "Heavy heel strikes for men to activate bells; rhythmic stepping for women",
+      "formation_and_space": "Linear blocks moving forward through streets; large-scale synchronized patterns",
+      "hips_and_torso": "Active hip swaying for women; torso contortions and twists for men during jumps",
+      "levels_and_jumps": "Frequent high jumps and floor-level contortions for men",
+      "partnering": "None; dancers perform in gender-segregated rows",
+      "posture": "Upright and proud; men with chest out, women with slight forward lean during hip movements",
+      "signature_moves": [
+        {
+          "description": "A high, powerful forward kick performed by men to show strength",
+          "name": "The Kick"
+        },
+        {
+          "description": "Stamping the heel to create a synchronized rhythmic chime",
+          "name": "The Bell Strike"
+        }
+      ],
+      "tempo_feel": "Driving and athletic",
+      "what_to_avoid": "Avoid confusing the rhythm with traditional Saya; ensure bells are securely fastened to avoid injury."
+    },
+    "music_profile": {
+      "instruments": [
+        "Trumpets",
+        "Trombones",
+        "Tubas",
+        "Bombo (bass drum)",
+        "Snare drum",
+        "Charango (in folk versions)"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "energetic",
+        "martial",
+        "festive",
+        "triumphant"
+      ],
+      "musical_form": "Intro-Verse-Chorus with frequent brass fanfares",
+      "reference_recordings": [
+        {
+          "artist": "Los Kjarkas",
+          "title": "Llorando se fue"
+        }
+      ],
+      "rhythm_pattern": "Strong downbeat emphasized by drums and boot bells",
+      "sound_description": "A driving, brass-heavy sound with a constant metallic jingle from the dancers' bells, punctuated by sharp drum hits.",
+      "tempo_bpm": "100",
+      "vocal_style": "Choral chanting, often repetitive and high-energy"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Marching step marking the beat with the heel to ring the bells",
+        "High forward kick (men)",
+        "Lateral hip sway with skirt manipulation (women)",
+        "Acrobatic spin or jump (men)",
+        "Coordinated group turn"
+      ],
+      "formation": "Progressive march in separate gender blocks",
+      "level_notes": "Requires high cardiovascular fitness and leg strength for jumps and kicks.",
+      "rhythm": "2/4 martial rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "40d7bddbf878c760715214a6ed966bf9a2ae72c25ac9e7d69a1d0788067b1916",
+  "fingerprint": "56c7fe61611a11242a4d6e00be0061ac434847ac1b96ecd1bfbc3a0c6233f96a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'twist' elements incorporated into the choreography? Evidence needed: https://es.wikipedia.org/wiki/Caporales"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +119,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific differences in footwork between the Paceño and Cochabambino styles? Evidence needed: https://es.wikipedia.org/wiki/Caporales"
     ]
   },
   "id": "atlas:caporales",
@@ -45,8 +131,27 @@
   ],
   "music_options": [],
   "name": "Caporales",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "6b4a6b12b424453f",
+      "next_evidence": "https://es.wikipedia.org/wiki/Caporales",
+      "question": "What are the specific differences in footwork between the Paceño and Cochabambino styles?",
+      "source": "https://es.wikipedia.org/wiki/Caporales",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions three distinct evolutionary stages with different styles, but does not detail the technical footwork changes needed for accurate teaching."
+    },
+    {
+      "domain": "research",
+      "id": "1dce9c7b882247ff",
+      "next_evidence": "https://es.wikipedia.org/wiki/Caporales",
+      "question": "What are the specific 'twist' elements incorporated into the choreography?",
+      "source": "https://es.wikipedia.org/wiki/Caporales",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions the Estrada Pacheco brothers incorporated elements of the American twist, which would affect the hip and foot mechanics."
+    }
+  ],
+  "research_file": "research_results/caporales.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +162,11 @@
   },
   "slug": "caporales",
   "sources": [
-    "https://en.wikipedia.org/wiki/Caporales"
+    "https://en.wikipedia.org/wiki/Caporales",
+    "https://www.wikidata.org/wiki/Q536422",
+    "https://es.wikipedia.org/wiki/Caporales",
+    "https://pt.wikipedia.org/wiki/Caporales",
+    "https://it.wikipedia.org/wiki/Caporales"
   ],
   "state": "researching",
   "video_evidence": [

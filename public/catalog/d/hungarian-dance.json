@@ -36,13 +36,13 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hungarian_folk_dance",
   "wikidata_qid": "Q1162469",
   "unesco": false,
-  "hero_video_youtube_id": "ynCEvFaJCZg",
+  "hero_video_youtube_id": "BRbt4s9aU40",
   "video_stack": [
    {
-    "youtube_id": "ynCEvFaJCZg",
+    "youtube_id": "BRbt4s9aU40",
     "role": "hero",
-    "title": "Gustavo Dudamel - Hungarian Dance No. 5 - Brahms",
-    "channel": "medici.tv",
+    "title": "Hungary 🇭🇺 • A Dance Medley! (World Dance Series: ep14) Magyar néptánc",
+    "channel": "Vasílis Petropoulos",
     "hd": true
    }
   ],
@@ -130,7 +130,7 @@
   "hero_source": "crawler:qc_failed_pending_recrawl",
   "hero_qc": {
    "verdict": "fail",
-   "checked_at": "2026-12-08T22:39:14Z",
+   "checked_at": "2026-12-10T01:21:56Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -443,24 +443,137 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "tsFkzHUQStg",
+   "url": "https://www.youtube.com/watch?v=tsFkzHUQStg",
+   "title": "Hungarian Dance - Step by step.m4v",
+   "channel": "uongchau",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Teacher introduces the music and region."
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "context",
+     "note": "Demonstration of traditional dress."
+    },
+    {
+     "t": "3:22",
+     "seconds": 202,
+     "segment": "breakdown",
+     "note": "Step-by-step demonstration of Csardas steps."
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "follow_along",
+     "note": "Full dance demonstration with partner."
+    },
+    {
+     "t": "5:21",
+     "seconds": 321,
+     "segment": "breakdown",
+     "note": "Individual steps broken down with on-screen titles."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Single Csardas",
+     "counts": "1-2",
+     "description": "Single step side to side."
+    },
+    {
+     "name": "Double Csardas",
+     "counts": "1-4",
+     "description": "Two steps to the side with knee bending."
+    },
+    {
+     "name": "Click Heels",
+     "counts": "1-2",
+     "description": "Clicking heels together."
+    },
+    {
+     "name": "Skipping Step",
+     "counts": "1-2",
+     "description": "Skipping step in place."
+    },
+    {
+     "name": "Forward skipping step",
+     "counts": "1-2",
+     "description": "Skipping forward."
+    }
+   ],
+   "cues": [
+    "firm arms"
+   ],
+   "teacher_style": "The instructor explains the cultural background and rhythm of the steps before demonstrating them. He alternates between talking to the camera and showing movements with a partner.",
+   "distinctive_method": "Integrating historical context and costume explanation into the dance steps",
+   "what_works": [
+    "Clear on-screen titles for each step",
+    "Demonstration with a partner"
+   ],
+   "what_hinders": [
+    "Lack of verbal counts during breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher talking to the camera while holding a fiddle bow",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 145,
+     "topic": "teaching",
+     "observation": "Man in white shirt gesturing next to a woman in traditional costume",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 348,
+     "end_s": 365,
+     "topic": "movement",
+     "observation": "Couple holding hands and stepping side to side with knee bends",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -470,6 +583,6 @@
   "polished": false,
   "file": "episodes/hungarian-dance.json"
  },
- "fingerprint": "65489e9e071d2a42",
- "updated": "2026-12-08"
+ "fingerprint": "a003f01a911c7ee8",
+ "updated": "2026-12-10"
 }

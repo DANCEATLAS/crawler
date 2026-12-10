@@ -1,6 +1,6 @@
 # Mwinoghe — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections; what to avoid / common mistakes
 
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: Mwinoghe is a relatively recent dance derived from a ceremonial dance of the neighbouring Karonga district called Indingala.
 NARRATION: It is performed among three ethnic communities in northern Malawi: the Sukwa, Ndali, and Bandya.
 ON SCREEN: Map: Malawi · Africa
-ON SCREEN: Image 1 with attribution
+ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -50,7 +50,7 @@ NEEDS: tempo, meter
 
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Performed at social gatherings, days of national significance, and annual independence celebrations where people from all walks of life gather to watch.
-ON SCREEN: Image gallery: 1 licensed images with attribution
+ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -296,7 +296,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 1 licensed — National Archives of Malawi / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
+Images: 0 licensed
 Footage: MISSING
 Motifs: Two parallel rows of dancers facing each other, Drummers playing the three traditional drums, Performers executing torso twists and elaborate steps
 Costume notes: Performed at social gatherings, days of national significance, and annual independence celebrations where people from all walks of life gather to watch.
@@ -305,9 +305,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
+Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
 
 Sources (4): https://en.wikipedia.org/wiki/Sukwa_people; https://www.wikidata.org/wiki/Q112632059; https://fr.wikipedia.org/wiki/Mwinoghe; https://ich.unesco.org/en/RL/01293

@@ -43,6 +43,23 @@
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Limbo_(dance)",
   "unesco": false,
+  "hero_video_youtube_id": "pkROlqVj1HM",
+  "video_stack": [
+   {
+    "youtube_id": "pkROlqVj1HM",
+    "role": "hero",
+    "title": "North west Laventille dance group ,Limbo we thing",
+    "channel": "universoul4dance",
+    "hd": false
+   },
+   {
+    "youtube_id": "mfs-awjEWDo",
+    "role": "rendition",
+    "title": "Shemika Charles  Limbo Queen Amazes The AGT Judges   America's Got Talent 2017",
+    "channel": "Total T.V and Movies",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "schema_version": "imgsig-v1",
    "status": "pending",
@@ -96,11 +113,27 @@
    }
   ],
   "_is_sacred": false,
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T01:22:17Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-10T01:23:45Z",
+   "soft_fail": [
+    "hd"
+   ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "9YeUWCLG5WA",
+    "title": "Limbo lessons for Geoff Kirbyson",
+    "channel": "WinnipegFreePress",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "calypso",
    "soca",
@@ -109,6 +142,53 @@
    "cuban-rumba"
   ]
  },
- "fingerprint": "0782ae23178d1235",
- "updated": "2026-12-08"
+ "performances": [
+  {
+   "youtube_id": "pkROlqVj1HM",
+   "url": "https://www.youtube.com/watch?v=pkROlqVj1HM",
+   "analysed_on": "2026-12-10",
+   "observation": {
+    "setting": "outdoor or tented stage performance at night with theatrical lighting, smoke effects, and a seated audience visible in the background",
+    "dancers": "mixed group of approximately 10 to 12 male and female dancers",
+    "formation_and_space": "dancers move in lines, semi-circles, and individual turns across the stage space, passing beneath limbo bars",
+    "posture": "upright during high-energy steps and deep extreme backbends while passing under bars",
+    "footwork": "fast rhythmic stepping, hopping, and shuffling on the balls of the feet in sync with percussion beats; precise foot placement when balancing or shuffling under low bars cannot be fully discerned in lower-res shots",
+    "arms_and_hands": "arms held high, extended outwards, or used to balance during backbends; some dancers hold bottles or balanced objects on their heads",
+    "hips_and_torso": "frequent hip shakes, torso isolations, and extreme backward spinal bends",
+    "partnering": "group coordination around limbo bars; no direct physical partnering holds other than group support and holding props",
+    "levels_jumps_turns": "frequent jumps, leaps, deep crouching limbo passes close to the floor, and turns",
+    "costume_and_props": "red and white carnival-style performance costumes with fringe, feathered headpieces, wristbands; props include limbo bars and a bar with flames",
+    "cannot_infer": "exact footwork details during rapid group sequences and low-light smoke-filled segments are obscured by video resolution and camera motion",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion",
+      "metal percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 52,
+      "end_s": 57,
+      "what": "dancers line up side-by-side performing simultaneous deep backbends under a low horizontal bar"
+     },
+     {
+      "start_s": 240,
+      "end_s": 256,
+      "what": "solo dancer passing underneath a low bar with arms spread wide while bending backwards close to the floor"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "39068ca609b7dd6b",
+ "updated": "2026-12-10"
 }

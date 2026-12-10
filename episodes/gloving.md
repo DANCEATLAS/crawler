@@ -1,6 +1,6 @@
 # Gloving — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -350,7 +350,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: start off with your hands fingers facing out; pivot over and under; fan that way; put your elbows up; l-shaped sort of tut; roll it outwards; close it; bend your wrist as far back as possible; pinky out; index out; open one hand; close
+Cues: l-shaped sort of tut; roll it outwards; close it; bend your wrist as far back as possible; pinky out; index out; open one hand; close; reverse; start off with your hands fingers facing out; pivot over and under; fan that way
 Common mistakes the studied teachers name: not bending wrists back 90 degrees, resulting in smaller circles and sloppy illusions; having palms facing outward to the sides instead of directly toward the viewer receiving the light show; rushing the finger rolls before building muscle memory; relying on tilting the hands instead of clean finger motion
 
 Sources (2): https://en.wikipedia.org/wiki/Gloving; https://www.wikidata.org/wiki/Q19571960

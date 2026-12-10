@@ -452,27 +452,127 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "zzgF-D0CO6g",
+   "url": "https://www.youtube.com/watch?v=zzgF-D0CO6g",
+   "title": "Curso: Aprende a Bailar Sevillanas con Pilar Astola: Introducción y 1º pasos.",
+   "channel": "Pilar Astola",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3 / and-1-and-2 / five times",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Introduction to sevillanas and dance background"
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "Breakdown of the first common step: paseíllo"
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "breakdown",
+     "note": "Breakdown of the second common step: pasada"
+    },
+    {
+     "t": "2:53",
+     "seconds": 173,
+     "segment": "breakdown",
+     "note": "Breakdown of the third common step: vuelta"
+    },
+    {
+     "t": "3:38",
+     "seconds": 218,
+     "segment": "layering",
+     "note": "Adding arm movements to the three steps"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pasada",
+     "counts": "1-2-3",
+     "description": "Step forward with left foot, step forward with right foot, lift left foot with toe pointed, step forward with left, right, left foot; Hands on hips, turn 180 degrees",
+     "t": "1:58",
+     "seconds": 118
+    },
+    {
+     "name": "paseíllo",
+     "counts": "left foot start",
+     "description": "Initial walking step with cross and toe lift"
+    },
+    {
+     "name": "vuelta",
+     "counts": "left to right",
+     "description": "Turn step rotating the body"
+    }
+   ],
+   "cues": [
+    "pie izquierdo",
+    "arriba puntita abajo",
+    "golpe",
+    "cambio"
+   ],
+   "teacher_style": "Pilar Astola teaches with enthusiastic encouragement, breaking down movements clearly from footwork to arm placement. She speaks directly to the camera with positive reinforcement, then demonstrates each step in detail.",
+   "distinctive_method": "Separates the instruction of footwork entirely from arm placement before combining them.",
+   "what_works": [
+    "Clear separation of footwork and arm work",
+    "Close-up camera angles on feet"
+   ],
+   "what_hinders": [
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 54,
+     "end_s": 58,
+     "topic": "movement",
+     "observation": "Instructor demonstrates foot placement closely.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution under shoes",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 28,
+    "to_s": 508,
+    "asked_on": "2026-12-10",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "f1RscbZqSYw",
@@ -537,6 +637,6 @@
   "polished": false,
   "file": "episodes/sevillanas.json"
  },
- "fingerprint": "7dea3276d7ebc91f",
- "updated": "2026-12-06"
+ "fingerprint": "37c925af8100191a",
+ "updated": "2026-12-10"
 }

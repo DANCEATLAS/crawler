@@ -1,6 +1,6 @@
 # Pizzica — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed reference footage
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Frontal bounce: Maintain a rhythmic bounce in place following
 NARRATION: Step 2: The Giro: Rotate around the partner or in a small individual circle.
 NARRATION: Footwork from the sources: Small, rapid steps that sync with the tamburello triplets; often involves a light hopping motion.
 NARRATION: Drill: Clapping the 6/8 tamburello pattern
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -191,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: The Duel: For male dancers, use fingers to simulate knife-fighting movements.
 NARRATION: Drill: Maintaining eye contact while circling a partner
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -264,7 +264,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Mimetic gesture: Incorporate playful or erotic gestures if familiar with the partner.
 NARRATION: Step 2: The Duel: For male dancers, use fingers to simulate knife-fighting movements.
 NARRATION: Drill: Increasing step speed to match the violin
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (5): https://en.wikipedia.org/wiki/Pizzica; https://www.wikidata.org/wiki/Q2036172; https://it.wikipedia.org/wiki/Pizzica; https://fr.wikipedia.org/wiki/Pizzica; https://de.wikipedia.org/wiki/Pizzica

@@ -1,6 +1,6 @@
 # Salsa — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward on left foot on count 1
 NARRATION: Transfer weight in place to right foot on count 2
-NARRATION: Count it: 1-2-3-5-6-7.
+NARRATION: Count it: 1-2-3, 5-6-7.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-5-6-7. The meter is 4/4.
+NARRATION: Count: 1-2-3, 5-6-7. The meter is 4/4.
 NARRATION: Rhythm pattern: Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Solo weight shifts on counts 1-2-3, pause 4, 5-6-7, pause 8
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot back next to right foot on count 3
@@ -133,7 +133,7 @@ NARRATION: Step 4: Pause on count 4
 NARRATION: Drill: Isolating hip motion while maintaining level shoulders
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,16 +146,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Bouncing the upper torso up and down during steps, losing connection in the frame, or stepping through the beat 4/8 pauses
-NARRATION: Teachers of this dance warn against: lifting up feet on counts instead of transferring weight on the ball of the foot
 NARRATION: Teachers of this dance warn against: not shifting weight
 NARRATION: Teachers of this dance warn against: looking down at feet
+NARRATION: Teachers of this dance warn against: feeling robotic
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-5-6-7.
+NARRATION: Count-in: 1-2-3, 5-6-7.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 190 bpm
@@ -186,7 +186,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-5-6-7. The meter is 4/4.
+NARRATION: Count: 1-2-3, 5-6-7. The meter is 4/4.
 NARRATION: Rhythm pattern: Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -200,7 +200,7 @@ NARRATION: Drill: Leader slot step-out drill on counts 1-2-3
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step right foot forward next to left foot on count 7
@@ -211,7 +211,7 @@ NARRATION: Drill: Follower linear forward walk on counts 5-6-7
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,16 +224,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Bouncing the upper torso up and down during steps, losing connection in the frame, or stepping through the beat 4/8 pauses
-NARRATION: Teachers of this dance warn against: lifting up feet on counts instead of transferring weight on the ball of the foot
 NARRATION: Teachers of this dance warn against: not shifting weight
 NARRATION: Teachers of this dance warn against: looking down at feet
+NARRATION: Teachers of this dance warn against: feeling robotic
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-5-6-7.
+NARRATION: Count-in: 1-2-3, 5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear slot (New York / Los Angeles style) where partners swap places, or circular orbit (Cuban Casino / Salsa Caleña)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 190 bpm
@@ -264,7 +264,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-5-6-7. The meter is 4/4.
+NARRATION: Count: 1-2-3, 5-6-7. The meter is 4/4.
 NARRATION: Rhythm pattern: Three weight-shifting steps per 4-beat measure structured over an 8-beat phrase, synchronized to the clave rhythm and bass tumbao.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -278,7 +278,7 @@ NARRATION: Drill: Double right-turn turn patterns in open hold
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Repique: Rapid skipping and foot-tapping footwork characteristic of Colombian salsa caleña.
@@ -286,7 +286,7 @@ NARRATION: Drill: Syncopated shine footwork drill (pasitos)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-5-6-7 · repetitions: 3
+COUNTS: 1-2-3, 5-6-7 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,16 +299,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Bouncing the upper torso up and down during steps, losing connection in the frame, or stepping through the beat 4/8 pauses
-NARRATION: Teachers of this dance warn against: lifting up feet on counts instead of transferring weight on the ball of the foot
 NARRATION: Teachers of this dance warn against: not shifting weight
 NARRATION: Teachers of this dance warn against: looking down at feet
+NARRATION: Teachers of this dance warn against: feeling robotic
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform basic weight shifts using alternating foot taps on counts 1-2-3 and 5-6-7 from a sturdy chair, maintaining upper torso posture. · For children: Salsa Freeze Game: Dance basic steps and solo shines, freezing in place on beat 4 and beat 8 pauses when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-5-6-7.
+NARRATION: Count-in: 1-2-3, 5-6-7.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Linear slot (New York / Los Angeles style) where partners swap places, or circular orbit (Cuban Casino / Salsa Caleña)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 190 bpm
@@ -346,9 +346,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-5-6-7
+Counting: 1-2-3, 5-6-7
 Demonstration: views used by most teachers: back, side, front; tempo progression: slow → full; repetitions per step: about 3
-Cues: one two three five six seven; forward on one back on five; left right left; right left right; shift your weight; hands above the waist
-Common mistakes the studied teachers name: lifting up feet on counts instead of transferring weight on the ball of the foot; not shifting weight; looking down at feet; feeling robotic
+Cues: left right left; right left right; shift your weight; hands above the waist; one two three five six seven; forward on one back on five
+Common mistakes the studied teachers name: not shifting weight; looking down at feet; feeling robotic; lifting up feet on counts instead of transferring weight on the ball of the foot
 
 Sources (5): https://en.wikipedia.org/wiki/Salsa_(dance); https://www.wikidata.org/wiki/Q189825; https://es.wikipedia.org/wiki/Salsa_(baile); https://de.wikipedia.org/wiki/Salsa_(Tanz); https://it.wikipedia.org/wiki/Salsa_(danza)

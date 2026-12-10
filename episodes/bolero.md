@@ -1,6 +1,6 @@
 # Bolero — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -337,6 +337,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 19 tutorial(s) of the latin-caribbean family studied · videos studied: 19
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
+Cues: left right left; right left right; shift your weight; hands above the waist; one two three tap five six seven tap; one two three four five six seven eight; abre cierra abre tap; ancho de tus hombros; lado a lado siempre; march on the spot; walk forward; do it again
 
 Sources (9): https://en.wikipedia.org/wiki/Bolero; https://www.wikidata.org/wiki/Q15830404; https://es.wikipedia.org/wiki/Bolero; https://fr.wikipedia.org/wiki/Boléro_cubain; https://pt.wikipedia.org/wiki/Bolero; https://de.wikipedia.org/wiki/Bolero_(Musikstil); https://ich.unesco.org/en/RL/01990; https://archive.org/details/dancesongsofnati00marz

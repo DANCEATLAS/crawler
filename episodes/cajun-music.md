@@ -1,6 +1,6 @@
 # Cajun music — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm)
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Assume a closed social dance hold with partner
 NARRATION: Step 2: Step to the tempo in a traveling two-step progression
 NARRATION: Footwork from the sources: Traveling step-together-step patterns for the two-step; gliding triple steps for the waltz; lively hopping or sliding pulses in one-step jigs.
 NARRATION: Drill: Clap on the accordion downbeats and triangle accents
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -193,7 +193,7 @@ NEEDS: tempo
 NARRATION: Step 1: Assume a closed social dance hold with partner
 NARRATION: Step 2: Step to the tempo in a traveling two-step progression
 NARRATION: Drill: Lead-initiated outside turn while traveling
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -269,7 +269,7 @@ NEEDS: tempo
 NARRATION: Step 1: Maintain a smooth traveling path counter-clockwise along the perimeter of the floor
 NARRATION: Step 2: Incorporate optional turns while sustaining the driving meter of the accordion
 NARRATION: Drill: Solo waltz box and traveling progressive step
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 30 tutorial(s) of the ballroom-partner family studied · videos studied: 30
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; side step; repeat many times
+Demonstration: views used by most teachers: back, front; tempo progression: full
+Cues: cross kick on the spot; shuffle forward half turn; grapevine to the left; kick ball change
 
 Sources (8): https://en.wikipedia.org/wiki/Cajun_music; https://www.wikidata.org/wiki/Q1026089; https://es.wikipedia.org/wiki/Música_cajún; https://fr.wikipedia.org/wiki/Musique_cadienne; https://pt.wikipedia.org/wiki/Música_cajun; https://de.wikipedia.org/wiki/Cajun-Musik; https://archive.org/details/1983festivalofam00fest; https://archive.org/details/ERIC_ED296931

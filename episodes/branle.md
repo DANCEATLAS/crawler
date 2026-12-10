@@ -1,6 +1,6 @@
 # Branle — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step left (pied gauche largy)
 NARRATION: Bring right foot near left (pied droit approché)
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: 4-3-2-1 / step-tap.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 4/4.
+NARRATION: Count: 4-3-2-1 / step-tap. The meter is 4/4.
 NARRATION: Rhythm pattern: Long-short-short-long.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Step-close-step-join to the left (4 counts)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left again (pied gauche largy)
@@ -133,7 +133,7 @@ NARRATION: Step 4: Join right foot to left without weight change (pied droit joi
 NARRATION: Drill: Step-close-step-join to the right (4 counts)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,15 +146,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving too far to the right; the dance must progress to the left. Do not use modern hip-centric swaying; the movement comes from the feet and knees.
-NARRATION: Teachers of this dance warn against: changing partners
 NARRATION: Teachers of this dance warn against: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right
+NARRATION: Teachers of this dance warn against: changing partners
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 4-3-2-1 / step-tap.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -185,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 4/4.
+NARRATION: Count: 4-3-2-1 / step-tap. The meter is 4/4.
 NARRATION: Rhythm pattern: Long-short-short-long.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -199,7 +199,7 @@ NARRATION: Drill: Double to the left (4 counts)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pied en l'air: A small kick or hop replacing the final 'joint' step in a sequence.
@@ -208,7 +208,7 @@ NARRATION: Drill: Single to the right (step-join, 2 counts)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -221,15 +221,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving too far to the right; the dance must progress to the left. Do not use modern hip-centric swaying; the movement comes from the feet and knees.
-NARRATION: Teachers of this dance warn against: changing partners
 NARRATION: Teachers of this dance warn against: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right
+NARRATION: Teachers of this dance warn against: changing partners
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 4-3-2-1 / step-tap.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A circle or line that rotates or progresses laterally, usually to the left.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -260,7 +260,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 4/4.
+NARRATION: Count: 4-3-2-1 / step-tap. The meter is 4/4.
 NARRATION: Rhythm pattern: Long-short-short-long.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -274,7 +274,7 @@ NARRATION: Drill: Replacing the 'join' with a 'pied en l'air'
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pied en l'air: A small kick or hop replacing the final 'joint' step in a sequence.
@@ -283,7 +283,7 @@ NARRATION: Drill: Adding a small hop to every beat (Haut Barrois style)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 4-3-2-1 / step-tap · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,15 +296,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid moving too far to the right; the dance must progress to the left. Do not use modern hip-centric swaying; the movement comes from the feet and knees.
-NARRATION: Teachers of this dance warn against: changing partners
 NARRATION: Teachers of this dance warn against: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right
+NARRATION: Teachers of this dance warn against: changing partners
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the side-to-side weight shift using the torso and arms while seated, mimicking the 'branler' motion. · For children: The 'Washerwomen's Branle' where children clap hands with partners on specific counts. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 4-3-2-1 / step-tap.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A circle or line that rotates or progresses laterally, usually to the left.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -344,9 +344,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4
+Counting: 4-3-2-1 / step-tap
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: step tap; step close step tap; step; tap; left; right
-Common mistakes the studied teachers name: changing partners; dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right
+Cues: step; tap; left; right; step tap; step close step tap
+Common mistakes the studied teachers name: dancers never move from one place in as much as they make four steps to the left which they cancel by another four steps to the right; changing partners
 
 Sources (9): https://en.wikipedia.org/wiki/Branle; https://www.wikidata.org/wiki/Q898742; https://es.wikipedia.org/wiki/Branle; https://fr.wikipedia.org/wiki/Branle; https://de.wikipedia.org/wiki/Branle; https://it.wikipedia.org/wiki/Branle; https://archive.org/details/danceman056; https://archive.org/details/danceman160

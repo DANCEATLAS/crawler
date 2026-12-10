@@ -1,0 +1,376 @@
+{
+ "contract": "da_dance_v1",
+ "slug": "mazur-dance",
+ "name": "Mazur",
+ "state": "building",
+ "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "countries": [
+  "PL"
+ ],
+ "card": {
+  "slug": "mazur-dance",
+  "name": "Mazur",
+  "country": "Poland",
+  "country_code": "PL",
+  "region": "Europe",
+  "family": "folk-circle",
+  "flag_emoji": "🇵🇱",
+  "era": "15th century to present",
+  "tagline": "The dynamic, accented court and folk dance of the Mazovian plains.",
+  "profile": "The Mazur is a high-energy Polish national dance originating from the Mazovia region. It evolved from a 15th-century folk tradition into a sophisticated courtly display by the 17th century. Characterized by a lively tempo and a specific four-syllable rhythmic figure, it is performed by partners who follow a lead dancer. The dance is defined by its joyful spirit and the technical challenge of its irregular musical accents.",
+  "insight": "Led by a 'wodzirej' commander, this 15th-century Polish dance shifts its heavy accents unpredictably to the second or third beat of a triple-meter measure.",
+  "aliases": [
+   "wielki",
+   "mazurek"
+  ],
+  "related": [
+   "Mazurka",
+   "Krakowiak",
+   "Polonaise",
+   "Oberek",
+   "Kujawiak"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mazur_(dance)",
+   "https://www.wikidata.org/wiki/Q6799044"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mazur_(dance)",
+  "wikidata_qid": "Q6799044",
+  "unesco": false,
+  "tier": "content_ready",
+  "publish_gate": "publish",
+  "_is_sacred": false,
+  "is_sacred": false,
+  "updated_at": "2026-12-08",
+  "origin": "pipeline",
+  "research_gate": "publish",
+  "qc_score": 9.6,
+  "last_researched_at": "2026-12-08T22:07:52Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Mazur emerged from the rural landscapes of Mazovia, Poland, where it was documented as early as the 15th century. By the 17th century, it had transitioned from its folk roots to become a staple of the Polish royal court, eventually being recognized as one of the five national dances of Poland. Unlike the more widely known Mazurka, which is often used as a broader term, the Mazur specifically refers to the lively, noble version of this triple-meter tradition. \n\nIn performance, the dance is defined by a 'wodzirej', a male leader who directs the figures and tempo. The movement is inseparable from its rhythmic structure, which frequently utilizes a four-syllable group consisting of two quavers followed by two crotchets. This creates a driving, forward-leaning momentum that matches its joyful and dynamic character. The dance is noted for its rhythmic complexity, where the musical emphasis does not fall on the first beat as in a waltz, but instead shifts to the second or third beat, requiring dancers to maintain sharp physical awareness. \n\nHistorically, the Mazur served as a symbol of Polish identity and social cohesion. In the ballroom setting, it became a 'wielki' (great) dance, often used to open or close formal events. The interaction between the 'wodzirej' and the other couples creates a structured yet spirited environment where the leader's charisma dictates the energy of the room. While the folk origins provided the basic footwork, the courtly adaptation added a layer of elegance and complex spatial patterns that remain central to its identity as a national treasure.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 948,
+    "height": 1524,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Huster / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMazurka_1845.jpg",
+    "description": "Mazurka"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Mazur1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mazur1.jpg/1280px-Mazur1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1381,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Stiopa / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMazur1.jpg",
+    "description": "Mazur w wykonaniu Zespołu Tańca Ludowego \"Mali Gorzowiacy\""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/02016_0416_Mazur_-_Volkstanz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/02016_0416_Mazur_-_Volkstanz.JPG/1280px-02016_0416_Mazur_-_Volkstanz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2588,
+    "height": 3593,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Silar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A02016_0416_Mazur_-_Volkstanz.JPG",
+    "description": "Mazur - Volkstanz"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/02016_0417_Mazur_-_Volkstanz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/02016_0417_Mazur_-_Volkstanz.JPG/1280px-02016_0417_Mazur_-_Volkstanz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3048,
+    "height": 4231,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Silar / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A02016_0417_Mazur_-_Volkstanz.JPG",
+    "description": "Mazur Volkstanz"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
+  "related_slugs": [
+   "mazurka",
+   "polonaise",
+   "oberek",
+   "kujawiak"
+  ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated in the Mazovia region of Poland. It was already established in the 15th century and achieved status as a popular court dance by the 17th century.",
+   "how_it_is_danced": "It is a partner dance performed at a lively tempo. The dance is led by a man known as a 'wodzirej'. It features a tendency to accent the second or third beat of the measure.",
+   "music_and_instruments": "The music is written in 3/4 or 3/8 time. A signature rhythmic figure consists of a four-syllable group: two quavers (eighth notes) followed by two crotchets (quarter notes).",
+   "costume_and_setting": "The dance transitioned from rural Mazovian settings to formal Polish courts and ballrooms.",
+   "occasions_and_meaning": "As one of the five national dances of Poland, it carries significant cultural weight and is described as a joyful and dynamic expression.",
+   "notable_figures": "The 'wodzirej' is the central figure who leads the Mazur.",
+   "regional_variants": "The dance is specifically linked to the Mazovia region, though it became a national standard across Poland.",
+   "lineage": "It is a subclass of Polish folk dance and partner dance, closely related to the broader category of Mazurka."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Identify the 3/4 or 3/8 meter",
+    "Locate the accent on the second or third beat",
+    "Execute the four-syllable rhythmic step (two short, two long)",
+    "Follow the lead of the wodzirej"
+   ],
+   "rhythm": "Triple meter (3/4 or 3/8) with accents on beats 2 or 3",
+   "formation": "Partner dance, often in a group led by a leader",
+   "level_notes": "Requires strong rhythmic timing due to off-beat accents."
+  },
+  "claims": [
+   {
+    "text": "The Mazur originates from the Mazovia region of Poland.",
+    "source": "https://en.wikipedia.org/wiki/Mazur_(dance)"
+   },
+   {
+    "text": "It is recognized as one of the five national dances of Poland.",
+    "source": "https://en.wikipedia.org/wiki/Mazur_(dance)"
+   },
+   {
+    "text": "The dance was already known in the 15th century.",
+    "source": "https://en.wikipedia.org/wiki/Mazur_(dance)"
+   },
+   {
+    "text": "By the 17th century, it had become a popular dance in the royal courts.",
+    "source": "https://en.wikipedia.org/wiki/Mazur_(dance)"
+   },
+   {
+    "text": "The music uses a specific four-syllable rhythmic figure.",
+    "source": "https://en.wikipedia.org/wiki/Mazur_(dance)"
+   },
+   {
+    "text": "The leader of the dance is specifically titled a wodzirej.",
+    "source": "https://en.wikipedia.org/wiki/Mazur_(dance)"
+   },
+   {
+    "text": "The dance is characterized by accents on the second or third beat.",
+    "source": "https://en.wikipedia.org/wiki/Mazur_(dance)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Mazurka 1845.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Mazurka_1845.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 948,
+    "height": 1524,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Huster",
+    "description": "Mazurka",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMazurka_1845.jpg",
+    "attribution": "Huster / Wikimedia Commons / Public domain",
+    "found_in": "the Commons category of its Wikidata item",
+    "looked_at": "An 1845 fashion plate depicting a couple dancing the mazurka."
+   },
+   {
+    "title": "File:Mazur1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Mazur1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mazur1.jpg/1280px-Mazur1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1381,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Stiopa",
+    "description": "Mazur w wykonaniu Zespołu Tańca Ludowego \"Mali Gorzowiacy\"",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMazur1.jpg",
+    "attribution": "Stiopa / Wikimedia Commons / CC BY-SA 3.0",
+    "found_in": "the Commons category of its Wikidata item",
+    "looked_at": "Couples in formal attire dancing Polish folk dances on stage"
+   },
+   {
+    "title": "File:02016 0416 Mazur - Volkstanz.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/02016_0416_Mazur_-_Volkstanz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/02016_0416_Mazur_-_Volkstanz.JPG/1280px-02016_0416_Mazur_-_Volkstanz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2588,
+    "height": 3593,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Silar",
+    "description": "Mazur - Volkstanz",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A02016_0416_Mazur_-_Volkstanz.JPG",
+    "attribution": "Silar / Wikimedia Commons / CC BY-SA 4.0",
+    "found_in": "the Commons category of its Wikidata item",
+    "looked_at": "A couple dancing with the woman in a flowing red dress."
+   },
+   {
+    "title": "File:02016 0417 Mazur - Volkstanz.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/02016_0417_Mazur_-_Volkstanz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/02016_0417_Mazur_-_Volkstanz.JPG/1280px-02016_0417_Mazur_-_Volkstanz.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3048,
+    "height": 4231,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Silar",
+    "description": "Mazur Volkstanz",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A02016_0417_Mazur_-_Volkstanz.JPG",
+    "attribution": "Silar / Wikimedia Commons / CC BY-SA 4.0",
+    "found_in": "the Commons category of its Wikidata item",
+    "looked_at": "Couples dancing dynamically on a gymnasium floor in traditional attire."
+   }
+  ],
+  "gaps": [
+   "Specific instrumentation is not listed in the sources.",
+   "Detailed posture and arm positions are not described.",
+   "Specific BPM ranges are not provided beyond 'lively tempo'."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "3/4 or 3/8",
+   "rhythm_pattern": "Two quavers followed by two crotchets",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "joyful",
+    "dynamic",
+    "lively"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A lively triple-meter composition characterized by a driving four-note rhythmic cell and unpredictable accents on the second or third beats."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "A rhythmic figure of a 4-syllable group, consisting of two quavers and two crotchets.",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Partner dance led by a 'wodzirej'.",
+   "partnering": "Couples following a central leader.",
+   "tempo_feel": "Lively and dynamic.",
+   "signature_moves": [
+    {
+     "name": "Wodzirej lead",
+     "description": "The man leading the Mazur directs the figures and flow of the dance."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid accenting the first beat exclusively, as the dance requires emphasis on the second or third beats."
+  },
+  "episode_brief": {
+   "title_hook": "The Rhythm of the Wodzirej",
+   "logline": "Discover the 15th-century roots of Poland's most dynamic national dance, where the leader's whim and off-beat accents rule the floor.",
+   "beats": [
+    "Introduction to the Mazovian plains where the Mazur was born.",
+    "The role of the Wodzirej: showing the leader calling the figures.",
+    "Breaking down the 3/4 meter and the 'missing' first-beat accent.",
+    "The transition from 15th-century village squares to 17th-century royal ballrooms.",
+    "A demonstration of the four-syllable rhythmic step.",
+    "The grand finale: a full ballroom Mazur led by a master wodzirej."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the Mazur rhythm",
+     "drills": [
+      "Clap the 3/4 meter with a heavy stomp on beat 2",
+      "Clap the 3/4 meter with a heavy stomp on beat 3",
+      "Walk to the rhythm of two short steps and two long steps"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The Mazovian landscape",
+    "The authoritative gestures of the wodzirej",
+    "The contrast between folk boots and ballroom floors"
+   ],
+   "instructor_persona": "An authoritative yet joyful Polish dance master who emphasizes rhythmic precision.",
+   "music_cue": "A lively Mazur in 3/8 time with prominent accents on the third beat."
+  },
+  "connections": [
+   {
+    "name": "Mazurka",
+    "relation": "sibling",
+    "note": "The Mazur is often grouped with or mistaken for the broader Mazurka genre."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the rhythmic hand-clapping pattern (two short, two long) while seated to maintain the 3/4 meter.",
+    "standing_version": "March in place to the 3/4 rhythm, emphasizing the second beat with a slight knee lift instead of a heavy accent.",
+    "tempo_and_range": "Reduce tempo to a moderate walking pace; limit lateral movement.",
+    "counts": "1-and-2-3",
+    "avoid": [
+     "Jumps",
+     "Rapid pivots",
+     "Heavy stomping"
+    ]
+   },
+   "children": {
+    "game_version": "Follow the Leader: Children must mimic the 'wodzirej' and change their accent from beat 2 to beat 3 when signaled.",
+    "duration_minutes": "3",
+    "counts": "Short-short-long-long",
+    "avoid": [
+     "Complex partner holds",
+     "Extended duration"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-08T22:07:52Z",
+  "qc_score": 9.6
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 8,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/mazur-dance.json"
+ },
+ "fingerprint": "0dfb29e193523c3a",
+ "updated": "2026-12-10"
+}

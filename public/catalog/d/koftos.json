@@ -256,20 +256,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "sound",
@@ -285,6 +277,8 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "study_video": "lesson"
   }
  },
@@ -338,9 +332,18 @@
    ],
    "steps": [
     {
-     "name": "Koftos basic steps",
-     "counts": "1 to 22",
-     "description": "Step sequence starting with the right leg in a circle with a sudden stop and arms up every 22 steps"
+     "name": "Basic step",
+     "counts": "1-2-3-4-5-6",
+     "description": "Step right, step left, step right, step left, step right, step left; Moving to the right in a circle",
+     "t": "1:25",
+     "seconds": 85
+    },
+    {
+     "name": "Final step",
+     "counts": "1-2-3",
+     "description": "Step right, step left, step right, then tap left foot; Arms raised above head",
+     "t": "1:46",
+     "seconds": 106
     }
    ],
    "cues": [
@@ -387,6 +390,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 55,
+    "to_s": 535,
+    "asked_on": "2026-12-10",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -502,6 +517,6 @@
   "polished": false,
   "file": "episodes/koftos.json"
  },
- "fingerprint": "34a397e87d1c518e",
- "updated": "2026-11-28"
+ "fingerprint": "88957996e4aca436",
+ "updated": "2026-12-10"
 }

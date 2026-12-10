@@ -39,6 +39,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mbalax",
   "wikidata_qid": "Q556959",
   "unesco": false,
+  "hero_video_youtube_id": "CshRBcXTexc",
+  "video_stack": [
+   {
+    "youtube_id": "CshRBcXTexc",
+    "role": "hero",
+    "title": "Le Mbalakh, la danse populaire du Sénégal *** BBC Afrique",
+    "channel": "BBC Afrique",
+    "hd": true
+   },
+   {
+    "youtube_id": "GT73yp45tys",
+    "role": "rendition",
+    "title": "Leumbeul",
+    "channel": "Danse Mbalax Challenge",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -73,6 +90,14 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-10T01:23:15Z",
+   "soft_fail": [
+    "not_talking_head"
+   ]
+  },
   "related_slugs": [
    "sabar"
   ]
@@ -359,6 +384,6 @@
   "polished": false,
   "file": "episodes/mbalax.json"
  },
- "fingerprint": "d7fa4a3d6fe675d1",
- "updated": "2026-12-08"
+ "fingerprint": "49be98e7eec00a2b",
+ "updated": "2026-12-10"
 }

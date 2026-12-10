@@ -266,24 +266,214 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "wym7pLDDMo4",
+   "url": "https://www.youtube.com/watch?v=wym7pLDDMo4",
+   "title": "MAPALE (pasos Básicos)",
+   "channel": "angie motta",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the dance"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "breakdown",
+     "note": "First step breakdown and count-in"
+    },
+    {
+     "t": "1:07",
+     "seconds": 67,
+     "segment": "music_practice",
+     "note": "First step practiced with music"
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "breakdown",
+     "note": "Second step breakdown"
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "music_practice",
+     "note": "Second step practiced with music"
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "breakdown",
+     "note": "Third step breakdown"
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "music_practice",
+     "note": "Third step practiced with music"
+    },
+    {
+     "t": "2:09",
+     "seconds": 129,
+     "segment": "breakdown",
+     "note": "Fourth step breakdown"
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "music_practice",
+     "note": "Fourth step practiced with music"
+    },
+    {
+     "t": "2:36",
+     "seconds": 156,
+     "segment": "breakdown",
+     "note": "Fifth step breakdown"
+    },
+    {
+     "t": "2:59",
+     "seconds": 179,
+     "segment": "music_practice",
+     "note": "Fifth step practiced with music"
+    },
+    {
+     "t": "3:05",
+     "seconds": 185,
+     "segment": "breakdown",
+     "note": "Sixth step breakdown"
+    },
+    {
+     "t": "3:28",
+     "seconds": 208,
+     "segment": "music_practice",
+     "note": "Sixth step practiced with music"
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "breakdown",
+     "note": "Seventh step breakdown"
+    },
+    {
+     "t": "3:55",
+     "seconds": 235,
+     "segment": "music_practice",
+     "note": "Seventh step practiced with music"
+    },
+    {
+     "t": "4:11",
+     "seconds": 251,
+     "segment": "full_demo",
+     "note": "Full choreography demonstration with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Trunk and pelvis with arms",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Marking with the left foot, then right, with a small flexion; Arms move up and down",
+     "t": "0:50",
+     "seconds": 50
+    },
+    {
+     "name": "Skipping with arm circles",
+     "counts": "1-2-3-4",
+     "description": "On the tips of the toes, moving in a skipping motion; Arms move in a circle",
+     "t": "2:25",
+     "seconds": 145
+    },
+    {
+     "name": "Drumming motion",
+     "counts": "1-2-3-4",
+     "description": "Flexion with the leg, alternating; Arms move up and down as if playing a drum",
+     "t": "2:49",
+     "seconds": 169
+    },
+    {
+     "name": "Mini flexion",
+     "counts": "1-2-3-4",
+     "description": "Mini flexion in the knees; Arms move up and down",
+     "t": "3:49",
+     "seconds": 229
+    }
+   ],
+   "cues": [
+    "1, 2, 3, 4, 5, 6, 7, 8"
+   ],
+   "images": [
+    "como si estuviéramos haciendo una especie de skipping",
+    "como si estuviéramos tocando un tambor"
+   ],
+   "teacher_style": "The instructor calmly introduces each basic step with verbal explanations before demonstrating counts and movements. She systematically breaks down seven distinct steps, combining slow breakdowns with full music practice.",
+   "distinctive_method": "Breaking down each choreography component into a slow count-based instruction followed immediately by a dedicated practice clip with upbeat music.",
+   "what_works": [
+    "Clear numbered counts for each step",
+    "Repetition of each step with music right after breakdown"
+   ],
+   "what_hinders": [
+    "Camera angle remains mostly static during detailed instruction"
+   ],
+   "evidence": [
+    {
+     "start_s": 37,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "Instructor demonstrates hip and torso isolations while counting aloud",
+     "viewpoint": "front view, mirror image",
+     "cannot_infer": "exact muscle engagement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 127,
+     "end_s": 136,
+     "topic": "movement",
+     "observation": "Instructor turns to show back view while demonstrating circular arm movements",
+     "viewpoint": "back view, mirror image",
+     "cannot_infer": "weight distribution details",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.57,
+    "from_s": 9,
+    "to_s": 489,
+    "asked_on": "2026-12-10",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "bGAYd8soSYU",
@@ -345,6 +535,6 @@
   "polished": false,
   "file": "episodes/mapale.json"
  },
- "fingerprint": "1117b4e7c48a141a",
- "updated": "2026-12-08"
+ "fingerprint": "d13cbf25dfe4d8fc",
+ "updated": "2026-12-10"
 }

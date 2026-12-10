@@ -1,13 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner figures"
+        ],
+        "counts": "1, 2, 1, 2",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' circle dance where the leader changes the height of the bounce."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "High-impact jumping"
+        ],
+        "counts": "1, 2, 1, 2",
+        "seated_version": "Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated.",
+        "standing_version": "Gentle marching in place with hand support if needed to maintain the binary rhythm.",
+        "tempo_and_range": "Reduce the tempo to a comfortable walking pace; limit circular travel."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Rhythmic stepping in 2/4 time; indigenous versions involve circling musicians",
+      "formation_and_space": "Indigenous: circular formation around central musicians. Mestizo: open festive space.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Mestizo versions involve partner dancing influenced by contradanza",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancers move in a communal circle around the instrumentalists during Inti Raymi.",
+          "name": "The Ritual Circle"
+        }
+      ],
+      "tempo_feel": "Binary and steady",
+      "what_to_avoid": "Avoid confusing it with the Colombian Sanjuanero, which is a distinct 3/4 or 6/8 bambuco."
+    },
+    "music_profile": {
+      "instruments": [
+        "Quena",
+        "Pinkillu",
+        "Bombo",
+        "Guitar",
+        "Rondador",
+        "Bandolin",
+        "Violin",
+        "Accordion"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "festive",
+        "ritual",
+        "melancholic",
+        "driving"
+      ],
+      "musical_form": "Heterophonic melodies repeated with slight variations",
+      "reference_recordings": [
+        {
+          "artist": "Los Conquistadores",
+          "title": "El Conejito"
+        }
+      ],
+      "rhythm_pattern": "Binary meter with repetitive pentatonic melodies",
+      "sound_description": "A driving 2/4 beat anchored by the bombo drum, overlaid with high-pitched, often melancholic pentatonic melodies from flutes or panpipes. The sound is bright and piercing, often featuring the shimmering texture of the bandolin or accordion.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "High-pitched vocal timbres; call-and-response in Afro-Ecuadorian variants"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward on the beat in a 2/4 pulse",
+        "Maintain a slight bounce in the knees to reflect the binary rhythm",
+        "In indigenous versions, join the circular formation moving counter-clockwise",
+        "In mestizo versions, coordinate steps with a partner in a festive manner"
+      ],
+      "formation": "Circle around musicians (indigenous) or partner/group festive formation (mestizo)",
+      "level_notes": "The basic step is accessible to beginners, focusing on the downbeat of the 2/4 meter.",
+      "rhythm": "Binary 2/4 meter with a steady, driving pulse"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "934d58d21ada1bea919f7a7c08db77734068d98ee84b61c419f9b5446f1b3edb",
+  "fingerprint": "9e6ed91974335a394f9d4ff116a1ecf7741eac4d143da0b17e028ef0d0b45a2a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +96,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific choreographic figures of the 'mestizo' Sanjuanito influenced by the contradanza? Evidence needed: https://es.wikipedia.org/wiki/Sanjuanito"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +114,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork variations used by Otavalo dancers during the Inti Raymi circle? Evidence needed: https://en.wikipedia.org/wiki/Sanjuanito"
     ]
   },
   "id": "atlas:sanjuanito",
@@ -45,8 +126,27 @@
   ],
   "music_options": [],
   "name": "Sanjuanito",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "9f07a96960fb19bb",
+      "next_evidence": "https://en.wikipedia.org/wiki/Sanjuanito",
+      "question": "What are the specific footwork variations used by Otavalo dancers during the Inti Raymi circle?",
+      "source": "https://en.wikipedia.org/wiki/Sanjuanito",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources only mention 'forming a circle' and 'dancing around', which is insufficient for teaching the actual step mechanics."
+    },
+    {
+      "domain": "research",
+      "id": "a743c79383ea0298",
+      "next_evidence": "https://es.wikipedia.org/wiki/Sanjuanito",
+      "question": "What are the specific choreographic figures of the 'mestizo' Sanjuanito influenced by the contradanza?",
+      "source": "https://es.wikipedia.org/wiki/Sanjuanito",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions influence from the European contradanza but does not list the specific figures or patterns."
+    }
+  ],
+  "research_file": "research_results/sanjuanito.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +158,9 @@
   "slug": "sanjuanito",
   "sources": [
     "https://en.wikipedia.org/wiki/Sanjuanito",
-    "https://ecuadoruniversitario.com/opinion/historia-del-sanjuanito/"
+    "https://www.wikidata.org/wiki/Q6120148",
+    "https://es.wikipedia.org/wiki/Sanjuanito"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

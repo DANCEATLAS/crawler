@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tarantella",
  "name": "Tarantella",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IT"
@@ -11,7 +11,10 @@
   "slug": "tarantella",
   "name": "Tarantella",
   "country": "Italy",
+  "country_code": "IT",
+  "flag_emoji": "🇮🇹",
   "region": "Europe",
+  "family": "folk-circle",
   "era": "Medieval southern Italian / tarantism ritual tradition",
   "tagline": "Southern Italy — once thought to cure the spider bite by sweating out the venom in dance.",
   "profile": "Tarantella (Italian: [taranˈtɛlla]) is a group of various southern Italian folk dances originating in the regions of Calabria, Campania, Sicilia, and Apulia. It is characterized by a fast upbeat tempo, usually in 68 time (sometimes 128 or 44), accompanied by tambourines. It is among the most recognized forms of traditional southern Italian music. The specific dance-name varies with every region, for instance sonu a ballu in Calabria, tammurriata in Campania, and pizzica in Salento. Tarantella is popular in southern Italy, Greece, and Malta.",
@@ -27,7 +30,13 @@
    "ตารันเตลลา",
    "Tarantela",
    "Tarentelle",
-   "Tarantella (dans)"
+   "Tarantella (dans)",
+   "tarantella napoletana",
+   "sonu a ballu",
+   "tammurriata",
+   "pizzica",
+   "u ballettu",
+   "ballarella"
   ],
   "related": [
    "an-dro",
@@ -43,7 +52,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Tarantella",
-   "Source: Tarantella on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Tarantella"
+   "Source: Tarantella on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Tarantella",
+   "https://www.wikidata.org/wiki/Q324617",
+   "https://it.wikipedia.org/wiki/Tarantella",
+   "https://es.wikipedia.org/wiki/Tarantela",
+   "https://fr.wikipedia.org/wiki/Tarentelle",
+   "https://pt.wikipedia.org/wiki/Tarantela",
+   "https://archive.org/details/12etudesfordevel00macd",
+   "https://archive.org/details/dancesongsofnati00marz",
+   "https://archive.org/details/12etdenfrdas00macd"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tarantella",
   "wikidata_qid": "Q324617",
@@ -118,6 +135,51 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-10T01:10:02Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Tarantella is not a single dance but a complex cluster of regional traditions rooted in the history of the Kingdom of the Two Sicilies. Its origins are deeply tied to the province of Taranto in Apulia, where the bite of the Lycosa tarantula wolf spider was believed to cause a delirium curable only through relentless, frenzied dancing. This therapeutic ritual, known as tarantism, often lasted for hours or days, with musicians matching the victim's pace to induce the perspiration necessary to expel the venom. While the medical validity of the spider bite is debated—with some pointing to the more dangerous Mediterranean black widow—the ritual provided a vital communal outlet for psychological distress.\n\nBy the 19th century, the dance evolved from a curative rite into a celebrated emblem of Southern Italian identity. The Neapolitan variant became a graceful, elegant courtship dance performed by couples, distinct from the agitated solo movements of the 'magico-religious' tarantella. In this social form, dancers often use castanets and tambourines, engaging in a playful parade of attraction and withdrawal. The music is typically in a fast 6/8 or 12/8 time, though 4/4 variations exist, characterized by a 'prestissimo' tempo that challenges the endurance of both the performer and the instrumentalist.\n\nRegional diversity remains the hallmark of the living tradition. In Calabria, it is known as 'sonu a ballu'; in Campania, the 'tammurriata' is performed to the beat of a large frame drum; and in Salento, the 'pizzica' maintains an 'endiablé' (devilish) and frantic pace. During the Carnival of Montemarano, the dance takes the form of a procession through the streets by day and a circle dance by night. In the Cilento region, it takes on a sacred dimension during pilgrimages, where dancers balance 'centa'—votive structures of flowers and candles—on their heads while moving in honor of the Virgin Mary.\n\nIn the 19th-century Romantic era, the Tarantella was codified by classical composers who were captivated by its rhythmic intensity. Figures like Rossini, Chopin, and Liszt transformed the folk motifs into 'tarantella colta' (cultured tarantella) for the piano and orchestra. Despite this high-art adaptation, the core of the dance remains in the squares and festivals of the south, where the 'tamburellisti' (tambourine players) and dancers continue to engage in a rhythmic duel, each attempting to outstage the other until one is exhausted.",
+  "album_candidates": [
+   {
+    "title": "Canti e tradizioni popolari in Campania",
+    "artist": "Roberto De Simone",
+    "source": "https://it.wikipedia.org/wiki/Tarantella",
+    "verified": false
+   },
+   {
+    "title": "Southern Italian Folk Music and Dances",
+    "artist": "Alan Lomax (Field Recordings)",
+    "source": "https://fr.wikipedia.org/wiki/Tarentelle",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Apollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Apollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1135,
+    "height": 820,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Apollon Mokritsky / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AApollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Feiernde_Neapolitaner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/Feiernde_Neapolitaner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 628,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Anonymous (Italian artist)Unknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFeiernde_Neapolitaner.jpg",
+    "description": "Feiernde Neapolitaner. Öl auf Leinwand, 108 × 210 cm"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -135,6 +197,254 @@
    "fandango",
    "ganggangsullae"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance is linked to the ancient Greek city of Tarantas (Taranto) and may be a survival of Dionysiac cults suppressed by the Roman Senate in 186 BC. It gained prominence between the 14th and 18th centuries as a cure for tarantism, a state of delirium attributed to the bite of the Lycosa tarantula. By the 19th century, it became a national symbol of the Kingdom of the Two Sicilies.",
+   "how_it_is_danced": "Dancers perform in couples or circles, often without physical contact. The movement is characterized by skipping steps (a step and a hop), rapid direction changes, and a competitive interaction with the drummer. In courtship versions, it features elegant gestures of galanteo (gallantry); in curative versions, it is a solo of agitated contortions and leaps designed to induce sweating.",
+   "music_and_instruments": "The primary instrument is the tambourine (tamburello or tammorra), which provides a driving, irregular, or frantic beat. Melodic accompaniment includes the mandolin, guitar, accordion, and occasionally the zampogna (bagpipes) or lyra. The music often features two distinct parts: one in a minor key and one in a major key, with the tempo increasing progressively.",
+   "costume_and_setting": "Traditional performances occur in town squares, during religious pilgrimages, or at weddings. In specific rituals like those in Cilento, dancers may balance a 'centa' (a votive structure of candles and flowers) on their heads. Modern folk groups often wear traditional Southern Italian peasant dress, including vests and full skirts.",
+   "occasions_and_meaning": "The dance serves multiple roles: a therapeutic 'emergency therapy' for psychological or physical distress, a courtship ritual between couples, and a communal celebration for religious holidays like the feast of Saints Peter and Paul. It represents a fusion of the sacred and the profane.",
+   "notable_figures": "Key traditional groups include Canzoniere Grecanico Salentino and Officina Zoé. Classical composers who adapted the form include Gioachino Rossini (La Danza), Frédéric Chopin (Tarantella in A-flat major), and Franz Liszt.",
+   "regional_variants": "Variants include the Pizzica (Salento), Tammurriata (Campania), Sonu a ballu (Calabria), Viddaneddha (Reggio Calabria), and the Montemaranese (Irpinia).",
+   "lineage": "The Neapolitan version is theorized to be a 15th-century fusion of the Spanish Fandango and the Moresque 'ballo di sfessartia'."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step on right foot",
+    "Cross left foot raised in front",
+    "Hop on right foot",
+    "Repeat on opposite side",
+    "Execute 8 skipping steps (step-hop) advancing",
+    "Execute 8 skipping steps backward"
+   ],
+   "rhythm": "Fast 6/8 or 12/8 time, often increasing in speed.",
+   "formation": "Circle or facing couples; usually no body contact.",
+   "level_notes": "Beginners should focus on the 'step-hop' skipping rhythm and maintaining the fast tempo without losing the beat."
+  },
+  "claims": [
+   {
+    "text": "The dance is characterized by a fast 6/8 or 12/8 tempo accompanied by tambourines.",
+    "source": "https://en.wikipedia.org/wiki/Tarantella"
+   },
+   {
+    "text": "The ritual was believed to cure the bite of the Lycosa tarantula spider.",
+    "source": "https://en.wikipedia.org/wiki/Tarantella"
+   },
+   {
+    "text": "The Roman Senate suppressed the original rites in 186 BC.",
+    "source": "https://en.wikipedia.org/wiki/Tarantella"
+   },
+   {
+    "text": "The dance is performed without physical contact between partners.",
+    "source": "https://fr.wikipedia.org/wiki/Tarentelle"
+   },
+   {
+    "text": "The basic skipping step is a hop preceded by a step, danced staccato.",
+    "source": "https://archive.org/details/dancesongsofnati00marz"
+   },
+   {
+    "text": "The dance is still practiced today in various regional forms.",
+    "source": "https://it.wikipedia.org/wiki/Tarantella"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Apollon Mokritsky Rim Italyanki na Terrase 1846.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Apollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Apollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1135,
+    "height": 820,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Apollon Mokritsky",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AApollon_Mokritsky_Rim_Italyanki_na_Terrase_1846.jpg",
+    "attribution": "Apollon Mokritsky / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Feiernde Neapolitaner.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Feiernde_Neapolitaner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/64/Feiernde_Neapolitaner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 628,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Anonymous (Italian artist)Unknown author",
+    "description": "Feiernde Neapolitaner. Öl auf Leinwand, 108 × 210 cm",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFeiernde_Neapolitaner.jpg",
+    "attribution": "Anonymous (Italian artist)Unknown author / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "140",
+   "meter": "6/8",
+   "rhythm_pattern": "Continuous triplets with heavy accents on the first beat of each measure.",
+   "instruments": [
+    "Tambourine",
+    "Mandolin",
+    "Guitar",
+    "Accordion",
+    "Castanets"
+   ],
+   "vocal_style": "High-energy, often improvised lyrics, sometimes featuring a central singer.",
+   "musical_form": "Binary form with alternating minor and major sections.",
+   "mood_keywords": [
+    "frenetic",
+    "upbeat",
+    "agitated",
+    "joyful",
+    "therapeutic"
+   ],
+   "reference_recordings": [
+    {
+     "title": "La Danza",
+     "artist": "Gioachino Rossini"
+    },
+    {
+     "title": "Pizzica enregistrée à Galatone",
+     "artist": "Alan Lomax (1954)"
+    }
+   ],
+   "sound_description": "A driving, percussive sound dominated by the rapid-fire shaking and striking of tambourines, overlaid with bright, staccato mandolin or accordion melodies."
+  },
+  "movement_profile": {
+   "posture": "Upright and agile, ready for rapid weight shifts and hops.",
+   "footwork": "Characterized by 'skipping steps' (a step followed by a hop) and stationary steps where one leg is raised and crossed in front.",
+   "arms_and_hands": "Often raised high, sometimes playing castanets or a tambourine; used for balance during fast turns.",
+   "hips_and_torso": "Active and rhythmic, following the bounce of the skipping steps.",
+   "formation_and_space": "Danced in a circle (ronde) or as facing couples within a circle; involves advancing and retreating paths.",
+   "partnering": "No physical contact between partners; focus is on eye contact and mimicking or challenging the partner's movements.",
+   "tempo_feel": "Prestissimo; a feeling of increasing urgency and endurance.",
+   "signature_moves": [
+    {
+     "name": "Skipping Step",
+     "description": "A hop preceded by a step, danced staccato."
+    },
+    {
+     "name": "The Duel",
+     "description": "A competitive interaction where the dancer tries to outlast the drummer's speed."
+    }
+   ],
+   "levels_and_jumps": "Frequent small hops and leaps; some variants include more vigorous jumping.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid physical contact with partners unless specified by a modern regional variant; do not lose the triplet feel of the 6/8 meter."
+  },
+  "episode_brief": {
+   "title_hook": "The Spider's Cure",
+   "logline": "Journey to the sun-drenched squares of Southern Italy to uncover a dance born from the fear of a spider's bite and transformed into a symbol of national joy.",
+   "beats": [
+    "A woman in a 1950s Apulian village collapses, signaling the start of a tarantism ritual.",
+    "Musicians arrive with tambourines, beginning a slow beat that gradually accelerates.",
+    "The 'victim' begins to move, her agitated contortions turning into the rhythmic skipping of the Tarantella.",
+    "Transition to a modern wedding in Naples, where the dance is now a graceful courtship between couples.",
+    "A close-up on the 'tamburellista's' hands, showing the blurring speed of the percussion.",
+    "A montage of regional variants: the sword-mimicking dances and the 'centa' balancing of Cilento."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the basic skipping step",
+     "drills": [
+      "Step-hop in place to a slow 6/8 count",
+      "8 skips forward, 8 skips back",
+      "Maintaining posture while arms are raised"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Directional changes and turns",
+     "drills": [
+      "Clockwise circle skipping",
+      "Rapid direction switch on a musical cue",
+      "Four hops on one leg while turning"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Courtship Duel",
+     "drills": [
+      "Facing a partner without contact",
+      "Advancing and retreating while playing imaginary castanets",
+      "Increasing tempo to 'prestissimo' while maintaining the step-hop"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The blur of a shaking tambourine",
+    "Dust rising from a stone piazza under skipping feet",
+    "Vivid ribbons on a traditional tambourine",
+    "The contrast between the dark 'tarantula' myth and the bright Mediterranean sun"
+   ],
+   "instructor_persona": "An energetic ethnomusicologist who balances the historical 'darkness' of the ritual with the physical joy of the folk tradition.",
+   "music_cue": "A traditional pizzica starting with a solo tambourine hit, quickly joined by a frantic mandolin melody."
+  },
+  "connections": [
+   {
+    "name": "Pizzica",
+    "relation": "variant",
+    "note": "The specific form from the Salento region, known for its 'endiablé' pace."
+   },
+   {
+    "name": "Tammurriata",
+    "relation": "variant",
+    "note": "The Campanian version named after the tammorra frame drum."
+   },
+   {
+    "name": "Fandango",
+    "relation": "influence",
+    "note": "The Neapolitan tarantella is theorized to be a 15th-century fusion involving the Spanish Fandango."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 'step-hop' rhythm using heel taps and knee lifts while seated; use hand-clapping to mimic the tambourine.",
+    "standing_version": "Perform the skipping steps with a reduced range of motion, keeping feet close to the floor to maintain balance.",
+    "tempo_and_range": "Reduce the tempo to a moderate 6/8; limit turns to 90-degree pivots.",
+    "counts": "Focus on a clear 1-2-3, 4-5-6 pulse.",
+    "avoid": [
+     "Rapid 360-degree turns",
+     "High-impact jumps",
+     "Fast direction changes"
+    ]
+   },
+   "children": {
+    "game_version": "A 'freeze dance' where children skip in a circle and must stop or change direction when the tambourine stops.",
+    "duration_minutes": "3",
+    "counts": "Simplified 'Step, Hop, Step, Hop' vocal cues.",
+    "avoid": [
+     "Complex crossing steps",
+     "Long endurance sets"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-10T01:10:02Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -187,6 +497,15 @@
    }
   }
  ],
- "fingerprint": "262026abdf52afa8",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/tarantella.json"
+ },
+ "fingerprint": "1aa23b2aa91eb371",
+ "updated": "2026-12-10"
 }

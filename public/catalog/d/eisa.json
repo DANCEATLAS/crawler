@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "eisa",
  "name": "Eisa",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -12,16 +12,21 @@
   "name": "Eisa",
   "country": "Japan",
   "country_code": "JP",
+  "flag_emoji": "🇯🇵",
   "region": "Okinawa",
+  "family": "folk-circle",
   "era": "Origins in 17th-century nenbutsu Buddhist chant; modern competitive form developed in the 20th century",
   "tagline": "Okinawan ancestor-honoring drum dance of the Obon festival",
-  "profile": "Eisa is a folk dance from Okinawa Island in the Ryukyu Islands, derived from the Obon dance performed by community youth to honor ancestral spirits (Wikipedia). Modern Eisa is danced by 20-30 young people in lines or circles, accompanied by singing and three drum types - the large odaiko, medium shimedaiko and small hand-held paarankuu - plus the three-stringed sanshin (Wikipedia). Its core consists of nembutsu songs such as Mamauya Ninbuchi; the 1713 Ryukyu-koku yuraiki attributes the introduction of nembutsu to the Jodo monk Taichu (1552-1639) (Wikipedia). The first Zento Eisa Contest was held in Koza in 1956, transforming Eisa into a spectacular group performance (Wikipedia).",
-  "insight": "The 1956 Koza contest under U.S. occupation turned a solemn ancestral rite into competitive showmanship, and creative group Ryukyukoku Matsuri Daiko (formed 1982) spread Eisa internationally - operating, as of August 2024, 50 branches in Japan and 28 branches across eight other countries with roughly 2,500 members (Wikipedia; RMD Massachusetts).",
+  "profile": "Eisa is a folk dance from Okinawa Island derived from the Obon festival to honor ancestral spirits. Modern performances feature 20 to 30 young people dancing in lines or circles, accompanied by chanting and three distinct types of drums. While its roots lie in 17th-century Buddhist nembutsu chants, the dance transformed in the mid-20th century into a spectacular group performance characterized by high-energy drumming and synchronized choreography. Today, it exists both as a community-based tradition and a global 'creative' style that incorporates karate elements and modern Ryukyuan pop music.",
+  "insight": "The 1956 Koza contest under U.S. occupation turned a solemn ancestral rite into competitive showmanship, leading to the adoption of massive drum lines and the colorful turbans seen today.",
   "aliases": [
    "Eisa",
    "Okinawan Bon dance",
    "Eisa daiko",
-   "Eisaa"
+   "Eisaa",
+   "yensaa",
+   "yaisaa",
+   "ensaa"
   ],
   "related": [
    "Bon Odori",
@@ -31,7 +36,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Eisa_(dance)",
-   "https://www.mlit.go.jp/tagengo-db/en/R2-00914.html"
+   "https://www.mlit.go.jp/tagengo-db/en/R2-00914.html",
+   "https://www.wikidata.org/wiki/Q795532",
+   "https://fr.wikipedia.org/wiki/Eisa_(danse)"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Eisa_(dance)",
   "wikidata_qid": "Q795532",
@@ -48,7 +55,7 @@
   ],
   "lat": 26.3344,
   "lng": 127.8056,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -66,10 +73,234 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.5,
+  "last_researched_at": "2026-12-10T01:12:42Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Eisa originated as a sacred ritual to welcome and send off ancestral spirits during the Obon festival. Its historical core is the nembutsu, a Buddhist chant introduced to the Ryukyu Islands in the early 1600s by the monk Taichū. For centuries, these chants were performed by community youth or wandering performers known as Chondaraa, who conducted funeral services and puppet plays. The dance remained a local village affair until the early 20th century, when it began appearing at government-sponsored exhibitions. \n\nThe most significant shift occurred in 1956 during the U.S. occupation of Okinawa. To revitalize the economy of Koza, the first Zentō Eisa Contest was established. This competition introduced formal judging criteria based on technique, costume, and innovativeness, forcing groups to abandon simple village steps for complex, visually striking formations. To increase the 'punch' of the performance, groups significantly increased the number of drums used, leading to the powerful percussive soundscape associated with modern Eisa. \n\nIn the 1980s, the 'creative Eisa' movement emerged, led by groups like Ryukyukoku Matsuri Daiko. This style broke from village-specific heritage, allowing anyone to join regardless of their community of origin. Creative Eisa often utilizes modern Okinawan pop music, such as the songs of Hidekatsu, and integrates karate-inspired movements. This evolution has helped preserve Ryukyuan languages, which are otherwise endangered, by embedding them in popular performance. Today, Eisa is performed globally, from South America to Hawaii, serving as a vital link to Okinawan identity for the diaspora.",
+  "album_candidates": [
+   {
+    "title": "Mirukumunari",
+    "artist": "Hidekatsu",
+    "source": "https://en.wikipedia.org/wiki/Eisa_(dance)",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg/1280px-Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1689,
+    "height": 2985,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "HaeB / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg",
+    "description": "A member of the Tokeshi Youth Association (渡慶次青年會) from Yomitan-son (讀谷村) of Okinawa (沖繩), Japan performing a traditional Eisa dance at the 2016 Amis Music Festival (阿米斯音樂節) in Dulan Village (都蘭), Taitung County, Taiwan. [1]"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg/1280px-Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5184,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "HaeB / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg",
+    "description": "Members of the Tokeshi Youth Association (渡慶次青年會) from Yomitan-son (讀谷村) of Okinawa (沖繩), Japan performing a traditional Eisa dance at the 2016 Amis Music Festival (阿米斯音樂節) in Dulan Village (都蘭), Taitung County, Taiwan. [1]"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Eisa%2C_a_traditional_Okinawan_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Eisa%2C_a_traditional_Okinawan_dance.jpg/1280px-Eisa%2C_a_traditional_Okinawan_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1493,
+    "height": 2560,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "xiquinhosilva / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEisa%2C_a_traditional_Okinawan_dance.jpg",
+    "description": "Okinawa Island, the largest of the Okinawa Islands and the Ryukyu Islands of Japan, is known for its rich history and cultural heritage. With a subtropical climate, it offers a unique blend of natural beauty, from its sandy beaches to the lush Yanbaru forest in the north. \nThe island also holds significant historical importance due to its strategic location, which has been a critical point for mil"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Traditionally performed to honor ancestral spirits during Obon; community-based groups may view their specific village steps as sacred heritage.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "bon-odori"
   ]
  },
- "fingerprint": "ac85bede2ba77e59",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance is rooted in nembutsu Buddhist chants, with the 1713 Ryūkyū-koku yuraiki attributing their introduction to the monk Taichū (1552–1639). Another historical influence is the Chondaraa, a group of puppeteers and chanters who performed funeral services. The name 'Eisa' likely derives from a rhythmic exclamation in the traditional song Mamauya Ninbuchi. The transition from a religious rite to a public spectacle was accelerated by the 1956 Zentō Eisa Contest in Koza.",
+   "how_it_is_danced": "Dancers perform in doubled lines or circles, often led by male drummers followed by female or mixed-gender dancers. The movement is percussive and synchronized, with drummers striking their instruments while executing high-stepping footwork and turns. Creative variants often incorporate sharp, linear movements derived from karate. In traditional settings, men typically handle the drums while women dance drumless, though modern creative styles feature women playing all drum types.",
+   "music_and_instruments": "The primary accompaniment is the sanshin (a three-stringed lute) and three types of drums: the large ōdaiko barrel drum, the medium shimedaiko, and the small hand-held paarankuu. Performers also use yotsutake (bamboo castanets) and small hand gongs. The repertoire begins with traditional nembutsu songs like Mamauya Ninbuchi and Chōja nu Nagari, while modern groups often use Ryukyu pop music.",
+   "costume_and_setting": "Performers wear brightly colored vests, leggings, and a characteristic knotted turban. Costumes vary by local tradition and gender, though modern competition-style uniforms are increasingly luxurious. The dance is traditionally performed outdoors during the Obon festival in August, but modern festivals and contests take place in stadiums and city streets.",
+   "occasions_and_meaning": "Originally a ritual to honor ancestors during Obon, Eisa now serves as a symbol of Okinawan cultural identity and a form of popular entertainment. It is performed at community festivals, international cultural events, and competitive showcases. For the diaspora, it provides a connection to ancestral Ryukyuan languages and heritage.",
+   "notable_figures": "The Jōdo sect monk Taichū is credited with introducing the foundational chants. In the modern era, the artist Hidekatsu is central to the creative Eisa movement; his song 'Mirukumunari' is one of the most frequently performed pieces in the genre.",
+   "regional_variants": "Four main forms exist: Taiko Eisa (central Okinawa, mid-tempo), Paarankuu Eisa (Uruma, unhurried tempo), Drumless Eisa (Motobu Peninsula, fast tempo in a circle), and Female Eisa (northern Okinawa, varying tempo performed solely by women).",
+   "lineage": "Eisa is a subclass of Buddhist dance (nembutsu odori). It has influenced and been influenced by Ryukyu Buyo and local karate traditions. Modern 'creative Eisa' is a direct descendant of the traditional community-based forms."
+  },
+  "claims": [
+   {
+    "text": "Eisa is a folk dance originating from Okinawa Island performed during the Obon festival to honor ancestors.",
+    "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+   },
+   {
+    "text": "The 1713 Ryūkyū-koku yuraiki attributes the introduction of nembutsu chants to the monk Taichū.",
+    "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+   },
+   {
+    "text": "The 1956 Zentō Eisa Contest in Koza transformed the dance into a spectacular group performance.",
+    "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+   },
+   {
+    "text": "Creative Eisa groups often incorporate elements of traditional Eisa and karate.",
+    "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+   },
+   {
+    "text": "The group Ryukyukoku Matsuri Daiko, formed in 1982, helped spread creative Eisa internationally.",
+    "source": "https://en.wikipedia.org/wiki/Eisa_(dance)"
+   },
+   {
+    "text": "Eisa is considered one of the 100 natural sounds of Japan.",
+    "source": "https://fr.wikipedia.org/wiki/Eisa_(danse)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 6,
+   "rate": 0.857
+  },
+  "images": [
+   {
+    "title": "File:Eisa dance by Tokeshi Youth Association at Amis Music Festival 2016 IMF0854.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg/1280px-Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1689,
+    "height": 2985,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "HaeB",
+    "description": "A member of the Tokeshi Youth Association (渡慶次青年會) from Yomitan-son (讀谷村) of Okinawa (沖繩), Japan performing a traditional Eisa dance at the 2016 Amis Music Festival (阿米斯音樂節) in Dulan Village (都蘭), Taitung County, Taiwan. [1]",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0854.jpg",
+    "attribution": "HaeB / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Eisa dance by Tokeshi Youth Association at Amis Music Festival 2016 IMF0874.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg/1280px-Eisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5184,
+    "height": 3456,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "HaeB",
+    "description": "Members of the Tokeshi Youth Association (渡慶次青年會) from Yomitan-son (讀谷村) of Okinawa (沖繩), Japan performing a traditional Eisa dance at the 2016 Amis Music Festival (阿米斯音樂節) in Dulan Village (都蘭), Taitung County, Taiwan. [1]",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEisa_dance_by_Tokeshi_Youth_Association_at_Amis_Music_Festival_2016_IMF0874.jpg",
+    "attribution": "HaeB / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Eisa, a traditional Okinawan dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Eisa%2C_a_traditional_Okinawan_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Eisa%2C_a_traditional_Okinawan_dance.jpg/1280px-Eisa%2C_a_traditional_Okinawan_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1493,
+    "height": 2560,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "xiquinhosilva",
+    "description": "Okinawa Island, the largest of the Okinawa Islands and the Ryukyu Islands of Japan, is known for its rich history and cultural heritage. With a subtropical climate, it offers a unique blend of natural beauty, from its sandy beaches to the lush Yanbaru forest in the north. \nThe island also holds significant historical importance due to its strategic location, which has been a critical point for mil",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEisa%2C_a_traditional_Okinawan_dance.jpg",
+    "attribution": "xiquinhosilva / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "80-140",
+   "meter": "4/4",
+   "rhythm_pattern": "Strong downbeats punctuated by rapid drum rolls and syncopated sanshin melodies",
+   "instruments": [
+    "Sanshin",
+    "Ōdaiko",
+    "Shimedaiko",
+    "Paarankuu",
+    "Yotsutake",
+    "Hand gongs"
+   ],
+   "vocal_style": "Chanted nembutsu or folk singing with rhythmic exclamations (kakegoe)",
+   "musical_form": "Strophic songs often beginning with traditional chants and transitioning into faster folk or pop melodies",
+   "mood_keywords": [
+    "percussive",
+    "energetic",
+    "ancestral",
+    "celebratory"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Mirukumunari",
+     "artist": "Hidekatsu"
+    }
+   ],
+   "sound_description": "A driving percussive core of multiple drum sizes layered with the bright, percussive pluck of the sanshin and collective vocal chanting."
+  },
+  "episode_brief": {
+   "title_hook": "Drums for the Dead",
+   "logline": "Discover how a 17th-century Buddhist chant transformed into a global percussive phenomenon that defines Okinawan identity.",
+   "beats": [
+    "Opening on a quiet Obon night in a rural village with a single sanshin player",
+    "The entrance of the Chondaraa puppeteers, explaining the dance's funeral roots",
+    "Flashback to 1956: The Koza contest and the explosion of the 'spectacle' style",
+    "Close-up on the three drums: the massive ōdaiko, the shimedaiko, and the paarankuu",
+    "A rehearsal with Ryukyukoku Matsuri Daiko showing the integration of karate moves",
+    "The global spread: A split screen of Eisa in Okinawa and Eisa in Brazil",
+    "Closing with a massive circle dance where the community joins the performers"
+   ],
+   "visual_motifs": [
+    "The colorful knotted turban",
+    "Dust rising from synchronized stomping",
+    "The vibrating skin of the ōdaiko",
+    "The three strings of the sanshin"
+   ],
+   "music_cue": "Start with a slow, traditional nembutsu chant and transition into the driving beat of 'Mirukumunari'"
+  },
+  "connections": [
+   {
+    "name": "Bon Odori",
+    "relation": "sibling",
+    "note": "Both are ancestor-honoring dances performed during the Obon festival."
+   },
+   {
+    "name": "Ryukyu Buyo",
+    "relation": "influence",
+    "note": "Eisa shares the use of the sanshin and certain aesthetic elements with Okinawan classical dance."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-10T01:12:42Z",
+  "qc_score": 9.5
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ]
+ },
+ "teaching_withheld": "Traditionally performed to honor ancestral spirits during Obon; community-based groups may view their specific village steps as sacred heritage.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 2,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/eisa.json"
+ },
+ "fingerprint": "539bec4bb083e48c",
+ "updated": "2026-12-10"
 }

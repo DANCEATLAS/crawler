@@ -356,24 +356,109 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "xQT5i-vMjHM",
+   "url": "https://www.youtube.com/watch?v=xQT5i-vMjHM",
+   "title": "Trepak Russian Dance from Nutcracker, A Fun Elementary Music Orff Lesson with Mr. S",
+   "channel": "Matthew Stensrud",
+   "analysed_on": "2026-12-10",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "16 beats",
+   "parts": [
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "intro",
+     "note": "Mr. S introduces himself and his music classroom."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "context",
+     "note": "Introduces the Nutcracker and the Trepak Russian Dance."
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "Explains the AABA musical and movement pattern."
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "other",
+     "note": "Discusses adding a scarf prop and concludes the lesson."
+    }
+   ],
+   "steps": [
+    {
+     "name": "A Section",
+     "counts": "16 beats",
+     "description": "Musical pattern repeated twice with rhythmic movement."
+    },
+    {
+     "name": "B Section",
+     "counts": "16 beats",
+     "description": "16 more beats forming the bridge back to A."
+    }
+   ],
+   "cues": [
+    "A = 16 beats",
+    "B = 16 more beats"
+   ],
+   "teacher_style": "Mr. S introduces musical structure, movement sections, and props in a structured, classroom setting. He demonstrates sections and breaks down the musical form step by step.",
+   "distinctive_method": "Structuring the dance lesson entirely around the AABA form of the classical music piece.",
+   "what_works": [
+    "Clear breakdown of musical structure (AABA)",
+    "Demonstrating movement patterns alongside the music"
+   ],
+   "what_hinders": [
+    "Lack of detailed physical footwork instruction"
+   ],
+   "evidence": [
+    {
+     "start_s": 16,
+     "end_s": 25,
+     "topic": "teaching",
+     "observation": "Teacher stands facing camera in a classroom and introduces the lesson.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 115,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Teacher demonstrates movement corresponding to section A with rhythmic arm/leg gestures.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "1_vP7M0Cock",
@@ -436,6 +521,6 @@
   "polished": false,
   "file": "episodes/trepak.json"
  },
- "fingerprint": "dc6153daea609434",
- "updated": "2026-12-08"
+ "fingerprint": "ef1339f7a67e0a3f",
+ "updated": "2026-12-10"
 }

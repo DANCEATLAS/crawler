@@ -30,6 +30,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Janger_dance",
   "wikidata_qid": "Q1195657",
   "unesco": false,
+  "hero_video_youtube_id": "3ka7bd-ECsI",
+  "video_stack": [
+   {
+    "youtube_id": "3ka7bd-ECsI",
+    "role": "hero",
+    "title": "Tari Kreasi JANGER Bali | Tari Kreasi Bali gerakan mudah",
+    "channel": "Puputdhe",
+    "hd": true
+   },
+   {
+    "youtube_id": "evpmg0c-Jf4",
+    "role": "rendition",
+    "title": "Tari Janger Bali by Stela Project x Richel Prabarini",
+    "channel": "Stela Project",
+    "hd": true
+   },
+   {
+    "youtube_id": "Biwf4rO_beY",
+    "role": "rendition",
+    "title": "TARI JANGER",
+    "channel": "DNJ Production",
+    "hd": true
+   },
+   {
+    "youtube_id": "HI5WFGrZYUM",
+    "role": "rendition",
+    "title": "Tari Kreasi Janger - TMN",
+    "channel": "Tiara Winda",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -133,6 +164,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-10T01:22:01Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "kecak",
    "gandrung"
@@ -437,40 +474,85 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "3ka7bd-ECsI",
+   "url": "https://www.youtube.com/watch?v=3ka7bd-ECsI",
+   "analysed_on": "2026-12-10",
+   "observation": {
+    "setting": "outdoors or in a covered patio with a plain grey concrete wall and floor",
+    "dancers": "one female solo dancer",
+    "formation_and_space": "solo performance moving around the open floor space",
+    "posture": "upright torso with deep knee bends and low stances",
+    "footwork": "light stepping on balls of feet, heel lifts, low squatting steps, and pivoting turns",
+    "arms_and_hands": "expressive hand gestures with curled fingers and fluid, undulating arm movements extending to the sides and front",
+    "hips_and_torso": "subtle side-to-side torso sways and hip shifts",
+    "partnering": "none",
+    "levels_jumps_turns": "transitions between standing, deep knee bends, and a kneeling position on the floor, with graceful turns",
+    "costume_and_props": "black short-sleeve top, patterned dark sarong wrapped with a red and white sash, hair tied back in a bun; no props",
+    "cannot_infer": "exact footwork details obscured by long sarong skirt",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "synthesizer",
+      "gamelan-style bells"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 14,
+      "end_s": 27,
+      "what": "bouncing step on balls of feet with deep knee bend while holding arms bent in front with fluttering hand gestures"
+     },
+     {
+      "start_s": 58,
+      "end_s": 75,
+      "what": "kneeling on the floor with upper body swaying and arms extending forward and sweeping outward with expressive wrist turns"
+     },
+     {
+      "start_s": 145,
+      "end_s": 158,
+      "what": "pivoting turn on bent knees with arms extended and fingers curved in characteristic hand positions"
+     },
+     {
+      "start_s": 243,
+      "end_s": 249,
+      "what": "low squatting pose with one leg extended and arms held out in a graceful angular frame"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/janger.json"
  },
- "fingerprint": "e0292a9611994c45",
- "updated": "2026-12-08"
+ "fingerprint": "12d3e4468b9bb125",
+ "updated": "2026-12-10"
 }

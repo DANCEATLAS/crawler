@@ -1,8 +1,8 @@
 # Janger — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; the music & instruments section; the costume & setting section
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the music & instruments section; the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An exacting village dance teacher focusing on spatial discipline, sharp formation transitions, and expressive, fluid arm execution.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Infatuation of Menyali
 NARRATION: This is Janger. 1920s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (3ka7bd-ECsI)
 ON SCREEN: Title card: Janger · Indonesia · 1920s
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The performance opens with a tableau vivant and a welcoming song.
 NARRATION: Twelve male dancers known as kecak perform an elaborate initial routine before sitting in two facing rows of six.
 NARRATION: A female ensemble known as janger then enters, singing a traditional folk song while dancing at a slower pace with fluid, undulating arm movements.
 NARRATION: Watch for Fluid undulating arm movement, Tableau vivant.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (3ka7bd-ECsI)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Twelve male dancers in two facing rows of six forming an outer boundary, enclosing twelve female dancers in two lines of six
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -303,7 +303,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '3ka7bd-ECsI', 'checked_by_vision_model': True, 'title': 'Tari Kreasi JANGER Bali | Tari Kreasi Bali gerakan mudah'}
 Images: 8 licensed — Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Parallel rows of six dancers creating geometric framing, Undulating arms weaving through the visual field, Static tableau vivant breaking into sudden ensemble motion
@@ -313,9 +313,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
+Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
 
 Sources (2): https://en.wikipedia.org/wiki/Janger_dance; https://www.wikidata.org/wiki/Q1195657

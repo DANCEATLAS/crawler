@@ -5,93 +5,106 @@
  "title": "Waacking Tutorial For Beginners | How To Waack - Part 1 | DanceWithAbby",
  "channel": "DanceWithAbby",
  "viewer_ratio": 8.0,
- "analysed_at": "2026-11-09T21:51:12Z",
+ "analysed_at": "2026-12-10T01:31:14Z",
  "url": "https://www.youtube.com/watch?v=Z5ZKDmc6sNE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "Abhilash breaks down the movements into clear anatomical pathways and vivid imagery. She maintains an encouraging and upbeat tone while progressively increasing tempo.",
+  "teacher_style": "The teacher is energetic and encouraging, using clear, repetitive verbal instructions to guide the student. She breaks down complex movements into smaller, manageable segments to ensure the student understands the mechanics of the dance.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
     "t": "0:00",
     "segment": "intro",
-    "note": "Introduction and welcoming viewers to the waacking tutorial series"
+    "note": "The teacher introduces herself and the topic of the video."
    },
    {
     "t": "0:47",
     "segment": "context",
-    "note": "Explanation of the three main aspects of waacking: waack, punk, pose"
+    "note": "The teacher explains the three main aspects of Waacking: Waack, Punk, and Pose."
    },
    {
     "t": "1:27",
     "segment": "breakdown",
-    "note": "Introduction of the single arm roll drill"
+    "note": "The teacher breaks down the single arm roll step."
    },
    {
-    "t": "1:43",
-    "segment": "breakdown",
-    "note": "Detailed breakdown of the right arm roll pathway"
+    "t": "2:33",
+    "segment": "slow_practice",
+    "note": "The teacher practices the single arm roll slowly."
    },
    {
     "t": "3:36",
     "segment": "breakdown",
-    "note": "Breaking the movement down into smaller picture-by-picture counts"
+    "note": "The teacher breaks down the movement into smaller pictures."
+   },
+   {
+    "t": "4:00",
+    "segment": "follow_along",
+    "note": "The teacher practices the movement continuously."
    },
    {
     "t": "5:25",
-    "segment": "breakdown",
-    "note": "Switching to practice on the left side arm roll"
+    "segment": "slow_practice",
+    "note": "The teacher practices the movement on the left side."
    },
    {
-    "t": "6:40",
-    "segment": "other",
-    "note": "Practicing the arm rolls at a faster medium tempo"
+    "t": "6:38",
+    "segment": "slow_practice",
+    "note": "The teacher practices the movement at a faster tempo."
    }
   ],
-  "counting_scheme": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+  "counting_scheme": "5-6-7-8",
   "cues": [
-   "Roll your right arm up like that",
-   "Hit the back of your shoulder",
-   "Use that momentum",
-   "Extend as much as you can"
+   "roll your arm up",
+   "touch your hand to the shoulder",
+   "push it away",
+   "hit the back of your shoulder"
   ],
   "metaphors": [
-   "Imagine that there is some dust or there's like a bug on your shoulder",
-   "Use the back of the shoulder as a springboard, like giving you a rebound movement"
+   "imagine there is some dust or a bug on your shoulder",
+   "imagine that this part of your back is like a spring action",
+   "imagine that there is a line in front of you"
   ],
   "demonstration": {
    "angles": [
-    "front",
-    "side"
+    "mirror"
    ],
    "tempo_progression": [
-    "slow",
-    "half",
-    "full"
+    "slow"
    ],
    "repetitions_per_step": 4
   },
   "common_mistakes": [
-   "Going outwards instead of staying very close to the ears",
-   "One arm being stronger than the other"
+   "going outwards instead of staying close to the ears"
   ],
-  "safety": [],
+  "safety": [
+   "none"
+  ],
   "steps_taught": [
    {
     "name": "Single Arm Roll",
     "counts": "1-2-3-4",
-    "description": "Rolling the arm up, hitting the shoulder, extending up, and rolling forward down"
+    "description": "A rotational arm movement that involves rolling the arm up and hitting the back of the shoulder."
    }
   ],
   "absorbability": {
    "what_works": [
-    "Breaking movements down into numbered picture positions",
-    "Progressive tempo increases from slow to medium",
-    "Mirrored instruction for easy following"
+    "The teacher breaks down the movement into smaller, manageable pictures.",
+    "The teacher uses clear, repetitive verbal cues.",
+    "The teacher practices the movement at different tempos."
    ],
    "what_hinders": [
-    "Long verbal explanations before demonstrating"
+    "The video is mirrored, which can be confusing for some learners."
    ]
   },
   "quotes": [
@@ -101,29 +114,69 @@
    },
    {
     "t": "1:56",
-    "text": "Imagine that there is some dust or there's like a bug on your shoulder."
+    "text": "Imagine that there is some dust or there is like a bug on your shoulder."
    },
    {
-    "t": "3:36",
-    "text": "If I were to break the movement into small pictures, it will look like this."
+    "t": "2:21",
+    "text": "Use the back of the shoulder as a springboard."
    },
    {
-    "t": "6:28",
-    "text": "You should train your weaker side more so that both arms look equally graceful."
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:23:08Z",
-  "readings": [
+    "t": "4:37",
+    "text": "Imagine that there is a line in front of you, you are tracing that line."
+   },
    {
-    "verdict": "this_dance",
-    "shows": "A beginner tutorial teaching fundamental waacking arm rolls and technique.",
-    "why": "The video teaches core waacking movements like arm rolls and shoulder hits, which are essential technical elements of the dance style.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "6:30",
+    "text": "You should train your weaker side more so that both arms again look equally graceful."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 127,
+    "end_s": 143,
+    "topic": "teaching",
+    "observation": "The teacher explains the single arm roll and demonstrates it slowly.",
+    "viewpoint": "mirror",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 144,
+    "end_s": 155,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the arm roll, emphasizing the arm position.",
+    "viewpoint": "mirror",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 196,
+    "end_s": 212,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the arm roll, using the shoulder as a pivot point.",
+    "viewpoint": "mirror",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 336,
+    "end_s": 358,
+    "topic": "teaching",
+    "observation": "The teacher breaks down the movement into smaller pictures.",
+    "viewpoint": "mirror",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 435,
+    "end_s": 450,
+    "topic": "teaching",
+    "observation": "The teacher gives advice on hand position and arm movement.",
+    "viewpoint": "mirror",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher breaks down the movement into smaller, distinct 'pictures' to help the student understand the path of the arm."
+ },
+ "attempts": 2
 }

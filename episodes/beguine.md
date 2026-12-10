@@ -1,6 +1,6 @@
 # Beguine — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -302,6 +302,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 19 tutorial(s) of the latin-caribbean family studied · videos studied: 19
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
+Cues: left right left; right left right; shift your weight; hands above the waist; one two three tap five six seven tap; one two three four five six seven eight; abre cierra abre tap; ancho de tus hombros; lado a lado siempre; march on the spot; walk forward; do it again
 
 Sources (6): https://en.wikipedia.org/wiki/Beguine_(dance); https://www.wikidata.org/wiki/Q17080629; https://it.wikipedia.org/wiki/Beguine; https://es.wikipedia.org/wiki/Beguine; https://de.wikipedia.org/wiki/Beguine; https://archive.org/details/GAT_1987031701

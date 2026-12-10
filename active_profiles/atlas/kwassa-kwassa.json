@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-extending the lower back",
+          "Excessive speed before mastering the coordination"
+        ],
+        "counts": "Simple 1-2-1-2 back-and-forth counts.",
+        "duration_minutes": "3",
+        "game_version": "The 'Driving Game': children pretend to drive a car, using the Kwassa kwassa hip and hand motion to 'change gears' whenever the music speeds up."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid jerky movements",
+          "Deep pelvic rotations",
+          "Unsupported standing"
+        ],
+        "counts": "1, 2, 3, 4 with a pause on every 4th count to reset.",
+        "seated_version": "Perform the rhythmic back-and-forth hip tilt while seated, using the hands to follow the movement at waist level.",
+        "standing_version": "Hold onto a stable chair for balance while performing small, controlled hip sways.",
+        "tempo_and_range": "Reduce the speed of the 'saccadée' motion and limit the range of the hip sway to avoid strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands move to follow the hips",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Often performed in bars, ngandas, or for television/music video stages",
+      "hips_and_torso": "Hips move back and forth in a jerky, rhythmic motion",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo",
+      "posture": "Upright but flexible in the midsection",
+      "signature_moves": [
+        {
+          "description": "A mechanical hip and hand coordination mimicking the use of a vehicle's gear lever",
+          "name": "The Gearshift"
+        }
+      ],
+      "tempo_feel": "Saccadée (jerky) and fast",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Electric guitar",
+        "Drums",
+        "Bass guitar",
+        "Vocals"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "rhythmic",
+        "joyful",
+        "mechanical"
+      ],
+      "musical_form": "Verse followed by extended guitar-led 'seben' sections",
+      "reference_recordings": [
+        {
+          "artist": "Kanda Bongo Man",
+          "title": "Kwassa Kwassa"
+        }
+      ],
+      "rhythm_pattern": "Fast-paced soukous beat with frequent guitar solos",
+      "sound_description": "A high-tempo evolution of Congolese rumba characterized by bright, interlocking electric guitar lines and a driving percussion section that emphasizes the dance's jerky rhythm.",
+      "tempo_bpm": "",
+      "vocal_style": "Melodic Congolese rumba style transitioning into high-energy shouting or chanting during the dance sections"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Establish a rhythmic back-and-forth sway in the hips",
+        "Bring hands up to waist level",
+        "Move hands in synchronization with the hip sway, following the pelvic motion",
+        "Increase tempo to match the soukous 'seben' (fast section)"
+      ],
+      "formation": "Solo or synchronized group",
+      "level_notes": "Focus on the 'gearshift' mechanical feel of the hips.",
+      "rhythm": "Fast, jerky, and highly rhythmic"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2102263c961993e2a06a60719dc148f466053059c7a57b356a8eacecffbf48b3",
+  "fingerprint": "36a987ece39f7a6ebba1283fd05e89f4668b1ba3ff418b7e34ff88a557897c83",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +94,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific 'gearshift' variations (e.g., first gear vs. reverse) recognized in the choreography? Evidence needed: https://en.wikipedia.org/wiki/Kwassa_kwassa"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +112,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns used by Jeanora or Kanda Bongo Man's dancers to support the hip movement? Evidence needed: https://en.wikipedia.org/wiki/Kwassa_kwassa"
     ]
   },
   "id": "atlas:kwassa-kwassa",
@@ -45,8 +124,27 @@
   ],
   "music_options": [],
   "name": "Kwassa kwassa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "1cbd92dac8e5e82c",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kwassa_kwassa",
+      "question": "What are the specific footwork patterns used by Jeanora or Kanda Bongo Man's dancers to support the hip movement?",
+      "source": "https://en.wikipedia.org/wiki/Kwassa_kwassa",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources focus on hips and hands but omit the feet, which is essential for a complete teaching profile."
+    },
+    {
+      "domain": "research",
+      "id": "f28342eed6cf2fa2",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kwassa_kwassa",
+      "question": "Are there specific 'gearshift' variations (e.g., first gear vs. reverse) recognized in the choreography?",
+      "source": "https://en.wikipedia.org/wiki/Kwassa_kwassa",
+      "status": "candidate_unreviewed",
+      "why_needed": "The mechanic origin suggests a level of mimetic detail that could be used for advanced teaching units."
+    }
+  ],
+  "research_file": "research_results/kwassa-kwassa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +156,8 @@
   "slug": "kwassa-kwassa",
   "sources": [
     "https://en.wikipedia.org/wiki/Kwassa_kwassa",
-    "https://www.africanmusiclibrary.org/genre/Kwassa%20Kwassa"
+    "https://www.wikidata.org/wiki/Q3200833",
+    "https://fr.wikipedia.org/wiki/Kwassa_kwassa_(Comores)"
   ],
   "state": "researching",
   "video_evidence": []

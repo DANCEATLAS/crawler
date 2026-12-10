@@ -1,6 +1,6 @@
 # Cha-cha-cha (dance) — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Leader steps forward with left foot on count two, keeping right knee bent close behind left knee
 NARRATION: Full weight returns back onto the right foot on count three
-NARRATION: Count it: 1-2-3-4-and-1.
+NARRATION: Count it: 2-3-4-and-1.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-and-1. The meter is 4/4.
+NARRATION: Count: 2-3-4-and-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,7 +126,7 @@ NARRATION: Drill: Clapping the split 4-and-1 rhythm against a steady 4/4 pulse
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-and-1 · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step left foot sideways to the left on count four
@@ -134,7 +134,7 @@ NARRATION: Step 4: Half-close right foot toward left foot on count and
 NARRATION: Drill: Solo lateral chassés stepping side, half-close, side
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-and-1 · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,15 +147,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
-NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
+NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-and-1.
+NARRATION: Count-in: 2-3-4-and-1.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 124 bpm
@@ -186,7 +186,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-and-1. The meter is 4/4.
+NARRATION: Count: 2-3-4-and-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -200,7 +200,7 @@ NARRATION: Drill: Ball-flat foot pressure drills along a straight floorboard
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-and-1 · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Return weight to left foot on count three
@@ -211,7 +211,7 @@ NARRATION: Drill: Knee straightening and hip settling on slow counts two and thr
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-and-1 · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -224,15 +224,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
-NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
+NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-and-1.
+NARRATION: Count-in: 2-3-4-and-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary couple dance remaining largely in place on the dance floor without traveling around the room.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 124 bpm
@@ -263,7 +263,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-and-1. The meter is 4/4.
+NARRATION: Count: 2-3-4-and-1. The meter is 4/4.
 NARRATION: Rhythm pattern: Unsyncopated downbeat accent with continuous eighths or split fourth beat: 1, 2, 3, 4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -277,7 +277,7 @@ NARRATION: Drill: Cross Body Lead transitions with Cuban-style grounded contact
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-and-1 · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cross Body Lead: A Cuban-style rotational figure allowing partners to exchange places along a line.
@@ -285,7 +285,7 @@ NARRATION: Drill: Speed checks maintaining crisp upper body stillness
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-and-1 · repetitions: 3
+COUNTS: 2-3-4-and-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -298,15 +298,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid counting 1-2-cha-cha-cha which shifts timing off the authentic downbeat; avoid lifting feet high or bouncing vertically.
-NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 NARRATION: Teachers of this dance warn against: rocking on 1 in cha cha
+NARRATION: Teachers of this dance warn against: stepping too far back and forward instead of keeping the movement small and underneath the body
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2, 3, 4-and-1 count from a firm chair, tapping feet forward on count 2, returning on count 3, and shuffling side-together-side for the chassé. · For children: The 'Floor Wiper' game: children imagine wiping a leaf or paper across the floor with their feet on 'cha-cha-cha' without jumping. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-and-1.
+NARRATION: Count-in: 2-3-4-and-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stationary couple dance remaining largely in place on the dance floor without traveling around the room.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 124 bpm
@@ -346,9 +346,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4-and-1
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: side together side; back replace forward; forward forward forward; rock replace side together side; weight on the left foot
-Common mistakes the studied teachers name: stepping too far back and forward instead of keeping the movement small and underneath the body; rocking on 1 in cha cha
+Counting: 2-3-4-and-1
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full
+Cues: rock replace side together side; weight on the left foot; side together side; back replace forward; forward forward forward
+Common mistakes the studied teachers name: rocking on 1 in cha cha; stepping too far back and forward instead of keeping the movement small and underneath the body
 
 Sources (6): https://en.wikipedia.org/wiki/Cha-cha-cha_(dance); https://www.wikidata.org/wiki/Q208370; https://es.wikipedia.org/wiki/Chachachá_(baile); https://fr.wikipedia.org/wiki/Cha-cha-cha_(danse); https://pt.wikipedia.org/wiki/Chá-chá-chá_(dança); https://de.wikipedia.org/wiki/Cha-Cha-Cha

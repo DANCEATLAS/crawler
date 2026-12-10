@@ -1,6 +1,6 @@
 # Likok Pulo — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.85 · 9/9 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the costume & setting section; two or more connections; what to avoid / common mistakes
 
@@ -311,9 +311,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: kuy praktekkin bareng; ikuti gerakan pemain
 
 Sources (2): https://en.wikipedia.org/wiki/Likok_Pulo; https://www.wikidata.org/wiki/Q6547319

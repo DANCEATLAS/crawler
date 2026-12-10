@@ -1,6 +1,6 @@
 # Vannam — episode pack
 
-*Status: draft · built 2026-12-08 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -298,7 +298,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: the teacher uses a rhythmic counting scheme, often repeating
 Demonstration: views used by most teachers: front; tempo progression: full
 Cues: tam tam dana tanam; kunda gachi gata; taku taku tari kitta

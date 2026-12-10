@@ -1,6 +1,6 @@
 # Guaracha — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; teaching steps written out
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dance that Mocked Empires
 NARRATION: This is Guaracha. Late 18th century to present.
-ON SCREEN: Hero video, first 10 seconds (bChulCw-QeE)
+ON SCREEN: Hero video, first 10 seconds (vN7rZukLwV4)
 ON SCREEN: Title card: Guaracha · Cuba · Late 18th century to present
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Zapateado.
-ON SCREEN: Hero video full screen, 30–45 s (bChulCw-QeE)
+ON SCREEN: Hero video full screen, 30–45 s (vN7rZukLwV4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Independent couples; not a sequence dance.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -303,7 +303,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: In theatrical settings, male guaracheros wore colored shirts, white trousers, boots, and handkerchiefs on their heads; women wore white coats. Historically, it was performed in musical theatres, working-class dance salons, and Havana's brothels.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'bChulCw-QeE', 'checked_by_vision_model': False, 'title': 'Guaracha: Clases de baile por The Real Cuban Music'}
+Hero video: {'youtube_id': 'vN7rZukLwV4', 'checked_by_vision_model': False, 'title': 'Guaracha Mix | CARDIO INTENSO QUEMA GRASA'}
 Images: 1 licensed — Scan by NYPL / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: The scratch of a wooden güiro, 19th-century engravings of independent couples dancing, The colorful shirts and white trousers of the bufo guaracheros, The neon lights of the Alhambra Theatre
@@ -313,9 +313,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
+Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
 
 Sources (6): https://en.wikipedia.org/wiki/Guaracha; https://www.wikidata.org/wiki/Q1552806; https://es.wikipedia.org/wiki/Guaracha; https://fr.wikipedia.org/wiki/Guaracha; https://pt.wikipedia.org/wiki/Guaracha; https://de.wikipedia.org/wiki/Guaracha

@@ -6,9 +6,9 @@
  "teacher": "Rina Orellana Flamenco",
  "teacher_key": "rina-orellana-flamenco",
  "teacher_score": 51.1,
- "analysed_at": "2026-11-20T20:09:18Z",
+ "analysed_at": "2026-12-10T01:28:04Z",
  "url": "https://www.youtube.com/watch?v=iF60SihuJqk",
- "comments_read": 53,
+ "comments_read": 54,
  "schema": 3,
  "window": {
   "start_s": 0,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher introduces the cultural context of the dance. She then breaks down the hand clapping rhythm (palmas) and the arm/hand movements separately. Finally, she combines these elements into a follow-along practice routine.",
-  "signature": "The teacher explains the concept of 'compas' as both a musical measure and a state of being in rhythm, using the analogy of a favorite song to help learners recognize the rhythm.",
+  "teacher_system": "The teacher introduces flamenco history and rhythm, breaks down hand clapping (palmas) in a four-count compás, and then layers upper body posture and wrist movements.",
+  "signature": "Explaining the cultural and historical roots of flamenco and translating musical terms like compás before any movement begins.",
   "screen": {
    "views": [
     "front",
@@ -29,67 +29,49 @@
   },
   "practices": [
    {
+    "tag": "reason_for_the_movement",
+    "t": "0:39",
+    "what": "The teacher explains what flamenco is, its cultural origins among the Roma people in Andalusia, and its various influences."
+   },
+   {
     "tag": "counts_and_rhythm",
-    "t": "3:42",
-    "what": "The teacher demonstrates the four-count rhythm of tangos by clapping and counting aloud."
+    "t": "2:10",
+    "what": "The teacher explains the four-count rhythm of tangos and defines the musical measure known as compás."
    },
    {
-    "tag": "chunking",
-    "t": "3:53",
-    "what": "The teacher breaks down the hand-clapping technique (palmas) with a syncopated rhythm."
-   },
-   {
-    "tag": "repetition",
-    "t": "4:23",
-    "what": "The teacher leads the learner through multiple repetitions of the palmas pattern."
-   },
-   {
-    "tag": "music_early",
-    "t": "4:59",
-    "what": "The teacher practices the palmas pattern along with guitar music."
+    "tag": "counts_and_rhythm",
+    "t": "3:52",
+    "what": "The teacher demonstrates hand clapping (palmas) patterns with syncopated counts."
    },
    {
     "tag": "layering",
     "t": "6:04",
-    "what": "The teacher introduces arm and upper body positions, emphasizing rounded arms and engaged back muscles."
-   },
-   {
-    "tag": "chunking",
-    "t": "7:15",
-    "what": "The teacher breaks down the hand movements, starting from the pinky finger and moving through the wrist."
-   },
-   {
-    "tag": "repetition",
-    "t": "8:04",
-    "what": "The teacher drills the hand movements in both directions."
-   },
-   {
-    "tag": "tempo_ramp",
-    "t": "9:04",
-    "what": "The teacher leads the practice of arm and hand movements, starting very slowly and then speeding up."
+    "what": "The teacher explains arm and hand positions, emphasizing rounded arms and wrist articulation."
    }
   ],
   "adaptations": [
    {
-    "t": "6:54",
-    "difficulty": "Limited wrist flexibility or mobility.",
-    "adjustment": "The teacher suggests holding the forearm and making circles with the wrist to work towards better mobility.",
+    "t": "6:53",
+    "difficulty": "Limited flexibility or mobility in the wrist",
+    "adjustment": "Hold onto your forearm and make circles with the wrist to work towards it.",
     "kind": "easier"
    },
    {
     "t": "8:22",
-    "difficulty": "Maintaining balance and posture while focusing on arms.",
-    "adjustment": "The teacher advises placing one foot in front of the other to support the lower back and engage the core.",
+    "difficulty": "Struggling with lower back support during arm movements",
+    "adjustment": "Keep one foot in front of the other and keep abs engaged.",
     "kind": "easier"
    }
   ],
   "entry_points": [
-   "rhythm_first"
+   "story_first",
+   "rhythm_first",
+   "feet_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 342,
-   "pieces_taught": 3
+   "seconds_before_first_movement": 308,
+   "pieces_taught": 2
   },
   "mentor": {
    "voice": [
@@ -100,8 +82,8 @@
    ],
    "beliefs": [
     {
-     "t": "0:39",
-     "belief": "Flamenco is a cultural art form involving singing, dancing, and guitar that connects people and expresses emotion.",
+     "t": "0:41",
+     "belief": "Flamenco is a cultural art form involving singing, dancing, and guitar that connects mind, body, and soul.",
      "about": "what_dancing_is_for"
     }
    ],
@@ -131,58 +113,38 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Difficulty with coordination and feeling insecure",
+     "theme": "Complex coordination and a lot of information to take in",
      "tag": "other",
-     "count": 1
-    },
-    {
-     "theme": "Feeling overwhelmed by the amount of information",
-     "tag": "other",
-     "count": 1
+     "count": 2
     }
    ],
    "clicked": [
     {
-     "theme": "Clear, step-by-step instruction",
+     "theme": "Clear, well-explained step-by-step instruction and cuing",
      "tag": "other",
-     "count": 6
-    },
-    {
-     "theme": "Friendly and encouraging teaching style",
-     "tag": "other",
-     "count": 2
+     "count": 8
     }
    ],
    "requests": [
     {
-     "theme": "Recommendations for flamenco shoes",
+     "theme": "Asking about where to buy flamenco shoes and song names",
      "tag": "other",
-     "count": 2
-    },
-    {
-     "theme": "Information about the music used",
-     "tag": "other",
-     "count": 2
+     "count": 5
     }
    ],
    "meant": [
     {
-     "theme": "Joy and excitement to learn",
+     "theme": "Excitement and joy in learning flamenco for exercise or fun",
      "tag": "other",
-     "count": 5
-    },
-    {
-     "theme": "Using flamenco for exercise and health",
-     "tag": "other",
-     "count": 2
+     "count": 7
     }
    ]
   },
-  "limits": "The video does not show the teacher's feet during the entire lesson, which makes it difficult to see the footwork clearly."
+  "limits": "The video ends before full combinations with footwork are demonstrated."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-20T20:10:34Z",
   "attempts": 1,

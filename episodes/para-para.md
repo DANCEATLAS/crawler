@@ -1,6 +1,6 @@
 # Para Para — episode pack
 
-*Status: draft · built 2026-12-06 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed images (3 needed); what to avoid / common mistakes
 
@@ -55,7 +55,7 @@ NEEDS: tempo
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Historically performed in high-end Japanese night clubs and discotheques such as Maharaja, TwinStar, Velfarre, and 9LoveJ.
 NARRATION: Dancers, known as paralists, often adapted their styles to prevailing fashion trends including gyaru subculture, and later performed at anime conventions worldwide.
-ON SCREEN: Image gallery: 2 licensed images with attribution
+ON SCREEN: Image gallery: 1 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -325,7 +325,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'nah1-LwkJGQ', 'checked_by_vision_model': True, 'title': 'ParaPara Paradise 4 - 01 - Go Go Girls - Cyber Dance'}
-Images: 2 licensed — Mr.ちゅらさん / Wikimedia Commons / CC0 (CC0); Kiumaonzea / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
+Images: 1 licensed — "Epitanime 2009 : code parapara" by tangi_bertin is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/. Source: https://www.flickr.com/photos/55814502@N00/3585453872 (CC BY-SA 2.0)
 Footage: File:Parapara dance 2009 France.webm — https://upload.wikimedia.org/wikipedia/commons/2/23/Parapara_dance_2009_France.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; ParaPara Paradise Presents ガッチャ！ ラフ君 With ASH (2001, VHS) — https://archive.org/details/para-para-paradise-presents-with-ash-2001
 Motifs: Neon club lights and mirror balls, Crowds of dancers in synchronized rows, Instructional VHS tapes and modern YouTube screens
 Costume notes: Historically performed in high-end Japanese night clubs and discotheques such as Maharaja, TwinStar, Velfarre, and 9LoveJ. Dancers, known as paralists, often adapted their styles to prevailing fashion trends including gyaru subculture, and later performed at anime conventions worldwide.

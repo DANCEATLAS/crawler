@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "atsiagbekor",
  "name": "Atsiagbekor",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GH"
@@ -12,11 +12,13 @@
   "name": "Atsiagbekor",
   "country": "Ghana",
   "country_code": "GH",
+  "flag_emoji": "🇬🇭",
   "region": "West Africa",
+  "family": "folk-circle",
   "era": "Derived from the war dance Atamga; modern cultural-performance form",
-  "tagline": "Ewe war dance, modern variant of Agbekor/Atamga",
-  "profile": "Atsiagbekor is a traditional war dance of the Ewe people, originating in Ghana's Volta Region and extending to Togo and Benin (Wikipedia). It traces to the war dance Atamga and was historically performed in platoon formations reflecting reconnaissance, surprise attacks and combat maneuvers, with the Atimavu master drum leading an ensemble of drummers, dancers and singers. Today it is performed at social gatherings, festivals and educational institutions, notably by the Ghana Dance Ensemble at the University of Ghana (Wikipedia).",
-  "insight": "Educational centers such as the Dagbe Cultural Center in Kopeyia teach Atsiagbekor, and the Ghana Dance Ensemble has showcased it on global stages (Wikipedia).",
+  "tagline": "The Ewe war dance of strategic maneuvers and polyrhythmic master drumming",
+  "profile": "Atsiagbekor is a traditional war dance of the Ewe people, originating in the Volta Region of Ghana and extending into Togo and Benin. Derived from the ancient Atamga war dance, it historically served to commemorate military triumphs and demonstrate strategic battle formations. The performance is characterized by a structured transition from slow, stealthy preparation to high-intensity combat movements, all governed by the rhythmic commands of the Atimavu master drum. Today, it is maintained as a living cultural archive by groups like the Ghana Dance Ensemble and educational hubs such as the Dagbe Cultural Center.",
+  "insight": "Dancers in the fast section of Atsiagbekor mirror the intensity of battle, responding to cues from the Atimavu master drum that once signaled reconnaissance and surprise attacks.",
   "aliases": [
    "Atsia",
    "Atsiagbeko",
@@ -30,7 +32,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Atsiagbekor",
-   "https://en.wikipedia.org/wiki/Agbekor"
+   "https://en.wikipedia.org/wiki/Agbekor",
+   "https://www.wikidata.org/wiki/Q131394585"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Atsiagbekor",
   "wikidata_qid": "Q131394585",
@@ -47,15 +50,241 @@
   ],
   "lat": 6.13,
   "lng": 0.8,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-10T01:06:11Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Atsiagbekor traces its lineage to the Atamga, an ancient Ewe war dance performed to celebrate military victories and the return of warriors. The name itself translates to 'life display through drumming,' a reflection of the Ewe belief in the inseparable link between rhythm, movement, and the survival of the community. Historically, the dance was not merely a celebration but a physical reenactment of military tactics. Dancers moved in platoon formations, using specific gestures to represent reconnaissance missions, surprise attacks, and direct combat maneuvers. This martial foundation remains visible in the modern performance structure, which is divided into distinct slow and fast sections.\n\nIn the slow section, the movements are deliberate and controlled, symbolizing the stealth and preparation required before an engagement. As the tempo increases, the dance enters the fast section, representing the chaotic intensity and bravery of active battle. Every shift in movement is dictated by the Atimavu, or master drum, which acts as the conductor of the entire ensemble. The relationship between the drummer and the dancer is one of call-and-response; the drum provides the rhythmic cue, and the dancer executes the corresponding maneuver. This interplay creates a complex polyrhythmic environment that mirrors the communal ethos and strategic unity of Ewe society.\n\nCostume and symbolism are integral to the Atsiagbekor tradition. Historically, dancers wore raffia garments to signify their readiness for battle. While contemporary performances may use modern fabrics, they retain symbolic accessories such as red cloths, representing blood and sacrifice, and cowrie shells, which signify wealth and spiritual protection. The performance space is often a communal setting, such as a festival ground or social gathering, where the interaction between the lead singers, drummers, and dancers reinforces the social fabric. Through institutions like the University of Ghana’s Ghana Dance Ensemble, the dance has moved from the battlefield to the global stage, serving as a formal representation of Ewe history and identity.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "related_slugs": [
    "agbekor",
    "agbadza"
   ]
  },
- "fingerprint": "973565ee2722d9f8",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated from the Atamga war dance in the Volta Region of Ghana. It was historically used to commemorate triumphs in war and embody strategic battle formations used by Ewe warriors. It has since evolved from a military ritual into a performance of cultural expression.",
+   "how_it_is_danced": "The performance is structured into two main parts: a slow section and a fast section. The slow section represents stealth and preparation, while the fast section represents battle. Dancers move in platoon formations and must respond to specific rhythmic cues from the lead drum. Call-and-response chants are used between the leaders and the participants.",
+   "music_and_instruments": "The ensemble is led by the Atimavu, the master drum. It includes a group of drummers, dancers, and singers who create a polyrhythmic interplay. The music is characterized by rhythmic cues that dictate the specific movements of the dancers.",
+   "costume_and_setting": "Traditional costumes were made of raffia, symbolizing battle readiness. Modern versions include red cloths representing blood and sacrifice, and cowrie shells representing wealth and protection. Performances occur at social events, festivals, and educational centers.",
+   "occasions_and_meaning": "Atsiagbekor functions as a living archive of Ewe values, specifically bravery, strategic unity, and communal solidarity. It is performed at social gatherings and cultural festivals to celebrate Ewe identity.",
+   "notable_figures": "The Ghana Dance Ensemble at the University of Ghana is noted for showcasing the dance globally. The Dagbe Cultural Center in Kopeyia is a key institution for teaching the dance's rhythms and movements.",
+   "regional_variants": "The dance is practiced across the Ewe-speaking regions of Ghana, Togo, and Benin, with contemporary adaptations found in academic and professional dance ensembles.",
+   "lineage": "Atsiagbekor is a direct descendant of the Atamga war dance. It shares its rhythmic and cultural roots with other Ewe traditions like Agbekor."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Slow section: Stealthy, deliberate movements representing reconnaissance",
+    "Fast section: High-intensity movements representing combat",
+    "Drum response: Executing specific gestures in response to Atimavu cues",
+    "Call-and-response: Participating in vocal chants with the leader"
+   ],
+   "rhythm": "Polyrhythmic interplay led by the master drum",
+   "formation": "Platoon formations",
+   "level_notes": "Requires high physical stamina for the fast section and rhythmic precision to follow the master drum."
+  },
+  "claims": [
+   {
+    "text": "Atsiagbekor is a traditional war dance of the Ewe people from Ghana, Togo, and Benin.",
+    "source": "https://en.wikipedia.org/wiki/Atsiagbekor"
+   },
+   {
+    "text": "The dance originated from the Atamga war dance.",
+    "source": "https://en.wikipedia.org/wiki/Atsiagbekor"
+   },
+   {
+    "text": "The Atimavu master drum leads the performance.",
+    "source": "https://en.wikipedia.org/wiki/Atsiagbekor"
+   },
+   {
+    "text": "Performances are divided into slow and fast sections.",
+    "source": "https://en.wikipedia.org/wiki/Atsiagbekor"
+   },
+   {
+    "text": "Red cloth in the costume symbolizes blood and sacrifice.",
+    "source": "https://en.wikipedia.org/wiki/Atsiagbekor"
+   },
+   {
+    "text": "The Dagbe Cultural Center provides training in the dance.",
+    "source": "https://en.wikipedia.org/wiki/Atsiagbekor"
+   },
+   {
+    "text": "Atsiagbekor is classified as a war dance.",
+    "source": "https://www.wikidata.org/wiki/Q131394585"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific footwork patterns and counts are not described in the sources.",
+   "Specific arm and hand gestures are not described in the sources.",
+   "BPM for the slow and fast sections is not provided.",
+   "Safety or cultural 'what to avoid' specifics are not detailed."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "Polyrhythmic",
+   "rhythm_pattern": "Interplay between master drum cues and supporting drums",
+   "instruments": [
+    "Atimavu (master drum)",
+    "Supporting drums",
+    "Singers"
+   ],
+   "vocal_style": "Call-and-response chants",
+   "musical_form": "Structured into slow and fast sections",
+   "mood_keywords": [
+    "martial",
+    "intense",
+    "communal",
+    "strategic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A complex polyrhythmic soundscape where the deep, commanding tones of the Atimavu master drum lead an ensemble of drummers and singers in a call-and-response format."
+  },
+  "movement_profile": {
+   "posture": "Martial and alert",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Platoon formations reflecting battle maneuvers",
+   "partnering": "None; communal platoon structure",
+   "tempo_feel": "Transitions from slow/stealthy to fast/intense",
+   "signature_moves": [
+    {
+     "name": "Reconnaissance",
+     "description": "Slow, stealthy movements symbolizing preparation for battle"
+    },
+    {
+     "name": "Combat Maneuvers",
+     "description": "Fast, intense movements representing active fighting"
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "advanced",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Drum That Commands the Warrior",
+   "logline": "Discover how the Ewe people of Ghana transformed ancient battlefield tactics into a sophisticated display of rhythmic precision and communal bravery.",
+   "beats": [
+    "Opening at the Dagbe Cultural Center with students learning the Atimavu cues",
+    "Historical flashback to the Atamga war dance and its role in military victory",
+    "The slow section: Dancers demonstrate the stealth of reconnaissance",
+    "The master drum breaks the silence, signaling the transition to the fast section",
+    "Close-up on the symbolism of red cloth and cowrie shells in the costume",
+    "The Ghana Dance Ensemble performing on a modern stage, bridging tradition and contemporary art"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Understanding the Drum Cue",
+     "drills": [
+      "Listen to the Atimavu call",
+      "Identify the change in tempo between slow and fast sections",
+      "Basic call-and-response vocal practice"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The Atimavu master drum",
+    "Raffia and red cloth textures",
+    "Platoon-style synchronized movement",
+    "Cowrie shell accessories"
+   ],
+   "instructor_persona": "A master drummer or lead dancer from the Ghana Dance Ensemble",
+   "music_cue": "The sudden, sharp rhythmic break of the Atimavu transitioning from the slow to the fast section"
+  },
+  "connections": [
+   {
+    "name": "Atamga",
+    "relation": "parent",
+    "note": "Atsiagbekor traces its origins to this earlier war dance."
+   },
+   {
+    "name": "Agbekor",
+    "relation": "sibling",
+    "note": "Shares similar rhythmic structures and cultural origins."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on the upper body gestures of the slow section and the call-and-response chanting.",
+    "standing_version": "Perform the slow section maneuvers with reduced range of motion; avoid the high-intensity fast section.",
+    "tempo_and_range": "Maintain a steady, slow tempo throughout.",
+    "counts": "Use simplified 4/4 counts to align with the primary drum beat.",
+    "avoid": [
+     "Jumps",
+     "Rapid directional changes",
+     "High-intensity fast sections"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where children must change their movement based on different drum signals.",
+    "duration_minutes": "10",
+    "counts": "Simplified rhythmic patterns",
+    "avoid": [
+     "Complex polyrhythms",
+     "Heavy costumes"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-10T01:06:11Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 9,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "posture",
+    "label": "posture"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 7,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/atsiagbekor.json"
+ },
+ "fingerprint": "aeae340d4f8060cd",
+ "updated": "2026-12-10"
 }

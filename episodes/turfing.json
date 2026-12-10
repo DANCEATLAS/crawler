@@ -2,7 +2,7 @@
  "slug": "turfing",
  "name": "Turfing",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:09Z",
+ "built_at": "2026-12-10T02:10:10Z",
  "researched_at": "2026-11-24T21:30:34Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -788,12 +788,12 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "one two three four",
-   "shoulder elbow wrist hand out",
-   "five six seven eight",
    "left leg out right arm out",
    "drop",
    "keep your hands up",
+   "one two three four",
+   "shoulder elbow wrist hand out",
+   "five six seven eight",
    "keep everything still",
    "keep your left leg still",
    "right knee out"
@@ -810,6 +810,11 @@
   ],
   "steps_as_taught": [
    {
+    "name": "Puppeting Routine",
+    "counts": "1-8",
+    "description": "A loose arm and body routine with stepping and drops."
+   },
+   {
     "name": "Arm trace",
     "counts": "1-2-3-4",
     "description": "Stationary, feet shoulder-width apart; Right arm extended to the side, then moves in a sequence: shoulder, elbow, wrist, hand",
@@ -820,11 +825,6 @@
     "counts": "1-2-3-4",
     "description": "Stationary; Right shoulder leads the movement, left arm extended to the side",
     "t": "1:18"
-   },
-   {
-    "name": "Puppeting Routine",
-    "counts": "1-8",
-    "description": "A loose arm and body routine with stepping and drops."
    },
    {
     "name": "Miming routine",
@@ -847,6 +847,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0b0f0dd39d3a33bd74f25841eabd3f60e0106fd7646d523f494d7f44dd31357c",
+ "input_fingerprint": "49aec37d5c30ef5961a4e5db3c6c6cf1af57bc6f2334d307075616cdb5e3cc0d",
  "hero_checked": "pass"
 }

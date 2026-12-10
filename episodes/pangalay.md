@@ -1,6 +1,6 @@
 # Pangalay — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.35 · 16/16 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.35 · 16/16 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the costume & setting section
 
@@ -28,6 +28,7 @@ MUSIC: underscore
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Pangalay is performed mainly at weddings and other festive occasions, symbolizing grace and cultural identity.
 NARRATION: Its movements evoke celestial angels from pre-Islamic and Buddhist traditions, reflecting spiritual and ancestral connections.
+NARRATION: Today it is a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
@@ -114,7 +115,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Attach brass fingernail extensions (janggay) to fingers
 NARRATION: Step 2: Stand with relaxed shoulders and arms at sides
 NARRATION: Drill: Practice slow wrist rotations
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -181,7 +182,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate sideways hip swaying for Pakiring variant
 NARRATION: Drill: Combine shoulder waves with finger fluttering
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -250,7 +251,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Articulate wrists and fingers with fluttering motions
 NARRATION: Step 2: Incorporate sideways hip swaying for Pakiring variant
 NARRATION: Drill: Synchronize movements with partner
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -316,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (3): https://en.wikipedia.org/wiki/Pangalay; https://www.wikidata.org/wiki/Q12711151; https://fr.wikipedia.org/wiki/Pangalay

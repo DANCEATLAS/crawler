@@ -2,7 +2,7 @@
  "slug": "mbalax",
  "name": "Mbalax",
  "pack_version": "e2",
- "built_at": "2026-12-08T23:40:51Z",
+ "built_at": "2026-12-10T02:10:10Z",
  "researched_at": "2026-12-08T21:27:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Mbalax. 1970s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (CshRBcXTexc)",
      "Title card: Mbalax · Senegal · 1970s"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for ventilateur, xaj bi, moulaye chigin."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (CshRBcXTexc)",
      "Captions name each signature move as it appears",
      "Formation: Open social dance floors, individual displays in front of musicians, or spontaneous circle formations at celebrations."
     ],
@@ -734,7 +734,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "CshRBcXTexc",
+   "checked_by_vision_model": false,
+   "title": "Le Mbalakh, la danse populaire du Sénégal *** BBC Afrique"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -781,8 +785,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "146 tutorial(s) of the street-urban family studied",
-  "videos_studied": 146,
+  "source": "148 tutorial(s) of the street-urban family studied",
+  "videos_studied": 148,
   "counting": "count the polyrhythmic bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -793,16 +797,16 @@
   "cues": [
    "one two three four",
    "5-6-7-8",
-   "step touch",
-   "drop",
    "bend your knees",
    "cross",
-   "one and two",
-   "here we go",
-   "anchor in place",
-   "lock your arms",
    "dab",
-   "side step"
+   "drop",
+   "one and two",
+   "step touch",
+   "anchor in place",
+   "here we go",
+   "lock your arms",
+   "apri sinistra"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -820,7 +824,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -835,6 +839,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "95aa57e0c7494f2b0fc87004bbece042b61e1322c5a3e76384bb169a887e13d4",
- "hero_checked": null
+ "input_fingerprint": "002bb2b5076bd89e8d0f68ef16a564428d47f234784eea6919a5316fad68ee7c",
+ "hero_checked": "fail"
 }

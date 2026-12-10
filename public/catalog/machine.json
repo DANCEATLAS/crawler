@@ -1,40 +1,28 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-08T23:41:52Z",
+ "generated_at": "2026-12-10T02:12:03Z",
  "last_night": {
-  "date": "2026-12-08",
-  "started": "2026-12-08T21:26:44Z",
-  "finished": "2026-12-08T23:41:50Z",
-  "minutes": 135,
-  "questions": 526,
-  "unanswered": 2,
+  "date": "2026-12-10",
+  "started": "2026-12-10T00:11:13Z",
+  "finished": "2026-12-10T02:12:01Z",
+  "minutes": 121,
+  "questions": 446,
+  "unanswered": 0,
   "stages": 17,
   "errors": [],
   "trouble": [
-   "research: model trouble: overloaded 11, day_quota_used_up 5, model_gone 1, unusable_answer 1",
-   "qc: model trouble: overloaded 3, model_gone 2, timeout_or_network 1",
-   "hero_qc: model trouble: overloaded 3, model_gone 2, timeout_or_network 1",
-   "teaching: model trouble: overloaded 1",
-   "pedagogy: model trouble: waited_seconds 112, overloaded 9, model_gone 2, unusable_answer 1",
-   "footage: model trouble: overloaded 1",
-   "pictures: model trouble: overloaded 4"
+   "research: model trouble: overloaded 6, day_quota_used_up 4",
+   "qc: model trouble: waited_seconds 56",
+   "hero_qc: model trouble: waited_seconds 105",
+   "teaching: model trouble: waited_seconds 110",
+   "pedagogy: model trouble: waited_seconds 44, overloaded 2, rate_limited 1, model_gone 1",
+   "footage: model trouble: waited_seconds 40, overloaded 1",
+   "pictures: model trouble: overloaded 2",
+   "episodes: model trouble: overloaded 1",
+   "translate: model trouble: overloaded 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-18",
-   "minutes": 215,
-   "questions": 242,
-   "unanswered": 1,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-19",
-   "minutes": 154,
-   "questions": 239,
-   "unanswered": 1,
-   "errors": 0
-  },
   {
    "date": "2026-11-20",
    "minutes": 141,
@@ -170,23 +158,30 @@
   },
   {
    "date": "2026-12-08",
-   "minutes": 135,
+   "minutes": 137,
    "questions": 526,
    "unanswered": 2,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-10",
+   "minutes": 121,
+   "questions": 446,
+   "unanswered": 0,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1584,
-  "researched": 1173,
-  "published": 1022,
-  "active_ready": 146,
-  "one_short": 136,
-  "two_short": 102,
-  "three_to_five_short": 214,
-  "story_ready_teaching_withheld": 123,
-  "lessons_studied": 644,
-  "performances_observed": 813
+  "listed": 1591,
+  "researched": 1191,
+  "published": 1040,
+  "active_ready": 148,
+  "one_short": 154,
+  "two_short": 93,
+  "three_to_five_short": 217,
+  "story_ready_teaching_withheld": 122,
+  "lessons_studied": 671,
+  "performances_observed": 817
  },
  "line": [
   {
@@ -377,46 +372,55 @@
    "active_ready": 146,
    "lessons_studied": 644,
    "performances_observed": 813
+  },
+  {
+   "date": "2026-12-10",
+   "listed": 1591,
+   "researched": 1191,
+   "published": 1040,
+   "active_ready": 148,
+   "lessons_studied": 671,
+   "performances_observed": 817
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 17.1,
-   "published": 29.6,
-   "active_ready": 8.1
+   "listed": 14.5,
+   "published": 26.9,
+   "active_ready": 7.6
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 527
+   "profiles": 529
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 326
+   "profiles": 330
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 294
+   "profiles": 305
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 259
+   "profiles": 265
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 227
+   "profiles": 231
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 190
+   "profiles": 191
   },
   {
    "key": "lesson_plan",
@@ -426,37 +430,37 @@
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 146
+   "profiles": 150
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 138
+   "profiles": 140
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 126
+   "profiles": 130
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 105
+   "profiles": 107
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 103
+   "profiles": 105
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 59
+   "profiles": 60
   },
   {
    "key": "status",
    "label": "known to be living, revived or historical",
-   "profiles": 10
+   "profiles": 9
   }
  ],
  "closest": [
@@ -488,6 +492,16 @@
    ],
    "need_keys": [
     "footwork_counts"
+   ]
+  },
+  {
+   "slug": "allemande",
+   "name": "Allemande",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
    ]
   },
   {
@@ -671,6 +685,26 @@
    ]
   },
   {
+   "slug": "candombe",
+   "name": "Candombe",
+   "needs": [
+    "what to avoid: common mistakes or safety"
+   ],
+   "need_keys": [
+    "mistakes"
+   ]
+  },
+  {
+   "slug": "carimbo",
+   "name": "Carimbó",
+   "needs": [
+    "what to avoid: common mistakes or safety"
+   ],
+   "need_keys": [
+    "mistakes"
+   ]
+  },
+  {
    "slug": "carinosa",
    "name": "Cariñosa",
    "needs": [
@@ -829,36 +863,6 @@
    "need_keys": [
     "footwork_counts"
    ]
-  },
-  {
-   "slug": "dance-of-osman-taka",
-   "name": "Dance of Osman Taka",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "danza-prima",
-   "name": "Danza Prima",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "dashing-white-sergeant",
-   "name": "Dashing White Sergeant",
-   "needs": [
-    "a licensed picture or licensed footage"
-   ],
-   "need_keys": [
-    "picture"
-   ]
   }
  ],
  "owner": {
@@ -873,26 +877,26 @@
    "topics": 32,
    "read": 25
   },
-  "papers_read": 45,
-  "lessons_studied": 251,
-  "teachers_studied": 232,
-  "findings_checked": 376,
+  "papers_read": 47,
+  "lessons_studied": 261,
+  "teachers_studied": 242,
+  "findings_checked": 382,
   "practices": 43,
   "practices_in_dna": 36
  },
  "last_crawl": {
-  "at": "2026-12-08T20:25:25Z",
+  "at": "2026-12-09T23:28:29Z",
   "hero": {
-   "to_try": 42,
-   "tried": 42,
-   "found": 22
+   "to_try": 32,
+   "tried": 32,
+   "found": 16
   },
   "lessons": {
-   "due": 24,
-   "looked_at": 24,
-   "found": 15,
-   "second_looks": 2,
-   "one_more_lesson": 5,
+   "due": 23,
+   "looked_at": 23,
+   "found": 13,
+   "second_looks": 4,
+   "one_more_lesson": 4,
    "without_a_wider_articles_names": 0
   },
   "viral": {

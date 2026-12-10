@@ -1,13 +1,101 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partnering",
+          "Extended duration at high speeds"
+        ],
+        "counts": "Use '1-2-3' for the waltz and 'stomp-stomp-stomp' for the zapateo.",
+        "duration_minutes": "15",
+        "game_version": "The 'Horse Gallop' game: children must match their zapateo to the speed of the 'horse' (the music)."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid spins",
+          "High-impact stomping",
+          "Sudden changes in direction"
+        ],
+        "counts": "Focus on a simple 1-2-3 waltz count.",
+        "seated_version": "Perform the escobillao (sweeping) and zapateo (tapping) while seated, focusing on ankle mobility.",
+        "standing_version": "Perform the valsiao while holding onto a chair for balance, reducing the speed of the turns.",
+        "tempo_and_range": "Reduce tempo to 100 bpm; limit the force of the stomping to protect joints."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Partners hold hands at a distance (punta de soga) or in a waltz embrace; the man leads with the right hand on the woman's waist.",
+      "difficulty": "advanced",
+      "footwork": "Sliding steps (valsiao) transitioning into rapid stomping (zapateo) or sweeping (escobillao).",
+      "formation_and_space": "Couples move in a circular path (waltz turns) or stay in place for footwork displays.",
+      "hips_and_torso": "Torso remains relatively still; no excessive hip swaying.",
+      "levels_and_jumps": "Feet stay close to the floor, though in the llanero variant, feet may rise slightly during zapateo.",
+      "partnering": "The man initiates all figures; the woman follows with agility and grace.",
+      "posture": "Upright torso with slight knee flexion; energy is concentrated in the feet while the upper body remains stable.",
+      "signature_moves": [
+        {
+          "description": "The man stomps his feet in rapid succession, imitating a horse's gallop.",
+          "name": "Zapateo"
+        },
+        {
+          "description": "The woman brushes her feet quickly against the floor with legs extended.",
+          "name": "Escobillao"
+        }
+      ],
+      "tempo_feel": "Fast and driving, ranging from 152 bpm (passage) to 192 bpm (golpe).",
+      "what_to_avoid": "Avoid lifting the feet too high during the valsiao; avoid losing the 3-against-2 rhythmic tension."
+    },
+    "music_profile": {
+      "instruments": [
+        "Llanera harp",
+        "Cuatro",
+        "Maracas",
+        "Bandola",
+        "Mandolin"
+      ],
+      "meter": "3/4 and 6/8",
+      "mood_keywords": [
+        "energetic",
+        "festive",
+        "rhythmic",
+        "proud"
+      ],
+      "musical_form": "Passage (sedate, two parts) or Golpe (faster, fixed harmonic patterns).",
+      "reference_recordings": [
+        {
+          "artist": "Pedro Elias Gutierrez",
+          "title": "Alma Llanera"
+        },
+        {
+          "artist": "Arnulfo Briceño",
+          "title": "Ay Mi Llanura"
+        }
+      ],
+      "rhythm_pattern": "Hemiola or sesquiáltero (3 against 2)",
+      "sound_description": "A driving, percussive string sound dominated by the rapid plucking of the harp and the sharp, rhythmic strumming of the cuatro, punctuated by the crisp shaked of maracas.",
+      "tempo_bpm": "152",
+      "vocal_style": "Syllabic singing (one note per syllable) with melismatic influences; often features improvised counterpoints."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Valsiao: A sliding waltz step performed in a closed embrace.",
+        "Escobillao: A sweeping motion where the woman slides her feet back and forth as if brushing the floor.",
+        "Zapateo: Vigorous rhythmic stomping performed by the man in response to the harp's flourish.",
+        "Hand Turns: Coordinated turns while maintaining the couple's connection."
+      ],
+      "formation": "Couples in a circle or scattered across the floor",
+      "level_notes": "Requires high cardiovascular endurance and precise rhythmic timing between partners.",
+      "rhythm": "Polyrhythmic hemiola (alternating 3/4 and 6/8)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7bf6fd6e4c4d3d6f8e93705a9dd9174f37b50f4925b0eac083b770f30555dfbf",
+  "fingerprint": "0dbc24150d1fc318780420623d24bcd3506af074337cc08581a425741bbe9ce6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +103,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific differences in footwork patterns between the 'Seis por derecho' and 'Pajarillo' rhythms? Evidence needed: https://es.wikipedia.org/wiki/Joropo"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +120,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the hand signals or cues from the man to the woman function during the 'punta de soga' position? Evidence needed: https://es.wikipedia.org/wiki/Joropo"
     ]
   },
   "id": "atlas:joropo",
@@ -45,8 +132,27 @@
   ],
   "music_options": [],
   "name": "Joropo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "af2c495d1c86cbf9",
+      "next_evidence": "https://es.wikipedia.org/wiki/Joropo",
+      "question": "What are the specific differences in footwork patterns between the 'Seis por derecho' and 'Pajarillo' rhythms?",
+      "source": "https://es.wikipedia.org/wiki/Joropo",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention these as distinct 'golpes' but do not provide the specific rhythmic footwork variations needed for advanced teaching."
+    },
+    {
+      "domain": "video",
+      "id": "b4ce2a16fcf3d458",
+      "next_evidence": "https://es.wikipedia.org/wiki/Joropo",
+      "question": "How do the hand signals or cues from the man to the woman function during the 'punta de soga' position?",
+      "source": "https://es.wikipedia.org/wiki/Joropo",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources state the man leads the figures, but the specific mechanics of the lead/follow communication are not described."
+    }
+  ],
+  "research_file": "research_results/joropo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +164,13 @@
   "slug": "joropo",
   "sources": [
     "https://en.wikipedia.org/wiki/Joropo",
-    "Source: Joropo on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Joropo"
+    "https://www.wikidata.org/wiki/Q1202208",
+    "https://es.wikipedia.org/wiki/Joropo",
+    "https://fr.wikipedia.org/wiki/Joropo",
+    "https://de.wikipedia.org/wiki/Joropo",
+    "https://it.wikipedia.org/wiki/Joropo",
+    "https://ich.unesco.org/en/RL/02092"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

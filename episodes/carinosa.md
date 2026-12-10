@@ -1,6 +1,6 @@
 # Cariñosa — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; teaching steps written out; what to avoid / common mistakes
 

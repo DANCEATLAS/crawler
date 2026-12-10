@@ -1,6 +1,6 @@
 # Hungarian dance — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Itching Soles of the Carpathian Basin
 NARRATION: This is Hungarian dance. 10th century to present.
-ON SCREEN: Hero video, first 10 seconds (ynCEvFaJCZg)
+ON SCREEN: Hero video, first 10 seconds (BRbt4s9aU40)
 ON SCREEN: Title card: Hungarian dance · Hungary · 10th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dances are characterized by improvisation within a small core reperto
 NARRATION: The Karikázó is a women-only circle dance with unison singing.
 NARRATION: The Legényes is a complex male solo dance where dancers perform intricate motifs to eight-measure musical periods.
 NARRATION: Watch for Csárdáslépés, Lippentős, Pont.
-ON SCREEN: Hero video full screen, 30–45 s (ynCEvFaJCZg)
+ON SCREEN: Hero video full screen, 30–45 s (BRbt4s9aU40)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Ranges from closed circles and chains to solo improvisational spaces and couple formations.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Csárdáslépés: A fundamental two-step motif used in the Csárdás.
 NARRATION: Lippentős: A half-turn performed with a distinct bending of the knee.
-NARRATION: Count it: .
+NARRATION: Count it: 1-2.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2.
 NARRATION: Rhythm pattern: Organized into eight-measure periods called pont..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,9 +121,10 @@ NARRATION: Step 1: Csárdáslépés: A fundamental two-step motif used in the Cs
 NARRATION: Step 2: Lippentős: A half-turn performed with a distinct bending of the knee.
 NARRATION: Footwork from the sources: Intricate and rhythmic; includes the two-step csárdáslépés and the knee-bending lippentős.
 NARRATION: Drill: The two-step csárdáslépés in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Pont: An eight-measure period of motifs used in the Legényes to match musical phrasing.
@@ -131,6 +132,7 @@ NARRATION: Step 4: Partner Release: A playful movement in couple dances where th
 NARRATION: Drill: Side-to-side weight shifts with knee softening
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping and boot-slapping motifs while seated; focus on the unison singing of the Karikázó. · For children: The 'Söprűtánc' (broom dance) can be adapted as a rhythmic coordination game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2.
 NARRATION: Rhythm pattern: Organized into eight-measure periods called pont..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,9 +192,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Closing Formulae: Specific rhythmic steps used to conclude a 'pont' in male solo dances.
 NARRATION: Drill: The lippentős knee-bend turn
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Csárdáslépés: The characteristic two-step motif of the national dance.
@@ -201,6 +204,7 @@ NARRATION: Drill: Shouting a two-line táncszó on the beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping and boot-slapping motifs while seated; focus on the unison singing of the Karikázó. · For children: The 'Söprűtánc' (broom dance) can be adapted as a rhythmic coordination game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Ranges from closed circles and chains to solo improvisational spaces and couple formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2.
 NARRATION: Rhythm pattern: Organized into eight-measure periods called pont..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,9 +265,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Partner Release: A playful movement in couple dances where the partner is momentarily let go.
 NARRATION: Step 2: Closing Formulae: Specific rhythmic steps used to conclude a 'pont' in male solo dances.
 NARRATION: Drill: Executing a closing formula at the end of 8 measures
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Pont: A structured sequence of motifs fitting an eight-measure musical phrase.
@@ -271,6 +276,7 @@ NARRATION: Drill: Stringing together three distinct rhythmic motifs
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -289,7 +295,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping and boot-slapping motifs while seated; focus on the unison singing of the Karikázó. · For children: The 'Söprűtánc' (broom dance) can be adapted as a rhythmic coordination game. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Ranges from closed circles and chains to solo improvisational spaces and couple formations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -318,7 +324,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'ynCEvFaJCZg', 'checked_by_vision_model': False, 'title': 'Gustavo Dudamel - Hungarian Dance No. 5 - Brahms'}
+Hero video: {'youtube_id': 'BRbt4s9aU40', 'checked_by_vision_model': False, 'title': 'Hungary 🇭🇺 • A Dance Medley! (World Dance Series: ep14) Magyar néptánc'}
 Images: 6 licensed — József Bikkessy Heinbucher / Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); FOTO:Fortepan — ID 88685: Adományozó/Donor: Urbán Tamás. archive copy at the Wayback Machine / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Hajdugirl / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Koós Ildikó / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Dust rising from wooden floors, The glint of a shepherd's axe, Spinning skirts in a circle dance, Close-up of rhythmic boot-slapping
@@ -328,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 233 tutorial(s) of the folk-circle family studied · videos studied: 233
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; hop back; 1 2 3 4 5 6; 1 2 3 4; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; hajmo zajedno; remate; step together step; up knee
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: firm arms
 
 Sources (4): https://en.wikipedia.org/wiki/Hungarian_folk_dance; https://www.wikidata.org/wiki/Q1162469; https://fr.wikipedia.org/wiki/Danse_hongroise; https://archive.org/details/artplayerpianoa00grewgoog

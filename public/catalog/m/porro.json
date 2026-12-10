@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "porro",
  "name": "Porro",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Luisa Fernanda Flórez Mesa, in a filmed lesson"
+   ],
+   "count": 2,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Balanceo",
+     "counts": "1-2",
+     "teacher": "Luisa Fernanda Flórez Mesa",
+     "lesson": "LanJbnUHKIc"
+    },
+    {
+     "step": "Enlace",
+     "counts": "1-2",
+     "teacher": "Luisa Fernanda Flórez Mesa",
+     "lesson": "LanJbnUHKIc"
+    },
+    {
+     "step": "Chacé",
+     "counts": "1-2",
+     "teacher": "Luisa Fernanda Flórez Mesa",
+     "lesson": "LanJbnUHKIc"
+    }
+   ],
+   "witnesses": [
+    "the teacher Luisa Fernanda Flórez Mesa, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -145,7 +174,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "abro, cierro",
+     "teachers": 1
+    },
+    {
+     "call": "uno, dos",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -169,5 +211,5 @@
   "the_tradition_is_named": "Colombia, Cordoba/Sucre",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-10"
 }

@@ -80,9 +80,16 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "The Dougie",
-    "counts": "1-2-3-4",
-    "description": "A hip-hop dance involving a side-to-side step with a dip and arm movement."
+    "name": "feet",
+    "counts": "5-6-7-8",
+    "description": "Step out right, step in left, step out right, step in left; Arms are loose at sides",
+    "t": "0:56"
+   },
+   {
+    "name": "arms",
+    "counts": "5-6-7-8",
+    "description": "Feet step out and dip; Arms push out to the side with each step",
+    "t": "3:25"
    }
   ],
   "absorbability": {
@@ -163,7 +170,14 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "The teacher uses a split-screen to show both the full body and the feet, which is helpful for learning the footwork."
+  "distinctive_method": "The teacher uses a split-screen to show both the full body and the feet, which is helpful for learning the footwork.",
+  "steps_first_study": [
+   {
+    "name": "The Dougie",
+    "counts": "1-2-3-4",
+    "description": "A hip-hop dance involving a side-to-side step with a dip and arm movement."
+   }
+  ]
  },
  "attempts": 1,
  "identity": {
@@ -178,5 +192,110 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-10T01:42:34Z",
+  "window": {
+   "start_s": 9,
+   "end_s": 489,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8",
+    "steps": [
+     {
+      "t": "0:56",
+      "name": "feet",
+      "counts": "5-6-7-8",
+      "feet": "Step out right, step in left, step out right, step in left",
+      "body": "Arms are loose at sides"
+     },
+     {
+      "t": "1:13",
+      "name": "feet dip",
+      "counts": "5-6-7-8",
+      "feet": "Step out right, dip on left, step out right, dip on left",
+      "body": "Body leans left and right with the steps"
+     },
+     {
+      "t": "1:50",
+      "name": "torso",
+      "counts": "5-6-7-8",
+      "feet": "Feet stay in place with the dip",
+      "body": "Torso leans and sways side to side"
+     },
+     {
+      "t": "3:25",
+      "name": "arms",
+      "counts": "5-6-7-8",
+      "feet": "Feet step out and dip",
+      "body": "Arms push out to the side with each step"
+     },
+     {
+      "t": "4:12",
+      "name": "head",
+      "counts": "5-6-7-8",
+      "feet": "Feet step out and dip",
+      "body": "Head looks down at the heel on the steps"
+     }
+    ],
+    "pattern": "Step out and dip side to side, adding torso sway, arm pushes, and head tilts on counts of 8.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / 1-2-3-4",
+    "steps": [
+     {
+      "t": "0:56",
+      "name": "feet",
+      "counts": "5-6-7-8",
+      "feet": "step out with right foot, step in with left, step out with left, step in with right",
+      "body": "arms swing naturally"
+     },
+     {
+      "t": "1:49",
+      "name": "torso",
+      "counts": "5-6-7-8",
+      "feet": "step out with right foot, step in with left, step out with left, step in with right",
+      "body": "lean to the right, then to the left, then to the right, then to the left"
+     },
+     {
+      "t": "3:24",
+      "name": "arms",
+      "counts": "5-6-7-8",
+      "feet": "step out with right foot, step in with left, step out with left, step in with right",
+      "body": "push right arm across body, then left arm across body, then right, then left"
+     },
+     {
+      "t": "4:11",
+      "name": "head",
+      "counts": "1-2-3-4",
+      "feet": "step out with right foot, step in with left, step out with left, step in with right",
+      "body": "look down at the heel of the foot that is stepping out"
+     },
+     {
+      "t": "5:30",
+      "name": "double",
+      "counts": "1-2-3-4",
+      "feet": "step out with right foot, step in with left, step out with right, step out with right",
+      "body": "arms push right, left, right, right"
+     }
+    ],
+    "pattern": "The steps are combined into a sequence that repeats, with the arms and head added to the basic footwork.",
+    "cannot_tell": "The speed of the dance is not specified, and the music is not included in the video.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.4,
+  "agree": "same_moments"
  }
 }

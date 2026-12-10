@@ -1,6 +1,6 @@
 # Lean Back — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-10 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -308,9 +308,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 146 tutorial(s) of the street-urban family studied · videos studied: 146
+Source: 148 tutorial(s) of the street-urban family studied · videos studied: 148
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; step touch; drop; bend your knees; cross; one and two; here we go; anchor in place; lock your arms; dab; side step
+Cues: one two three four; 5-6-7-8; bend your knees; cross; dab; drop; one and two; step touch; anchor in place; here we go; lock your arms; apri sinistra
 
 Sources (5): https://en.wikipedia.org/wiki/Lean_Back; https://www.wikidata.org/wiki/Q2441388; https://es.wikipedia.org/wiki/Lean_Back; https://de.wikipedia.org/wiki/Lean_Back; https://it.wikipedia.org/wiki/Lean_Back
