@@ -2,7 +2,7 @@
  "slug": "cajun-music",
  "name": "Cajun music",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:09Z",
+ "built_at": "2026-12-11T04:48:50Z",
  "researched_at": "2026-12-06T18:03:41Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -835,30 +835,46 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: back, front",
-   "tempo progression: full"
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full"
   ],
   "cues": [
    "cross kick on the spot",
    "shuffle forward half turn",
    "grapevine to the left",
-   "kick ball change"
+   "kick ball change",
+   "follow the feet",
+   "side step",
+   "two-steps one way two steps the other"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "breakdown"
+   "context",
+   "breakdown",
+   "follow_along",
+   "music_practice"
   ],
   "steps_as_taught": [
    {
     "name": "Cajun Moon basic",
     "counts": "",
     "description": "Cross, kick, shuffle, grapevine, and kick ball change sequence starting on the left foot."
+   },
+   {
+    "name": "Cajun Jitterbug",
+    "counts": "",
+    "description": "Side-to-side stepping partner dance with turns and rocking motions"
+   },
+   {
+    "name": "Cajun Two-Step",
+    "counts": "2 steps each way",
+    "description": "Two steps one way and two steps the other with alternating lead feet"
    }
   ]
  },
@@ -878,6 +894,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "c11915758a00c345fd73bfe8a7b2966497f0512dcabd07d3a8ee1bb30f579dea",
+ "input_fingerprint": "9a56f5dca9b8464fb5d3def8d832be74253b054f8ded1fd3d1810df92639d6a0",
  "hero_checked": "pass"
 }

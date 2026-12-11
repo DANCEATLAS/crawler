@@ -1,0 +1,174 @@
+{
+ "youtube_id": "964zVzDq784",
+ "slug": "pangalay",
+ "dance": "Pangalay",
+ "title": "Pangalay Dance tutorial",
+ "channel": "DARWIN RAMOS VLOGS 2.0",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-11T04:11:13Z",
+ "url": "https://www.youtube.com/watch?v=964zVzDq784",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates the full choreography on stage from beginning to end without verbal instruction or breakdown. The video serves as a performance demonstration rather than an interactive tutorial.",
+  "language": "Tagalog",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "Demonstration of the Pangalay dance choreography on stage"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear full-body view of the dancer"
+   ],
+   "what_hinders": [
+    "No verbal breakdown, instruction, or explanation of steps"
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "Dancer standing still on stage before starting choreography",
+    "viewpoint": "front, static",
+    "cannot_infer": "exact foot placement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Pure demonstration without speech or step-by-step breakdown"
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-11T04:19:06Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a dance performance without any step breakdown, explanation, or counting.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:17",
+      "name": "Basic arm movement",
+      "counts": "",
+      "feet": "Standing still, weight on both feet",
+      "body": "Arms extended to the sides, palms facing down, fingers moving in a wave-like motion"
+     },
+     {
+      "t": "0:25",
+      "name": "Arm extension",
+      "counts": "",
+      "feet": "Standing still, weight on both feet",
+      "body": "Arms extended forward, one hand slightly higher than the other, fingers moving"
+     },
+     {
+      "t": "0:41",
+      "name": "Side-to-side arm movement",
+      "counts": "",
+      "feet": "Standing still, weight on both feet",
+      "body": "Arms move from one side to the other, maintaining the wave-like finger motion"
+     },
+     {
+      "t": "0:59",
+      "name": "Arm rotation",
+      "counts": "",
+      "feet": "Standing still, weight on both feet",
+      "body": "Arms rotate in a circular motion, fingers moving"
+     },
+     {
+      "t": "1:13",
+      "name": "Walking with arm movement",
+      "counts": "",
+      "feet": "Walking slowly in a small circle",
+      "body": "Arms extended to the sides, fingers moving"
+     },
+     {
+      "t": "1:43",
+      "name": "Overhead arm movement",
+      "counts": "",
+      "feet": "Standing still, weight on both feet",
+      "body": "Arms raised above the head, fingers moving"
+     },
+     {
+      "t": "1:58",
+      "name": "Crossed arm movement",
+      "counts": "",
+      "feet": "Standing still, weight on both feet",
+      "body": "Arms crossed in front of the chest, fingers moving"
+     },
+     {
+      "t": "2:13",
+      "name": "Side-to-side arm movement with step",
+      "counts": "",
+      "feet": "Small steps to the side",
+      "body": "Arms move from one side to the other, fingers moving"
+     },
+     {
+      "t": "2:30",
+      "name": "Walking with arm movement",
+      "counts": "",
+      "feet": "Walking in a small circle",
+      "body": "Arms extended to the sides, fingers moving"
+     },
+     {
+      "t": "2:48",
+      "name": "Final pose",
+      "counts": "",
+      "feet": "Standing still, weight on both feet",
+      "body": "Arms raised above the head, fingers moving, then brought down to the chest"
+     }
+    ],
+    "pattern": "The dance consists of a series of arm movements, often accompanied by small steps or walking in a circle, which are repeated throughout the dance.",
+    "cannot_tell": "The specific counts for each step are not provided by the teacher, and the video does not show the feet clearly at all times.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

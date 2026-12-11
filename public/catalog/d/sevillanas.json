@@ -176,6 +176,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "zzgF-D0CO6g",
+    "title": "Curso: Aprende a Bailar Sevillanas con Pilar Astola: Introducción y 1º pasos.",
+    "channel": "Pilar Astola",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "alegras",
    "fandango",
@@ -469,6 +482,102 @@
  },
  "lessons": [
   {
+   "youtube_id": "KWpbsoVo33g",
+   "url": "https://www.youtube.com/watch?v=KWpbsoVo33g",
+   "title": "Primera Sevillana - Tutorial",
+   "channel": "Espacio de Danza y Creación",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Emilio Serrano introduces himself and explains the structure of the tutorial series for Sevillanas"
+    },
+    {
+     "t": "0:57",
+     "seconds": 57,
+     "segment": "breakdown",
+     "note": "Breaks down the footwork for the first copla of the first sevillana"
+    },
+    {
+     "t": "1:37",
+     "seconds": 97,
+     "segment": "breakdown",
+     "note": "Teaches the footwork for the second copla"
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "breakdown",
+     "note": "Teaches the footwork for the third copla"
+    },
+    {
+     "t": "2:57",
+     "seconds": 177,
+     "segment": "breakdown",
+     "note": "Explains and demonstrates arm movements for the sevillana"
+    },
+    {
+     "t": "3:29",
+     "seconds": 209,
+     "segment": "follow_along",
+     "note": "Combines arms and feet together for the full first sevillana demonstration"
+    },
+    {
+     "t": "4:54",
+     "seconds": 294,
+     "segment": "music_practice",
+     "note": "Full demonstration of the first sevillana with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paseo de Sevillana",
+     "counts": "1 to 6",
+     "description": "Stepping forward with alternating feet in a rhythmic walking pattern."
+    },
+    {
+     "name": "Cruce",
+     "counts": "1, 2, 3",
+     "description": "Crossing step with left and right foot ending in a pose."
+    }
+   ],
+   "cues": [
+    "Un, dos, tres, cuatro, cinco, seis",
+    "Cruce, izquierdo, derecho, arriba",
+    "Olé"
+   ],
+   "teacher_style": "Emilio Serrano teaches with an encouraging and structured approach, breaking down each copla into distinct footwork and arm components. He demonstrates clearly while speaking directly to the camera, guiding students step by step through the first sevillana.",
+   "distinctive_method": "Isolating the feet completely across all three coplas before layering in the traditional arm movements.",
+   "what_works": [
+    "Separating footwork instruction from arm movements before combining them",
+    "Clear counts and verbal walkthroughs of every sequence"
+   ],
+   "what_hinders": [
+    "Moving quickly between coplas without extensive repetition"
+   ],
+   "evidence": [
+    {
+     "start_s": 98,
+     "end_s": 129,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork progression from side profile view",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "exact weight transfer nuances without closer foot angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "zzgF-D0CO6g",
    "url": "https://www.youtube.com/watch?v=zzgF-D0CO6g",
    "title": "Curso: Aprende a Bailar Sevillanas con Pilar Astola: Introducción y 1º pasos.",
@@ -637,6 +746,6 @@
   "polished": false,
   "file": "episodes/sevillanas.json"
  },
- "fingerprint": "37c925af8100191a",
- "updated": "2026-12-10"
+ "fingerprint": "d16e1c4ab7ed377c",
+ "updated": "2026-12-11"
 }

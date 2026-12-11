@@ -2,7 +2,7 @@
  "slug": "shalakho",
  "name": "Shalakho",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:51Z",
  "researched_at": "2026-12-08T00:21:14Z",
  "qc_score": 8.85,
  "status": "draft",
@@ -320,16 +320,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: toes pointing up in the air instead of pointing down during cross swings"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -463,16 +462,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: toes pointing up in the air instead of pointing down during cross swings"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -606,16 +604,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: toes pointing up in the air instead of pointing down during cross swings"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -778,23 +775,32 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, mirror",
-   "tempo progression: full"
+   "tempo progression: slow → half → full"
   ],
   "cues": [
    "good job",
    "let's go",
-   "ready"
+   "ready",
+   "step hop and up",
+   "tap the feet",
+   "switch",
+   "out and up"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "toes pointing up in the air instead of pointing down during cross swings"
+  ],
   "segment_order": [
+   "intro",
+   "slow_practice",
    "breakdown",
-   "music_practice"
+   "music_practice",
+   "layering"
   ],
   "steps_as_taught": [
    {
@@ -811,6 +817,21 @@
     "name": "Step 3",
     "counts": "1-8",
     "description": "High knee extension step"
+   },
+   {
+    "name": "Basic step and hop",
+    "counts": "1-2-3",
+    "description": "Stepping to the side, hopping, and bringing the knee up."
+   },
+   {
+    "name": "Cross swing tap",
+    "counts": "1-2-3",
+    "description": "Crossing the foot over with toes pointed down and tapping."
+   },
+   {
+    "name": "Extended leg kick switch",
+    "counts": "1-2-3",
+    "description": "Extending leg out and switching weight with hops."
    }
   ]
  },
@@ -820,8 +841,7 @@
   "licensed reference footage",
   "posture, arms and hands",
   "signature moves",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Shalakho",
@@ -830,6 +850,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "dc4ac8c7bcd3718ad502aceddbba52e420c9a87e7b3005d4b5bd0116a8af2612",
+ "input_fingerprint": "c1a83ba388ae5c2a6e6994dbc5d89d19577341ad139ee157dff989f955387376",
  "hero_checked": "pass"
 }

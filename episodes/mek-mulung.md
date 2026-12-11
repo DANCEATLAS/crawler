@@ -1,6 +1,6 @@
 # Mek Mulung — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Bertabuh: Stand in the performance space as the instruments play simultaneously
 NARRATION: Bertabik: Perform the opening group song with arm movements
-NARRATION: Count it: 5-6-7-8 and 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 5-6-7-8, 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 and 1-2-3-4-5-6-7-8.
+NARRATION: Count: 5-6-7-8, 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Percussive and syllabic with simultaneous instrumental play (bertabuh).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,7 +123,7 @@ NARRATION: Drill: Rhythmic to-and-fro swinging in time with a drum beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8, 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: To-and-fro arm swing: Swing arms rhythmically in front of the body
@@ -131,7 +131,7 @@ NARRATION: Step 4: Up-and-down arm swing: Abbreviated vertical arm movements
 NARRATION: Drill: Abbreviated up-and-down arm movements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8, 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -150,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8, 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 and 1-2-3-4-5-6-7-8.
+NARRATION: Count: 5-6-7-8, 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Percussive and syllabic with simultaneous instrumental play (bertabuh).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,7 +192,7 @@ NARRATION: Step 1: Tarian Sembah: Execute the salutation dance to the audience a
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8, 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tarian Sembah: The salutation dance performed at the beginning
@@ -200,7 +200,7 @@ NARRATION: Tarian Puteri Mabuk: The 'Drunken Princess' dance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8, 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +218,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8, 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in an open barn with spectators surrounding the performers
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -247,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 and 1-2-3-4-5-6-7-8.
+NARRATION: Count: 5-6-7-8, 1-2-3-4-5-6-7-8.
 NARRATION: Rhythm pattern: Percussive and syllabic with simultaneous instrumental play (bertabuh).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -261,7 +261,7 @@ NARRATION: Step 2: Tarian Sembah: Execute the salutation dance to the audience a
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8, 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tarian Sembah: The salutation dance performed at the beginning
@@ -269,7 +269,7 @@ NARRATION: Tarian Puteri Mabuk: The 'Drunken Princess' dance
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 and 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8, 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,7 +287,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: The arm-centric nature of the dance makes it ideal for a seated version focusing on the to-and-fro swings. · For children: A storytelling game where children take turns being the 'King' or 'Princess' using the arm swings. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 and 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8, 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Performed in an open barn with spectators surrounding the performers
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -325,8 +325,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 5-6-7-8 and 1-2-3-4-5-6-7-8
+Counting: 5-6-7-8, 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: duduk timpuh; angkat sembah; sembah kanan dan kiri; sisir; anak rambut; ekor pipit; penyudah; puteri mabuk kanan dan pusing; puteri mabuk kiri dan pusing; lenggang si puteri; sedayung kanan; sedayung kiri
+Cues: puteri mabuk kanan dan pusing; puteri mabuk kiri dan pusing; lenggang si puteri; sedayung kanan; sedayung kiri; anak menora kanan; anak menora kiri; pusing penutup; duduk timpuh; angkat sembah; sembah kanan dan kiri; sisir
 
 Sources (3): https://en.wikipedia.org/wiki/Mek_Mulung; https://www.wikidata.org/wiki/Q6810513; https://ich.unesco.org/en/USL/01610

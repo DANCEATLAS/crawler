@@ -116,5 +116,37 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-11T04:25:07Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is an introductory cultural and language lesson about the Women's Fancy Shawl Dance, showing a speaker and archival/demonstration footage of a dancer, but no step-by-step dance breakdown or ",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a cultural presentation and does not break down the dance into steps for instruction.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

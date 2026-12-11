@@ -1,0 +1,848 @@
+{
+ "slug": "son-cubano",
+ "name": "Son Cubano",
+ "pack_version": "e2",
+ "built_at": "2026-12-11T04:48:51Z",
+ "researched_at": "2026-12-11T03:44:58Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder 'sonero' from Santiago de Cuba, dressed in a crisp guayabera, emphasizing soul over speed.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Son Cubano",
+   "son",
+   "son montuno",
+   "son habanero",
+   "son oriental"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Son Cubano",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Pulse of the Island",
+     "This is Son Cubano. Late 19th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (PEGMxMmWSVM)",
+     "Title card: Son Cubano · Cuba · Late 19th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Son emerged in the mid-to-late 19th century in Cuba's Oriente Province, particularly in the Sierra Maestra.",
+     "Early forms like changüí, nengón, and kiribá were developed by rural workers of Bantu descent.",
+     "It reached Havana around 1909, often attributed to soldiers of the Ejército Permanente."
+    ],
+    "on_screen": [
+     "Map: Cuba · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Son is considered the 'mother of all rhythms' in Cuba and a symbol of national identity.",
+     "It represents the successful syncretism of African and Spanish cultures.",
+     "It is performed at social dances, festivals, and as a professional stage art.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed 'contratiempo', meaning the steps fall on beats 2, 3, and 4 of a 4/4 measure, with a pause on beat 1.",
+     "It is a partner dance where the couple maintains close contact.",
+     "In the 1920s, it was noted for its 'audacious' style, with legs intertwined and sensual movements.",
+     "Watch for Contratiempo, Montuno section."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (PEGMxMmWSVM)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples move together in a small circular or linear space; not a 'traveling' dance like the waltz."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is built on the clave rhythm (3-2 or 2-3).",
+     "Key instruments include the tres (a three-course guitar), bongo, maracas, claves, and double bass.",
+     "Listen for the Tres, Bongo, Claves, Maracas.",
+     "The pulse is 4/4 at about 80 beats a minute.",
+     "A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Chan Chan — Buena Vista Social Club; Échale Salsita — Septeto Nacional; Son de la Loma — Trío Matamoros",
+     "Waveform or rhythm-pattern graphic: Clave (3-2 or 2-3) with syncopated bass (tumbao)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Originally performed at rural 'guateques' (parties), it moved to urban 'solares' (tenements) and eventually to refined dance halls and international ballrooms.",
+     "While early rural performers wore peasant attire, the golden age of the 1920s-40s saw performers in formal suits and hats, reflecting the genre's rise to national prestige."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Miguel Matamoros (Trío Matamoros), Ignacio Piñeiro (Septeto Nacional), Arsenio Rodríguez (who modernized the conjunto), and Beny Moré (the 'Bárbaro del Ritmo').",
+     "Female pioneers include María Teresa Vera, who led the Sexteto Occidente.",
+     "Variants include Son Montuno (rural/mountain style), Changüí (Guantánamo), Sucu-Sucu (Isla de la Juventud), and Son Habanero (the urban Havana style).",
+     "Son is the direct ancestor of Salsa, Mambo, and Cha-cha-cha."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Son Cubano is parent of Salsa: Son is the primary structural and rhythmic foundation of salsa.",
+     "Son Cubano is parent of Changüí: An earlier, more percussive rural ancestor of the son from Guantánamo.",
+     "Son Cubano is child of Mambo: Developed from the 'montuno' section of the son."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Wait for the first beat of the measure (the 'silent' beat 1)",
+     "Step on beat 2",
+     "Count it: 5-6-7-8 / and-1-and-2.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a forbidden rural rhythm from the mountains of Oriente conquered Havana and became the heartbeat of Latin music.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Finding the Clave",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Finding the Clave.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder 'sonero' from Santiago de Cuba, dressed in a crisp guayabera, emphasizing soul over speed."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and elegant with a slight bend in the knees; partners maintain close proximity.",
+      "Standard closed ballroom hold, but more relaxed and fluid than European styles.",
+      "Subtle, rhythmic hip movement (Cuban motion) resulting from the weight transfer on the off-beats."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 / and-1-and-2. The meter is 4/4.",
+      "Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 56 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Wait for the first beat of the measure (the 'silent' beat 1)",
+      "Step 2: Step on beat 2",
+      "Footwork from the sources: Steps are taken on beats 2, 3, and 4. The feet stay close to the floor, emphasizing a grounded connection.",
+      "Drill: Clapping the 3-2 clave rhythm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step on beat 3",
+      "Step 4: Step on beat 4",
+      "Drill: Walking to the beat while identifying the '1'"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'Freeze on 1' drill"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Stepping on the 1 (the downbeat); excessive upper body tension; large, traveling steps.",
+      "Teachers of this dance warn against: losing posture when moving forward",
+      "Teachers of this dance warn against: slacking in the upper body and head bounce"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1.",
+      "For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 / and-1-and-2.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 80 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Finding the Clave.",
+      "Son is considered the 'mother of all rhythms' in Cuba and a symbol of national identity.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Basic Step",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Basic Step.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder 'sonero' from Santiago de Cuba, dressed in a crisp guayabera, emphasizing soul over speed."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and elegant with a slight bend in the knees; partners maintain close proximity.",
+      "Standard closed ballroom hold, but more relaxed and fluid than European styles.",
+      "Subtle, rhythmic hip movement (Cuban motion) resulting from the weight transfer on the off-beats."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 / and-1-and-2. The meter is 4/4.",
+      "Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 56 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pause on the following beat 1",
+      "Drill: Stepping on 2-3-4 in place"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Contratiempo: The fundamental timing of stepping on 2-3-4 and pausing on 1.",
+      "Montuno section: The part of the dance where movements become more rhythmic and expressive as the music intensifies.",
+      "Drill: Side-to-side basic on 2-3-4"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining the frame with a partner"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Stepping on the 1 (the downbeat); excessive upper body tension; large, traveling steps.",
+      "Teachers of this dance warn against: losing posture when moving forward",
+      "Teachers of this dance warn against: slacking in the upper body and head bounce"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1.",
+      "For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 / and-1-and-2.",
+      "Full tempo, the whole sequence, twice. Formation: Couples move together in a small circular or linear space; not a 'traveling' dance like the waltz."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 80 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Basic Step.",
+      "Key figures include Miguel Matamoros (Trío Matamoros), Ignacio Piñeiro (Septeto Nacional), Arsenio Rodríguez (who modernized the conjunto), and Beny Moré (the 'Bárbaro del Ritmo').",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Cuban Motion",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Cuban Motion.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder 'sonero' from Santiago de Cuba, dressed in a crisp guayabera, emphasizing soul over speed."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and elegant with a slight bend in the knees; partners maintain close proximity.",
+      "Standard closed ballroom hold, but more relaxed and fluid than European styles.",
+      "Subtle, rhythmic hip movement (Cuban motion) resulting from the weight transfer on the off-beats."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 5-6-7-8 / and-1-and-2. The meter is 4/4.",
+      "Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 56 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step on beat 4",
+      "Step 2: Pause on the following beat 1",
+      "Drill: Isolating hip movement during the 2-3-4 steps"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Contratiempo: The fundamental timing of stepping on 2-3-4 and pausing on 1.",
+      "Montuno section: The part of the dance where movements become more rhythmic and expressive as the music intensifies.",
+      "Drill: Subtle torso leads in closed position"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "5-6-7-8 / and-1-and-2",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transitioning from the 'Largo' to the 'Montuno' energy"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Stepping on the 1 (the downbeat); excessive upper body tension; large, traveling steps.",
+      "Teachers of this dance warn against: losing posture when moving forward",
+      "Teachers of this dance warn against: slacking in the upper body and head bounce"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1. · For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1.",
+      "For children: The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 5-6-7-8 / and-1-and-2.",
+      "Full tempo, the whole sequence, twice. Formation: Couples move together in a small circular or linear space; not a 'traveling' dance like the waltz."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 80 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Cuban Motion.",
+      "Son is the direct ancestor of Salsa, Mambo, and Cha-cha-cha.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 80,
+  "meter": "4/4",
+  "rhythm_pattern": "Clave (3-2 or 2-3) with syncopated bass (tumbao)",
+  "instruments": [
+   "Tres",
+   "Bongo",
+   "Claves",
+   "Maracas",
+   "Double bass",
+   "Trumpet",
+   "Guitar"
+  ],
+  "vocal_style": "Call-and-response (coro-pregón) with improvisational 'sonear'",
+  "musical_form": "Two-part structure: a narrative 'largo' followed by a repetitive 'montuno'",
+  "mood": [
+   "syncopated",
+   "elegant",
+   "rhythmic",
+   "nostalgic",
+   "sensual"
+  ],
+  "sound_description": "A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy.",
+  "listen_before_composing": [
+   "Chan Chan — Buena Vista Social Club",
+   "Échale Salsita — Septeto Nacional",
+   "Son de la Loma — Trío Matamoros",
+   "Buena Vista Social Club — Buena Vista Social Club (1997)",
+   "Grandes Éxitos — Trío Matamoros (2013)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Son Cubano (Cuba). Meter 4/4. Tempo about 80 bpm. Rhythm pattern: Clave (3-2 or 2-3) with syncopated bass (tumbao). Instruments: Tres, Bongo, Claves, Maracas, Double bass, Trumpet, Guitar. Vocal style: Call-and-response (coro-pregón) with improvisational 'sonear'. Form: Two-part structure: a narrative 'largo' followed by a repetitive 'montuno'. Mood: syncopated, elegant, rhythmic, nostalgic, sensual. It should sound like this: A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 56
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 80
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "PEGMxMmWSVM",
+   "checked_by_vision_model": true,
+   "title": "Son cubano par Carlos Rafael Gonzalez et Marie Line au festivla Caribedanza"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Originally performed at rural 'guateques' (parties), it moved to urban 'solares' (tenements) and eventually to refined dance halls and international ballrooms. While early rural performers wore peasant attire, the golden age of the 1920s-40s saw performers in formal suits and hats, reflecting the genre's rise to national prestige.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMarimbula.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AGeneric_3-2_guajeo.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AConjunto_de_Arsenio_Rodr%C3%ADguez.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Marimbula.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Marimbula.JPG/1280px-Marimbula.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dr clave / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMarimbula.JPG",
+    "description": "The Cuban marimbula."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Generic_3-2_guajeo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Generic_3-2_guajeo.jpg/1280px-Generic_3-2_guajeo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dr clave / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeneric_3-2_guajeo.jpg",
+    "description": "Rhythmically generic 3-2 guajeo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Conjunto_de_Arsenio_Rodr%C3%ADguez.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Conjunto_de_Arsenio_Rodr%C3%ADguez.JPG/1280px-Conjunto_de_Arsenio_Rodr%C3%ADguez.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AConjunto_de_Arsenio_Rodr%C3%ADguez.JPG",
+    "description": "Conjunto de Arsenio Rodríguez. Standing, left to right: Carmelo Álvarez, Alfredo \"Chocolate\" Armenteros, René Scull, Arsenio Rodríguez, Antolín \"Papa Kila\" Suárez, Félix Chappottín, Carlos Ramírez. Crouching, left to right: Félix Alfonso, Lázaro Prieto, Lilí Martínez."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The double-strings of the tres guitar",
+   "Hands striking a bongo",
+   "Cigar smoke in a dimly lit Havana dance hall",
+   "The rhythmic clicking of wooden claves"
+  ],
+  "costume_notes": "Originally performed at rural 'guateques' (parties), it moved to urban 'solares' (tenements) and eventually to refined dance halls and international ballrooms. While early rural performers wore peasant attire, the golden age of the 1920s-40s saw performers in formal suits and hats, reflecting the genre's rise to national prestige.",
+  "setting_notes": "Son is considered the 'mother of all rhythms' in Cuba and a symbol of national identity. It represents the successful syncretism of African and Spanish cultures. It is performed at social dances, festivals, and as a professional stage art. In 2012, it was declared cultural heritage of Cuba, and in 2025, it was recognized by UNESCO.",
+  "map": {
+   "country": "Cuba",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "5-6-7-8 / and-1-and-2",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, mirror",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "keep that same posture",
+   "every hit is a pop",
+   "push the drums in"
+  ],
+  "common_mistakes": [
+   "losing posture when moving forward",
+   "slacking in the upper body and head bounce"
+  ],
+  "segment_order": [
+   "warmup",
+   "breakdown"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic Son Step",
+    "counts": "and-1, and-2",
+    "description": "Stepping forward and back with knee articulation and upper body attitude"
+   }
+  ]
+ },
+ "gaps": [
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Son_cubano",
+  "https://www.wikidata.org/wiki/Q4428744",
+  "https://es.wikipedia.org/wiki/Son_cubano",
+  "https://fr.wikipedia.org/wiki/Son_cubain",
+  "https://pt.wikipedia.org/wiki/Son_cubano",
+  "https://de.wikipedia.org/wiki/Son_Cubano"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "224dbaf40b79c99ddf3fd3873b7b037d2ed4a0a2ad03b2e30bb6b8f6ffa2c564",
+ "hero_checked": "pass"
+}

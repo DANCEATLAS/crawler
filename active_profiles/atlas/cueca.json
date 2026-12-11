@@ -1,13 +1,107 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex choreography",
+          "Kneeling poses"
+        ],
+        "counts": "Simple 1-2-3, 4-5-6 ternary counts",
+        "duration_minutes": "3",
+        "game_version": "Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Balance challenges",
+          "Rapid turns",
+          "Kneeling on the floor"
+        ],
+        "counts": "Counted in slow 6/8 ternary beats",
+        "seated_version": "Seated handkerchief waving and upper body tracing to the 6/8 rhythm",
+        "standing_version": "Standing in place with gentle side-to-side weight shifts and handkerchief twirling",
+        "tempo_and_range": "Reduced tempo and eliminated turns or kneeling"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Right hand holds and twirls a white handkerchief overhead or in circular gestures; left hand placed on the hip",
+      "difficulty": "intermediate",
+      "footwork": "Circular steps, turns, and half-turns executed in time with the ternary meter",
+      "formation_and_space": "Loose couple formation tracing circular figures and semi-circles facing one another",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Interdependent loose couple dance (pareja suelta interdependiente) simulating rooster and hen courtship without physical touch",
+      "posture": "Upright and engaged, maintaining expressive eye contact and non-contact flirtation with the partner",
+      "signature_moves": [
+        {
+          "description": "Tracing circular patterns and half-turns with a white handkerchief while circling the partner, ending with a kneeling pose.",
+          "name": "Handkerchief Courtship Flourish"
+        }
+      ],
+      "tempo_feel": "Varies from elegant and static to lively and free depending on region",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "guitar",
+        "accordion",
+        "guitarron",
+        "harp",
+        "tambourine",
+        "charango",
+        "violin",
+        "sicus",
+        "zamponas",
+        "trumpets",
+        "tubas"
+      ],
+      "meter": "6/8 or 3/4 compound meter",
+      "mood_keywords": [
+        "courtship",
+        "lively",
+        "elegant",
+        "festive"
+      ],
+      "musical_form": "Three-section structure (copla/cuarteta, seguidilla, remate)",
+      "reference_recordings": [
+        {
+          "artist": "Nicanor Núñez del Prado",
+          "title": "La Antofagasta"
+        },
+        {
+          "artist": "José Alvarado",
+          "title": "Ciruelas de Chile"
+        },
+        {
+          "artist": "Ricardo de la Fuente",
+          "title": "Doscientas primaveras"
+        }
+      ],
+      "rhythm_pattern": "Ternary rhythm with handclaps on beats two and three, accompanied by guitar slaps on string rhythm",
+      "sound_description": "A distinctive acoustic texture featuring energetic guitar strumming punctuated by body slaps, high-pitched vocal melodies, rhythmic handclaps, and occasional violin tremolos.",
+      "tempo_bpm": "0",
+      "vocal_style": "High-pitched singing structured in copla/cuarteta, seguidilla, and remate"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Approaching partner and offering arm",
+        "Walking around the room facing each other",
+        "Tracing circular figures with turns and half-turns using a handkerchief",
+        "Finishing with the man kneeling and the woman placing her foot on his knee"
+      ],
+      "formation": "Pareja suelta (loose couple facing each other)",
+      "level_notes": "not described in sources",
+      "rhythm": "Compound meter in 6/8 or 3/4 with ternary pulses and hemiola"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f4d1f60c7c0b3759fd279ef6d2f9cbdcc633b2a153aee4c113ef645496af123d",
+  "fingerprint": "faab714bf558ca8e668e633623f2f70867fabefca64d2a06444961d9eca76659",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +109,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific regional variations in meter and tempo between Bolivian and Chilean cueca styles? Evidence needed: Ethnomusicological recordings and analyses of Andean folk tempos."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +127,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the precise footwork patterns and weight shifts used during the half-turns in traditional central Chilean cueca? Evidence needed: Detailed instructional breakdown from traditional Chilean cueca masters."
     ]
   },
   "id": "atlas:cueca",
@@ -45,8 +139,27 @@
   ],
   "music_options": [],
   "name": "Cueca",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2724525fad74be44",
+      "next_evidence": "Detailed instructional breakdown from traditional Chilean cueca masters.",
+      "question": "What are the precise footwork patterns and weight shifts used during the half-turns in traditional central Chilean cueca?",
+      "source": "https://en.wikipedia.org/wiki/Cueca",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources state dancers trace circular figures and turns, but exact footwork steps are not described."
+    },
+    {
+      "domain": "research",
+      "id": "e70afcadc68c1ea9",
+      "next_evidence": "Ethnomusicological recordings and analyses of Andean folk tempos.",
+      "question": "What are the specific regional variations in meter and tempo between Bolivian and Chilean cueca styles?",
+      "source": "https://de.wikipedia.org/wiki/Cueca",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources mention stylistic differences and varying tempos across departments like La Paz and Cochabamba, but lack exact BPM measurements."
+    }
+  ],
+  "research_file": "research_results/cueca.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,10 +170,14 @@
   },
   "slug": "cueca",
   "sources": [
-    "https://www.britannica.com/art/cueca",
-    "https://en.wikipedia.org/wiki/Cueca"
+    "https://en.wikipedia.org/wiki/Cueca",
+    "https://www.wikidata.org/wiki/Q766240",
+    "https://es.wikipedia.org/wiki/Cueca",
+    "https://fr.wikipedia.org/wiki/Cueca",
+    "https://pt.wikipedia.org/wiki/Cueca_(dança)",
+    "https://de.wikipedia.org/wiki/Cueca"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/YMJTrK-s-Hg.json",

@@ -2,7 +2,7 @@
  "slug": "mazur-dance",
  "name": "Mazur",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:50Z",
  "researched_at": "2026-12-08T22:07:52Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Mazur. 15th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (8Sb7gp98wAc)",
      "Title card: Mazur · Poland · 15th century to present"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Wodzirej lead."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (8Sb7gp98wAc)",
      "Captions name each signature move as it appears",
      "Formation: Partner dance led by a 'wodzirej'."
     ],
@@ -706,7 +706,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "8Sb7gp98wAc",
+   "checked_by_vision_model": true,
+   "title": "Bolshoi Ballet- Coppelia: Mazurka"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -778,8 +782,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "249 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 249,
+  "source": "268 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 268,
   "counting": "1-2-3, 2-2-3 (three counts a bar)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -791,15 +795,15 @@
    "1-2-3",
    "1-2-3-4",
    "1 2 3 4",
-   "hop back",
    "let's go",
-   "5-6-7-8",
    "1-2-3-4-5-6-7-8",
    "putar",
+   "hop back",
+   "un dos tres",
+   "5-6-7-8",
    "1 2 3 4 5 6",
-   "step by step",
-   "kanan",
-   "kiri"
+   "step together step",
+   "hajmo zajedno"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -807,6 +811,7 @@
    "context",
    "full_demo",
    "breakdown",
+   "layering",
    "follow_along",
    "music_practice",
    "recap"
@@ -817,7 +822,6 @@
   "tempo (bpm)",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "posture, arms and hands",
   "two or more connections"
@@ -829,6 +833,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "7eef2691d7800544aa3c8f715df14de0700d64cee71575e5662bf871de0feb4f",
- "hero_checked": null
+ "input_fingerprint": "af5dd71d21954d5c216af4109c5d866d8411f6d90d186968b52e637ac8292923",
+ "hero_checked": "pass"
 }

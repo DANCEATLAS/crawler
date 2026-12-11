@@ -163,5 +163,74 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-11T04:23:53Z",
+  "window": {
+   "start_s": 47,
+   "end_s": 527,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "un-cia un-cia un-cia-cia",
+    "steps": [
+     {
+      "t": "1:08",
+      "name": "first module",
+      "counts": "",
+      "feet": "starts with right foot, stepping sideways to the right",
+      "body": "arms at waist level, moving side to side"
+     },
+     {
+      "t": "1:17",
+      "name": "shuffle step",
+      "counts": "",
+      "feet": "starts with left foot towards the inside, shuffle steps followed by un-cia steps",
+      "body": "arms move up and down"
+     },
+     {
+      "t": "1:52",
+      "name": "start from middle of phrase",
+      "counts": "",
+      "feet": "starts at middle of phrase with left foot",
+      "body": "arms move up and down"
+     }
+    ],
+    "pattern": "Steps are combined into a sequence starting with the right foot, followed by shuffle steps on the left, and repeated or varied based on musical phrasing.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "un-cha / un-cha / un-cha-cha",
+    "steps": [
+     {
+      "t": "0:47",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "Step right, step left, step right, step left, step right",
+      "body": "Arms at W-shape, moving up and down"
+     },
+     {
+      "t": "1:16",
+      "name": "Shuffle step",
+      "counts": "",
+      "feet": "Shuffle right, shuffle left",
+      "body": "Arms at W-shape, moving up and down"
+     }
+    ],
+    "pattern": "The dance consists of a basic step followed by two shuffle steps, which repeats.",
+    "cannot_tell": "The video is a tutorial, so the steps are clearly shown. The language is Italian, which I can understand.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

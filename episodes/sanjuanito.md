@@ -1,6 +1,6 @@
 # Sanjuanito — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward on the beat in a 2/4 pulse
 NARRATION: Maintain a slight bounce in the knees to reflect the binary rhythm
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Binary meter with repetitive pentatonic melodies.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Step forward on the beat in a 2/4 pulse
 NARRATION: Step 2: Maintain a slight bounce in the knees to reflect the binary rhythm
 NARRATION: Footwork from the sources: Rhythmic stepping in 2/4 time; indigenous versions involve circling musicians
 NARRATION: Drill: Marching in place to a steady 2/4 drum beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: In indigenous versions, join the circular formation moving counter-clockwise
@@ -133,7 +133,7 @@ NARRATION: Step 4: In mestizo versions, coordinate steps with a partner in a fes
 NARRATION: Drill: Adding a slight knee bounce on every downbeat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +180,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Binary meter with repetitive pentatonic melodies.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +192,10 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward on the beat in a 2/4 pulse
 NARRATION: Step 2: Maintain a slight bounce in the knees to reflect the binary rhythm
 NARRATION: Drill: Walking in a circle while maintaining the 2/4 step
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: In indigenous versions, join the circular formation moving counter-clockwise
@@ -205,7 +205,7 @@ NARRATION: Drill: Coordinating the step with a neighbor's rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Indigenous: circular formation around central musicians. Mestizo: open festive space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -252,7 +252,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3. The meter is 2/4.
 NARRATION: Rhythm pattern: Binary meter with repetitive pentatonic melodies.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -263,17 +263,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: In indigenous versions, join the circular formation moving counter-clockwise
 NARRATION: Step 2: In mestizo versions, coordinate steps with a partner in a festive manner
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Ritual Circle: Dancers move in a communal circle around the instrumentalists during Inti Raymi.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -291,7 +291,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 2/4 pulse using rhythmic foot taps and hand claps while seated. · For children: A 'follow the leader' circle dance where the leader changes the height of the bounce. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Indigenous: circular formation around central musicians. Mestizo: open festive space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8 and 1-2-3 1-2-3
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: es necesario que nos pongamos en releve; vamos a comenzar con la derecha; un dos tres un dos tres
 
 Sources (3): https://en.wikipedia.org/wiki/Sanjuanito; https://www.wikidata.org/wiki/Q6120148; https://es.wikipedia.org/wiki/Sanjuanito

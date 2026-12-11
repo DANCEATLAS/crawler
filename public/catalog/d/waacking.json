@@ -408,16 +408,19 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 13,
   "of": 15,
   "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
-   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -537,99 +540,71 @@
    "url": "https://www.youtube.com/watch?v=S1W-_oPBFnY",
    "title": "Waacking Dance Tutorial | Tee J Choreography | theverbstudio.com",
    "channel": "KAFQA Dance",
-   "analysed_on": "2026-11-10",
+   "analysed_on": "2026-12-11",
    "level": "beginner",
    "language": "English",
    "counting_scheme": "5-6-7-8",
    "parts": [
     {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Introductory demonstration of the choreography with music."
+    },
+    {
      "t": "0:15",
      "seconds": 15,
-     "segment": "intro",
-     "note": "The teacher introduces herself and the dance style."
+     "segment": "context",
+     "note": "Teacher introduces herself and the song."
     },
     {
-     "t": "0:28",
-     "seconds": 28,
+     "t": "0:29",
+     "seconds": 29,
      "segment": "breakdown",
-     "note": "The teacher breaks down the first sequence of moves."
+     "note": "Step-by-step breakdown of the routine starting with poses and arm movements."
     },
     {
-     "t": "0:46",
-     "seconds": 46,
-     "segment": "count_in",
-     "note": "The teacher counts the steps for the students to follow."
-    },
-    {
-     "t": "0:56",
-     "seconds": 56,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'psyche' move and the hand shift."
-    },
-    {
-     "t": "1:44",
-     "seconds": 104,
-     "segment": "breakdown",
-     "note": "The teacher explains the 'hit' move."
-    },
-    {
-     "t": "4:00",
-     "seconds": 240,
-     "segment": "breakdown",
-     "note": "The teacher explains the arm movement around the head."
-    },
-    {
-     "t": "4:54",
-     "seconds": 294,
-     "segment": "breakdown",
-     "note": "The teacher explains the lower body movement."
+     "t": "6:42",
+     "seconds": 402,
+     "segment": "other",
+     "note": "Run-through at a medium tempo."
     }
    ],
    "steps": [
     {
-     "name": "psyche",
-     "counts": "1-2-3-4",
-     "description": "Hands on shoulders, looking up."
-    },
-    {
-     "name": "hit",
-     "counts": "1-2-3-4-5-6",
-     "description": "Moving arms in different directions."
-    },
-    {
-     "name": "arm movement",
-     "counts": "1-2",
-     "description": "Moving arms around the head."
-    },
-    {
-     "name": "lower body movement",
-     "counts": "1-and-2-and",
-     "description": "Rotating hips from left to right."
+     "name": "Waacking pose and arm rolls",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
     }
    ],
    "cues": [
-    "1-2-3-4",
-    "1-2-3-4-5",
-    "1-2-3-4-5-6",
-    "1-2-3-4-5-6-7-8",
-    "1-and-2-and"
+    "hold the position",
+    "hit the points",
+    "from the start"
    ],
-   "images": [
-    "hit on counts till 8 in different directions"
-   ],
-   "common_mistakes": [
-    "not doing the arm movement around the head separately"
-   ],
-   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on precision and timing. She frequently demonstrates the moves from different angles to ensure the students understand the technique.",
+   "teacher_style": "The teacher breaks down choreography count by count with verbal explanations and physical demonstration. She practices with two backup dancers facing a mirror while speaking directly to the camera.",
+   "distinctive_method": "Breaking down intricate arm rotations into discrete shoulder-to-shoulder paths before adding counts.",
    "what_works": [
-    "clear verbal instructions",
-    "frequent repetition",
-    "breaking down complex moves into smaller parts"
+    "Counting out loud consistently during demonstration",
+    "Repeating sections multiple times"
    ],
    "what_hinders": [
-    "the pace might be too fast for absolute beginners"
+    "Transitions between counts can be fast without verbal warning"
+   ],
+   "evidence": [
+    {
+     "start_s": 29,
+     "end_s": 50,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of two students, explaining counts and hand placements while demonstrating slowly.",
+     "viewpoint": "front view, mirrored",
+     "cannot_infer": "exact foot weight distribution due to wide shot",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   },
@@ -847,6 +822,6 @@
   "polished": false,
   "file": "episodes/waacking.json"
  },
- "fingerprint": "35c2faf46e64a8e4",
- "updated": "2026-12-10"
+ "fingerprint": "87170433f6853d63",
+ "updated": "2026-12-11"
 }

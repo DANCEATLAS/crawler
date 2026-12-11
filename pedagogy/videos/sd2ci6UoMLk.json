@@ -1,0 +1,177 @@
+{
+ "youtube_id": "sd2ci6UoMLk",
+ "slug": "carimbo",
+ "dance": "Carimbó",
+ "title": "Passo a passo Carimbó",
+ "channel": "Arte em pedra marmoraria pedra nobre",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-11T04:10:39Z",
+ "url": "https://www.youtube.com/watch?v=sd2ci6UoMLk",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates step-by-step choreography using text captions and onscreen numbering for each movement. She provides verbal cues while dancing to the rhythm of the music.",
+  "language": "Portuguese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Title screen with music intro"
+   },
+   {
+    "t": "0:05",
+    "segment": "breakdown",
+    "note": "Step 1 breakdown"
+   },
+   {
+    "t": "0:27",
+    "segment": "breakdown",
+    "note": "Step 2 breakdown"
+   },
+   {
+    "t": "0:59",
+    "segment": "breakdown",
+    "note": "Step 3 breakdown"
+   },
+   {
+    "t": "1:27",
+    "segment": "breakdown",
+    "note": "Step 4 breakdown"
+   },
+   {
+    "t": "1:54",
+    "segment": "breakdown",
+    "note": "Step 5 breakdown"
+   },
+   {
+    "t": "2:21",
+    "segment": "music_practice",
+    "note": "Practice with music"
+   },
+   {
+    "t": "3:28",
+    "segment": "full_demo",
+    "note": "Full choreography demonstration with traditional skirt"
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Mexa o quadril",
+   "Dois pés no chão",
+   "Um pé na meia ponta",
+   "Marque 4 vezes com o pé",
+   "Gire 2 vezes"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Passo 1",
+    "counts": "4 counts",
+    "description": "Hip movement with feet on the ground and one foot on half-pointe"
+   },
+   {
+    "name": "Passo 2",
+    "counts": "4 counts",
+    "description": "Foot marking with diagonal arm and leg crossing"
+   },
+   {
+    "name": "Passo 3",
+    "counts": "4 counts",
+    "description": "Three steps and feet together with clap"
+   },
+   {
+    "name": "Passo 4",
+    "counts": "4 counts",
+    "description": "Side walking steps and turns"
+   },
+   {
+    "name": "Passo 5",
+    "counts": "4 counts",
+    "description": "Step and weight transfer with final turn"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear onscreen step numbers and text captions",
+    "Repetition of steps with music"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation beyond text captions"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:05",
+    "text": "Passo 1"
+   },
+   {
+    "t": "0:28",
+    "text": "Passo 2"
+   },
+   {
+    "t": "1:00",
+    "text": "Passo 3"
+   },
+   {
+    "t": "1:28",
+    "text": "Passo 4"
+   },
+   {
+    "t": "1:55",
+    "text": "Passo 5"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 5,
+    "end_s": 27,
+    "topic": "teaching",
+    "observation": "Instructor stands facing front with hands on hips demonstrating step 1 with text overlay",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "exact foot weight distribution due to static camera angle",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 28,
+    "end_s": 59,
+    "topic": "movement",
+    "observation": "Instructor demonstrates step 2 with side step and arm extension",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "fast movement blur on foot placement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 100,
+    "end_s": 126,
+    "topic": "movement",
+    "observation": "Instructor performs three steps and turns with clap",
+    "viewpoint": "front, mirror",
+    "cannot_infer": "occlusion of feet during turn",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using on-screen text overlays for each step number and instruction instead of spoken commentary."
+ },
+ "attempts": 1
+}

@@ -1,0 +1,122 @@
+{
+ "slug": "biguine",
+ "qc_at": "2026-12-11T03:57:06Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 9.5,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Biguine"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "85"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "182"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "While Cole Porter's 1935 hit 'Begin the Beguine' made the name global, the true "
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "607"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1824"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/7 rate=0.857"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Martinique, Guadeloupe"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Caribbean"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'god', 'ancestor'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 9,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 9,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "The claim that the dance is characterized by a 'roll of the hips' is not supported by the provided evidence quote, which mentions it as a close couple dance but lacks the specific hip-roll detail."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "The profile is exceptionally well-researched and culturally sensitive. It clearly distinguishes between the salon and street variants. The minor accuracy deduction relates to a specific movement detail not explicitly found in the provided evidence, though it is culturally accurate to the dance."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "judge_score=9.5",
+  "doubts=1"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 6,
+  "rate": 0.857
+ },
+ "researched_at": "2026-12-11T03:41:32Z"
+}

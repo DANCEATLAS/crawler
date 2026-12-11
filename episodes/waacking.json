@@ -2,7 +2,7 @@
  "slug": "waacking",
  "name": "Waacking",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:51Z",
  "researched_at": "2026-11-07T16:11:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,7 +320,6 @@
      "duration_s": 60,
      "narration": [
       "Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression",
-      "Teachers of this dance warn against: not doing the arm movement around the head separately",
       "Teachers of this dance warn against: going outwards instead of staying close to the ears"
      ],
      "on_screen": [
@@ -472,7 +471,6 @@
      "duration_s": 60,
      "narration": [
       "Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression",
-      "Teachers of this dance warn against: not doing the arm movement around the head separately",
       "Teachers of this dance warn against: going outwards instead of staying close to the ears"
      ],
      "on_screen": [
@@ -621,7 +619,6 @@
      "duration_s": 60,
      "narration": [
       "Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression",
-      "Teachers of this dance warn against: not doing the arm movement around the head separately",
       "Teachers of this dance warn against: going outwards instead of staying close to the ears"
      ],
      "on_screen": [
@@ -809,63 +806,45 @@
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front, mirror",
-   "tempo progression: slow → full",
+   "tempo progression: slow → half → full",
    "repetitions per step: about 4"
   ],
   "cues": [
+   "hold the position",
+   "hit the points",
+   "from the start",
    "down",
    "back",
    "out",
    "up",
-   "1-2-3-4",
-   "1-2-3-4-5",
-   "1-2-3-4-5-6",
-   "1-2-3-4-5-6-7-8",
-   "1-and-2-and",
    "roll your arm up",
    "touch your hand to the shoulder",
-   "push it away"
+   "push it away",
+   "hit the back of your shoulder"
   ],
   "common_mistakes": [
-   "not doing the arm movement around the head separately",
    "going outwards instead of staying close to the ears"
   ],
   "segment_order": [
    "intro",
    "context",
-   "count_in",
+   "breakdown",
    "full_demo",
    "music_practice",
-   "breakdown",
    "follow_along",
    "slow_practice",
    "recap"
   ],
   "steps_as_taught": [
    {
+    "name": "Waacking pose and arm rolls",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
+   },
+   {
     "name": "Lines and Overheads",
     "counts": "5-6-7-8",
     "description": "Rapid rotational arm sweeps and overhead arm placements."
-   },
-   {
-    "name": "psyche",
-    "counts": "1-2-3-4",
-    "description": "Hands on shoulders, looking up."
-   },
-   {
-    "name": "hit",
-    "counts": "1-2-3-4-5-6",
-    "description": "Moving arms in different directions."
-   },
-   {
-    "name": "arm movement",
-    "counts": "1-2",
-    "description": "Moving arms around the head."
-   },
-   {
-    "name": "lower body movement",
-    "counts": "1-and-2-and",
-    "description": "Rotating hips from left to right."
    },
    {
     "name": "Single Arm Roll",
@@ -888,6 +867,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "eff895be9f42fc718f8926caca0ce6fa5a4d8b88dcd61321b64b1217f64942a1",
+ "input_fingerprint": "2d477cf70fb1bc48ace5814bc7f2ddcad0e73c50e26398b593e4520b6786286f",
  "hero_checked": "pass"
 }

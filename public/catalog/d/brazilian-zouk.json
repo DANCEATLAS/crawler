@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "brazilian-zouk",
  "name": "Brazilian Zouk",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -12,11 +12,13 @@
   "name": "Brazilian Zouk",
   "country": "Brazil",
   "country_code": "BR",
+  "flag_emoji": "🇧🇷",
   "region": "South America",
+  "family": "latin-caribbean",
   "era": "Early 1990s",
-  "tagline": "Sensual partner dance evolved from lambada, danced to zouk.",
-  "profile": "Brazilian Zouk is a partner dance that began in Brazil in the early 1990s when lambada dancers, losing access to lambada music, adapted their movements to slower Caribbean zouk music (e.g. Kassav'). Structured for teaching at Jaime Aroxa's Rio school by Renata Pecanha and Adilio Porto, it features undulating upper-body movement, body isolations, tilted turns, dips and whip-like head movements. Main substyles: Traditional/Rio-style, Lambazouk (Porto Seguro), and Neo/Modern zouk (English Wikipedia).",
-  "insight": "The name distinguishes the Brazilian dance from Caribbean zouk music; today 'zouk' in dance contexts usually means Brazilian Zouk, danced worldwide (English Wikipedia).",
+  "tagline": "A fluid evolution of Lambada defined by off-axis head movements and body isolations.",
+  "profile": "Brazilian Zouk is a contemporary partner dance that emerged in Brazil during the early 1990s as an evolution of Lambada. When Lambada music faded from popularity, dancers adapted their high-energy movements to the slower, rhythmic beats of Caribbean Zouk music. The dance is globally recognized for its fluid upper-body movements, intricate leading techniques that take followers off-axis, and specialized head-whip motions. Today, it has branched into several distinct substyles including the linear Rio-style, the continuous Lamba Zouk, and urban-influenced variations like Zouk Flow.",
+  "insight": "In 2006, leading dancers at the BH Zouk Congress voted to officially name the style 'Brazilian Zouk' to distinguish their evolving dance from the Caribbean music genre that inspired it.",
   "aliases": [
    "zouk-lambada",
    "lambazouk",
@@ -29,7 +31,9 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Brazilian_Zouk",
-   "https://www.kadularissa.com/online-classes/what-is-samba-de-gafieira/"
+   "https://www.kadularissa.com/online-classes/what-is-samba-de-gafieira/",
+   "https://www.wikidata.org/wiki/Q2735506",
+   "https://pt.wikipedia.org/wiki/Zouk_brasileiro"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
   "wikidata_qid": "Q2735506",
@@ -37,7 +41,7 @@
   "hero_video_youtube_id": "Y2hSomidg54",
   "lat": -22.91,
   "lng": -43.17,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -47,6 +51,13 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-11T03:35:11Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Brazilian Zouk originated in the early 1990s as a creative response to the declining popularity of Lambada music in Brazil. Dancers who were accustomed to the fast-paced Lambada began utilizing Caribbean Zouk music from the francophone islands as a substitute, leading to a significant shift in the dance's tempo and mechanics. This transition birthed a new form that prioritized plasticity and improvisation. In 2006, the community standardized the name at the BH Zouk Congress to avoid confusion with the music genre itself. While rooted in Brazilian and African forms, the dance has seen massive international growth, particularly through the establishment of the Brazilian Zouk Dance Council in 2014 by Larissa Thayane and Kadu Pires.\n\nThe dance is characterized by a unique relationship with the axis. Unlike many ballroom styles that maintain a vertical posture, Brazilian Zouk frequently utilizes off-axis movements where the follower's weight is supported by the leader to allow for deep tilts and circular head motions. The technique involves sophisticated body isolations and counter-balance methods. Traditional Rio-style Zouk, codified by Adilio Porto and Renata Peçanha, introduced a structured set of patterns such as the 'Lateral' and 'Bonus', while Lamba Zouk maintains the non-stop, circular energy of its Lambada predecessor.\n\nMusically, the dance has expanded far beyond its Caribbean roots. Modern practitioners frequently dance to R'n'B, pop, hip hop, and contemporary tracks, allowing the dance to adapt to various acoustic environments. This musical flexibility has fostered the development of substyles like Soulzouk, which focuses on biomechanics and close embrace, and Zouk Flow, which incorporates the energy and synergy of urban hip-hop culture. Despite its global reach and the presence of major congresses in Europe and the United States, the dance remains a distinctively Brazilian cultural export, continuously evolving through the influence of contemporary movement arts.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -71,6 +82,213 @@
    "samba-de-gafieira",
    "kizomba"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance evolved from Lambada in the early 1990s when Brazilian dancers began using Caribbean Zouk music. Key figures like Adilio Porto and Renata Peçanha helped codify the Rio style at Jaime Aroxa's school. In 2006, the name was officially standardized at the BH Zouk Congress.",
+   "how_it_is_danced": "It is a partner dance featuring well-defined basic steps and rhythmic patterns that vary by substyle. It is known for the follower's upper body movements led out of axis, body isolations, tilted turns, and counter-balance techniques. Rio style uses specific patterns like Viradinha and Elástico, while Lamba Zouk is characterized by constant, nonstop movement.",
+   "music_and_instruments": "Originally danced to Caribbean Zouk, the style now incorporates R'n'B, pop, hip hop, and contemporary music. The music provides the rhythmic foundation for the dance's characteristic plasticity.",
+   "costume_and_setting": "Danced in social settings, dance schools, and international congresses. While no specific traditional costume is mandated, the movement requires clothing that allows for a full range of motion, especially for the follower's head and torso movements.",
+   "occasions_and_meaning": "Primarily a social and competitive dance. It is featured in Jack and Jill competitions worldwide and serves as a medium for creative expression and physical connection between partners.",
+   "notable_figures": "Key pioneers include Adilio Porto, Renata Peçanha, and Jaime Aroxa. Modern influential dancers include Kadu Pires, Larissa Thayane, Anderson Mendes, Brenda Carvalho, and Mafie Zouker.",
+   "regional_variants": "Traditional (Rio) style is linear and circular; Lamba Zouk (Porto Seguro) is continuous; Mzouk originated in Mallorca, Spain; Soulzouk and Zouk Flow emerged from Rio with biomechanical and urban influences respectively.",
+   "lineage": "Brazilian Zouk is a subclass of Lambada and was inspired by the movement vocabulary of Lambada adapted to Caribbean Zouk rhythms."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Basic step (Passo básico)",
+    "Lateral",
+    "Viradinha",
+    "Elástico",
+    "Bonus"
+   ],
+   "rhythm": "Rhythmic patterns vary by substyle but generally follow the Zouk musical beat.",
+   "formation": "Partner dance (Leader and Follower)",
+   "level_notes": "Beginners start with linear basic steps before progressing to off-axis head movements and complex isolations."
+  },
+  "claims": [
+   {
+    "text": "Brazilian Zouk originated in Brazil during the early 1990s as an evolution of Lambada.",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Zouk"
+   },
+   {
+    "text": "The name was standardized in 2006 to distinguish the dance from the music.",
+    "source": "https://pt.wikipedia.org/wiki/Zouk_brasileiro"
+   },
+   {
+    "text": "The most defining feature is the follower's off-axis upper body movement.",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Zouk"
+   },
+   {
+    "text": "Rio-style Zouk includes specific named patterns like Viradinha and Elástico.",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Zouk"
+   },
+   {
+    "text": "Lamba Zouk is distinguished by its continuous, non-stop movement.",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Zouk"
+   },
+   {
+    "text": "The dance has incorporated modern genres like R'n'B and Hip Hop.",
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Zouk"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific BPM ranges for different substyles are not explicitly stated in the sources.",
+   "Detailed footwork counts (e.g., 'quick-quick-slow') are implied by the rhythm but not verbatim in text."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "sensual",
+    "fluid",
+    "contemporary",
+    "rhythmic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The soundscape has evolved from traditional Caribbean Zouk rhythms to include modern R'n'B, pop, and hip-hop tracks characterized by a strong, steady beat suitable for body isolations."
+  },
+  "movement_profile": {
+   "posture": "Includes off-axis positioning where the follower is led out of the vertical center.",
+   "footwork": "Defined by patterns such as the 'Basic', 'Lateral', and 'Viradinha' in the Rio style.",
+   "arms_and_hands": "Intricate leading and following techniques used to guide the follower's upper body and head.",
+   "hips_and_torso": "Features body isolations and undulating upper body movements.",
+   "formation_and_space": "Can be both linear and circular depending on the substyle.",
+   "partnering": "Close embrace or open connection; involves counter-balance techniques.",
+   "tempo_feel": "Varies from the constant, nonstop movement of Lamba Zouk to the more punctuated Rio style.",
+   "signature_moves": [
+    {
+     "name": "Off-axis head movements",
+     "description": "The follower's head and upper body are led in circular or whip-like motions while tilted away from the vertical axis."
+    },
+    {
+     "name": "Viradinha",
+     "description": "A specific basic pattern used in the Traditional Rio style."
+    }
+   ],
+   "levels_and_jumps": "Focuses on ground connection and tilted turns; jumps are not a standard feature.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid leading head movements without proper neck support and axis control to prevent injury."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Tilted Axis",
+   "logline": "Discover how Brazilian dancers saved a dying tradition by hijacking a Caribbean rhythm to create the world's most fluid partner dance.",
+   "beats": [
+    "The decline of Lambada in 1990s Brazil and the search for new music.",
+    "Renata Peçanha and Adilio Porto in the studio codifying the first Rio-style steps.",
+    "The visual contrast between the linear Rio style and the non-stop circular Lamba Zouk.",
+    "A demonstration of 'off-axis' physics: how a leader supports a follower's weight during a deep tilt.",
+    "The 2006 BH Zouk Congress: the moment the dance officially claimed its own name.",
+    "The global spread: a montage of Zouk festivals from the US to Europe."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the Basic Step and Lateral",
+     "drills": [
+      "Weight transfer on the Zouk beat",
+      "Linear basic step in closed position",
+      "Lateral step side-to-side"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Introduction to Body Isolations",
+     "drills": [
+      "Chest isolations (side-to-side and circular)",
+      "Leading a Viradinha",
+      "Maintaining connection through the Elástico"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "Off-Axis Fundamentals",
+     "drills": [
+      "Counter-balance weight sharing",
+      "Basic head tilt preparation",
+      "Controlled circular head movement"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Follower's hair in motion during head whips",
+    "The contrast of shadows in a dimly lit dance hall",
+    "Close-ups of hand connections and tension"
+   ],
+   "instructor_persona": "A technical but soulful veteran from a Rio de Janeiro academy who emphasizes safety and connection.",
+   "music_cue": "A transition from a classic 1980s Lambada track into a smooth, modern Zouk-remixed R'n'B song."
+  },
+  "connections": [
+   {
+    "name": "Lambada",
+    "relation": "parent",
+    "note": "Brazilian Zouk evolved directly from Lambada when the music genre went out of fashion."
+   },
+   {
+    "name": "Caribbean Zouk",
+    "relation": "shares_music",
+    "note": "The dance adopted its name from this Caribbean music genre."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts.",
+    "standing_version": "Perform the basic linear steps without off-axis tilts or head movements to maintain balance.",
+    "tempo_and_range": "Reduce tempo by 20%; limit torso rotation to a comfortable range.",
+    "counts": "Standard 1-2-3 or 'Doom-chik-chik' rhythm.",
+    "avoid": [
+     "Off-axis tilts",
+     "Head whips",
+     "Rapid spins"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection.",
+    "duration_minutes": "20",
+    "counts": "Simplified 1-2-3 counts.",
+    "avoid": [
+     "Sensual styling",
+     "Complex neck movements",
+     "Deep dips"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-11T03:35:11Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "rhythm": "lesson",
+   "sound": "performance",
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -237,6 +455,15 @@
    }
   }
  ],
- "fingerprint": "6773cec6c0c5618a",
- "updated": "2026-11-30"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/brazilian-zouk.json"
+ },
+ "fingerprint": "8cd8205f388950fd",
+ "updated": "2026-12-11"
 }

@@ -70,7 +70,20 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "tutorials": [
+   {
+    "youtube_id": "wBroZqTxhd8",
+    "title": "Aprende a bailar Macarena! - tutorial por Sara Prada",
+    "channel": "Sara Prada",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -371,6 +384,56 @@
  },
  "lessons": [
   {
+   "youtube_id": "VM-TWpzijKg",
+   "url": "https://www.youtube.com/watch?v=VM-TWpzijKg",
+   "title": "Macarena   Los Del Río   Classic Hits Cia Daniel Saboya Coreografia 1",
+   "channel": "M.T.R",
+   "analysed_on": "2026-12-11",
+   "level": "intermediate",
+   "language": "Portuguese",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "full_demo",
+     "note": "Complete demonstration of the Macarena choreography to music with instructor and backup dancers."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Macarena arm and hip sequence",
+     "counts": "16",
+     "description": "Sequential arm extensions, palm flips, crossing to shoulders, head touch, hip touch, waist touch, hip wiggle, and quarter turn."
+    }
+   ],
+   "teacher_style": "The instructor demonstrates the choreography in a fitness studio alongside backup dancers without verbal instruction. The video serves as a full routine demonstration set to music.",
+   "distinctive_method": "Music video format without any verbal instruction, teaching purely through visual demonstration.",
+   "what_works": [
+    "Clear front-facing view with studio mirrors showing back angles",
+    "Consistent repetition of the choreography throughout the song"
+   ],
+   "what_hinders": [
+    "Complete lack of verbal explanation or breakdown",
+    "Fast-paced transitions between different performance cuts"
+   ],
+   "evidence": [
+    {
+     "start_s": 12,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "Instructor and dancers perform the Macarena arm extensions facing the front in a mirrored studio.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement and weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "wBroZqTxhd8",
    "url": "https://www.youtube.com/watch?v=wBroZqTxhd8",
    "title": "Aprende a bailar Macarena! - tutorial por Sara Prada",
@@ -487,6 +550,6 @@
   "polished": false,
   "file": "episodes/macarena-dance.json"
  },
- "fingerprint": "006ff2e42370b27b",
- "updated": "2026-12-10"
+ "fingerprint": "4c73068440b89735",
+ "updated": "2026-12-11"
 }

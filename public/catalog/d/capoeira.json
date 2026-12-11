@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "capoeira",
  "name": "Capoeira",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -12,7 +12,9 @@
   "name": "Capoeira",
   "country": "Brazil",
   "country_code": "BR",
+  "flag_emoji": "🇧🇷",
   "region": "South America",
+  "family": "ritual-sacred",
   "era": "Developed by enslaved Africans; first references early 19th century",
   "tagline": "Afro-Brazilian martial art-dance-game; UNESCO-inscribed 2014.",
   "profile": "Capoeira is an Afro-Brazilian cultural practice that is simultaneously a fight and a dance, played by two people inside a circle (roda) while others sing, clap and play instruments such as the berimbau and atabaque. Movements require great bodily dexterity. Born of resistance among enslaved Africans, it spread worldwide. The Capoeira circle (Roda de Capoeira) was inscribed on the UNESCO Representative List in 2014 (file 00892, decision 9.COM 10.8); IPHAN registered it nationally in 2008 (UNESCO; Agencia Brasil).",
@@ -20,7 +22,9 @@
   "aliases": [
    "capoeira Angola",
    "capoeira Regional",
-   "jogo de capoeira"
+   "jogo de capoeira",
+   "capoeiragem",
+   "Luta Regional Baiana"
   ],
   "related": [
    "maculele",
@@ -29,7 +33,15 @@
   ],
   "sources": [
    "https://ich.unesco.org/en/decisions/9.COM/10.8",
-   "https://agenciabrasil.ebc.com.br/en/geral/noticia/2014-11/capoeira-be-recognized-cultural-heritage-humanity"
+   "https://agenciabrasil.ebc.com.br/en/geral/noticia/2014-11/capoeira-be-recognized-cultural-heritage-humanity",
+   "https://en.wikipedia.org/wiki/Capoeira",
+   "https://www.wikidata.org/wiki/Q159452",
+   "https://pt.wikipedia.org/wiki/Capoeira",
+   "https://es.wikipedia.org/wiki/Capoeira",
+   "https://fr.wikipedia.org/wiki/Capoeira",
+   "https://de.wikipedia.org/wiki/Capoeira",
+   "https://ich.unesco.org/en/RL/00892",
+   "https://archive.org/details/ERIC_ED459116"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Capoeira",
   "wikidata_qid": "Q159452",
@@ -132,6 +144,111 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.5,
+  "last_researched_at": "2026-12-11T03:47:34Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Capoeira emerged as a manifestation of Afro-Brazilian resistance during the colonial period, primarily among enslaved populations from the Bantu-speaking regions of Africa. While its exact origins are debated, it is widely linked to the 'engolo' or zebra dance of the Cunene region in Angola. In Brazil, the practice served as a clandestine method of combat training disguised as a dance to evade the suspicion of colonial authorities. By the 19th century, capoeira had become a formidable street-fighting style in urban centers like Rio de Janeiro, where practitioners organized into 'maltas' (gangs) and often utilized weapons like razors and sticks. This era of 'capoeira carioca' was marked by intense repression, leading to its criminalization in the 1890 Brazilian penal code.\n\nThe 20th century saw a major transformation of the art through the work of two pivotal figures in Bahia: Mestre Bimba and Mestre Pastinha. Mestre Bimba developed 'Capoeira Regional' in the 1930s, introducing a structured teaching method and incorporating elements from other martial arts to emphasize efficiency and athleticism. His efforts led to the legalization of capoeira in 1937 and its promotion as a national sport. Conversely, Mestre Pastinha founded the 'Capoeira Angola' school in 1941, focusing on preserving the art's traditional roots, ritualistic depth, and the philosophy of 'malícia' (cunning). These two lineages—Regional and Angola—define the primary stylistic branches of the art today.\n\nA capoeira match, or 'jogo', takes place within a 'roda', a circle formed by practitioners and musicians. The movement is governed by the 'ginga', a continuous, rhythmic sidestep that keeps the body in motion and ready for attack or evasion. Kicks are predominantly executed with the feet, often involving hand-on-ground support for inverted strikes like the 'meia lua de compasso'. The music, led by the 'berimbau' (a musical bow), dictates the tempo and style of the game. Beyond the physical, capoeira is a social and spiritual practice, emphasizing mutual respect, the memory of resistance, and the preservation of Afro-Brazilian identity. In 2014, the Capoeira circle was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+  "album_candidates": [
+   {
+    "title": "Capoeira Angola",
+    "artist": "Mestre Pastinha",
+    "source": "https://de.wikipedia.org/wiki/Capoeira",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Rugendasroda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Rugendasroda.jpg/1280px-Rugendasroda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1108,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Johann Moritz Rugendas / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARugendasroda.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Roda_de_capoeira1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Roda_de_capoeira1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 427,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Ricardo André Frantz (User:Tetraktys) / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARoda_de_capoeira1.jpg",
+    "description": "Roda de capoeira no Parque da Redenção, Porto Alegre, Brasil."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Capoeira_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Capoeira_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1120,
+    "height": 840,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Aroma De Limón from Madrid, España / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACapoeira_Dance.jpg",
+    "description": "Capoeira dance."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Divination_Ceremony_and_Dance%2C_Brazil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/91/Divination_Ceremony_and_Dance%2C_Brazil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 767,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Zacharias Wagenaer / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADivination_Ceremony_and_Dance%2C_Brazil.JPG",
+    "description": "Divination Ceremony and Dance, Brazil, by Zacharias Wagenaer, 1630."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Roda_de_Capoeira_Angola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Roda_de_Capoeira_Angola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 712,
+    "height": 534,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Ayres Alves de Lima Sales / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARoda_de_Capoeira_Angola.jpg",
+    "description": "Patrimônio Imaterial da Humanidade"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/O_Jogo_da_capoeira%2C_Di%C3%A1rio_Nacional%2C_1927.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/O_Jogo_da_capoeira%2C_Di%C3%A1rio_Nacional%2C_1927.png/1280px-O_Jogo_da_capoeira%2C_Di%C3%A1rio_Nacional%2C_1927.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1300,
+    "height": 1177,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Unknown / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AO_Jogo_da_capoeira%2C_Di%C3%A1rio_Nacional%2C_1927.png",
+    "description": "Diário Nacional, from 1927, shows a drawing of a sailor tripping a policeman, while there was already another figure on the ground in the background. \nThe article “The capoeira game should be part of our physical education; unjustifiable prejudice that exists against it” is signed by J.C Alves de Lima, a Brazilian diplomat in the United States. The article makes the suggestion that capoeira be ado"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jiu-jitsu_contra_capoeira_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jiu-jitsu_contra_capoeira_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 642,
+    "height": 473,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Alfredo Storni / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJiu-jitsu_contra_capoeira_%28detail%29.jpg",
+    "description": "A cartoon showing capoeira defeating a jiu-jitsu fighter, using the rabo di arraia kick, 1909."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Capoeira%2C_Brazils.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Capoeira%2C_Brazils.png/1280px-Capoeira%2C_Brazils.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6948,
+    "height": 4608,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Augustus Earle / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACapoeira%2C_Brazils.png",
+    "description": ""
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -145,6 +262,325 @@
    "roda",
    "puxada-de-rede"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Capoeira first appeared among Africans in Brazil during the early colonial period, with roots identified in the 'engolo' martial art of the Bantu people. It was first mentioned in official documents in 1789 as a criminal activity. During the 19th century, it was used by enslaved people as a tool for liberation and later by urban gangs in Rio de Janeiro. The art was criminalized in 1890 but saw a revival in the 1930s when Mestre Bimba reformed it into a socially acceptable sport, leading to its legalization in 1937.",
+   "how_it_is_danced": "The game is played in a 'roda' (circle) where two players engage in a 'jogo'. The fundamental movement is the 'ginga', a rhythmic sidestep. Practitioners use a variety of kicks, handstrikes, sweeps (rasteira), and cartwheels (aú). The style emphasizes flowing movements and 'malícia' (cunning) rather than fixed stances. Players often use their hands on the ground to perform inverted kicks and acrobatic maneuvers.",
+   "music_and_instruments": "Music is central to the practice and is led by the 'berimbau', a traditional bow-like instrument. Other instruments include the 'atabaque' (drum), 'pandeiro' (tambourine), 'agogô' (bell), and 'reco-reco'. The rhythm of the berimbau determines the speed and character of the game. Participants in the circle clap and sing call-and-response chants that often reference history and the current game.",
+   "costume_and_setting": "Capoeira is traditionally performed in a 'roda'. In Capoeira Angola, practitioners often wear shoes and a uniform of yellow and black. In Capoeira Regional, students typically wear white 'abadás' (trousers) and a 'corda' (belt) that indicates their rank. Historically, capoeiristas in Rio were known to wear silk scarves to protect their necks from razor attacks.",
+   "occasions_and_meaning": "Originally a form of resistance and self-defense for enslaved Africans, capoeira is now practiced as a sport, art form, and cultural celebration. It serves as an affirmation of mutual respect and social integration. The 'roda' is a ritual space where the memory of historical oppression is preserved through song and movement.",
+   "notable_figures": "Mestre Bimba (1899-1974) is the father of Capoeira Regional and established the first formal school. Mestre Pastinha (1889-1981) founded the Capoeira Angola school to preserve traditional roots. Besouro Mangangá was a legendary fighter of the early 20th century known for his supposed mystical abilities.",
+   "regional_variants": "The two main styles are Capoeira Angola, which is slower, lower to the ground, and emphasizes ritual; and Capoeira Regional, which is faster, more athletic, and focuses on martial efficiency. 'Capoeira Contemporânea' is a modern trend that seeks to integrate elements of both styles.",
+   "lineage": "Capoeira is part of a broader family of Afro-diasporic martial arts, including 'moring' in Madagascar and Reunion, 'ladja' in Martinique, and 'maní' in Cuba. It is directly linked to the 'engolo' of Angola."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Ginga (the fundamental rhythmic sidestep)",
+    "Cadeira (low parallel stance)",
+    "Aú (cartwheel used for movement or evasion)",
+    "Meia lua de frente (front crescent kick)",
+    "Cocorinha (squatting defense)"
+   ],
+   "rhythm": "Binary or syncopated, dictated by the berimbau.",
+   "formation": "Roda (circle) with two players in the center.",
+   "level_notes": "Beginners focus on the ginga and basic evasions (esquivas) before moving to kicks and acrobatics."
+  },
+  "claims": [
+   {
+    "text": "Capoeira is an Afro-Brazilian martial art and game that includes elements of dance, acrobatics, music, and spirituality.",
+    "source": "https://en.wikipedia.org/wiki/Capoeira"
+   },
+   {
+    "text": "The art was first mentioned in a judicial document in 1789 as a grave crime.",
+    "source": "https://en.wikipedia.org/wiki/Capoeira"
+   },
+   {
+    "text": "In the 19th century, capoeiristas in Rio used straight razors as weapons, sometimes held between their toes.",
+    "source": "https://en.wikipedia.org/wiki/Capoeira"
+   },
+   {
+    "text": "Mestre Bimba established the first formal capoeira school in 1932.",
+    "source": "https://en.wikipedia.org/wiki/Capoeira"
+   },
+   {
+    "text": "The Capoeira circle was inscribed on the UNESCO Representative List in 2014.",
+    "source": "https://ich.unesco.org/en/RL/00892"
+   },
+   {
+    "text": "Capoeira is practiced today as a living tradition worldwide.",
+    "source": "https://en.wikipedia.org/wiki/Capoeira"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Rugendasroda.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Rugendasroda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Rugendasroda.jpg/1280px-Rugendasroda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1108,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Johann Moritz Rugendas",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARugendasroda.jpg",
+    "attribution": "Johann Moritz Rugendas / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Roda de capoeira1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Roda_de_capoeira1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Roda_de_capoeira1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 427,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Ricardo André Frantz (User:Tetraktys)",
+    "description": "Roda de capoeira no Parque da Redenção, Porto Alegre, Brasil.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARoda_de_capoeira1.jpg",
+    "attribution": "Ricardo André Frantz (User:Tetraktys) / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Capoeira Dance.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Capoeira_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Capoeira_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1120,
+    "height": 840,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Aroma De Limón from Madrid, España",
+    "description": "Capoeira dance.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACapoeira_Dance.jpg",
+    "attribution": "Aroma De Limón from Madrid, España / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Divination Ceremony and Dance, Brazil.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Divination_Ceremony_and_Dance%2C_Brazil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/91/Divination_Ceremony_and_Dance%2C_Brazil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1200,
+    "height": 767,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Zacharias Wagenaer",
+    "description": "Divination Ceremony and Dance, Brazil, by Zacharias Wagenaer, 1630.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADivination_Ceremony_and_Dance%2C_Brazil.JPG",
+    "attribution": "Zacharias Wagenaer / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Roda de Capoeira Angola.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Roda_de_Capoeira_Angola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Roda_de_Capoeira_Angola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 712,
+    "height": 534,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ayres Alves de Lima Sales",
+    "description": "Patrimônio Imaterial da Humanidade",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARoda_de_Capoeira_Angola.jpg",
+    "attribution": "Ayres Alves de Lima Sales / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:O Jogo da capoeira, Diário Nacional, 1927.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/O_Jogo_da_capoeira%2C_Di%C3%A1rio_Nacional%2C_1927.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/O_Jogo_da_capoeira%2C_Di%C3%A1rio_Nacional%2C_1927.png/1280px-O_Jogo_da_capoeira%2C_Di%C3%A1rio_Nacional%2C_1927.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1300,
+    "height": 1177,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Unknown",
+    "description": "Diário Nacional, from 1927, shows a drawing of a sailor tripping a policeman, while there was already another figure on the ground in the background. \nThe article “The capoeira game should be part of our physical education; unjustifiable prejudice that exists against it” is signed by J.C Alves de Lima, a Brazilian diplomat in the United States. The article makes the suggestion that capoeira be ado",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AO_Jogo_da_capoeira%2C_Di%C3%A1rio_Nacional%2C_1927.png",
+    "attribution": "Unknown / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Jiu-jitsu contra capoeira (detail).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jiu-jitsu_contra_capoeira_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Jiu-jitsu_contra_capoeira_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 642,
+    "height": 473,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Alfredo Storni",
+    "description": "A cartoon showing capoeira defeating a jiu-jitsu fighter, using the rabo di arraia kick, 1909.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AJiu-jitsu_contra_capoeira_%28detail%29.jpg",
+    "attribution": "Alfredo Storni / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Capoeira, Brazils.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Capoeira%2C_Brazils.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Capoeira%2C_Brazils.png/1280px-Capoeira%2C_Brazils.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 6948,
+    "height": 4608,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Augustus Earle",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACapoeira%2C_Brazils.png",
+    "attribution": "Augustus Earle / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "90",
+   "meter": "2/4 or 4/4",
+   "rhythm_pattern": "Syncopated patterns led by the berimbau's 'toque'.",
+   "instruments": [
+    "berimbau",
+    "atabaque",
+    "pandeiro",
+    "agogô",
+    "reco-reco"
+   ],
+   "vocal_style": "Call-and-response (ladainha and corrido).",
+   "musical_form": "Introductory solo (ladainha) followed by collective songs (corridos).",
+   "mood_keywords": [
+    "energetic",
+    "ritualistic",
+    "tense",
+    "playful"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Capoeira Angola",
+     "artist": "Mestre Pastinha"
+    }
+   ],
+   "sound_description": "A metallic, percussive drone from the berimbau provides the foundation, punctuated by sharp atabaque beats and rhythmic hand-clapping."
+  },
+  "movement_profile": {
+   "posture": "Low-centered, fluid, and constantly moving; never static.",
+   "footwork": "The ginga involves stepping one foot back into a lunge and returning to a parallel stance in a triangular pattern.",
+   "arms_and_hands": "Used for balance, protection of the face, and as support for ground-based maneuvers.",
+   "hips_and_torso": "Highly flexible; used to feint (negativa) and generate power for kicks.",
+   "formation_and_space": "Circular space (roda); players move in a dialogue, circling each other.",
+   "partnering": "Non-contact or limited contact 'game' of questions and answers.",
+   "tempo_feel": "Varies from slow and deceptive (Angola) to fast and explosive (Regional).",
+   "signature_moves": [
+    {
+     "name": "Ginga",
+     "description": "The fundamental triangular footwork that maintains momentum."
+    },
+    {
+     "name": "Meia lua de compasso",
+     "description": "A spinning heel kick with one or two hands on the ground."
+    },
+    {
+     "name": "Rasteira",
+     "description": "A sweeping move intended to unbalance the opponent."
+    }
+   ],
+   "levels_and_jumps": "Frequent transitions between standing, squatting, and inverted (handstand) positions.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid fixed stances or 'locking' joints; do not turn your back to the partner without a defensive transition."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Razor",
+   "logline": "Discover how enslaved Africans transformed a forbidden fight into a rhythmic game of survival that conquered the world.",
+   "beats": [
+    "The Roda: A circle forms in a modern city, the berimbau begins to hum.",
+    "The Secret History: Archival sketches of 19th-century Rio and the 'maltas'.",
+    "The Two Masters: The contrasting philosophies of Bimba's speed and Pastinha's tradition.",
+    "The Anatomy of Ginga: Breaking down the triangular step that powers every move.",
+    "The Music's Command: How the berimbau's rhythm changes the players' strategy.",
+    "Global Roda: A montage of capoeira practiced from Brazil to Tokyo."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the Ginga",
+     "drills": [
+      "Triangular footwork in 4 counts",
+      "Hand positioning for face protection",
+      "Cocorinha (basic squat defense)"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Basic Attacks and Evasions",
+     "drills": [
+      "Meia lua de frente (front crescent)",
+      "Esquiva lateral (side dodge)",
+      "Negativa (low ground transition)"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Flow",
+     "drills": [
+      "Combining ginga with aú (cartwheel)",
+      "Meia lua de compasso from a low stance",
+      "Responding to rhythm changes"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The single wire of the berimbau vibrating",
+    "Dust rising from a dirt floor roda",
+    "The white uniforms (abadás) in motion",
+    "Hands pressing into the earth"
+   ],
+   "instructor_persona": "A seasoned Mestre who speaks of 'malícia' and history with every movement.",
+   "music_cue": "A slow 'Angola' toque that gradually accelerates into a high-energy 'São Bento Grande'."
+  },
+  "connections": [
+   {
+    "name": "Engolo",
+    "relation": "parent",
+    "note": "Traditional Bantu martial art identified as a primary root."
+   },
+   {
+    "name": "Samba de Roda",
+    "relation": "sibling",
+    "note": "Often performed after a capoeira roda in traditional Bahian culture."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the arm movements and torso sways of the ginga while seated, focusing on upper body coordination.",
+    "standing_version": "Ginga with a reduced stride and hand support on a chair; avoid deep lunges.",
+    "tempo_and_range": "Slow tempo; limit kicks to below waist height.",
+    "counts": "4-count ginga for stability.",
+    "avoid": [
+     "Inversions",
+     "Jumps",
+     "Rapid weight shifts"
+    ]
+   },
+   "children": {
+    "game_version": "Animal-themed movements: 'Aú' like a monkey, 'Cocorinha' like a frog.",
+    "duration_minutes": "20",
+    "counts": "Simple 1-2-3-4 rhythm.",
+    "avoid": [
+     "High-impact kicks",
+     "Complex inversions without mats"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-11T03:47:34Z",
+  "qc_score": 9.5
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -198,6 +634,15 @@
    }
   }
  ],
- "fingerprint": "bfb48597043ac707",
- "updated": "2026-11-25"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/capoeira.json"
+ },
+ "fingerprint": "8354a6fa818a674d",
+ "updated": "2026-12-11"
 }

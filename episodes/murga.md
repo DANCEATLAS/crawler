@@ -1,8 +1,8 @@
 # Murga — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A charismatic veteran murguero director from a Buenos Aires neighborhood club, blending infectious humor with deep working-class pride and sharp rhythmic precision.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Street Theatre That Defied Dictators
 NARRATION: This is Murga. Late 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (5P4Vug_fUds)
 ON SCREEN: Title card: Murga · Uruguay, Argentina · Late 19th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Murga movement varies sharply between street parades and platform the
 NARRATION: Argentine murga porteña is fundamentally a dance of processional street lines and dynamic open-air staging.
 NARRATION: Dancers move along corso parade routes with parodic bodily distortions, exaggerated arm sweeps, and rapid rhythmic stepping.
 NARRATION: Watch for Matanza, Grotesque verrenkung.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (5P4Vug_fUds)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Processional linear columns winding down street avenues (corsos) or compact tiered staging on platform tablados.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -328,7 +328,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Murgueros wear vibrant, jester-like outfits influenced by the Venice Carnival and Commedia dell'arte, alongside satirical appropriations of formal evening wear. In Buenos Aires, performers parade in hand-decorated silk tailcoats (frac), waistcoats, white gloves, top hats, and athletic sneakers—attire echoing enslaved people wearing aristocratic clothes in mockery of slaveholders. Montevideo pioneer José 'Pepino' Ministeri popularized the director's uniform of frock coat and sneakers. Uruguayan murga takes place on temporary open-air neighborhood stages called tablados with minimal scenery, while Argentine murga takes over urban avenues during street corsos, accompanied by jugglers, stilts, oversized flags, and celebratory spray-can snow battles.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '5P4Vug_fUds', 'checked_by_vision_model': False, 'title': 'DJ मुर्ग़ा डांस कामेडीDJ murga dance comedy'}
 Images: 4 licensed — Wikimedia Commons / CC BY 3.0 br (CC BY 3.0 br); MarkusMark / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Giovanni Domenico Tiepolo / Wikimedia Commons / Public domain (Public domain); Harrison Schmitt / Apollo 17 / Wikimedia Commons / Public domain (Public domain)
 Footage: Los amantes/la costurera — https://archive.org/details/Lacosturera; MURGA 2008 Amberes - SPOT festival MURGA KICK OF — https://archive.org/details/MURGA
 Motifs: Vibrantly decorated silk tailcoats (frac) embroidered with neighborhood insignia, The shallow bass drum (bombo) played horizontally across the waist, Brass clash cymbals struck together in mid-air, Flurries of artificial aerosol foam snow against night street lights
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
+Source: 268 tutorial(s) of the folk-circle family studied · videos studied: 268
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
 
 Sources (6): https://en.wikipedia.org/wiki/Murga; https://www.wikidata.org/wiki/Q1452181; https://es.wikipedia.org/wiki/Murga; https://fr.wikipedia.org/wiki/Murga_(musique); https://pt.wikipedia.org/wiki/Murga; https://de.wikipedia.org/wiki/Murga

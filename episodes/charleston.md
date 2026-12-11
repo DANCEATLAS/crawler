@@ -1,6 +1,6 @@
 # Charleston — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check
 
@@ -346,7 +346,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 8
+Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
 Cues: keep the bounce; kick and step; focus on your opposition; shake your shoes; twist the heels inside
 Common mistakes the studied teachers name: leaning upper body backward instead of keeping continuous body position to the front
 

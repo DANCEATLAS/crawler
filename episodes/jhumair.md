@@ -1,6 +1,6 @@
 # Jhumair — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); the costume & setting section; lineage; two or more connections; what to avoid / common mistakes
 
@@ -68,7 +68,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Standing in a row
 NARRATION: Holding hands
-NARRATION: Count it: .
+NARRATION: Count it: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -96,7 +96,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -111,6 +111,7 @@ NARRATION: Drill: Stand in a row and hold hands
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Swaying bodies
@@ -118,6 +119,7 @@ NARRATION: Step 4: Clapping hands
 NARRATION: Drill: Practice swaying bodies to singing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -136,7 +138,7 @@ OPTIONS: Seated or supported option: Sit in a circle or row, sway torso, and cla
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -166,7 +168,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -178,12 +180,14 @@ NARRATION: Step 1: Performing timed jumps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Timed jumps: Occasionally performing timed jumps while holding hands in a row.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -201,7 +205,7 @@ OPTIONS: Seated or supported option: Sit in a circle or row, sway torso, and cla
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -231,7 +235,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -244,12 +248,14 @@ NARRATION: Step 2: Performing timed jumps
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Timed jumps: Occasionally performing timed jumps while holding hands in a row.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -267,7 +273,7 @@ OPTIONS: Seated or supported option: Sit in a circle or row, sway torso, and cla
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -303,9 +309,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da
+Demonstration: views used by most teachers: front, side; tempo progression: full
+Cues: ge-da-ge-da-ge-na; tagid-kud-tagid-ked-taketta; ge-da-di-ta-ki-di-ta
 
 Sources (2): https://en.wikipedia.org/wiki/Jhumair; https://www.wikidata.org/wiki/Q15839077

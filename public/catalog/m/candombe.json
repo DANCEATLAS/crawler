@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "candombe",
  "name": "Candombe",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 4,
-  "one_witness": 10,
-  "missing": 15
+  "one_witness": 11,
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -75,19 +75,37 @@
    "state": "one witness",
    "value": [
     {
+     "step": "Secuencia 1",
+     "counts": "1-8",
+     "teacher": "Maro Folk",
+     "lesson": "AZxsmKUl4SA"
+    },
+    {
+     "step": "Secuencia 2",
+     "counts": "1-8",
+     "teacher": "Maro Folk",
+     "lesson": "AZxsmKUl4SA"
+    },
+    {
+     "step": "Secuencia 3",
+     "counts": "1-8",
+     "teacher": "Maro Folk",
+     "lesson": "AZxsmKUl4SA"
+    },
+    {
+     "step": "Secuencia 4",
+     "counts": "1-8",
+     "teacher": "Maro Folk",
+     "lesson": "AZxsmKUl4SA"
+    },
+    {
+     "step": "Secuencia 5",
+     "counts": "1-8",
+     "teacher": "Maro Folk",
+     "lesson": "AZxsmKUl4SA"
+    },
+    {
      "step": "Movimiento base / Estribillo",
-     "counts": "1-2-3-4-5-6-7-8",
-     "teacher": "Maro Folk",
-     "lesson": "Hw3vGjJHGSc"
-    },
-    {
-     "step": "El encuentro",
-     "counts": "1-2-3-4",
-     "teacher": "Maro Folk",
-     "lesson": "Hw3vGjJHGSc"
-    },
-    {
-     "step": "Recorro la calle",
      "counts": "1-2-3-4-5-6-7-8",
      "teacher": "Maro Folk",
      "lesson": "Hw3vGjJHGSc"
@@ -353,7 +371,36 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "abro",
+     "teachers": 1
+    },
+    {
+     "call": "codo",
+     "teachers": 1
+    },
+    {
+     "call": "cruzo",
+     "teachers": 1
+    },
+    {
+     "call": "hombros",
+     "teachers": 1
+    },
+    {
+     "call": "manos arriba",
+     "teachers": 1
+    },
+    {
+     "call": "palmas",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -377,5 +424,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

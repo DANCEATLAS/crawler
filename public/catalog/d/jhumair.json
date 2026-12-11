@@ -343,7 +343,7 @@
    "posture": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "study_video": "lesson"
   }
  },
@@ -386,6 +386,102 @@
      "observation": "Instructor in pink shirt and gray trousers walks in front of a line of female dancers holding notebooks.",
      "viewpoint": "front, unknown",
      "cannot_infer": "exact verbal instruction",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "j-1Yyu511ZU",
+   "url": "https://www.youtube.com/watch?v=j-1Yyu511ZU",
+   "title": "mardana jhumar dance tutorial ep1",
+   "channel": "Folk Tarana",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "Hindi",
+   "counting_scheme": "ge-da-ge-da-ge-na-ge-da-di-ta-ki-di-ta-ke-da-ge-da",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Introduction to the Mardana Jhumur dance rhythm and beat."
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "full_demo",
+     "note": "Demonstration of the dance with drummers and performers."
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "breakdown",
+     "note": "Explanation of the row formation and rhythm."
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "breakdown",
+     "note": "Detailed verbal explanation of the beat pattern."
+    },
+    {
+     "t": "3:41",
+     "seconds": 221,
+     "segment": "breakdown",
+     "note": "Footwork instruction showing the left foot starting position and hand placement."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Jhumur Footwork",
+     "counts": "ge-da-ge-da-ge-na",
+     "description": "Left foot starts first with both hands raised while stepping and jumping to the rhythm."
+    }
+   ],
+   "cues": [
+    "Ge-da-ge-da-ge-na",
+    "Tagid-kud-tagid-ked-taketta",
+    "Ge-da-di-ta-ki-di-ta"
+   ],
+   "teacher_style": "The instructor demonstrates the steps clearly while speaking directly to the camera and providing rhythmic verbal beats. He combines instructional breakdown with musical accompaniment from traditional drummers.",
+   "distinctive_method": "Teaching rhythmic vocal syllables (bols) corresponding directly to the drum beats and footwork pattern.",
+   "what_works": [
+    "Clear verbal representation of the rhythm and slow demonstrations of footwork."
+   ],
+   "what_hinders": [
+    "Language barrier if the viewer does not understand Hindi."
+   ],
+   "evidence": [
+    {
+     "start_s": 6,
+     "end_s": 16,
+     "topic": "teaching",
+     "observation": "Instructor speaking directly to the camera explaining the rhythm.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact footwork details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 17,
+     "end_s": 31,
+     "topic": "movement",
+     "observation": "Performers dancing in a line with drums playing in the background.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "individual weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 348,
+     "end_s": 352,
+     "topic": "movement",
+     "observation": "Close-up on footwork showing left foot movement and steps.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "full body posture",
      "verification": "model_candidate"
     }
    ],
@@ -450,6 +546,6 @@
   "polished": false,
   "file": "episodes/jhumair.json"
  },
- "fingerprint": "6ea8e80b04c6d3e0",
- "updated": "2026-12-10"
+ "fingerprint": "2ab947a3c1d0a7bf",
+ "updated": "2026-12-11"
 }

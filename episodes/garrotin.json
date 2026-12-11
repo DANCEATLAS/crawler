@@ -2,7 +2,7 @@
  "slug": "garrotin",
  "name": "Garrotín",
  "pack_version": "e2",
- "built_at": "2026-12-08T02:55:08Z",
+ "built_at": "2026-12-11T04:48:50Z",
  "researched_at": "2026-11-16T21:38:30Z",
  "qc_score": 8.0,
  "status": "draft",
@@ -248,7 +248,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4. The meter is 2/4.",
+      "Count: 1-2-1-2. The meter is 2/4.",
       "Rhythm pattern: Tango-like, corresponding to the compás of the Farruca..",
       "Clap it first, then step it in place."
      ],
@@ -273,7 +273,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-1-2",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -290,7 +290,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-1-2",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -331,7 +331,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: 1-2-1-2.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -395,7 +395,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4. The meter is 2/4.",
+      "Count: 1-2-1-2. The meter is 2/4.",
       "Rhythm pattern: Tango-like, corresponding to the compás of the Farruca..",
       "Clap it first, then step it in place."
      ],
@@ -418,7 +418,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-1-2",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -433,7 +433,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-1-2",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -474,7 +474,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: 1-2-1-2.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -538,7 +538,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: 1-2-3-4. The meter is 2/4.",
+      "Count: 1-2-1-2. The meter is 2/4.",
       "Rhythm pattern: Tango-like, corresponding to the compás of the Farruca..",
       "Clap it first, then step it in place."
      ],
@@ -561,7 +561,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-1-2",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -576,7 +576,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "1-2-3-4",
+     "counts": "1-2-1-2",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -617,7 +617,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: 1-2-3-4.",
+      "Count-in: 1-2-1-2.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -752,19 +752,19 @@
  "teaching_formula": {
   "source": "2 tutorial(s) of this dance studied",
   "videos_studied": 2,
-  "counting": "1-2-3-4",
+  "counting": "1-2-1-2",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: back, front",
    "tempo progression: slow"
   ],
   "cues": [
-   "left right",
-   "gather",
-   "one two three four",
    "uno y dos",
    "el sombrero nunca para",
-   "que sea siempre continuado"
+   "que sea siempre continuado",
+   "left right",
+   "gather",
+   "one two three four"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -774,11 +774,6 @@
   ],
   "steps_as_taught": [
    {
-    "name": "footwork sequence",
-    "counts": "1-2-3-4",
-    "description": "Left right steps followed by heel clicks and gathers"
-   },
-   {
     "name": "Movimiento del sombrero",
     "counts": "1-2",
     "description": "Continuous hat marking movement raising and lowering."
@@ -787,6 +782,11 @@
     "name": "Zapateado",
     "counts": "1-2",
     "description": "Basic footwork striking with left foot and toe."
+   },
+   {
+    "name": "footwork sequence",
+    "counts": "1-2-3-4",
+    "description": "Left right steps followed by heel clicks and gathers"
    }
   ]
  },
@@ -812,6 +812,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ae4aafac0cc46f7351320b5e86285f98560d76c6e918984f5dc2106fd61851d3",
+ "input_fingerprint": "d9003db48bd0c673687510783d5ed8f5334a1e56e5f5fa68bb875299fb807c64",
  "hero_checked": "pass"
 }

@@ -1,0 +1,813 @@
+{
+ "slug": "the-lambeth-walk",
+ "name": "The Lambeth Walk",
+ "pack_version": "e2",
+ "built_at": "2026-12-11T04:48:51Z",
+ "researched_at": "2026-12-11T03:27:13Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An engaging, energetic social dance historian with a lively theatrical flair.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "The Lambeth Walk",
+   "Balliamo il passo Lambeth",
+   "Lamberts Nachtlokal"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet The Lambeth Walk",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "When London Taught the World to Strut",
+     "This is The Lambeth Walk. 1930s."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: The Lambeth Walk · United Kingdom · 1930s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [],
+    "on_screen": [
+     "Map: United Kingdom · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "origins_and_history"
+    ]
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore",
+    "needs": [
+     "occasions_and_meaning"
+    ]
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Cockney Strut, The Oi! Tag."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Couples side-by-side moving along the counter-clockwise line of dance, or arranged in facing lines."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Listen for the Trumpet, Trombone, Clarinet, Saxophone.",
+     "The pulse is 2/4 or 4/4 at about 122 beats a minute.",
+     "A theatrical swing arrangement characterized by bright brass fanfares, bouncy walking rhythm in the rhythm section, and an iconic vocal chorus ending with an abrupt stop and a collective shout of 'Oi!'."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: The Lambeth Walk — Duke Ellington and His Orchestra; The Lambeth Walk — Quintette du Haut Club de France (Django Reinhardt, Stéphane Grappelli)",
+     "Waveform or rhythm-pattern graphic: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures",
+     "lineage"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "The Lambeth Walk is parent of Me and My Girl: The 1937 West End musical from which the song and dance originated."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Walk forward in rhythm with a swaggering stride, swinging arms opposite to footwork.",
+     "Pause walking motion and turn to face forward or partner at the end of the musical phrase.",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a 1937 London musical number became a global dance craze that crossed social divides and defied wartime dictators.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the rhythmic walking strut",
+   "level": "Level 1: The Strut",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the rhythmic walking strut.",
+      "Level: Level 1: The Strut. Difficulty of the dance overall: beginner.",
+      "Your instructor: An engaging, energetic social dance historian with a lively theatrical flair."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, with an exaggerated Cockney swagger and shoulders moving comfortably in sync with walking steps.",
+      "Inner arms linked with partner; free outer arms swing casually until the chorus tag, where the hand hitches a thumb backward over the shoulder.",
+      "Loose, swaying torso that rocks gently side to side with the strutting walking motion."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 85 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Walk forward in rhythm with a swaggering stride, swinging arms opposite to footwork.",
+      "Step 2: Pause walking motion and turn to face forward or partner at the end of the musical phrase.",
+      "Footwork from the sources: Rhythmic strolling forward steps in 4-beat or 8-beat walking phrases, stepping heel-to-toe with a bouncy weight shift.",
+      "Drill: Practice walking in tempo with a relaxed, bouncing heel-toe stride."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat.",
+      "Drill: Add natural arm swings and shoulder movement to build swagger."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Stiff posture, formal rigid ballroom frame, or omitting the final thumb hitch and vocal call."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag. · For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag.",
+      "For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 122 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the rhythmic walking strut.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Establish partner promenade positioning",
+   "level": "Level 2: Promenade Alignment",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Establish partner promenade positioning.",
+      "Level: Level 2: Promenade Alignment. Difficulty of the dance overall: beginner.",
+      "Your instructor: An engaging, energetic social dance historian with a lively theatrical flair."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, with an exaggerated Cockney swagger and shoulders moving comfortably in sync with walking steps.",
+      "Inner arms linked with partner; free outer arms swing casually until the chorus tag, where the hand hitches a thumb backward over the shoulder.",
+      "Loose, swaying torso that rocks gently side to side with the strutting walking motion."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 85 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Walk forward in rhythm with a swaggering stride, swinging arms opposite to footwork.",
+      "Step 2: Pause walking motion and turn to face forward or partner at the end of the musical phrase.",
+      "Drill: Link inner arms with a partner and walk side-by-side around the room."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat.",
+      "Cockney Strut: An exaggerated, swaggering stroll forward in rhythmic time.",
+      "The Oi! Tag: Halting the walk to hitch a thumb over the shoulder accompanied by a loud vocal call.",
+      "Drill: Coordinate forward movement along a circle or line of dance."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Stiff posture, formal rigid ballroom frame, or omitting the final thumb hitch and vocal call."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag. · For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag.",
+      "For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Couples side-by-side moving along the counter-clockwise line of dance, or arranged in facing lines."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 122 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish partner promenade positioning.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform the signature chorus tag",
+   "level": "Level 3: The Chorus Tag",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform the signature chorus tag.",
+      "Level: Level 3: The Chorus Tag. Difficulty of the dance overall: beginner.",
+      "Your instructor: An engaging, energetic social dance historian with a lively theatrical flair."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright yet relaxed, with an exaggerated Cockney swagger and shoulders moving comfortably in sync with walking steps.",
+      "Inner arms linked with partner; free outer arms swing casually until the chorus tag, where the hand hitches a thumb backward over the shoulder.",
+      "Loose, swaying torso that rocks gently side to side with the strutting walking motion."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Rhythm pattern: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 85 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pause walking motion and turn to face forward or partner at the end of the musical phrase.",
+      "Step 2: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat.",
+      "Drill: Practice stopping abruptly on the musical cue."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Cockney Strut: An exaggerated, swaggering stroll forward in rhythmic time.",
+      "The Oi! Tag: Halting the walk to hitch a thumb over the shoulder accompanied by a loud vocal call.",
+      "Drill: Execute the thumb hitch over the shoulder paired with a unison shout of 'Oi!'."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Stiff posture, formal rigid ballroom frame, or omitting the final thumb hitch and vocal call."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag. · For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag.",
+      "For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Couples side-by-side moving along the counter-clockwise line of dance, or arranged in facing lines."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 122 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform the signature chorus tag.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 122,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": "Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag",
+  "instruments": [
+   "Trumpet",
+   "Trombone",
+   "Clarinet",
+   "Saxophone",
+   "Piano",
+   "Double bass",
+   "Drums"
+  ],
+  "vocal_style": "Bright, jaunty ensemble singing culminating in a unison spoken shout",
+  "musical_form": "Standard 32-bar show tune verse-chorus form",
+  "mood": [
+   "jaunty",
+   "upbeat",
+   "playful",
+   "cockney",
+   "swaggering"
+  ],
+  "sound_description": "A theatrical swing arrangement characterized by bright brass fanfares, bouncy walking rhythm in the rhythm section, and an iconic vocal chorus ending with an abrupt stop and a collective shout of 'Oi!'.",
+  "listen_before_composing": [
+   "The Lambeth Walk — Duke Ellington and His Orchestra",
+   "The Lambeth Walk — Quintette du Haut Club de France (Django Reinhardt, Stéphane Grappelli)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of The Lambeth Walk (United Kingdom). Meter 2/4 or 4/4. Tempo about 122 bpm. Rhythm pattern: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag. Instruments: Trumpet, Trombone, Clarinet, Saxophone, Piano, Double bass, Drums. Vocal style: Bright, jaunty ensemble singing culminating in a unison spoken shout. Form: Standard 32-bar show tune verse-chorus form. Mood: jaunty, upbeat, playful, cockney, swaggering. It should sound like this: A theatrical swing arrangement characterized by bright brass fanfares, bouncy walking rhythm in the rhythm section, and an iconic vocal chorus ending with an abrupt stop and a collective shout of 'Oi!'. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 85
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 122
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Black-and-white archival street photos of London market stalls",
+   "Stage pearly king and queen theatrical costumes",
+   "Vintage newsreel footage of ballroom dancers executing the thumb hitch",
+   "Bill Brandt's 1943 photograph of East End girls dancing on the street"
+  ],
+  "costume_notes": null,
+  "setting_notes": null,
+  "map": {
+   "country": "United Kingdom",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "33 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 33,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "slow slow quick quick",
+   "side close side",
+   "side together side",
+   "triple step",
+   "side step",
+   "one beat per step",
+   "five six seven and",
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
+   "rock replace side together side",
+   "weight on the left foot"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "mistakes",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the origins & history section",
+  "the occasions & meaning section",
+  "the how-it-is-danced section",
+  "the music & instruments section",
+  "the costume & setting section",
+  "notable figures",
+  "lineage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/The_Lambeth_Walk",
+  "https://www.wikidata.org/wiki/Q3180642",
+  "https://de.wikipedia.org/wiki/Lambeth_Walk"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "ba401b981295cb3e7e30ff2d506fe425b84a3c0355005c3814954103d7a1b3b0",
+ "hero_checked": null
+}

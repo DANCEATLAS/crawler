@@ -42,6 +42,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Murga",
   "wikidata_qid": "Q1452181",
   "unesco": false,
+  "hero_video_youtube_id": "5P4Vug_fUds",
+  "video_stack": [
+   {
+    "youtube_id": "5P4Vug_fUds",
+    "role": "hero",
+    "title": "DJ मुर्ग़ा डांस कामेडीDJ murga dance comedy",
+    "channel": "Q Turn",
+    "hd": true
+   },
+   {
+    "youtube_id": "k2W2YWIQiiw",
+    "role": "rendition",
+    "title": "Murga dance ditya bhande 💃💃 Super dancer 👌👌👍👍🐔🐔🐓🐓",
+    "channel": "Sumana Mahata",
+    "hd": false
+   },
+   {
+    "youtube_id": "-eUCa_4--Ew",
+    "role": "rendition",
+    "title": "Very Funny Murga Dance...!!",
+    "channel": "Chaudhary Faishal",
+    "hd": false
+   },
+   {
+    "youtube_id": "P02OVAFgVSM",
+    "role": "rendition",
+    "title": "Murga dance @comedywithmsnjesh94",
+    "channel": "Manjesh bhaiya",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -121,6 +152,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-11T03:59:01Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "candombe",
    "tango",
@@ -397,6 +434,28 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Los amantes/la costurera",
+    "url": "https://archive.org/details/Lacosturera",
+    "year": 1996,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Documental Una murga de 1996 y sus versos, exploran la cultura de un barrio deconstruido por sus integrantes. Conventillo, puerto y veredas de La Boca, ponen en contexto a un grupo con fuerza de baile, crecimiento y voluntad, frente a la compleja situación que atravesaba el país Maria Elina Mendez, ",
+    "source": "archive"
+   },
+   {
+    "title": "MURGA 2008 Amberes - SPOT festival MURGA KICK OF",
+    "url": "https://archive.org/details/MURGA",
+    "year": null,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive",
+    "description": "GONZALO MARCUZZI ELLEN VANDENBULCK spots- promo. FESTIVALES DE INTEGRACIÓN CULTURAL - MURGA CALLE Y DANZAS.",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-10T00:17:11Z",
   "qc_score": 10.0
  },
@@ -428,6 +487,6 @@
   "polished": false,
   "file": "episodes/murga.json"
  },
- "fingerprint": "37fc539898820bbf",
- "updated": "2026-12-10"
+ "fingerprint": "add1d1f15c245b81",
+ "updated": "2026-12-11"
 }

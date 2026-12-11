@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "strenuous core contractions",
+          "complex spatial formations"
+        ],
+        "counts": "Simple 4-count breathing intervals",
+        "duration_minutes": "15",
+        "game_version": "Improvisational animal and nature movement game"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance-heavy leaps",
+          "deep knee flexion",
+          "rapid floor drops"
+        ],
+        "counts": "4/4 or free counts",
+        "seated_version": "Seated torso contractions and breath coordination",
+        "standing_version": "Supported center and floor connection work at reduced tempo",
+        "tempo_and_range": "Reduced tempo and range of motion"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Distinguish between expressive spinal articulation and structural slouching",
+          "source": "https://en.wikipedia.org/wiki/Modern_dance"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Torso contraction and release",
+          "source": "https://en.wikipedia.org/wiki/Modern_dance"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic barefoot stability and core awareness",
+          "source": "https://en.wikipedia.org/wiki/Modern_dance"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Solo pieces and small group co-creation",
+          "source": "https://ich.unesco.org/en/RL/01858"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "bare feet, skipping, running, jumping, leaping, and abrupt movements",
+      "formation_and_space": "solo pieces as well as on co-creation in small groups",
+      "hips_and_torso": "flexible torso and spine, articulated pelvis, contraction and release",
+      "levels_and_jumps": "large leaps, floor work, ground-level contact",
+      "partnering": "not described in sources",
+      "posture": "grounded to the floor with an emphasis on the center or torso",
+      "signature_moves": [
+        {
+          "description": "Hinged on the coordination between breathing and movement centered in the torso",
+          "name": "contraction and release"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dramatic",
+        "expressive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "contraction",
+        "release",
+        "fall and recovery",
+        "free-flowing run and leap"
+      ],
+      "formation": "solo pieces as well as on co-creation in small groups",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d72b48ecd59c4c4b9945d1302aeb5ec3de7e2adb78ef8010fadde436ff4bdc58",
+  "fingerprint": "88c9011598c7ff553318cf7e74154dd11e3cfd8acb28bd8a3933923ead0c59b4",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +102,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: What specific rhythmic accompaniment was used by early German expressionist dancers who worked without music? Evidence needed: Mary Wigman's original teaching scores and notes."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +131,18 @@
   ],
   "music_options": [],
   "name": "Modern Dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "0c5725e4c6cbaf1e",
+      "next_evidence": "Mary Wigman's original teaching scores and notes.",
+      "question": "What specific rhythmic accompaniment was used by early German expressionist dancers who worked without music?",
+      "source": "https://de.wikipedia.org/wiki/Modern_Dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately document non-musical modern dance compositions."
+    }
+  ],
+  "research_file": "research_results/modern-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +154,14 @@
   "slug": "modern-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Modern_dance",
-    "Source: Modern dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Modern_dance"
+    "https://www.wikidata.org/wiki/Q850130",
+    "https://de.wikipedia.org/wiki/Modern_Dance",
+    "https://es.wikipedia.org/wiki/Danza_moderna",
+    "https://fr.wikipedia.org/wiki/Danse_moderne",
+    "https://pt.wikipedia.org/wiki/Dança_moderna",
+    "https://ich.unesco.org/en/RL/01858",
+    "https://archive.org/details/smash-hits-1981-04-02",
+    "https://archive.org/details/TheBeginningsOfArt"
   ],
   "state": "researching",
   "video_evidence": []

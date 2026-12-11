@@ -1,6 +1,6 @@
 # Welsh dance — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; posture, arms and hands; teaching steps written out
 
@@ -318,9 +318,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
+Source: 268 tutorial(s) of the folk-circle family studied · videos studied: 268
 Counting: count the Compound duple (jig) and simple duple/quadruple (hornpipe) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
 
 Sources (2): https://en.wikipedia.org/wiki/Welsh_dance; https://www.wikidata.org/wiki/Q6964316

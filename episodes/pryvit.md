@@ -1,6 +1,6 @@
 # Pryvit — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -293,7 +293,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
 Counting: 
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; keep your feet pointed; use your core; lean your body back; side to side
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
+Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
 
 Sources (3): https://en.wikipedia.org/wiki/Pavlo_Virsky; https://www.wikidata.org/wiki/Q7253290; https://archive.org/details/voropaj

@@ -1,6 +1,6 @@
 # Pungmul — episode pack
 
-*Status: withheld-chapters · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 53 tutorial(s) of the ritual-sacred family studied · videos studied: 53
+Source: 57 tutorial(s) of the ritual-sacred family studied · videos studied: 57
 Counting: count the Variable (e.g., 12/8, 9/8, 4/4) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; patia; lua pati; le manu; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; every time the blade faces down count; right left right right; left right left left; 5-6-7-8; kamu juga ikuti seperti ini; duduknya kaki seperti ini
+Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
 
 Sources (6): https://en.wikipedia.org/wiki/Pungmul; https://www.wikidata.org/wiki/Q497674; https://es.wikipedia.org/wiki/Pungmul; https://fr.wikipedia.org/wiki/Pungmul; https://de.wikipedia.org/wiki/Pungmul; https://en.wikipedia.org/wiki/Traditional_Korean_rhythm

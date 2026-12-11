@@ -1,6 +1,6 @@
 # Engolo — episode pack
 
-*Status: withheld-chapters · built 2026-12-10 · judge 9.7 · 5/5 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-11 · judge 9.7 · 5/5 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; signature moves; two or more connections
 
@@ -98,9 +98,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 43 tutorial(s) of the african-diaspora family studied · videos studied: 43
+Source: 45 tutorial(s) of the african-diaspora family studied · videos studied: 45
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; quick quick slow; bend your knees; press and then a step; opposite arm drives the upper body movement; press change weight; that means start over; pop it up pop it down; right left right left; and out and out and in and in; double double; and cross and cross
+Cues: rock step; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; one two; just like that; real quick; left and right; triple step; pop out
 
 Sources (4): https://en.wikipedia.org/wiki/Engolo; https://www.wikidata.org/wiki/Q746429; https://fr.wikipedia.org/wiki/N'golo; https://pt.wikipedia.org/wiki/Engolo

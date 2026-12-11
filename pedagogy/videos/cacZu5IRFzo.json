@@ -1,0 +1,180 @@
+{
+ "youtube_id": "cacZu5IRFzo",
+ "slug": "sardana",
+ "dance": "Sardana",
+ "title": "How to Dance Sardanes | Easy Catalan 81",
+ "channel": "Easy Catalan",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-11T04:06:23Z",
+ "url": "https://www.youtube.com/watch?v=cacZu5IRFzo",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor guides learners outdoors, combining verbal explanations with hands-on demonstrations. They break down footwork step-by-step while holding hands and coordinating arm positions.",
+  "language": "Catalan",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "5:01",
+    "segment": "intro",
+    "note": "Introduction to what a sardana is"
+   },
+   {
+    "t": "6:04",
+    "segment": "breakdown",
+    "note": "Explanation and demonstration of short steps and arm positioning"
+   },
+   {
+    "t": "6:51",
+    "segment": "breakdown",
+    "note": "Explanation and demonstration of long steps with raised arms"
+   }
+  ],
+  "counting_scheme": "al davant, al costat, cap enrere, creuar",
+  "cues": [
+   "es comença sempre per l'esquerra",
+   "al davant, al costat, cap enrere, creuar"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "curts (short steps)",
+    "counts": "al davant, al costat, cap enrere, creuar",
+    "description": "Short steps starting with the left foot, arms down"
+   },
+   {
+    "name": "llargs (long steps)",
+    "counts": "al davant, al costat, al davant, creuar",
+    "description": "Long steps with arms raised at shoulder level"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear footwork demonstrations with close-up camera angles on the feet"
+   ],
+   "what_hinders": [
+    "Informal interview format with brief instruction segments"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "6:14",
+    "text": "Es comença sempre per l'esquerra i és: al davant, al costat, cap enrere, creuar."
+   },
+   {
+    "t": "6:45",
+    "text": "Llavors arriba un moment que arriben els llargs, llavors els braços els pugem amunt..."
+   },
+   {
+    "t": "7:33",
+    "text": "Esquerra, dreta, creuem una miqueta i esquerra."
+   }
+  ],
+  "evidence_segments": [],
+  "distinctive_method": "Teaching outdoors in a public square as part of a cultural interview series, using peer demonstration for basic footwork."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-11T04:16:05Z",
+  "window": {
+   "start_s": 344,
+   "end_s": 824,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "6:15",
+      "name": "Short steps (curts)",
+      "counts": "",
+      "feet": "Start with left foot: forward, to the side, back and cross. Repeat.",
+      "body": "Hands down."
+     },
+     {
+      "t": "6:52",
+      "name": "Long steps (llargs)",
+      "counts": "",
+      "feet": "Start with left foot, then right foot crossing a little bit, then forward and again with the left, then repeat the movement as with the short steps.",
+      "body": "Arms up."
+     }
+    ],
+    "pattern": "The dance starts with short steps with hands down, then long steps with hands up, repeating the sequence.",
+    "cannot_tell": "The speed of the steps and music are not counted aloud.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "6:14",
+      "name": "short steps",
+      "counts": "",
+      "feet": "start with left foot: forward, side, back, cross",
+      "body": "hands are down"
+     },
+     {
+      "t": "6:33",
+      "name": "short steps",
+      "counts": "",
+      "feet": "start with left foot: left, back, cross to the right, cross back, right",
+      "body": "hands are down"
+     },
+     {
+      "t": "6:51",
+      "name": "long steps",
+      "counts": "",
+      "feet": "start with left foot: left, right, cross a little, forward with left, then repeat the short step pattern",
+      "body": "hands are up"
+     },
+     {
+      "t": "7:05",
+      "name": "long steps",
+      "counts": "",
+      "feet": "start with left foot: forward, side, forward, cross, forward, side, back, cross",
+      "body": "hands are up"
+     },
+     {
+      "t": "7:33",
+      "name": "long steps",
+      "counts": "",
+      "feet": "start with left foot: left, right, cross a little, left, right, left, cross, right, cross back",
+      "body": "hands are up"
+     }
+    ],
+    "pattern": "The dance consists of repeating short steps with hands down and long steps with hands up, alternating based on the music.",
+    "cannot_tell": "The exact rhythm or counts of the steps, as the teacher does not count them aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

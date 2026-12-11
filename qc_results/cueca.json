@@ -1,0 +1,122 @@
+{
+ "slug": "cueca",
+ "qc_at": "2026-12-11T03:56:54Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 9.5,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Cueca"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "46"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "159"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In March 1978, the folk ensemble of the Association of Families of the Detained-"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "434"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1590"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/7 rate=0.857"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Chile"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "1 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'religious'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 9,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 9,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "The claim that the cueca sola debuted in March 1978 is not explicitly supported by the provided evidence, which only mentions the year 1978."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "The profile is highly accurate and respectful. The minor discrepancy regarding the specific month of the cueca sola debut is negligible given the strong historical context provided. The teaching and movement sections are well-structured and safe."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "judge_score=9.5",
+  "doubts=1"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 6,
+  "rate": 0.857
+ },
+ "researched_at": "2026-12-11T03:40:15Z"
+}

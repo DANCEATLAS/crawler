@@ -1,6 +1,6 @@
 # Foxtrot — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed)
 
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 31 tutorial(s) of the ballroom-partner family studied · videos studied: 31
+Source: 33 tutorial(s) of the ballroom-partner family studied · videos studied: 33
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side together side; side close side; slow slow quick quick; triple step; back it up; walk walk; left together left; right together right; guys back right ladies back left; guys step into the side of the girl; guys step back left ladies pivot; guys step forward turning the girl
+Cues: slow slow quick quick; side close side; side together side; triple step; side step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side; weight on the left foot
 
 Sources (7): https://en.wikipedia.org/wiki/Foxtrot; https://www.wikidata.org/wiki/Q245418; https://es.wikipedia.org/wiki/Foxtrot_(baile); https://fr.wikipedia.org/wiki/Slow_fox; https://pt.wikipedia.org/wiki/Foxtrote; https://de.wikipedia.org/wiki/Foxtrott; https://archive.org/details/ERIC_ED146720

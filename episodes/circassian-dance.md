@@ -1,6 +1,6 @@
 # Circassian dance — episode pack
 
-*Status: draft · built 2026-12-08 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
@@ -347,7 +347,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 8
-Cues: sharp elbow and a curve in our wrist; raise them to the up; one wrist is coming to the down; step touch; one and two and; keep your back
+Cues: step touch; one and two and; keep your back; sharp elbow and a curve in our wrist; raise them to the up; one wrist is coming to the down
 Common mistakes the studied teachers name: doing steps in a relaxed way instead of with force and fixed posture
 
 Sources (3): https://en.wikipedia.org/wiki/Circassian_dance; https://www.wikidata.org/wiki/Q55607663; https://en.wikipedia.org/wiki/Circassian_music

@@ -1,6 +1,6 @@
 # Wari — episode pack
 
-*Status: withheld-chapters · built 2026-12-10 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-11 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -21,7 +21,7 @@ MUSIC: theme (30 s)
 NARRATION: The origins of Wari trace back to the pre-Inca agricultural festival of pocoy mita and ancestral rituals dedicated to huacas.
 NARRATION: In 1570, chronicler Cristóbal de Molina recorded the dance under the name Waritaki, which later evolved through contact with Spanish colonial religious celebrations such as the Exaltación de la Santa Cruz and the Virgen del Rosario.
 ON SCREEN: Map: Peru · South America
-ON SCREEN: Image 1 with attribution
+ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -51,7 +51,7 @@ NEEDS: tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear a formal dark suit, a fringed floral shawl, an embroidered belt, white handkerchiefs, a white headscarf, a pink mesh mask with painted features, and a straw hat with artificial flowers.
 NARRATION: Pants are rolled over black shin guards, paired with heavy bell-laden knee pads and a silver-headed baton.
-ON SCREEN: Image gallery: 1 licensed images with attribution
+ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -97,7 +97,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'LOVV7xUtpdM', 'checked_by_vision_model': True, 'title': 'HUARIDANZA DE HUARI  - Sumaq Raymi Peru  (Full HD)'}
-Images: 1 licensed — Ondando / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
+Images: 0 licensed
 Footage: MISSING
 Motifs: Pink mesh masks with painted features, Floral shawls and silver-headed batons, Knee pads with heavy cascading bells
 Costume notes: Dancers wear a formal dark suit, a fringed floral shawl, an embroidered belt, white handkerchiefs, a white headscarf, a pink mesh mask with painted features, and a straw hat with artificial flowers. Pants are rolled over black shin guards, paired with heavy bell-laden knee pads and a silver-headed baton.
@@ -106,9 +106,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 53 tutorial(s) of the ritual-sacred family studied · videos studied: 53
+Source: 57 tutorial(s) of the ritual-sacred family studied · videos studied: 57
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; patia; lua pati; le manu; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; every time the blade faces down count; right left right right; left right left left; 5-6-7-8; kamu juga ikuti seperti ini; duduknya kaki seperti ini
+Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
 
 Sources (2): https://www.wikidata.org/wiki/Q30905489; https://es.wikipedia.org/wiki/Huaridanza

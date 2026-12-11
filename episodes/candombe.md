@@ -1,8 +1,8 @@
 # Candombe — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Afro-Uruguayan percussionist and comparsa dancer
@@ -141,11 +141,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: me equivoqué / era al revés
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -211,11 +211,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: me equivoqué / era al revés
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -280,11 +280,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: me equivoqué / era al revés
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3-4-5-6-7-8.
@@ -326,9 +326,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
-Cues: hombros para un lado hombros para el otro; y giro para un lado y giro para el otro; un dos tres salto
+Cues: manos arriba; cruzo; abro; bato para un lado; codo; palmas; hombros; hombros para un lado hombros para el otro; y giro para un lado y giro para el otro; un dos tres salto
+Common mistakes the studied teachers name: me equivoqué / era al revés
 
 Sources (7): https://en.wikipedia.org/wiki/Candombe; https://www.wikidata.org/wiki/Q1033073; https://es.wikipedia.org/wiki/Candombe; https://fr.wikipedia.org/wiki/Candombe; https://pt.wikipedia.org/wiki/Candombe; https://de.wikipedia.org/wiki/Candombe; https://ich.unesco.org/en/RL/00182

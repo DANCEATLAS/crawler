@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "joropo",
  "name": "Joropo",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "VE"
@@ -502,19 +502,129 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "BVAArUc_DdU",
+   "url": "https://www.youtube.com/watch?v=BVAArUc_DdU",
+   "title": "Pasos Básicos del Joropo -  Zapateos y Escobillados #JoropoTradicional #Meta #viral #dance",
+   "channel": "ANTOLOGIAS DE MI PUEBLO ANDEP",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "ta-tan-tan-tan-tan-tan",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Instructor introduces the explanation of zapateos."
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "breakdown",
+     "note": "Breakdown of Zapateo 1."
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "follow_along",
+     "note": "Demonstration of Zapateo 1 with partner."
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "breakdown",
+     "note": "Breakdown of Zapateo 2 Metralleta."
+    },
+    {
+     "t": "2:10",
+     "seconds": 130,
+     "segment": "breakdown",
+     "note": "Breakdown of Zapateo 3."
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "breakdown",
+     "note": "Breakdown of Remate."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Zapateo 1",
+     "counts": "ta-tan-tan-tan-tan-tan",
+     "description": "Basic stomping pattern for men, with corresponding escobillado for women."
+    },
+    {
+     "name": "Zapateo 2 Metralleta",
+     "counts": "ta-ka-ta-ka-ta-ka",
+     "description": "Rapid machine-gun style stomping pattern."
+    },
+    {
+     "name": "Zapateo 3",
+     "counts": "ta-tan-tan ta-tan-tan",
+     "description": "Third zapateo variation with single or double marks forward."
+    },
+    {
+     "name": "Remate",
+     "counts": "1-2-3",
+     "description": "Concluding flourish ending on the tip of the foot and heel."
+    }
+   ],
+   "cues": [
+    "hay que cantarlo, tocarlo y aplicarlo",
+    "siempre en punta de pies",
+    "debe sonar"
+   ],
+   "common_mistakes": [
+    "Las niñas van a botar el escobillado hacia arriba",
+    "Algunas academias marcan hacia adentro el pie"
+   ],
+   "teacher_style": "The instructor explains foundational footwork principles clearly, demonstrating each step methodically with verbal rhythm before showing it with a partner. He breaks down the zapateos and escobillados step-by-step for both men and women.",
+   "distinctive_method": "The teacher uses a three-step method for every movement: singing it aloud, clapping the rhythm, and finally applying it to the feet.",
+   "what_works": [
+    "Singing the rhythm before stamping helps establish the timing.",
+    "Showing both male and female variations of each step."
+   ],
+   "what_hinders": [
+    "Audio and visual transitions can be abrupt between explanation and demonstration."
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 43,
+     "topic": "teaching",
+     "observation": "Instructor claps the rhythm then stomps on wooden floor facing front.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 113,
+     "end_s": 127,
+     "topic": "movement",
+     "observation": "Couple demonstrates Zapateo 1 holding hands on wooden bridge.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "partner connection tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "uRP19qEfEQI",
@@ -576,6 +686,6 @@
   "polished": false,
   "file": "episodes/joropo.json"
  },
- "fingerprint": "43c5e344dbbd2a15",
- "updated": "2026-12-10"
+ "fingerprint": "46a3f5e2e5a75ac9",
+ "updated": "2026-12-11"
 }

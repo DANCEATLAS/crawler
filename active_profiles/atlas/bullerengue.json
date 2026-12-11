@@ -1,13 +1,112 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "The erotic themes of the Panamanian variant",
+          "Heavy drums that may be too large for small children"
+        ],
+        "counts": "Emphasis on the call-and-response 'question and answer' timing.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid turns",
+          "Extended periods of hands-over-head clapping"
+        ],
+        "counts": "Simple 1-2 pulse matching the llamador.",
+        "seated_version": "Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work.",
+        "standing_version": "Perform the 'paso corto' while holding a chair for balance; reduce the range of skirt manipulation.",
+        "tempo_and_range": "Focus on the slower 'Bullerengue Sentao' rhythm."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Paso Corto Shuffle",
+          "source": "https://es.wikipedia.org/wiki/Bullerengue"
+        },
+        {
+          "description": "Pollerón Manipulation",
+          "source": "https://fr.wikipedia.org/wiki/Bullerengue"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "The Baile Cantado Circle",
+          "source": "https://en.wikipedia.org/wiki/Bullerengue"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands often held high for clapping; arms used to manipulate the large skirt.",
+      "difficulty": "intermediate",
+      "footwork": "Short steps (paso corto) similar to cumbia, maintaining contact with the ground.",
+      "formation_and_space": "Dancers enter in a line (fila) into a patio or open space.",
+      "hips_and_torso": "Subtle hip movement driven by the short steps; torso remains mostly stable.",
+      "levels_and_jumps": "Low levels, no jumps; focus is on the connection to the earth.",
+      "partnering": "None in Colombian tradition (solo/group); erotic conquest pairing in Panamanian tradition.",
+      "posture": "Upright and vertical (posición erguida).",
+      "signature_moves": [
+        {
+          "description": "Using the wide skirt to create visual figures representing fertility.",
+          "name": "Manejo de pollerón"
+        }
+      ],
+      "tempo_feel": "Grounded and driving.",
+      "what_to_avoid": "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded."
+    },
+    "music_profile": {
+      "instruments": [
+        "Tambor alegre (hembra)",
+        "Tambor llamador (macho)",
+        "Palmas (handclaps)",
+        "Tablas or Gallitos",
+        "Totuma (in some variants)"
+      ],
+      "meter": "2/4 or 6/8",
+      "mood_keywords": [
+        "communal",
+        "rhythmic",
+        "earthy",
+        "celebratory",
+        "resistant"
+      ],
+      "musical_form": "Strophic with improvisational vocal sections.",
+      "reference_recordings": [
+        {
+          "artist": "Petrona Martínez",
+          "title": "Ancestras"
+        },
+        {
+          "artist": "Totó la Momposina",
+          "title": "La Candela Viva"
+        }
+      ],
+      "rhythm_pattern": "Constant 'llamador' pulse with syncopated 'alegre' improvisations.",
+      "sound_description": "A dense thicket of percussion dominated by the sharp cracks of the tambor alegre and the steady heartbeat of the llamador, overlaid by the powerful, often raspy voices of elderly cantadoras and a rhythmic wall of handclaps.",
+      "tempo_bpm": "Variable (Slow for Sentao, Fast for Chalupa)",
+      "vocal_style": "Call-and-response; lead singer improvises verses (décimas) with a responding chorus."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain an upright, vertical posture.",
+        "Execute short, shuffling steps (paso corto) similar to cumbia.",
+        "Clap hands high in the air in synchronization with the chorus.",
+        "Grasp the edges of the pollerón skirt to create flowing waves.",
+        "Perform circular figures symbolizing fertility offerings."
+      ],
+      "formation": "A line or circle of women in the patio; in Panama, a loose couple formation.",
+      "level_notes": "Beginners focus on the 'paso corto' and the timing of the handclaps before attempting skirt work.",
+      "rhythm": "Binary or ternary call-and-response percussion cycles."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "fcab42981375d6c800ea15e5a420fce811a6d07c2b35921bf8ff0a33cea42486",
+  "fingerprint": "1d9ab469d618644e511cc47dbba67c763799aac1ef66530cd03394414fef4561",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +114,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What are the specific 'décima' structures used in the call-and-response that a learner should recognize? Evidence needed: https://fr.wikipedia.org/wiki/Bullerengue"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +130,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand-drumming techniques used by the tamboreros to cue the dancers' skirt movements? Evidence needed: https://es.wikipedia.org/wiki/Bullerengue"
     ]
   },
   "id": "atlas:bullerengue",
@@ -44,8 +142,27 @@
   ],
   "music_options": [],
   "name": "Bullerengue",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7822fd1845aab927",
+      "next_evidence": "https://es.wikipedia.org/wiki/Bullerengue",
+      "question": "What are the specific hand-drumming techniques used by the tamboreros to cue the dancers' skirt movements?",
+      "source": "https://es.wikipedia.org/wiki/Bullerengue",
+      "status": "candidate_unreviewed",
+      "why_needed": "To synchronize interactive teaching of the 'alegre' drum with the dancer's response."
+    },
+    {
+      "domain": "research",
+      "id": "a08b1330471b23a1",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Bullerengue",
+      "question": "What are the specific 'décima' structures used in the call-and-response that a learner should recognize?",
+      "source": "https://fr.wikipedia.org/wiki/Bullerengue",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate vocal prompts for the interactive learning units."
+    }
+  ],
+  "research_file": "research_results/bullerengue.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +174,11 @@
   "slug": "bullerengue",
   "sources": [
     "https://en.wikipedia.org/wiki/Bullerengue",
-    "https://worldmusiccentral.org/bullerengue-history-instruments-and-variations-of-an-afro-colombian-tradition/"
+    "https://www.wikidata.org/wiki/Q4996773",
+    "https://es.wikipedia.org/wiki/Bullerengue",
+    "https://fr.wikipedia.org/wiki/Bullerengue"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/Qo0mRc-Z8m8.json",

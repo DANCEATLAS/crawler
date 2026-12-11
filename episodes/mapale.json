@@ -2,7 +2,7 @@
  "slug": "mapale",
  "name": "Mapale",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:50Z",
  "researched_at": "2026-12-08T22:23:29Z",
  "qc_score": 8.7,
  "status": "draft",
@@ -322,16 +322,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: sacar al frente en lugar de de lado a lado"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -468,16 +467,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: sacar al frente en lugar de de lado a lado"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -611,16 +609,15 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: sacar al frente en lugar de de lado a lado"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -761,8 +758,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -771,13 +768,18 @@
    "repetitions per step: about 8"
   ],
   "cues": [
-   "1 2 3 4 5 6 7 8"
+   "1 2 3 4 5 6 7 8",
+   "un dos",
+   "recuerden llevar el cuerpo siempre hacia el lado"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "sacar al frente en lugar de de lado a lado"
+  ],
   "segment_order": [
    "intro",
    "breakdown",
    "music_practice",
+   "layering",
    "full_demo"
   ],
   "steps_as_taught": [
@@ -804,6 +806,16 @@
     "counts": "1-2-3-4",
     "description": "Mini flexion in the knees; Arms move up and down",
     "t": "3:49"
+   },
+   {
+    "name": "Paso basico de brazos",
+    "counts": "1-2",
+    "description": "Arm movement alternating side to side."
+   },
+   {
+    "name": "Paso basico de pies",
+    "counts": "1-2",
+    "description": "Step tapping with the tip of the foot forward."
    }
   ]
  },
@@ -813,8 +825,7 @@
   "licensed images (3 needed)",
   "licensed reference footage",
   "notable figures",
-  "two or more connections",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Mapal%C3%A9",
@@ -824,6 +835,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "13b1436e5fbb103f9cd1c31189dbce8f25d30d97e1e52e6a523b0309886a4afa",
+ "input_fingerprint": "6dc072aa0572d1359549b4715338ae1b0ea049ed0a0f34f2e5874e54b72f755a",
  "hero_checked": "pass"
 }

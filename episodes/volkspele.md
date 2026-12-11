@@ -1,6 +1,6 @@
 # Volkspele — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.15 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.15 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -55,7 +55,7 @@ NEEDS: tempo, meter
 ### 6. The costume and the setting (60 s) · `costume`
 NARRATION: Dancers wear volkspeledrag, based on 19th-century Voortrekker pioneer dress.
 NARRATION: While the style is uniform nationwide, each laer uses specific colors for dresses and waistcoats, which are decorated with embroidered indigenous flowers.
-ON SCREEN: Image gallery: 5 licensed images with attribution
+ON SCREEN: Image gallery: 3 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 
@@ -293,7 +293,7 @@ Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconst
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: {'youtube_id': 'agCCmJo8CLc', 'checked_by_vision_model': True, 'title': 'Volkspele Malmesbury 2016'}
-Images: 5 licensed — Filmdiens, Dept. van Onderwys, Kuns en Wetenskap / Wikimedia Commons / Public domain (Public domain); Cape Argus / Wikimedia Commons / Public domain (Public domain); Katrine Harries / Wikimedia Commons / Public domain (Public domain); Katrine Harries / Wikimedia Commons / Public domain (Public domain); Cape Argus / Wikimedia Commons / Public domain (Public domain)
+Images: 3 licensed — Filmdiens, Dept. van Onderwys, Kuns en Wetenskap / Wikimedia Commons / Public domain (Public domain); Cape Argus / Wikimedia Commons / Public domain (Public domain); Cape Argus / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Voortrekker-style pioneer dresses, Embroidered indigenous flowers, Large outdoor picnic settings, Groups of youth in standardized waistcoats
 Costume notes: Dancers wear volkspeledrag, based on 19th-century Voortrekker pioneer dress. While the style is uniform nationwide, each laer uses specific colors for dresses and waistcoats, which are decorated with embroidered indigenous flowers.
@@ -302,9 +302,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
+Source: 268 tutorial(s) of the folk-circle family studied · videos studied: 268
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
 
 Sources (2): https://en.wikipedia.org/wiki/Volkspele; https://www.wikidata.org/wiki/Q7940288

@@ -1,0 +1,890 @@
+{
+ "slug": "flamenco",
+ "name": "Flamenco",
+ "pack_version": "e2",
+ "built_at": "2026-12-11T04:48:50Z",
+ "researched_at": "2026-12-11T03:46:04Z",
+ "qc_score": 10.0,
+ "status": "complete",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Flamenco",
+   "cante flamenco",
+   "arte flamenco",
+   "arte jondo"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Flamenco",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Rhythm of the Soul",
+     "This is Flamenco. Late 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (x3ZTcuw1U-U)",
+     "Title card: Flamenco · Spain · Late 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Flamenco's roots are a subject of debate, with hypotheses linking it to North Indian migrations, Arab-Andalusian music, and Sephardic traditions.",
+     "The first written vestige dates to 1774 in José Cadalso's 'Las Cartas Marruecas'.",
+     "It crystallized in the 19th century as a professional art form in Seville's 'cafés cantantes', notably Silverio Franconetti's establishment in 1881."
+    ],
+    "on_screen": [
+     "Map: Spain · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Flamenco is performed at religious festivals, rituals, and private celebrations.",
+     "It serves as a vehicle for expressing the full gamut of human emotion—grief, joy, tragedy, and fear.",
+     "For the Gitano community, it is a 'badge of identity' and a means of cultural preservation.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Theatre Flamenco Work Sample.webm (https://upload.wikimedia.org/wikipedia/commons/1/17/Theatre_Flamenco_Work_Sample.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is a study in contrasts: a stable, upright torso against explosive, rhythmic footwork called zapateado.",
+     "Performers use 'palmas' (handclapping) and 'pitos' (finger snapping) to accentuate the rhythm.",
+     "Men traditionally focus on the strength and speed of footwork, while women's styles historically emphasized 'braceo' (arm work) and 'floreos' (hand movements).",
+     "Watch for Zapateado, Braceo, Desplante."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (x3ZTcuw1U-U)",
+     "Captions name each signature move as it appears",
+     "Formation: Primarily a solo dance performed in a small, central space, often on a wooden 'tablao' for resonance."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The core of the music is the 'cante' (song), often performed seated.",
+     "The 'toque' (guitar) uses a specific flamenco guitar that is lighter and brighter than a classical guitar.",
+     "Listen for the Flamenco guitar, Cajón, Castanets, Palmas (handclaps).",
+     "The pulse is 12/8, 3/4, or 4/4 at about 130 beats a minute.",
+     "A percussive and melodic dialogue where the raspy, melismatic vocals of the cantaor meet the bright, metallic attack of the flamenco guitar, punctuated by sharp handclaps and rhythmic foot-stamping."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Antología del Cante Flamenco — Hispavox (Various Artists); Antologia del cante flamenco — Various Artists (2012)",
+     "Waveform or rhythm-pattern graphic: Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional female attire includes the 'traje de flamenca', a form-fitting dress with ruffles (volantes), often accompanied by a shawl (mantón) and a flower in the hair.",
+     "Men typically wear high-waisted trousers, a white shirt, and a short jacket (chaquetilla).",
+     "Performances occur in 'tablaos' (specialized stages), 'peñas' (private clubs), and large theaters."
+    ],
+    "on_screen": [
+     "Image gallery: 7 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include Silverio Franconetti, who opened the first café cantante; Antonio Chacón, a master of cante; and La Niña de los Peines.",
+     "Modern innovators include the guitarist Paco de Lucía, who introduced the cajón, and the singer Enrique Morente, known for his experimental 'protest' lyrics.",
+     "While centered in Andalusia (Seville, Jerez, Cádiz), variants exist in Extremadura and Murcia.",
+     "Flamenco is a hybrid of Andalusian folklore and Gitano culture."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Flamenco is sibling of Sevillanas: A folk dance from Seville often performed in flamenco style but with a rigid structure.",
+     "Flamenco is influence of Kathak: Hypothesized ancient link through Romani migrations from North India.",
+     "Flamenco is shares music of Cajón: The Peruvian box drum became a staple of flamenco percussion in the 1970s."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Postura: Stand with a straight spine, shoulders down, and weight slightly forward on the balls of the feet.",
+     "Braceo: Practice circular arm movements, moving from the shoulder with soft elbows.",
+     "Count it: 1-2-3-4.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a marginalized community turned their struggle into the world's most intense percussive dance.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 12-beat compás",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 12-beat compás.",
+      "Level: The Pulse. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rigid, upright torso with a proud chest and slightly bent knees to absorb footwork impact.",
+      "Braceo (arm paths) and Floreos (intricate wrist rotations and finger fanning).",
+      "Torso remains mostly stable to provide a counterpoint to the rapid feet; hips are used subtly in feminine styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is 12/8, 3/4, or 4/4.",
+      "Rhythm pattern: Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 91 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Postura: Stand with a straight spine, shoulders down, and weight slightly forward on the balls of the feet.",
+      "Step 2: Braceo: Practice circular arm movements, moving from the shoulder with soft elbows.",
+      "Footwork from the sources: Zapateado: rhythmic striking of the floor using the toe (punta), ball (planta), and heel (tacón).",
+      "Drill: Clapping on beats 3, 6, 8, 10, 12"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Floreos: Rotate the wrists inward and outward while fanning the fingers.",
+      "Step 4: Zapateado (Planta): Strike the floor with the ball of the foot.",
+      "Drill: Walking in time to the rhythm"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Shouting 'Olé' on the silent beats"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slouching or letting the arms become limp; do not lose the 'compás' (rhythmic timing).",
+      "Teachers of this dance warn against: keeping arms straight instead of rounded",
+      "Teachers of this dance warn against: moving arms along with the hands"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight. · For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight.",
+      "For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 130 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 12-beat compás.",
+      "Flamenco is performed at religious festivals, rituals, and private celebrations.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Develop braceo and floreos",
+   "level": "The Frame",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Develop braceo and floreos.",
+      "Level: The Frame. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rigid, upright torso with a proud chest and slightly bent knees to absorb footwork impact.",
+      "Braceo (arm paths) and Floreos (intricate wrist rotations and finger fanning).",
+      "Torso remains mostly stable to provide a counterpoint to the rapid feet; hips are used subtly in feminine styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is 12/8, 3/4, or 4/4.",
+      "Rhythm pattern: Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 91 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Zapateado (Tacón): Strike the floor with the heel while the ball of the foot remains down.",
+      "Step 2: Palmas: Practice 'sordas' (muffled claps) and 'secas' (sharp claps) to the 12-beat compás.",
+      "Drill: Slow wrist rotations (inward/outward)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Zapateado: Rhythmic foot percussion using different parts of the shoe.",
+      "Braceo: Stylized, circular arm movements that frame the body.",
+      "Drill: Arm arcs from hip to above the head"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combining hand movements with a steady walk"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slouching or letting the arms become limp; do not lose the 'compás' (rhythmic timing).",
+      "Teachers of this dance warn against: keeping arms straight instead of rounded",
+      "Teachers of this dance warn against: moving arms along with the hands"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight. · For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight.",
+      "For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Primarily a solo dance performed in a small, central space, often on a wooden 'tablao' for resonance."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 130 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Develop braceo and floreos.",
+      "Key historical figures include Silverio Franconetti, who opened the first café cantante; Antonio Chacón, a master of cante; and La Niña de los Peines.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Basic zapateado coordination",
+   "level": "The Strike",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Basic zapateado coordination.",
+      "Level: The Strike. Difficulty of the dance overall: advanced.",
+      "Your instructor: A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rigid, upright torso with a proud chest and slightly bent knees to absorb footwork impact.",
+      "Braceo (arm paths) and Floreos (intricate wrist rotations and finger fanning).",
+      "Torso remains mostly stable to provide a counterpoint to the rapid feet; hips are used subtly in feminine styles."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4. The meter is 12/8, 3/4, or 4/4.",
+      "Rhythm pattern: Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 91 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Zapateado (Tacón): Strike the floor with the heel while the ball of the foot remains down.",
+      "Step 2: Palmas: Practice 'sordas' (muffled claps) and 'secas' (sharp claps) to the 12-beat compás.",
+      "Drill: Planta-tacón-tacón patterns"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Desplante: A strong, climactic rhythmic break or pose that signals a change in the music.",
+      "Drill: Alternating feet at increasing speeds"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: A 4-bar footwork sequence ending in a desplante"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slouching or letting the arms become limp; do not lose the 'compás' (rhythmic timing).",
+      "Teachers of this dance warn against: keeping arms straight instead of rounded",
+      "Teachers of this dance warn against: moving arms along with the hands"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight. · For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight.",
+      "For children: The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4.",
+      "Full tempo, the whole sequence, twice. Formation: Primarily a solo dance performed in a small, central space, often on a wooden 'tablao' for resonance."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 130 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Basic zapateado coordination.",
+      "Flamenco is a hybrid of Andalusian folklore and Gitano culture.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 130,
+  "meter": "12/8, 3/4, or 4/4",
+  "rhythm_pattern": "Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12)",
+  "instruments": [
+   "Flamenco guitar",
+   "Cajón",
+   "Castanets",
+   "Palmas (handclaps)"
+  ],
+  "vocal_style": "Cante jondo (deep, emotional, melismatic, often raspy)",
+  "musical_form": "Palo (structured by rhythmic cycle and mode)",
+  "mood": [
+   "passionate",
+   "tragic",
+   "intense",
+   "festive"
+  ],
+  "sound_description": "A percussive and melodic dialogue where the raspy, melismatic vocals of the cantaor meet the bright, metallic attack of the flamenco guitar, punctuated by sharp handclaps and rhythmic foot-stamping.",
+  "listen_before_composing": [
+   "Antología del Cante Flamenco — Hispavox (Various Artists)",
+   "Antologia del cante flamenco — Various Artists (2012)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Flamenco (Spain). Meter 12/8, 3/4, or 4/4. Tempo about 130 bpm. Rhythm pattern: Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12). Instruments: Flamenco guitar, Cajón, Castanets, Palmas (handclaps). Vocal style: Cante jondo (deep, emotional, melismatic, often raspy). Form: Palo (structured by rhythmic cycle and mode). Mood: passionate, tragic, intense, festive. It should sound like this: A percussive and melodic dialogue where the raspy, melismatic vocals of the cantaor meet the bright, metallic attack of the flamenco guitar, punctuated by sharp handclaps and rhythmic foot-stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 91
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 130
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "x3ZTcuw1U-U",
+   "checked_by_vision_model": true,
+   "title": "#Flamenco #dance 💯 🙌"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditional female attire includes the 'traje de flamenca', a form-fitting dress with ruffles (volantes), often accompanied by a shawl (mantón) and a flower in the hair. Men typically wear high-waisted trousers, a white shirt, and a short jacket (chaquetilla). Performances occur in 'tablaos' (specialized stages), 'peñas' (private clubs), and large theaters.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABaile_andaluz_1893_Jos%C3%A9_Villegas_Cordero.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AEMILIO_BEAUCHY%2C_Caf%C3%A9_cantante%2C_hacia_1885%2C_copia_a_la_alb%C3%BAmina.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AFlamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_07.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Baile_andaluz_1893_Jos%C3%A9_Villegas_Cordero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Baile_andaluz_1893_Jos%C3%A9_Villegas_Cordero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "José Villegas Cordero / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABaile_andaluz_1893_Jos%C3%A9_Villegas_Cordero.jpg",
+    "description": "Baile andaluz"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/EMILIO_BEAUCHY%2C_Caf%C3%A9_cantante%2C_hacia_1885%2C_copia_a_la_alb%C3%BAmina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/EMILIO_BEAUCHY%2C_Caf%C3%A9_cantante%2C_hacia_1885%2C_copia_a_la_alb%C3%BAmina.jpg/1280px-EMILIO_BEAUCHY%2C_Caf%C3%A9_cantante%2C_hacia_1885%2C_copia_a_la_alb%C3%BAmina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "CARLOS TEIXIDOR CADENAS / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEMILIO_BEAUCHY%2C_Caf%C3%A9_cantante%2C_hacia_1885%2C_copia_a_la_alb%C3%BAmina.jpg",
+    "description": "Nineteenth century photography, entitled \"Café cantante,\" by photographer: Emilio Beauchy (\"E. Beauchy\"), Seville (Spain), circa 1888.\nAlbumen print.\n\nPrivate collection of C. Teixidor."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_07.JPG/1280px-Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Diego Delso / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFlamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_07.JPG",
+    "description": "Flamenco performance in Palacio Andaluz, Sevilla, Spain"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_11.JPG/1280px-Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_11.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Diego Delso / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFlamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_11.JPG",
+    "description": "Flamenco performance in Palacio Andaluz, Sevilla, Spain"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_20.JPG/1280px-Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_20.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Diego Delso / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFlamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_20.JPG",
+    "description": "Flamenco performance in Palacio Andaluz, Sevilla, Spain"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_23.JPG/1280px-Flamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Diego Delso / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFlamenco_en_el_Palacio_Andaluz%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_23.JPG",
+    "description": "Flamenco performance in Palacio Andaluz, Sevilla, Spain"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Deborah_Greenfield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Deborah_Greenfield.jpg/1280px-Deborah_Greenfield.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Laurent Ziegler / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADeborah_Greenfield.jpg",
+    "description": "Deborah Greenfield flamenco dancing in Los Angeles, United States in 2004."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Theatre Flamenco Work Sample.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Theatre_Flamenco_Work_Sample.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Theatre Flamenco San Francisco / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Flamenco in Granada - New generations.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Flamenco_in_Granada_-_New_generations.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Montserrat Boix / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Dust rising from the wooden floor",
+   "The tension in a singer's neck tendons",
+   "Polka dots (lunares) on a swirling dress",
+   "The rapid vibration of guitar strings"
+  ],
+  "costume_notes": "Traditional female attire includes the 'traje de flamenca', a form-fitting dress with ruffles (volantes), often accompanied by a shawl (mantón) and a flower in the hair. Men typically wear high-waisted trousers, a white shirt, and a short jacket (chaquetilla). Performances occur in 'tablaos' (specialized stages), 'peñas' (private clubs), and large theaters.",
+  "setting_notes": "Flamenco is performed at religious festivals, rituals, and private celebrations. It serves as a vehicle for expressing the full gamut of human emotion—grief, joy, tragedy, and fear. For the Gitano community, it is a 'badge of identity' and a means of cultural preservation.",
+  "map": {
+   "country": "Spain",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "stay in compas",
+   "rounded arms",
+   "keep your arms up",
+   "start off with the pinky"
+  ],
+  "common_mistakes": [
+   "keeping arms straight instead of rounded",
+   "moving arms along with the hands"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Hand clapping rhythm in compas",
+    "counts": "1-2-3-4",
+    "description": "Hand clapping in a four-count compas rhythm for tangos."
+   }
+  ]
+ },
+ "gaps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Flamenco",
+  "https://www.wikidata.org/wiki/Q9764",
+  "https://es.wikipedia.org/wiki/Flamenco",
+  "https://fr.wikipedia.org/wiki/Flamenco",
+  "https://pt.wikipedia.org/wiki/Flamenco",
+  "https://de.wikipedia.org/wiki/Flamenco",
+  "https://ich.unesco.org/en/RL/00363"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "4e82176eef9c0cb11de87bb385782041ce37b666be6fae531c51e54429dbfcf7",
+ "hero_checked": "pass"
+}

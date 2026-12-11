@@ -2,7 +2,7 @@
  "slug": "likok-pulo",
  "name": "Likok Pulo",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:09Z",
+ "built_at": "2026-12-11T04:48:50Z",
  "researched_at": "2026-12-06T19:24:46Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -787,8 +787,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -797,18 +797,45 @@
   ],
   "cues": [
    "kuy praktekkin bareng",
-   "ikuti gerakan pemain"
+   "ikuti gerakan pemain",
+   "satu",
+   "dua",
+   "tiga",
+   "empat"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
+   "full_demo",
    "breakdown",
    "slow_practice",
    "music_practice",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Gerakan I",
+    "counts": "1-8",
+    "description": "Dancers start in a kneeling (duduk) position with legs folded under; Hands placed on knees, clapping and swaying upper body left and right with alternating shoulder movements",
+    "t": "0:39"
+   },
+   {
+    "name": "Gerakan II",
+    "counts": "1-8",
+    "description": "Kneeling position on the floor; Bowing forward with hands near the floor, then sitting up and extending arms/pointing to the side on counts 7 and 8",
+    "t": "1:52"
+   },
+   {
+    "name": "Seated arm and body movement",
+    "counts": "1-8",
+    "description": "Seated group synchronized upper body, arm, and hand movements."
+   },
+   {
+    "name": "Saleum 1 & 2",
+    "counts": "1-8",
+    "description": "Seated synchronized hand and chest percussion movements"
+   },
    {
     "name": "Gerakan 1",
     "counts": "",
@@ -838,27 +865,6 @@
     "name": "Gerakan 6",
     "counts": "",
     "description": "Seated prayer song accompaniment with arm gestures and bows"
-   },
-   {
-    "name": "Gerakan 7",
-    "counts": "",
-    "description": "Seated wide arm extensions and forward bows"
-   },
-   {
-    "name": "Gerakan 8",
-    "counts": "",
-    "description": "Seated forearm rotation and striking gestures"
-   },
-   {
-    "name": "Gerakan 9",
-    "counts": "",
-    "description": "Seated crossed arm holds and torso turns"
-   },
-   {
-    "name": "Gerakan I",
-    "counts": "1-8",
-    "description": "Dancers start in a kneeling (duduk) position with legs folded under; Hands placed on knees, clapping and swaying upper body left and right with alternating shoulder movements",
-    "t": "0:39"
    }
   ]
  },
@@ -878,6 +884,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "4799d9c0aa616eae47b49bfdb09712a178465bf90a6d1276c6940add24fb42f7",
+ "input_fingerprint": "2b0903e42381d963a5ac579d827ab100ea2bad6805ce78b4fc2bf7195a58eefe",
  "hero_checked": "pass"
 }

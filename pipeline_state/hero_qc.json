@@ -737,10 +737,11 @@
   "history": []
  },
  "guapacha": {
-  "checked_at": "2026-12-10T01:23:28Z",
-  "hero": "nYXpfi3INb8",
+  "checked_at": "2026-12-11T03:59:54Z",
+  "hero": "uz6TyVer9pk",
   "verdict": "fail",
   "hard_fail": [
+   "dance_visible",
    "not_poster",
    "looks_like_dance"
   ],
@@ -754,28 +755,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
+   "dance_visible": false,
    "not_talking_head": true,
    "not_poster": false,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 5
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 12,
+   "dance_visible": false,
+   "people_count": 0,
    "talking_head": false,
    "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "steady_amateur",
+   "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Choreography to a pop song named GuapaCha, not authentic Cuban Guapacha dance."
+   "quality": 5,
+   "reason": "The thumbnail is a promotional graphic for a group dance choreography, not showing authentic Guapacha dancing."
   },
   "history": [
    {
@@ -979,14 +980,10 @@
   "history": []
  },
  "guaracha": {
-  "checked_at": "2026-12-10T01:19:41Z",
-  "hero": "vN7rZukLwV4",
-  "verdict": "fail",
-  "hard_fail": [
-   "dance_visible",
-   "not_poster",
-   "looks_like_dance"
-  ],
+  "checked_at": "2026-12-11T03:57:37Z",
+  "hero": "PCAHiPJ88LY",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
    "exists": true,
@@ -997,31 +994,30 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 5
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": false,
+   "dance_visible": true,
    "people_count": 6,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": false,
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "This is a fitness workout video, not a traditional Guaracha dance performance."
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Couple dancing socially outdoors in a neighborhood setting."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": []
  },
  "sambai": {
   "checked_at": "2026-10-29T17:19:02Z",
@@ -7234,11 +7230,10 @@
   "replaced_from": "XJ_1N9vaYx8"
  },
  "boston": {
-  "checked_at": "2026-12-10T01:20:02Z",
-  "hero": "wgNcwIu-zgA",
+  "checked_at": "2026-12-11T03:57:40Z",
+  "hero": "CZqpylSu7jY",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -7251,18 +7246,18 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 12,
+   "dance_visible": true,
+   "people_count": 20,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -7271,8 +7266,8 @@
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "Shows lion dance performance in Boston, not the American waltz."
+   "quality": 7,
+   "reason": "The thumbnail shows Chinese lion dancing in Boston, not the American ballroom Boston waltz."
   },
   "history": [],
   "remove_from_db": false
@@ -19087,29 +19082,42 @@
   "history": []
  },
  "banda": {
-  "checked_at": "2026-12-08T23:09:10Z",
-  "hero": "JtnYV6VljMA",
-  "verdict": "fail",
-  "hard_fail": [
-   "another_dance"
-  ],
+  "checked_at": "2026-12-11T04:00:11Z",
+  "hero": "h4OiB5wTeo8",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
-   "another_dance": "a choreographed stage performance by a dance school in Tumkur; an Indian film song dance performance"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 9,
+   "people_count": 20,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
-   "traditional_or_authentic_context": false,
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "unsure",
-   "quality": 5,
-   "reason": "Group of dancers performing on stage in matching costumes."
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "People in traditional purple and black attire performing the Banda dance outdoors in Haiti."
   },
   "history": [
    {
@@ -19121,9 +19129,7 @@
      "looks_like_dance"
     ]
    }
-  ],
-  "remove_from_db": true,
-  "namesake": true
+  ]
  },
  "rara": {
   "checked_at": "2026-12-02T08:21:49Z",
@@ -21334,33 +21340,44 @@
   "history": []
  },
  "pique": {
-  "checked_at": "2026-12-08T23:12:28Z",
-  "hero": "PYtJcHmGDaU",
-  "verdict": "fail",
-  "hard_fail": [
-   "another_dance"
-  ],
+  "checked_at": "2026-12-11T04:00:15Z",
+  "hero": "EvSCQ4Ku-xg",
+  "verdict": "pass",
+  "hard_fail": [],
   "soft_fail": [],
   "checks": {
-   "another_dance": "ballet technique: pique turns; ballet pique turns"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 12,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "yes",
-   "quality": 8,
-   "reason": "Clear image of a person in a ballet pose with professional lighting and background."
+   "quality": 7,
+   "reason": "Dancers performing Trinidadian bele dance in traditional attire on stage."
   },
-  "history": [],
-  "remove_from_db": true,
-  "namesake": true
+  "history": []
  },
  "gerreh": {
   "checked_at": "2026-11-05T19:20:50Z",
@@ -57755,10 +57772,11 @@
   "history": []
  },
  "harlem-shake": {
-  "checked_at": "2026-12-10T01:21:23Z",
-  "hero": "NGoB96a4RAE",
+  "checked_at": "2026-12-11T03:57:45Z",
+  "hero": "tehISBGnEnM",
   "verdict": "fail",
   "hard_fail": [
+   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -57771,28 +57789,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
+   "dance_visible": false,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 4
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 3,
+   "dance_visible": false,
+   "people_count": 50,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "Shows the internet meme dance craze instead of the original 1981 style."
+   "quality": 4,
+   "reason": "Thumbnail shows people sitting at tables in a hall, resembling the viral Harlem Shake meme setup, not the dance."
   },
   "history": [
    {
@@ -59796,8 +59814,8 @@
   "history": []
  },
  "pony": {
-  "checked_at": "2026-12-10T01:21:40Z",
-  "hero": "Lcl2Myg78gs",
+  "checked_at": "2026-12-11T03:58:05Z",
+  "hero": "xuo9EBn3f8U",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -59823,17 +59841,17 @@
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 3,
+   "people_count": 9,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
+   "music_video_or_concert_crowd": true,
    "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "Shows modern dance workout choreography, not the 1960s Pony novelty dance."
+   "reason": "Stage performance with dancers, not the 1960s Pony dance."
   },
   "history": [],
   "remove_from_db": false
@@ -68363,12 +68381,10 @@
   "remove_from_db": false
  },
  "masque": {
-  "checked_at": "2026-12-10T01:22:09Z",
-  "hero": "AEy3s75Plbk",
+  "checked_at": "2026-12-11T03:58:44Z",
+  "hero": "tflKpKm453Q",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
-   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -68381,28 +68397,28 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 6
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 15,
+   "dance_visible": true,
+   "people_count": 1,
    "talking_head": false,
-   "text_poster_or_graphic": true,
-   "music_video_or_concert_crowd": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": true,
    "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 6,
-   "reason": "Shows anime cosplayers at a convention masquerade, not the English renaissance masque dance."
+   "quality": 7,
+   "reason": "Figure skating performance sharing the name Masquerade, not the Renaissance Masque dance."
   },
   "history": [],
   "remove_from_db": false
@@ -68451,5 +68467,220 @@
   },
   "history": [],
   "remove_from_db": false
+ },
+ "mazur-dance": {
+  "checked_at": "2026-12-11T03:58:56Z",
+  "hero": "8Sb7gp98wAc",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 14,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "Bolshoi Ballet performance of Coppelia featuring a theatrical mazurka dance."
+  },
+  "history": []
+ },
+ "murga": {
+  "checked_at": "2026-12-11T03:59:01Z",
+  "hero": "5P4Vug_fUds",
+  "verdict": "fail",
+  "hard_fail": [
+   "looks_like_dance"
+  ],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 5
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 20,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "no",
+   "quality": 5,
+   "reason": "The video shows a comedy dance performance in India, unrelated to the Río de la Plata Murga."
+  },
+  "history": [],
+  "remove_from_db": false
+ },
+ "panthi": {
+  "checked_at": "2026-12-11T03:59:40Z",
+  "hero": "CVZhFchIFUo",
+  "verdict": "pass",
+  "hard_fail": [
+   "not_poster"
+  ],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 6
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 6,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 6,
+   "reason": "Dancers in traditional attire performing Panthi dance on stage."
+  },
+  "history": [
+   {
+    "replaced": "nCQRerjrAVA",
+    "with": "CVZhFchIFUo",
+    "at": "2026-12-11T03:59:42Z",
+    "reason": [
+     "not_poster"
+    ]
+   }
+  ],
+  "replaced_from": "nCQRerjrAVA"
+ },
+ "pointe-technique": {
+  "checked_at": "2026-12-11T03:59:46Z",
+  "hero": "lxvUfgAKZi8",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 9
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 6,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 9,
+   "reason": "Dancers clearly performing pointe technique in an urban setting, matching the style and title."
+  },
+  "history": []
+ },
+ "pom-squad": {
+  "checked_at": "2026-12-11T03:59:52Z",
+  "hero": "yWO_ZqMzqZQ",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 14,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "High school pom squad performing in uniform on a football field with poms."
+  },
+  "history": []
  }
 }

@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-10 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
+_Measured 2026-12-11 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
 
-## 148 profiles are active-ready
+## 158 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -12,37 +12,37 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,591 |
-| Researched from sources (in the atlas) | 1,191 |
-| Published (passed every gate) | 1,040 |
-| **Active-ready** | **148** |
+| In the atlas | 1,597 |
+| Researched from sources (in the atlas) | 1,209 |
+| Published (passed every gate) | 1,058 |
+| **Active-ready** | **158** |
 | One item short | 154 |
-| Two items short | 93 |
-| Three to five short | 217 |
+| Two items short | 100 |
+| Three to five short | 213 |
 | Story-ready, teaching withheld (sacred or restricted) | 122 |
 
-Video studied so far: 671 lessons, 817 performances.
+Video studied so far: 699 lessons, 822 performances.
 
-Pace over the last two weeks: +54 active-ready a week.
-Pace over the last two weeks: +188 published a week.
+Pace over the last two weeks: +56 active-ready a week.
+Pace over the last two weeks: +180 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 529 |
-| what to avoid: common mistakes or safety | 330 |
-| a hero video that passed the vision check | 305 |
-| a lesson or performance the machine studied, with timestamps | 265 |
-| a licensed picture or licensed footage | 231 |
-| two or more signature moves | 191 |
-| ordered basic steps or a lesson ladder | 159 |
+| the steps with their counts | 534 |
+| what to avoid: common mistakes or safety | 328 |
+| a hero video that passed the vision check | 307 |
+| a lesson or performance the machine studied, with timestamps | 267 |
+| a licensed picture or licensed footage | 235 |
+| two or more signature moves | 193 |
+| ordered basic steps or a lesson ladder | 160 |
 | posture | 150 |
-| tempo, meter or the teacher's count | 140 |
-| arms and hands | 130 |
-| the instruments and what the music sounds like | 107 |
-| origins, meaning and occasions, dress and setting — written from sources | 105 |
-| formation and use of space | 60 |
+| tempo, meter or the teacher's count | 143 |
+| arms and hands | 132 |
+| the instruments and what the music sounds like | 111 |
+| origins, meaning and occasions, dress and setting — written from sources | 107 |
+| formation and use of space | 61 |
 | known to be living, revived or historical | 9 |
 
 ## Closest to the line
@@ -61,6 +61,7 @@ Pace over the last two weeks: +188 published a week.
 - **Barn dance** — needs: what to avoid: common mistakes or safety
 - **Bèlè** — needs: the steps with their counts
 - **Belly dance** — needs: a hero video that passed the vision check
+- **Biguine** — needs: the steps with their counts
 - **Bossa Nova** — needs: a hero video that passed the vision check
 - **Branle** — needs: a hero video that passed the vision check
 - **Breaking (B-boying)** — needs: the steps with their counts
@@ -69,11 +70,12 @@ Pace over the last two weeks: +188 published a week.
 - **Cachimbo** — needs: a licensed picture or licensed footage
 - **Cajun music** — needs: the steps with their counts
 - **Cakewalk** — needs: the steps with their counts
-- **Candombe** — needs: what to avoid: common mistakes or safety
+- **Capoeira** — needs: the steps with their counts
 - **Carimbó** — needs: what to avoid: common mistakes or safety
 - **Cariñosa** — needs: what to avoid: common mistakes or safety
 - **Carolina shag** — needs: a licensed picture or licensed footage
 - **Ceracap Inai** — needs: a licensed picture or licensed footage
+- **Chacarera** — needs: the steps with their counts
 - **Chari Dance** — needs: the steps with their counts
 - **Charleston** — needs: a hero video that passed the vision check
 - **Charleston** — needs: what to avoid: common mistakes or safety
@@ -85,8 +87,6 @@ Pace over the last two weeks: +188 published a week.
 - **Contact Improvisation** — needs: the steps with their counts
 - **Country Swing** — needs: a licensed picture or licensed footage
 - **Crank That (Soulja Boy)** — needs: a licensed picture or licensed footage
-- **Cumbia (Colombia)** — needs: a hero video that passed the vision check
-- **Dance in Thailand** — needs: the steps with their counts
 
 ## The fifteen items
 

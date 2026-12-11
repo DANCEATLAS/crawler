@@ -1,13 +1,79 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Highly codified system of 24 mudras used to represent objects, actions, and abstract concepts.",
+      "difficulty": "advanced",
+      "footwork": "Stamping patterns (Chuvadu) that emphasize the heels and outer soles; jumps and turns are common in battle scenes.",
+      "formation_and_space": "Linear or circular paths around a central lamp; characters often enter through the audience or from behind a handheld curtain (Tiranokku).",
+      "hips_and_torso": "Torso remains relatively stable while the shoulders and chest are used to emphasize breathing and emotional states.",
+      "levels_and_jumps": "Frequent use of low levels; high jumps and vigorous spins are reserved for 'Kathi' and 'Thadi' (villainous/demonic) characters.",
+      "partnering": "Dramatized interaction without physical contact; characters 'speak' to each other through mudras.",
+      "posture": "Wide square stance, knees bent outward, back arched, weight on the outer edges of the feet.",
+      "signature_moves": [
+        {
+          "description": "The 'curtain-look' where a character slowly reveals themselves over the top of a handheld silk screen.",
+          "name": "Tiranokku"
+        },
+        {
+          "description": "A graceful, gliding movement used specifically by female (Minukku) characters.",
+          "name": "Sari"
+        }
+      ],
+      "tempo_feel": "Starts slow and meditative, building to intense, high-speed rhythmic crescendos (Kalashams).",
+      "what_to_avoid": "Avoid flat-footed steps; the weight must stay on the outer edges. Do not use vocalizations unless the role specifically requires a ritual shout."
+    },
+    "music_profile": {
+      "instruments": [
+        "Chenda",
+        "Maddalam",
+        "Idakka",
+        "Chengila (gong)",
+        "Elathalam (cymbals)"
+      ],
+      "meter": "Various talas (Chempata, Atantha, Muri-atantha)",
+      "mood_keywords": [
+        "epic",
+        "dramatic",
+        "rhythmic",
+        "devotional"
+      ],
+      "musical_form": "Alternation between Sloka (narrative) and Pada (dialogue)",
+      "reference_recordings": [
+        {
+          "artist": "Kalamandalam Neelakantan Nambisan",
+          "title": "Kalamandalam Neelakantan Nambisan (Sopanam style)"
+        }
+      ],
+      "rhythm_pattern": "Syncopated drumming on Chenda and Maddalam",
+      "sound_description": "A powerful wall of percussion from the Chenda and Maddalam supports high-pitched, soaring vocal melodies that stretch syllables to match the dancer's elaborate gestures.",
+      "tempo_bpm": "Variable (slow narrative to fast battle sequences)",
+      "vocal_style": "Sopanam (slow, rhythmic, emotive singing)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Square stance (Chauka) with weight on outer edges of feet",
+        "Eye exercises (Netra Sadhakam) to master the nine rasas",
+        "Basic mudra practice starting with Pataka and Mudrakhya",
+        "Footwork patterns (Chuvadu) synchronized with Chenda beats",
+        "Kalasham (pure dance sequences) used as transitions"
+      ],
+      "formation": "Solo or small groups in front of a central oil lamp",
+      "level_notes": "Training typically begins in childhood and takes 8-10 years to master the physical and gestural vocabulary.",
+      "rhythm": "Complex cycles including Chempata (8 beats) and Triputa (7 beats)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bab8ab7176b058c0be3dc5abb35b182acda2b7a8dcdedf637bd38ce1962e4257",
+  "fingerprint": "4bb080ddae65aea4568ff73a1be8f43b8d9b48146c3ed2d9362a31507624678e",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +81,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork counts for the 'Kalasham' transitions in the Chempata rhythm? Evidence needed: https://en.wikipedia.org/wiki/Kathakali"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +98,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific pedagogical videos from Kerala Kalamandalam showing the 'Netra Sadhakam' (eye exercises) in isolation? Evidence needed: https://en.wikipedia.org/wiki/Kathakali"
     ]
   },
   "id": "atlas:kathakali",
@@ -45,8 +110,27 @@
   ],
   "music_options": [],
   "name": "Kathakali",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5c6464e4ea431bab",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kathakali",
+      "question": "Are there specific pedagogical videos from Kerala Kalamandalam showing the 'Netra Sadhakam' (eye exercises) in isolation?",
+      "source": "https://en.wikipedia.org/wiki/Kathakali",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate drills for the lesson ladder that match professional training standards."
+    },
+    {
+      "domain": "research",
+      "id": "95ef04f9cab1b4fb",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kathakali",
+      "question": "What are the specific footwork counts for the 'Kalasham' transitions in the Chempata rhythm?",
+      "source": "https://en.wikipedia.org/wiki/Kathakali",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention the rhythm but not the specific step-by-step counts needed for a choreographer."
+    }
+  ],
+  "research_file": "research_results/kathakali.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +142,13 @@
   "slug": "kathakali",
   "sources": [
     "https://en.wikipedia.org/wiki/Kathakali",
-    "https://www.keralatourism.org/artforms/kathakali-kerala-theatre/15/"
+    "https://www.wikidata.org/wiki/Q839500",
+    "https://es.wikipedia.org/wiki/Kathakali",
+    "https://fr.wikipedia.org/wiki/Kathakali",
+    "https://de.wikipedia.org/wiki/Kathakali",
+    "https://it.wikipedia.org/wiki/Kathakali",
+    "https://archive.org/details/kathakalidance00cent"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

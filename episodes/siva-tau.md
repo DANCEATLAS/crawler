@@ -1,6 +1,6 @@
 # Siva Tau — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.3 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; the how-it-is-danced section
 
@@ -330,6 +330,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: chant-based
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: patia; lua pati; le manu; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; samoa; aua; isa; toa
+Cues: patia; lua pati; le manu; samoa; aua; isa; toa; call out strongly to your boys; count four times slap; show your muscles eyeball your foe
 
 Sources (5): https://en.wikipedia.org/wiki/Siva_Tau; https://www.wikidata.org/wiki/Q935889; https://fr.wikipedia.org/wiki/Siva_tau; https://pt.wikipedia.org/wiki/Siva_Tau; https://it.wikipedia.org/wiki/Siva_Tau

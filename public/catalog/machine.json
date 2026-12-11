@@ -1,42 +1,28 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-10T02:12:03Z",
+ "generated_at": "2026-12-11T04:49:54Z",
  "last_night": {
-  "date": "2026-12-10",
-  "started": "2026-12-10T00:11:13Z",
-  "finished": "2026-12-10T02:12:01Z",
-  "minutes": 121,
-  "questions": 446,
-  "unanswered": 0,
+  "date": "2026-12-11",
+  "started": "2026-12-11T02:43:45Z",
+  "finished": "2026-12-11T04:49:52Z",
+  "minutes": 126,
+  "questions": 417,
+  "unanswered": 1,
   "stages": 17,
-  "errors": [],
+  "errors": [
+   "teaching: open paper search: HTTP 503 https://www.ebi.ac.uk/europepmc/webservices/rest/search :: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
+  ],
   "trouble": [
-   "research: model trouble: overloaded 6, day_quota_used_up 4",
-   "qc: model trouble: waited_seconds 56",
-   "hero_qc: model trouble: waited_seconds 105",
-   "teaching: model trouble: waited_seconds 110",
-   "pedagogy: model trouble: waited_seconds 44, overloaded 2, rate_limited 1, model_gone 1",
-   "footage: model trouble: waited_seconds 40, overloaded 1",
-   "pictures: model trouble: overloaded 2",
-   "episodes: model trouble: overloaded 1",
-   "translate: model trouble: overloaded 1"
+   "research: model trouble: overloaded 10, day_quota_used_up 5, model_gone 1",
+   "qc: model trouble: overloaded 2",
+   "teaching: model trouble: waited_seconds 16, rate_limited 1",
+   "pedagogy: model trouble: waited_seconds 40, overloaded 3, unusable_answer 2, model_gone 1",
+   "footage: model trouble: overloaded 2",
+   "pictures: model trouble: overloaded 7",
+   "translate: model trouble: unusable_answer 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-20",
-   "minutes": 141,
-   "questions": 242,
-   "unanswered": 0,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-21",
-   "minutes": 173,
-   "questions": 256,
-   "unanswered": 1,
-   "errors": 0
-  },
   {
    "date": "2026-11-22",
    "minutes": 194,
@@ -165,23 +151,30 @@
   },
   {
    "date": "2026-12-10",
-   "minutes": 121,
+   "minutes": 122,
    "questions": 446,
    "unanswered": 0,
    "errors": 0
+  },
+  {
+   "date": "2026-12-11",
+   "minutes": 126,
+   "questions": 417,
+   "unanswered": 1,
+   "errors": 1
   }
  ],
  "counts": {
-  "listed": 1591,
-  "researched": 1191,
-  "published": 1040,
-  "active_ready": 148,
+  "listed": 1597,
+  "researched": 1209,
+  "published": 1058,
+  "active_ready": 158,
   "one_short": 154,
-  "two_short": 93,
-  "three_to_five_short": 217,
+  "two_short": 100,
+  "three_to_five_short": 213,
   "story_ready_teaching_withheld": 122,
-  "lessons_studied": 671,
-  "performances_observed": 817
+  "lessons_studied": 699,
+  "performances_observed": 822
  },
  "line": [
   {
@@ -381,51 +374,60 @@
    "active_ready": 148,
    "lessons_studied": 671,
    "performances_observed": 817
+  },
+  {
+   "date": "2026-12-11",
+   "listed": 1597,
+   "researched": 1209,
+   "published": 1058,
+   "active_ready": 158,
+   "lessons_studied": 699,
+   "performances_observed": 822
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 14.5,
-   "published": 26.9,
-   "active_ready": 7.6
+   "listed": 13.0,
+   "published": 25.8,
+   "active_ready": 8.1
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 529
+   "profiles": 534
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 330
+   "profiles": 328
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 305
+   "profiles": 307
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 265
+   "profiles": 267
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 231
+   "profiles": 235
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 191
+   "profiles": 193
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 159
+   "profiles": 160
   },
   {
    "key": "posture",
@@ -435,27 +437,27 @@
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 140
+   "profiles": 143
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 130
+   "profiles": 132
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 107
+   "profiles": 111
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 105
+   "profiles": 107
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 60
+   "profiles": 61
   },
   {
    "key": "status",
@@ -605,6 +607,16 @@
    ]
   },
   {
+   "slug": "biguine",
+   "name": "Biguine",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
    "slug": "bossa-nova",
    "name": "Bossa Nova",
    "needs": [
@@ -685,13 +697,13 @@
    ]
   },
   {
-   "slug": "candombe",
-   "name": "Candombe",
+   "slug": "capoeira",
+   "name": "Capoeira",
    "needs": [
-    "what to avoid: common mistakes or safety"
+    "the steps with their counts"
    ],
    "need_keys": [
-    "mistakes"
+    "footwork_counts"
    ]
   },
   {
@@ -732,6 +744,16 @@
    ],
    "need_keys": [
     "picture"
+   ]
+  },
+  {
+   "slug": "chacarera",
+   "name": "Chacarera",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
    ]
   },
   {
@@ -843,26 +865,6 @@
    "need_keys": [
     "picture"
    ]
-  },
-  {
-   "slug": "cumbia-colombia",
-   "name": "Cumbia (Colombia)",
-   "needs": [
-    "a hero video that passed the vision check"
-   ],
-   "need_keys": [
-    "hero_video"
-   ]
-  },
-  {
-   "slug": "dance-in-thailand",
-   "name": "Dance in Thailand",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
   }
  ],
  "owner": {
@@ -878,25 +880,25 @@
    "read": 25
   },
   "papers_read": 47,
-  "lessons_studied": 261,
-  "teachers_studied": 242,
+  "lessons_studied": 271,
+  "teachers_studied": 252,
   "findings_checked": 382,
   "practices": 43,
-  "practices_in_dna": 36
+  "practices_in_dna": 37
  },
  "last_crawl": {
-  "at": "2026-12-09T23:28:29Z",
+  "at": "2026-12-11T01:32:43Z",
   "hero": {
-   "to_try": 32,
-   "tried": 32,
-   "found": 16
+   "to_try": 39,
+   "tried": 39,
+   "found": 13
   },
   "lessons": {
-   "due": 23,
-   "looked_at": 23,
-   "found": 13,
-   "second_looks": 4,
-   "one_more_lesson": 4,
+   "due": 13,
+   "looked_at": 13,
+   "found": 9,
+   "second_looks": 0,
+   "one_more_lesson": 7,
    "without_a_wider_articles_names": 0
   },
   "viral": {

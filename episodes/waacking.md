@@ -1,6 +1,6 @@
 # Waacking — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -143,7 +143,6 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression
-NARRATION: Teachers of this dance warn against: not doing the arm movement around the head separately
 NARRATION: Teachers of this dance warn against: going outwards instead of staying close to the ears
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform arm circles, wrist rolls, and dramatic diva head-and-hand poses from a stable upright chair. · For children: Freeze Fame: kids perform continuous arm rolls to disco music and freeze instantly into movie superhero or star poses when the track stops.
@@ -220,7 +219,6 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression
-NARRATION: Teachers of this dance warn against: not doing the arm movement around the head separately
 NARRATION: Teachers of this dance warn against: going outwards instead of staying close to the ears
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform arm circles, wrist rolls, and dramatic diva head-and-hand poses from a stable upright chair. · For children: Freeze Fame: kids perform continuous arm rolls to disco music and freeze instantly into movie superhero or star poses when the track stops.
@@ -294,7 +292,6 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Do not execute arm rolls without shoulder warming; avoid disconnecting arm movement from musical phrasing or facial expression
-NARRATION: Teachers of this dance warn against: not doing the arm movement around the head separately
 NARRATION: Teachers of this dance warn against: going outwards instead of staying close to the ears
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform arm circles, wrist rolls, and dramatic diva head-and-hand poses from a stable upright chair. · For children: Freeze Fame: kids perform continuous arm rolls to disco music and freeze instantly into movie superhero or star poses when the track stops.
@@ -343,8 +340,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: down; back; out; up; 1-2-3-4; 1-2-3-4-5; 1-2-3-4-5-6; 1-2-3-4-5-6-7-8; 1-and-2-and; roll your arm up; touch your hand to the shoulder; push it away
-Common mistakes the studied teachers name: not doing the arm movement around the head separately; going outwards instead of staying close to the ears
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → half → full; repetitions per step: about 4
+Cues: hold the position; hit the points; from the start; down; back; out; up; roll your arm up; touch your hand to the shoulder; push it away; hit the back of your shoulder
+Common mistakes the studied teachers name: going outwards instead of staying close to the ears
 
 Sources (5): https://en.wikipedia.org/wiki/Waacking; https://www.wikidata.org/wiki/Q2600651; https://fr.wikipedia.org/wiki/Waacking; https://pt.wikipedia.org/wiki/Whacking; https://de.wikipedia.org/wiki/Waacking

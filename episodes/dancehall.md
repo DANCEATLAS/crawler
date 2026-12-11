@@ -1,6 +1,6 @@
 # Dancehall — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -342,6 +342,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 8
-Cues: chest roll; tick tock; slow wine; fast wine; add your own flavor; log on; online; step forward; move your legs like this; take it from the foundation; slowly again; jump into it
+Cues: chest roll; tick tock; slow wine; fast wine; add your own flavor; move your legs like this; take it from the foundation; slowly again; jump into it; log on; online; step forward
 
 Sources (6): https://en.wikipedia.org/wiki/Dancehall; https://www.wikidata.org/wiki/Q474027; https://es.wikipedia.org/wiki/Dancehall; https://fr.wikipedia.org/wiki/Dancehall; https://pt.wikipedia.org/wiki/Dancehall; https://de.wikipedia.org/wiki/Dancehall

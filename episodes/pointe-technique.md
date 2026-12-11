@@ -1,8 +1,8 @@
 # Pointe technique — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An expert ballet master and dance medicine specialist who combines anatomical rigor with precise classical technique.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Defying Gravity: The Art and Mechanics of Pointe Technique
 NARRATION: This is Pointe technique. 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (lxvUfgAKZi8)
 ON SCREEN: Title card: Pointe technique · France, Italy · 19th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dancers execute pointe work by rising onto the flat platform of the s
 NARRATION: In relevé, the foot articulates downward smoothly from a flat or demi-pointe starting position until the foot is fully vertical.
 NARRATION: In piqué, the dancer steps cleanly onto an extended leg directly onto the platform.
 NARRATION: Watch for Relevé en pointe, Piqué sur la pointe, Sauté en pointe.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (lxvUfgAKZi8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Stage-wide spatial movement, linear corps de ballet patterns, circular turn paths, and stationary center balances.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Relevé: smooth articulation of the foot rolling from flat or demi-pointe onto full pointe
 NARRATION: Échappé: sliding the feet from a closed position to an open position en pointe
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 4/4, or 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,10 +119,10 @@ NARRATION: Step 1: Relevé: smooth articulation of the foot rolling from flat or
 NARRATION: Step 2: Échappé: sliding the feet from a closed position to an open position en pointe
 NARRATION: Footwork from the sources: Extending the foot so the instep is fully stretched, toes perpendicular to the floor, resting squarely on the flat platform of the toe box.
 NARRATION: Drill: Barre relevés in first and second positions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Piqué: stepping directly onto a straight leg on full pointe
@@ -130,7 +130,7 @@ NARRATION: Step 4: Sauté en pointe: springing into the air from plié and landi
 NARRATION: Drill: Tendus and jetés focusing on full instep extension
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,13 +143,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sickling (inward collapsing of the ankle), knuckling under the toes, unaligned hip placement, or dancing on unossified young feet.
+NARRATION: Teachers of this dance warn against: wrapping ribbons too many times
+NARRATION: Teachers of this dance warn against: using too much padding
+NARRATION: Teachers of this dance warn against: rolling on the arches
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -180,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 4/4, or 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,10 +194,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Pas de bourrée en pointe: small, quick travelling steps performed while maintaining full height on pointe
 NARRATION: Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe
 NARRATION: Drill: Two-foot relevés rolling up through demi-pointe
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Relevé en pointe: Rolling up smoothly through the foot to balance on the shoe platform.
@@ -203,7 +206,7 @@ NARRATION: Drill: Échappé to second position en pointe
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,13 +219,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sickling (inward collapsing of the ankle), knuckling under the toes, unaligned hip placement, or dancing on unossified young feet.
+NARRATION: Teachers of this dance warn against: wrapping ribbons too many times
+NARRATION: Teachers of this dance warn against: using too much padding
+NARRATION: Teachers of this dance warn against: rolling on the arches
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stage-wide spatial movement, linear corps de ballet patterns, circular turn paths, and stationary center balances.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -253,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4, 3/4, 4/4, or 6/8.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4, 3/4, 4/4, or 6/8.
 NARRATION: Rhythm pattern: Varies from sustained, lyrical adagio rhythms to sharp, accented allegro pulse patterns..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -264,10 +270,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Pas de bourrée en pointe: small, quick travelling steps performed while maintaining full height on pointe
 NARRATION: Step 2: Retiré en pointe: drawing one foot up to the knee of the supporting leg while standing en pointe
 NARRATION: Drill: Center relevés on one foot
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sauté en pointe: Springing off the floor and landing directly en pointe.
@@ -275,7 +281,7 @@ NARRATION: Drill: Piqué turns across the diagonal
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,13 +294,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid sickling (inward collapsing of the ankle), knuckling under the toes, unaligned hip placement, or dancing on unossified young feet.
+NARRATION: Teachers of this dance warn against: wrapping ribbons too many times
+NARRATION: Teachers of this dance warn against: using too much padding
+NARRATION: Teachers of this dance warn against: rolling on the arches
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform ankle plantarflexion and dorsiflexion articulation, toe points, and port de bras while seated upright in a chair. · For children: Pre-pointe balance games on soft flat shoes, practicing 'tiptoe tall as a giraffe' while maintaining straight posture. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Stage-wide spatial movement, linear corps de ballet patterns, circular turn paths, and stationary center balances.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 110 bpm
@@ -321,7 +330,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'lxvUfgAKZi8', 'checked_by_vision_model': True, 'title': 'Hip-Hop En Pointe: The Rhythm and Beat of Hiplet'}
 Images: 4 licensed — Lambtron / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Fanny Schertzer / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Lambtron / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Fanny Schertzer / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: High-speed camera tracking foot articulation rolling onto pointe, Cross-section views of handcrafted pointe shoe construction, Plumb-line graphics showing vertical hip-to-toe body alignment
@@ -331,9 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 46 tutorial(s) of the classical-court family studied · videos studied: 46
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 1 2 3 start; keep your chin lifted; squeeze your butts and guts; keep your eye line forward; tumpang tali sembahan
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow; repetitions per step: about 2
+Cues: push over the shoe; feel the arch; heels together; keep the arch
+Common mistakes the studied teachers name: wrapping ribbons too many times; using too much padding; rolling on the arches
 
 Sources (6): https://en.wikipedia.org/wiki/Pointe_technique; https://www.wikidata.org/wiki/Q2302727; https://es.wikipedia.org/wiki/Técnica_de_puntas; https://fr.wikipedia.org/wiki/Pointes; https://de.wikipedia.org/wiki/Spitzentanz; https://it.wikipedia.org/wiki/En_pointe

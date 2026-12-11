@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "tarantella",
  "name": "Tarantella",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "one_witness": 13,
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Social Line Dancing, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,24 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Triple step forward",
+     "counts": "quick-quick-slow",
+     "teacher": "Social Line Dancing",
+     "lesson": "IkRKovjTYbg"
+    },
+    {
+     "step": "Steps in place",
+     "counts": "slow-slow-slow-slow",
+     "teacher": "Social Line Dancing",
+     "lesson": "IkRKovjTYbg"
+    }
+   ],
+   "witnesses": [
+    "the teacher Social Line Dancing, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -154,7 +177,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "BACK TOGETHER BACK",
+     "teachers": 1
+    },
+    {
+     "call": "FORWARD TOGETHER FORWARD",
+     "teachers": 1
+    },
+    {
+     "call": "QUICK QUICK SLOW",
+     "teachers": 1
+    },
+    {
+     "call": "RIGHT LEFT RIGHT",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -178,5 +222,5 @@
   "the_tradition_is_named": "Italy, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

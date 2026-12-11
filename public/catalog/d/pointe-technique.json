@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "pointe-technique",
  "name": "Pointe technique",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR",
@@ -42,6 +42,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pointe_technique",
   "wikidata_qid": "Q2302727",
   "unesco": false,
+  "hero_video_youtube_id": "lxvUfgAKZi8",
+  "video_stack": [
+   {
+    "youtube_id": "lxvUfgAKZi8",
+    "role": "hero",
+    "title": "Hip-Hop En Pointe: The Rhythm and Beat of Hiplet",
+    "channel": "Great Big Story",
+    "hd": true
+   },
+   {
+    "youtube_id": "tj2VBAcKBcE",
+    "role": "rendition",
+    "title": "EN POINTE",
+    "channel": "The Australian Ballet",
+    "hd": true
+   },
+   {
+    "youtube_id": "iWY2rAkL9J4",
+    "role": "rendition",
+    "title": "Maddie Ziegler en pointe in White Swan @ ALDC Showcase",
+    "channel": "dancemoms.updates",
+    "hd": true
+   },
+   {
+    "youtube_id": "v0-BWdpLHK4",
+    "role": "rendition",
+    "title": "1ST OVERALL - Valse Septembre - Senior Ballet Large Group En Pointe",
+    "channel": "INNOVATION Dance Company",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -101,6 +132,59 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-11T03:59:46Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "GWGPOHZazgY",
+    "title": "Beginner Pointe Class (20 Min Pointe Work at Home)",
+    "channel": "Kathryn Morgan",
+    "level": "beginner",
+    "pos": 10,
+    "neg": 1,
+    "ratio": 5.0,
+    "evidence": [
+     "Thank you so much Kathryn! Although I am not on pointe yet, I use these exercises as pre-pointe exercises at home.These exercises strengthen my feet in a proper",
+     "I'm almost thirty and getting back on pointe after 4 years off has been a work out hard, this video helped me a lot!",
+     "Thank you so much Kathryn! This is so helpful! I just started on pointe so I am really excited! I love all of your videos and you are such an inspiration! I was"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "hMcXXGL5--s",
+    "title": "| POINTE WORK TIPS |",
+    "channel": "Claudia Dean World",
+    "level": "general",
+    "pos": 8,
+    "neg": 1,
+    "ratio": 4.0,
+    "evidence": [
+     "Thank you so much for posting this. I was waiting so long for this. I'm very exited to do this.",
+     "Hi miss Claudia, thank you so much for posting this video. I'm 20, just started ballet so I'm FAR from getting on pointe, but do you have any tips for me in gen",
+     "Thank you so much! These are exactly what I need right now, as I am nearing a year on pointe. This is awesome!"
+    ],
+    "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "rYwgiLRS0-E",
+    "title": "Intermediate/Advanced Pointe Class | 30 Min Full Workout",
+    "channel": "Kathryn Morgan",
+    "level": "advanced",
+    "pos": 5,
+    "neg": 1,
+    "ratio": 2.5,
+    "evidence": [
+     "Thank you so much for this pointe class! You are such an inspiration.",
+     "Thank you so much, I've been looking for more variations in pointe classes so when you said you were doing another one I was beyond excited. Can't wait to keep ",
+     "I was waiting for a video like this. Thank you so much katie!!!"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "classical-ballet",
    "romantic-ballet"
@@ -360,33 +444,149 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "GWGPOHZazgY",
+   "url": "https://www.youtube.com/watch?v=GWGPOHZazgY",
+   "title": "Beginner Pointe Class (20 Min Pointe Work at Home)",
+   "channel": "Kathryn Morgan",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the class and explains its purpose."
+    },
+    {
+     "t": "1:18",
+     "seconds": 78,
+     "segment": "other",
+     "note": "The teacher demonstrates how to tie pointe shoe ribbons."
+    },
+    {
+     "t": "3:17",
+     "seconds": 197,
+     "segment": "warmup",
+     "note": "The teacher leads a series of simple exercises to warm up the feet and get used to the shoes."
+    },
+    {
+     "t": "6:45",
+     "seconds": 405,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the tendu exercise, focusing on maintaining the shape of the foot."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Presses",
+     "counts": "1-4",
+     "description": "Small, controlled presses through the ball of the foot."
+    },
+    {
+     "name": "Plié Relevé",
+     "counts": "1-4",
+     "description": "A plié followed by a smooth rise onto the platform of the shoe."
+    },
+    {
+     "name": "Tendu",
+     "counts": "1-8",
+     "description": "Extending the leg while maintaining the shape of the foot."
+    }
+   ],
+   "cues": [
+    "Push over the shoe",
+    "Feel the arch",
+    "Heels together",
+    "Keep the arch"
+   ],
+   "images": [
+    "The shoe is part of your foot"
+   ],
+   "common_mistakes": [
+    "Wrapping ribbons too many times",
+    "Using too much padding",
+    "Rolling on the arches"
+   ],
+   "safety": [
+    "Do not use too much padding in the shoes",
+    "Ensure feet are warmed up before starting"
+   ],
+   "teacher_style": "The teacher is encouraging and provides clear, step-by-step instructions for beginners. She emphasizes proper technique and safety, often explaining the 'why' behind each movement.",
+   "distinctive_method": "The teacher emphasizes the importance of feeling the floor through the pointe shoe, advising against excessive padding.",
+   "what_works": [
+    "Clear, step-by-step instructions",
+    "Focus on common mistakes",
+    "Encouraging tone"
+   ],
+   "what_hinders": [
+    "The video is a bit long and could be broken into smaller segments"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher sits on the floor and explains the purpose of the class.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 130,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates how to tie the ribbons on her pointe shoes.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 327,
+     "end_s": 335,
+     "topic": "movement",
+     "observation": "The teacher performs small, controlled presses through the ball of the foot.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 357,
+     "end_s": 365,
+     "topic": "movement",
+     "observation": "The teacher performs a plié followed by a smooth rise onto the platform of the shoe.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/pointe-technique.json"
  },
- "fingerprint": "f0aae25b2a418e96",
- "updated": "2026-12-10"
+ "fingerprint": "564066d411024d4a",
+ "updated": "2026-12-11"
 }

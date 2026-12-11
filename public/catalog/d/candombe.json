@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "candombe",
  "name": "Candombe",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -246,6 +246,19 @@
    "checked_at": "2026-11-07T17:36:26Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "Hw3vGjJHGSc",
+    "title": "CANDOMBE PARA EL 25 DE MAYO FÁCIL Y RÁPIDO DE APRENDER!! Ideal para trabajarlo en la escuela",
+    "channel": "Maro Folk",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "milonga",
    "tango",
@@ -532,22 +545,139 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "signature_moves": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "AZxsmKUl4SA",
+   "url": "https://www.youtube.com/watch?v=AZxsmKUl4SA",
+   "title": "CANDOMBE ESTILIZADO PARA CHICOS- PASOS FÁCILES DE APRENDER- PARA EL 25 DE MAYO",
+   "channel": "Maro Folk",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "Welcome and introduction to the Candombe rhythm lesson"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Teaching Sequence 1 step-by-step"
+    },
+    {
+     "t": "1:24",
+     "seconds": 84,
+     "segment": "breakdown",
+     "note": "Teaching Sequence 2 step-by-step"
+    },
+    {
+     "t": "2:39",
+     "seconds": 159,
+     "segment": "breakdown",
+     "note": "Teaching Sequence 3 step-by-step"
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "breakdown",
+     "note": "Teaching Sequence 4 in a circle (en ronda)"
+    },
+    {
+     "t": "4:27",
+     "seconds": 267,
+     "segment": "breakdown",
+     "note": "Teaching Sequence 5 with imaginary skirt (pollera)"
+    },
+    {
+     "t": "5:33",
+     "seconds": 333,
+     "segment": "recap",
+     "note": "Conclusion and farewell"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Secuencia 1",
+     "counts": "1-8",
+     "description": "Hands up, clapping, crossing, and side-to-side sweeping movements."
+    },
+    {
+     "name": "Secuencia 2",
+     "counts": "1-8",
+     "description": "Elbow strikes, claps, and shoulder movement while turning."
+    },
+    {
+     "name": "Secuencia 3",
+     "counts": "1-8",
+     "description": "Side-to-side sweeping with alternating arm raises and shoulder rolls."
+    },
+    {
+     "name": "Secuencia 4",
+     "counts": "1-8",
+     "description": "In a circle movements combining drum beat gestures and arm raises."
+    },
+    {
+     "name": "Secuencia 5",
+     "counts": "1-8",
+     "description": "Shoulder movements and imaginary skirt (pollera) swaying steps."
+    }
+   ],
+   "cues": [
+    "manos arriba",
+    "cruzo",
+    "abro",
+    "bato para un lado",
+    "codo",
+    "palmas",
+    "hombros"
+   ],
+   "images": [
+    "pollera mojada imaginary"
+   ],
+   "common_mistakes": [
+    "Me equivoqué / era al revés"
+   ],
+   "teacher_style": "The teacher uses an energetic and encouraging approach, breaking down movements into distinct numbered sequences. He demonstrates each step clearly while verbally guiding the viewer through the counts and motions.",
+   "distinctive_method": "Breaking down folk movements into structured 8-count sequences with vivid imaginary props like skirts and drums.",
+   "what_works": [
+    "Clear sequential numbering",
+    "Repetition of each sequence at different speeds",
+    "Upbeat and encouraging delivery"
+   ],
+   "what_hinders": [
+    "Fast transitions between sequences without extensive drill"
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates standing arm and hand movements facing forward.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "footwork detail obscured by camera angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "Hw3vGjJHGSc",
    "url": "https://www.youtube.com/watch?v=Hw3vGjJHGSc",
@@ -726,11 +856,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/candombe.json"
  },
- "fingerprint": "275a875c5d2e460c",
- "updated": "2026-12-10"
+ "fingerprint": "fe23c65fbba1528a",
+ "updated": "2026-12-11"
 }

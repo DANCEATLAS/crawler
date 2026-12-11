@@ -1,8 +1,8 @@
 # Pom Squad — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
+**Gaps** (handed to the research queue): a verified recording to listen to; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Athletic, highly disciplined coach focusing on spatial clarity and sharp execution.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Precision on the Field: Inside the Modern Pom Squad
 NARRATION: This is Pom Squad. 20th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (yWO_ZqMzqZQ)
 ON SCREEN: Title card: Pom Squad · United States · 20th century to present
 MUSIC: theme (30 s)
 
@@ -31,7 +31,7 @@ NEEDS: occasions_and_meaning
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Kickline, Fouetté Turn Combination.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (yWO_ZqMzqZQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Fluid spatial formation shifts across stadium courts or competition floors.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -304,7 +304,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'yWO_ZqMzqZQ', 'checked_by_vision_model': True, 'title': 'Quince Orchard HS Pom Squad 9-11-15'}
 Images: 3 licensed — Michael Barera / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Michael Barera / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Michael Barera / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: IU Poms 2004 Homecoming Pep Rally Dance — https://archive.org/details/HarveyCooperIUPoms2004HomecomingPepRallyDance_0; IU Poms 2004 Pep Rally Dance — https://archive.org/details/IU_Poms_2004_Pep_Rally_Dance; Pom Squad with Alumni Homecoming Dance — https://archive.org/details/ghstn-Pom_Squad_with_Alumni_Homecoming_Dance
 Motifs: Bright pom-poms cutting through the air in exact unison, Clean military-style uniforms and white boots, High-angle wide shots of shifting field formations
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 148 tutorial(s) of the street-urban family studied · videos studied: 148
+Source: 150 tutorial(s) of the street-urban family studied · videos studied: 150
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; bend your knees; cross; dab; drop; one and two; step touch; anchor in place; here we go; lock your arms; apri sinistra
+Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; here we go; cross; dab; jump at the same time
 
 Sources (2): https://en.wikipedia.org/wiki/Dance_squad; https://www.wikidata.org/wiki/Q5215303

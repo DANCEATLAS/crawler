@@ -5,15 +5,19 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 4,
   "one_witness": 10,
-  "missing": 19
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Polka",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -125,13 +129,388 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Champagner-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q507849",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Annen-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3617967",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Clarinet Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q5126989",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Neue Pizzicato Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q7001558",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Albion-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3608795",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Bauern-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3636941",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Diplomaten-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3708888",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Figaro-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q5447685",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Furioso Polka, Op. 260",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3754811",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Haute volée-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3783686",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Lucifer-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3838754",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Process-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3922356",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Amazonen-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q63348061",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Blumenfest-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q63410005",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Electro-magnetische-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q63410003",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Elisen-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q63479672",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Marie Taglioni-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q3847884",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Pepita-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q63438548",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Satanella-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q63432824",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Scherz-Polka",
+     "by": null,
+     "year": null,
+     "wikidata": "Q63381020",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Beer Barrel Polka",
+     "by": "Elton John",
+     "year": "1927",
+     "wikidata": "Q267324",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Frankie Yankovic",
+     "musicbrainz": "a0ba8be9-54fe-4288-947e-45c17737e23c",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Frankie Yankovic and His Yanks",
+     "musicbrainz": "71ae1712-9381-4b5f-915b-bb125f7764b7",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Jimmy Sturr",
+     "musicbrainz": "941ba9ab-86bb-45bb-a3bb-b5d16dcd618d",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "“Weird Al” Yankovic",
+     "musicbrainz": "7746d775-9550-4360-b8d5-c37bd448ce01",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Gaylord Klancnik",
+     "musicbrainz": "7eeaf042-40c9-473b-93dd-ff5f7a8c9781",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "The Dreadnoughts",
+     "musicbrainz": "748ec8db-4b7c-4f39-bc4b-aa5eb7ae9be7",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Verne Meisner",
+     "musicbrainz": "050cd61e-7ae0-4fb7-b620-1590369d6411",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Agapito Zúñiga",
+     "musicbrainz": "f12cc30b-5b96-4c2c-b519-eaadc1a6934a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Alex Meixner",
+     "musicbrainz": "1dd40f99-e5dd-42b7-baff-1eaf0c31aace",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "André Bélair",
+     "musicbrainz": "d3998645-d012-4b11-b690-2621947a9db4",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Antonio Tanguma",
+     "musicbrainz": "2d9807dc-694c-4098-bff3-1b37ae4b5641",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Applejacks",
+     "musicbrainz": "b941b1aa-8818-418b-8357-42af2e19acce",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Cat Ellington",
+     "musicbrainz": "cc866d37-ed3a-4d9c-b5f7-0542640887c4",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Dorf Kapelle",
+     "musicbrainz": "4c2e55f2-95b0-4609-a2e1-9c47846cb2cf",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Dueto Estrella",
+     "musicbrainz": "34fd716a-ae42-434d-9b5f-9f073d3a08de",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "70 Years of Hits",
+     "by": "Frankie Yankovic",
+     "year": "1985",
+     "wikidata": "Q4643017",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "A Polka Just for Me",
+     "by": "Jimmy Sturr",
+     "year": "1987",
+     "wikidata": "Q4658950",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Another Polka Celebration",
+     "by": "Eddie Blazonczyk",
+     "year": "1986",
+     "wikidata": "Q4770324",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Born to Polka",
+     "by": "Jimmy Sturr",
+     "year": null,
+     "wikidata": "Q4945993",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Come Share the Wine",
+     "by": "Jimmy Sturr",
+     "year": "2007",
+     "wikidata": "Q5151272",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Gone Polka",
+     "by": "Jimmy Sturr",
+     "year": "2001",
+     "wikidata": "Q5581580",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "I Remember Warsaw",
+     "by": "Jimmy Sturr",
+     "year": "1986",
+     "wikidata": "Q5978805",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Let the Whole World Sing",
+     "by": "Jimmy Sturr",
+     "year": "2008",
+     "wikidata": "Q6533151",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Live at Gilley's!",
+     "by": "Jimmy Sturr",
+     "year": "1991",
+     "wikidata": "Q6656130",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Polkas for a Gloomy World",
+     "by": "Brave Combo",
+     "year": null,
+     "wikidata": "Q110291581",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "one witness",
@@ -164,7 +543,7 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 6
   }
  },
  "teaching": {
@@ -193,5 +572,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

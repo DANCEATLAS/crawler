@@ -1,0 +1,126 @@
+{
+ "slug": "rugovo-sword-dance",
+ "qc_at": "2026-12-11T03:54:22Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.3,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Rugovo (sword dance)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "59"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "130"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Two male dancers clash blades in a staged martial duel representing Rugova's bat"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "415"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2508"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,occasions_and_meaning,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Kosovo"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "8 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"albanian-war-dances\", \"score\": 1.0, \"via_alias\": \"Vallja me shpata e Rugov\\u00ebs\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": false,
+   "detail": "sacred=True cues=['ritual', 'ceremon'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 7,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "Well-supported profile adhering strictly to evidence claims. Teaching section gives clear beginner guidance."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "albanian-war-dances",
+  "score": 1.0,
+  "via_alias": "Vallja me shpata e Rugovës"
+ },
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "sacred_handled",
+  "judge_score=9.3",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-11T02:55:14Z"
+}

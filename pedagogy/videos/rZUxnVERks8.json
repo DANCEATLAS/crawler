@@ -69,9 +69,22 @@
   "safety": [],
   "steps_taught": [
    {
-    "name": "Adana basic step",
-    "counts": "2 fast 4 slow",
-    "description": "Step forward right, bring left forward, then step left two hops left"
+    "name": "step forward",
+    "counts": "1-2-3-4",
+    "description": "step forward with the right foot, then bring the left foot forward to meet it; arms are on the shoulders of the person next to you, moving in a line",
+    "t": "0:40"
+   },
+   {
+    "name": "step to the right",
+    "counts": "1-2",
+    "description": "step to the right with the right foot, then bring the left foot to meet it; arms are on the shoulders of the person next to you, moving in a line",
+    "t": "1:05"
+   },
+   {
+    "name": "kick",
+    "counts": "1-2-3-4",
+    "description": "kick the right foot forward, then step back with the right foot, then kick the left foot forward, then step back with the left foot; arms are on the shoulders of the person next to you, moving in a li",
+    "t": "1:20"
    }
   ],
   "absorbability": {
@@ -116,7 +129,14 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Reading dance steps directly from a paper list to instruct students"
+  "distinctive_method": "Reading dance steps directly from a paper list to instruct students",
+  "steps_first_study": [
+   {
+    "name": "Adana basic step",
+    "counts": "2 fast 4 slow",
+    "description": "Step forward right, bring left forward, then step left two hops left"
+   }
+  ]
  },
  "attempts": 1,
  "identity": {
@@ -131,5 +151,75 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-11T04:25:20Z",
+  "window": {
+   "start_s": 10,
+   "end_s": 490,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:40",
+      "name": "Moving Right",
+      "counts": "1-2-3-4",
+      "feet": "Step forward to the right with right foot, then left foot forward, repeated four times",
+      "body": "Arms on shoulders"
+     },
+     {
+      "t": "1:05",
+      "name": "Moving Left",
+      "counts": "1-2",
+      "feet": "Two steps to the right, then two pauses/steps",
+      "body": "Arms on shoulders"
+     }
+    ],
+    "pattern": "Line dance moving right and left in a line or circle holding shoulders",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:40",
+      "name": "step forward",
+      "counts": "1-2-3-4",
+      "feet": "step forward with the right foot, then bring the left foot forward to meet it",
+      "body": "arms are on the shoulders of the person next to you, moving in a line"
+     },
+     {
+      "t": "1:05",
+      "name": "step to the right",
+      "counts": "1-2",
+      "feet": "step to the right with the right foot, then bring the left foot to meet it",
+      "body": "arms are on the shoulders of the person next to you, moving in a line"
+     },
+     {
+      "t": "1:20",
+      "name": "kick",
+      "counts": "1-2-3-4",
+      "feet": "kick the right foot forward, then step back with the right foot, then kick the left foot forward, then step back with the left foot",
+      "body": "arms are on the shoulders of the person next to you, moving in a line"
+     }
+    ],
+    "pattern": "The dance is a line dance that moves to the right, then kicks, and then repeats the pattern.",
+    "cannot_tell": "The video does not show the full feet of the dancers at all times, and the speed of the dance varies.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.75,
+  "agree": "same_counts"
  }
 }

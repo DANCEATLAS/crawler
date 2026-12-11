@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "shalakho",
  "name": "Shalakho",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AM",
@@ -111,6 +111,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "XC-_49DYtkQ",
+    "title": "MHWS Dance class learning Shalakho",
+    "channel": "Ani Keshishyan",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "kochari",
    "lezginka",
@@ -330,20 +343,15 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -481,6 +489,138 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "bFc3pNPgq-c",
+   "url": "https://www.youtube.com/watch?v=bFc3pNPgq-c",
+   "title": "“Shalakho Dance Workout – Learn the steps of this fun Armenian Dance!",
+   "channel": "arrii parrii - Dance Armenian",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3 / step-hop-up",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor welcomes viewers and introduces the Shalakho dance."
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "Demonstrating the basic footwork step by step slowly."
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "slow_practice",
+     "note": "Practicing the steps slightly faster."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "layering",
+     "note": "Reviewing the footwork without the knee lift, focusing on the base."
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "breakdown",
+     "note": "Adding lifts and pauses to the steps."
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "layering",
+     "note": "Adding hand and arm positions to the footwork."
+    },
+    {
+     "t": "3:56",
+     "seconds": 236,
+     "segment": "breakdown",
+     "note": "Working on hip and foot coordination patterns."
+    },
+    {
+     "t": "5:06",
+     "seconds": 306,
+     "segment": "breakdown",
+     "note": "Practicing extended leg kicks with switches."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step and hop",
+     "counts": "1-2-3",
+     "description": "Stepping to the side, hopping, and bringing the knee up."
+    },
+    {
+     "name": "Cross swing tap",
+     "counts": "1-2-3",
+     "description": "Crossing the foot over with toes pointed down and tapping."
+    },
+    {
+     "name": "Extended leg kick switch",
+     "counts": "1-2-3",
+     "description": "Extending leg out and switching weight with hops."
+    }
+   ],
+   "cues": [
+    "Step, hop and up",
+    "Tap the feet",
+    "Switch",
+    "Out and up"
+   ],
+   "images": [
+    "Calves are on fire"
+   ],
+   "common_mistakes": [
+    "Toes pointing up in the air instead of pointing down during cross swings"
+   ],
+   "teacher_style": "The instructor breaks down steps methodically, gradually increasing speed and adding upper body movements. He offers continuous encouragement and positive reinforcement throughout the lesson.",
+   "distinctive_method": "Isolating the lower body footwork entirely before layering on arm positions and progressively increasing tempo in distinct stages.",
+   "what_works": [
+    "Progressive layering from feet only to adding arms and speed",
+    "Clear visual demonstrations facing the camera"
+   ],
+   "what_hinders": [
+    "Lack of explicit musical counts makes timing sometimes ambiguous"
+   ],
+   "evidence": [
+    {
+     "start_s": 23,
+     "end_s": 32,
+     "topic": "movement",
+     "observation": "Instructor demonstrates basic sideways step with a knee lift while keeping hands on hips",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution details on the standing foot",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 65,
+     "topic": "teaching",
+     "observation": "Instructor isolates footwork by removing the high knee lift for clearer learning",
+     "viewpoint": "front",
+     "cannot_infer": "student execution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 214,
+     "end_s": 225,
+     "topic": "movement",
+     "observation": "Instructor adds parallel outstretched arms with palms facing forward while doing foot steps",
+     "viewpoint": "front",
+     "cannot_infer": "exact tension in arms",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -534,11 +674,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/shalakho.json"
  },
- "fingerprint": "fcb867e8be710a3b",
- "updated": "2026-12-10"
+ "fingerprint": "a28c01654338bbad",
+ "updated": "2026-12-11"
 }

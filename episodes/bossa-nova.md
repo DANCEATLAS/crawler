@@ -1,6 +1,6 @@
 # Bossa Nova — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
@@ -82,7 +82,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward with the left foot
 NARRATION: Tap the right foot
-NARRATION: Count it: 1-2-3-4-5-6-7-8.
+NARRATION: Count it: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -111,7 +111,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -126,7 +126,7 @@ NARRATION: Drill: Stationary knee softening on beats 1 and 2
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Step back with the right foot
@@ -134,7 +134,7 @@ NARRATION: Step 4: Step together with the left foot
 NARRATION: Drill: Adding the side-to-side hip sway
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -147,13 +147,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff knees, operatic or loud vocalizing if singing along, and 'swinging' the rhythm like traditional jazz.
+NARRATION: Teachers of this dance warn against: some people want to go out to the right; line dances start on the right, but remember in this dance you want the weight in the right, go out to the left to star
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side. · For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side. · For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 60 bpm
@@ -184,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +198,7 @@ NARRATION: Drill: Step forward-tap-step back-together sequence
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bossa Nova Sway: A side-to-side hip and torso movement enabled by soft, bouncing knees.
@@ -206,7 +207,7 @@ NARRATION: Drill: The 'Slow Samba Walk' variation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,13 +220,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff knees, operatic or loud vocalizing if singing along, and 'swinging' the rhythm like traditional jazz.
+NARRATION: Teachers of this dance warn against: some people want to go out to the right; line dances start on the right, but remember in this dance you want the weight in the right, go out to the left to star
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side. · For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side. · For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 60 bpm
@@ -256,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4.
+NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8. The meter is 2/4.
 NARRATION: Rhythm pattern: Syncopated 'bossa beat' where the bass is on the downbeat and chords are plucked on the 'and' of 1 and the second sixteenth of 2..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -270,7 +272,7 @@ NARRATION: Drill: The 'Belly and Wave' arm coordination
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Bossa Nova Sway: A side-to-side hip and torso movement enabled by soft, bouncing knees.
@@ -279,7 +281,7 @@ NARRATION: Drill: Solo swaying with waist-level hand circles
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
+COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -292,13 +294,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid stiff knees, operatic or loud vocalizing if singing along, and 'swinging' the rhythm like traditional jazz.
+NARRATION: Teachers of this dance warn against: some people want to go out to the right; line dances start on the right, but remember in this dance you want the weight in the right, go out to the left to star
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side. · For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'Belly and Wave' arm gestures and finger clicks while seated, swaying the torso side-to-side. · For children: The 'Ipanema Walk'—children follow a leader in a 'swaying' line, clicking fingers on the off-beats. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4-5-6-7-8.
+NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be danced solo or in pairs; generally stays in a small footprint (box step).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 60 bpm
@@ -337,9 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4-5-6-7-8
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 5-6-7-8 / 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: back; tempo progression: slow → full; repetitions per step: about 3
-Cues: side together side touch; side together side kick; side cross side kick; behind side cross; rumba forward rumba back; sailor quarter turn; step lock step hold; diagonal lock steps
+Cues: left together; left touch; right together; right kick; step cross side kick; behind side cross hold; side together side touch; side together side kick; side cross side kick; behind side cross; rumba forward rumba back; sailor quarter turn
+Common mistakes the studied teachers name: some people want to go out to the right; line dances start on the right, but remember in this dance you want the weight in the right, go out to the left to star
 
 Sources (6): https://en.wikipedia.org/wiki/Bossa_nova; https://www.wikidata.org/wiki/Q486263; https://pt.wikipedia.org/wiki/Bossa_nova; https://es.wikipedia.org/wiki/Bossa_nova; https://fr.wikipedia.org/wiki/Bossa_nova; https://de.wikipedia.org/wiki/Bossa_Nova

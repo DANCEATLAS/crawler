@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sanjuanito",
  "name": "Sanjuanito",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "EC"
@@ -295,22 +295,171 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "Bjb1jDLDjkw",
+   "url": "https://www.youtube.com/watch?v=Bjb1jDLDjkw",
+   "title": "TUTORIAL DE SAN JUANITO *PASO A PASO* NIVEL BÁSICO",
+   "channel": "Ama el Folklore",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8 and 1-2-3 1-2-3",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "intro",
+     "note": "Greeting and introduction to basic steps of Sanjuanito"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "context",
+     "note": "Explanation of posture and counting scheme in 8 beats"
+    },
+    {
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "breakdown",
+     "note": "Paso 1 breakdown"
+    },
+    {
+     "t": "1:45",
+     "seconds": 105,
+     "segment": "breakdown",
+     "note": "Paso 2 breakdown"
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "breakdown",
+     "note": "Paso 3 breakdown"
+    },
+    {
+     "t": "2:51",
+     "seconds": 171,
+     "segment": "breakdown",
+     "note": "Paso 4 breakdown"
+    },
+    {
+     "t": "3:17",
+     "seconds": 197,
+     "segment": "breakdown",
+     "note": "Paso 5 breakdown"
+    },
+    {
+     "t": "3:53",
+     "seconds": 233,
+     "segment": "music_practice",
+     "note": "Practice of all steps from 1 to 5 with music"
+    },
+    {
+     "t": "4:46",
+     "seconds": 286,
+     "segment": "recap",
+     "note": "Closing remarks and sign-off"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Step right, left, right, left, right, left, right, left in place; Hands on hips",
+     "t": "1:26",
+     "seconds": 86
+    },
+    {
+     "name": "Paso 3",
+     "counts": "1-2-3 / 1-2-3",
+     "description": "Step right forward, left back, right forward, left back; Hands on hips",
+     "t": "2:28",
+     "seconds": 148
+    },
+    {
+     "name": "Paso 4",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Hop on left foot, lifting right knee, then switch; Hands on hips",
+     "t": "3:04",
+     "seconds": 184
+    }
+   ],
+   "cues": [
+    "Es necesario que nos pongamos en releve",
+    "Vamos a comenzar con la derecha",
+    "Un dos tres un dos tres"
+   ],
+   "safety": [
+    "Es necesario que nos pongamos en releve o puntas de pie"
+   ],
+   "teacher_style": "The teacher is encouraging and structures the tutorial clearly by breaking down steps numerically. She demonstrates each step facing the front while explaining counts and body posture.",
+   "distinctive_method": "Breaking down each of the five basic steps individually with counts before combining them all together in a final sequence with music.",
+   "what_works": [
+    "Clear numbering of steps from 1 to 5",
+    "Demonstration of steps both without music and with music"
+   ],
+   "what_hinders": [
+    "Only one camera angle is used throughout the video"
+   ],
+   "evidence": [
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera and explains foot positioning on toes.",
+     "viewpoint": "front, non-mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 122,
+     "end_s": 144,
+     "topic": "movement",
+     "observation": "Teacher demonstrates Paso 1 with marked steps in place.",
+     "viewpoint": "front, non-mirrored",
+     "cannot_infer": "precise foot articulation due to shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 398,
+     "end_s": 440,
+     "topic": "movement",
+     "observation": "Teacher performs all steps sequentially to music accompaniment.",
+     "viewpoint": "front, non-mirrored",
+     "cannot_infer": "audio-visual synchronization precision",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.6,
+    "from_s": 57,
+    "to_s": 537,
+    "asked_on": "2026-12-11",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "wxuZAvr2DUo",
@@ -367,6 +516,6 @@
   "polished": false,
   "file": "episodes/sanjuanito.json"
  },
- "fingerprint": "bcb5cc0918d28927",
- "updated": "2026-12-10"
+ "fingerprint": "b0de7ada9c3f5d87",
+ "updated": "2026-12-11"
 }

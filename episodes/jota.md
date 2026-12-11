@@ -1,6 +1,6 @@
 # Jota — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); what to avoid / common mistakes
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. bouncing waltz-like step
 NARRATION: heel-toe weight shifts
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: 1-2-3 y patada.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 3/4 (or 6/8).
+NARRATION: Count: 1-2-3 y patada. The meter is 3/4 (or 6/8).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -120,14 +120,14 @@ NARRATION: Drill: Weight shifts on 3/4 count
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 7
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 y patada · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: castanet clicking patterns
 NARRATION: Drill: Overhead arm placement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 y patada · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ OPTIONS: Seated or supported option: Seated upper-body sway and arm positioning 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3 y patada.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 3/4 (or 6/8).
+NARRATION: Count: 1-2-3 y patada. The meter is 3/4 (or 6/8).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -189,7 +189,7 @@ NARRATION: Step 2: heel-toe weight shifts
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 7
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 y patada · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: castanet clicking patterns
@@ -198,7 +198,7 @@ NARRATION: cubrados: Graceful curved arm movements framing the torso
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 y patada · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,7 +216,7 @@ OPTIONS: Seated or supported option: Seated upper-body sway and arm positioning 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3 y patada.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing in pairs or open circles, with soloists entering group patterns
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 3/4 (or 6/8).
+NARRATION: Count: 1-2-3 y patada. The meter is 3/4 (or 6/8).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -259,7 +259,7 @@ NARRATION: Step 2: castanet clicking patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 7
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 y patada · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: zapateados: Percussive footwork stamps executed at a brisk pace
@@ -267,7 +267,7 @@ NARRATION: cubrados: Graceful curved arm movements framing the torso
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3 y patada · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,7 +285,7 @@ OPTIONS: Seated or supported option: Seated upper-body sway and arm positioning 
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3 y patada.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples dancing in pairs or open circles, with soloists entering group patterns
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -324,9 +324,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3
-Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 7
-Cues: 1-2-3; tap in front of us rock back; pause right pause left and turn; 1 2 3 y patada
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: 1-2-3 y patada
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 7
+Cues: 1 2 3 y patada; 1-2-3; tap in front of us rock back; pause right pause left and turn; un dos tres
 
 Sources (8): https://en.wikipedia.org/wiki/Jota_(music); https://www.wikidata.org/wiki/Q252626; https://es.wikipedia.org/wiki/Jota_(música); https://fr.wikipedia.org/wiki/Jota; https://pt.wikipedia.org/wiki/Jota_(música); https://de.wikipedia.org/wiki/Jota_(Tanz); https://archive.org/details/sietecancionespo00fall; https://archive.org/details/birch_122up

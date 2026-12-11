@@ -56,7 +56,7 @@
     "the teacher Wild West Ranch, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "missing"
@@ -74,6 +74,24 @@
      "lesson": "4NGkg7leVP8"
     },
     {
+     "step": "Paso básico",
+     "counts": "1-2-3",
+     "teacher": "Canal Siete",
+     "lesson": "6_r5lI9VwF0"
+    },
+    {
+     "step": "Zapateo",
+     "counts": "1-2-3-4-5",
+     "teacher": "Canal Siete",
+     "lesson": "6_r5lI9VwF0"
+    },
+    {
+     "step": "Zarandeo",
+     "counts": "1-2-3",
+     "teacher": "Canal Siete",
+     "lesson": "6_r5lI9VwF0"
+    },
+    {
      "step": "Step cross",
      "counts": "1-2-3",
      "teacher": "Wild West Ranch",
@@ -84,16 +102,11 @@
      "counts": "1-2-3",
      "teacher": "Wild West Ranch",
      "lesson": "FCrKNBHIt2U"
-    },
-    {
-     "step": "Pause turn",
-     "counts": "1-2-3",
-     "teacher": "Wild West Ranch",
-     "lesson": "FCrKNBHIt2U"
     }
    ],
    "witnesses": [
     "the teacher ALADANZA educación y tradición, in a filmed lesson",
+    "the teacher Canal Siete, in a filmed lesson",
     "the teacher Wild West Ranch, in a filmed lesson"
    ]
   },
@@ -162,7 +175,7 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 6
   }
  },
  "teaching": {
@@ -171,6 +184,10 @@
    "value": [
     {
      "call": "1-2-3",
+     "teachers": 1
+    },
+    {
+     "call": "un dos tres",
      "teachers": 1
     }
    ],
@@ -206,5 +223,5 @@
   "the_tradition_is_named": "Spain, Western Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

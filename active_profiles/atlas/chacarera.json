@@ -1,13 +1,105 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex zapateo syncopation",
+          "Long periods of standing still"
+        ],
+        "counts": "Simple 1-2-3 count.",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "High-impact stomping",
+          "Extended arm raising if shoulder issues exist"
+        ],
+        "counts": "Focus on the 1-2-3 waltz count.",
+        "seated_version": "Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor.",
+        "standing_version": "Perform the 'avance y retroceso' with a smaller range of motion; use a chair for balance during the 'vuelta'.",
+        "tempo_and_range": "Reduce tempo by 20%; limit the vigor of the zapateo to gentle toe taps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Finger-snapping (castañetas) during movement; clapping (palmas) during the intro; women hold skirts for zarandeo.",
+      "difficulty": "intermediate",
+      "footwork": "Three-beat basic step (paso básico); percussive heel-and-toe strikes for zapateo.",
+      "formation_and_space": "Partners occupy an 'imaginary rectangle', moving in circular and linear paths without touching.",
+      "hips_and_torso": "Torso remains mostly stable; women use hips subtly to drive the swirling of the skirt.",
+      "levels_and_jumps": "Primarily low to the ground; no jumps, but zapateo involves high-intensity foot strikes.",
+      "partnering": "Non-contact courtship; eye contact is essential throughout the 'flirtatious' figures.",
+      "posture": "Erect but relaxed; arms raised to eye level with elbows slightly bent for castañetas.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic foot-stomping performed by the man to demonstrate skill and vigor.",
+          "name": "Zapateo"
+        },
+        {
+          "description": "The woman's figure where she swirls her skirt in a figure-eight or circular motion.",
+          "name": "Zarandeo"
+        },
+        {
+          "description": "The final move where partners meet in the center, mimicking an embrace without touching.",
+          "name": "Coronación"
+        }
+      ],
+      "tempo_feel": "Agile and brisk; the 3-beat step feels like a grounded, energetic waltz.",
+      "what_to_avoid": "Avoid turning your back on your partner during the 'vuelta' or 'zarandeo'; do not touch the partner until the final pose."
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "Violin",
+        "Bombo legüero",
+        "Voice"
+      ],
+      "meter": "6/8 and 3/4",
+      "mood_keywords": [
+        "festive",
+        "rhythmic",
+        "nostalgic",
+        "vigorous"
+      ],
+      "musical_form": "Binary: A (intro/interlude) and B (verse) in a fixed sequence (A-B-A-B-A-B-B).",
+      "reference_recordings": [
+        {
+          "artist": "Los Hermanos Ábalos",
+          "title": "La Vieja"
+        },
+        {
+          "artist": "Atahualpa Yupanqui",
+          "title": "Chacarera de las piedras"
+        }
+      ],
+      "rhythm_pattern": "Hemiola syncopation with accents on the 2nd and 3rd beats.",
+      "sound_description": "A driving, percussive folk sound characterized by the earthy thud of the bombo legüero and the agile, often minor-key melodies of the violin and guitar.",
+      "tempo_bpm": "120",
+      "vocal_style": "Sung in coplas, often bilingually in Spanish and Quichua."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Paso básico: A three-movement waltz-like step starting with the left foot.",
+        "Castañetas: Rhythmic finger-snapping with arms raised above head height.",
+        "Palmas: Rhythmic hand-clapping during the musical introduction.",
+        "Avance y retroceso: Two steps forward and two steps back in a straight line.",
+        "Vuelta entera: A large circular path where partners exchange and return to places."
+      ],
+      "formation": "Couples facing each other in two parallel lines or a star formation.",
+      "level_notes": "Beginners should focus on the 3-beat step and the 'vuelta entera' path before attempting complex zapateo.",
+      "rhythm": "Polyrhythmic 6/8 and 3/4; accents on the second dotted quarter and third quarter note."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "de458cdfa9f1f72a799b6bbb003fee7909f6747c07b4b621b0d6d180acb42d5e",
+  "fingerprint": "96295dd306face5391c5de7ad074802251dd349ae4b2abd1adaa91efa2280880",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +107,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific differences in footwork patterns between the 'Chacarera simple' and 'Chacarera trunca'? Evidence needed: https://es.wikipedia.org/wiki/Chacarera"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +123,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific regional variations in the 'zarandeo' skirt movements between Salta and Santiago del Estero? Evidence needed: https://de.wikipedia.org/wiki/Chacarera"
     ]
   },
   "id": "atlas:chacarera",
@@ -44,8 +135,27 @@
   ],
   "music_options": [],
   "name": "Chacarera",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "9894fe53bfd9e475",
+      "next_evidence": "https://es.wikipedia.org/wiki/Chacarera",
+      "question": "What are the specific differences in footwork patterns between the 'Chacarera simple' and 'Chacarera trunca'?",
+      "source": "https://es.wikipedia.org/wiki/Chacarera",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional counts for the syncopated 'trunca' variant."
+    },
+    {
+      "domain": "video",
+      "id": "86396a9c40bdb95f",
+      "next_evidence": "https://de.wikipedia.org/wiki/Chacarera",
+      "question": "Are there specific regional variations in the 'zarandeo' skirt movements between Salta and Santiago del Estero?",
+      "source": "https://de.wikipedia.org/wiki/Chacarera",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the movement profile reflects regional diversity rather than just the standardized version."
+    }
+  ],
+  "research_file": "research_results/chacarera.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +167,11 @@
   "slug": "chacarera",
   "sources": [
     "https://en.wikipedia.org/wiki/Chacarera",
-    "https://www.carnegiehall.org/Education/Programs/Musical-Explorers/Digital/Program-Two/Sofia-R-and-Sofia-T/Lesson-2"
+    "https://www.wikidata.org/wiki/Q597493",
+    "https://es.wikipedia.org/wiki/Chacarera",
+    "https://fr.wikipedia.org/wiki/Chacarera",
+    "https://pt.wikipedia.org/wiki/Chacarera",
+    "https://de.wikipedia.org/wiki/Chacarera"
   ],
   "state": "researching",
   "video_evidence": [

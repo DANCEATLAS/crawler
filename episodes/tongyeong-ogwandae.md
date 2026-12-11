@@ -1,6 +1,6 @@
 # Tongyeong ogwandae — episode pack
 
-*Status: withheld-chapters · built 2026-12-10 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-11 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
@@ -22,7 +22,7 @@ NARRATION: The dance originated in the 16th century alongside the establishment 
 NARRATION: It was historically performed by 30 musicians drafted from small islands who practiced for several days before marching in procession from New Year's Eve until the 15th of January.
 NARRATION: In the early 20th century, the tradition was revitalized by groups such as Uiheunggye and Nansagye, with Jang jae-bong restoring the form at age 29.
 ON SCREEN: Map: South Korea · East Asia
-ON SCREEN: Image 1 with attribution
+ON SCREEN: Image — MISSING
 MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
@@ -57,7 +57,7 @@ NEEDS: tempo, meter
 NARRATION: Performers wear specific masks representing the 'five clowns' and other characters like the leper, the monster Youngno, and the lion.
 NARRATION: The setting was traditionally the office districts and private houses of Tongyeong during the lunar New Year period.
 NARRATION: The lion mask is a unique feature of this specific regional tradition.
-ON SCREEN: Image gallery: 2 licensed images with attribution
+ON SCREEN: Images — MISSING
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
 MUSIC: underscore
 NEEDS: images
@@ -104,7 +104,7 @@ Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric onl
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
 Hero video: MISSING
-Images: 2 licensed — Grampus / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Grampus / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
+Images: 0 licensed
 Footage: MISSING
 Motifs: The grotesque and expressive wooden masks, The coastal backdrop of Tongyeong, The vibrant lion costume, The contrast between the noblemen's fine clothes and the servant's mask
 Costume notes: Performers wear specific masks representing the 'five clowns' and other characters like the leper, the monster Youngno, and the lion. The setting was traditionally the office districts and private houses of Tongyeong during the lunar New Year period. The lion mask is a unique feature of this specific regional tradition.
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
+Source: 268 tutorial(s) of the folk-circle family studied · videos studied: 268
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
 
 Sources (2): https://en.wikipedia.org/wiki/Tongyeong_ogwangdae; https://www.wikidata.org/wiki/Q7821215

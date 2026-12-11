@@ -281,13 +281,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
@@ -298,14 +294,129 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "PNEntsH08Mg",
+   "url": "https://www.youtube.com/watch?v=PNEntsH08Mg",
+   "title": "How To - SIPI TAU like Mate Ma'a Tonga",
+   "channel": "TheCoconetTV",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5",
+   "parts": [
+    {
+     "t": "0:24",
+     "seconds": 24,
+     "segment": "intro",
+     "note": "Teacher introduces himself and tells viewers they will learn the Sipi Tau"
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 1: elbow elbow punch"
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 2: repeat elbow elbow punch"
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 3: going to battle"
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 4: point, wrap it up, bring it down"
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Teacher breaks down step 5: punch, hit elbow, hit chest"
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "other",
+     "note": "Group huddle and battle cry preparation"
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "follow_along",
+     "note": "Full group performs the Sipi Tau together with music and chants"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Elbow Elbow Punch",
+     "counts": "1",
+     "description": "Strike with elbows and punch forward"
+    },
+    {
+     "name": "Going to battle",
+     "counts": "3",
+     "description": "Fierce stance and vocal call for battle"
+    },
+    {
+     "name": "Point and bring down",
+     "counts": "4",
+     "description": "Point forward, wrap it up and bring it down"
+    },
+    {
+     "name": "Punch and hit chest",
+     "counts": "5",
+     "description": "Punch, hit elbow, hit chest and touch floor"
+    }
+   ],
+   "cues": [
+    "No smiles",
+    "Be strong",
+    "You're a warrior"
+   ],
+   "teacher_style": "The young teacher explains the steps clearly and directly to the camera, breaking down each movement into numbered steps. He emphasizes serious attitude and warrior intensity throughout the lesson.",
+   "distinctive_method": "Teaching a cultural war cry with strict character instruction (no smiling, warrior mindset) integrated directly into the physical steps.",
+   "what_works": [
+    "Clear numbered steps with verbal names for each action",
+    "Demonstration with energy"
+   ],
+   "what_hinders": [
+    "Fast transitions between steps without repetition"
+   ],
+   "evidence": [
+    {
+     "start_s": 40,
+     "end_s": 44,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a decorated brick wall and demonstrates elbow strikes",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "7Ynl8_slWrs",
@@ -378,6 +489,6 @@
   "polished": false,
   "file": "episodes/sipi-tau.json"
  },
- "fingerprint": "73e56ee921f3ff63",
- "updated": "2026-12-04"
+ "fingerprint": "511aa35819b87da6",
+ "updated": "2026-12-11"
 }

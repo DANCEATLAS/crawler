@@ -1,6 +1,6 @@
 # Hakken — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); the how-it-is-danced section
 
@@ -331,7 +331,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: side, front; tempo progression: slow → full
-Cues: get your foot up to knee height; start with small steps at a walking pace; pump your arms to the beat; lift your foot; then kick your leg; lift your other foot; stay smooth; don't tense your legs; get a feeling for it; then get faster; stap 1; stap 2
+Cues: stap 1; stap 2; stap 3; stap 4; stap 5; stap 6; get your foot up to knee height; start with small steps at a walking pace; pump your arms to the beat; lift your foot; then kick your leg; lift your other foot
 Common mistakes the studied teachers name: tensing your legs
 
 Sources (5): https://en.wikipedia.org/wiki/Hakken; https://www.wikidata.org/wiki/Q2054734; https://es.wikipedia.org/wiki/Hakken; https://fr.wikipedia.org/wiki/Hakken; https://it.wikipedia.org/wiki/Hakken

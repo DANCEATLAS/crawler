@@ -2,7 +2,7 @@
  "slug": "pizzica",
  "name": "Pizzica",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:51Z",
  "researched_at": "2026-12-08T22:11:03Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -795,8 +795,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -811,9 +811,13 @@
   "common_mistakes": [],
   "segment_order": [
    "full_demo",
+   "intro",
    "breakdown",
+   "music_practice",
+   "layering",
    "slow_practice",
-   "follow_along"
+   "follow_along",
+   "recap"
   ],
   "steps_as_taught": [
    {
@@ -825,6 +829,11 @@
     "name": "Turn",
     "counts": "",
     "description": "A rotation performed while maintaining the basic step rhythm."
+   },
+   {
+    "name": "Basic step",
+    "counts": "",
+    "description": "Stepping and tapping with alternating feet while maintaining posture"
    }
   ]
  },
@@ -841,6 +850,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "6318fb7908b0f05ba8cad17afc6f52ef2632a085c7b44581e71dd8eb2cf384e8",
+ "input_fingerprint": "d1d7733e37a72e24f84ccc82650eea1a6017d5ea1151ba88a7583679534c72cd",
  "hero_checked": "pass"
 }

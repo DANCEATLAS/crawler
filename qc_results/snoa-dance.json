@@ -1,0 +1,123 @@
+{
+ "slug": "snoa-dance",
+ "qc_at": "2026-12-11T03:55:24Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.6,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Snoa"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "49"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "160"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "The name Snoa literally means 'to turn or rotate' in Swedish, reflecting its cor"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "392"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1710"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,regional_variants"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Sweden"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "foundational"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"snoa\", \"score\": 1.0}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 9,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9.5,
+  "verdict": "publish",
+  "notes": "Accurate, well-supported profile on a Swedish folk turning dance with safe adaptations."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "snoa",
+  "score": 1.0
+ },
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "judge_score=9.6"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-11T03:13:00Z"
+}

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "legong",
  "name": "Legong",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -12,7 +12,9 @@
   "name": "Legong",
   "country": "Indonesia",
   "country_code": "ID",
+  "flag_emoji": "🇮🇩",
   "region": "Bali",
+  "family": "classical-court",
   "era": "Originated 19th century as royal entertainment",
   "tagline": "Refined Balinese palace dance of celestial maidens",
   "profile": "Legong is a refined classical Balinese dance that probably originated in the 19th century as royal court entertainment (Wikipedia; Britannica). Legend holds that a prince of Sukawati fell ill and dreamed of two maidens dancing to gamelan, and on recovering arranged for such dances to be performed. Traditionally danced by two pre-adolescent girls accompanied by a third attendant (condong), it is marked by intricate finger and hand gestures, rapid footwork and expressive darting eye movements (seledet). The classic Legong Keraton enacts the tale of the East Javanese King of Lasem from the Malat romances. By 1931 Legong had become a marketed tourist performance.",
@@ -31,9 +33,16 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Legong",
-   "https://www.britannica.com/art/legong"
+   "https://www.britannica.com/art/legong",
+   "https://www.wikidata.org/wiki/Q1209720",
+   "https://es.wikipedia.org/wiki/Legong",
+   "https://fr.wikipedia.org/wiki/Legong",
+   "https://de.wikipedia.org/wiki/Legong_(Tanz)",
+   "https://it.wikipedia.org/wiki/Legong",
+   "https://archive.org/details/20131117program"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Legong",
+  "wikidata_qid": "Q1209720",
   "unesco": true,
   "hero_video_youtube_id": "zpWxEXh5SOI",
   "video_stack": [
@@ -108,6 +117,111 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.65,
+  "last_researched_at": "2026-12-11T03:49:26Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Legong represents the epitome of femininity and grace within the Balinese classical tradition. Its origins are steeped in legend, most notably the story of a Prince of Sukawati who, while ill, dreamed of two celestial maidens dancing to divine gamelan music; upon his recovery, he commissioned the dance to be performed in the physical world. Historically, the dance was a royal entertainment performed within the palace (puri) for the pleasure of princes (raja). The dancers were traditionally young girls who had not yet reached puberty, beginning their rigorous training as early as age five. These performers were highly esteemed in Balinese society, often becoming wives of royalty or wealthy merchants, and typically retired from dancing upon marriage.\n\nThe structure of a standard Legong performance, specifically the Legong Kraton, involves three dancers. It begins with the solo entry of the condong, a court attendant who sets the scene and introduces the narrative. She later presents fans to the two principal legong dancers, who appear in identical, luxurious costumes of gold-threaded brocade. These two dancers perform in total synchronicity, a technique known as mirror dancing. The narrative often follows the King of Lasem, who kidnaps Princess Rangkesari. When she rejects his advances and he refuses to release her to avoid war with her brother, he encounters a monstrous raven—played by the condong—which serves as a bad omen foretelling his death in the coming battle.\n\nTechnically, Legong is one of the most demanding Balinese forms, requiring precise control over the fingers, eyes (seledet), and feet. The movements are tightly bound to the percussive structure of the gamelan pelegongan, an ensemble featuring metallophones like the gender and saron, and various gongs. While traditionally a court dance, Legong is now categorized as balih-balihan (entertainment) and is performed at public festivals and for tourists. In modern contexts, the age restrictions have loosened, and performances by men in female attire have also been documented, though the pursuit of the 'celestial nymph' ideal remains the core of the tradition.",
+  "album_candidates": [
+   {
+    "title": "Gamelan Semara Patangian",
+    "artist": "Mekar Bhuana Conservatory",
+    "source": "https://archive.org/details/20131117program",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bali-Danse_0703a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bali-Danse_0703a.jpg/1280px-Bali-Danse_0703a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0703a.jpg",
+    "description": "Bali Ubud danseuse"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/COLLECTIE_TROPENMUSEUM_Legong_danseressen_Saba_TMnr_60030392.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/COLLECTIE_TROPENMUSEUM_Legong_danseressen_Saba_TMnr_60030392.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 700,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "P. (Paul) Spies (Fotograaf/photographer). / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Legong_danseressen_Saba_TMnr_60030392.jpg",
+    "description": "negatief. Legong danseressen, Saba"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gerard_Pieter_Adolfs_-_1944_Nr14_L%C3%A8gong_Bali_OOC_80_60.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gerard_Pieter_Adolfs_-_1944_Nr14_L%C3%A8gong_Bali_OOC_80_60.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 761,
+    "height": 1024,
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "attribution": "Gerard Pieter Adolfs / Wikimedia Commons / CC BY-SA 3.0 de",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGerard_Pieter_Adolfs_-_1944_Nr14_L%C3%A8gong_Bali_OOC_80_60.JPG",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Dayu%2C_oil_on_canvas%2C_80_x_100_cm%2C_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Dayu%2C_oil_on_canvas%2C_80_x_100_cm%2C_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 768,
+    "height": 962,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADayu%2C_oil_on_canvas%2C_80_x_100_cm%2C_2012.JPG",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Garuda_Legong_Dance_-_oil_painting_by_Noella_Roos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Garuda_Legong_Dance_-_oil_painting_by_Noella_Roos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 768,
+    "height": 1060,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Noella Roos / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaruda_Legong_Dance_-_oil_painting_by_Noella_Roos.jpg",
+    "description": "Garuda Legong Dance - oil painting by Noella Roos"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/90th_anniversary_of_Ganjuran_Church%2C_Bantul%2C_Yogyakarta%2C_2014-05-03_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/90th_anniversary_of_Ganjuran_Church%2C_Bantul%2C_Yogyakarta%2C_2014-05-03_12.jpg/1280px-90th_anniversary_of_Ganjuran_Church%2C_Bantul%2C_Yogyakarta%2C_2014-05-03_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 1632,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A90th_anniversary_of_Ganjuran_Church%2C_Bantul%2C_Yogyakarta%2C_2014-05-03_12.jpg",
+    "description": "A Balinese-style dance in commemoration of the 90th anniversary of Ganjuran Church, Bantul, titled \"Tarian Doa Legong Sang Perawan\"."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2765,
+    "height": 4048,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_01.jpg",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Shown here is poet Monika N. Arundhati, who danced the Legong Bapang Saba."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "baris",
    "kecak",
@@ -115,6 +229,346 @@
    "condong"
   ]
  },
- "fingerprint": "f8fee92d5d93a86b",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Legong likely emerged in the 19th century as a royal court entertainment in Bali. Its development is linked to the sanghyang dedari, a sacred trance ceremony involving the possession of young girls by spirits, and the older gambuh dance drama. It flourished in the palaces of southern Bali, particularly in Sukawati, before seeing a decline in the early 20th century due to the rise of the kebyar style. It experienced a significant revival in the late 1960s.",
+   "how_it_is_danced": "The dance follows strict rules governing choreography and stylized pantomime. It involves intricate finger movements, complex footwork, and specific facial expressions, including the 'seledet' or darting eye movements. A typical performance begins with a solo by the condong (attendant), followed by the two main legong dancers who perform in synchronized 'mirror' movements. They often use fans (kipas) which are presented to them during the performance.",
+   "music_and_instruments": "Legong is accompanied by the gamelan pelegongan or gamelan semar pagulingan. Key instruments include metallophones (gender and saron), the kempur (hanging gong), and smaller gongs like the kemong and kajar. The music is characterized by a complex percussive structure that dictates the dancers' movements.",
+   "costume_and_setting": "Dancers wear elaborate costumes made of silk and gold-leafed cloth (prada), featuring tightly wrapped brocade. Their heads are adorned with intricate headdresses decorated with fresh frangipani flowers. Faces are intensely made up to accentuate dramatic expressions. Performances traditionally took place in palace courtyards but are now common in temples and public stages.",
+   "occasions_and_meaning": "Originally a courtly entertainment for royalty, Legong is now performed at public festivals, private celebrations, and as a cultural showcase for tourists. It is considered a representation of celestial nymphs (divine nymphes) and is a benchmark for technical skill in Balinese female dance.",
+   "notable_figures": "Ni Reneng of Kedaton and I.G.A. Susilawati are noted as significant instructors in the preservation of the dance. Putu Evie Suyadnyani is a contemporary dancer and instructor known for her work with the Mekar Bhuana Conservatory to preserve rare Legong forms.",
+   "regional_variants": "Variants exist across different Balinese regencies: Saba, Bedulu, Pejeng, and Peliatan in Gianyar; Binoh and Kuta in Badung; Kelandis in Denpasar; and Tista in Tabanan. Each may have specific nuances in movement or narrative.",
+   "lineage": "Legong is believed to be a descendant of the Gambuh dance drama and the Sanghyang Dedari trance ritual. It has influenced many other Balinese dances and is itself a precursor to the more modern, vigorous styles like Kebyar."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Agem: The fundamental low-centered posture with knees turned out",
+    "Seledet: Rapid, rhythmic eye movements coordinated with the music",
+    "Ngeligig: Intricate, fast-paced footwork patterns",
+    "Ngepel: Specific finger positions and fan manipulation",
+    "Mirroring: Synchronized movement with a partner"
+   ],
+   "rhythm": "Complex, interlocking percussive cycles",
+   "formation": "Solo introduction followed by a synchronized duo",
+   "level_notes": "Extremely difficult; requires high flexibility in the fingers and torso, and precise rhythmic timing."
+  },
+  "claims": [
+   {
+    "text": "Legong originated in the 19th century as royal entertainment.",
+    "source": "https://en.wikipedia.org/wiki/Legong"
+   },
+   {
+    "text": "Dancers traditionally began training at age five and retired after marriage.",
+    "source": "https://en.wikipedia.org/wiki/Legong"
+   },
+   {
+    "text": "The dance is characterized by intricate finger and foot movements.",
+    "source": "https://es.wikipedia.org/wiki/Legong"
+   },
+   {
+    "text": "The Legong Kraton involves three dancers: the condong and two legongs.",
+    "source": "https://fr.wikipedia.org/wiki/Legong"
+   },
+   {
+    "text": "The name Legong is derived from words meaning soft and rhythm.",
+    "source": "https://it.wikipedia.org/wiki/Legong"
+   },
+   {
+    "text": "Legong Condong is considered one of the most difficult female Balinese dances.",
+    "source": "https://archive.org/details/20131117program"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 6,
+   "rate": 0.857
+  },
+  "images": [
+   {
+    "title": "File:Bali-Danse 0703a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bali-Danse_0703a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bali-Danse_0703a.jpg/1280px-Bali-Danse_0703a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "Bali Ubud danseuse",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0703a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Bali-Danse 0710a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "bali ubud danseur",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:COLLECTIE TROPENMUSEUM Legong danseressen Saba TMnr 60030392.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/COLLECTIE_TROPENMUSEUM_Legong_danseressen_Saba_TMnr_60030392.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/COLLECTIE_TROPENMUSEUM_Legong_danseressen_Saba_TMnr_60030392.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 700,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "P. (Paul) Spies (Fotograaf/photographer).",
+    "description": "negatief. Legong danseressen, Saba",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Legong_danseressen_Saba_TMnr_60030392.jpg",
+    "attribution": "P. (Paul) Spies (Fotograaf/photographer). / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Gerard Pieter Adolfs - 1944 Nr14 Lègong Bali OOC 80 60.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gerard_Pieter_Adolfs_-_1944_Nr14_L%C3%A8gong_Bali_OOC_80_60.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gerard_Pieter_Adolfs_-_1944_Nr14_L%C3%A8gong_Bali_OOC_80_60.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 761,
+    "height": 1024,
+    "license": "CC BY-SA 3.0 de",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "Gerard Pieter Adolfs",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGerard_Pieter_Adolfs_-_1944_Nr14_L%C3%A8gong_Bali_OOC_80_60.JPG",
+    "attribution": "Gerard Pieter Adolfs / Wikimedia Commons / CC BY-SA 3.0 de"
+   },
+   {
+    "title": "File:Dayu, oil on canvas, 80 x 100 cm, 2012.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Dayu%2C_oil_on_canvas%2C_80_x_100_cm%2C_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Dayu%2C_oil_on_canvas%2C_80_x_100_cm%2C_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 768,
+    "height": 962,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADayu%2C_oil_on_canvas%2C_80_x_100_cm%2C_2012.JPG",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Garuda Legong Dance - oil painting by Noella Roos.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Garuda_Legong_Dance_-_oil_painting_by_Noella_Roos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/73/Garuda_Legong_Dance_-_oil_painting_by_Noella_Roos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 768,
+    "height": 1060,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Noella Roos",
+    "description": "Garuda Legong Dance - oil painting by Noella Roos",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaruda_Legong_Dance_-_oil_painting_by_Noella_Roos.jpg",
+    "attribution": "Noella Roos / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:90th anniversary of Ganjuran Church, Bantul, Yogyakarta, 2014-05-03 12.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/90th_anniversary_of_Ganjuran_Church%2C_Bantul%2C_Yogyakarta%2C_2014-05-03_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/90th_anniversary_of_Ganjuran_Church%2C_Bantul%2C_Yogyakarta%2C_2014-05-03_12.jpg/1280px-90th_anniversary_of_Ganjuran_Church%2C_Bantul%2C_Yogyakarta%2C_2014-05-03_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2000,
+    "height": 1632,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Crisco 1492",
+    "description": "A Balinese-style dance in commemoration of the 90th anniversary of Ganjuran Church, Bantul, titled \"Tarian Doa Legong Sang Perawan\".",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A90th_anniversary_of_Ganjuran_Church%2C_Bantul%2C_Yogyakarta%2C_2014-05-03_12.jpg",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:17 Years of Sekar Jepun 2014-11-01 01.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/17_Years_of_Sekar_Jepun_2014-11-01_01.jpg/1280px-17_Years_of_Sekar_Jepun_2014-11-01_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2765,
+    "height": 4048,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Crisco 1492",
+    "description": "Sanata Dharma University's Sekar Jepun, a Balinese dance troupe, celebrates its 17th anniversary. Shown here is poet Monika N. Arundhati, who danced the Legong Bapang Saba.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A17_Years_of_Sekar_Jepun_2014-11-01_01.jpg",
+    "attribution": "Crisco 1492 / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific count-by-count footwork patterns are not detailed in the text sources.",
+   "The exact transition between the condong solo and the legong entry is described narratively but not technically."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "Variable, ranging from slow and stately to very fast",
+   "meter": "Colotomic structure (cyclical)",
+   "rhythm_pattern": "Interlocking figuration (kotekan) over a steady gong cycle",
+   "instruments": [
+    "Gender (metallophones)",
+    "Saron",
+    "Kempur (hanging gong)",
+    "Kemong",
+    "Kajar",
+    "Kendang (drums)"
+   ],
+   "vocal_style": "Usually purely instrumental, though some variants include narrative chanting",
+   "musical_form": "Sectional, following the narrative beats of the drama",
+   "mood_keywords": [
+    "refined",
+    "dynamic",
+    "percussive",
+    "elegant"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Gamelan Semar Pagulingan",
+     "artist": "Mekar Bhuana Conservatory"
+    }
+   ],
+   "sound_description": "A shimmering, metallic soundscape created by bronze metallophones, punctuated by deep gong strikes and rapid, complex drumming that signals movement changes."
+  },
+  "movement_profile": {
+   "posture": "Low-centered with knees deeply bent and turned out (agem), spine arched",
+   "footwork": "Complicated and rapid; involves shifting weight quickly while maintaining a low profile",
+   "arms_and_hands": "Intricate finger movements; arms held at shoulder level with sharp angles at the elbows",
+   "hips_and_torso": "Fluid torso shifts and subtle vibrations (ngeder)",
+   "formation_and_space": "Linear and mirrored; dancers move in precise synchronization across the performance space",
+   "partnering": "Non-contact; focus is on perfect unison and 'mirror' movements",
+   "tempo_feel": "Highly responsive to the drum (kendang) which dictates sudden shifts in speed",
+   "signature_moves": [
+    {
+     "name": "Seledet",
+     "description": "Expressive, rapid darting of the eyes without moving the head"
+    },
+    {
+     "name": "Mirroring",
+     "description": "Two dancers performing identical movements in perfect synchronicity"
+    }
+   ],
+   "levels_and_jumps": "Primarily low to medium levels; no significant jumps",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid lack of facial expression; the eyes and face must be as active as the body."
+  },
+  "episode_brief": {
+   "title_hook": "The Dream of the Prince",
+   "logline": "Discover the 'quintessence of femininity' in a dance born from a royal fever dream and perfected by five-year-old prodigies.",
+   "beats": [
+    "The legend of the Prince of Sukawati's dream",
+    "The rigorous training of young girls in a Balinese village",
+    "The dressing ritual: wrapping the gold brocade and frangipani flowers",
+    "The Condong's solo: setting the stage for the drama",
+    "The entry of the Legong twins: the art of mirror dancing",
+    "The Raven's omen: the stylized pantomime of the King of Lasem",
+    "The legacy: how Legong survives in modern Bali"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic Agem posture",
+     "drills": [
+      "Holding the low-centered stance",
+      "Basic arm positioning at shoulder height",
+      "Simple side-to-side weight shifts"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Introduce facial and finger isolation",
+     "drills": [
+      "Seledet (eye movement) drills to counts",
+      "Finger flicking and fan opening/closing",
+      "Coordinating eye shifts with hand movements"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Synchronized choreography",
+     "drills": [
+      "Mirroring a partner's movements",
+      "Executing rapid footwork sequences (ngeligig)",
+      "Full narrative sequence of the Legong Lasem"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Golden brocade shimmering under lights",
+    "Fresh frangipani flowers falling from headdresses",
+    "Close-ups of darting eyes (seledet)",
+    "The opening of a brightly colored fan"
+   ],
+   "instructor_persona": "A master teacher from a village like Peliatan, emphasizing precision and grace.",
+   "music_cue": "The sudden, sharp 'angsel' (rhythmic break) of the gamelan that triggers a change in dance direction."
+  },
+  "connections": [
+   {
+    "name": "Gambuh",
+    "relation": "parent",
+    "note": "Legong is believed to have evolved from this older dance drama form."
+   },
+   {
+    "name": "Sanghyang Dedari",
+    "relation": "influence",
+    "note": "The tradition of two young girls dancing is shared with this sacred trance ritual."
+   },
+   {
+    "name": "Kebyar",
+    "relation": "influence",
+    "note": "The rise of Kebyar in the early 20th century temporarily eclipsed Legong's popularity."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus entirely on the 'Seledet' (eye movements) and 'Ngepel' (finger gestures) while seated.",
+    "standing_version": "Perform movements with a higher center of gravity to reduce knee strain.",
+    "tempo_and_range": "Reduce the speed of footwork and the depth of the agem posture.",
+    "counts": "Use simplified 4/4 counts instead of complex gamelan cycles.",
+    "avoid": [
+     "Deep knee bends",
+     "Rapid weight shifts",
+     "Prolonged arched spine"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' mirror game to practice synchronization.",
+    "duration_minutes": "5",
+    "counts": "Simplified 8-count phrases.",
+    "avoid": [
+     "Rigorous 5-hour training sessions",
+     "Heavy headdresses for long periods"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-11T03:49:26Z",
+  "qc_score": 9.65
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/legong.json"
+ },
+ "fingerprint": "34a13b021ae7ee36",
+ "updated": "2026-12-11"
 }

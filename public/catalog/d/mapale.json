@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mapale",
  "name": "Mapale",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CO"
@@ -78,6 +78,19 @@
    "checked_at": "2026-11-02T21:16:08Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "wym7pLDDMo4",
+    "title": "MAPALE (pasos Básicos)",
+    "channel": "angie motta",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "bullerengue",
    "cumbia"
@@ -266,22 +279,99 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
    "signature_moves": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "NtPxPGZxmQM",
+   "url": "https://www.youtube.com/watch?v=NtPxPGZxmQM",
+   "title": "PASOS BASICOS DEL MAPALE",
+   "channel": "ACTIVATE AL MAXIMO",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the basic step of mapale."
+    },
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "breakdown",
+     "note": "Posture setup and arms movement breakdown."
+    },
+    {
+     "t": "0:36",
+     "seconds": 36,
+     "segment": "breakdown",
+     "note": "Footwork breakdown."
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "layering",
+     "note": "Combining arms and footwork."
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "music_practice",
+     "note": "Practicing the steps with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso basico de brazos",
+     "counts": "1-2",
+     "description": "Arm movement alternating side to side."
+    },
+    {
+     "name": "Paso basico de pies",
+     "counts": "1-2",
+     "description": "Step tapping with the tip of the foot forward."
+    }
+   ],
+   "cues": [
+    "Un dos",
+    "Recuerden llevar el cuerpo siempre hacia el lado"
+   ],
+   "common_mistakes": [
+    "Sacar al frente en lugar de de lado a lado"
+   ],
+   "teacher_style": "The teacher breaks down the basic steps sequentially, starting with arms and then feet before combining them. He uses counting and clear demonstrations facing the front.",
+   "distinctive_method": "Progressive layering from arms to feet to full combination with music.",
+   "what_works": [
+    "Isolating upper and lower body before combining them"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of camera explaining the lesson.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "wym7pLDDMo4",
    "url": "https://www.youtube.com/watch?v=wym7pLDDMo4",
@@ -530,11 +620,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/mapale.json"
  },
- "fingerprint": "d13cbf25dfe4d8fc",
- "updated": "2026-12-10"
+ "fingerprint": "534e4f0bba5dde7b",
+ "updated": "2026-12-11"
 }

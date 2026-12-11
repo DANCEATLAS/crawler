@@ -24,6 +24,16 @@
    "mambo"
   ],
   "unesco": false,
+  "hero_video_youtube_id": "EvSCQ4Ku-xg",
+  "video_stack": [
+   {
+    "youtube_id": "EvSCQ4Ku-xg",
+    "role": "hero",
+    "title": "BATCE Teachers pique dance",
+    "channel": "Duck Man",
+    "hd": true
+   }
+  ],
   "image_significance": "A fast Trinidadian bele dance. A representative image shows percussive hip-and-foot movement in bright street or yard settings — Trinidad & Tobago.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -31,9 +41,10 @@
   "qc_score": 3.25,
   "last_researched_at": "2026-11-02T20:56:45Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T23:12:28Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-11T04:00:15Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -45,7 +56,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 0,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -65,30 +76,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
@@ -97,19 +84,71 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "d56f77e892bc5b14",
- "updated": "2026-12-10"
+ "performances": [
+  {
+   "youtube_id": "EvSCQ4Ku-xg",
+   "url": "https://www.youtube.com/watch?v=EvSCQ4Ku-xg",
+   "analysed_on": "2026-12-11",
+   "observation": {
+    "setting": "on a stage indoors with a projection screen, flower arrangements, and an audience visible in the foreground",
+    "dancers": "mixed group of men and women, approximately 10-12 dancers",
+    "formation_and_space": "group forming lines and semi-circles, moving across the stage",
+    "posture": "upright torso, slight knee bend, weight shifting between feet",
+    "footwork": "fast stepping and skipping pattern on the beat; precise foot placement details cannot be clearly seen due to wide angle and skirt volume",
+    "arms_and_hands": "women hold and wave full skirts; men hold and wave long red fabric scarves",
+    "hips_and_torso": "subtle hip movement and upright torso with directional turns",
+    "partnering": "mixed couples dancing in proximity with coordinated turns, minimal direct physical contact",
+    "levels_jumps_turns": "fast turns and occasional high leaps by male dancers",
+    "costume_and_props": "women wear white and pink layered ruffled dresses with matching headwraps; men wear white shirts and pants with red sashes, holding long red fabric scarves",
+    "cannot_infer": "exact footwork, subtle facial expressions, and fine details of weight transfer due to video compression and stage distance",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 8,
+      "end_s": 15,
+      "what": "women running onto stage holding wide skirts out wide while turning rapidly"
+     },
+     {
+      "start_s": 32,
+      "end_s": 40,
+      "what": "men enter holding long red scarves overhead and stepping energetically in a line"
+     },
+     {
+      "start_s": 128,
+      "end_s": 140,
+      "what": "male dancers leaping high into the air while waving scarves overhead"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "9211dda472b8ecd8",
+ "updated": "2026-12-11"
 }

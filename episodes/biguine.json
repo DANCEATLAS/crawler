@@ -1,0 +1,850 @@
+{
+ "slug": "biguine",
+ "name": "Biguine",
+ "pack_version": "e2",
+ "built_at": "2026-12-11T04:48:50Z",
+ "researched_at": "2026-12-11T03:41:32Z",
+ "qc_score": 9.5,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned Antillean bandleader or a traditional ballet master who emphasizes the 'swing' of the hips.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Biguine",
+   "Beguine",
+   "Bigin",
+   "Biguine vide",
+   "Bidgin bele"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Biguine",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Clarinet's Caribbean Heart",
+     "This is Biguine. Late 19th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (s0V8j3i3AYM)",
+     "Title card: Biguine · Martinique, Guadeloupe · Late 19th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Biguine originated in Saint-Pierre, Martinique, in the 19th century, appearing around the time of the abolition of slavery in 1848.",
+     "It evolved from a mixture of European polka and the music of enslaved people, such as Martinican bélé and Guadeloupean gwoka.",
+     "By the 1930s, the dance migrated to Paris, where it enjoyed a golden age in dancings and at the 1931 Colonial Exhibition."
+    ],
+    "on_screen": [
+     "Map: Martinique, Guadeloupe · Caribbean",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Biguine was historically linked to fertility rituals in West Africa, though this ritual meaning has faded.",
+     "Today, it serves as a prestigious cultural marker in the French Antilles and French Guiana.",
+     "It is performed at popular balls, cultural festivals organized by municipalities, and in schools to sensitize younger generations to their heritage.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: \"Begin the Beguine\" - Ballet MINDDANCE of SF, Theatre Artaud (https://archive.org/details/csfpal_000335)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed as a partner dance in a close embrace.",
+     "It is characterized by a rhythmic roll of the hips and steps derived from 19th-century French ballroom genres.",
+     "In its carnival form, known as biguine vidé, it becomes a participatory, up-tempo 'jump up' where a bandleader sings and the crowd responds.",
+     "Watch for Biguine hip roll, Vidé jump up."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (s0V8j3i3AYM)",
+     "Captions name each signature move as it appears",
+     "Formation: Partnered dancing in ballrooms; linear or circular processions in street 'vidé'"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Instrumentation defines the two main styles.",
+     "The drum biguine (bidgin bèlè) uses a single-membraned bèlè drum, tibwa (rhythm sticks played on bamboo or the drum's side), and chacha (maracas).",
+     "Listen for the Clarinet, Trombone, Bèlè drum, Tibwa (rhythm sticks).",
+     "The pulse is 2/4 or 4/4.",
+     "A bright, syncopated sound dominated by a virtuosic clarinet melody and sliding trombone counterpoint, underpinned by the sharp, wooden clicking of tibwa sticks."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Oué oué oué oué — Alexandre Stellio; Celestin roi diable — Alexandre Kindou",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional performances, such as those by the Ballet Pomme-Cannelle, utilize authentic Antillean dress from the late 19th and early 20th centuries.",
+     "Historically, the dance took place in three settings: the private salon, the public dance hall (bal), and the street (rue).",
+     "During carnival, the setting shifts to the 'vidé', a mobile street parade where improvised instruments like plastic plumbing and metal containers are used alongside traditional drums."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include clarinetist Alexandre Stellio, who popularized the genre in Paris, and Sam Castandet.",
+     "Other major names include singers Léona Gabriel, Moune de Rivel, and Manuela Pioche.",
+     "While Martinique (specifically Saint-Pierre) is the primary birthplace, Guadeloupe also claims paternity of the genre.",
+     "Biguine is a descendant of West African bélé and European polka."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Biguine is parent of Bele: Biguine fuses bélé drumming with European steps.",
+     "Biguine is parent of Polka: Biguine is described as a mixture of European polka and slave music.",
+     "Biguine is child of Zouk: Biguine vidé provided the rhythmic basis for 'zouk béton'.",
+     "Biguine is sibling of Jazz: Biguine is considered one of the ancestors of New Orleans jazz."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Partner close embrace posture",
+     "Side-to-side weight transfer with hip roll",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 19th-century fusion of African drums and French polka conquered the ballrooms of Paris and birthed the spirit of modern Zouk.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic pulse",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic pulse.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned Antillean bandleader or a traditional ballet master who emphasizes the 'swing' of the hips."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Close partner embrace, upright but fluid",
+      "Standard ballroom hold in salon versions",
+      "Distinctive roll of the hips"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Partner close embrace posture",
+      "Step 2: Side-to-side weight transfer with hip roll",
+      "Footwork from the sources: Derived from 19th-century French ballroom steps like the polka",
+      "Drill: Clapping the cinquillo-tresillo rhythm"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Polka-derived footwork patterns",
+      "Step 4: Syncopated rhythmic stepping synchronized with tibwa pattern",
+      "Drill: Weight shifting on the spot with soft knees"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic side-to-side step"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff hips or purely vertical polka bouncing; the movement must be fluid and Antillean in character."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the upper body and arm movements of the salon style; use the hands to tap the tibwa rhythm on the lap. · For children: A 'call and response' game using the biguine vidé format where children respond to a leader's movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the upper body and arm movements of the salon style; use the hands to tap the tibwa rhythm on the lap.",
+      "For children: A 'call and response' game using the biguine vidé format where children respond to a leader's movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic pulse.",
+      "Biguine was historically linked to fertility rituals in West Africa, though this ritual meaning has faded.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate the hip roll",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate the hip roll.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned Antillean bandleader or a traditional ballet master who emphasizes the 'swing' of the hips."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Close partner embrace, upright but fluid",
+      "Standard ballroom hold in salon versions",
+      "Distinctive roll of the hips"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Partner close embrace posture",
+      "Step 2: Side-to-side weight transfer with hip roll",
+      "Drill: Isolating the pelvis in a circular motion"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Polka-derived footwork patterns",
+      "Step 4: Syncopated rhythmic stepping synchronized with tibwa pattern",
+      "Biguine hip roll: A rhythmic, fluid rotation of the pelvis synchronized with the beat",
+      "Vidé jump up: Individual rhythmic jumping used in the fast-paced carnival version",
+      "Drill: Combining the hip roll with the basic step"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Walking in partner hold while maintaining the roll"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff hips or purely vertical polka bouncing; the movement must be fluid and Antillean in character."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the upper body and arm movements of the salon style; use the hands to tap the tibwa rhythm on the lap. · For children: A 'call and response' game using the biguine vidé format where children respond to a leader's movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the upper body and arm movements of the salon style; use the hands to tap the tibwa rhythm on the lap.",
+      "For children: A 'call and response' game using the biguine vidé format where children respond to a leader's movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Partnered dancing in ballrooms; linear or circular processions in street 'vidé'"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate the hip roll.",
+      "Key historical figures include clarinetist Alexandre Stellio, who popularized the genre in Paris, and Sam Castandet.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Polka-biguine fusion",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Polka-biguine fusion.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A seasoned Antillean bandleader or a traditional ballet master who emphasizes the 'swing' of the hips."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Close partner embrace, upright but fluid",
+      "Standard ballroom hold in salon versions",
+      "Distinctive roll of the hips"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Polka-derived footwork patterns",
+      "Step 2: Syncopated rhythmic stepping synchronized with tibwa pattern",
+      "Drill: Executing syncopated turns"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Biguine hip roll: A rhythmic, fluid rotation of the pelvis synchronized with the beat",
+      "Vidé jump up: Individual rhythmic jumping used in the fast-paced carnival version",
+      "Drill: Improvising footwork to clarinet solos"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transitioning from salon style to high-tempo vidé"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff hips or purely vertical polka bouncing; the movement must be fluid and Antillean in character."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on the upper body and arm movements of the salon style; use the hands to tap the tibwa rhythm on the lap. · For children: A 'call and response' game using the biguine vidé format where children respond to a leader's movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on the upper body and arm movements of the salon style; use the hands to tap the tibwa rhythm on the lap.",
+      "For children: A 'call and response' game using the biguine vidé format where children respond to a leader's movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Partnered dancing in ballrooms; linear or circular processions in street 'vidé'"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Polka-biguine fusion.",
+      "Biguine is a descendant of West African bélé and European polka.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4 or 4/4",
+  "rhythm_pattern": null,
+  "instruments": [
+   "Clarinet",
+   "Trombone",
+   "Bèlè drum",
+   "Tibwa (rhythm sticks)",
+   "Chacha (maracas)",
+   "Cello"
+  ],
+  "vocal_style": "Nasal voice quality, call-and-response",
+  "musical_form": "Interplay between clarinet and trombone; improvised solos",
+  "mood": [
+   "rhythmic",
+   "elegant",
+   "syncopated",
+   "festive"
+  ],
+  "sound_description": "A bright, syncopated sound dominated by a virtuosic clarinet melody and sliding trombone counterpoint, underpinned by the sharp, wooden clicking of tibwa sticks.",
+  "listen_before_composing": [
+   "Oué oué oué oué — Alexandre Stellio",
+   "Celestin roi diable — Alexandre Kindou"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Biguine (Martinique, Guadeloupe). Meter 2/4 or 4/4. Instruments: Clarinet, Trombone, Bèlè drum, Tibwa (rhythm sticks), Chacha (maracas), Cello. Vocal style: Nasal voice quality, call-and-response. Form: Interplay between clarinet and trombone; improvised solos. Mood: rhythmic, elegant, syncopated, festive. It should sound like this: A bright, syncopated sound dominated by a virtuosic clarinet melody and sliding trombone counterpoint, underpinned by the sharp, wooden clicking of tibwa sticks. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "s0V8j3i3AYM",
+   "checked_by_vision_model": true,
+   "title": "Biguine Tambou K'raïb #martinique #lyon"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditional performances, such as those by the Ballet Pomme-Cannelle, utilize authentic Antillean dress from the late 19th and early 20th centuries. Historically, the dance took place in three settings: the private salon, the public dance hall (bal), and the street (rue). During carnival, the setting shifts to the 'vidé', a mobile street parade where improvised instruments like plastic plumbing and metal containers are used alongside traditional drums.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AL%C3%A9ona_Gabriel_with_the_banjoist_Henri_Boye.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/L%C3%A9ona_Gabriel_with_the_banjoist_Henri_Boye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/L%C3%A9ona_Gabriel_with_the_banjoist_Henri_Boye.jpg/1280px-L%C3%A9ona_Gabriel_with_the_banjoist_Henri_Boye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AL%C3%A9ona_Gabriel_with_the_banjoist_Henri_Boye.jpg",
+    "description": "The famous Biguine vocalist Léona Gabriel with the banjoist Henri Boye"
+   }
+  ],
+  "footage": [
+   {
+    "title": "\"Begin the Beguine\" - Ballet MINDDANCE of SF, Theatre Artaud",
+    "url": "https://archive.org/details/csfpal_000335",
+    "year": 1990,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Wooden tibwa sticks",
+   "The silver keys of a clarinet",
+   "Traditional Antillean madras fabric",
+   "Steam rising from a carnival crowd"
+  ],
+  "costume_notes": "Traditional performances, such as those by the Ballet Pomme-Cannelle, utilize authentic Antillean dress from the late 19th and early 20th centuries. Historically, the dance took place in three settings: the private salon, the public dance hall (bal), and the street (rue). During carnival, the setting shifts to the 'vidé', a mobile street parade where improvised instruments like plastic plumbing and metal containers are used alongside traditional drums.",
+  "setting_notes": "Biguine was historically linked to fertility rituals in West Africa, though this ritual meaning has faded. Today, it serves as a prestigious cultural marker in the French Antilles and French Guiana. It is performed at popular balls, cultural festivals organized by municipalities, and in schools to sensitize younger generations to their heritage. It is considered a 'cousin' to jazz and a precursor to modern Zouk.",
+  "map": {
+   "country": "Martinique, Guadeloupe",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "268 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 268,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "let's go",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "hop back",
+   "un dos tres",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step together step",
+   "hajmo zajedno"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "layering",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Biguine",
+  "https://www.wikidata.org/wiki/Q814402",
+  "https://fr.wikipedia.org/wiki/Biguine"
+ ],
+ "claims_verified": 6,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "d75a86b548fe21d539bee66e9c3cae63b9d7223b97410784902bc257dd609a31",
+ "hero_checked": "pass"
+}

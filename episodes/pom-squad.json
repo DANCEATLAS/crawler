@@ -2,7 +2,7 @@
  "slug": "pom-squad",
  "name": "Pom Squad",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:51Z",
  "researched_at": "2026-12-10T00:54:22Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Pom Squad. 20th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (yWO_ZqMzqZQ)",
      "Title card: Pom Squad · United States · 20th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Kickline, Fouetté Turn Combination."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (yWO_ZqMzqZQ)",
      "Captions name each signature move as it appears",
      "Formation: Fluid spatial formation shifts across stadium courts or competition floors."
     ],
@@ -705,7 +705,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "yWO_ZqMzqZQ",
+   "checked_by_vision_model": true,
+   "title": "Quince Orchard HS Pom Squad 9-11-15"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -791,8 +795,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "148 tutorial(s) of the street-urban family studied",
-  "videos_studied": 148,
+  "source": "150 tutorial(s) of the street-urban family studied",
+  "videos_studied": 150,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -801,18 +805,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "one two three four",
    "5-6-7-8",
+   "one two three four",
+   "anchor in place",
    "bend your knees",
-   "cross",
-   "dab",
-   "drop",
    "one and two",
    "step touch",
-   "anchor in place",
-   "here we go",
+   "drop",
    "lock your arms",
-   "apri sinistra"
+   "here we go",
+   "cross",
+   "dab",
+   "jump at the same time"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -829,7 +833,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "the origins & history section",
   "the occasions & meaning section",
   "the how-it-is-danced section",
@@ -845,6 +848,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f64b3ca0fd413105feef139c035ed508ebbf24afe7041cd6441c11fe554488a5",
- "hero_checked": null
+ "input_fingerprint": "fb053cf98a0f85722724f47374294f14d88b1df9eff56ed12a508793e931e006",
+ "hero_checked": "pass"
 }

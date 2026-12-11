@@ -1,6 +1,6 @@
 # Polka — episode pack
 
-*Status: complete · built 2026-12-10 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-11 · judge 9.65 · 6/7 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic cultural historian who isn't afraid to break a sweat demonstrating the 'Schnellpolka'.
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 249 tutorial(s) of the folk-circle family studied · videos studied: 249
+Source: 268 tutorial(s) of the folk-circle family studied · videos studied: 268
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; let's go; 5-6-7-8; 1-2-3-4-5-6-7-8; putar; 1 2 3 4 5 6; step by step; kanan; kiri
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
 
 Sources (8): https://en.wikipedia.org/wiki/Polka; https://www.wikidata.org/wiki/Q153071; https://es.wikipedia.org/wiki/Polca; https://fr.wikipedia.org/wiki/Polka_(danse); https://pt.wikipedia.org/wiki/Polca; https://de.wikipedia.org/wiki/Polka; https://archive.org/details/danceman235; https://archive.org/details/concertinahowtop00devi

@@ -121,5 +121,102 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-11T04:24:03Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "0:16",
+      "name": "Hands count 1",
+      "counts": "1",
+      "feet": "feet apart in place",
+      "body": "hands and arms swing to the left side"
+     },
+     {
+      "t": "0:19",
+      "name": "Hands count 2",
+      "counts": "2",
+      "feet": "feet apart in place",
+      "body": "hands and arms swing to the right side"
+     },
+     {
+      "t": "0:21",
+      "name": "Hands count 3",
+      "counts": "3",
+      "feet": "feet apart in place",
+      "body": "hands and arms pass through to the left side"
+     },
+     {
+      "t": "0:40",
+      "name": "Hips count 1",
+      "counts": "1",
+      "feet": "feet apart in place",
+      "body": "hips push out to the right while arms swing to the left"
+     },
+     {
+      "t": "0:44",
+      "name": "Hips count 2",
+      "counts": "2",
+      "feet": "feet apart in place",
+      "body": "hips push out to the left while arms swing to the right"
+     },
+     {
+      "t": "0:51",
+      "name": "Hips count 3",
+      "counts": "3",
+      "feet": "feet apart in place",
+      "body": "hip thrusts through the gap as arms pass through"
+     }
+    ],
+    "pattern": "Swing arms left, right, pass through while moving hips in opposition on counts 1, 2, 3, then repeat starting the opposite way.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "0:17",
+      "name": "Hands to the side",
+      "counts": "1",
+      "feet": "Feet are shoulder-width apart, knees slightly bent, weight is centered.",
+      "body": "Arms are straight and swing to the left side of the body."
+     },
+     {
+      "t": "0:19",
+      "name": "Hands to the other side",
+      "counts": "2",
+      "feet": "Feet remain in the same position.",
+      "body": "Arms swing to the right side of the body."
+     },
+     {
+      "t": "0:22",
+      "name": "Push through",
+      "counts": "3",
+      "feet": "Feet remain in the same position.",
+      "body": "Arms swing back to the center and are pulled in close to the body."
+     }
+    ],
+    "pattern": "The steps are repeated in a continuous cycle, alternating the direction of the arm swings.",
+    "cannot_tell": "The video is clear and the steps are easy to follow.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.67
  }
 }

@@ -1,6 +1,6 @@
 # Pendet dance — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the music & instruments section
 
@@ -327,6 +327,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: agem kanan; agem kiri; tutup kaki; ngesah; lier; kaki bentuk v; posisi tangan sejajar dengan bahu; siku ditarik ke belakang; posisi kaki agem; pandangan mata ke depan
+Cues: kaki bentuk v; posisi tangan sejajar dengan bahu; siku ditarik ke belakang; posisi kaki agem; pandangan mata ke depan; agem kanan; agem kiri; tutup kaki; ngesah; lier
 
 Sources (3): https://en.wikipedia.org/wiki/Pendet_dance; https://www.wikidata.org/wiki/Q3034630; https://pt.wikipedia.org/wiki/Pendet

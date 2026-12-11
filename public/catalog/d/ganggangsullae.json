@@ -378,24 +378,154 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "8Fbmr0gepw0",
+   "url": "https://www.youtube.com/watch?v=8Fbmr0gepw0",
+   "title": "[K-Community Challenge] Ganggangsullae Tutorial #1",
+   "channel": "K-Community Festival",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "Korean",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance."
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "context",
+     "note": "The teacher explains the history and significance of the dance."
+    },
+    {
+     "t": "1:34",
+     "seconds": 94,
+     "segment": "breakdown",
+     "note": "The teacher explains the basic position."
+    },
+    {
+     "t": "2:11",
+     "seconds": 131,
+     "segment": "breakdown",
+     "note": "The teacher explains breathing and the 'gulsin' movement."
+    },
+    {
+     "t": "4:09",
+     "seconds": 249,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'stepping' movement."
+    },
+    {
+     "t": "6:57",
+     "seconds": 417,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'waist wrapping' arm movement."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Position",
+     "description": "Heels together, toes apart in a V-shape, knees together, upright posture."
+    },
+    {
+     "name": "Gulsin",
+     "counts": "1-2-3-4",
+     "description": "Bending and straightening the knees while maintaining an upright posture."
+    },
+    {
+     "name": "Stepping",
+     "counts": "1-2-3-4",
+     "description": "Walking by placing the heel, then sole, then toes, while incorporating gulsin."
+    },
+    {
+     "name": "Waist Wrapping",
+     "counts": "1-2-3-4",
+     "description": "Wrapping arms around the waist while moving."
+    }
+   ],
+   "cues": [
+    "Relax and exhale",
+    "Keep your knees together",
+    "Slightly tense your lower body muscles",
+    "Keep your shoulders and neck relaxed"
+   ],
+   "images": [
+    "Your feet must form the shape of the letter V",
+    "Walk as if they were robots"
+   ],
+   "common_mistakes": [
+    "Hips or chest sticking out",
+    "Spreading out chest or shoulders too much",
+    "Moving arms and legs together like robots",
+    "Being too rigid when moving"
+   ],
+   "safety": [
+    "Slightly tighten your stomach muscles to help keep you balanced"
+   ],
+   "teacher_style": "The teacher is encouraging and clear, using a mix of demonstration and verbal explanation. She breaks down complex movements into smaller, manageable parts, emphasizing the importance of relaxation and proper breathing.",
+   "distinctive_method": "The teacher emphasizes the connection between breathing and movement, and uses the term 'gulsin' to describe the fundamental bending and straightening movement.",
+   "what_works": [
+    "The teacher breaks down the movements into small, manageable steps.",
+    "The teacher uses clear verbal cues and demonstrations.",
+    "The teacher emphasizes the importance of relaxation and breathing."
+   ],
+   "what_hinders": [
+    "The video is in Korean, which may be a barrier for non-Korean speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 143,
+     "end_s": 149,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic position with heels together and toes apart in a V-shape.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 332,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'gulsin' movement, bending and straightening her knees.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 446,
+     "end_s": 453,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'stepping' movement, placing her heel, then sole, then toes.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -405,6 +535,6 @@
   "polished": false,
   "file": "episodes/ganggangsullae.json"
  },
- "fingerprint": "372cb0ba0ef00175",
- "updated": "2026-12-10"
+ "fingerprint": "a6a82a3e8d53ce97",
+ "updated": "2026-12-11"
 }

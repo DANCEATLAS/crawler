@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Sensual styling",
+          "Complex neck movements",
+          "Deep dips"
+        ],
+        "counts": "Simplified 1-2-3 counts.",
+        "duration_minutes": "20",
+        "game_version": "A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Off-axis tilts",
+          "Head whips",
+          "Rapid spins"
+        ],
+        "counts": "Standard 1-2-3 or 'Doom-chik-chik' rhythm.",
+        "seated_version": "Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts.",
+        "standing_version": "Perform the basic linear steps without off-axis tilts or head movements to maintain balance.",
+        "tempo_and_range": "Reduce tempo by 20%; limit torso rotation to a comfortable range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Intricate leading and following techniques used to guide the follower's upper body and head.",
+      "difficulty": "advanced",
+      "footwork": "Defined by patterns such as the 'Basic', 'Lateral', and 'Viradinha' in the Rio style.",
+      "formation_and_space": "Can be both linear and circular depending on the substyle.",
+      "hips_and_torso": "Features body isolations and undulating upper body movements.",
+      "levels_and_jumps": "Focuses on ground connection and tilted turns; jumps are not a standard feature.",
+      "partnering": "Close embrace or open connection; involves counter-balance techniques.",
+      "posture": "Includes off-axis positioning where the follower is led out of the vertical center.",
+      "signature_moves": [
+        {
+          "description": "The follower's head and upper body are led in circular or whip-like motions while tilted away from the vertical axis.",
+          "name": "Off-axis head movements"
+        },
+        {
+          "description": "A specific basic pattern used in the Traditional Rio style.",
+          "name": "Viradinha"
+        }
+      ],
+      "tempo_feel": "Varies from the constant, nonstop movement of Lamba Zouk to the more punctuated Rio style.",
+      "what_to_avoid": "Avoid leading head movements without proper neck support and axis control to prevent injury."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sensual",
+        "fluid",
+        "contemporary",
+        "rhythmic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The soundscape has evolved from traditional Caribbean Zouk rhythms to include modern R'n'B, pop, and hip-hop tracks characterized by a strong, steady beat suitable for body isolations.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Basic step (Passo básico)",
+        "Lateral",
+        "Viradinha",
+        "Elástico",
+        "Bonus"
+      ],
+      "formation": "Partner dance (Leader and Follower)",
+      "level_notes": "Beginners start with linear basic steps before progressing to off-axis head movements and complex isolations.",
+      "rhythm": "Rhythmic patterns vary by substyle but generally follow the Zouk musical beat."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "656c5326a1cbdf893a41a0ac5913f213c253f38d57f30784401387ecaac76c9c",
+  "fingerprint": "8166dee10cac60fa1ee91b52e67180b268839bca3773eecfaa7d0a38f94b0188",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +90,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts for the 'Viradinha' and 'Elástico' patterns? Evidence needed: https://en.wikipedia.org/wiki/Brazilian_Zouk"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +108,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific biomechanical cues for safe 'off-axis' leading to prevent neck strain? Evidence needed: https://en.wikipedia.org/wiki/Brazilian_Zouk"
     ]
   },
   "id": "atlas:brazilian-zouk",
@@ -45,8 +120,27 @@
   ],
   "music_options": [],
   "name": "Brazilian Zouk",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "17acfada093062a0",
+      "next_evidence": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+      "question": "What are the specific biomechanical cues for safe 'off-axis' leading to prevent neck strain?",
+      "source": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention head movements and off-axis tilts as characteristic but do not provide the safety mechanics required for interactive teaching."
+    },
+    {
+      "domain": "research",
+      "id": "9a57adcd0b72cf60",
+      "next_evidence": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+      "question": "What are the specific rhythmic counts for the 'Viradinha' and 'Elástico' patterns?",
+      "source": "https://en.wikipedia.org/wiki/Brazilian_Zouk",
+      "status": "candidate_unreviewed",
+      "why_needed": "While the patterns are named, their precise timing relative to the music is necessary for a functional lesson ladder."
+    }
+  ],
+  "research_file": "research_results/brazilian-zouk.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +152,8 @@
   "slug": "brazilian-zouk",
   "sources": [
     "https://en.wikipedia.org/wiki/Brazilian_Zouk",
-    "https://www.kadularissa.com/online-classes/what-is-samba-de-gafieira/"
+    "https://www.wikidata.org/wiki/Q2735506",
+    "https://pt.wikipedia.org/wiki/Zouk_brasileiro"
   ],
   "state": "researching",
   "video_evidence": [

@@ -1,6 +1,6 @@
 # Ngajat — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the origins & history section; lineage; two or more connections; what to avoid / common mistakes
 
@@ -309,7 +309,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: back, front; tempo progression: full
+Demonstration: views used by most teachers: front, back; tempo progression: full
 Cues: satu dua tiga empat
 
 Sources (2): https://en.wikipedia.org/wiki/Ngajat; https://www.wikidata.org/wiki/Q24937166

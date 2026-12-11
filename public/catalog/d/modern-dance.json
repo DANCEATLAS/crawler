@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "modern-dance",
  "name": "Modern Dance",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -11,10 +11,14 @@
   "slug": "modern-dance",
   "name": "Modern Dance",
   "country": "United States",
+  "country_code": "US",
+  "flag_emoji": "🇺🇸",
   "region": "North America",
-  "tagline": "Early 20th-century America — Isadora Duncan kicked off her shoes and rewrote what bodies could say.",
-  "profile": "Modern dance is a broad genre of western concert or theatrical dance which includes dance styles such as ballet, folk, ethnic, religious, and social dancing; and primarily arose out of Europe and the United States in the late 19th and early 20th centuries. It was considered to have been developed as a rejection of, or rebellion against, classical ballet, and also a way to express social concerns like socioeconomic and cultural factors.",
-  "insight": "Isadora Duncan died in 1927 when her long scarf got tangled in the wheel of a Bugatti convertible.",
+  "family": "stage-contemporary",
+  "era": "c. 1900–present",
+  "tagline": "Bare feet, loose hair, and a radical rejection of classical ballet's strict rules.",
+  "profile": "Modern dance emerged in the late 19th and early 20th centuries in the United States and Europe as a rebellion against the rigid constraints of classical ballet. Pioneers like Isadora Duncan, Loie Fuller, and Martha Graham discarded corsets and pointe shoes in favor of natural movement and emotional expression. Throughout the 20th century, innovators developed distinct technical systems based on breathing, the torso's center, and floor contact. Today, it stands as a global theatrical art form that encompasses diverse somatic and post-modern practices.",
+  "insight": "In 1927, Isadora Duncan died in Nice when her long silk scarf became tangled in the rear wheel of a Bugatti open-top car.",
   "related": [
    "salsa",
    "charleston",
@@ -24,7 +28,15 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Modern_dance",
-   "Source: Modern dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Modern_dance"
+   "Source: Modern dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Modern_dance",
+   "https://www.wikidata.org/wiki/Q850130",
+   "https://de.wikipedia.org/wiki/Modern_Dance",
+   "https://es.wikipedia.org/wiki/Danza_moderna",
+   "https://fr.wikipedia.org/wiki/Danse_moderne",
+   "https://pt.wikipedia.org/wiki/Dança_moderna",
+   "https://ich.unesco.org/en/RL/01858",
+   "https://archive.org/details/smash-hits-1981-04-02",
+   "https://archive.org/details/TheBeginningsOfArt"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Modern_dance",
   "wikidata_qid": "Q850130",
@@ -39,7 +51,7 @@
     "viral_score": 0
    }
   ],
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Appalachian Spring",
@@ -51,6 +63,60 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-11T03:52:10Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Modern dance is a broad genre of western concert or theatrical dance that primarily arose out of Europe and the United States in the late 19th and early 20th centuries. It was developed as a rejection of, or rebellion against, classical ballet, and as a way to express social concerns, socioeconomic factors, and cultural experiences. In the late 19th century, modern dance artists such as Isadora Duncan, Maud Allan, and Loie Fuller pioneered new forms and practices in improvisational or free dance. These dancers disregarded ballet's strict movement vocabulary and stopped wearing corsets and pointe shoes in the search for greater freedom of movement.\n\nThroughout the 20th century, sociopolitical concerns, major historical events, and the development of other art forms contributed to the continued evolution of modern dance. American modern dance is roughly divided into three periods: the Early Modern period (c. 1880–1923), the Central Modern period (c. 1923–1946) where choreographers like Martha Graham, Doris Humphrey, Katherine Dunham, Charles Weidman, and Lester Horton developed distinct training systems, and the Late Modern period (c. 1946–1957) featuring José Limón, Pearl Primus, Merce Cunningham, and Paul Taylor who introduced abstractionism and avant-garde movements.\n\nIn Europe, figures like Mary Wigman in Germany, Émile Jaques-Dalcroze, and Rudolf Laban developed theories of human movement and expression that shaped European expressionist dance. Over subsequent decades, artists continued to transform the medium, paving the way for postmodern and contemporary dance forms. In 2022, the practice of modern dance in Germany was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity, recognizing its role in promoting social cohesion, physical expression, and community building.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1065,
+    "height": 1600,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Carl Van Vechten / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMartha_Graham_Bertram_Ross_1961.jpg",
+    "description": "Martha Graham mit Bertram Ross in Visionary recital, aufgenommen von Carl van Vechten am 27. Juni 1961."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 807,
+    "height": 964,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Raymond Duncan / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIsadora_Duncan_1903.jpg",
+    "description": "Isadora Duncan at Theatre of Dionysus, Athens"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 792,
+    "height": 591,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALaban_and_pupils.jpg",
+    "description": "Rudolf von Laban (1879-1958) in the centre of his pupils."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alvin_Ailey_-_Revelations.jpg/1280px-Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1997,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Knight Foundation / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlvin_Ailey_-_Revelations.jpg",
+    "description": "Alvin Ailey American Dance Theatre performs legendary Alvin Ailey's Revelations in Miami's Adrienne Arsht Center for the Performing Arts."
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": false,
+  "tradition_status": "living",
   "related_slugs": [
    "salsa",
    "charleston",
@@ -59,6 +125,264 @@
    "breaking"
   ]
  },
- "fingerprint": "1d81fa52c772733a",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Modern dance emerged in the late 19th and early 20th centuries in the United States and Europe as a rejection of classical ballet. Increasing industrialization, the rise of a middle class, and the decline of Victorian social strictures fostered a new interest in physical fitness and health, paving the way for a 'new dance'. Early pioneers like Isadora Duncan, Loie Fuller, and Ruth St. Denis broke away from traditional ballet strictures, laying the groundwork for subsequent generations of radical and expressionist choreographers.",
+   "how_it_is_danced": "Dancers perform barefoot, utilizing a flexible torso, articulated pelvis, and core breathing. Techniques such as Martha Graham's contraction and release, fall and recovery, and floor work replace the verticality and pointe work of ballet. The practice encompasses both solo performance and co-creation in small groups, emphasizing emotional expression and direct contact with the floor.",
+   "music_and_instruments": "Music ranges from classical compositions and blues to contemporary soundscapes, percussion, or silence. Early pioneers often sought music that matched emotional intent, while others like Mary Wigman choreographed entirely to the rhythm of footfalls and percussion.",
+   "costume_and_setting": "Costumes departed from traditional tutus and corsets in favor of loose-fitting tunics, flowing silk garments, and bare feet. Stage settings incorporated innovative lighting, such as Loie Fuller's use of gas lighting and colored gels, as well as minimalist or abstract sets.",
+   "occasions_and_meaning": "Modern dance is performed primarily as a theatrical concert art. It was historically used to dramatize economic, social, ethnic, and political crises, and serves as a medium for exploring inner human emotions, psychological tension, and cultural identity.",
+   "notable_figures": "Key figures include Isadora Duncan, Loie Fuller, Ruth St. Denis, Martha Graham, Doris Humphrey, Charles Weidman, Lester Horton, José Limón, Merce Cunningham, Paul Taylor, Alvin Ailey, Mary Wigman, and Rudolf Laban.",
+   "regional_variants": "Regional expressions include American modern dance, German expressionist dance (Ausdruckstanz), and subsequent European developments recognized under UNESCO's cultural heritage framework in Germany.",
+   "lineage": "Traces its lineage from free dance and expressionist roots through the Central and Late Modern periods into postmodern dance, contemporary dance, and dance theater (Tanztheater)."
+  },
+  "teaching": {
+   "basic_steps": [
+    "contraction",
+    "release",
+    "fall and recovery",
+    "free-flowing run and leap"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "solo pieces as well as on co-creation in small groups",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Modern dance is a broad genre of western concert or theatrical dance which includes dance styles such as ballet, folk, ethnic, religious, and social dancing",
+    "source": "https://en.wikipedia.org/wiki/Modern_dance"
+   },
+   {
+    "text": "Isadora Duncan was a predecessor of modern dance with her stress on the center or torso, bare feet, loose hair",
+    "source": "https://en.wikipedia.org/wiki/Modern_dance"
+   },
+   {
+    "text": "Martha Graham developed her own dance technique, Graham technique, that hinged on concepts of contraction and release",
+    "source": "https://en.wikipedia.org/wiki/Modern_dance"
+   },
+   {
+    "text": "In 1946, after studying and performing with Doris Humphrey and Charles Weidman, Limón established his own company",
+    "source": "https://en.wikipedia.org/wiki/Modern_dance"
+   },
+   {
+    "text": "The practice of Modern Dance in Germany is practiced and taught by dancers, choreographers and dance educators of different ages and styles",
+    "source": "https://ich.unesco.org/en/RL/01858"
+   },
+   {
+    "text": "Rough Trade for securing and re-releasing Pere Ubu's classic Modern Dance LP which is worth the price for Non-Alignment Pact alone",
+    "source": "https://archive.org/details/smash-hits-1981-04-02"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Martha Graham Bertram Ross 1961.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Graham_Bertram_Ross_1961.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 1065,
+    "height": 1600,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Carl Van Vechten",
+    "description": "Martha Graham mit Bertram Ross in Visionary recital, aufgenommen von Carl van Vechten am 27. Juni 1961.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMartha_Graham_Bertram_Ross_1961.jpg",
+    "attribution": "Carl Van Vechten / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Isadora Duncan 1903.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Isadora_Duncan_1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 807,
+    "height": 964,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Raymond Duncan",
+    "description": "Isadora Duncan at Theatre of Dionysus, Athens",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AIsadora_Duncan_1903.jpg",
+    "attribution": "Raymond Duncan / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Laban and pupils.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Laban_and_pupils.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 792,
+    "height": 591,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "AnonymousUnknown author",
+    "description": "Rudolf von Laban (1879-1958) in the centre of his pupils.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALaban_and_pupils.jpg",
+    "attribution": "AnonymousUnknown author / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Alvin Ailey - Revelations.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Alvin_Ailey_-_Revelations.jpg/1280px-Alvin_Ailey_-_Revelations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1997,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Knight Foundation",
+    "description": "Alvin Ailey American Dance Theatre performs legendary Alvin Ailey's Revelations in Miami's Adrienne Arsht Center for the Performing Arts.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlvin_Ailey_-_Revelations.jpg",
+    "attribution": "Knight Foundation / Wikimedia Commons / CC BY-SA 2.0"
+   }
+  ],
+  "gaps": [
+   "Detailed musical meters and scores for specific modern dance techniques are not fully captured in general encyclopedic sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "dramatic",
+    "expressive"
+   ],
+   "reference_recordings": [],
+   "sound_description": "not described in sources"
+  },
+  "movement_profile": {
+   "posture": "grounded to the floor with an emphasis on the center or torso",
+   "footwork": "bare feet, skipping, running, jumping, leaping, and abrupt movements",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "flexible torso and spine, articulated pelvis, contraction and release",
+   "formation_and_space": "solo pieces as well as on co-creation in small groups",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [
+    {
+     "name": "contraction and release",
+     "description": "Hinged on the coordination between breathing and movement centered in the torso"
+    }
+   ],
+   "levels_and_jumps": "large leaps, floor work, ground-level contact",
+   "difficulty": "intermediate",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "Kicking Off the Pointe Shoes",
+   "logline": "Explore how early pioneers discarded ballet's corsets to invent a new language of raw human emotion.",
+   "beats": [
+    "Isadora Duncan dancing barefoot in loose tunics",
+    "Loie Fuller manipulating silk and gas lighting on stage",
+    "Martha Graham establishing contraction and release in New York",
+    "Alvin Ailey blending blues and spirituals in Revelations"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Find the center and ground the body",
+     "drills": [
+      "Barefoot floor connection",
+      "Breathing coordination"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "flowing silk fabric",
+    "bare feet on wooden floors",
+    "dramatic lighting casting long shadows"
+   ],
+   "instructor_persona": "A rigorous modern dance educator focused on core breath and floor connection.",
+   "music_cue": "not described in sources"
+  },
+  "connections": [
+   {
+    "name": "classical-ballet",
+    "relation": "influence",
+    "note": "developed as a rejection of or rebellion against classical ballet"
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Seated torso contractions and breath coordination",
+    "standing_version": "Supported center and floor connection work at reduced tempo",
+    "tempo_and_range": "Reduced tempo and range of motion",
+    "counts": "4/4 or free counts",
+    "avoid": [
+     "balance-heavy leaps",
+     "deep knee flexion",
+     "rapid floor drops"
+    ]
+   },
+   "children": {
+    "game_version": "Improvisational animal and nature movement game",
+    "duration_minutes": "15",
+    "counts": "Simple 4-count breathing intervals",
+    "avoid": [
+     "strenuous core contractions",
+     "complex spatial formations"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-11T03:52:10Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "sound",
+    "label": "the instruments and what the music sounds like"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/modern-dance.json"
+ },
+ "fingerprint": "5159f8f753376476",
+ "updated": "2026-12-11"
 }

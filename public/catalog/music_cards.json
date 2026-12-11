@@ -1,11 +1,12 @@
 {
  "contract": "da_music_cards_v1",
  "what_this_is": "The index of the music cards (m/<slug>.json). A card holds what a maker of teaching music must know about one style, point by point, each with its witnesses. held: two witnesses that do not depend on each other. one witness: kept, and waiting for a second. missing: nobody holds it; what_fills_it says what would. Here: for each point, how many dances hold it. Made by rule from the library; nobody listened. The cards are the food of a future tool that makes original teaching music; the tool is not chosen and nothing is made yet.",
- "cards": 789,
- "on_the_starting_line": 148,
+ "cards": 805,
+ "on_the_starting_line": 158,
  "a_first_piece_could_be_asked_for": [
   "bachata-dance",
   "bhangra",
+  "bossa-nova",
   "cumbia-colombia",
   "disco",
   "salsa"
@@ -13,205 +14,205 @@
  "points": {
   "danced_to": {
    "part": "the_music",
-   "held": 39,
-   "one_witness": 47,
-   "missing": 703,
+   "held": 42,
+   "one_witness": 52,
+   "missing": 711,
    "what_fills_it": "which music the dance is danced to, held by two witnesses: the catalogues know none under the dance's own name"
   },
   "tradition": {
    "part": "the_music",
    "held": 0,
-   "one_witness": 781,
+   "one_witness": 797,
    "missing": 8,
    "what_fills_it": "whether the dance is living, revived or historical"
   },
   "belongs_to": {
    "part": "the_music",
    "held": 0,
-   "one_witness": 789,
+   "one_witness": 805,
    "missing": 0,
    "what_fills_it": "the country or people the music belongs to"
   },
   "described": {
    "part": "the_music",
    "held": 0,
-   "one_witness": 672,
-   "missing": 117,
+   "one_witness": 687,
+   "missing": 118,
    "what_fills_it": "how the music sounds, in words"
   },
   "tempo": {
    "part": "time",
    "held": 19,
-   "one_witness": 180,
-   "missing": 590,
+   "one_witness": 186,
+   "missing": 600,
    "what_fills_it": "how fast the music is, by the research and by a measure of a real recording"
   },
   "meter": {
    "part": "time",
    "held": 0,
-   "one_witness": 375,
-   "missing": 414,
+   "one_witness": 386,
+   "missing": 419,
    "what_fills_it": "the meter"
   },
   "counted": {
    "part": "time",
-   "held": 72,
-   "one_witness": 190,
-   "missing": 527,
+   "held": 76,
+   "one_witness": 197,
+   "missing": 532,
    "what_fills_it": "how teachers count the dance aloud, by two teachers"
   },
   "rhythm_cell": {
    "part": "time",
    "held": 0,
-   "one_witness": 484,
-   "missing": 305,
+   "one_witness": 495,
+   "missing": 310,
    "what_fills_it": "the rhythm cell, in words"
   },
   "rhythm_as_a_grid": {
    "part": "time",
    "held": 0,
    "one_witness": 0,
-   "missing": 789,
+   "missing": 805,
    "what_fills_it": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
   },
   "where_the_steps_land": {
    "part": "time",
-   "held": 94,
-   "one_witness": 185,
-   "missing": 510,
+   "held": 100,
+   "one_witness": 194,
+   "missing": 511,
    "what_fills_it": "the counts the steps land on, from a lesson"
   },
   "beat_grids": {
    "part": "time",
    "held": 17,
-   "one_witness": 48,
-   "missing": 724,
+   "one_witness": 49,
+   "missing": 739,
    "what_fills_it": "every beat of a real recording, measured"
   },
   "instruments": {
    "part": "sound",
    "held": 0,
-   "one_witness": 590,
-   "missing": 199,
+   "one_witness": 600,
+   "missing": 205,
    "what_fills_it": "the instruments"
   },
   "voice": {
    "part": "sound",
    "held": 0,
-   "one_witness": 448,
-   "missing": 341,
+   "one_witness": 461,
+   "missing": 344,
    "what_fills_it": "how it is sung, and in which language"
   },
   "key_and_mode": {
    "part": "sound",
    "held": 17,
-   "one_witness": 47,
-   "missing": 725,
+   "one_witness": 48,
+   "missing": 740,
    "what_fills_it": "major or minor, and the keys, measured on real recordings"
   },
   "harmony": {
    "part": "sound",
    "held": 0,
    "one_witness": 0,
-   "missing": 789,
+   "missing": 805,
    "what_fills_it": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
   },
   "feel": {
    "part": "sound",
    "held": 0,
    "one_witness": 0,
-   "missing": 789,
+   "missing": 805,
    "what_fills_it": "straight or swung, and by how much: it can only be measured on sound"
   },
   "form": {
    "part": "form",
    "held": 0,
-   "one_witness": 523,
-   "missing": 266,
+   "one_witness": 536,
+   "missing": 269,
    "what_fills_it": "how a piece unfolds"
   },
   "length": {
    "part": "form",
    "held": 17,
-   "one_witness": 48,
-   "missing": 724,
+   "one_witness": 49,
+   "missing": 739,
    "what_fills_it": "how long real pieces are, measured"
   },
   "songs": {
    "part": "canon",
-   "held": 32,
+   "held": 34,
    "one_witness": 0,
-   "missing": 757,
+   "missing": 771,
    "what_fills_it": "the style's own songs, each held by two witnesses"
   },
   "performers": {
    "part": "canon",
-   "held": 27,
+   "held": 30,
    "one_witness": 0,
-   "missing": 762,
+   "missing": 775,
    "what_fills_it": "the style's performers, by a tag that two works show to mean this music"
   },
   "albums": {
    "part": "canon",
-   "held": 26,
+   "held": 29,
    "one_witness": 0,
-   "missing": 763,
+   "missing": 776,
    "what_fills_it": "the style's albums"
   },
   "recordings": {
    "part": "canon",
-   "held": 98,
-   "one_witness": 102,
-   "missing": 589,
+   "held": 99,
+   "one_witness": 106,
+   "missing": 600,
    "what_fills_it": "recordings with their identifiers, to learn from and to compare with"
   },
   "free_recordings": {
    "part": "canon",
    "held": 0,
    "one_witness": 0,
-   "missing": 789,
+   "missing": 805,
    "what_fills_it": "a recording the mentor may play by itself: candidates were found by licence and nobody has read them"
   },
   "calls": {
    "part": "teaching",
    "held": 4,
-   "one_witness": 261,
-   "missing": 524,
+   "one_witness": 278,
+   "missing": 523,
    "what_fills_it": "the short words teachers call on the beat"
   },
   "own_called_instruction": {
    "part": "teaching",
    "held": 0,
    "one_witness": 0,
-   "missing": 789,
+   "missing": 805,
    "what_fills_it": "whether the dance has its own tradition of called or sung instruction, and its calls: not researched"
   },
   "what_goes_wrong_with_the_music": {
    "part": "teaching",
    "held": 1,
    "one_witness": 24,
-   "missing": 764,
+   "missing": 780,
    "what_fills_it": "what learners get wrong about the timing, from lessons"
   },
   "by_measure": {
    "part": "judgement",
    "held": 19,
-   "one_witness": 71,
-   "missing": 699,
+   "one_witness": 74,
+   "missing": 712,
    "what_fills_it": "something a made piece can be measured against"
   },
   "by_those_who_know": {
    "part": "judgement",
    "held": 0,
    "one_witness": 0,
-   "missing": 789,
+   "missing": 805,
    "what_fills_it": "what the style's own musicians and dancers say must be in the music and must not: not researched"
   },
   "by_listeners": {
    "part": "judgement",
    "held": 0,
    "one_witness": 0,
-   "missing": 789,
+   "missing": 805,
    "what_fills_it": "nobody has listened; learners will"
   }
  },
@@ -219,22 +220,22 @@
   {
    "practice": "counts_and_rhythm",
    "do": "Count out loud or speak the rhythm.",
-   "lessons": 78,
-   "teachers": 84,
+   "lessons": 80,
+   "teachers": 86,
    "learners_said_it_fell_into_place": 12
   },
   {
    "practice": "music_early",
    "do": "Bring in the music early, not only at the end.",
-   "lessons": 59,
-   "teachers": 63,
+   "lessons": 62,
+   "teachers": 66,
    "learners_said_it_fell_into_place": 12
   },
   {
    "practice": "tempo_ramp",
    "do": "Start slow and speed up in steps to full tempo.",
-   "lessons": 39,
-   "teachers": 39,
+   "lessons": 42,
+   "teachers": 42,
    "learners_said_it_fell_into_place": 18
   }
  ],
@@ -251,5 +252,5 @@
   "the music of a sacred or restricted dance",
   "a made piece passed off as a people's own recording: it is labelled as made, and as teaching music, and it names the tradition it learned from"
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

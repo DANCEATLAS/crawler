@@ -1,6 +1,6 @@
 # Western swing — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.85 · 4/4 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.85 · 4/4 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; what to avoid / common mistakes
 
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 31 tutorial(s) of the ballroom-partner family studied · videos studied: 31
+Source: 33 tutorial(s) of the ballroom-partner family studied · videos studied: 33
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: side together side; side close side; slow slow quick quick; triple step; back it up; walk walk; left together left; right together right; guys back right ladies back left; guys step into the side of the girl; guys step back left ladies pivot; guys step forward turning the girl
+Cues: slow slow quick quick; side close side; side together side; triple step; side step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side; weight on the left foot
 
 Sources (6): https://en.wikipedia.org/wiki/Western_swing; https://www.wikidata.org/wiki/Q1730388; https://es.wikipedia.org/wiki/Western_swing; https://fr.wikipedia.org/wiki/Western_swing; https://pt.wikipedia.org/wiki/Western_swing; https://archive.org/details/festivalofameric00fe

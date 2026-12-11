@@ -1,0 +1,127 @@
+{
+ "slug": "samba-brazilian-dance",
+ "qc_at": "2026-12-11T03:54:40Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 10.0,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Samba (Brazilian dance)"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "74"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "162"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "First documented in an 1838 Pernambuco article criticizing the 'samba d'almocrev"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "586"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "4747"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Brazil"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "South America"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": false,
+   "detail": "foundational,crystallized"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "8 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"samba\", \"score\": 1.0, \"via_alias\": \"Samba no p\\u00e9\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon', 'god', 'religious'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 10,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [
+   "Sol da Liberdade"
+  ],
+  "adaptations_safe": true,
+  "overall": 10,
+  "verdict": "publish",
+  "notes": "The profile is exceptionally well-researched, accurate, and respectful. It correctly distinguishes between the various regional and social forms of samba. The album 'Sol da Liberdade' is flagged as it is a pop/MPB album by Daniela Mercury, not a central ethnographic or traditional recording of the dance's music."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "samba",
+  "score": 1.0,
+  "via_alias": "Samba no pé"
+ },
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "not_duplicate",
+  "banned_phrasing",
+  "judge_score=10.0"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-11T02:59:00Z"
+}

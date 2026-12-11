@@ -2,7 +2,7 @@
  "slug": "eisa",
  "name": "Eisa",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:09Z",
+ "built_at": "2026-12-11T04:48:50Z",
  "researched_at": "2026-12-10T01:12:42Z",
  "qc_score": 9.5,
  "status": "withheld-chapters",
@@ -376,40 +376,48 @@
   ]
  },
  "teaching_formula": {
-  "source": "249 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 249,
-  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
-  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7 / se-no / ton-ton",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front, side",
+   "tempo progression: slow → full"
   ],
   "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1 2 3 4",
-   "hop back",
-   "let's go",
-   "5-6-7-8",
-   "1-2-3-4-5-6-7-8",
-   "putar",
-   "1 2 3 4 5 6",
-   "step by step",
-   "kanan",
-   "kiri"
+   "say the count before the move",
+   "name the body part, then the direction",
+   "one correction at a time"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "context",
    "full_demo",
-   "breakdown",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "breakdown"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Basic Stance & Drum Hold",
+    "counts": "",
+    "description": "Hold bachi in right hand and drum in left hand, left foot forward with bent knees."
+   },
+   {
+    "name": "Drum Hit with Sit Down",
+    "counts": "1 to 7",
+    "description": "Tap drum 7 times, sitting sideways on the 7th count."
+   },
+   {
+    "name": "High-Stepping Drum Hits",
+    "counts": "ton-ton",
+    "description": "Lift legs high while striking the drum twice."
+   },
+   {
+    "name": "Arm Circle",
+    "counts": "1 to 7",
+    "description": "Circle arms wide on count 7 instead of sitting."
+   }
+  ]
  },
  "gaps": [
   "a verified recording to listen to",
@@ -423,6 +431,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "4b42c4273e37cb404ce8efe49df2554ecfc0a1085445df955bba56a63c846a5a",
+ "input_fingerprint": "20825b3da8679b788f86f57437f3b845ecdc8ac1f4537090ecf4a2b7db661e3b",
  "hero_checked": null
 }

@@ -94,6 +94,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "O_AXXWbtkUA",
+    "title": "🇬🇩 LET'S LEARN THE BELE DANCE! American Couple Reacts \"The Bèlè Dance From Pure Grenada\"",
+    "channel": "The Demouchets REACT",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "kompa",
    "son-cubano",
@@ -444,6 +457,47 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "sROf-rV7xPE",
+   "url": "https://www.youtube.com/watch?v=sROf-rV7xPE",
+   "title": "Traditional Bèlè Dance Class for Grenada’s 50th Independence in 2024",
+   "channel": "Jab in Shape",
+   "analysed_on": "2026-12-11",
+   "level": "mixed",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "music_practice",
+     "note": "Group dances together to live drumming and singing."
+    }
+   ],
+   "teacher_style": "The instructor leads the group through a continuous dance practice, incorporating singing and cultural elements. The teacher encourages participation and celebratory energy while keeping the group together.",
+   "distinctive_method": "Immersive group practice accompanied by live drumming and vocal call-and-response.",
+   "what_works": [
+    "Group energy and live music accompaniment."
+   ],
+   "what_hinders": [
+    "No technical breakdown or step-by-step instruction given in the clip."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Group of dancers in traditional skirts moving in synchronization inside a studio.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork details due to wide shot",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -506,6 +560,6 @@
   "polished": false,
   "file": "episodes/bele.json"
  },
- "fingerprint": "81b5773d0c3f6684",
- "updated": "2026-12-10"
+ "fingerprint": "63fa4cb32f1b4b75",
+ "updated": "2026-12-11"
 }

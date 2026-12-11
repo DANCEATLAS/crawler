@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "marinera",
  "name": "Marinera",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -11,7 +11,10 @@
   "slug": "marinera",
   "name": "Marinera",
   "country": "Peru",
+  "country_code": "PE",
+  "flag_emoji": "🇵🇪",
   "region": "South America",
+  "family": "latin-caribbean",
   "era": "1986",
   "tagline": "Peru — handkerchief courtship dance renamed in 1879 to honor the Navy after Chile invaded during the War of the Pacific.",
   "profile": "Marinera is a partner dance that originated along the coastal regions of Peru, using handkerchiefs as props. The dance is a re-enactment of an ancient Mochic dance, modernised with a mix of Spanish contradanza and Andean zamacueca, and is a stylized reenactment of a courtship, showing a blend of the different cultures of Peru. The dance has gained recognition throughout South America and is known as the most prominent traditional dance of Peru. The city of Trujillo has been recognized as the national birthplace of the marinera since 1986.",
@@ -23,7 +26,8 @@
    "Marinera limeña",
    "Cumbia",
    "Resolución Suprema Nº 022-86-ED",
-   "American Anthropologist"
+   "American Anthropologist",
+   "Marinera Serrana"
   ],
   "related": [
    "son-cubano",
@@ -34,7 +38,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Marinera",
-   "Source: Marinera on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Marinera"
+   "Source: Marinera on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Marinera",
+   "https://www.wikidata.org/wiki/Q222445",
+   "https://es.wikipedia.org/wiki/Marinera",
+   "https://fr.wikipedia.org/wiki/Marinera",
+   "https://pt.wikipedia.org/wiki/Marinera",
+   "https://de.wikipedia.org/wiki/Marinera"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Marinera",
   "wikidata_qid": "Q222445",
@@ -102,6 +111,26 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-11T03:40:49Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Marinera is a vibrant living tradition deeply embedded in the cultural fabric of Peru, uniting diverse historical strands of Spanish, African, Moorish, and Indigenous heritages. Tracing its lineage back to the colonial-era zamacueca—and potentially further to ancient forms of rest depicted in pre-Columbian huacos—the dance underwent a significant national renaming in March 1879. Writer Abelardo Gamarra, known as 'el Tunante', renamed the dance from 'chilena' to 'marinera' to honor the Peruvian Navy during the War of the Pacific. On January 30, 1986, the choreography and musical forms of the marinera across all regional variants were formally declared Patrimonio Cultural de la Nación by the National Institute of Culture of Peru.\n\nThe execution of the dance varies markedly by geography, yielding three primary styles: the Marinera Limeña, the Marinera Norteña, and the Marinera Serrana. The Limeña style, rooted in the capital, unfolds as an elegant, salon-based contrapunto featuring precise footwork, subtle body movements, and structured suites including the resbalosa and fugas, accompanied by guitars and the cajón. In stark contrast, the Marinera Norteña originating from northern coastal hubs like Trujillo presents an energetic, flirtatious dialogue where male dancers wear polished shoes and traditional chalan attire, while female dancers perform entirely barefoot. This northern tradition demands immense physical sacrifice; practitioners train by walking barefoot on rough terrain and hot pavement to build resilient soles capable of withstanding extreme conditions without faltering.\n\nThe musical foundation of the dance incorporates instruments such as the cajón, guitars, clarinets, drums, and bugles, creating a driving rhythmic pulse that underscores the flirtatious push-and-pull between partners. Throughout the performance, the couple never physically touches until the final moments, maintaining eye contact while orchestrating intricate figures with their handheld handkerchiefs. Celebrated through grand annual competitions such as the National Marinera Festival held in Trujillo and commemorated nationally every October 7, the tradition endures as a profound expression of historical resilience, regional pride, and artistic mastery.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Marinera_dance_with_Peruvian_Paso_horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Marinera_dance_with_Peruvian_Paso_horse.jpg/1280px-Marinera_dance_with_Peruvian_Paso_horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3088,
+    "height": 2316,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Tomas Sobek / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMarinera_dance_with_Peruvian_Paso_horse.jpg",
+    "description": "Marinera dance with Peruvian Paso horse, Casa Hacienda Los Ficus, Valle de Lurín (Lurín Valley), Lima, Peru"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -128,6 +157,238 @@
    "mambo",
    "cha-cha-cha"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The origins of the marinera trace back to Spanish, Moorish, Andean, and Romani rhythmic influences, evolving primarily from the colonial-era zamacueca. Historian Rómulo Cúneo y Vidal suggested ties to ancient Peruvian dances of rest depicted in pre-Columbian huacos. Formerly known by various regional names including 'chilena', the dance was officially rebaptized as 'marinera' in March 1879 by Abelardo Gamarra ('el Tunante') in honor of the Peruvian Navy. On January 30, 1986, it became the first dance declared Patrimonio Cultural de la Nación by the Peruvian State.",
+   "how_it_is_danced": "The dance is performed in pairs as a stylized re-enactment of courtship where partners use white handkerchiefs as props and do not touch for the majority of the performance. Male dancers wear shoes while female dancers in the northern variant must perform barefoot, executing rapid zapateo and turns while maintaining an expressive, flirting dialogue with their partner.",
+   "music_and_instruments": "The dance is traditionally accompanied by instruments including the cajón, guitars, clarinets, drums, and bugles. In Lima, it is performed with guitars and the cajón during contrapunto sessions, while northern presentations frequently employ a full brass band and percussion ensemble.",
+   "costume_and_setting": "Female dancers in the Marinera Limeña wear elegant, sleeved dresses of silk or satin reaching the ankles with subtle ruffles and low-heeled shoes. In the Marinera Norteña, women wear traditional rural northern dresses barefoot, while men dress as chalanes with cotton ponchos, wide-brimmed straw hats, or white drill suits with glossy black shoes.",
+   "occasions_and_meaning": "The marinera is performed during national celebrations, anniversary festivals, and competitive events such as the National Marinera Festival held annually in Trujillo. It serves as a living emblem of Peruvian cultural synthesis, national pride, and romantic courtship.",
+   "notable_figures": "Key historical figures include Abelardo Gamarra ('el Tunante') who named the dance, composer José Alvarado (Alvaradito), musician Rosa Mercedes Ayarza de Morales who transcribed early scores like 'La Concheperla', and Augusto Áscuez Villanueva, a principal interpreter whose birthdate marks the National Marinera Day.",
+   "regional_variants": "The three primary variations are the Marinera Limeña (salon-style, elegant, featuring contrapunto and resbalosa), the Marinera Norteña (quick-paced northern coast style with barefoot female dancers), and the Marinera Serrana (highland style characterized by a slower movement and minor tone followed by a fuga de huayno).",
+   "lineage": "The marinera descends directly from the colonial zamacueca and shares roots with the jota aragonesa and historic ballroom forms, subsequently influencing related regional partner dances across South America."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Handkerchief waving and introductory spacing between partners",
+    "Circular progression and turning around the partner",
+    "Zapateo and short virtuoso footwork steps by male and female dancers",
+    "Final approach and symbolic union"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Partner couple facing each other, maintaining separation with handheld handkerchiefs",
+   "level_notes": "Begins with basic posture and handkerchief manipulation, progressing to intense footwork and regional stylistic execution."
+  },
+  "claims": [
+   {
+    "text": "The dance was formally renamed Marinera in 1879 in honor of the Peruvian navy during the War of the Pacific.",
+    "source": "https://en.wikipedia.org/wiki/Marinera"
+   },
+   {
+    "text": "Marinera and its regional variants were declared Cultural Heritage of the Nation by the Peruvian State in January 1986.",
+    "source": "https://es.wikipedia.org/wiki/Marinera"
+   },
+   {
+    "text": "In the Marinera Norteña, male dancers wear shoes while female dancers must perform barefoot.",
+    "source": "https://en.wikipedia.org/wiki/Marinera"
+   },
+   {
+    "text": "The dance is traditionally accompanied by instruments including the cajón, clarinets, guitars, drums, and bugles.",
+    "source": "https://en.wikipedia.org/wiki/Marinera"
+   },
+   {
+    "text": "The ancestry of the marinera is traced back to the zamacueca as its traditional ancestor on the Peruvian coast.",
+    "source": "https://fr.wikipedia.org/wiki/Marinera"
+   },
+   {
+    "text": "The Congress of the Republic of Peru established October 7 as the official National Day of the Marinera.",
+    "source": "https://pt.wikipedia.org/wiki/Marinera"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Marinera dance with Peruvian Paso horse.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Marinera_dance_with_Peruvian_Paso_horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Marinera_dance_with_Peruvian_Paso_horse.jpg/1280px-Marinera_dance_with_Peruvian_Paso_horse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3088,
+    "height": 2316,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Tomas Sobek",
+    "description": "Marinera dance with Peruvian Paso horse, Casa Hacienda Los Ficus, Valle de Lurín (Lurín Valley), Lima, Peru",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMarinera_dance_with_Peruvian_Paso_horse.jpg",
+    "attribution": "Tomas Sobek / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Precise musical meter and tempo BPM values are not explicitly stated across the primary sources.",
+   "Detailed step-by-step choreographic footwork counts are not described in the source texts."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "cajón",
+    "guitars",
+    "clarinets",
+    "drums",
+    "bugles"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "elegant",
+    "lively",
+    "courtship",
+    "festive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "La Concheperla",
+     "artist": "Abelardo Gamarra and José Alvarado"
+    }
+   ],
+   "sound_description": "A rhythmic ensemble driven by the percussive snap of the cajón, strummed Spanish guitars, and soaring clarinets or brass band instrumentation, carrying a celebratory and conversational mood."
+  },
+  "movement_profile": {
+   "posture": "Upright, elegant posture with engaged torso, shoulders back, and one hand raising a handkerchief overhead.",
+   "footwork": "Zapateo (percussive foot strikes) combined with short, intricate steps; women dance barefoot in the northern variant while men wear shoes.",
+   "arms_and_hands": "One hand continuously waves and flutters a white handkerchief while the other hand manages costume skirts or waist alignment.",
+   "hips_and_torso": "Controlled, swaying hip and torso movements that emphasize feminine grace and masculine gallantry during the courtship chase.",
+   "formation_and_space": "Couples start separated by two to three meters, circling and turning around each other in a dynamic spatial dialogue.",
+   "partnering": "Non-contact courtship dance where partners circle, lock gazes, and flirt without touching until permitted near the conclusion.",
+   "tempo_feel": "Vibrant and agile in northern variants, more slow-paced and cadenced in Lima salon styles.",
+   "signature_moves": [
+    {
+     "name": "The Courtship Circle",
+     "description": "Partners trace circular paths around one another while twirling handkerchiefs to signal playful pursuit."
+    },
+    {
+     "name": "Zapateo Footwork",
+     "description": "Rhythmic, percussive foot-striking executed against the ground to showcase technical mastery and stamina."
+    }
+   ],
+   "levels_and_jumps": "Ground-level footwork and turning with no elevated acrobatics or jumps.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Scorched Soles and Handkerchiefs",
+   "logline": "Explore Peru's national courtship dance, where barefoot heroines and gallant partners duel in rhythm.",
+   "beats": [
+    "Introduction to the coastal origins and the historic renaming of the dance in 1879.",
+    "Demonstration of the cajón and guitar instrumentation driving the rhythm.",
+    "Close-up on the traditional chalan attire and the mandatory barefoot preparation of northern dancers.",
+    "Breakdown of the handkerchief courtship interaction and non-contact spatial circles.",
+    "Overview of regional variations from Lima's salon elegance to Trujillo's energetic open-air festival."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master basic posture and handkerchief manipulation.",
+     "drills": [
+      "Handkerchief wrist rotation exercises",
+      "Basic weight shifts facing a partner",
+      "Maintaining eye contact while walking in circles"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Integrate basic footwork and spacing.",
+     "drills": [
+      "Introduction to simple step-turns",
+      "Spatial pacing and distancing drills",
+      "Upper body and arm coordination"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Execute zapateo patterns and stylistic expression.",
+     "drills": [
+      "Rhythmic foot-striking drills",
+      "Expressive flirting and coquettish posture integration",
+      "Full-speed regional variant simulation"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "White handkerchiefs fluttering against blue coastal skies",
+    "The polished black shoe of the male dancer stepping alongside the bare sole of the female partner",
+    "Traditional woven cotton ponchos and wide-brimmed straw hats"
+   ],
+   "instructor_persona": "A seasoned Peruvian dance master rooted in coastal tradition, demanding discipline, posture, and cultural reverence.",
+   "music_cue": "An opening drum roll followed by crisp acoustic guitar strumming and the sharp slap of the cajón."
+  },
+  "connections": [
+   {
+    "name": "Zamacueca",
+    "relation": "parent",
+    "note": "The primary historical ancestor from which the marinera evolved during the colonial era."
+   },
+   {
+    "name": "Tondero",
+    "relation": "sibling",
+    "note": "A related rustically performed musical and dance genre from northern Peru sharing cultural roots."
+   },
+   {
+    "name": "Cueca",
+    "relation": "variant",
+    "note": "South American sister dance sharing a common origin in the zamacueca."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position.",
+    "standing_version": "Supported stepping without deep knee bends or fast turns, keeping the pace reduced.",
+    "tempo_and_range": "Reduced tempo and minimized spatial range to protect joints and balance.",
+    "counts": "Counted in steady, slow measures without rapid foot strikes.",
+    "avoid": [
+     "balance challenges",
+     "fast turns",
+     "zapateo foot strikes",
+     "barefoot hot pavement exposure"
+    ]
+   },
+   "children": {
+    "game_version": "A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking.",
+    "duration_minutes": "3",
+    "counts": "Simplified steady beats focusing on matching a partner's direction.",
+    "avoid": [
+     "intense physical conditioning drills",
+     "barefoot training on rough or hot surfaces",
+     "complex competitive footwork"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-11T03:40:49Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -191,6 +452,15 @@
    }
   }
  ],
- "fingerprint": "222f23e010725ebc",
- "updated": "2026-11-29"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/marinera.json"
+ },
+ "fingerprint": "719d555924db0929",
+ "updated": "2026-12-11"
 }

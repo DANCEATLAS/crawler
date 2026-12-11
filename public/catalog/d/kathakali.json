@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kathakali",
  "name": "Kathakali",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,7 +12,9 @@
   "name": "Kathakali",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "South Asia",
+  "family": "classical-court",
   "era": "17th century (evolved from Kutiyattam and Krishnanattam)",
   "tagline": "Kerala's grand masked dance-drama of gods and demons",
   "profile": "Kathakali ('story-play') is a classical dance-drama of Kerala and one of the most complex forms of Indian theatre, native to the Malayalam-speaking region (Wikipedia). It enacts verses (Attakatha) drawn from the Ramayana, Mahabharata and Puranas, using the navarasa facial expressions of the Natya Shastra, an elaborate hand-gesture system, vivid stylized makeup and large costumes (Kerala Tourism). It evolved in the 17th century from earlier traditions such as Kutiyattam and Krishnanattam and incorporates footwork from the Kalaripayattu martial art; performances are accompanied by Chenda and Maddalam drums and sopanam-style singing (Wikipedia).",
@@ -20,7 +22,8 @@
   "aliases": [
    "Story play",
    "Katha kali",
-   "Kathakali"
+   "Kathakali",
+   "Ramanattam"
   ],
   "related": [
    "Kutiyattam",
@@ -30,7 +33,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Kathakali",
-   "https://www.keralatourism.org/artforms/kathakali-kerala-theatre/15/"
+   "https://www.keralatourism.org/artforms/kathakali-kerala-theatre/15/",
+   "https://www.wikidata.org/wiki/Q839500",
+   "https://es.wikipedia.org/wiki/Kathakali",
+   "https://fr.wikipedia.org/wiki/Kathakali",
+   "https://de.wikipedia.org/wiki/Kathakali",
+   "https://it.wikipedia.org/wiki/Kathakali",
+   "https://archive.org/details/kathakalidance00cent"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kathakali",
   "wikidata_qid": "Q839500",
@@ -137,11 +146,359 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-11T03:43:47Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Kathakali, which translates literally to 'story-play', is one of the most complex and physically demanding forms of Indian theatre. Native to the Malayalam-speaking state of Kerala, it evolved from earlier ritual arts such as Kutiyattam and Krishnanattam. A defining moment in its history occurred when the Raja of Kottarakkara, allegedly denied a performance by the Zamorin of Calicut’s Krishnanattam troupe, created Ramanattam—the direct precursor to Kathakali. Over centuries, it moved from royal courts to temple festivals, eventually becoming a global symbol of Indian classical art through institutions like the Kerala Kalamandalam.\n\nHow it is danced is a feat of extreme physical discipline. The dancer’s body is trained to maintain a wide, square-like stance with the weight on the outer edges of the feet, a posture influenced by the martial art Kalaripayattu. Communication is entirely non-verbal for the actor; while vocalists sing the dialogue (Pada) and narrative verses (Sloka) in the background, the dancer translates every word into hand gestures called mudras and every emotion into facial movements. The training is so rigorous that masters can control individual facial muscles, sometimes laughing with only one side of the face.\n\nMusic and instruments provide the rhythmic heartbeat of the performance. The ensemble typically includes the Chenda (a vertical cylindrical drum), the Maddalam (a horizontal barrel drum), and sometimes the Idakka (an hourglass-shaped drum). The vocal style, known as Sopanam, is based on Vedic hymns and Carnatic ragas, delivered in Sanskritized Malayalam. This separation of roles—where the dancer focuses solely on movement and the singer on the text—is a key distinction that allowed Kathakali to reach its high level of choreographic specialization.\n\nCostume and setting are perhaps the most recognizable aspects of the art. The makeup (Chutti) is a ritual in itself, taking several hours to apply using rice paste and natural pigments. Characters are color-coded by their inner nature (Gunas): Pachcha (green) for noble heroes like Rama or Krishna, Kathi (knife) for arrogant villains with green faces and red streaks, and Kari (black) for forest-dwellers or demonesses. These performances traditionally took place outdoors under the yellow glow of a large oil lamp (Kalivilakku), which served as the focal point for the actors' expressions.\n\nOccasions and meaning are rooted in the eternal struggle between good and evil. Traditionally, a Kathakali performance began at dusk and lasted until the first light of dawn, often culminating in the dramatic slaying of a demon character. While historically a male-dominated tradition where men played all female roles (Minukku), modern troupes have welcomed women and adapted universal stories, including works by Shakespeare and Goethe, ensuring the tradition remains a living, evolving dialogue between the ancient and the contemporary.",
+  "album_candidates": [
+   {
+    "title": "Kathakali Music: Nalacharitham",
+    "artist": "Kalamandalam Unnikrishna Kurup",
+    "source": "https://fr.wikipedia.org/wiki/Kathakali",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mani_Madhava_Chakyar-Sringara-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mani_Madhava_Chakyar-Sringara-new.jpg/1280px-Mani_Madhava_Chakyar-Sringara-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1728,
+    "height": 1906,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "Original uploaded by: Sreekanthv / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMani_Madhava_Chakyar-Sringara-new.jpg",
+    "description": "Sringāra Rasa: Rasa-Abhinaya by all time great Rasa-Abhinaya maestro (late) Guru Nātyāchārya Vidūshakaratnam Padma Shri Māni Mādhava Chākyār at the age of 89. Shri.Chakyar's residence at Killikkurussimangalam"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Maddalam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Maddalam.jpg/1280px-Maddalam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4752,
+    "height": 3168,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "നിരക്ഷരൻ / Wikimedia Commons / CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaddalam.jpg",
+    "description": "maddalam - musical instrument"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kathakali_-Play_with_Kaurava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kathakali_-Play_with_Kaurava.jpg/1280px-Kathakali_-Play_with_Kaurava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1850,
+    "height": 1192,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Bhoomi at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathakali_-Play_with_Kaurava.jpg",
+    "description": "കൗരവ-പാണ്ഡവർ ചൂതുകളിയിൽ"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chenda_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chenda_1.JPG/1280px-Chenda_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Sivahari / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChenda_1.JPG",
+    "description": "chenda 1"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kalamandalam_k_g_vasudevan_nair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kalamandalam_k_g_vasudevan_nair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 954,
+    "height": 636,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Kathakalifans / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKalamandalam_k_g_vasudevan_nair.jpg",
+    "description": "the versatile kathakali artist sri kalamandalam k g vasudevan nair"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Kathakali_BNC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kathakali_BNC.jpg/1280px-Kathakali_BNC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2600,
+    "height": 3925,
+    "license": "GFDL 1.2",
+    "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "attribution": "Prathyush Thomas / Wikimedia Commons / GFDL 1.2",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathakali_BNC.jpg",
+    "description": "Kathakali"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Sree_Rama_Pattabhishekam_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sree_Rama_Pattabhishekam_Kathakali.jpg/1280px-Sree_Rama_Pattabhishekam_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1070,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "AdvaithNair / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASree_Rama_Pattabhishekam_Kathakali.jpg",
+    "description": "A Kathakali interpretation of the Paṭṭābhiṣēkaṃ of Śrī Rāma"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/MINUKKA%2C_the_feminine_character_of_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/MINUKKA%2C_the_feminine_character_of_Kathakali.jpg/1280px-MINUKKA%2C_the_feminine_character_of_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3544,
+    "height": 4248,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMINUKKA%2C_the_feminine_character_of_Kathakali.jpg",
+    "description": "Kathakali is a traditional form of Indian Classical Dance, and one of the most complex forms of Indian theatre. It is native to the Malayalam-speaking state of Kerala and is almost entirely practiced by the Malayali people and is officially recognized by UNESCO as a Masterpiece of the Oral and Intangible Heritage of Humanity. Minukku (often referred to as Minukka) is one of the main makeup categor"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Traditionally performed in temple compounds (Kuttampalam) as a ritual offering; involves specific preliminary abstract dances (Thodayam) performed behind a curtain.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "krishnanattam",
    "mohiniyattam"
   ]
  },
- "fingerprint": "af403c24d49fac5e",
- "updated": "2026-11-26"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Kathakali emerged as a distinct genre in the 16th and 17th centuries in Kerala, though its roots in temple arts like Krishnanattam and Kutiyattam date back to the 1st millennium CE. It was historically performed in royal courts and temple festivals, earning it the title of 'suvarna' or golden art form.",
+   "how_it_is_danced": "The dance uses a square and rectangular basic position with weight on the outer feet. It employs 24 main mudras (hand signs) and nine facial expressions (navarasas). Actors use specialized muscle control to express emotions like Sringara (love) and Raudra (anger) without speaking.",
+   "music_and_instruments": "Performances are accompanied by the Chenda, Maddalam, and Idakka drums. Vocalists sing in the Sopanam style, using Sanskritized Malayalam to deliver the 'Attakatha' (enacted story) verses while the dancers perform.",
+   "costume_and_setting": "Costumes include elaborate head dresses (kireedam), vests, and vividly painted faces. Makeup types include Pachcha (green for heroes), Kathi (green with red for villains), and Kari (black for demons). Performances traditionally occur in front of a large oil lamp called a Kalivilakku.",
+   "occasions_and_meaning": "The dance symbolizes the fight between good and evil, drawing themes from the Puranas and Hindu epics. Traditionally performed all night at temple festivals, it serves as both a spiritual ritual and a public dramatization of sacred texts.",
+   "notable_figures": "Key figures include the poet Vallathol Narayana Menon, who founded the Kerala Kalamandalam in 1930, and legendary performers like Kalamandalam Gopi, Ramankutty Nair, and Kottakkal Sivaraman.",
+   "regional_variants": "While standardized by the Kerala Kalamandalam, historical schools include the Vettathu, Kalladikkodan, and Kaplingadu styles, which differed in their emphasis on ritual and acting perfection.",
+   "lineage": "Directly descended from Ramanattam and Krishnanattam; shares architectural and theoretical roots with Kutiyattam, the oldest surviving Sanskrit theatre form."
+  },
+  "claims": [
+   {
+    "text": "Kathakali is native to the Malayalam-speaking state of Kerala and practiced by the Malayali people.",
+    "source": "https://en.wikipedia.org/wiki/Kathakali"
+   },
+   {
+    "text": "The dance uses 24 main mudras and nine facial expressions called Navarasas.",
+    "source": "https://en.wikipedia.org/wiki/Kathakali"
+   },
+   {
+    "text": "The training is physically demanding and incorporates methods from the martial art Kalaripayatt.",
+    "source": "https://fr.wikipedia.org/wiki/Kathakali"
+   },
+   {
+    "text": "Noble characters like Krishna or Rama are depicted with green (Pachcha) makeup.",
+    "source": "https://en.wikipedia.org/wiki/Kathakali"
+   },
+   {
+    "text": "The dance evolved from earlier forms like Krishnanattam and Ramanattam.",
+    "source": "https://fr.wikipedia.org/wiki/Kathakali"
+   },
+   {
+    "text": "Performances traditionally last all night, from dusk until dawn.",
+    "source": "https://de.wikipedia.org/wiki/Kathakali"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Mani Madhava Chakyar-Sringara-new.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mani_Madhava_Chakyar-Sringara-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mani_Madhava_Chakyar-Sringara-new.jpg/1280px-Mani_Madhava_Chakyar-Sringara-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1728,
+    "height": 1906,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Original uploaded by: Sreekanthv",
+    "description": "Sringāra Rasa: Rasa-Abhinaya by all time great Rasa-Abhinaya maestro (late) Guru Nātyāchārya Vidūshakaratnam Padma Shri Māni Mādhava Chākyār at the age of 89. Shri.Chakyar's residence at Killikkurussimangalam",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMani_Madhava_Chakyar-Sringara-new.jpg",
+    "attribution": "Original uploaded by: Sreekanthv / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Maddalam.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Maddalam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Maddalam.jpg/1280px-Maddalam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4752,
+    "height": 3168,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "നിരക്ഷരൻ",
+    "description": "maddalam - musical instrument",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaddalam.jpg",
+    "attribution": "നിരക്ഷരൻ / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Kathakali -Play with Kaurava.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kathakali_-Play_with_Kaurava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kathakali_-Play_with_Kaurava.jpg/1280px-Kathakali_-Play_with_Kaurava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1850,
+    "height": 1192,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Bhoomi at Malayalam Wikipedia",
+    "description": "കൗരവ-പാണ്ഡവർ ചൂതുകളിയിൽ",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathakali_-Play_with_Kaurava.jpg",
+    "attribution": "Bhoomi at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Chenda 1.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chenda_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chenda_1.JPG/1280px-Chenda_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3648,
+    "height": 2736,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Sivahari",
+    "description": "chenda 1",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChenda_1.JPG",
+    "attribution": "Sivahari / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Kalamandalam k g vasudevan nair.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kalamandalam_k_g_vasudevan_nair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kalamandalam_k_g_vasudevan_nair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 954,
+    "height": 636,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Kathakalifans",
+    "description": "the versatile kathakali artist sri kalamandalam k g vasudevan nair",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKalamandalam_k_g_vasudevan_nair.jpg",
+    "attribution": "Kathakalifans / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Kathakali BNC.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Kathakali_BNC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kathakali_BNC.jpg/1280px-Kathakali_BNC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2600,
+    "height": 3925,
+    "license": "GFDL 1.2",
+    "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "artist": "Prathyush Thomas",
+    "description": "Kathakali",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathakali_BNC.jpg",
+    "attribution": "Prathyush Thomas / Wikimedia Commons / GFDL 1.2"
+   },
+   {
+    "title": "File:Sree Rama Pattabhishekam Kathakali.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Sree_Rama_Pattabhishekam_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sree_Rama_Pattabhishekam_Kathakali.jpg/1280px-Sree_Rama_Pattabhishekam_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 2048,
+    "height": 1070,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AdvaithNair",
+    "description": "A Kathakali interpretation of the Paṭṭābhiṣēkaṃ of Śrī Rāma",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASree_Rama_Pattabhishekam_Kathakali.jpg",
+    "attribution": "AdvaithNair / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:MINUKKA, the feminine character of Kathakali.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/MINUKKA%2C_the_feminine_character_of_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/MINUKKA%2C_the_feminine_character_of_Kathakali.jpg/1280px-MINUKKA%2C_the_feminine_character_of_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3544,
+    "height": 4248,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Shagil Kannur",
+    "description": "Kathakali is a traditional form of Indian Classical Dance, and one of the most complex forms of Indian theatre. It is native to the Malayalam-speaking state of Kerala and is almost entirely practiced by the Malayali people and is officially recognized by UNESCO as a Masterpiece of the Oral and Intangible Heritage of Humanity. Minukku (often referred to as Minukka) is one of the main makeup categor",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMINUKKA%2C_the_feminine_character_of_Kathakali.jpg",
+    "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Variable (slow narrative to fast battle sequences)",
+   "meter": "Various talas (Chempata, Atantha, Muri-atantha)",
+   "rhythm_pattern": "Syncopated drumming on Chenda and Maddalam",
+   "instruments": [
+    "Chenda",
+    "Maddalam",
+    "Idakka",
+    "Chengila (gong)",
+    "Elathalam (cymbals)"
+   ],
+   "vocal_style": "Sopanam (slow, rhythmic, emotive singing)",
+   "musical_form": "Alternation between Sloka (narrative) and Pada (dialogue)",
+   "mood_keywords": [
+    "epic",
+    "dramatic",
+    "rhythmic",
+    "devotional"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Kalamandalam Neelakantan Nambisan (Sopanam style)",
+     "artist": "Kalamandalam Neelakantan Nambisan"
+    }
+   ],
+   "sound_description": "A powerful wall of percussion from the Chenda and Maddalam supports high-pitched, soaring vocal melodies that stretch syllables to match the dancer's elaborate gestures."
+  },
+  "episode_brief": {
+   "title_hook": "The Silent Scream of the Gods",
+   "logline": "Witness the transformation of a man into a green-faced deity through a 400-year-old ritual of paint, percussion, and precision.",
+   "beats": [
+    "The 4-hour makeup ritual (Chutti) in the dressing room.",
+    "Lighting the Kalivilakku oil lamp as the sun sets.",
+    "The thunderous 'Kelikottu' drumming to announce the play.",
+    "The Tiranokku: a demon character peeking over the curtain.",
+    "A close-up of the eyes performing the Navarasas.",
+    "The climactic battle between Bhima and Dushasana.",
+    "The final prayer as the sun rises."
+   ],
+   "visual_motifs": [
+    "The flickering flame of the oil lamp",
+    "The white paper ridges (Chutti) on the jawline",
+    "The massive circular kireedam (headgear)",
+    "The red seed (Chundappoo) used to redden the eyes"
+   ],
+   "music_cue": "The heavy, resonant thud of the Maddalam followed by the sharp, piercing crack of the Chenda."
+  },
+  "connections": [
+   {
+    "name": "Kalaripayattu",
+    "relation": "influence",
+    "note": "Provides the athletic foundation and leg exercises for Kathakali."
+   },
+   {
+    "name": "Kutiyattam",
+    "relation": "parent",
+    "note": "The ancient Sanskrit theatre from which Kathakali inherited its makeup and stagecraft."
+   },
+   {
+    "name": "Mohiniyattam",
+    "relation": "sibling",
+    "note": "The feminine counterpart to Kathakali's masculine (Tandava) energy."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-11T03:43:47Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   }
+  ]
+ },
+ "teaching_withheld": "Traditionally performed in temple compounds (Kuttampalam) as a ritual offering; involves specific preliminary abstract dances (Thodayam) performed behind a curtain.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 3,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/kathakali.json"
+ },
+ "fingerprint": "efec7284c788b455",
+ "updated": "2026-12-11"
 }

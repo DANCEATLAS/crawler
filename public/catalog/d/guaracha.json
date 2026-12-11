@@ -41,34 +41,27 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Guaracha",
   "wikidata_qid": "Q1552806",
   "unesco": false,
-  "hero_video_youtube_id": "vN7rZukLwV4",
+  "hero_video_youtube_id": "PCAHiPJ88LY",
   "video_stack": [
    {
-    "youtube_id": "vN7rZukLwV4",
+    "youtube_id": "PCAHiPJ88LY",
     "role": "hero",
-    "title": "Guaracha Mix | CARDIO INTENSO QUEMA GRASA",
-    "channel": "CARDIO DANCE WITH CLAU & PATY",
+    "title": "Bailando Guaracha Son en La Republica Dominicana | Villa Consuelo, Santo Domingo",
+    "channel": "Adam Taub",
     "hd": true
    },
    {
-    "youtube_id": "EUpxuyjpAiI",
+    "youtube_id": "JQgU7AbdX_o",
     "role": "rendition",
-    "title": "mimo moi bailando guaracha sabrosona (sonido mejorado)",
-    "channel": "FoxZtroll",
-    "hd": false
-   },
-   {
-    "youtube_id": "gq4GjbBFKBI",
-    "role": "rendition",
-    "title": "La Guaracha Sabrosona ft Mariela López Dance Fit",
-    "channel": "Dance Fitness Mariela Lopez",
+    "title": "Aprender a envejecer - Bailemos Guaracha (22/02/2023)",
+    "channel": "Canal Once",
     "hd": true
    },
    {
-    "youtube_id": "9NjHX3a2wuY",
+    "youtube_id": "zLad36C_3-0",
     "role": "rendition",
-    "title": "Pasos Guaracha-tibiri con grupo Kual",
-    "channel": "The New Mambo ",
+    "title": "LA GUARACHA  (oh oh oh) | Manuel Turizo  | Martinwhite | ZUMBA | By: ZIN JOEL",
+    "channel": "Zin Joel Navarro",
     "hd": true
    }
   ],
@@ -155,10 +148,10 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-10T01:19:41Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-11T03:57:37Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -394,7 +387,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -402,40 +395,78 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "PCAHiPJ88LY",
+   "url": "https://www.youtube.com/watch?v=PCAHiPJ88LY",
+   "analysed_on": "2026-12-11",
+   "observation": {
+    "setting": "outdoor patio or street space at night with people sitting on plastic chairs watching",
+    "dancers": "one couple, older man and woman, mixed group of spectators",
+    "formation_and_space": "dancing as a single couple in an open floor space facing each other or in a closed hold",
+    "posture": "upright torso with soft knees, weight shifts between feet",
+    "footwork": "quick stepping pattern with weight shifts on beat, low steps close to the ground, details of exact weight transfer occluded by long trousers and low resolution",
+    "arms_and_hands": "closed dance hold alternating with open hand holds and independent arm movements",
+    "hips_and_torso": "subtle hip movement accompanying weight shifts, natural upper body sway",
+    "partnering": "closed and semi-closed partner hold with leading and following, occasional turns and separations",
+    "levels_jumps_turns": "turns in place and underarm turns, no jumps or floor work",
+    "costume_and_props": "man wears light-colored button-down shirt, dark trousers, and white cap; woman wears black top and jeans",
+    "cannot_infer": "exact foot placement and weight transfer details are obscured by low resolution and camera angle",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "strings",
+      "accordion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 2,
+      "end_s": 15,
+      "what": "closed-hold partner stepping with rapid foot taps and hip sways"
+     },
+     {
+      "start_s": 48,
+      "end_s": 60,
+      "what": "underarm turn with quick footwork variations in close proximity"
+     },
+     {
+      "start_s": 220,
+      "end_s": 235,
+      "what": "close-up of footwork showing alternating heel-toe steps and weight shifts"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/guaracha.json"
  },
- "fingerprint": "75caa7bd039c1aea",
- "updated": "2026-12-10"
+ "fingerprint": "39b9208c29aee16d",
+ "updated": "2026-12-11"
 }

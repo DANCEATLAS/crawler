@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Rigorous 5-hour training sessions",
+          "Heavy headdresses for long periods"
+        ],
+        "counts": "Simplified 8-count phrases.",
+        "duration_minutes": "5",
+        "game_version": "A 'follow the leader' mirror game to practice synchronization."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee bends",
+          "Rapid weight shifts",
+          "Prolonged arched spine"
+        ],
+        "counts": "Use simplified 4/4 counts instead of complex gamelan cycles.",
+        "seated_version": "Focus entirely on the 'Seledet' (eye movements) and 'Ngepel' (finger gestures) while seated.",
+        "standing_version": "Perform movements with a higher center of gravity to reduce knee strain.",
+        "tempo_and_range": "Reduce the speed of footwork and the depth of the agem posture."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Intricate finger movements; arms held at shoulder level with sharp angles at the elbows",
+      "difficulty": "advanced",
+      "footwork": "Complicated and rapid; involves shifting weight quickly while maintaining a low profile",
+      "formation_and_space": "Linear and mirrored; dancers move in precise synchronization across the performance space",
+      "hips_and_torso": "Fluid torso shifts and subtle vibrations (ngeder)",
+      "levels_and_jumps": "Primarily low to medium levels; no significant jumps",
+      "partnering": "Non-contact; focus is on perfect unison and 'mirror' movements",
+      "posture": "Low-centered with knees deeply bent and turned out (agem), spine arched",
+      "signature_moves": [
+        {
+          "description": "Expressive, rapid darting of the eyes without moving the head",
+          "name": "Seledet"
+        },
+        {
+          "description": "Two dancers performing identical movements in perfect synchronicity",
+          "name": "Mirroring"
+        }
+      ],
+      "tempo_feel": "Highly responsive to the drum (kendang) which dictates sudden shifts in speed",
+      "what_to_avoid": "Avoid lack of facial expression; the eyes and face must be as active as the body."
+    },
+    "music_profile": {
+      "instruments": [
+        "Gender (metallophones)",
+        "Saron",
+        "Kempur (hanging gong)",
+        "Kemong",
+        "Kajar",
+        "Kendang (drums)"
+      ],
+      "meter": "Colotomic structure (cyclical)",
+      "mood_keywords": [
+        "refined",
+        "dynamic",
+        "percussive",
+        "elegant"
+      ],
+      "musical_form": "Sectional, following the narrative beats of the drama",
+      "reference_recordings": [
+        {
+          "artist": "Mekar Bhuana Conservatory",
+          "title": "Gamelan Semar Pagulingan"
+        }
+      ],
+      "rhythm_pattern": "Interlocking figuration (kotekan) over a steady gong cycle",
+      "sound_description": "A shimmering, metallic soundscape created by bronze metallophones, punctuated by deep gong strikes and rapid, complex drumming that signals movement changes.",
+      "tempo_bpm": "Variable, ranging from slow and stately to very fast",
+      "vocal_style": "Usually purely instrumental, though some variants include narrative chanting"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Agem: The fundamental low-centered posture with knees turned out",
+        "Seledet: Rapid, rhythmic eye movements coordinated with the music",
+        "Ngeligig: Intricate, fast-paced footwork patterns",
+        "Ngepel: Specific finger positions and fan manipulation",
+        "Mirroring: Synchronized movement with a partner"
+      ],
+      "formation": "Solo introduction followed by a synchronized duo",
+      "level_notes": "Extremely difficult; requires high flexibility in the fingers and torso, and precise rhythmic timing.",
+      "rhythm": "Complex, interlocking percussive cycles"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7ea2b3b4fff291a7d11afb5a11c506030a8d469063f6f02d79fc83e209361493",
+  "fingerprint": "0ff3ebc749349712a3ce23d8f088f3e88d6a65a0157bc917a18e4821726871ab",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the 15-18 different types of Legong differ in their specific agem (posture) requirements? Evidence needed: https://it.wikipedia.org/wiki/Legong"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +118,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork counts for the 'Ngeligig' step in Legong Lasem? Evidence needed: https://en.wikipedia.org/wiki/Legong"
     ]
   },
   "id": "atlas:legong",
@@ -45,8 +130,27 @@
   ],
   "music_options": [],
   "name": "Legong",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c7c006703d93bcaf",
+      "next_evidence": "https://en.wikipedia.org/wiki/Legong",
+      "question": "What are the specific footwork counts for the 'Ngeligig' step in Legong Lasem?",
+      "source": "https://en.wikipedia.org/wiki/Legong",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for the movement profile."
+    },
+    {
+      "domain": "research",
+      "id": "70c32f35b7a39442",
+      "next_evidence": "https://it.wikipedia.org/wiki/Legong",
+      "question": "How do the 15-18 different types of Legong differ in their specific agem (posture) requirements?",
+      "source": "https://it.wikipedia.org/wiki/Legong",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources list types like Legong Kuntir and Legong Raja Cina but do not detail their technical variations."
+    }
+  ],
+  "research_file": "research_results/legong.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +162,13 @@
   "slug": "legong",
   "sources": [
     "https://en.wikipedia.org/wiki/Legong",
-    "https://www.britannica.com/art/legong"
+    "https://www.wikidata.org/wiki/Q1209720",
+    "https://es.wikipedia.org/wiki/Legong",
+    "https://fr.wikipedia.org/wiki/Legong",
+    "https://de.wikipedia.org/wiki/Legong_(Tanz)",
+    "https://it.wikipedia.org/wiki/Legong",
+    "https://archive.org/details/20131117program"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

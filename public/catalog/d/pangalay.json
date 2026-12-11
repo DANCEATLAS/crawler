@@ -111,6 +111,19 @@
    "checked_at": "2026-11-15T17:58:27Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "A4eKGpk8bNU",
+    "title": "Pangalay Steps Tutorial I DARWIN RAMOS VLOGS",
+    "channel": "DARWIN RAMOS VLOGS",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "tinikling",
    "sagayan",
@@ -406,6 +419,47 @@
  },
  "lessons": [
   {
+   "youtube_id": "964zVzDq784",
+   "url": "https://www.youtube.com/watch?v=964zVzDq784",
+   "title": "Pangalay Dance tutorial",
+   "channel": "DARWIN RAMOS VLOGS 2.0",
+   "analysed_on": "2026-12-11",
+   "level": "intermediate",
+   "language": "Tagalog",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Demonstration of the Pangalay dance choreography on stage"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates the full choreography on stage from beginning to end without verbal instruction or breakdown. The video serves as a performance demonstration rather than an interactive tutorial.",
+   "distinctive_method": "Pure demonstration without speech or step-by-step breakdown",
+   "what_works": [
+    "Clear full-body view of the dancer"
+   ],
+   "what_hinders": [
+    "No verbal breakdown, instruction, or explanation of steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Dancer standing still on stage before starting choreography",
+     "viewpoint": "front, static",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "A4eKGpk8bNU",
    "url": "https://www.youtube.com/watch?v=A4eKGpk8bNU",
    "title": "Pangalay Steps Tutorial I DARWIN RAMOS VLOGS",
@@ -506,6 +560,6 @@
   "polished": false,
   "file": "episodes/pangalay.json"
  },
- "fingerprint": "b6cea9c4392bcc88",
- "updated": "2026-12-10"
+ "fingerprint": "a8bdf78f913bcb45",
+ "updated": "2026-12-11"
 }

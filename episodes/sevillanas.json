@@ -2,7 +2,7 @@
  "slug": "sevillanas",
  "name": "Sevillanas",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:51Z",
  "researched_at": "2026-12-05T19:19:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -831,8 +831,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3 / and-1-and-2 / five times",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -844,13 +844,18 @@
    "pie izquierdo",
    "arriba puntita abajo",
    "golpe",
-   "cambio"
+   "cambio",
+   "un dos tres cuatro cinco seis",
+   "cruce izquierdo derecho arriba",
+   "ol"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "breakdown",
-   "layering"
+   "follow_along",
+   "layering",
+   "music_practice"
   ],
   "steps_as_taught": [
    {
@@ -868,6 +873,16 @@
     "name": "vuelta",
     "counts": "left to right",
     "description": "Turn step rotating the body"
+   },
+   {
+    "name": "Paseo de Sevillana",
+    "counts": "1 to 6",
+    "description": "Stepping forward with alternating feet in a rhythmic walking pattern."
+   },
+   {
+    "name": "Cruce",
+    "counts": "1, 2, 3",
+    "description": "Crossing step with left and right foot ending in a pose."
    }
   ]
  },
@@ -890,6 +905,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "343bf4ce4262ed73c8e701f3d9b940d4fe39baf977202d37fe428fd669fabd87",
+ "input_fingerprint": "981eaf76cc7391939275d32e9c0edb959ca34268652230cdd2022c567e50224f",
  "hero_checked": "pass"
 }

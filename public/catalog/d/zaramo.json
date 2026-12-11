@@ -223,16 +223,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "arms",
@@ -256,6 +252,7 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "rhythm": "lesson",
    "study_video": "lesson"
   }
@@ -304,6 +301,13 @@
    ],
    "steps": [
     {
+     "name": "basic step",
+     "counts": "1-2-3-4-5-6",
+     "description": "step right, step left, step right, lift left leg behind, lift right leg in front, step right; holding hands in a circle",
+     "t": "0:25",
+     "seconds": 25
+    },
+    {
      "name": "Zaramo step",
      "counts": "1-2-3-4-5-6",
      "description": "Six-count step where left foot goes back and right foot goes forward."
@@ -347,6 +351,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 5,
+    "to_s": 485,
+    "asked_on": "2026-12-11",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -363,6 +379,6 @@
   "polished": false,
   "file": "episodes/zaramo.json"
  },
- "fingerprint": "71a7c3a01c8480e6",
- "updated": "2026-11-26"
+ "fingerprint": "c8e5872739e8dba6",
+ "updated": "2026-12-11"
 }

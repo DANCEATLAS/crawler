@@ -1,0 +1,118 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "cumaco",
+        "campanas"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "rhythmic",
+        "sacred",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Centrally defined by the deep resonance of the long cylindrical cumaco drum struck while played on the ground alongside seated campana hand drums.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "technique not described in sources",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "13e6df3bd145fb2d61a54975d1ce02d5728d7a8723dc68dfb67ce72184f99799",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns and body movements are executed by dancers during coastal Venezuelan Tambor performances? Evidence needed: Video analysis and ethnographic choreography studies of coastal Venezuelan Tambor dance."
+    ]
+  },
+  "id": "atlas:tambor-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Tambor (dance)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "565bb4060851eacb",
+      "next_evidence": "Video analysis and ethnographic choreography studies of coastal Venezuelan Tambor dance.",
+      "question": "What specific step patterns and body movements are executed by dancers during coastal Venezuelan Tambor performances?",
+      "source": "https://en.wikipedia.org/wiki/Tambor_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique is completely absent from available text sources, preventing interactive dance instruction."
+    }
+  ],
+  "research_file": "research_results/tambor-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "tambor-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tambor_(dance)",
+    "https://www.wikidata.org/wiki/Q7681054"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

@@ -1,6 +1,6 @@
 # Big Apple — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.65 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); teaching steps written out
 
@@ -332,8 +332,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: back, front; tempo progression: slow → full
-Cues: hit your butt on count 8; kick ball change on count eight; flicking your feet forward; jump backwards on seven
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: kick ball change on count eight; flicking your feet forward; jump backwards on seven; hit your butt on count 8
 Common mistakes the studied teachers name: jumping with the right leg back instead of the left
 
 Sources (3): https://en.wikipedia.org/wiki/Big_Apple_(dance); https://www.wikidata.org/wiki/Q4904933; https://archive.org/details/GAT_1937111601

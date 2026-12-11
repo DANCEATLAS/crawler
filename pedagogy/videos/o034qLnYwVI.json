@@ -64,6 +64,12 @@
   "safety": [],
   "steps_taught": [
    {
+    "name": "basic step",
+    "counts": "1-2-3-4-5-6",
+    "description": "step right, step left, step right, lift left leg behind, lift right leg in front, step right; holding hands in a circle",
+    "t": "0:25"
+   },
+   {
     "name": "Zaramo step",
     "counts": "1-2-3-4-5-6",
     "description": "Six-count step where left foot goes back and right foot goes forward."
@@ -125,7 +131,14 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Explaining the cultural context of traditional Greek men's and women's postures before practicing with music."
+  "distinctive_method": "Explaining the cultural context of traditional Greek men's and women's postures before practicing with music.",
+  "steps_first_study": [
+   {
+    "name": "Zaramo step",
+    "counts": "1-2-3-4-5-6",
+    "description": "Six-count step where left foot goes back and right foot goes forward."
+   }
+  ]
  },
  "attempts": 1,
  "identity": {
@@ -140,5 +153,61 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-11T04:24:47Z",
+  "window": {
+   "start_s": 5,
+   "end_s": 485,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6",
+    "steps": [
+     {
+      "t": "0:25",
+      "name": "passo",
+      "counts": "1-2-3-4-5-6",
+      "feet": "Six steps in place, with left foot lifting behind and right foot stepping forward on counts",
+      "body": "Held in a circle holding hands"
+     }
+    ],
+    "pattern": "Six counts per basic pattern, repeating continuously in a circle",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6",
+    "steps": [
+     {
+      "t": "0:25",
+      "name": "basic step",
+      "counts": "1-2-3-4-5-6",
+      "feet": "step right, step left, step right, lift left leg behind, lift right leg in front, step right",
+      "body": "holding hands in a circle"
+     },
+     {
+      "t": "1:09",
+      "name": "fast step",
+      "counts": "1-2-3-4-5-6",
+      "feet": "step right, step left, step right, small lift left leg, small lift right leg, step right",
+      "body": "moving in a circle, faster pace"
+     }
+    ],
+    "pattern": "The dance is a circle dance, repeating the 6-count step pattern throughout.",
+    "cannot_tell": "The video is in Italian, which I cannot follow, but the steps are clearly demonstrated.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "one_step"
  }
 }

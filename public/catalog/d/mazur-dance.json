@@ -37,6 +37,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mazur_(dance)",
   "wikidata_qid": "Q6799044",
   "unesco": false,
+  "hero_video_youtube_id": "8Sb7gp98wAc",
+  "video_stack": [
+   {
+    "youtube_id": "8Sb7gp98wAc",
+    "role": "hero",
+    "title": "Bolshoi Ballet- Coppelia: Mazurka",
+    "channel": "SuperBalletgirl101",
+    "hd": true
+   },
+   {
+    "youtube_id": "Q_IJTHIROMo",
+    "role": "rendition",
+    "title": "Mazurka - Noc na Kačině, 24.8.2019",
+    "channel": "bohnickavezdotcz",
+    "hd": true
+   },
+   {
+    "youtube_id": "Q2vfnA_1pjk",
+    "role": "rendition",
+    "title": "Mazurka - a renowned dance from Poland | Euromaxx",
+    "channel": "DW Cultures",
+    "hd": true
+   },
+   {
+    "youtube_id": "ptI-z3OPWB8",
+    "role": "rendition",
+    "title": "Coppélia: Mazurka (extract) | English National Ballet",
+    "channel": "English National Ballet",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -96,6 +127,28 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-11T03:58:56Z",
+   "soft_fail": []
+  },
+  "tutorials": [
+   {
+    "youtube_id": "x1uulWdw1HE",
+    "title": "Mazurka Dance Tutorial",
+    "channel": "Annual Ball Community",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Great to know how to dance mazurka since I am practicing Chopin’s Mazurka. Thank you so much !! This is very helpful and beautiful.\nI heard there are 3 types of",
+     "Thank you so much for this!"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "mazurka",
    "polonaise",
@@ -329,7 +382,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -353,10 +406,6 @@
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -366,11 +415,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/mazur-dance.json"
  },
- "fingerprint": "0dfb29e193523c3a",
- "updated": "2026-12-10"
+ "fingerprint": "dfd687cf2fe6191d",
+ "updated": "2026-12-11"
 }

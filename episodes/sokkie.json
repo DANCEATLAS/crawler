@@ -2,7 +2,7 @@
  "slug": "sokkie",
  "name": "Sokkie",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:51Z",
  "researched_at": "2026-11-27T19:48:34Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -322,9 +322,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
-      "Teachers of this dance warn against: walking instead of shuffling",
-      "Teachers of this dance warn against: shifting shoulders back and forth or up and down",
-      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm"
+      "Teachers of this dance warn against: using your left arm to do the leading work",
+      "Teachers of this dance warn against: extending too much and losing grip",
+      "Teachers of this dance warn against: indicating too late to the follower about grabbing the hand"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -473,9 +473,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
-      "Teachers of this dance warn against: walking instead of shuffling",
-      "Teachers of this dance warn against: shifting shoulders back and forth or up and down",
-      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm"
+      "Teachers of this dance warn against: using your left arm to do the leading work",
+      "Teachers of this dance warn against: extending too much and losing grip",
+      "Teachers of this dance warn against: indicating too late to the follower about grabbing the hand"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -623,9 +623,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid footwear that slips on slick floors if dancing in socks.",
-      "Teachers of this dance warn against: walking instead of shuffling",
-      "Teachers of this dance warn against: shifting shoulders back and forth or up and down",
-      "Teachers of this dance warn against: follower is too floppy and has to catch up with her arm"
+      "Teachers of this dance warn against: using your left arm to do the leading work",
+      "Teachers of this dance warn against: extending too much and losing grip",
+      "Teachers of this dance warn against: indicating too late to the follower about grabbing the hand"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -776,31 +776,31 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "weight on my toes",
-   "keep your feet on the ground",
-   "natural sway",
-   "keep shuffling",
-   "push your partner out",
-   "send your partner out",
-   "keep maintaining that same rhythm",
+   "push with the palm",
+   "use your right arm",
+   "slightly activate the arm",
    "send her out",
    "hand behind my back",
    "step across",
    "lift left arm",
-   "push with the palm"
+   "weight on my toes",
+   "keep your feet on the ground",
+   "natural sway",
+   "keep shuffling",
+   "push your partner out"
   ],
   "common_mistakes": [
-   "walking instead of shuffling",
-   "shifting shoulders back and forth or up and down",
-   "follower is too floppy and has to catch up with her arm",
-   "partner is too stiff with a stiff arm",
-   "partner feels like yanking each other",
+   "using your left arm to do the leading work",
+   "extending too much and losing grip",
    "indicating too late to the follower about grabbing the hand",
    "yanking partner around and dislocating shoulders",
    "doing the move too fast too soon",
    "finishing with an uncontrolled dip",
-   "using your left arm to do the leading work",
-   "extending too much and losing grip"
+   "walking instead of shuffling",
+   "shifting shoulders back and forth or up and down",
+   "follower is too floppy and has to catch up with her arm",
+   "partner is too stiff with a stiff arm",
+   "partner feels like yanking each other"
   ],
   "segment_order": [
    "intro",
@@ -813,26 +813,6 @@
    "recap"
   ],
   "steps_as_taught": [
-   {
-    "name": "Basic Shuffle",
-    "counts": "",
-    "description": "Shuffling forward and backward with weight mostly on the toes."
-   },
-   {
-    "name": "Inside Turn",
-    "counts": "",
-    "description": "Leader lets go with right hand, lifts left hand, and guides partner across on an inside turn"
-   },
-   {
-    "name": "Outside Turn",
-    "counts": "",
-    "description": "Leader pushes partner out and guides her under the arm on an outside turn"
-   },
-   {
-    "name": "The Spaghetti",
-    "counts": "",
-    "description": "A partner move starting from basic where the leader puts their arm behind their back and ducks under arms in a series of passes."
-   },
    {
     "name": "Forward Travel",
     "counts": "",
@@ -857,6 +837,26 @@
     "name": "Tilt / Sway at the Corner",
     "counts": "",
     "description": "Tilting frame to indicate turning direction at corners"
+   },
+   {
+    "name": "The Spaghetti",
+    "counts": "",
+    "description": "A partner move starting from basic where the leader puts their arm behind their back and ducks under arms in a series of passes."
+   },
+   {
+    "name": "Basic Shuffle",
+    "counts": "",
+    "description": "Shuffling forward and backward with weight mostly on the toes."
+   },
+   {
+    "name": "Inside Turn",
+    "counts": "",
+    "description": "Leader lets go with right hand, lifts left hand, and guides partner across on an inside turn"
+   },
+   {
+    "name": "Outside Turn",
+    "counts": "",
+    "description": "Leader pushes partner out and guides her under the arm on an outside turn"
    }
   ]
  },
@@ -872,6 +872,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "c6c5123112b59b01ff81ddda1b0f0eae3449b614bb54dfa4c433ddafb2748091",
+ "input_fingerprint": "0ca902a5e0dbe045c3171582a5d35e081be7923f9ecb5753afa5af438619496d",
  "hero_checked": "pass"
 }

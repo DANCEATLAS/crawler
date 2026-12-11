@@ -262,16 +262,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 8,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -299,6 +295,7 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -346,9 +343,25 @@
    ],
    "steps": [
     {
-     "name": "Adana basic step",
-     "counts": "2 fast 4 slow",
-     "description": "Step forward right, bring left forward, then step left two hops left"
+     "name": "step forward",
+     "counts": "1-2-3-4",
+     "description": "step forward with the right foot, then bring the left foot forward to meet it; arms are on the shoulders of the person next to you, moving in a line",
+     "t": "0:40",
+     "seconds": 40
+    },
+    {
+     "name": "step to the right",
+     "counts": "1-2",
+     "description": "step to the right with the right foot, then bring the left foot to meet it; arms are on the shoulders of the person next to you, moving in a line",
+     "t": "1:05",
+     "seconds": 65
+    },
+    {
+     "name": "kick",
+     "counts": "1-2-3-4",
+     "description": "kick the right foot forward, then step back with the right foot, then kick the left foot forward, then step back with the left foot; arms are on the shoulders of the person next to you, moving in a li",
+     "t": "1:20",
+     "seconds": 80
     }
    ],
    "cues": [
@@ -384,6 +397,18 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.75,
+    "from_s": 10,
+    "to_s": 490,
+    "asked_on": "2026-12-11",
+    "checked_by_a_person": false
+   },
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -400,6 +425,6 @@
   "polished": true,
   "file": "episodes/adana.json"
  },
- "fingerprint": "752784da112a0c4f",
- "updated": "2026-12-06"
+ "fingerprint": "27972223f187c434",
+ "updated": "2026-12-11"
 }

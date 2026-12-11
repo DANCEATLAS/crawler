@@ -1594,7 +1594,7 @@
   "wikipedia": "",
   "country": "Haiti",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -2991,7 +2991,8 @@
    "baile cantao",
    "bullerengue sentao",
    "chalupa",
-   "fandango de lengua"
+   "fandango de lengua",
+   "bullarengue"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Bullerengue",
   "country": "Colombia",
@@ -3564,7 +3565,9 @@
   "aliases": [
    "capoeira Angola",
    "capoeira Regional",
-   "jogo de capoeira"
+   "jogo de capoeira",
+   "capoeiragem",
+   "Luta Regional Baiana"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Capoeira",
   "country": "Brazil",
@@ -3833,7 +3836,9 @@
   "aliases": [
    "Chacarera simple",
    "Chacarera doble",
-   "Chacarera santiagueña"
+   "Chacarera santiagueña",
+   "Chacarera trunca",
+   "Chakarera"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Chacarera",
   "country": "Argentina",
@@ -4375,7 +4380,6 @@
   "name": "Chunaengjeon",
   "aliases": [
    "dance of Spring Oriole",
-   "Dance of Spring Oriole",
    "Spring Oriole Dance"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Chunaengjeon",
@@ -6624,7 +6628,9 @@
    "Φλαμένκο",
    "فلامنکو",
    "פלמנקו",
-   "フラメンコ"
+   "フラメンコ",
+   "cante flamenco",
+   "arte flamenco"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Flamenco",
   "country": "Spain",
@@ -7735,7 +7741,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Guaracha",
   "country": "Cuba",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -10091,13 +10097,14 @@
   "aliases": [
    "Story play",
    "Katha kali",
-   "Kathakali"
+   "Kathakali",
+   "Ramanattam"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Kathakali",
   "country": "India",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "katrilli",
@@ -12360,7 +12367,8 @@
    "Marinera limeña",
    "Cumbia",
    "Resolución Suprema Nº 022-86-ED",
-   "American Anthropologist"
+   "American Anthropologist",
+   "Marinera Serrana"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Marinera",
   "country": "Peru",
@@ -12602,7 +12610,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Mazur_(dance)",
   "country": "Poland",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -14468,7 +14476,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Kabir_panth",
   "country": "India",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -14959,7 +14967,7 @@
   "wikipedia": "",
   "country": "Trinidad & Tobago",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -15109,7 +15117,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Pointe_technique",
   "country": "France, Italy",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -15200,7 +15208,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Dance_squad",
   "country": "United States",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -16266,6 +16274,19 @@
   "is_sacred": true
  },
  {
+  "slug": "round-dance-ballroom",
+  "name": "Round dance (ballroom)",
+  "aliases": [
+   "round dancing",
+   "choreographed ballroom dance"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Round_dance",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "royal-ballet-of-cambodia",
   "name": "Royal Ballet of Cambodia (Apsara)",
   "aliases": [
@@ -16561,6 +16582,18 @@
   "country": "Pakistan",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "sammi-dance",
+  "name": "Sammi (dance)",
+  "aliases": [
+   "سمّی"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Sammi_(dance)",
+  "country": "Pakistan",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -17728,7 +17761,8 @@
   "aliases": [
    "son",
    "son montuno",
-   "son habanero"
+   "son habanero",
+   "son oriental"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Son_cubano",
   "country": "Cuba",
@@ -18141,6 +18175,16 @@
   "is_sacred": false
  },
  {
+  "slug": "suleiman-aga-dance",
+  "name": "Suleiman Aga (dance)",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Karsilamas",
+  "country": "Turkey",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "sumazau",
   "name": "Sumazau",
   "aliases": [
@@ -18369,6 +18413,16 @@
   "publish": true,
   "has_hero": true,
   "is_sacred": false
+ },
+ {
+  "slug": "tambor-dance",
+  "name": "Tambor (dance)",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Tambor_(dance)",
+  "country": "Venezuela",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": true
  },
  {
   "slug": "tambor-de-crioula",
@@ -18771,6 +18825,16 @@
   "is_sacred": true
  },
  {
+  "slug": "texas-tommy-dance",
+  "name": "Texas Tommy (dance)",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Texas_Tommy_(dance)",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "thabal-chongba",
   "name": "Thabal Chongba",
   "aliases": [
@@ -18859,6 +18923,19 @@
   "country": "United States",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "the-lambeth-walk",
+  "name": "The Lambeth Walk",
+  "aliases": [
+   "Balliamo il passo Lambeth",
+   "Lamberts Nachtlokal"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Lambeth_Walk",
+  "country": "United Kingdom",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {

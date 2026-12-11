@@ -1,0 +1,173 @@
+{
+ "youtube_id": "vqafnuK4SrI",
+ "slug": "eisa",
+ "dance": "Eisa",
+ "title": "一緒に踊ろう！！　家でも出来るエイサー講座！！",
+ "channel": "琉球伝統歌舞集団「琉神」",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-11T04:06:42Z",
+ "url": "https://www.youtube.com/watch?v=vqafnuK4SrI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The main instructor guides viewers warmly through step-by-step breakdowns while accompanied by two demonstrators in traditional attire. They explain posture, timing, and drum holds clearly before leading repetitive practice segments.",
+  "language": "Japanese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:09",
+    "segment": "intro",
+    "note": "Greeting and introduction to Eisa dance"
+   },
+   {
+    "t": "0:39",
+    "segment": "context",
+    "note": "Introduction of the song Toshindo-i"
+   },
+   {
+    "t": "0:59",
+    "segment": "breakdown",
+    "note": "Explanation of drum hold and basic stance"
+   },
+   {
+    "t": "1:21",
+    "segment": "full_demo",
+    "note": "Full demonstration of the dance routine with music"
+   },
+   {
+    "t": "2:50",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown of the first movement and sitting down on count 7"
+   },
+   {
+    "t": "3:53",
+    "segment": "breakdown",
+    "note": "Breakdown of the high-stepping drum hits"
+   },
+   {
+    "t": "5:38",
+    "segment": "breakdown",
+    "note": "Breakdown of the arm circle movement on count 7"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7 / se-no / ton-ton",
+  "cues": [
+   "構えてください",
+   "せ〜のっ！！",
+   "座る",
+   "足高く上げる"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Stance & Drum Hold",
+    "counts": "",
+    "description": "Hold bachi in right hand and drum in left hand, left foot forward with bent knees."
+   },
+   {
+    "name": "Drum Hit with Sit Down",
+    "counts": "1 to 7",
+    "description": "Tap drum 7 times, sitting sideways on the 7th count."
+   },
+   {
+    "name": "High-Stepping Drum Hits",
+    "counts": "ton-ton",
+    "description": "Lift legs high while striking the drum twice."
+   },
+   {
+    "name": "Arm Circle",
+    "counts": "1 to 7",
+    "description": "Circle arms wide on count 7 instead of sitting."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counting",
+    "Visual demonstrations by assistants",
+    "Repetitive practice rounds"
+   ],
+   "what_hinders": [
+    "Fast transitions between spoken instructions and movement"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:14",
+    "text": "今日は沖縄のエイサーをみんなでおどってみよう！！"
+   },
+   {
+    "t": "1:00",
+    "text": "まず最初は太鼓の持ち方です。"
+   },
+   {
+    "t": "3:13",
+    "text": "ここでポイントです！！7回目の時に座ります。"
+   },
+   {
+    "t": "4:03",
+    "text": "ポイントは足を高く上げることです。"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 100,
+    "end_s": 120,
+    "topic": "teaching",
+    "observation": "Instructor demonstrates drum hold and stance while speaking to camera",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 125,
+    "end_s": 248,
+    "topic": "movement",
+    "observation": "Two performers execute the full Eisa routine with drums and high-stepping jumps",
+    "viewpoint": "front",
+    "cannot_infer": "hidden footwork during rapid turns",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 305,
+    "end_s": 320,
+    "topic": "movement",
+    "observation": "Performers hit drums on counts 1 to 6 and sit down on count 7",
+    "viewpoint": "front",
+    "cannot_infer": "knee pressure or floor contact details",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 353,
+    "end_s": 360,
+    "topic": "movement",
+    "observation": "Performers stand up and strike drums with high knee lifts",
+    "viewpoint": "front",
+    "cannot_infer": "precise muscular tension",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down movements into numbered counts up to seven with a distinct action (sitting or arm circling) occurring specifically on count seven."
+ },
+ "attempts": 1
+}

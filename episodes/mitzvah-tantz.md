@@ -1,6 +1,6 @@
 # Mitzvah tantz — episode pack
 
-*Status: withheld-chapters · built 2026-12-10 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-11 · judge 9.55 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); two or more connections
 
@@ -111,9 +111,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 53 tutorial(s) of the ritual-sacred family studied · videos studied: 53
+Source: 57 tutorial(s) of the ritual-sacred family studied · videos studied: 57
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; patia; lua pati; le manu; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; every time the blade faces down count; right left right right; left right left left; 5-6-7-8; kamu juga ikuti seperti ini; duduknya kaki seperti ini
+Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
 
 Sources (4): https://en.wikipedia.org/wiki/Mitzvah_tantz; https://www.wikidata.org/wiki/Q2920724; https://fr.wikipedia.org/wiki/Mitzvah_Tantz; https://de.wikipedia.org/wiki/Mizwe-Tanz

@@ -1,6 +1,6 @@
 # Hopak — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; posture, arms and hands
 
@@ -136,9 +136,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles
 NARRATION: Teachers of this dance warn against: dancing with curved back
 NARRATION: Teachers of this dance warn against: looking down at feet
-NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader.
 MUSIC: silence
@@ -210,9 +210,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles
 NARRATION: Teachers of this dance warn against: dancing with curved back
 NARRATION: Teachers of this dance warn against: looking down at feet
-NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader.
 MUSIC: silence
@@ -283,9 +283,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: the teacher warns against training on hard surfaces to prevent broken ankles
 NARRATION: Teachers of this dance warn against: dancing with curved back
 NARRATION: Teachers of this dance warn against: looking down at feet
-NARRATION: Teachers of this dance warn against: blocking space between knees and stomach with hands
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic clapping and upper body swaying to 2/4 music. · For children: Circle dance game focusing on simple hopping and following a leader.
 MUSIC: silence
@@ -333,8 +333,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: side, front; tempo progression: slow → full; repetitions per step: about 10
-Cues: always straight back; always look in front of you; kick to the side; move your left foot; squat like you normally would
-Common mistakes the studied teachers name: dancing with curved back; looking down at feet; blocking space between knees and stomach with hands; the teacher warns against training on hard surfaces to prevent broken ankles
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 10
+Cues: kick to the side; move your left foot; squat like you normally would; always straight back; always look in front of you
+Common mistakes the studied teachers name: the teacher warns against training on hard surfaces to prevent broken ankles; dancing with curved back; looking down at feet; blocking space between knees and stomach with hands
 
 Sources (2): https://en.wikipedia.org/wiki/Hopak; https://archive.org/details/voropaj

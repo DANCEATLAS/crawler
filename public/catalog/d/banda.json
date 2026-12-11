@@ -25,6 +25,37 @@
    "mambo"
   ],
   "unesco": false,
+  "hero_video_youtube_id": "h4OiB5wTeo8",
+  "video_stack": [
+   {
+    "youtube_id": "h4OiB5wTeo8",
+    "role": "hero",
+    "title": "Kouzen Dantò Gonayiv. - men koman Moun danse Banda",
+    "channel": "Rasin Kreyol Pwodiksyon.-RKP",
+    "hd": true
+   },
+   {
+    "youtube_id": "CwZeCMD-pwU",
+    "role": "rendition",
+    "title": "Men bon banda",
+    "channel": "Grann Saint Anne Charitable",
+    "hd": false
+   },
+   {
+    "youtube_id": "M6f5viGEnnU",
+    "role": "rendition",
+    "title": "danse banda, tous les mystères reviennent, le 12 nov-2023 kay manbo clercia part-4",
+    "channel": "TOUS LES MYSTERES REVIENNENT",
+    "hd": true
+   },
+   {
+    "youtube_id": "rplAjqMEi-M",
+    "role": "rendition",
+    "title": "Banda Na L'Artibonite, Gran Desdune",
+    "channel": "AlexisProdz Voudu L'Artibonit",
+    "hd": false
+   }
+  ],
   "image_significance": "The dance of the dead, danced with joy. A representative image shows ceremonial regalia in a ritual context — imagery should be handled respectfully, not as spectacle — Vodou Gede, Haiti.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -32,9 +63,10 @@
   "qc_score": 8.8,
   "last_researched_at": "2026-11-06T18:09:01Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-08T23:09:10Z",
+   "verdict": "pass",
+   "checked_at": "2026-12-11T04:00:11Z",
    "soft_fail": []
   },
   "related_slugs": [
@@ -46,7 +78,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -58,26 +90,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
@@ -86,19 +98,76 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "214a64fc8142ebb5",
- "updated": "2026-12-10"
+ "performances": [
+  {
+   "youtube_id": "h4OiB5wTeo8",
+   "url": "https://www.youtube.com/watch?v=h4OiB5wTeo8",
+   "analysed_on": "2026-12-11",
+   "observation": {
+    "setting": "Outdoor public space or courtyard in Haiti during daylight, with a group gathered around a dancing area.",
+    "dancers": "Large group of women and several men, forming an ensemble with rotating soloists in the center.",
+    "formation_and_space": "An open circle or semicircle of onlookers and choir members surrounding a central dancing space where individuals or pairs step out to dance.",
+    "posture": "Upright torso, slightly leaning forward at times, knees bent, weight shifting between feet with lively articulation.",
+    "footwork": "Brisk stepping, hopping, leg extensions, and quick foot placement on beats, alternating with energetic weight shifts and kicks.",
+    "arms_and_hands": "Arms held out, moving naturally with the rhythm, clapping, or holding skirt hems and props; some dancers hold maracas or bottles.",
+    "hips_and_torso": "Hip articulation and waist-level bends, shimmying skirts, upper body twists, and expressive torso movement.",
+    "partnering": "Mostly solo dancing in the center, occasionally facing partners or interacting closely with playful approaches and ducks.",
+    "levels_jumps_turns": "Frequent jumps, low squats, spinning turns, and occasional dropping close to the ground.",
+    "costume_and_props": "Women wear purple and black tiered skirts or dresses with matching headwraps; men wear casual shirts or purple tops. Some props like maracas and bottles are used.",
+    "cannot_infer": "Exact acoustic properties of individual percussion instruments beyond general rhythmic drumming and rattling are obscured by outdoor audio compression.",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "drums",
+      "rattles"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 10,
+      "end_s": 20,
+      "what": "Dancer in the center hopping on one foot with knees bent and arms extended, moving in a lively circular stepping pattern."
+     },
+     {
+      "start_s": 35,
+      "end_s": 50,
+      "what": "Female dancer swirling a wide skirt while performing rapid footwork and small jumps in a circle."
+     },
+     {
+      "start_s": 98,
+      "end_s": 110,
+      "what": "Dancer kicking legs outward while squatting and spinning close to a seated person."
+     },
+     {
+      "start_s": 131,
+      "end_s": 145,
+      "what": "Dancer shaking a maraca while performing lively hopping steps and knee lifts in the center."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "a9e5797d78e35421",
+ "updated": "2026-12-11"
 }

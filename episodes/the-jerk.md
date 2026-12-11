@@ -1,6 +1,6 @@
 # The Jerk — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.6 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.6 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; licensed images (3 needed); the costume & setting section; what to avoid / common mistakes
 
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 148 tutorial(s) of the street-urban family studied · videos studied: 148
+Source: 150 tutorial(s) of the street-urban family studied · videos studied: 150
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; bend your knees; cross; dab; drop; one and two; step touch; anchor in place; here we go; lock your arms; apri sinistra
+Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; here we go; cross; dab; jump at the same time
 
 Sources (3): https://en.wikipedia.org/wiki/Jerk_(dance); https://www.wikidata.org/wiki/Q3177374; https://fr.wikipedia.org/wiki/Jerk_(danse)

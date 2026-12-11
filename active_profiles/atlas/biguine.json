@@ -1,13 +1,102 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner holds",
+          "Extended technical hip isolation"
+        ],
+        "counts": "1-2, 1-2 (polka feel)",
+        "duration_minutes": "15",
+        "game_version": "A 'call and response' game using the biguine vidé format where children respond to a leader's movements."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Fast turns",
+          "Deep knee bends",
+          "Vidé-style jumping"
+        ],
+        "counts": "Simple 1-2-3-4 pulse.",
+        "seated_version": "Focus on the upper body and arm movements of the salon style; use the hands to tap the tibwa rhythm on the lap.",
+        "standing_version": "Gentle side-to-side weight transfer without the deep hip roll to maintain balance.",
+        "tempo_and_range": "Use slower orchestrated biguine recordings; limit hip rotation range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Standard ballroom hold in salon versions",
+      "difficulty": "intermediate",
+      "footwork": "Derived from 19th-century French ballroom steps like the polka",
+      "formation_and_space": "Partnered dancing in ballrooms; linear or circular processions in street 'vidé'",
+      "hips_and_torso": "Distinctive roll of the hips",
+      "levels_and_jumps": "Mostly grounded; jumps reserved for biguine vidé",
+      "partnering": "Close couple dance",
+      "posture": "Close partner embrace, upright but fluid",
+      "signature_moves": [
+        {
+          "description": "A rhythmic, fluid rotation of the pelvis synchronized with the beat",
+          "name": "Biguine hip roll"
+        },
+        {
+          "description": "Individual rhythmic jumping used in the fast-paced carnival version",
+          "name": "Vidé jump up"
+        }
+      ],
+      "tempo_feel": "Varies from elegant salon tempo to fast carnival 'jump up'",
+      "what_to_avoid": "Avoid stiff hips or purely vertical polka bouncing; the movement must be fluid and Antillean in character."
+    },
+    "music_profile": {
+      "instruments": [
+        "Clarinet",
+        "Trombone",
+        "Bèlè drum",
+        "Tibwa (rhythm sticks)",
+        "Chacha (maracas)",
+        "Cello"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "rhythmic",
+        "elegant",
+        "syncopated",
+        "festive"
+      ],
+      "musical_form": "Interplay between clarinet and trombone; improvised solos",
+      "reference_recordings": [
+        {
+          "artist": "Alexandre Stellio",
+          "title": "Oué oué oué oué"
+        },
+        {
+          "artist": "Alexandre Kindou",
+          "title": "Celestin roi diable"
+        }
+      ],
+      "rhythm_pattern": "Cinquillo-tresillo",
+      "sound_description": "A bright, syncopated sound dominated by a virtuosic clarinet melody and sliding trombone counterpoint, underpinned by the sharp, wooden clicking of tibwa sticks.",
+      "tempo_bpm": "",
+      "vocal_style": "Nasal voice quality, call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Partner close embrace posture",
+        "Side-to-side weight transfer with hip roll",
+        "Polka-derived footwork patterns",
+        "Syncopated rhythmic stepping synchronized with tibwa pattern"
+      ],
+      "formation": "Close couple dance; participatory group for street variants",
+      "level_notes": "Focus on the fluid hip roll and the relationship between the feet and the syncopated percussion.",
+      "rhythm": "Cinquillo-tresillo pattern"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "74cdb9b1d77ed5cf19678f8c0a78ba638d086d324c4ccc5af7057fd391b7fe54",
+  "fingerprint": "154c3bdb41821b3eef3c25f46dcaa2abf7ac05ae4c56bb4abfcad4f3c3b959f8",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +104,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific seven-note scales used in traditional biguine that distinguish it from the pentatonic blues scales of jazz? Evidence needed: https://fr.wikipedia.org/wiki/Biguine"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +121,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of the Ballet Pomme-Cannelle demonstrating the specific 'hip roll' and 'polka-fusion' steps? Evidence needed: https://fr.wikipedia.org/wiki/Biguine"
     ]
   },
   "id": "atlas:biguine",
@@ -45,8 +133,27 @@
   ],
   "music_options": [],
   "name": "Biguine",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "8640ed0f77dc1761",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Biguine",
+      "question": "Are there archival recordings of the Ballet Pomme-Cannelle demonstrating the specific 'hip roll' and 'polka-fusion' steps?",
+      "source": "https://fr.wikipedia.org/wiki/Biguine",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the movement profile beyond the general description of 'hip roll'."
+    },
+    {
+      "domain": "research",
+      "id": "1f23ad0480205f7a",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Biguine",
+      "question": "What are the specific seven-note scales used in traditional biguine that distinguish it from the pentatonic blues scales of jazz?",
+      "source": "https://fr.wikipedia.org/wiki/Biguine",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate music_profile data for composers."
+    }
+  ],
+  "research_file": "research_results/biguine.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +165,9 @@
   "slug": "biguine",
   "sources": [
     "https://en.wikipedia.org/wiki/Biguine",
-    "https://folkways.si.edu/au-bal-antillais-creole-biguines-from-martinique-early-recordings-of-caribbean-dance-music/world/album/smithsonian"
+    "https://www.wikidata.org/wiki/Q814402",
+    "https://fr.wikipedia.org/wiki/Biguine"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

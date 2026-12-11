@@ -2,7 +2,7 @@
  "slug": "panthi",
  "name": "Panthi",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:51Z",
  "researched_at": "2026-12-10T00:42:12Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Panthi. 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (CVZhFchIFUo)",
      "Title card: Panthi · India · 20th century"
     ],
     "music": "theme (30 s)"
@@ -106,7 +106,7 @@
      "Watch for Jaitkhamb Circle, Human Pyramid."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (CVZhFchIFUo)",
      "Captions name each signature move as it appears",
      "Formation: Concentric circular path evolving into stacked spatial pyramids"
     ],
@@ -704,7 +704,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "CVZhFchIFUo",
+   "checked_by_vision_model": true,
+   "title": "झूम झूम के नाचव पंथी l Jhum Jhum Ke Nachav Panthi l Cg Recording Dance"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -769,8 +773,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "249 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 249,
+  "source": "268 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 268,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -782,15 +786,15 @@
    "1-2-3",
    "1-2-3-4",
    "1 2 3 4",
-   "hop back",
    "let's go",
-   "5-6-7-8",
    "1-2-3-4-5-6-7-8",
    "putar",
+   "hop back",
+   "un dos tres",
+   "5-6-7-8",
    "1 2 3 4 5 6",
-   "step by step",
-   "kanan",
-   "kiri"
+   "step together step",
+   "hajmo zajedno"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -798,6 +802,7 @@
    "context",
    "full_demo",
    "breakdown",
+   "layering",
    "follow_along",
    "music_practice",
    "recap"
@@ -806,7 +811,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "the origins & history section",
   "the occasions & meaning section",
@@ -825,6 +829,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "9432828cea84ee482ce37e1e6918dd0671b404e3816d59b3298aaf703cb58372",
- "hero_checked": null
+ "input_fingerprint": "394b9524209a1505ee456bf3ce6bc2f40167a2985c66e72d44ce4202939a35d5",
+ "hero_checked": "pass"
 }

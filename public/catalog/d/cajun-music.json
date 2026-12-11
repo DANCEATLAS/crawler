@@ -166,6 +166,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "pLFS6jSme44",
+    "title": "Cajun Moon - lesson",
+    "channel": "The Cactus Club London",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "zydeco",
    "two-step",
@@ -525,6 +538,81 @@
  },
  "lessons": [
   {
+   "youtube_id": "4YGag3ee_zg",
+   "url": "https://www.youtube.com/watch?v=4YGag3ee_zg",
+   "title": "Session 4   How to \"Cajun Dance\"",
+   "channel": "Ashley Menard",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the session on Cajun dancing"
+    },
+    {
+     "t": "0:31",
+     "seconds": 31,
+     "segment": "context",
+     "note": "Historical background on Cajun music and culture"
+    },
+    {
+     "t": "4:47",
+     "seconds": 287,
+     "segment": "breakdown",
+     "note": "Foot movements explanation and starting to demonstrate steps solo"
+    },
+    {
+     "t": "5:36",
+     "seconds": 336,
+     "segment": "follow_along",
+     "note": "Demonstrating Cajun Jitterbug with an assistant without music"
+    },
+    {
+     "t": "7:20",
+     "seconds": 440,
+     "segment": "music_practice",
+     "note": "Practicing the dance steps with music playback"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Cajun Jitterbug",
+     "description": "Side-to-side stepping partner dance with turns and rocking motions"
+    },
+    {
+     "name": "Cajun Two-Step",
+     "counts": "2 steps each way",
+     "description": "Two steps one way and two steps the other with alternating lead feet"
+    }
+   ],
+   "cues": [
+    "follow the feet",
+    "side step",
+    "two-steps one way, two steps the other"
+   ],
+   "images": [
+    "jambalaya of zodia-co and cajun music"
+   ],
+   "teacher_style": "The teacher delivers a conversational, lecture-style introduction with historical background before transitioning into a casual demonstration of basic steps. She uses humor and a friendly, relaxed approach with an assistant to show partner dancing.",
+   "distinctive_method": "Blending historical lecture and article references directly into a dance tutorial before showing physical movements.",
+   "what_works": [
+    "Clear demonstration with a partner",
+    "Breaking down steps without music first"
+   ],
+   "what_hinders": [
+    "Long spoken introduction before physical demonstration",
+    "Lack of explicit counts or rhythm breakdowns"
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "pLFS6jSme44",
    "url": "https://www.youtube.com/watch?v=pLFS6jSme44",
    "title": "Cajun Moon - lesson",
@@ -671,6 +759,6 @@
   "polished": false,
   "file": "episodes/cajun-music.json"
  },
- "fingerprint": "2684d01ca087392c",
- "updated": "2026-12-10"
+ "fingerprint": "2497f9b88e1c205e",
+ "updated": "2026-12-11"
 }

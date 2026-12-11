@@ -2,11 +2,11 @@
  "contract": "da_music_card_v1",
  "slug": "shalakho",
  "name": "Shalakho",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 9,
+  "held": 1,
+  "one_witness": 8,
   "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
@@ -50,12 +50,12 @@
   },
   "counted": {
    "state": "one witness",
-   "value": "teachers count it aloud to two, four or eight",
+   "value": "teachers count it aloud to three or six",
    "witnesses": [
-    "the teacher Ani Keshishyan, in a filmed lesson"
+    "the teacher arrii parrii - Dance Armenian, in a filmed lesson"
    ],
-   "count": 8,
-   "say_otherwise": 0
+   "count": 3,
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -68,7 +68,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Step 1",
@@ -87,10 +87,29 @@
      "counts": "1-8",
      "teacher": "Ani Keshishyan",
      "lesson": "XC-_49DYtkQ"
+    },
+    {
+     "step": "Basic step and hop",
+     "counts": "1-2-3",
+     "teacher": "arrii parrii - Dance Armenian",
+     "lesson": "bFc3pNPgq-c"
+    },
+    {
+     "step": "Cross swing tap",
+     "counts": "1-2-3",
+     "teacher": "arrii parrii - Dance Armenian",
+     "lesson": "bFc3pNPgq-c"
+    },
+    {
+     "step": "Extended leg kick switch",
+     "counts": "1-2-3",
+     "teacher": "arrii parrii - Dance Armenian",
+     "lesson": "bFc3pNPgq-c"
     }
    ],
    "witnesses": [
-    "the teacher Ani Keshishyan, in a filmed lesson"
+    "the teacher Ani Keshishyan, in a filmed lesson",
+    "the teacher arrii parrii - Dance Armenian, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -161,7 +180,19 @@
      "teachers": 1
     },
     {
+     "call": "Out and up",
+     "teachers": 1
+    },
+    {
      "call": "Ready",
+     "teachers": 1
+    },
+    {
+     "call": "Switch",
+     "teachers": 1
+    },
+    {
+     "call": "Tap the feet",
      "teachers": 1
     }
    ],
@@ -191,5 +222,5 @@
   "the_tradition_is_named": "Armenia/Georgia, Caucasus",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

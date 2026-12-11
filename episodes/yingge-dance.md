@@ -1,8 +1,8 @@
 # Yingge dance — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned Chaoshan folk dance master rooted in martial arts.
@@ -117,7 +117,7 @@ NARRATION: Step 1: Marching in rhythm to bass drums
 NARRATION: Step 2: Executing cudgel strikes coordinated with drumbeats
 NARRATION: Footwork from the sources: footwork being the most important as it drives all other techniques
 NARRATION: Drill: Hold the 50cm cudgel with Taiji pattern ends
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -137,11 +137,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: incorrect leg height during the 'fierce stance'
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -185,7 +185,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Marching in rhythm to bass drums
 NARRATION: Step 2: Executing cudgel strikes coordinated with drumbeats
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -205,11 +205,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: incorrect leg height during the 'fierce stance'
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -253,7 +253,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Executing cudgel strikes coordinated with drumbeats
 NARRATION: Step 2: Adopting the Da Zhan Ma stance
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -272,11 +272,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: incorrect leg height during the 'fierce stance'
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated cudgel striking using upper body movements and modified hand drums. · For children: A rhythmic matching game using short colored sticks to mimic cudgel strikes. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -316,9 +316,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 53 tutorial(s) of the ritual-sacred family studied · videos studied: 53
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; patia; lua pati; le manu; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2; every time the blade faces down count; right left right right; left right left left; 5-6-7-8; kamu juga ikuti seperti ini; duduknya kaki seperti ini
+Demonstration: views used by most teachers: front, side; tempo progression: slow
+Cues: grip the drumstick's center; twist wrists in figure eights; assume a horse stance; strike once; heels kick up to smack your rear
+Common mistakes the studied teachers name: incorrect leg height during the 'fierce stance'
 
 Sources (2): https://en.wikipedia.org/wiki/Yingge_dance; https://www.wikidata.org/wiki/Q8053705

@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "joropo",
  "name": "Joropo",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
-  "one_witness": 9,
-  "missing": 19
+  "one_witness": 11,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -72,7 +72,36 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Zapateo 1",
+     "counts": "ta-tan-tan-tan-tan-tan",
+     "teacher": "ANTOLOGIAS DE MI PUEBLO ANDEP",
+     "lesson": "BVAArUc_DdU"
+    },
+    {
+     "step": "Zapateo 2 Metralleta",
+     "counts": "ta-ka-ta-ka-ta-ka",
+     "teacher": "ANTOLOGIAS DE MI PUEBLO ANDEP",
+     "lesson": "BVAArUc_DdU"
+    },
+    {
+     "step": "Zapateo 3",
+     "counts": "ta-tan-tan ta-tan-tan",
+     "teacher": "ANTOLOGIAS DE MI PUEBLO ANDEP",
+     "lesson": "BVAArUc_DdU"
+    },
+    {
+     "step": "Remate",
+     "counts": "1-2-3",
+     "teacher": "ANTOLOGIAS DE MI PUEBLO ANDEP",
+     "lesson": "BVAArUc_DdU"
+    }
+   ],
+   "witnesses": [
+    "the teacher ANTOLOGIAS DE MI PUEBLO ANDEP, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -157,12 +186,21 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 3
   }
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "debe sonar",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -186,5 +224,5 @@
   "the_tradition_is_named": "Venezuela, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

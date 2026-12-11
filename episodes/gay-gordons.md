@@ -1,6 +1,6 @@
 # Gay Gordons — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -141,8 +141,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: starting on the wrong foot
 NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
+NARRATION: Teachers of this dance warn against: starting on the wrong foot
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm positioning (allemande hold frame) and seated marching foot taps to the 2/4 meter. · For children: Create a musical statues variant where children march in couples and must switch partners when the music pauses.
 MUSIC: silence
@@ -214,8 +214,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: starting on the wrong foot
 NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
+NARRATION: Teachers of this dance warn against: starting on the wrong foot
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm positioning (allemande hold frame) and seated marching foot taps to the 2/4 meter. · For children: Create a musical statues variant where children march in couples and must switch partners when the music pauses.
 MUSIC: silence
@@ -285,8 +285,8 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: starting on the wrong foot
 NARRATION: Teachers of this dance warn against: getting mixed up with hands and twisted round in the wrong way
+NARRATION: Teachers of this dance warn against: starting on the wrong foot
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm positioning (allemande hold frame) and seated marching foot taps to the 2/4 meter. · For children: Create a musical statues variant where children march in couples and must switch partners when the music pauses.
 MUSIC: silence
@@ -335,7 +335,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: left right left right; tap; step turn; forwards 2 3 turn around; backwards 2 3 stop
-Common mistakes the studied teachers name: starting on the wrong foot; getting mixed up with hands and twisted round in the wrong way
+Cues: forwards 2 3 turn around; backwards 2 3 stop; left right left right; tap; step turn
+Common mistakes the studied teachers name: getting mixed up with hands and twisted round in the wrong way; starting on the wrong foot
 
 Sources (2): https://en.wikipedia.org/wiki/Gay_Gordons_(dance); https://www.wikidata.org/wiki/Q5528586

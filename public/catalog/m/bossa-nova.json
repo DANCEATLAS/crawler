@@ -5,11 +5,11 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 10,
-  "one_witness": 11,
+  "held": 12,
+  "one_witness": 9,
   "missing": 8
  },
- "a_first_piece_could_be_asked_for": false,
+ "a_first_piece_could_be_asked_for": true,
  "the_music": {
   "danced_to": {
    "state": "held",
@@ -69,9 +69,10 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher Dancezing, in a filmed lesson",
     "the teacher Linedancekelowna, in a filmed lesson"
    ],
    "count": 8,
@@ -88,8 +89,32 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "side together side touch",
+     "counts": "1-2-3-4",
+     "teacher": "Dancezing",
+     "lesson": "-CsAAap-0GM"
+    },
+    {
+     "step": "side together side kick",
+     "counts": "5-6-7-8",
+     "teacher": "Dancezing",
+     "lesson": "-CsAAap-0GM"
+    },
+    {
+     "step": "step cross side kick",
+     "counts": "1-2-3-4",
+     "teacher": "Dancezing",
+     "lesson": "-CsAAap-0GM"
+    },
+    {
+     "step": "behind side cross hold",
+     "counts": "5-6-7-8",
+     "teacher": "Dancezing",
+     "lesson": "-CsAAap-0GM"
+    },
     {
      "step": "sailor quarter turn",
      "counts": "1-2-3-4",
@@ -104,6 +129,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Dancezing, in a filmed lesson",
     "the teacher Linedancekelowna, in a filmed lesson"
    ]
   },
@@ -625,6 +651,22 @@
      "teachers": 1
     },
     {
+     "call": "left together",
+     "teachers": 1
+    },
+    {
+     "call": "left touch",
+     "teachers": 1
+    },
+    {
+     "call": "right kick",
+     "teachers": 1
+    },
+    {
+     "call": "right together",
+     "teachers": 1
+    },
+    {
      "call": "sailor quarter turn",
      "teachers": 1
     }
@@ -645,6 +687,7 @@
    "state": "held",
    "value": [
     "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance",
     "major or minor as the style's recordings are",
     "its length is that of real pieces"
    ],
@@ -663,5 +706,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-11"
 }

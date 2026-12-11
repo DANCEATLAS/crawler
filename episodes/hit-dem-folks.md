@@ -1,8 +1,8 @@
 # Hit Dem Folks — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic urban street dance educator rooted in Atlanta hip-hop culture.
@@ -116,7 +116,7 @@ NARRATION: Step 1: Cross arms twice in front of the body
 NARRATION: Step 2: Raise arms in a 'U' shape
 NARRATION: Footwork from the sources: lifts one leg during the signature hit
 NARRATION: Drill: Cross arms twice smoothly in front of the chest
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -137,11 +137,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: doing it without a bounce
+NARRATION: Teachers of this dance warn against: having your arm too close in your face
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -184,7 +185,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Cross arms twice in front of the body
 NARRATION: Step 2: Raise arms in a 'U' shape
 NARRATION: Drill: Bend arms inward toward the chest
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -207,11 +208,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: doing it without a bounce
+NARRATION: Teachers of this dance warn against: having your arm too close in your face
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -254,7 +256,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Bend arms inward toward the center of the body into a flexing pose
 NARRATION: Step 2: Lift one leg simultaneously with the inward arm bend on the specific beat
 NARRATION: Drill: Execute Hit Dem Folks consecutively with varied phrasing
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -275,11 +277,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: doing it without a bounce
+NARRATION: Teachers of this dance warn against: having your arm too close in your face
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -321,9 +324,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 148 tutorial(s) of the street-urban family studied · videos studied: 148
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; 5-6-7-8; bend your knees; cross; dab; drop; one and two; step touch; anchor in place; here we go; lock your arms; apri sinistra
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: bounce with it; one leg go up; put a little bounce into it
+Common mistakes the studied teachers name: doing it without a bounce; having your arm too close in your face
 
 Sources (2): https://en.wikipedia.org/wiki/Hit_Dem_Folks; https://www.wikidata.org/wiki/Q110921126

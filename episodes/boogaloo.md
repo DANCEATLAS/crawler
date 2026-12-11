@@ -1,6 +1,6 @@
 # Boogaloo — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); the hero video's vision check; licensed images (3 needed); two or more connections; what to avoid / common mistakes
 
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 19 tutorial(s) of the latin-caribbean family studied · videos studied: 19
+Source: 22 tutorial(s) of the latin-caribbean family studied · videos studied: 22
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: left right left; right left right; shift your weight; hands above the waist; one two three tap five six seven tap; one two three four five six seven eight; abre cierra abre tap; ancho de tus hombros; lado a lado siempre; march on the spot; walk forward; do it again
+Cues: vuelta; floreo; escobilla'o; zapateo; paseo; atrs cruza pisa; mujer pie derecho hombre pie izquierdo; tomamos pareja; left right left; right left right; shift your weight; hands above the waist
 
 Sources (6): https://en.wikipedia.org/wiki/Boogaloo; https://www.wikidata.org/wiki/Q892958; https://es.wikipedia.org/wiki/Bugalú; https://fr.wikipedia.org/wiki/Boogaloo; https://de.wikipedia.org/wiki/Boogaloo_(Musikstil); https://it.wikipedia.org/wiki/Boogaloo_(genere_musicale)

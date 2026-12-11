@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-10T02:13:17Z_
+_Generated 2026-12-11T04:51:19Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ _Generated 2026-12-10T02:13:17Z_
 | folk-dance-of-mexico | reject | 10.0 | not_duplicate, banned_phrasing, judge_score=10.0, not_a_dance | baile-folklorico |
 | gangnam-style | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | peruvian-dances | reject | 10.0 | sections_filled, judge_score=10.0, not_a_dance, sacred |  |
+| son-music | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
 | feather-step | reject | 9.85 | citations, country, region, judge_score=9.85, not_a_dance |  |
 | fleckerl | reject | 9.85 | judge_score=9.85, not_a_dance |  |
@@ -69,6 +70,7 @@ _Generated 2026-12-10T02:13:17Z_
 | dance-education | reject | 9.7 | country, judge_score=9.7, not_a_dance |  |
 | huiyen-lallong | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
 | rain-dancing | reject | 9.7 | country, judge_score=9.7, not_a_dance, sacred |  |
+| ski-ballet | reject | 9.7 | not_duplicate, sections_filled, judge_score=9.7, not_a_dance | acro-dance |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -133,6 +135,7 @@ _Generated 2026-12-10T02:13:17Z_
 | choreography-dance | reject | 9.3 | country, judge_score=9.3, not_a_dance |  |
 | novelty-and-fad-dances | reject | 9.3 | judge_score=9.3, not_a_dance |  |
 | outline-of-dance | reject | 9.3 | judge_score=9.3, not_a_dance |  |
+| romani-people | reject | 9.3 | country, judge_score=9.3, not_a_dance |  |
 | baton-twirling | reject | 9.25 | banned_phrasing, judge_score=9.25, not_a_dance |  |
 | son-mexicano | reject | 9.25 | insight_concrete, sacred_handled, judge_score=9.25, doubts=1, not_a_dance, sacred |  |
 | australian-dancing-society | reject | 9.25 | judge_score=9.25, not_a_dance |  |
@@ -187,6 +190,8 @@ _Generated 2026-12-10T02:13:17Z_
 | pop-lock-drop-it | reject | 8.8 | judge_score=8.8, not_a_dance |  |
 | wandance | reject | 8.8 | judge_score=8.8, not_a_dance |  |
 | open-morris | reject | 8.8 | judge_score=8.8, not_a_dance |  |
+| shangaan-people | reject | 8.8 | insight_concrete, judge_score=8.8, not_a_dance |  |
+| stage-diving | reject | 8.8 | judge_score=8.8, not_a_dance |  |
 | vernacular-dance | reject | 8.75 | country, not_duplicate, judge_score=8.75, not_a_dance | hip-hop-dance |
 | melpa-sing-sing | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | tecno-brega | reject | 8.7 | insight_concrete, judge_score=8.7, not_a_dance |  |
@@ -207,6 +212,7 @@ _Generated 2026-12-10T02:13:17Z_
 | look-at-my-dab | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | thizzle-dance | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | physically-integrated-dance | reject | 8.7 | country, sections_filled, judge_score=8.7, not_a_dance |  |
+| romania | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | party-of-the-people | reject | 8.65 | citations, profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | the-maid-of-cashmere | reject | 8.65 | sections_filled, sacred_handled, judge_score=8.65, not_a_dance, sacred |  |
 | crow-hop | reject | 8.65 | citations, sections_filled, judge_score=8.65, not_a_dance, sacred |  |
@@ -272,6 +278,10 @@ _Generated 2026-12-10T02:13:17Z_
 | nicaragua | reject | 8.65 | sections_filled, judge_score=8.65, not_a_dance |  |
 | peru | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 | poland | reject | 8.65 | not_duplicate, judge_score=8.65, not_a_dance | polska |
+| rusyns | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
+| sabaragamuwa-province-sri-lanka | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
+| scotland | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
+| sophisticated-swing | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | vallenato | reject | 8.6 | citations, judge_score=8.6, not_a_dance |  |
 | japan-dance-delight | reject | 8.6 | judge_score=8.6, doubts=1, not_a_dance |  |
 | ballet-folklorico-de-mexico | reject | 8.6 | citations, sacred_handled, judge_score=8.6, not_a_dance, sacred |  |
@@ -293,16 +303,6 @@ _Generated 2026-12-10T02:13:17Z_
 | hotty-toddy | reject | 8.4 | judge_score=8.4, not_a_dance |  |
 | javotte-ballet | reject | 8.4 | sections_filled, judge_score=8.4, not_a_dance |  |
 | street-dance | reject | 8.4 | banned_phrasing, judge_score=8.4, not_a_dance |  |
-| carol | reject | 8.4 | sacred_handled, judge_score=8.4, not_a_dance, sacred |  |
-| zar-egypt | reject | 8.4 | judge_score=8.4, not_a_dance, sacred |  |
-| sivas-bar | reject | 8.4 | judge_score=8.4, not_a_dance, sacred |  |
-| ghana-malta | reject | 8.4 | judge_score=8.4, not_a_dance |  |
-| australian-contemporary-dance | reject | 8.4 | sections_filled, judge_score=8.4, not_a_dance |  |
-| bolivia | reject | 8.4 | judge_score=8.4, not_a_dance |  |
-| chhattisgarh | reject | 8.4 | judge_score=8.4, not_a_dance |  |
-| dance-research | reject | 8.4 | country, judge_score=8.4, not_a_dance |  |
-| history-of-dance | reject | 8.4 | country, banned_phrasing, sacred_handled, judge_score=8.4, not_a_dance, sacred |  |
-| lemko | reject | 8.4 | judge_score=8.4, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 
@@ -452,10 +452,11 @@ _Generated 2026-12-10T02:13:17Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (52) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (53) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| temani-dance | dance move/step/figure: The Yemenite step (Tza’ad Temani) is a dance step widely practiced by Yemenite Jewish  |
 | open-position | dance move/step/figure: In partner dancing, an open position is a position in which partners are connected pri |
 | mashed-potato-dance | dance move/step/figure: The Mashed Potato is a dance move which was a popular dance craze of 1962. The dance m |
 | glossary-of-dance-moves | dance move/step/figure: This is an alphabetic list of dance moves.

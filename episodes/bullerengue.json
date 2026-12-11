@@ -1,0 +1,844 @@
+{
+ "slug": "bullerengue",
+ "name": "Bullerengue",
+ "pack_version": "e2",
+ "built_at": "2026-12-11T04:48:50Z",
+ "researched_at": "2026-12-11T03:35:46Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected elder cantadora who emphasizes that the rhythm is 'caught' (coger) rather than taught.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bullerengue",
+   "bullarengue",
+   "baile cantao",
+   "fandango de lengua"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bullerengue",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Pulse of the Palenque",
+     "This is Bullerengue. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (wKoL8fEOuEU)",
+     "Title card: Bullerengue · Colombia · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bullerengue developed in the 'palenques' or maroon communities formed by formerly enslaved Africans in the Caribbean region.",
+     "It is closely linked to San Basilio de Palenque, founded in 1608 by Benkos Biohó.",
+     "Historically, the music and dance were used to celebrate freedom and mark life transitions, such as puberty."
+    ],
+    "on_screen": [
+     "Map: Colombia · South America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally a rite of passage for young women, it now serves as a celebration of Afro-descendant identity and fertility.",
+     "It is performed at local festivals, family events, and community gatherings.",
+     "In Panama, it historically celebrated a husband's successful return from a hunt.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "In Colombia, the dance is traditionally performed by women only.",
+     "Dancers move in a line with an upright posture and short, shuffling steps.",
+     "They use their large skirts (pollerones) to perform figures that symbolize fertility.",
+     "Watch for Manejo de pollerón."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (wKoL8fEOuEU)",
+     "Captions name each signature move as it appears",
+     "Formation: Dancers enter in a line (fila) into a patio or open space."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The ensemble is entirely percussive.",
+     "It features the 'tambor llamador' (macho) which marks the tempo, and the 'tambor alegre' (hembra) which improvises.",
+     "Listen for the Tambor alegre (hembra), Tambor llamador (macho), Palmas (handclaps), Tablas or Gallitos.",
+     "The pulse is 2/4 or 6/8.",
+     "A dense thicket of percussion dominated by the sharp cracks of the tambor alegre and the steady heartbeat of the llamador, overlaid by the powerful, often raspy voices of elderly cantadoras and a rhythmic wall of handclaps."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Ancestras — Petrona Martínez; La Candela Viva — Totó la Momposina; Ancestras — Petrona Martínez (2021)",
+     "Waveform or rhythm-pattern graphic: Constant 'llamador' pulse with syncopated 'alegre' improvisations."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Women wear 'pollerones'—long, wide, often flowery skirts—with ruffled blouses.",
+     "Hair is typically adorned with red or white hibiscus flowers.",
+     "Performances traditionally take place in communal patios or during patron saint festivals, such as the feasts of San Juan and San Pedro in June, or the Inmaculada Concepción in December."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Petrona Martínez, Totó la Momposina, Graciela Salgado, Irene Martínez, Etelvina Maldonado, and Ceferina Banquez.",
+     "Modern researchers like Urián Sarmiento Obando have also been instrumental in its preservation.",
+     "Variants include 'bullerengue sentao' (slow), 'chalupa' (fast), and 'pajarito' or 'fandango de lengua'.",
+     "Bullerengue is a foundational 'baile cantado' that has influenced other Caribbean rhythms like cumbia."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bullerengue is sibling of Cumbia: Shares the 'paso corto' and Caribbean coastal origins.",
+     "Bullerengue is variant of Chalupa: A faster rhythmic variation of the bullerengue complex."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Maintain an upright, vertical posture.",
+     "Execute short, shuffling steps (paso corto) similar to cumbia.",
+     "Count it: 1-2-3-4-5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the rhythmic soul of Colombia's first free towns through the voices of the matriarchs who kept the drum beating.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "The Heartbeat",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: The Heartbeat.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected elder cantadora who emphasizes that the rhythm is 'caught' (coger) rather than taught."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and vertical (posición erguida).",
+      "Hands often held high for clapping; arms used to manipulate the large skirt.",
+      "Subtle hip movement driven by the short steps; torso remains mostly stable."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 6/8.",
+      "Rhythm pattern: Constant 'llamador' pulse with syncopated 'alegre' improvisations..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain an upright, vertical posture.",
+      "Step 2: Execute short, shuffling steps (paso corto) similar to cumbia.",
+      "Footwork from the sources: Short steps (paso corto) similar to cumbia, maintaining contact with the ground.",
+      "Drill: Clapping on the off-beat with the chorus"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Clap hands high in the air in synchronization with the chorus.",
+      "Step 4: Grasp the edges of the pollerón skirt to create flowing waves.",
+      "Drill: Finding the steady pulse of the llamador"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work. · For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work.",
+      "For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Heartbeat.",
+      "Originally a rite of passage for young women, it now serves as a celebration of Afro-descendant identity and fertility.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Grounded Step",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Grounded Step.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected elder cantadora who emphasizes that the rhythm is 'caught' (coger) rather than taught."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and vertical (posición erguida).",
+      "Hands often held high for clapping; arms used to manipulate the large skirt.",
+      "Subtle hip movement driven by the short steps; torso remains mostly stable."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 6/8.",
+      "Rhythm pattern: Constant 'llamador' pulse with syncopated 'alegre' improvisations..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform circular figures symbolizing fertility offerings.",
+      "Drill: The 'paso corto' shuffle"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Manejo de pollerón: Using the wide skirt to create visual figures representing fertility.",
+      "Drill: Maintaining the upright 'erguida' posture while moving"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work. · For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work.",
+      "For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Dancers enter in a line (fila) into a patio or open space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Grounded Step.",
+      "Key figures include Petrona Martínez, Totó la Momposina, Graciela Salgado, Irene Martínez, Etelvina Maldonado, and Ceferina Banquez.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Pollerón",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Pollerón.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected elder cantadora who emphasizes that the rhythm is 'caught' (coger) rather than taught."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and vertical (posición erguida).",
+      "Hands often held high for clapping; arms used to manipulate the large skirt.",
+      "Subtle hip movement driven by the short steps; torso remains mostly stable."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 6/8.",
+      "Rhythm pattern: Constant 'llamador' pulse with syncopated 'alegre' improvisations..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Grasp the edges of the pollerón skirt to create flowing waves.",
+      "Step 2: Perform circular figures symbolizing fertility offerings.",
+      "Drill: Coordinated skirt waves with the footwork"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Manejo de pollerón: Using the wide skirt to create visual figures representing fertility.",
+      "Drill: Basic circular floor patterns"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid excessive torso swaying or disconnected arm movements; the dance must remain grounded."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work. · For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the call-and-response singing and handclaps while seated; use upper body swaying to mimic skirt work.",
+      "For children: A 'follow the leader' line where children mimic the cantadora's calls and the lead dancer's skirt movements."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Dancers enter in a line (fila) into a patio or open space."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Pollerón.",
+      "Bullerengue is a foundational 'baile cantado' that has influenced other Caribbean rhythms like cumbia.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4 or 6/8",
+  "rhythm_pattern": "Constant 'llamador' pulse with syncopated 'alegre' improvisations.",
+  "instruments": [
+   "Tambor alegre (hembra)",
+   "Tambor llamador (macho)",
+   "Palmas (handclaps)",
+   "Tablas or Gallitos",
+   "Totuma (in some variants)"
+  ],
+  "vocal_style": "Call-and-response; lead singer improvises verses (décimas) with a responding chorus.",
+  "musical_form": "Strophic with improvisational vocal sections.",
+  "mood": [
+   "communal",
+   "rhythmic",
+   "earthy",
+   "celebratory",
+   "resistant"
+  ],
+  "sound_description": "A dense thicket of percussion dominated by the sharp cracks of the tambor alegre and the steady heartbeat of the llamador, overlaid by the powerful, often raspy voices of elderly cantadoras and a rhythmic wall of handclaps.",
+  "listen_before_composing": [
+   "Ancestras — Petrona Martínez",
+   "La Candela Viva — Totó la Momposina",
+   "Ancestras — Petrona Martínez (2021)",
+   "La candela viva — Jorge Celedón, Totó la Momposina (2013)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bullerengue (Colombia). Meter 2/4 or 6/8. Rhythm pattern: Constant 'llamador' pulse with syncopated 'alegre' improvisations.. Instruments: Tambor alegre (hembra), Tambor llamador (macho), Palmas (handclaps), Tablas or Gallitos, Totuma (in some variants). Vocal style: Call-and-response; lead singer improvises verses (décimas) with a responding chorus.. Form: Strophic with improvisational vocal sections.. Mood: communal, rhythmic, earthy, celebratory, resistant. It should sound like this: A dense thicket of percussion dominated by the sharp cracks of the tambor alegre and the steady heartbeat of the llamador, overlaid by the powerful, often raspy voices of elderly cantadoras and a rhythmic wall of handclaps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "wKoL8fEOuEU",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Women wear 'pollerones'—long, wide, often flowery skirts—with ruffled blouses. Hair is typically adorned with red or white hibiscus flowers. Performances traditionally take place in communal patios or during patron saint festivals, such as the feasts of San Juan and San Pedro in June, or the Inmaculada Concepción in December.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABullerengue.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Bullerengue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bullerengue.jpg/1280px-Bullerengue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jessica Cardona Bijalba / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABullerengue.jpg",
+    "description": "Bullerengue dance is traditional from the Colombian Caribbean region, it has a great African heritage, where women are protagonists through heartfelt songs about the freedom of a multiethnic and multicultural country such as Colombia."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Red and white hibiscus flowers",
+   "Hand-carved wooden drums",
+   "Wide, swirling colorful skirts",
+   "Dust rising from the patio floor"
+  ],
+  "costume_notes": "Women wear 'pollerones'—long, wide, often flowery skirts—with ruffled blouses. Hair is typically adorned with red or white hibiscus flowers. Performances traditionally take place in communal patios or during patron saint festivals, such as the feasts of San Juan and San Pedro in June, or the Inmaculada Concepción in December.",
+  "setting_notes": "Originally a rite of passage for young women, it now serves as a celebration of Afro-descendant identity and fertility. It is performed at local festivals, family events, and community gatherings. In Panama, it historically celebrated a husband's successful return from a hunt.",
+  "map": {
+   "country": "Colombia",
+   "region": "South America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front",
+   "tempo progression: slow → full",
+   "repetitions per step: about 8"
+  ],
+  "cues": [
+   "movimientos circulares",
+   "inicia atrs",
+   "hacemos ocho crculos"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "círculos con la cadera",
+    "counts": "8 counts",
+    "description": "Circular hip movements with hands on hips"
+   },
+   {
+    "name": "oliage de atrás hacia adelante con los pies",
+    "counts": "16 counts",
+    "description": "Skirt movement with alternating foot taps starting back"
+   },
+   {
+    "name": "pequeños círculos",
+    "counts": "16 counts",
+    "description": "Circular skirt motions with changing arm positions"
+   },
+   {
+    "name": "elevación de la falda",
+    "counts": "8 counts",
+    "description": "Skirt raised behind the head while moving hips"
+   }
+  ]
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bullerengue",
+  "https://www.wikidata.org/wiki/Q4996773",
+  "https://es.wikipedia.org/wiki/Bullerengue",
+  "https://fr.wikipedia.org/wiki/Bullerengue"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "dd85077d41c0702523e6457a712befbc3108276d1623d40117bf0503346d0cae",
+ "hero_checked": "pass"
+}

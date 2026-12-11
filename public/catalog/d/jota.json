@@ -150,10 +150,32 @@
   },
   "tutorials": [
    {
+    "youtube_id": "5sVyvKVZ1ZA",
+    "title": "Cómo bailar la Jota - Tutorial escolar ADMURM",
+    "channel": "Folklore y Escuela",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "4NGkg7leVP8",
     "title": "🎶👣Aprende una jota asturiana paso a paso",
     "channel": "ALADANZA educación y tradición",
     "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "FCrKNBHIt2U",
+    "title": "Easy Basque dance tutorial #5 -Fandango Jota",
+    "channel": "Wild West Ranch",
+    "level": "beginner",
     "pos": 0,
     "neg": 0,
     "ratio": 0.5,
@@ -526,6 +548,80 @@
    }
   },
   {
+   "youtube_id": "6_r5lI9VwF0",
+   "url": "https://www.youtube.com/watch?v=6_r5lI9VwF0",
+   "title": "Bailemos la Jota Cordobesa (Córdoba) - Tutorial 6 de 23",
+   "channel": "Canal Siete",
+   "analysed_on": "2026-12-11",
+   "level": "intermediate",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3 / 1-2-3-4-5",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Introduction to Jota Cordobesa by Ricky Pashkus"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Demonstration and breakdown of choreography figures including vuelta entera and paseos"
+    },
+    {
+     "t": "3:26",
+     "seconds": 206,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of basic steps, zapateo, and castanets"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico",
+     "counts": "1-2-3",
+     "description": "Fundamental step in three movements starting with left foot"
+    },
+    {
+     "name": "Zapateo",
+     "counts": "1-2-3-4-5",
+     "description": "Perercussive footwork pattern starting with left foot"
+    },
+    {
+     "name": "Zarandeo",
+     "counts": "1-2-3",
+     "description": "Feminine partner movement accompanying the zapateo"
+    }
+   ],
+   "cues": [
+    "un dos tres"
+   ],
+   "teacher_style": "The instructor explains folkloric dance movements methodically with a narrator voiceover while dancers demonstrate. Detailed breakdowns of footwork, counts, and history are presented in an instructional format.",
+   "distinctive_method": "Combining narrative historical context with precise close-ups of dancer's feet and on-screen graphical count indicators.",
+   "what_works": [
+    "Clear close-up shots of footwork and detailed count breakdowns"
+   ],
+   "what_hinders": [
+    "Voiceover narration rather than live in-person instruction"
+   ],
+   "evidence": [
+    {
+     "start_s": 349,
+     "end_s": 428,
+     "topic": "movement",
+     "observation": "Close-up of feet demonstrating weight transfer and step sequence for the basic step",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact muscle engagement under clothing",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "FCrKNBHIt2U",
    "url": "https://www.youtube.com/watch?v=FCrKNBHIt2U",
    "title": "Easy Basque dance tutorial #5 -Fandango Jota",
@@ -692,6 +788,6 @@
   "polished": false,
   "file": "episodes/jota.json"
  },
- "fingerprint": "104620f74fdcb326",
- "updated": "2026-12-10"
+ "fingerprint": "8187703935d5c4ec",
+ "updated": "2026-12-11"
 }

@@ -27,6 +27,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kabir_panth",
   "wikidata_qid": "Q6344230",
   "unesco": false,
+  "hero_video_youtube_id": "CVZhFchIFUo",
+  "video_stack": [
+   {
+    "youtube_id": "CVZhFchIFUo",
+    "role": "hero",
+    "title": "झूम झूम के नाचव पंथी l Jhum Jhum Ke Nachav Panthi l Cg Recording Dance",
+    "channel": "Bhushan Kumar",
+    "hd": true
+   },
+   {
+    "youtube_id": "2r6Qf0O6R6k",
+    "role": "rendition",
+    "title": "Balika Panthi Party Ghana | बालिका पंथी पार्टी घाना | बहुत ही सुंदर प्रस्तुति #panthi #ghana",
+    "channel": "Rahul Khute Vlogs",
+    "hd": true
+   },
+   {
+    "youtube_id": "WPlfWJRILiU",
+    "role": "rendition",
+    "title": "26 january panthi dance delhi 2023 दिल्ली में प्रस्तुत होने वाली पंथी नृत्य",
+    "channel": "indian explorer",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -74,7 +98,13 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-11T03:59:40Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "teaching": {
@@ -280,7 +310,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -290,27 +320,83 @@
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "CVZhFchIFUo",
+   "url": "https://www.youtube.com/watch?v=CVZhFchIFUo",
+   "analysed_on": "2026-12-11",
+   "observation": {
+    "setting": "on a stage with a blue backdrop and decorative lights",
+    "dancers": "six dancers: four men and two women, mixed group",
+    "formation_and_space": "a line across the stage, occasionally shifting formation and facing different directions",
+    "posture": "upright torso, knees bent with bouncy weight distribution",
+    "footwork": "fast-paced stepping on the balls of the feet, lifting knees and jumping in place; exact foot placement details cannot be clearly seen due to low resolution",
+    "arms_and_hands": "arms move up and down, waving small white flags or holding hands in devotional gestures",
+    "hips_and_torso": "minimal torso isolation, gentle swaying with the bouncing steps",
+    "partnering": "none",
+    "levels_jumps_turns": "jumping and dropping to one knee before rising back up",
+    "costume_and_props": "all dancers wear white attire; women wear dhotis or sarees with silver belts and flower garlands in their hair; men wear white shirts, trousers, and headbands; holding small white flags",
+    "cannot_infer": "exact footwork details and fast-paced micro-movements are obscured by video resolution",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "synthesizer"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "dancers bow in unison with hands pressed together in prayer"
+     },
+     {
+      "start_s": 50,
+      "end_s": 60,
+      "what": "bouncing step side to side while waving arms overhead"
+     },
+     {
+      "start_s": 136,
+      "end_s": 145,
+      "what": "dancers line up in a diagonal wave formation, swaying and raising flags"
+     },
+     {
+      "start_s": 228,
+      "end_s": 235,
+      "what": "lifting one leg high and hopping on the standing foot"
+     },
+     {
+      "start_s": 249,
+      "end_s": 255,
+      "what": "dropping down to one knee while keeping hands in prayer position"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/panthi.json"
  },
- "fingerprint": "1d990a39e7e8f046",
- "updated": "2026-12-10"
+ "fingerprint": "89ee9c1d619f915e",
+ "updated": "2026-12-11"
 }

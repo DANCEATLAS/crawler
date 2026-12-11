@@ -1,13 +1,123 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "intense physical conditioning drills",
+          "barefoot training on rough or hot surfaces",
+          "complex competitive footwork"
+        ],
+        "counts": "Simplified steady beats focusing on matching a partner's direction.",
+        "duration_minutes": "3",
+        "game_version": "A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "balance challenges",
+          "fast turns",
+          "zapateo foot strikes",
+          "barefoot hot pavement exposure"
+        ],
+        "counts": "Counted in steady, slow measures without rapid foot strikes.",
+        "seated_version": "Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position.",
+        "standing_version": "Supported stepping without deep knee bends or fast turns, keeping the pace reduced.",
+        "tempo_and_range": "Reduced tempo and minimized spatial range to protect joints and balance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Distinguish between correct upper body posture with handkerchief elevation versus slumped positioning.",
+          "source": "https://fr.wikipedia.org/wiki/Marinera"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Handkerchief rotation and basic spatial framing facing a partner.",
+          "source": "https://en.wikipedia.org/wiki/Marinera"
+        },
+        {
+          "description": "Executing basic step turns and maintaining eye contact without touching.",
+          "source": "https://fr.wikipedia.org/wiki/Marinera"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic cardiovascular stamina and upright postural alignment.",
+          "source": "https://en.wikipedia.org/wiki/Marinera"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Paired male and female partnership maintaining non-contact spatial distance.",
+          "source": "https://en.wikipedia.org/wiki/Marinera"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "One hand continuously waves and flutters a white handkerchief while the other hand manages costume skirts or waist alignment.",
+      "difficulty": "advanced",
+      "footwork": "Zapateo (percussive foot strikes) combined with short, intricate steps; women dance barefoot in the northern variant while men wear shoes.",
+      "formation_and_space": "Couples start separated by two to three meters, circling and turning around each other in a dynamic spatial dialogue.",
+      "hips_and_torso": "Controlled, swaying hip and torso movements that emphasize feminine grace and masculine gallantry during the courtship chase.",
+      "levels_and_jumps": "Ground-level footwork and turning with no elevated acrobatics or jumps.",
+      "partnering": "Non-contact courtship dance where partners circle, lock gazes, and flirt without touching until permitted near the conclusion.",
+      "posture": "Upright, elegant posture with engaged torso, shoulders back, and one hand raising a handkerchief overhead.",
+      "signature_moves": [
+        {
+          "description": "Partners trace circular paths around one another while twirling handkerchiefs to signal playful pursuit.",
+          "name": "The Courtship Circle"
+        },
+        {
+          "description": "Rhythmic, percussive foot-striking executed against the ground to showcase technical mastery and stamina.",
+          "name": "Zapateo Footwork"
+        }
+      ],
+      "tempo_feel": "Vibrant and agile in northern variants, more slow-paced and cadenced in Lima salon styles.",
+      "what_to_avoid": "Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable."
+    },
+    "music_profile": {
+      "instruments": [
+        "cajón",
+        "guitars",
+        "clarinets",
+        "drums",
+        "bugles"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "elegant",
+        "lively",
+        "courtship",
+        "festive"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [
+        {
+          "artist": "Abelardo Gamarra and José Alvarado",
+          "title": "La Concheperla"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A rhythmic ensemble driven by the percussive snap of the cajón, strummed Spanish guitars, and soaring clarinets or brass band instrumentation, carrying a celebratory and conversational mood.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Handkerchief waving and introductory spacing between partners",
+        "Circular progression and turning around the partner",
+        "Zapateo and short virtuoso footwork steps by male and female dancers",
+        "Final approach and symbolic union"
+      ],
+      "formation": "Partner couple facing each other, maintaining separation with handheld handkerchiefs",
+      "level_notes": "Begins with basic posture and handkerchief manipulation, progressing to intense footwork and regional stylistic execution.",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "72b2f2974cc57f8ea9419d4e48762621c8d3b0d42596b93317f5c5edddb9500f",
+  "fingerprint": "5bd81656b84a6ffc5722aa2093dfb3f19d0f36d77a8ed2ca87d4421ec7822747",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +125,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "Investigate: What precise rhythmic accent patterns differentiate the regional phrasing of Marinera Limeña from Marinera Serrana? Evidence needed: Detailed ethnomusicological transcription scores of regional Peruvian criolla music."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +142,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific camera angles best capture the non-contact spatial interplay between partners during competitive Marinera Norteña performances? Evidence needed: Field documentation of competition stage recordings in Trujillo."
     ]
   },
   "id": "atlas:marinera",
@@ -45,8 +154,27 @@
   ],
   "music_options": [],
   "name": "Marinera",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "cde2a305b524ac05",
+      "next_evidence": "Field documentation of competition stage recordings in Trujillo.",
+      "question": "What specific camera angles best capture the non-contact spatial interplay between partners during competitive Marinera Norteña performances?",
+      "source": "https://en.wikipedia.org/wiki/Marinera",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure interactive digital instruction maintains the correct visual perspective of the courtship chase."
+    },
+    {
+      "domain": "research",
+      "id": "94f9da7d248e6c9b",
+      "next_evidence": "Detailed ethnomusicological transcription scores of regional Peruvian criolla music.",
+      "question": "What precise rhythmic accent patterns differentiate the regional phrasing of Marinera Limeña from Marinera Serrana?",
+      "source": "https://es.wikipedia.org/wiki/Marinera",
+      "status": "candidate_unreviewed",
+      "why_needed": "To allow precise musical composition and synchronization for learners."
+    }
+  ],
+  "research_file": "research_results/marinera.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +186,11 @@
   "slug": "marinera",
   "sources": [
     "https://en.wikipedia.org/wiki/Marinera",
-    "Source: Marinera on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Marinera"
+    "https://www.wikidata.org/wiki/Q222445",
+    "https://es.wikipedia.org/wiki/Marinera",
+    "https://fr.wikipedia.org/wiki/Marinera",
+    "https://pt.wikipedia.org/wiki/Marinera",
+    "https://de.wikipedia.org/wiki/Marinera"
   ],
   "state": "researching",
   "video_evidence": []

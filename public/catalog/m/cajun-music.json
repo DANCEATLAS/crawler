@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 14,
-  "missing": 13
+  "one_witness": 15,
+  "missing": 12
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -78,7 +78,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Cajun Two-Step",
+     "counts": "2 steps each way",
+     "teacher": "Ashley Menard",
+     "lesson": "4YGag3ee_zg"
+    }
+   ],
+   "witnesses": [
+    "the teacher Ashley Menard, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "one witness",
@@ -215,7 +226,15 @@
    "state": "one witness",
    "value": [
     {
+     "call": "follow the feet",
+     "teachers": 1
+    },
+    {
      "call": "kick ball change",
+     "teachers": 1
+    },
+    {
+     "call": "side step",
      "teachers": 1
     }
    ],
@@ -245,5 +264,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }

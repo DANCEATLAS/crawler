@@ -1,6 +1,6 @@
 # Ndombolo — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -339,8 +339,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: keep your legs bent; engage your glutes; hit each point; bend and lean forward; same leg same arm; we never stay up; forwards left backwards right; bend your knees; place your hands on your hips
+Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full
+Cues: keep your legs bent; engage your glutes; hit each point; forwards left backwards right; bend your knees; place your hands on your hips; bend and lean forward; same leg same arm; we never stay up
 Common mistakes the studied teachers name: dancing with straight legs, which makes it difficult to move the waist; moving legs incorrectly during hip rotation instead of keeping the lower body stable; confusing ndombolo hip movement with coupé-décalé or shakira-style hip shakes
 
 Sources (4): https://en.wikipedia.org/wiki/Ndombolo; https://www.wikidata.org/wiki/Q3337494; https://fr.wikipedia.org/wiki/Ndombolo; https://es.wikipedia.org/wiki/Ndombolo

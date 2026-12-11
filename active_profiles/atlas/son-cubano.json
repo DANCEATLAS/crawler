@@ -1,13 +1,134 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Close partner contact (use open hand holds)",
+          "Complex syncopation",
+          "Long historical lectures"
+        ],
+        "counts": "Wait, Step, Step, Step",
+        "duration_minutes": "15",
+        "game_version": "The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Intertwining legs",
+          "Fast turns",
+          "Deep knee bends"
+        ],
+        "counts": "2, 3, 4 (Pause 1)",
+        "seated_version": "Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1.",
+        "standing_version": "Small, grounded steps with a hand on a chair for balance; focus on the 2-3-4 rhythm without hip rotation.",
+        "tempo_and_range": "Use slower 'Bolero-son' tracks; keep steps within a 12-inch radius."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Stepping on the downbeat (1) is a fundamental rhythmic error in Son.",
+          "source": "https://de.wikipedia.org/wiki/Son_Cubano"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Identifying the silent '1' beat in a 4/4 son measure.",
+          "source": "https://de.wikipedia.org/wiki/Son_Cubano"
+        },
+        {
+          "description": "Executing the basic step on counts 2, 3, and 4.",
+          "source": "https://de.wikipedia.org/wiki/Son_Cubano"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to maintain a steady rhythm against a syncopated bass line.",
+          "source": "https://en.wikipedia.org/wiki/Son_cubano"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Closed partner position in a social dance setting.",
+          "source": "https://fr.wikipedia.org/wiki/Son_cubain"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Standard closed ballroom hold, but more relaxed and fluid than European styles.",
+      "difficulty": "intermediate",
+      "footwork": "Steps are taken on beats 2, 3, and 4. The feet stay close to the floor, emphasizing a grounded connection.",
+      "formation_and_space": "Couples move together in a small circular or linear space; not a 'traveling' dance like the waltz.",
+      "hips_and_torso": "Subtle, rhythmic hip movement (Cuban motion) resulting from the weight transfer on the off-beats.",
+      "levels_and_jumps": "None; the dance is strictly grounded.",
+      "partnering": "Close embrace; the lead is subtle, often communicated through the torso and frame.",
+      "posture": "Upright and elegant with a slight bend in the knees; partners maintain close proximity.",
+      "signature_moves": [
+        {
+          "description": "The fundamental timing of stepping on 2-3-4 and pausing on 1.",
+          "name": "Contratiempo"
+        },
+        {
+          "description": "The part of the dance where movements become more rhythmic and expressive as the music intensifies.",
+          "name": "Montuno section"
+        }
+      ],
+      "tempo_feel": "Relaxed but precise; the dancer 'waits' for the music.",
+      "what_to_avoid": "Stepping on the 1 (the downbeat); excessive upper body tension; large, traveling steps."
+    },
+    "music_profile": {
+      "instruments": [
+        "Tres",
+        "Bongo",
+        "Claves",
+        "Maracas",
+        "Double bass",
+        "Trumpet",
+        "Guitar"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "syncopated",
+        "elegant",
+        "rhythmic",
+        "nostalgic",
+        "sensual"
+      ],
+      "musical_form": "Two-part structure: a narrative 'largo' followed by a repetitive 'montuno'",
+      "reference_recordings": [
+        {
+          "artist": "Buena Vista Social Club",
+          "title": "Chan Chan"
+        },
+        {
+          "artist": "Septeto Nacional",
+          "title": "Échale Salsita"
+        },
+        {
+          "artist": "Trío Matamoros",
+          "title": "Son de la Loma"
+        }
+      ],
+      "rhythm_pattern": "Clave (3-2 or 2-3) with syncopated bass (tumbao)",
+      "sound_description": "A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy.",
+      "tempo_bpm": "80",
+      "vocal_style": "Call-and-response (coro-pregón) with improvisational 'sonear'"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Wait for the first beat of the measure (the 'silent' beat 1)",
+        "Step on beat 2",
+        "Step on beat 3",
+        "Step on beat 4",
+        "Pause on the following beat 1"
+      ],
+      "formation": "Closed position partner dance",
+      "level_notes": "Beginners must first learn to identify the '1' in the music to intentionally avoid stepping on it.",
+      "rhythm": "Contratiempo (on the off-beat), following the 3-2 or 2-3 clave"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "aeb4601e77b87769e3459b277a4a3e04c3503c4eb9e43ed1a8ae7e4d81a756d2",
+  "fingerprint": "56b85039a617a524736cc2468c878a22d40043802b6dd85673aa8f6ce1969f83",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +136,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: What are the specific footwork differences between 'Son Habanero' and 'Son Montuno'? Evidence needed: https://en.wikipedia.org/wiki/Son_cubano"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +151,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival videos of the 'intertwined legs' style from the 1920s to verify the specific leg mechanics? Evidence needed: https://fr.wikipedia.org/wiki/Son_cubain"
     ]
   },
   "id": "atlas:son-cubano",
@@ -44,8 +163,27 @@
   ],
   "music_options": [],
   "name": "Son Cubano",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "0a2d5baf762ab0ab",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Son_cubain",
+      "question": "Are there archival videos of the 'intertwined legs' style from the 1920s to verify the specific leg mechanics?",
+      "source": "https://fr.wikipedia.org/wiki/Son_cubain",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the historical 'immoral' style versus the modern ballroom adaptation."
+    },
+    {
+      "domain": "research",
+      "id": "1c9bc7a4a885ee1b",
+      "next_evidence": "https://en.wikipedia.org/wiki/Son_cubano",
+      "question": "What are the specific footwork differences between 'Son Habanero' and 'Son Montuno'?",
+      "source": "https://en.wikipedia.org/wiki/Son_cubano",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide regional variants in the movement profile."
+    }
+  ],
+  "research_file": "research_results/son-cubano.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +195,11 @@
   "slug": "son-cubano",
   "sources": [
     "https://en.wikipedia.org/wiki/Son_cubano",
-    "https://www.masterclass.com/articles/guide-to-son-cubano"
+    "https://www.wikidata.org/wiki/Q4428744",
+    "https://es.wikipedia.org/wiki/Son_cubano",
+    "https://fr.wikipedia.org/wiki/Son_cubain",
+    "https://pt.wikipedia.org/wiki/Son_cubano",
+    "https://de.wikipedia.org/wiki/Son_Cubano"
   ],
   "state": "researching",
   "video_evidence": [

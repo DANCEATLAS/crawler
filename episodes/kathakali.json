@@ -1,0 +1,487 @@
+{
+ "slug": "kathakali",
+ "name": "Kathakali",
+ "pack_version": "e2",
+ "built_at": "2026-12-11T04:48:50Z",
+ "researched_at": "2026-12-11T03:43:47Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A stern but graceful 'Asan' (master) from the Kerala Kalamandalam, emphasizing discipline and the 'inner eye'.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kathakali",
+   "Story play",
+   "Katha kali",
+   "Ramanattam"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kathakali",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Silent Scream of the Gods",
+     "This is Kathakali. 17th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (4YT45tBCW_E)",
+     "Title card: Kathakali · India · 17th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kathakali emerged as a distinct genre in the 16th and 17th centuries in Kerala, though its roots in temple arts like Krishnanattam and Kutiyattam date back to the 1st millennium CE.",
+     "It was historically performed in royal courts and temple festivals, earning it the title of 'suvarna' or golden art form."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance symbolizes the fight between good and evil, drawing themes from the Puranas and Hindu epics.",
+     "Traditionally performed all night at temple festivals, it serves as both a spiritual ritual and a public dramatization of sacred texts.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (1).webm (https://upload.wikimedia.org/wikipedia/commons/9/9d/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%281%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance uses a square and rectangular basic position with weight on the outer feet.",
+     "It employs 24 main mudras (hand signs) and nine facial expressions (navarasas).",
+     "Actors use specialized muscle control to express emotions like Sringara (love) and Raudra (anger) without speaking.",
+     "Watch for Tiranokku, Sari."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (4YT45tBCW_E)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear or circular paths around a central lamp; characters often enter through the audience or from behind a handheld curtain (Tiranokku)."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Performances are accompanied by the Chenda, Maddalam, and Idakka drums.",
+     "Vocalists sing in the Sopanam style, using Sanskritized Malayalam to deliver the 'Attakatha' (enacted story) verses while the dancers perform.",
+     "Listen for the Chenda, Maddalam, Idakka, Chengila (gong).",
+     "The pulse is Various talas (Chempata, Atantha, Muri-atantha).",
+     "A powerful wall of percussion from the Chenda and Maddalam supports high-pitched, soaring vocal melodies that stretch syllables to match the dancer's elaborate gestures."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Kalamandalam Neelakantan Nambisan (Sopanam style) — Kalamandalam Neelakantan Nambisan",
+     "Waveform or rhythm-pattern graphic: Syncopated drumming on Chenda and Maddalam"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Costumes include elaborate head dresses (kireedam), vests, and vividly painted faces.",
+     "Makeup types include Pachcha (green for heroes), Kathi (green with red for villains), and Kari (black for demons).",
+     "Performances traditionally occur in front of a large oil lamp called a Kalivilakku."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include the poet Vallathol Narayana Menon, who founded the Kerala Kalamandalam in 1930, and legendary performers like Kalamandalam Gopi, Ramankutty Nair, and Kottakkal Sivaraman.",
+     "While standardized by the Kerala Kalamandalam, historical schools include the Vettathu, Kalladikkodan, and Kaplingadu styles, which differed in their emphasis on ritual and acting perfection.",
+     "Directly descended from Ramanattam and Krishnanattam; shares architectural and theoretical roots with Kutiyattam, the oldest surviving Sanskrit theatre form."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kathakali is influence of Kalaripayattu: Provides the athletic foundation and leg exercises for Kathakali.",
+     "Kathakali is parent of Kutiyattam: The ancient Sanskrit theatre from which Kathakali inherited its makeup and stagecraft.",
+     "Kathakali is sibling of Mohiniyattam: The feminine counterpart to Kathakali's masculine (Tandava) energy."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Traditionally performed in temple compounds (Kuttampalam) as a ritual offering; involves specific preliminary abstract dances (Thodayam) performed behind a curtain."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Witness the transformation of a man into a green-faced deity through a 400-year-old ritual of paint, percussion, and precision.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Various talas (Chempata, Atantha, Muri-atantha)",
+  "rhythm_pattern": "Syncopated drumming on Chenda and Maddalam",
+  "instruments": [
+   "Chenda",
+   "Maddalam",
+   "Idakka",
+   "Chengila (gong)",
+   "Elathalam (cymbals)"
+  ],
+  "vocal_style": "Sopanam (slow, rhythmic, emotive singing)",
+  "musical_form": "Alternation between Sloka (narrative) and Pada (dialogue)",
+  "mood": [
+   "epic",
+   "dramatic",
+   "rhythmic",
+   "devotional"
+  ],
+  "sound_description": "A powerful wall of percussion from the Chenda and Maddalam supports high-pitched, soaring vocal melodies that stretch syllables to match the dancer's elaborate gestures.",
+  "listen_before_composing": [
+   "Kalamandalam Neelakantan Nambisan (Sopanam style) — Kalamandalam Neelakantan Nambisan"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kathakali (India). Meter Various talas (Chempata, Atantha, Muri-atantha). Rhythm pattern: Syncopated drumming on Chenda and Maddalam. Instruments: Chenda, Maddalam, Idakka, Chengila (gong), Elathalam (cymbals). Vocal style: Sopanam (slow, rhythmic, emotive singing). Form: Alternation between Sloka (narrative) and Pada (dialogue). Mood: epic, dramatic, rhythmic, devotional. It should sound like this: A powerful wall of percussion from the Chenda and Maddalam supports high-pitched, soaring vocal melodies that stretch syllables to match the dancer's elaborate gestures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "4YT45tBCW_E",
+   "checked_by_vision_model": false,
+   "title": "Only a kathakali artist knows the importance of ‘Petti auto’ in their life😅🤪 #bts #vrindharjun"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Costumes include elaborate head dresses (kireedam), vests, and vividly painted faces. Makeup types include Pachcha (green for heroes), Kathi (green with red for villains), and Kari (black for demons). Performances traditionally occur in front of a large oil lamp called a Kalivilakku.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMani_Madhava_Chakyar-Sringara-new.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMaddalam.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKathakali_-Play_with_Kaurava.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mani_Madhava_Chakyar-Sringara-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mani_Madhava_Chakyar-Sringara-new.jpg/1280px-Mani_Madhava_Chakyar-Sringara-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Original uploaded by: Sreekanthv / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMani_Madhava_Chakyar-Sringara-new.jpg",
+    "description": "Sringāra Rasa: Rasa-Abhinaya by all time great Rasa-Abhinaya maestro (late) Guru Nātyāchārya Vidūshakaratnam Padma Shri Māni Mādhava Chākyār at the age of 89. Shri.Chakyar's residence at Killikkurussimangalam"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Maddalam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Maddalam.jpg/1280px-Maddalam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "നിരക്ഷരൻ / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaddalam.jpg",
+    "description": "maddalam - musical instrument"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kathakali_-Play_with_Kaurava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kathakali_-Play_with_Kaurava.jpg/1280px-Kathakali_-Play_with_Kaurava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Bhoomi at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathakali_-Play_with_Kaurava.jpg",
+    "description": "കൗരവ-പാണ്ഡവർ ചൂതുകളിയിൽ"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chenda_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chenda_1.JPG/1280px-Chenda_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Sivahari / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChenda_1.JPG",
+    "description": "chenda 1"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kalamandalam_k_g_vasudevan_nair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Kalamandalam_k_g_vasudevan_nair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Kathakalifans / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKalamandalam_k_g_vasudevan_nair.jpg",
+    "description": "the versatile kathakali artist sri kalamandalam k g vasudevan nair"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Kathakali_BNC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kathakali_BNC.jpg/1280px-Kathakali_BNC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Prathyush Thomas / Wikimedia Commons / GFDL 1.2",
+    "license": "GFDL 1.2",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKathakali_BNC.jpg",
+    "description": "Kathakali"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Sree_Rama_Pattabhishekam_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sree_Rama_Pattabhishekam_Kathakali.jpg/1280px-Sree_Rama_Pattabhishekam_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AdvaithNair / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASree_Rama_Pattabhishekam_Kathakali.jpg",
+    "description": "A Kathakali interpretation of the Paṭṭābhiṣēkaṃ of Śrī Rāma"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/MINUKKA%2C_the_feminine_character_of_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/MINUKKA%2C_the_feminine_character_of_Kathakali.jpg/1280px-MINUKKA%2C_the_feminine_character_of_Kathakali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMINUKKA%2C_the_feminine_character_of_Kathakali.jpg",
+    "description": "Kathakali is a traditional form of Indian Classical Dance, and one of the most complex forms of Indian theatre. It is native to the Malayalam-speaking state of Kerala and is almost entirely practiced by the Malayali people and is officially recognized by UNESCO as a Masterpiece of the Oral and Intangible Heritage of Humanity. Minukku (often referred to as Minukka) is one of the main makeup categor"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (1).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%281%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (2).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%282%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (3).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%283%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (4).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%284%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (7).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%287%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Nivathakavacha Kalakeyavadham aka Kalakeyavadham Kathakali Day 1 held at Mridangasyleshwari Temple, Muzhakkunnu (9).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Nivathakavacha_Kalakeyavadham_aka_Kalakeyavadham_Kathakali_Day_1_held_at_Mridangasyleshwari_Temple%2C_Muzhakkunnu_%289%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Vinayaraj / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Kathak ( Dance of India )",
+    "url": "https://archive.org/details/kathakdanceofindia",
+    "year": 1945,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "The flickering flame of the oil lamp",
+   "The white paper ridges (Chutti) on the jawline",
+   "The massive circular kireedam (headgear)",
+   "The red seed (Chundappoo) used to redden the eyes"
+  ],
+  "costume_notes": "Costumes include elaborate head dresses (kireedam), vests, and vividly painted faces. Makeup types include Pachcha (green for heroes), Kathi (green with red for villains), and Kari (black for demons). Performances traditionally occur in front of a large oil lamp called a Kalivilakku.",
+  "setting_notes": "The dance symbolizes the fight between good and evil, drawing themes from the Puranas and Hindu epics. Traditionally performed all night at temple festivals, it serves as both a spiritual ritual and a public dramatization of sacred texts.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "48 tutorial(s) of the classical-court family studied",
+  "videos_studied": 48,
+  "counting": "count the Various talas (Chempata, Atantha, Muri-atantha) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "shoulders down",
+   "sindhet",
+   "one two",
+   "1 2 3 start",
+   "grab some space",
+   "start with a nice tandu devant",
+   "rise onto the ball of the foot",
+   "straighten both legs",
+   "slide the right foot along",
+   "come down into first position",
+   "right hand in the nice forked hand position",
+   "left hand has droopy fingers situation"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kathakali",
+  "https://www.wikidata.org/wiki/Q839500",
+  "https://es.wikipedia.org/wiki/Kathakali",
+  "https://fr.wikipedia.org/wiki/Kathakali",
+  "https://de.wikipedia.org/wiki/Kathakali",
+  "https://it.wikipedia.org/wiki/Kathakali",
+  "https://archive.org/details/kathakalidance00cent"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "4687470c2f1fa1209d759b0592855b4ec3fe177c55f9f12cdad56f90dee54db3",
+ "hero_checked": null
+}

@@ -1,13 +1,103 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex emotional themes",
+          "Heavy shoes (use sneakers to protect growing joints)",
+          "Long periods of standing still"
+        ],
+        "counts": "Use animal sounds to mark the accents in the 12-beat cycle.",
+        "duration_minutes": "15",
+        "game_version": "The 'Call and Response' game: the teacher claps a rhythm and the children must 'answer' with their feet."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid zapateado",
+          "Sharp torso twists",
+          "High-impact stamping"
+        ],
+        "counts": "Focus on a simple 4-count rhythm instead of the complex 12-beat compás.",
+        "seated_version": "Perform 'braceo' and 'floreos' while seated, using the feet for light rhythmic tapping without full weight.",
+        "standing_version": "Hold onto a sturdy chair for balance while practicing slow 'planta' and 'tacón' movements.",
+        "tempo_and_range": "Reduce tempo by 50%; limit arm movements to shoulder height to avoid strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Braceo (arm paths) and Floreos (intricate wrist rotations and finger fanning).",
+      "difficulty": "advanced",
+      "footwork": "Zapateado: rhythmic striking of the floor using the toe (punta), ball (planta), and heel (tacón).",
+      "formation_and_space": "Primarily a solo dance performed in a small, central space, often on a wooden 'tablao' for resonance.",
+      "hips_and_torso": "Torso remains mostly stable to provide a counterpoint to the rapid feet; hips are used subtly in feminine styles.",
+      "levels_and_jumps": "Mostly grounded; no high jumps, but frequent changes in level through knee flexion.",
+      "partnering": "Usually solo, though some palos like Sevillanas or certain Tangos involve partners without physical contact.",
+      "posture": "Rigid, upright torso with a proud chest and slightly bent knees to absorb footwork impact.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic foot percussion using different parts of the shoe.",
+          "name": "Zapateado"
+        },
+        {
+          "description": "Stylized, circular arm movements that frame the body.",
+          "name": "Braceo"
+        },
+        {
+          "description": "A strong, climactic rhythmic break or pose that signals a change in the music.",
+          "name": "Desplante"
+        }
+      ],
+      "tempo_feel": "Highly dynamic, moving from slow, tense 'silencios' to rapid-fire 'escobillas' (footwork sections).",
+      "what_to_avoid": "Avoid slouching or letting the arms become limp; do not lose the 'compás' (rhythmic timing)."
+    },
+    "music_profile": {
+      "instruments": [
+        "Flamenco guitar",
+        "Cajón",
+        "Castanets",
+        "Palmas (handclaps)"
+      ],
+      "meter": "12/8, 3/4, or 4/4",
+      "mood_keywords": [
+        "passionate",
+        "tragic",
+        "intense",
+        "festive"
+      ],
+      "musical_form": "Palo (structured by rhythmic cycle and mode)",
+      "reference_recordings": [
+        {
+          "artist": "Hispavox (Various Artists)",
+          "title": "Antología del Cante Flamenco"
+        }
+      ],
+      "rhythm_pattern": "Compás (e.g., 12-beat cycle with accents on 3, 6, 8, 10, 12)",
+      "sound_description": "A percussive and melodic dialogue where the raspy, melismatic vocals of the cantaor meet the bright, metallic attack of the flamenco guitar, punctuated by sharp handclaps and rhythmic foot-stamping.",
+      "tempo_bpm": "60-200",
+      "vocal_style": "Cante jondo (deep, emotional, melismatic, often raspy)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Postura: Stand with a straight spine, shoulders down, and weight slightly forward on the balls of the feet.",
+        "Braceo: Practice circular arm movements, moving from the shoulder with soft elbows.",
+        "Floreos: Rotate the wrists inward and outward while fanning the fingers.",
+        "Zapateado (Planta): Strike the floor with the ball of the foot.",
+        "Zapateado (Tacón): Strike the floor with the heel while the ball of the foot remains down.",
+        "Palmas: Practice 'sordas' (muffled claps) and 'secas' (sharp claps) to the 12-beat compás."
+      ],
+      "formation": "Soloist performing in front of a semi-circle of musicians and singers.",
+      "level_notes": "Beginners focus on the 12-beat compás and basic foot-heel coordination before attempting speed.",
+      "rhythm": "Varies by palo; commonly a 12-beat cycle with accents on 3, 6, 8, 10, and 12."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "46a547cf01545e87fb5664f3bbe41632bcce1a74f831554db69a2edf963efac4",
+  "fingerprint": "b03138d0f1f88e5f4fb445b8b3aebd0301eae3ef65d077300a266974dbe0abef",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +105,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise mechanical differences in shoe construction required for professional zapateado? Evidence needed: https://fr.wikipedia.org/wiki/Flamenco"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +121,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific visual cues used between a dancer and a singer to signal a transition in an improvised performance? Evidence needed: https://pt.wikipedia.org/wiki/Flamenco"
     ]
   },
   "id": "atlas:flamenco",
@@ -44,8 +133,27 @@
   ],
   "music_options": [],
   "name": "Flamenco",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b4b593ccd0c2deee",
+      "next_evidence": "https://pt.wikipedia.org/wiki/Flamenco",
+      "question": "What are the specific visual cues used between a dancer and a singer to signal a transition in an improvised performance?",
+      "source": "https://pt.wikipedia.org/wiki/Flamenco",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach learners how to interact with live musicians in a traditional setting."
+    },
+    {
+      "domain": "research",
+      "id": "3f8dc823878fbaef",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Flamenco",
+      "question": "What are the precise mechanical differences in shoe construction required for professional zapateado?",
+      "source": "https://fr.wikipedia.org/wiki/Flamenco",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate equipment recommendations for students."
+    }
+  ],
+  "research_file": "research_results/flamenco.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +165,14 @@
   "slug": "flamenco",
   "sources": [
     "https://en.wikipedia.org/wiki/Flamenco",
-    "Source: Flamenco on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Flamenco"
+    "https://www.wikidata.org/wiki/Q9764",
+    "https://es.wikipedia.org/wiki/Flamenco",
+    "https://fr.wikipedia.org/wiki/Flamenco",
+    "https://pt.wikipedia.org/wiki/Flamenco",
+    "https://de.wikipedia.org/wiki/Flamenco",
+    "https://ich.unesco.org/en/RL/00363"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/iF60SihuJqk.json",

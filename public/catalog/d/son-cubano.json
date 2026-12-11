@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "son-cubano",
  "name": "Son Cubano",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CU"
@@ -12,7 +12,9 @@
   "name": "Son Cubano",
   "country": "Cuba",
   "country_code": "CU",
+  "flag_emoji": "🇨🇺",
   "region": "Caribbean",
+  "family": "ballroom-partner",
   "era": "Late 19th c. (Oriente)",
   "tagline": "Foundational Cuban son, ancestor of salsa.",
   "profile": "Son cubano is a genre of music and dance originating in the highlands of eastern Cuba (Oriente - Sierra Maestra, Guantanamo, Baracoa, Santiago) in the late 19th century, a syncretic blend of Spanish (vocal style, guitar/tres, lyrical structure) and African Bantu (percussion, call-and-response) elements. Precursors include changui, nengon and kiriba. The classic 1920s Havana sextet standardized the format: tres, guitar, bongo, claves, maracas and double bass, later adding a trumpet (septeto). Danced by a couple, contratiempo (English Wikipedia; MasterClass).",
@@ -20,7 +22,8 @@
   "aliases": [
    "son",
    "son montuno",
-   "son habanero"
+   "son habanero",
+   "son oriental"
   ],
   "related": [
    "Changui",
@@ -30,11 +33,16 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Son_cubano",
-   "https://www.masterclass.com/articles/guide-to-son-cubano"
+   "https://www.masterclass.com/articles/guide-to-son-cubano",
+   "https://www.wikidata.org/wiki/Q4428744",
+   "https://es.wikipedia.org/wiki/Son_cubano",
+   "https://fr.wikipedia.org/wiki/Son_cubain",
+   "https://pt.wikipedia.org/wiki/Son_cubano",
+   "https://de.wikipedia.org/wiki/Son_Cubano"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Son_cubano",
   "wikidata_qid": "Q4428744",
-  "unesco": false,
+  "unesco": true,
   "hero_video_youtube_id": "PEGMxMmWSVM",
   "video_stack": [
    {
@@ -137,6 +145,70 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-11T03:44:58Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Son Cubano represents the definitive fusion of Cuba's dual heritage: the melodic and lyrical traditions of Spain and the rhythmic complexity of Bantu-origin African cultures. Emerging in the mountainous Oriente province during the late 1800s, it was initially the music of rural 'guateques' (parties), played by peasants on early variants of the guitar like the tiple and bandurria. By 1890, the tres—a guitar with three pairs of strings—became the genre's signature melodic voice in Baracoa. When these string instruments met the bongo and marímbula, the first true son groups were born.\n\nThe genre's migration to Havana around 1909 transformed it from a regional folk style into a national phenomenon. In the urban 'solares' (tenements), rural son encountered the urban rumba, adopting the clave rhythm that now defines its structure. Despite initial resistance from the Cuban bourgeoisie, who viewed the close-contact dance as immoral, the son gained mainstream legitimacy in the 1920s. This era saw the rise of the 'sexteto'—guitar, tres, bongo, claves, maracas, and double bass—which later added a trumpet to become the 'septeto'. The 1930s and 40s introduced the 'conjunto', adding piano and congas, further sophisticated by innovators like Arsenio Rodríguez.\n\nTechnically, Son is danced 'contratiempo' (off-beat). While the music is anchored by the 3-2 or 2-3 clave, the dancers emphasize the second, third, and fourth beats, pausing on the first. This creates a sophisticated tension between the dancers' movements and the musical pulse. The posture is upright but fluid, with a focus on subtle hip movement and precise footwork. As the genre evolved, it gave birth to the mambo and cha-cha-cha and served as the primary foundation for modern salsa. Though it faced a decline in the mid-20th century, a global revival sparked by the Buena Vista Social Club in the late 1990s ensured its survival as a living tradition practiced by both veteran 'soneros' and new generations of dancers worldwide.",
+  "albums": [
+   {
+    "title": "Buena Vista Social Club",
+    "artist": "Buena Vista Social Club",
+    "year": "1997",
+    "mbid": "32bbab8e-02c0-30d2-9e23-a19739864b84",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/32bbab8e-02c0-30d2-9e23-a19739864b84",
+    "type": "Album",
+    "source": "https://de.wikipedia.org/wiki/Son_Cubano",
+    "verified": true
+   },
+   {
+    "title": "Grandes Éxitos",
+    "artist": "Trío Matamoros",
+    "year": "2013",
+    "mbid": "6a1becc6-6817-4974-b64d-7b72bcab4077",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/6a1becc6-6817-4974-b64d-7b72bcab4077",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Son_cubano",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Marimbula.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Marimbula.JPG/1280px-Marimbula.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3266,
+    "height": 2732,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Dr clave / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMarimbula.JPG",
+    "description": "The Cuban marimbula."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Generic_3-2_guajeo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Generic_3-2_guajeo.jpg/1280px-Generic_3-2_guajeo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 7516,
+    "height": 1200,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Dr clave / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeneric_3-2_guajeo.jpg",
+    "description": "Rhythmically generic 3-2 guajeo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Conjunto_de_Arsenio_Rodr%C3%ADguez.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Conjunto_de_Arsenio_Rodr%C3%ADguez.JPG/1280px-Conjunto_de_Arsenio_Rodr%C3%ADguez.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1245,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AConjunto_de_Arsenio_Rodr%C3%ADguez.JPG",
+    "description": "Conjunto de Arsenio Rodríguez. Standing, left to right: Carmelo Álvarez, Alfredo \"Chocolate\" Armenteros, René Scull, Arsenio Rodríguez, Antolín \"Papa Kila\" Suárez, Félix Chappottín, Carlos Ramírez. Crouching, left to right: Félix Alfonso, Lázaro Prieto, Lilí Martínez."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -164,6 +236,288 @@
    "salsa",
    "bolero"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Son emerged in the mid-to-late 19th century in Cuba's Oriente Province, particularly in the Sierra Maestra. Early forms like changüí, nengón, and kiribá were developed by rural workers of Bantu descent. It reached Havana around 1909, often attributed to soldiers of the Ejército Permanente. The first recordings were made in 1917 by the Cuarteto Oriental. By the 1920s, groups like Sexteto Habanero established the 'classical' configuration of the genre.",
+   "how_it_is_danced": "The dance is performed 'contratiempo', meaning the steps fall on beats 2, 3, and 4 of a 4/4 measure, with a pause on beat 1. It is a partner dance where the couple maintains close contact. In the 1920s, it was noted for its 'audacious' style, with legs intertwined and sensual movements. The movement is characterized by syncopation and a smooth, grounded quality that follows the clave rhythm.",
+   "music_and_instruments": "The music is built on the clave rhythm (3-2 or 2-3). Key instruments include the tres (a three-course guitar), bongo, maracas, claves, and double bass. Early groups used a marímbula or botija for bass. The 1920s added the trumpet (septeto), and the 1940s introduced the piano and congas (conjunto). Vocal style features a lead singer (sonero) and a call-and-response section known as the montuno.",
+   "costume_and_setting": "Originally performed at rural 'guateques' (parties), it moved to urban 'solares' (tenements) and eventually to refined dance halls and international ballrooms. While early rural performers wore peasant attire, the golden age of the 1920s-40s saw performers in formal suits and hats, reflecting the genre's rise to national prestige.",
+   "occasions_and_meaning": "Son is considered the 'mother of all rhythms' in Cuba and a symbol of national identity. It represents the successful syncretism of African and Spanish cultures. It is performed at social dances, festivals, and as a professional stage art. In 2012, it was declared cultural heritage of Cuba, and in 2025, it was recognized by UNESCO.",
+   "notable_figures": "Key figures include Miguel Matamoros (Trío Matamoros), Ignacio Piñeiro (Septeto Nacional), Arsenio Rodríguez (who modernized the conjunto), and Beny Moré (the 'Bárbaro del Ritmo'). Female pioneers include María Teresa Vera, who led the Sexteto Occidente.",
+   "regional_variants": "Variants include Son Montuno (rural/mountain style), Changüí (Guantánamo), Sucu-Sucu (Isla de la Juventud), and Son Habanero (the urban Havana style).",
+   "lineage": "Son is the direct ancestor of Salsa, Mambo, and Cha-cha-cha. It also influenced the development of Congolese Rumba in Africa and the American ballroom 'rhumba'."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Wait for the first beat of the measure (the 'silent' beat 1)",
+    "Step on beat 2",
+    "Step on beat 3",
+    "Step on beat 4",
+    "Pause on the following beat 1"
+   ],
+   "rhythm": "Contratiempo (on the off-beat), following the 3-2 or 2-3 clave",
+   "formation": "Closed position partner dance",
+   "level_notes": "Beginners must first learn to identify the '1' in the music to intentionally avoid stepping on it."
+  },
+  "claims": [
+   {
+    "text": "Son Cubano originated in the highlands of eastern Cuba in the late 19th century.",
+    "source": "https://en.wikipedia.org/wiki/Son_cubano"
+   },
+   {
+    "text": "The dance is performed 'contratiempo', emphasizing beats 2, 3, and 4.",
+    "source": "https://de.wikipedia.org/wiki/Son_Cubano"
+   },
+   {
+    "text": "The 1920s sextet format established the classic instrumentation of the genre.",
+    "source": "https://en.wikipedia.org/wiki/Son_cubano"
+   },
+   {
+    "text": "The dance was initially considered immoral by the Cuban bourgeoisie due to its close contact.",
+    "source": "https://fr.wikipedia.org/wiki/Son_cubain"
+   },
+   {
+    "text": "Son was inscribed on the UNESCO Intangible Cultural Heritage list in 2025.",
+    "source": "https://es.wikipedia.org/wiki/Son_cubano"
+   },
+   {
+    "text": "The tres guitar is a fundamental Hispanic component of the son.",
+    "source": "https://pt.wikipedia.org/wiki/Son_cubano"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Buena Vista Social Club",
+    "artist": "Buena Vista Social Club",
+    "year": "1997",
+    "mbid": "32bbab8e-02c0-30d2-9e23-a19739864b84",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/32bbab8e-02c0-30d2-9e23-a19739864b84",
+    "type": "Album",
+    "source": "https://de.wikipedia.org/wiki/Son_Cubano",
+    "verified": true
+   },
+   {
+    "title": "Grandes Éxitos",
+    "artist": "Trío Matamoros",
+    "year": "2013",
+    "mbid": "6a1becc6-6817-4974-b64d-7b72bcab4077",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/6a1becc6-6817-4974-b64d-7b72bcab4077",
+    "type": "Album",
+    "source": "https://en.wikipedia.org/wiki/Son_cubano",
+    "verified": true
+   }
+  ],
+  "images": [
+   {
+    "title": "File:Marimbula.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Marimbula.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Marimbula.JPG/1280px-Marimbula.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3266,
+    "height": 2732,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Dr clave",
+    "description": "The Cuban marimbula.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMarimbula.JPG",
+    "attribution": "Dr clave / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Generic 3-2 guajeo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Generic_3-2_guajeo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Generic_3-2_guajeo.jpg/1280px-Generic_3-2_guajeo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 7516,
+    "height": 1200,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Dr clave",
+    "description": "Rhythmically generic 3-2 guajeo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeneric_3-2_guajeo.jpg",
+    "attribution": "Dr clave / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Conjunto de Arsenio Rodríguez.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Conjunto_de_Arsenio_Rodr%C3%ADguez.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Conjunto_de_Arsenio_Rodr%C3%ADguez.JPG/1280px-Conjunto_de_Arsenio_Rodr%C3%ADguez.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1245,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Unknown authorUnknown author",
+    "description": "Conjunto de Arsenio Rodríguez. Standing, left to right: Carmelo Álvarez, Alfredo \"Chocolate\" Armenteros, René Scull, Arsenio Rodríguez, Antolín \"Papa Kila\" Suárez, Félix Chappottín, Carlos Ramírez. Crouching, left to right: Félix Alfonso, Lázaro Prieto, Lilí Martínez.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AConjunto_de_Arsenio_Rodr%C3%ADguez.JPG",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "80",
+   "meter": "4/4",
+   "rhythm_pattern": "Clave (3-2 or 2-3) with syncopated bass (tumbao)",
+   "instruments": [
+    "Tres",
+    "Bongo",
+    "Claves",
+    "Maracas",
+    "Double bass",
+    "Trumpet",
+    "Guitar"
+   ],
+   "vocal_style": "Call-and-response (coro-pregón) with improvisational 'sonear'",
+   "musical_form": "Two-part structure: a narrative 'largo' followed by a repetitive 'montuno'",
+   "mood_keywords": [
+    "syncopated",
+    "elegant",
+    "rhythmic",
+    "nostalgic",
+    "sensual"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Chan Chan",
+     "artist": "Buena Vista Social Club"
+    },
+    {
+     "title": "Échale Salsita",
+     "artist": "Septeto Nacional"
+    },
+    {
+     "title": "Son de la Loma",
+     "artist": "Trío Matamoros"
+    }
+   ],
+   "sound_description": "A mid-tempo blend of plucked strings (tres) and sharp percussion (bongo/claves). It features a distinct 'tumbao' bass line that anticipates the downbeat and a call-and-response vocal section that builds energy."
+  },
+  "movement_profile": {
+   "posture": "Upright and elegant with a slight bend in the knees; partners maintain close proximity.",
+   "footwork": "Steps are taken on beats 2, 3, and 4. The feet stay close to the floor, emphasizing a grounded connection.",
+   "arms_and_hands": "Standard closed ballroom hold, but more relaxed and fluid than European styles.",
+   "hips_and_torso": "Subtle, rhythmic hip movement (Cuban motion) resulting from the weight transfer on the off-beats.",
+   "formation_and_space": "Couples move together in a small circular or linear space; not a 'traveling' dance like the waltz.",
+   "partnering": "Close embrace; the lead is subtle, often communicated through the torso and frame.",
+   "tempo_feel": "Relaxed but precise; the dancer 'waits' for the music.",
+   "signature_moves": [
+    {
+     "name": "Contratiempo",
+     "description": "The fundamental timing of stepping on 2-3-4 and pausing on 1."
+    },
+    {
+     "name": "Montuno section",
+     "description": "The part of the dance where movements become more rhythmic and expressive as the music intensifies."
+    }
+   ],
+   "levels_and_jumps": "None; the dance is strictly grounded.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Stepping on the 1 (the downbeat); excessive upper body tension; large, traveling steps."
+  },
+  "episode_brief": {
+   "title_hook": "The Pulse of the Island",
+   "logline": "Discover how a forbidden rural rhythm from the mountains of Oriente conquered Havana and became the heartbeat of Latin music.",
+   "beats": [
+    "The Sierra Maestra mountains: A tres player explains the African and Spanish 'marriage' in the strings.",
+    "1920s Havana: A black-and-white recreation of a 'solar' party where the bongo meets the clave.",
+    "The Scandal: A historian describes the 1920s ban on Son for its 'immoral' close contact.",
+    "The Septeto Era: The addition of the trumpet and the rise of the Septeto Nacional.",
+    "The Contratiempo Secret: A dance master demonstrates why the 'pause on 1' is the soul of the dance.",
+    "Global Echoes: How Son became Salsa in New York and Rumba in the Congo."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Finding the Clave",
+     "drills": [
+      "Clapping the 3-2 clave rhythm",
+      "Walking to the beat while identifying the '1'",
+      "The 'Freeze on 1' drill"
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "The Basic Step",
+     "drills": [
+      "Stepping on 2-3-4 in place",
+      "Side-to-side basic on 2-3-4",
+      "Maintaining the frame with a partner"
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "Cuban Motion",
+     "drills": [
+      "Isolating hip movement during the 2-3-4 steps",
+      "Subtle torso leads in closed position",
+      "Transitioning from the 'Largo' to the 'Montuno' energy"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The double-strings of the tres guitar",
+    "Hands striking a bongo",
+    "Cigar smoke in a dimly lit Havana dance hall",
+    "The rhythmic clicking of wooden claves"
+   ],
+   "instructor_persona": "An elder 'sonero' from Santiago de Cuba, dressed in a crisp guayabera, emphasizing soul over speed.",
+   "music_cue": "A slow build-up of 'Son de la Loma' by Trío Matamoros."
+  },
+  "connections": [
+   {
+    "name": "Salsa",
+    "relation": "parent",
+    "note": "Son is the primary structural and rhythmic foundation of salsa."
+   },
+   {
+    "name": "Changüí",
+    "relation": "parent",
+    "note": "An earlier, more percussive rural ancestor of the son from Guantánamo."
+   },
+   {
+    "name": "Mambo",
+    "relation": "child",
+    "note": "Developed from the 'montuno' section of the son."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 2-3-4 foot taps while seated, focusing on the rhythmic 'pause' on 1.",
+    "standing_version": "Small, grounded steps with a hand on a chair for balance; focus on the 2-3-4 rhythm without hip rotation.",
+    "tempo_and_range": "Use slower 'Bolero-son' tracks; keep steps within a 12-inch radius.",
+    "counts": "2, 3, 4 (Pause 1)",
+    "avoid": [
+     "Intertwining legs",
+     "Fast turns",
+     "Deep knee bends"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Clave Clap' game: children must freeze like statues whenever the '1' beat occurs.",
+    "duration_minutes": "15",
+    "counts": "Wait, Step, Step, Step",
+    "avoid": [
+     "Close partner contact (use open hand holds)",
+     "Complex syncopation",
+     "Long historical lectures"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-11T03:44:58Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -310,6 +664,15 @@
    }
   }
  ],
- "fingerprint": "1655ca00123acf16",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/son-cubano.json"
+ },
+ "fingerprint": "af1b2f36ce39269e",
+ "updated": "2026-12-11"
 }

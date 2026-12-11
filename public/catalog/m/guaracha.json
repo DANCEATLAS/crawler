@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 4,
   "one_witness": 10,
-  "missing": 19
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Guaracha",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -124,13 +128,151 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Burundanga",
+     "by": "Celia Cruz",
+     "year": "1953",
+     "wikidata": "Q130336693",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Celia Cruz",
+     "musicbrainz": "7b8e1188-9ca4-4aa5-8393-172de6fa04de",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "La Sonora Matancera",
+     "musicbrainz": "4cdf47ff-256c-40c7-b722-03809b5a23ba",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Aníbal Velásquez",
+     "musicbrainz": "c06d3377-3ff5-41bb-8e1b-23998922ce9b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Argenis Carruyo",
+     "musicbrainz": "190e40e3-f4c0-45b4-9d93-fde1d2ddf0cc",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bienvenido Granda",
+     "musicbrainz": "2a4a80fa-dae0-4d2e-832f-f68b6789a6be",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bárbara Doza",
+     "musicbrainz": "c530265b-728d-480b-ba68-539aff530322",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Christian Rodriguez, El Supershow del sabor",
+     "musicbrainz": "a71558c4-aee8-45e9-90ee-9913b916a7ad",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Conjunto Kiñewen",
+     "musicbrainz": "0fc350f8-8c12-4789-9855-75436f2d5725",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Cándido Fabré",
+     "musicbrainz": "87acb6fa-86a4-4e0c-ba2f-41516cbc15e0",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Digital One",
+     "musicbrainz": "d6bf3707-95d2-49df-8a44-d42c1573bc42",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Juana Bacallao",
+     "musicbrainz": "9a493b07-a5aa-4025-a8c6-faa2378fdea1",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "La Sonora Santanera",
+     "musicbrainz": "7a273984-edd9-4451-9c4d-39b38f05ebcd",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Lecuona Cuban Boys",
+     "musicbrainz": "2ee580b9-1ee5-4bc2-8d28-2fdc1c5e8ede",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Los Arcanos del Desierto",
+     "musicbrainz": "ed0d15af-743c-41a0-af54-fd5eca092db1",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Los Siete Registros",
+     "musicbrainz": "83eee963-bf51-4e56-9cc7-ca0ebd6df538",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Cuba's Queen of Rhythm",
+     "by": "La Sonora Matancera",
+     "year": "1958",
+     "wikidata": "Q5793459",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "El ritmico Nelson",
+     "by": "La Sonora Matancera",
+     "year": "1958",
+     "wikidata": "Q5823211",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Ahí Viene la Sonora Matancera – Here Comes Sonora Matancera",
+     "by": "La Sonora Matancera",
+     "year": "1958",
+     "wikidata": "Q5661129",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Yo canto para ti –  I Sing For You",
+     "by": "La Sonora Matancera",
+     "year": "1958",
+     "wikidata": "Q6170090",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "one witness",
@@ -185,5 +327,5 @@
   "the_tradition_is_named": "Cuba, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-11"
 }

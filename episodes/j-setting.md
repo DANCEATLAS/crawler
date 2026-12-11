@@ -1,6 +1,6 @@
 # J-Setting — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 43 tutorial(s) of the african-diaspora family studied · videos studied: 43
+Source: 45 tutorial(s) of the african-diaspora family studied · videos studied: 45
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; quick quick slow; bend your knees; press and then a step; opposite arm drives the upper body movement; press change weight; that means start over; pop it up pop it down; right left right left; and out and out and in and in; double double; and cross and cross
+Cues: rock step; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; one two; just like that; real quick; left and right; triple step; pop out
 
 Sources (2): https://en.wikipedia.org/wiki/J-Setting; https://www.wikidata.org/wiki/Q16973422

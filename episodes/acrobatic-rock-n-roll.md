@@ -1,6 +1,6 @@
 # Acrobatic Rock'n'Roll — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration polished by the model and verified*
+*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration polished by the model and verified*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -26,21 +26,21 @@ MUSIC: underscore
 
 ### 3. When it is danced (60 s) · `occasion`
 NARRATION: Acrobatic Rock'n'Roll is primarily performed in formal competitions, World Cups, and international championships regulated by the World Rock'N'Roll Confederation, functioning as a high-performance elite sports discipline.
-NARRATION: Today it is a living tradition.
+NARRATION: Today it remains a living tradition.
 ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Danced in pairs or groups, the form relies on precise 6-basic or 9-basic kick-ball-change footwork executed on the balls of the feet.
 NARRATION: Competitors alternate between rapid floor choreography and regulated acrobatic maneuvers, including lifts, jumps, throws, and flips.
-NARRATION: Watch for Einsteiger and Todessturz.
+NARRATION: Watch for the Einsteiger and the Todessturz.
 ON SCREEN: Hero video full screen, 30–45 s (uvbLjBYyQ3c)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear progression across the competition floor or stationary placement during acrobatics
 MUSIC: diegetic (the video's own sound), underscore under narration
 
 ### 5. Listen (70 s) · `music`
-NARRATION: The dance is performed to a 4/4 measure at very fast tempos between 176 and 208 beats per minute, which is 46 to 52 bars per minute, emphasizing the first and third beats.
+NARRATION: The dance is performed to a 4/4 measure at very fast tempos between 176 and 208 beats per minute, equating to 46 to 52 bars per minute, emphasizing the first and third beats.
 NARRATION: Modern tournaments favor high-tempo disco and pop music over traditional vintage recordings.
 NARRATION: Listen for the synthesizers, electronic percussion, and modern pop instrumentation.
 NARRATION: The pulse is 4/4 at about 192 beats a minute.
@@ -51,7 +51,7 @@ ON SCREEN: Waveform or rhythm-pattern graphic: Fast-paced offbeat phrasing with 
 MUSIC: the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original
 
 ### 6. The costume and the setting (60 s) · `costume`
-NARRATION: Competitors wear form-fitting, multicoloured outfits made of elastic artificial fibres tailored individually to allow complete freedom of movement and prevent friction burns during acrobatics.
+NARRATION: Competitors wear form-fitting, multicolored outfits made of elastic artificial fibers, tailored individually to allow complete freedom of movement and prevent friction burns during acrobatics.
 NARRATION: Footwear includes light jazz shoes for dance segments and aerobics sneakers for shock absorption during aerial landings.
 ON SCREEN: Image gallery: 2 licensed images with attribution
 ON SCREEN: Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'
@@ -67,14 +67,14 @@ ON SCREEN: Variant names as a small list
 MUSIC: underscore
 
 ### 8. Family tree (40 s) · `family`
-NARRATION: Acrobatic Rock'n'Roll is parent of Lindy Hop, the original swing dance from which rock and roll evolved.
-NARRATION: Acrobatic Rock'n'Roll is parent of Boogie-Woogie, an intermediate fast-tempo partner dance bridging swing and rock.
+NARRATION: Acrobatic Rock'n'Roll is the parent of Lindy Hop, the original swing dance from which rock and roll evolved.
+NARRATION: Acrobatic Rock'n'Roll is the parent of Boogie-Woogie, an intermediate fast-tempo partner dance bridging swing and rock.
 ON SCREEN: Graph: the connections with their relation labels
 MUSIC: underscore
 
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, try one step: the 6-basic step.
-NARRATION: Now try the 9-basic step with kick-ball-change.
+NARRATION: Next is the 9-basic step with kick-ball-change.
 NARRATION: Count it: 1-2-3-4 then 5-6-7-8, spanning eight counts across two bars.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
@@ -90,15 +90,15 @@ MUSIC: theme (20 s)
 ## Chapter 1 · First steps — Learn the basic 6-step weight transfer · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 1 — First steps. Today: Learn the basic 6-step weight transfer.
-NARRATION: Level: Beginner. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A rigorous former competitive coach emphasizing precision and safety.
+NARRATION: Chapter 1 covers first steps. Today, learn the basic 6-step weight transfer.
+NARRATION: The level is beginner, while the difficulty of the dance overall is advanced.
+NARRATION: Your instructor is a rigorous former competitive coach emphasizing precision and safety.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
 NARRATION: Keep an upright, tightly controlled core, dancing almost exclusively on the balls of the feet.
-NARRATION: Move your arms actively in coordination with leg kicks at clear, regular angles.
+NARRATION: Coordinate active arm movements with leg kicks at clear, regular angles.
 NARRATION: Use body wave movements to initiate partner lifts and throws.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
@@ -112,32 +112,32 @@ ON SCREEN: Metronome at 134 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: 6-basic step.
-NARRATION: Step 2: 9-basic step with kick-ball-change.
-NARRATION: Footwork from the sources: 6-basic and 9-basic kick-ball-change with sharp, linear kicks.
-NARRATION: Drill: Step-step-kick-settle drills.
+NARRATION: Step 1 is the 6-basic step.
+NARRATION: Step 2 is the 9-basic step with kick-ball-change.
+NARRATION: Footwork from the sources features 6-basic and 9-basic kick-ball-change patterns with sharp, linear kicks.
+NARRATION: Run the drill: step-step-kick-settle.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Drill: Ball of foot bouncing practice.
+NARRATION: Run the drill: ball of foot bouncing practice.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Keep it slow first.
-NARRATION: Now move to half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Put Step A together with Step B without stopping, keeping it slow at first.
+NARRATION: Now run it at half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Avoid unregulated acrobatics without safety protocols and landing without proper shock absorption.
+NARRATION: Avoid unregulated acrobatics without safety protocols, and never land without proper shock absorption.
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body arm and torso waves at a reduced tempo · For children: Non-acrobatic rhythmic stepping game to fast music
 MUSIC: silence
@@ -153,7 +153,7 @@ MUSIC: lesson_full
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now learn the basic 6-step weight transfer.
 NARRATION: Acrobatic Rock'n'Roll is primarily performed in formal competitions, World Cups, and international championships regulated by the World Rock'N'Roll Confederation, functioning as a high-performance elite sports discipline.
-NARRATION: Next: Chapter 2.
+NARRATION: Next is Chapter 2.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
@@ -161,15 +161,15 @@ MUSIC: theme (10 s)
 ## Chapter 2 · Building the dance — the building the dance of Acrobatic Rock'n'Roll · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 2 — Building the dance. Today: building the dance of Acrobatic Rock'n'Roll.
-NARRATION: Level: intermediate. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A rigorous former competitive coach emphasizing precision and safety.
+NARRATION: Chapter 2 focuses on building the dance. Today, build the dance of Acrobatic Rock'n'Roll.
+NARRATION: The level is intermediate, with an overall dance difficulty of advanced.
+NARRATION: Your instructor is a rigorous former competitive coach emphasizing precision and safety.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
 NARRATION: Keep an upright, tightly controlled core, dancing almost exclusively on the balls of the feet.
-NARRATION: Move your arms actively in coordination with leg kicks at clear, regular angles.
+NARRATION: Coordinate active arm movements with leg kicks at clear, regular angles.
 NARRATION: Use body wave movements to initiate partner lifts and throws.
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
@@ -183,25 +183,25 @@ ON SCREEN: Metronome at 134 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: 6-basic step.
-NARRATION: Step 2: 9-basic step with kick-ball-change.
+NARRATION: Step 1 is the 6-basic step.
+NARRATION: Step 2 is the 9-basic step with kick-ball-change.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Einsteiger: A sport variation where the lady springs off the man's hands to be catapulted into a high jump or flip.
-NARRATION: Todessturz: An advanced high-level death drop acrobatic movement.
+NARRATION: The Einsteiger is a sport variation where the lady springs off the man's hands to be catapulted into a high jump or flip.
+NARRATION: The Todessturz is an advanced high-level death drop acrobatic movement.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Keep it slow first.
-NARRATION: Now move to half tempo. Now full tempo.
-NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
+NARRATION: Put Step A together with Step B without stopping, starting slowly.
+NARRATION: Now try half tempo, then full tempo.
+NARRATION: The instructor faces you and mirrors your movements, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
@@ -223,7 +223,7 @@ MUSIC: lesson_full
 ### 9. Recap (40 s) · `close`
 NARRATION: You can now build the dance of Acrobatic Rock'n'Roll.
 NARRATION: Notable figures associated with the sport include French world champion Miguel Angueira, Katerina Tikhonova, and early French developers such as Jacques Bense and Bernard Farhi.
-NARRATION: Next: Chapter 3.
+NARRATION: Next is Chapter 3.
 ON SCREEN: Recap card with the counts
 ON SCREEN: Next chapter card
 MUSIC: theme (10 s)
@@ -231,16 +231,16 @@ MUSIC: theme (10 s)
 ## Chapter 3 · Dancing it fully — the dancing it fully of Acrobatic Rock'n'Roll · 13 min
 
 ### 1. Welcome (45 s) · `welcome`
-NARRATION: Chapter 3 — Dancing it fully. Today: dancing it fully in Acrobatic Rock'n'Roll.
-NARRATION: Level: advanced. Difficulty of the dance overall: advanced.
-NARRATION: Your instructor: A rigorous former competitive coach emphasizing precision and safety.
+NARRATION: Chapter 3 covers dancing it fully. Today, dance Acrobatic Rock'n'Roll in full.
+NARRATION: The level is advanced, and the overall difficulty of the dance is advanced.
+NARRATION: Your instructor is a rigorous former competitive coach emphasizing precision and safety.
 ON SCREEN: Instructor front view, name of the chapter, the three things you will learn
 MUSIC: theme (10 s) then silence
 
 ### 2. Body and posture (60 s) · `body`
-NARRATION: Keep an upright, tightly controlled core, dancing almost exclusively on the balls of the feet.
-NARRATION: Move your arms actively in coordination with leg kicks at clear, regular angles.
-NARRATION: Use body wave movements to initiate partner lifts and throws.
+NARRATION: Upright, tightly controlled core, dancing almost exclusively on the balls of the feet
+NARRATION: Active arm movements coordinated with leg kicks at clear, regular angles
+NARRATION: Body wave movements used to initiate partner lifts and throws
 ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
@@ -253,24 +253,24 @@ ON SCREEN: Metronome at 134 bpm
 MUSIC: lesson_slow (clicks only until the step lands)
 
 ### 4. Step A — slowly (150 s) · `step_a`
-NARRATION: Step 1: 6-basic step.
-NARRATION: Step 2: 9-basic step with kick-ball-change.
+NARRATION: Step 1 is the 6-basic step.
+NARRATION: Step 2 is the 9-basic step with kick-ball-change.
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
-NARRATION: Einsteiger: A sport variation where the lady springs off the man's hands to be catapulted into a high jump or flip.
-NARRATION: Todessturz: An advanced high-level death drop acrobatic movement.
+NARRATION: The Einsteiger is a sport variation where the lady springs off the man's hands to be catapulted into a high jump or flip.
+NARRATION: The Todessturz is an advanced high-level death drop acrobatic movement.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
-NARRATION: Step A, then Step B, without stopping. Keep it slow first.
-NARRATION: Now move to half tempo. Now full tempo.
+NARRATION: Step A, then Step B, without stopping. Slow first.
+NARRATION: Now half tempo. Now full tempo.
 NARRATION: Mirror: the instructor faces you and mirrors, so your right is your right.
 ON SCREEN: Split screen: front view / back view
 ON SCREEN: Tempo label changes: slow → half → full
@@ -323,7 +323,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, mirror; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; make sure that you're grounded; feel yourself and just have fun; take your time; don't lose your balance; tight core; strong arms; push to the ceiling; keep your feet pointed; use your core; lean your body back; side to side
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
+Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
 
 Sources (6): https://en.wikipedia.org/wiki/Rock_and_Roll_(dance); https://www.wikidata.org/wiki/Q556496; https://es.wikipedia.org/wiki/Rock_and_roll_(baile); https://fr.wikipedia.org/wiki/Rock_acrobatique; https://de.wikipedia.org/wiki/Rock_’n’_Roll_(Tanz); https://it.wikipedia.org/wiki/Rock_and_roll_acrobatico

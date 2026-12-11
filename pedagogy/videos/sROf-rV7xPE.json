@@ -1,0 +1,106 @@
+{
+ "youtube_id": "sROf-rV7xPE",
+ "slug": "bele",
+ "dance": "Bèlè",
+ "title": "Traditional Bèlè Dance Class for Grenada’s 50th Independence in 2024",
+ "channel": "Jab in Shape",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-11T04:07:13Z",
+ "url": "https://www.youtube.com/watch?v=sROf-rV7xPE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor leads the group through a continuous dance practice, incorporating singing and cultural elements. The teacher encourages participation and celebratory energy while keeping the group together.",
+  "language": "English",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "music_practice",
+    "note": "Group dances together to live drumming and singing."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Group energy and live music accompaniment."
+   ],
+   "what_hinders": [
+    "No technical breakdown or step-by-step instruction given in the clip."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "2:31",
+    "text": "Give yourselves a wonderful round of applause."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "Group of dancers in traditional skirts moving in synchronization inside a studio.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact footwork details due to wide shot",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Immersive group practice accompanied by live drumming and vocal call-and-response."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-11T04:18:42Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group dance performance and class without a step-by-step breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video is a performance and a follow-along session, not a step-by-step tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

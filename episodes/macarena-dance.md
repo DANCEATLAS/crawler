@@ -1,6 +1,6 @@
 # Macarena (dance) — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a hero video; licensed images (3 needed); two or more connections
 
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 8
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 8
 Cues: mueve la cadera; manos al frente; palmas arriba
 
 Sources (6): https://en.wikipedia.org/wiki/Macarena; https://www.wikidata.org/wiki/Q1149738; https://es.wikipedia.org/wiki/Macarena_(canción); https://fr.wikipedia.org/wiki/Macarena_(chanson_de_Los_del_Río); https://pt.wikipedia.org/wiki/Macarena_(canção); https://de.wikipedia.org/wiki/Macarena_(Lied)

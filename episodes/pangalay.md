@@ -1,6 +1,6 @@
 # Pangalay — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.35 · 16/16 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.35 · 16/16 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the costume & setting section
 
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 
-Demonstration: views used by most teachers: front; tempo progression: full
+Demonstration: views used by most teachers: front, back, side; tempo progression: full
 Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (3): https://en.wikipedia.org/wiki/Pangalay; https://www.wikidata.org/wiki/Q12711151; https://fr.wikipedia.org/wiki/Pangalay

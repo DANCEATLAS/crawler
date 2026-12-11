@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chacarera",
  "name": "Chacarera",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -12,7 +12,9 @@
   "name": "Chacarera",
   "country": "Argentina",
   "country_code": "AR",
+  "flag_emoji": "🇦🇷",
   "region": "South America",
+  "family": "folk-circle",
   "era": "Documented from early 20th century (Chazarreta scores, 1910s-1920s); claimed older rural roots",
   "tagline": "Lively Santiago del Estero couple dance with stomping and clapping.",
   "profile": "The chacarera is a fast, festive couples folk dance from Santiago del Estero, the rural counterpart to cosmopolitan tango. Dancers face each other without touching; men circle the women with foot-stomping (zapateo) and finger-snapping (castañetas) while women perform the swirling zarandeo, ending with the 'coronación' embrace. It is accompanied by guitar, violin, bombo legüero, and voice, sung in coplas; chacarera simple and doble are the main variants (English Wikipedia; Carnegie Hall).",
@@ -20,7 +22,9 @@
   "aliases": [
    "Chacarera simple",
    "Chacarera doble",
-   "Chacarera santiagueña"
+   "Chacarera santiagueña",
+   "Chacarera trunca",
+   "Chakarera"
   ],
   "related": [
    "Gato",
@@ -30,7 +34,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Chacarera",
-   "https://www.carnegiehall.org/Education/Programs/Musical-Explorers/Digital/Program-Two/Sofia-R-and-Sofia-T/Lesson-2"
+   "https://www.carnegiehall.org/Education/Programs/Musical-Explorers/Digital/Program-Two/Sofia-R-and-Sofia-T/Lesson-2",
+   "https://www.wikidata.org/wiki/Q597493",
+   "https://es.wikipedia.org/wiki/Chacarera",
+   "https://fr.wikipedia.org/wiki/Chacarera",
+   "https://pt.wikipedia.org/wiki/Chacarera",
+   "https://de.wikipedia.org/wiki/Chacarera"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chacarera",
   "wikidata_qid": "Q597493",
@@ -102,6 +111,51 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-11T03:38:50Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Chacarera emerged as a distinct genre in the 18th and 19th centuries within the cultural melting pot of Santiago del Estero, Argentina's oldest city. This region, a crossroads for Spanish colonizers, Indigenous populations, and enslaved Africans brought via the Camino Real from Lima, fostered a unique musical synthesis. The name itself derives from 'chacra' (maize field in Quichua), reflecting its origins among rural workers. While its roots are deep, the dance was formalized in the early 20th century through the efforts of Andrés Chazarreta, who established the first folk music ballet in 1911 and published the first musical notations. By the 1950s, groups like Los Hermanos Ábalos standardized the contemporary style that is now ubiquitous across Argentina and southern Bolivia.\n\nTechnically, the dance is a masterclass in hemiola syncopation, where a 6/8 melody floats over a 3/4 instrumental base. The choreography follows a rigid binary structure, typically announced by the musician's cry of '¡Se va la primera!' (Here goes the first!). Partners face each other in a line or star formation, maintaining a respectful distance while engaging in a symbolic courtship. The movement is characterized by the 'paso básico'—a three-beat waltz-like step—and the use of 'castañetas' (finger-snapping) to mark the rhythm. The male dancer's zapateo is a percussive display of strength, while the woman's zarandeo involves swirling her skirt like an inverted fan, never turning her back on her partner.\n\nThe music is traditionally driven by the violin, guitar, and the bombo legüero, a drum made from hollowed tree trunks and animal skins. The lyrics, often sung in Spanish or Quichua, frequently touch upon themes of 'añoranzas' (longing) for the santiagueño homeland. In the 1960s, a folklore revival propelled the Chacarera into the national consciousness, led by iconic figures such as Mercedes Sosa and the Carabajal family. Today, the dance is not only a staple of rural festivals but also a thriving part of urban 'peñas' (folk clubs) in Buenos Aires and beyond, where it serves as a powerful symbol of Argentine nativism and cultural continuity.",
+  "album_candidates": [
+   {
+    "title": "Hermanos Abalos: primer álbum para piano",
+    "artist": "Adolfo Ábalos",
+    "source": "https://en.wikipedia.org/wiki/Chacarera",
+    "verified": false
+   },
+   {
+    "title": "Primer álbum musical santiagueño",
+    "artist": "Andrés Chazarreta",
+    "source": "https://en.wikipedia.org/wiki/Chacarera",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Chacareras_para_los_abuelos%C2%A1%C2%A1%C2%A1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Chacareras_para_los_abuelos%C2%A1%C2%A1%C2%A1.JPG/1280px-Chacareras_para_los_abuelos%C2%A1%C2%A1%C2%A1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Miryan69 / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChacareras_para_los_abuelos%C2%A1%C2%A1%C2%A1.JPG",
+    "description": "Visitamos al hogar de ancianos, llevando alegria y chacareras. Dario y Cecy cantando los demas, charlando con los abuelos, las profes Marisa y Miryan mateando tambien. hermoso gesto solidario"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Chacarera_in_Saint_Petersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chacarera_in_Saint_Petersburg.jpg/1280px-Chacarera_in_Saint_Petersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5616,
+    "height": 3744,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Анастасия Ротарь / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChacarera_in_Saint_Petersburg.jpg",
+    "description": "Couple dancing chacarera at the Festival of argentine folk \"Argentine nights in Petersburg\"-2018 (St. Petersburg, Russia)."
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -126,6 +180,254 @@
    "zamba",
    "cueca"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Chacarera belongs to the 'zamacueca' family of Ibero-American dances, evolving from colonial-era fusions of Spanish baroque Contradance and African rhythmic influences. It was documented in Tucumán as early as 1850. The 20th-century 'nativism' movement, led by Andrés Chazarreta and Manuel Gómez Carrillo, transitioned the dance from rural fields to national stages and academic study.",
+   "how_it_is_danced": "Danced in pairs without hand-holding, partners follow a set sequence: an introduction with clapping, followed by 'avance y retroceso' (forward and back), 'giro' (small circle), 'vuelta entera' (full circle), and alternating sections of 'zapateo' (men's footwork) and 'zarandeo' (women's skirt movement). It concludes with a 'media vuelta' and a 'coronación' (final embrace-like pose).",
+   "music_and_instruments": "The sound is defined by the violin, guitar, and bombo legüero. Rhythmically complex, it features a constant hemiola where 6/8 and 3/4 meters overlap. The 'chacarera trunca' variant is notable for cadencing on the third beat of the measure. Modern arrangements may include piano, bandoneón, or accordion.",
+   "costume_and_setting": "Men typically wear 'bombachas' (wide trousers), boots, a 'rastra' (ornamental belt), a shirt, a neckerchief, and a hat. Women wear long, full skirts often with floral patterns or ruffles, a blouse, and their hair in a single braid. It is traditionally performed in 'peñas', rural festivals, or at home gatherings.",
+   "occasions_and_meaning": "Originally a rural social dance, it carries deep regional pride for Santiago del Estero. It has a sacred dimension in the 'Telesita' folk-saint cult. Socially, it represents a 'back-to-the-roots' identity for urbanized Argentines, celebrating the landscape and rural life.",
+   "notable_figures": "Andrés Chazarreta (pioneer), Los Hermanos Ábalos (standardizers), Atahualpa Yupanqui (composer), Mercedes Sosa (singer), and the Carabajal family (multi-generational musical dynasty).",
+   "regional_variants": "Variants include 'Chacarera simple' (standard), 'Chacarera doble' (extended sections), and 'Chacarera trunca' (syncopated ending). Regional styles exist in Salta, Tucumán, and the Bolivian Chaco (Tarija), where costumes and hat styles vary slightly.",
+   "lineage": "Derived from Spanish Contradance and Peruvian Marinera/Zamacueca; influenced by African percussion traditions brought by enslaved populations to Santiago del Estero."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Paso básico: A three-movement waltz-like step starting with the left foot.",
+    "Castañetas: Rhythmic finger-snapping with arms raised above head height.",
+    "Palmas: Rhythmic hand-clapping during the musical introduction.",
+    "Avance y retroceso: Two steps forward and two steps back in a straight line.",
+    "Vuelta entera: A large circular path where partners exchange and return to places."
+   ],
+   "rhythm": "Polyrhythmic 6/8 and 3/4; accents on the second dotted quarter and third quarter note.",
+   "formation": "Couples facing each other in two parallel lines or a star formation.",
+   "level_notes": "Beginners should focus on the 3-beat step and the 'vuelta entera' path before attempting complex zapateo."
+  },
+  "claims": [
+   {
+    "text": "The Chacarera originated in the province of Santiago del Estero, Argentina.",
+    "source": "https://en.wikipedia.org/wiki/Chacarera"
+   },
+   {
+    "text": "The dance is characterized by a unique hemiola syncopation between 6/8 and 3/4 meters.",
+    "source": "https://en.wikipedia.org/wiki/Chacarera"
+   },
+   {
+    "text": "The name comes from the Quichua word for maize field, reflecting its rural roots.",
+    "source": "https://es.wikipedia.org/wiki/Chacarera"
+   },
+   {
+    "text": "The dance involves a specific sequence including zapateo for men and zarandeo for women.",
+    "source": "https://es.wikipedia.org/wiki/Chacarera"
+   },
+   {
+    "text": "It is used as a religious offering in the cult of the Telesita.",
+    "source": "https://es.wikipedia.org/wiki/Chacarera"
+   },
+   {
+    "text": "The music is traditionally played with guitar, violin, and bombo legüero.",
+    "source": "https://es.wikipedia.org/wiki/Chacarera"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Chacareras para los abuelos¡¡¡.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Chacareras_para_los_abuelos%C2%A1%C2%A1%C2%A1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Chacareras_para_los_abuelos%C2%A1%C2%A1%C2%A1.JPG/1280px-Chacareras_para_los_abuelos%C2%A1%C2%A1%C2%A1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3072,
+    "height": 2304,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Miryan69",
+    "description": "Visitamos al hogar de ancianos, llevando alegria y chacareras. Dario y Cecy cantando los demas, charlando con los abuelos, las profes Marisa y Miryan mateando tambien. hermoso gesto solidario",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChacareras_para_los_abuelos%C2%A1%C2%A1%C2%A1.JPG",
+    "attribution": "Miryan69 / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Chacarera in Saint Petersburg.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Chacarera_in_Saint_Petersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chacarera_in_Saint_Petersburg.jpg/1280px-Chacarera_in_Saint_Petersburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 5616,
+    "height": 3744,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Анастасия Ротарь",
+    "description": "Couple dancing chacarera at the Festival of argentine folk \"Argentine nights in Petersburg\"-2018 (St. Petersburg, Russia).",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChacarera_in_Saint_Petersburg.jpg",
+    "attribution": "Анастасия Ротарь / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "120",
+   "meter": "6/8 and 3/4",
+   "rhythm_pattern": "Hemiola syncopation with accents on the 2nd and 3rd beats.",
+   "instruments": [
+    "Guitar",
+    "Violin",
+    "Bombo legüero",
+    "Voice"
+   ],
+   "vocal_style": "Sung in coplas, often bilingually in Spanish and Quichua.",
+   "musical_form": "Binary: A (intro/interlude) and B (verse) in a fixed sequence (A-B-A-B-A-B-B).",
+   "mood_keywords": [
+    "festive",
+    "rhythmic",
+    "nostalgic",
+    "vigorous"
+   ],
+   "reference_recordings": [
+    {
+     "title": "La Vieja",
+     "artist": "Los Hermanos Ábalos"
+    },
+    {
+     "title": "Chacarera de las piedras",
+     "artist": "Atahualpa Yupanqui"
+    }
+   ],
+   "sound_description": "A driving, percussive folk sound characterized by the earthy thud of the bombo legüero and the agile, often minor-key melodies of the violin and guitar."
+  },
+  "movement_profile": {
+   "posture": "Erect but relaxed; arms raised to eye level with elbows slightly bent for castañetas.",
+   "footwork": "Three-beat basic step (paso básico); percussive heel-and-toe strikes for zapateo.",
+   "arms_and_hands": "Finger-snapping (castañetas) during movement; clapping (palmas) during the intro; women hold skirts for zarandeo.",
+   "hips_and_torso": "Torso remains mostly stable; women use hips subtly to drive the swirling of the skirt.",
+   "formation_and_space": "Partners occupy an 'imaginary rectangle', moving in circular and linear paths without touching.",
+   "partnering": "Non-contact courtship; eye contact is essential throughout the 'flirtatious' figures.",
+   "tempo_feel": "Agile and brisk; the 3-beat step feels like a grounded, energetic waltz.",
+   "signature_moves": [
+    {
+     "name": "Zapateo",
+     "description": "Rhythmic foot-stomping performed by the man to demonstrate skill and vigor."
+    },
+    {
+     "name": "Zarandeo",
+     "description": "The woman's figure where she swirls her skirt in a figure-eight or circular motion."
+    },
+    {
+     "name": "Coronación",
+     "description": "The final move where partners meet in the center, mimicking an embrace without touching."
+    }
+   ],
+   "levels_and_jumps": "Primarily low to the ground; no jumps, but zapateo involves high-intensity foot strikes.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid turning your back on your partner during the 'vuelta' or 'zarandeo'; do not touch the partner until the final pose."
+  },
+  "episode_brief": {
+   "title_hook": "The Pulse of the Earth",
+   "logline": "Journey to the dusty plains of Santiago del Estero to discover how a 19th-century rural dance became the rhythmic soul of a modern nation.",
+   "beats": [
+    "The opening '¡Se va la primera!' shout at a crowded Buenos Aires peña.",
+    "A luthier carving a bombo legüero from a solid ceibo tree trunk.",
+    "Archival footage of Andrés Chazarreta's 1911 folk ballet.",
+    "A close-up of the 'zapateo' dust rising from a rural dance floor.",
+    "The Carabajal family gathering to sing in Quichua and Spanish.",
+    "The 'coronación'—the final moment of the dance where the courtship peaks."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the basic step and rhythm",
+     "drills": [
+      "Clapping the 3/4 bombo rhythm",
+      "The 3-beat 'paso básico' in place",
+      "Basic castañetas hand position"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Navigate the spatial figures",
+     "drills": [
+      "Avance y retroceso (4 bars)",
+      "The Vuelta Entera circular path",
+      "Coordinating steps with castañetas"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Expressive Zapateo and Zarandeo",
+     "drills": [
+      "Basic 8-bar zapateo patterns",
+      "Skirt manipulation (zarandeo) while moving",
+      "The 'coronación' final turn and pose"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Swirling floral skirts",
+    "Dusty boots striking earth",
+    "The hollowed wood of the bombo drum",
+    "Raised arms and snapping fingers"
+   ],
+   "instructor_persona": "A 'santiagueño' elder with a warm, gravelly voice who emphasizes that the rhythm must be felt in the feet before the head.",
+   "music_cue": "A solo violin intro that breaks into a driving bombo beat for the '¡Adentro!' call."
+  },
+  "connections": [
+   {
+    "name": "Gato",
+    "relation": "sibling",
+    "note": "Shares similar structure and zapateo/zarandeo elements but with different musical phrasing."
+   },
+   {
+    "name": "Zamba",
+    "relation": "sibling",
+    "note": "A slower, more romantic cousin also from the Argentine Northwest."
+   },
+   {
+    "name": "Marinera",
+    "relation": "parent",
+    "note": "The Peruvian dance from which Chacarera's choreography is believed to have evolved."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor.",
+    "standing_version": "Perform the 'avance y retroceso' with a smaller range of motion; use a chair for balance during the 'vuelta'.",
+    "tempo_and_range": "Reduce tempo by 20%; limit the vigor of the zapateo to gentle toe taps.",
+    "counts": "Focus on the 1-2-3 waltz count.",
+    "avoid": [
+     "Rapid pivots",
+     "High-impact stomping",
+     "Extended arm raising if shoulder issues exist"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction.",
+    "duration_minutes": "3",
+    "counts": "Simple 1-2-3 count.",
+    "avoid": [
+     "Complex zapateo syncopation",
+     "Long periods of standing still"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-11T03:38:50Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
  "lessons": [
   {
@@ -294,6 +596,15 @@
    }
   }
  ],
- "fingerprint": "3bc60de992db1e1a",
- "updated": "2026-11-30"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/chacarera.json"
+ },
+ "fingerprint": "385a97d0767b115e",
+ "updated": "2026-12-11"
 }

@@ -2,7 +2,7 @@
  "slug": "candombe",
  "name": "Candombe",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:09Z",
+ "built_at": "2026-12-11T04:48:50Z",
  "researched_at": "2026-12-08T22:24:05Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -319,9 +319,11 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: me equivoqué / era al revés"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march."
      ],
      "music": "silence",
@@ -329,10 +331,7 @@
       "Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements.",
       "For children: A call-and-response rhythm game using handheld percussion and a simulated parade march."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -467,9 +466,11 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: me equivoqué / era al revés"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march."
      ],
      "music": "silence",
@@ -477,10 +478,7 @@
       "Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements.",
       "For children: A call-and-response rhythm game using handheld percussion and a simulated parade march."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -614,9 +612,11 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: me equivoqué / era al revés"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements. · For children: A call-and-response rhythm game using handheld percussion and a simulated parade march."
      ],
      "music": "silence",
@@ -624,10 +624,7 @@
       "Seated or supported option: Seated upper-body rhythm tapping matching the 3-2 clave and gentle arm movements.",
       "For children: A call-and-response rhythm game using handheld percussion and a simulated parade march."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -826,8 +823,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -836,16 +833,51 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "manos arriba",
+   "cruzo",
+   "abro",
+   "bato para un lado",
+   "codo",
+   "palmas",
+   "hombros",
    "hombros para un lado hombros para el otro",
    "y giro para un lado y giro para el otro",
    "un dos tres salto"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "me equivoqué / era al revés"
+  ],
   "segment_order": [
    "intro",
-   "breakdown"
+   "breakdown",
+   "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Secuencia 1",
+    "counts": "1-8",
+    "description": "Hands up, clapping, crossing, and side-to-side sweeping movements."
+   },
+   {
+    "name": "Secuencia 2",
+    "counts": "1-8",
+    "description": "Elbow strikes, claps, and shoulder movement while turning."
+   },
+   {
+    "name": "Secuencia 3",
+    "counts": "1-8",
+    "description": "Side-to-side sweeping with alternating arm raises and shoulder rolls."
+   },
+   {
+    "name": "Secuencia 4",
+    "counts": "1-8",
+    "description": "In a circle movements combining drum beat gestures and arm raises."
+   },
+   {
+    "name": "Secuencia 5",
+    "counts": "1-8",
+    "description": "Shoulder movements and imaginary skirt (pollera) swaying steps."
+   },
    {
     "name": "Movimiento base / Estribillo",
     "counts": "1-2-3-4-5-6-7-8",
@@ -865,8 +897,7 @@
  },
  "gaps": [
   "tempo (bpm)",
-  "a verified recording to listen to",
-  "what to avoid / common mistakes"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Candombe",
@@ -880,6 +911,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "a49274ee2c10e894a803377f607922a0edc64ab8c2eede81fe7971c5d4dc4ab8",
+ "input_fingerprint": "a14e8d145afd7f752f88a4bf52d7835b2442754a1f233273e8ee6bbcb61d4ecd",
  "hero_checked": "pass"
 }

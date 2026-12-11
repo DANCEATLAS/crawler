@@ -2,7 +2,7 @@
  "slug": "mexican-cumbia",
  "name": "Mexican cumbia",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-11T04:48:50Z",
  "researched_at": "2026-12-02T03:40:21Z",
  "qc_score": 8.95,
  "status": "draft",
@@ -249,7 +249,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3 / 5-6-7.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -268,11 +268,11 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3 / 5-6-7",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -287,7 +287,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3 / 5-6-7",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -328,7 +328,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3 / 5-6-7.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -392,7 +392,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3 / 5-6-7.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -411,11 +411,11 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3 / 5-6-7",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -430,7 +430,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3 / 5-6-7",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -471,7 +471,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3 / 5-6-7.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -535,7 +535,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3 / 5-6-7.",
       "Clap it first, then step it in place."
      ],
      "on_screen": [
@@ -554,11 +554,11 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3 / 5-6-7",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -573,7 +573,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3 / 5-6-7",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -614,7 +614,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3 / 5-6-7.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -755,39 +755,40 @@
   ]
  },
  "teaching_formula": {
-  "source": "19 tutorial(s) of the latin-caribbean family studied",
-  "videos_studied": 19,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3 / 5-6-7",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 3"
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full"
   ],
   "cues": [
-   "left right left",
-   "right left right",
-   "shift your weight",
-   "hands above the waist",
-   "one two three tap five six seven tap",
-   "one two three four five six seven eight",
-   "abre cierra abre tap",
-   "ancho de tus hombros",
-   "lado a lado siempre",
-   "march on the spot",
-   "walk forward",
-   "do it again"
+   "atrs cruza pisa",
+   "mujer pie derecho hombre pie izquierdo",
+   "tomamos pareja"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "full_demo",
+   "slow_practice",
    "breakdown",
-   "follow_along",
-   "music_practice"
+   "follow_along"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "lateral",
+    "counts": "1-2-3 / 5-6-7",
+    "description": "woman steps back on right foot, crosses left in front, steps right; then back on left, crosses right in front, steps left; hands by sides, facing away from camera",
+    "t": "0:32"
+   },
+   {
+    "name": "enchufla",
+    "counts": "1-2-3 / 5-6-7",
+    "description": "woman steps back on right foot, steps left foot and rotates body; then steps back on left, steps right and rotates body; hands by sides, facing away from camera",
+    "t": "4:40"
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -810,6 +811,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1fe788747e965b4fb25d9867393b0c33dff49166166181dbbd4977891f49052e",
+ "input_fingerprint": "851a813d65943f64cd1e22a07057311b8dde5217efb27493054628201280e151",
  "hero_checked": "pass"
 }

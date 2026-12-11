@@ -138,6 +138,19 @@
     "not_vertical"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "A1aGURlQP6A",
+    "title": "Aprenda a dançar FREVO em apenas 12 passos",
+    "channel": "JC Play",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "maracatu",
    "capoeira"
@@ -425,6 +438,219 @@
  },
  "lessons": [
   {
+   "youtube_id": "8ZB1mnAwYeo",
+   "url": "https://www.youtube.com/watch?v=8ZB1mnAwYeo",
+   "title": "Aprenda  o frevo em 10 passos",
+   "channel": "Prefeitura do Recife",
+   "analysed_on": "2026-12-11",
+   "level": "beginner",
+   "language": "Portuguese",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen and introduction to the frevo tutorial"
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "context",
+     "note": "Teacher introduces himself as a passista and folk dance teacher"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "Ponta de pé (toe-tip) step"
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "breakdown",
+     "note": "Ponta de pé e calcanhar (toe and heel) step"
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "breakdown",
+     "note": "Chute pra frente (forward kick) step"
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "Capoeira step"
+    },
+    {
+     "t": "2:14",
+     "seconds": 134,
+     "segment": "breakdown",
+     "note": "Parafuso step"
+    },
+    {
+     "t": "2:44",
+     "seconds": 164,
+     "segment": "breakdown",
+     "note": "Ferrolho step"
+    },
+    {
+     "t": "3:12",
+     "seconds": 192,
+     "segment": "breakdown",
+     "note": "Chapa quente step"
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "breakdown",
+     "note": "Locomotiva step"
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "breakdown",
+     "note": "Tesourão aberto step"
+    },
+    {
+     "t": "4:25",
+     "seconds": 265,
+     "segment": "breakdown",
+     "note": "Tesoura step"
+    },
+    {
+     "t": "4:52",
+     "seconds": 292,
+     "segment": "recap",
+     "note": "Reviewing all steps together"
+    },
+    {
+     "t": "5:00",
+     "seconds": 300,
+     "segment": "other",
+     "note": "Final encouraging words and credits"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ponta de pé",
+     "description": "Marking toe tips alternatively"
+    },
+    {
+     "name": "Ponta de pé e calcanhar",
+     "description": "Alternating heel and toe placements with a small hop"
+    },
+    {
+     "name": "Chute pra frente",
+     "description": "Kicking forward alternating legs"
+    },
+    {
+     "name": "Capoeira",
+     "description": "Jumping and crossing legs behind"
+    },
+    {
+     "name": "Parafuso",
+     "description": "Launching heel and crossing toes in a screw motion"
+    },
+    {
+     "name": "Ferrolho",
+     "description": "Marking right and left heels with back leg on half-toe"
+    },
+    {
+     "name": "Chapa quente",
+     "description": "Alternating heels with corresponding arm raising"
+    },
+    {
+     "name": "Locomotiva",
+     "description": "Squatting down and extending legs out right and left"
+    },
+    {
+     "name": "Tesourão aberto",
+     "description": "Squatting down and marking both heels wide open"
+    },
+    {
+     "name": "Tesoura",
+     "description": "Crossing the left leg and marking heel, then right leg"
+    }
+   ],
+   "cues": [
+    "ponta de pé",
+    "calcanhar",
+    "ponta",
+    "chute"
+   ],
+   "teacher_style": "The teacher introduces 10 steps of Frevo sequentially, demonstrating each step at both normal speed and with close-up footwork inserts. He explains the foot placements and body positioning for each distinct move before moving to the next.",
+   "distinctive_method": "Using picture-in-picture close-up footage of the feet overlaid during full-body demonstrations of each named traditional step.",
+   "what_works": [
+    "Clear title cards for each step",
+    "Inset footwork camera angles"
+   ],
+   "what_hinders": [
+    "No slow-motion counts or verbal counting rhythm"
+   ],
+   "evidence": [
+    {
+     "start_s": 31,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Teacher demonstrates toe-tip stepping with an umbrella in hand while facing forward",
+     "viewpoint": "front view, mirror reflection visible",
+     "cannot_infer": "exact weight distribution on shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 58,
+     "end_s": 121,
+     "topic": "teaching",
+     "observation": "Teacher transitions from verbal explanation to demonstrating toe and heel alternation with split-screen foot close-up",
+     "viewpoint": "front view with inset foot camera",
+     "cannot_infer": "floor friction and sole pressure",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 126,
+     "end_s": 137,
+     "topic": "movement",
+     "observation": "Teacher executes forward kicks alternating legs while holding the frevo umbrella",
+     "viewpoint": "front view",
+     "cannot_infer": "exact muscle engagement in the standing leg",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 157,
+     "end_s": 213,
+     "topic": "movement",
+     "observation": "Teacher performs capoeira-influenced jumps crossing legs behind",
+     "viewpoint": "front view with inset foot camera",
+     "cannot_infer": "landing impact absorption",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 219,
+     "end_s": 243,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the parafuso step with heel launches and toe crosses",
+     "viewpoint": "front view with inset foot camera",
+     "cannot_infer": "ankle torque levels",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 345,
+     "end_s": 402,
+     "topic": "movement",
+     "observation": "Teacher squats down and extends legs out for the locomotiva step",
+     "viewpoint": "front view with inset foot camera",
+     "cannot_infer": "knee joint stress",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "A1aGURlQP6A",
    "url": "https://www.youtube.com/watch?v=A1aGURlQP6A",
    "title": "Aprenda a dançar FREVO em apenas 12 passos",
@@ -700,6 +926,6 @@
   "polished": false,
   "file": "episodes/frevo.json"
  },
- "fingerprint": "2d4ad18f8aa1d509",
- "updated": "2026-12-10"
+ "fingerprint": "97eef36aca3bf201",
+ "updated": "2026-12-11"
 }

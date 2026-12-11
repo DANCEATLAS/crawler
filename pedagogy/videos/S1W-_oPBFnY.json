@@ -5,61 +5,51 @@
  "title": "Waacking Dance Tutorial | Tee J Choreography | theverbstudio.com",
  "channel": "KAFQA Dance",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-10T19:21:22Z",
+ "analysed_at": "2026-12-11T04:08:21Z",
  "url": "https://www.youtube.com/watch?v=S1W-_oPBFnY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on precision and timing. She frequently demonstrates the moves from different angles to ensure the students understand the technique.",
+  "teacher_style": "The teacher breaks down choreography count by count with verbal explanations and physical demonstration. She practices with two backup dancers facing a mirror while speaking directly to the camera.",
   "language": "English",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:15",
+    "t": "0:03",
     "segment": "intro",
-    "note": "The teacher introduces herself and the dance style."
+    "note": "Introductory demonstration of the choreography with music."
    },
    {
-    "t": "0:28",
+    "t": "0:15",
+    "segment": "context",
+    "note": "Teacher introduces herself and the song."
+   },
+   {
+    "t": "0:29",
     "segment": "breakdown",
-    "note": "The teacher breaks down the first sequence of moves."
+    "note": "Step-by-step breakdown of the routine starting with poses and arm movements."
    },
    {
-    "t": "0:46",
-    "segment": "count_in",
-    "note": "The teacher counts the steps for the students to follow."
-   },
-   {
-    "t": "0:56",
-    "segment": "breakdown",
-    "note": "The teacher explains the 'psyche' move and the hand shift."
-   },
-   {
-    "t": "1:44",
-    "segment": "breakdown",
-    "note": "The teacher explains the 'hit' move."
-   },
-   {
-    "t": "4:00",
-    "segment": "breakdown",
-    "note": "The teacher explains the arm movement around the head."
-   },
-   {
-    "t": "4:54",
-    "segment": "breakdown",
-    "note": "The teacher explains the lower body movement."
+    "t": "6:42",
+    "segment": "other",
+    "note": "Run-through at a medium tempo."
    }
   ],
   "counting_scheme": "5-6-7-8",
   "cues": [
-   "1-2-3-4",
-   "1-2-3-4-5",
-   "1-2-3-4-5-6",
-   "1-2-3-4-5-6-7-8",
-   "1-and-2-and"
+   "hold the position",
+   "hit the points",
+   "from the start"
   ],
-  "metaphors": [
-   "hit on counts till 8 in different directions"
-  ],
+  "metaphors": [],
   "demonstration": {
    "angles": [
     "front",
@@ -67,84 +57,58 @@
    ],
    "tempo_progression": [
     "slow",
-    "full"
+    "half"
    ],
-   "repetitions_per_step": 3
+   "repetitions_per_step": null
   },
-  "common_mistakes": [
-   "not doing the arm movement around the head separately"
-  ],
+  "common_mistakes": [],
   "safety": [],
   "steps_taught": [
    {
-    "name": "psyche",
-    "counts": "1-2-3-4",
-    "description": "Hands on shoulders, looking up."
-   },
-   {
-    "name": "hit",
-    "counts": "1-2-3-4-5-6",
-    "description": "Moving arms in different directions."
-   },
-   {
-    "name": "arm movement",
-    "counts": "1-2",
-    "description": "Moving arms around the head."
-   },
-   {
-    "name": "lower body movement",
-    "counts": "1-and-2-and",
-    "description": "Rotating hips from left to right."
+    "name": "Waacking pose and arm rolls",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
    }
   ],
   "absorbability": {
    "what_works": [
-    "clear verbal instructions",
-    "frequent repetition",
-    "breaking down complex moves into smaller parts"
+    "Counting out loud consistently during demonstration",
+    "Repeating sections multiple times"
    ],
    "what_hinders": [
-    "the pace might be too fast for absolute beginners"
+    "Transitions between counts can be fast without verbal warning"
    ]
   },
   "quotes": [
    {
-    "t": "0:41",
-    "text": "on four we look up with our hands on our shoulder"
+    "t": "0:23",
+    "text": "Today I am here to teach you a waacking class on a song Hey Big Spender"
    },
    {
-    "t": "0:55",
-    "text": "on psyche we have to just shift our hands"
+    "t": "0:30",
+    "text": "First, we have to hold a pose."
    },
    {
-    "t": "1:45",
-    "text": "we just have to hit on counts till eight in different directions"
+    "t": "3:14",
+    "text": "Move on, after this, we go one and two."
    },
    {
-    "t": "4:02",
-    "text": "this step goes around your head"
-   },
-   {
-    "t": "4:17",
-    "text": "while doing it you have to do it separately"
-   },
-   {
-    "t": "5:00",
-    "text": "rotate from left to right with your hips"
-   }
-  ]
- },
- "identity": {
-  "version": 1,
-  "asked_at": "2026-11-30T04:23:04Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "A tutorial teaching fundamental waacking arm movements, hits, and posing techniques.",
-    "why": "The video teaches core waacking techniques like arm rolls around the head, hits, and posing, which are defining characteristics of the dance style.",
-    "model": "gemini-3.1-flash-lite"
+    "t": "6:42",
+    "text": "Now we go medium tempo."
    }
   ],
-  "verdict": "this_dance"
- }
+  "evidence_segments": [
+   {
+    "start_s": 29,
+    "end_s": 50,
+    "topic": "teaching",
+    "observation": "Teacher stands in front of two students, explaining counts and hand placements while demonstrating slowly.",
+    "viewpoint": "front view, mirrored",
+    "cannot_infer": "exact foot weight distribution due to wide shot",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down intricate arm rotations into discrete shoulder-to-shoulder paths before adding counts."
+ },
+ "attempts": 2
 }

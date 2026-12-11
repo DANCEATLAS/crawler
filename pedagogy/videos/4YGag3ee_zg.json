@@ -1,0 +1,178 @@
+{
+ "youtube_id": "4YGag3ee_zg",
+ "slug": "cajun-music",
+ "dance": "Cajun music",
+ "title": "Session 4   How to \"Cajun Dance\"",
+ "channel": "Ashley Menard",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-11T04:06:58Z",
+ "url": "https://www.youtube.com/watch?v=4YGag3ee_zg",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher delivers a conversational, lecture-style introduction with historical background before transitioning into a casual demonstration of basic steps. She uses humor and a friendly, relaxed approach with an assistant to show partner dancing.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces the session on Cajun dancing"
+   },
+   {
+    "t": "0:31",
+    "segment": "context",
+    "note": "Historical background on Cajun music and culture"
+   },
+   {
+    "t": "4:47",
+    "segment": "breakdown",
+    "note": "Foot movements explanation and starting to demonstrate steps solo"
+   },
+   {
+    "t": "5:36",
+    "segment": "follow_along",
+    "note": "Demonstrating Cajun Jitterbug with an assistant without music"
+   },
+   {
+    "t": "7:20",
+    "segment": "music_practice",
+    "note": "Practicing the dance steps with music playback"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "follow the feet",
+   "side step",
+   "two-steps one way, two steps the other"
+  ],
+  "metaphors": [
+   "jambalaya of zodia-co and cajun music"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Cajun Jitterbug",
+    "counts": "",
+    "description": "Side-to-side stepping partner dance with turns and rocking motions"
+   },
+   {
+    "name": "Cajun Two-Step",
+    "counts": "2 steps each way",
+    "description": "Two steps one way and two steps the other with alternating lead feet"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstration with a partner",
+    "Breaking down steps without music first"
+   ],
+   "what_hinders": [
+    "Long spoken introduction before physical demonstration",
+    "Lack of explicit counts or rhythm breakdowns"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "We're going to have a lot of fun with this."
+   },
+   {
+    "t": "3:07",
+    "text": "We just have fun with our dancing."
+   },
+   {
+    "t": "5:12",
+    "text": "And then you just kind of feel the music."
+   },
+   {
+    "t": "6:17",
+    "text": "Two-step is exactly what it says."
+   }
+  ],
+  "evidence_segments": [],
+  "distinctive_method": "Blending historical lecture and article references directly into a dance tutorial before showing physical movements."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-11T04:18:51Z",
+  "window": {
+   "start_s": 267,
+   "end_s": 747,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "5:06",
+      "name": "Cajun Jitterbug",
+      "counts": "",
+      "feet": "Side step, side step, rocking back together, cross legs",
+      "body": "Hands held with partner, side-to-side movement"
+     },
+     {
+      "t": "6:09",
+      "name": "Cajun Two Step",
+      "counts": "",
+      "feet": "Two steps one way, two steps the other way",
+      "body": "Holding hands with partner, turning or moving together"
+     }
+    ],
+    "pattern": "Alternate between the Cajun Jitterbug and Cajun Two Step with a partner, adding turns occasionally.",
+    "cannot_tell": "Exact musical counts and tempo are not counted aloud by the teacher.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "5:08",
+      "name": "Cajun jitterbug",
+      "counts": "",
+      "feet": "side-step, side-step, rock back, together",
+      "body": "partners hold hands, sometimes they switch sides and cross legs, sometimes they swirl"
+     },
+     {
+      "t": "6:13",
+      "name": "Cajun two-step",
+      "counts": "",
+      "feet": "two steps one way, two steps the other way",
+      "body": "partners hold hands, the man leads, they can move anywhere, sometimes they turn"
+     }
+    ],
+    "pattern": "The steps are basic, repetitive, and can be combined with turns.",
+    "cannot_tell": "The teacher does not count the steps aloud, and the music is not always clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

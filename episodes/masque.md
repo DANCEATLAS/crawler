@@ -1,6 +1,6 @@
 # Masque — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-11 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Masks, Monarchs, and Allegory in Renaissance Courts
 NARRATION: This is Masque. 16th to 17th century.
-ON SCREEN: Hero video, first 10 seconds (AEy3s75Plbk)
+ON SCREEN: Hero video, first 10 seconds (tflKpKm453Q)
 ON SCREEN: Title card: Masque · England · 16th to 17th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Dance sequences within a masque were divided into formal masques and 
 NARRATION: The anti-masque featured professional actors delivering grotesque, parody-filled, or comical pantomime to contrast the main spectacle.
 NARRATION: The main masque consisted of masked noble dancers executing carefully choreographed figure dances.
 NARRATION: Watch for Main Dance, Unmasking.
-ON SCREEN: Hero video full screen, 30–45 s (AEy3s75Plbk)
+ON SCREEN: Hero video full screen, 30–45 s (tflKpKm453Q)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Processional entry descending from a raised stage into a central hall, expanding into social ballroom dancing.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -309,7 +309,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'AEy3s75Plbk', 'checked_by_vision_model': False, 'title': 'PLUS ULTRA - My Hero Academia at AX Masquerade 2019'}
+Hero video: {'youtube_id': 'tflKpKm453Q', 'checked_by_vision_model': False, 'title': 'Yuzuru Hanyu Masquerade 2019 FaOI Sendai with ToshI 14062019 broadcast'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Venetian masks and gold-trimmed doublets, Torchbearers illuminating court banquets, Elaborate architectural stage arches designed in Mannerist style
@@ -319,9 +319,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 46 tutorial(s) of the classical-court family studied · videos studied: 46
+Source: 48 tutorial(s) of the classical-court family studied · videos studied: 48
 Counting: count the Binary meter transitioning to ternary meter bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; pull that belly button in; lift the chest; breathe inhale up; soft knees; 1 2 3 start; keep your chin lifted; squeeze your butts and guts; keep your eye line forward; tumpang tali sembahan
+Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; right hand in the nice forked hand position; left hand has droopy fingers situation
 
 Sources (6): https://en.wikipedia.org/wiki/Masque; https://www.wikidata.org/wiki/Q2207959; https://es.wikipedia.org/wiki/Mascarada; https://fr.wikipedia.org/wiki/Masque_(spectacle_baroque); https://de.wikipedia.org/wiki/Masque; https://it.wikipedia.org/wiki/Masque_(genere_teatrale)

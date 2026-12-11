@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 3,
   "one_witness": 8,
-  "missing": 21
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Humppa",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -121,10 +125,146 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Eläkeläiset",
+     "musicbrainz": "09c8218d-454a-489f-b500-80b305f79917",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Die Wallerts",
+     "musicbrainz": "884d80ac-9acd-47bd-b75a-b004489360b2",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Eino Valtanen",
+     "musicbrainz": "8b20e240-1ce0-4a58-afa2-73a6a0d1e568",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Esa Pakarinen",
+     "musicbrainz": "fe237f43-efbd-4f2c-bfd0-8d73da80cb81",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Humppa-Veikot",
+     "musicbrainz": "ae545dd7-00c5-4cbf-a81a-9bad9832fee9",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Matti Louhivuori",
+     "musicbrainz": "fbf60fb4-4c50-4d55-9d99-82c011df7bde",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Humppa-Akatemia",
+     "by": "Eläkeläiset",
+     "year": "2000",
+     "wikidata": "Q1942454",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Werbung, Baby!",
+     "by": "Eläkeläiset",
+     "year": "1999",
+     "wikidata": "Q1942895",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Humppa United",
+     "by": "Eläkeläiset",
+     "year": "2008",
+     "wikidata": "Q4040833",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Humppa!",
+     "by": "Eläkeläiset",
+     "year": "2001",
+     "wikidata": "Q5941809",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Humppakalmisto",
+     "by": "Eläkeläiset",
+     "year": "2013",
+     "wikidata": "Q15816181",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "In Humppa We Trust",
+     "by": "Eläkeläiset",
+     "year": null,
+     "wikidata": "Q4353494",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Pahvische",
+     "by": "Eläkeläiset",
+     "year": "2002",
+     "wikidata": "Q2046357",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Humppaelämää",
+     "by": "Eläkeläiset",
+     "year": "2003",
+     "wikidata": "Q11863805",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Humppakäräjät",
+     "by": "Eläkeläiset",
+     "year": "1994",
+     "wikidata": "Q4040832",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Humppasirkus",
+     "by": "Eläkeläiset",
+     "year": "2006",
+     "wikidata": "Q5941800",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "missing"
@@ -160,5 +300,5 @@
   "the_tradition_is_named": "Finland, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-11"
 }
