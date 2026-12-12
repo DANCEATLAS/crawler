@@ -1,6 +1,6 @@
 # Panthi — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.25 · 5/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.25 · 5/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
@@ -107,7 +107,7 @@ NARRATION: Step 1: Circular stepping pattern synchronized with percussion
 NARRATION: Step 2: Dynamic torso bends with arm extensions
 NARRATION: Footwork from the sources: Rhythmic stepping shifting into fast leaps and high-knee lifts
 NARRATION: Drill: 4-count basic circle step
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -177,7 +177,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Circular stepping pattern synchronized with percussion
 NARRATION: Step 2: Dynamic torso bends with arm extensions
 NARRATION: Drill: Spin-to-leap rhythm drill
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -250,7 +250,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Rapid spin and leap into tight circular alignment
 NARRATION: Step 2: Human pyramid base assembly and climbing technique
 NARRATION: Drill: Base-tier shoulder lock stance
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -316,9 +316,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 268 tutorial(s) of the folk-circle family studied · videos studied: 268
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (3): https://en.wikipedia.org/wiki/Kabir_panth; https://www.wikidata.org/wiki/Q6344230; https://fr.wikipedia.org/wiki/Kabir_panthi

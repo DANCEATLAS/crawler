@@ -2,7 +2,7 @@
  "slug": "the-lambeth-walk",
  "name": "The Lambeth Walk",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:51Z",
+ "built_at": "2026-12-12T04:21:10Z",
  "researched_at": "2026-12-11T03:27:13Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is The Lambeth Walk. 1930s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (6fgKn3SbCYQ)",
      "Title card: The Lambeth Walk · United Kingdom · 1930s"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Cockney Strut, The Oi! Tag."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (6fgKn3SbCYQ)",
      "Captions name each signature move as it appears",
      "Formation: Couples side-by-side moving along the counter-clockwise line of dance, or arranged in facing lines."
     ],
@@ -715,7 +715,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "6fgKn3SbCYQ",
+   "checked_by_vision_model": true,
+   "title": "The Lambeth Walk"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -762,17 +766,17 @@
   ],
   "cues": [
    "slow slow quick quick",
+   "side step",
    "side close side",
    "side together side",
    "triple step",
-   "side step",
-   "one beat per step",
-   "five six seven and",
-   "push with the palm",
-   "use your right arm",
-   "slightly activate the arm",
-   "rock replace side together side",
-   "weight on the left foot"
+   "heel heel ball ball flat",
+   "side together",
+   "gentlemen left lady right",
+   "step point step point",
+   "slow quick quick slow",
+   "rock step",
+   "repeat many times"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -788,7 +792,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the origins & history section",
@@ -808,6 +811,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ba401b981295cb3e7e30ff2d506fe425b84a3c0355005c3814954103d7a1b3b0",
- "hero_checked": null
+ "input_fingerprint": "15b6cc0f970cd115f77bbb2e54a577c1bbba6f1b051e4cf31fac4940ecc8eada",
+ "hero_checked": "pass"
 }

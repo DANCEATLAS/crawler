@@ -1,6 +1,6 @@
 # Gending Sriwijaya — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 

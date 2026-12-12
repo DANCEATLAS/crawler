@@ -143,5 +143,74 @@
   ],
   "distinctive_method": "Breaking down each arm movement separately on one side before combining them and repeating on the other side."
  },
- "attempts": 2
+ "attempts": 2,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-12T03:52:33Z",
+  "window": {
+   "start_s": 43,
+   "end_s": 523,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8 / and",
+    "steps": [
+     {
+      "t": "1:07",
+      "name": "lines and overheads",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "feet apart in place",
+      "body": "right arm down, back, out, back, up, back, out, back, then repeat with left arm, then both arms, then diagonals"
+     }
+    ],
+    "pattern": "Practice arm lines and overheads on one side, then the other, then both, then diagonals, then speed up.",
+    "cannot_tell": "feet are often still or in place, speed of movement in the demonstration varies",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / 1-and-2-and-3-and-4",
+    "steps": [
+     {
+      "t": "1:07",
+      "name": "Lines and overheads",
+      "counts": "1-2-3-4",
+      "feet": "feet apart, knees slightly bent, weight centered",
+      "body": "arms start at chest, right arm goes down, back, up, back, then out, back, up, back, then up, back, out, back"
+     },
+     {
+      "t": "1:43",
+      "name": "Lines and overheads (left side)",
+      "counts": "1-2-3-4",
+      "feet": "feet apart, knees slightly bent, weight centered",
+      "body": "arms start at chest, left arm goes down, back, up, back, then out, back, up, back, then up, back, out, back"
+     },
+     {
+      "t": "1:57",
+      "name": "Lines and overheads (both arms)",
+      "counts": "1-2-3-4",
+      "feet": "feet apart, knees slightly bent, weight centered",
+      "body": "both arms go down, back, out, back, up, back, out, back"
+     },
+     {
+      "t": "2:17",
+      "name": "Diagonal lines",
+      "counts": "1-2-3-4",
+      "feet": "feet apart, knees slightly bent, weight centered",
+      "body": "arms go down diagonally, back, up, back, out, back, up, back"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence of 4-count movements, repeating the pattern on the right side, left side, both sides, and then diagonally.",
+    "cannot_tell": "The video does not specify the exact tempo of the music, and the feet are not always fully visible in the frame.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }

@@ -1,0 +1,819 @@
+{
+ "slug": "twoubadou",
+ "name": "Twoubadou",
+ "pack_version": "e2",
+ "built_at": "2026-12-12T04:21:10Z",
+ "researched_at": "2026-12-12T02:52:44Z",
+ "qc_score": 9.3,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced Haitian musician and cultural historian who speaks Creole and French with warmth, celebrating the wit of migrant storytellers.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Twoubadou",
+   "misik twoubadou",
+   "mizik twoubadou",
+   "troubadour"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Twoubadou",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Songs from the Sugarcane: The Itinerant Strings of Twoubadou",
+     "This is Twoubadou. Early 20th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Twoubadou · Haiti · Early 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Twoubadou developed in the early twentieth century among Haitian migrant laborers who traveled to Cuba to cut sugarcane during seasonal harvests.",
+     "Returning workers brought back elements of Cuban guajiro music—related to the Puerto Rican jíbaro tradition—and blended them with the Haitian méringue.",
+     "The term originates from the medieval troubadour poet-musicians, reflecting itinerant singer-composers who performed topical songs of love and social observation."
+    ],
+    "on_screen": [
+     "Map: Haiti · Caribbean",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Twoubadou songs express the bitterness, humor, and joy of love, often delivering risqué, suggestive lyrics alongside topical community critique.",
+     "It functions as a national secular music of Haiti, accompanying communal dancing, patron saint celebrations, dining, and social gatherings.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Signature moves — MISSING",
+     "Formation: Couples and social groups dancing in small nightclubs, restaurants, and outdoor feasts"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced",
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Twoubadou instrumentation is entirely portable, reflecting the itinerant mobility of migrant workers.",
+     "The ensemble is anchored by one or two acoustic guitars, an accordion, and percussion instruments.",
+     "Listen for the acoustic guitar, accordion, tanbou (barrel drum), graj (scraper).",
+     "Acoustic strings interlock with the deep plucked metal twang of the manibula box lamellophone, driving a warm, bouncing groove. Crisp rattle from maracas or a rasping graj scraper accents the dry skin thud of the tanbou barrel drum. Over this portable acoustic ensemble, vocalists sing melodic stories laced with playful double entendres and melodic French and Kreyòl cadence."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Blakawout — Mizik Mizik; Pa Manyen Fanm Nan — Michel Martelly (Sweet Micky); Ma Rose — Alan Cavé",
+     "Waveform or rhythm-pattern graphic: Acoustic méringue and Cuban guajiro rhythmic blend with scraper and barrel drum accompaniment"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "No special ceremonial dance costume is described in sources.",
+     "Ensembles and dancers assemble in small nightclubs, larger restaurants, private parties, tourist hotels, and outdoor community spaces during Carnival or rural fèt patwonal (patron saint feasts)."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Auguste de Pradines (1879–1947), widely known as Kandjo, defined the Haitian troubadour archetype through topical merengs and social satire.",
+     "In the late twentieth century, Jean-Gesner Henry (known as Coupé Cloué) became famous for his suggestive twoubadou style.",
+     "Terminology for the large lamellophone varies regionally across Haiti, where it is called manibula, maniba, or malimba.",
+     "Twoubadou grew from the fusion of Cuban guajiro country guitar traditions with Haitian méringue."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Twoubadou is parent of Méringue: Combined with Cuban guajiro music to form the rhythmic and melodic base of twoubadou.",
+     "Twoubadou is influence of Guajira: Cuban rural guitar tradition absorbed by seasonal Haitian migrant cane workers.",
+     "Twoubadou is sibling of Tumba Francesa: Cuban tradition of Haitian-derived recreational drumming and dancing maintained by expatriate cane cutters.",
+     "Twoubadou is child of Kompa: Haitian popular dance genre that later integrated twoubadou songs and acoustic guitar aesthetics."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Haitian cane cutters crossing the Caribbean Sea blended Cuban acoustic guitars and deep box thumb-pianos to serenade generations of island dancers.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Identify twoubadou instruments and lock to the manibula bass pulse",
+   "level": "Rhythm and Listening",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Identify twoubadou instruments and lock to the manibula bass pulse.",
+      "Level: Rhythm and Listening. Difficulty of the dance overall: beginner.",
+      "Your instructor: An experienced Haitian musician and cultural historian who speaks Creole and French with warmth, celebrating the wit of migrant storytellers."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Acoustic méringue and Cuban guajiro rhythmic blend with scraper and barrel drum accompaniment.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Listen to the manibula bass line and step in place on the downbeats"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Distinguish the scrape of the graj from the tanbou drum accents"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Follow verse-chorus transitions through active weight shifting"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Identify twoubadou instruments and lock to the manibula bass pulse.",
+      "Twoubadou songs express the bitterness, humor, and joy of love, often delivering risqué, suggestive lyrics alongside topical community critique.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Twoubadou",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Twoubadou.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: An experienced Haitian musician and cultural historian who speaks Creole and French with warmth, celebrating the wit of migrant storytellers."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Acoustic méringue and Cuban guajiro rhythmic blend with scraper and barrel drum accompaniment.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Couples and social groups dancing in small nightclubs, restaurants, and outdoor feasts"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Twoubadou.",
+      "Auguste de Pradines (1879–1947), widely known as Kandjo, defined the Haitian troubadour archetype through topical merengs and social satire.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Twoubadou",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Twoubadou.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: An experienced Haitian musician and cultural historian who speaks Creole and French with warmth, celebrating the wit of migrant storytellers."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Demonstration withheld until posture is sourced"
+     ],
+     "music": "silence",
+     "needs": [
+      "posture"
+     ]
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Acoustic méringue and Cuban guajiro rhythmic blend with scraper and barrel drum accompaniment.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "signature moves"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [],
+     "on_screen": [
+      "Correction withheld until evidence is available"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources",
+     "needs": [
+      "what_to_avoid"
+     ]
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Couples and social groups dancing in small nightclubs, restaurants, and outdoor feasts"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Twoubadou.",
+      "Twoubadou grew from the fusion of Cuban guajiro country guitar traditions with Haitian méringue.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Acoustic méringue and Cuban guajiro rhythmic blend with scraper and barrel drum accompaniment",
+  "instruments": [
+   "acoustic guitar",
+   "accordion",
+   "tanbou (barrel drum)",
+   "graj (scraper)",
+   "maracas",
+   "manibula (large lamellophone)"
+  ],
+  "vocal_style": "Singer-composer delivering storytelling, romantic lyrics, bitter social satire, and sexually suggestive humor",
+  "musical_form": "Two-part verse–chorus form",
+  "mood": [
+   "romantic",
+   "humorous",
+   "satirical",
+   "risqué",
+   "acoustic",
+   "intimate"
+  ],
+  "sound_description": "Acoustic strings interlock with the deep plucked metal twang of the manibula box lamellophone, driving a warm, bouncing groove. Crisp rattle from maracas or a rasping graj scraper accents the dry skin thud of the tanbou barrel drum. Over this portable acoustic ensemble, vocalists sing melodic stories laced with playful double entendres and melodic French and Kreyòl cadence.",
+  "listen_before_composing": [
+   "Blakawout — Mizik Mizik",
+   "Pa Manyen Fanm Nan — Michel Martelly (Sweet Micky)",
+   "Ma Rose — Alan Cavé",
+   "Ou Pati — Mikaben",
+   "Tu Me Touches — T-Vice",
+   "Pa fe m sa — Auguste de Pradines (Kandjo)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Twoubadou (Haiti). Rhythm pattern: Acoustic méringue and Cuban guajiro rhythmic blend with scraper and barrel drum accompaniment. Instruments: acoustic guitar, accordion, tanbou (barrel drum), graj (scraper), maracas, manibula (large lamellophone). Vocal style: Singer-composer delivering storytelling, romantic lyrics, bitter social satire, and sexually suggestive humor. Form: Two-part verse–chorus form. Mood: romantic, humorous, satirical, risqué, acoustic, intimate. It should sound like this: Acoustic strings interlock with the deep plucked metal twang of the manibula box lamellophone, driving a warm, bouncing groove. Crisp rattle from maracas or a rasping graj scraper accents the dry skin thud of the tanbou barrel drum. Over this portable acoustic ensemble, vocalists sing melodic stories laced with playful double entendres and melodic French and Kreyòl cadence. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "No special ceremonial dance costume is described in sources. Ensembles and dancers assemble in small nightclubs, larger restaurants, private parties, tourist hotels, and outdoor community spaces during Carnival or rural fèt patwonal (patron saint feasts).",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Close-up plucking of the manibula lamellophone metal keys",
+   "Worn wooden acoustic guitar bodies in warm, dimly lit clubs",
+   "Sugarcane stalks swaying in Caribbean coastal fields",
+   "Couples serenaded closely by standing acoustic combos"
+  ],
+  "costume_notes": "No special ceremonial dance costume is described in sources. Ensembles and dancers assemble in small nightclubs, larger restaurants, private parties, tourist hotels, and outdoor community spaces during Carnival or rural fèt patwonal (patron saint feasts).",
+  "setting_notes": "Twoubadou songs express the bitterness, humor, and joy of love, often delivering risqué, suggestive lyrics alongside topical community critique. It functions as a national secular music of Haiti, accompanying communal dancing, patron saint celebrations, dining, and social gatherings.",
+  "map": {
+   "country": "Haiti",
+   "region": "Caribbean",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "33 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 33,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "slow slow quick quick",
+   "side step",
+   "side close side",
+   "side together side",
+   "triple step",
+   "heel heel ball ball flat",
+   "side together",
+   "gentlemen left lady right",
+   "step point step point",
+   "slow quick quick slow",
+   "rock step",
+   "repeat many times"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "mistakes",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "posture, arms and hands",
+  "the how-it-is-danced section",
+  "signature moves",
+  "teaching steps written out",
+  "what to avoid / common mistakes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Twoubadou",
+  "https://www.wikidata.org/wiki/Q2406900",
+  "https://fr.wikipedia.org/wiki/Twoubadou"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "9d84ea5b9cff9252c7cff5b03f04e670399714993722b6d37ecca77bb6ec6ae7",
+ "hero_checked": null
+}

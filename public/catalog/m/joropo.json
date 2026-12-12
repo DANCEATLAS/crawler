@@ -5,15 +5,19 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 4,
   "one_witness": 11,
-  "missing": 17
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Joropo",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -156,10 +160,45 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Reynaldo Armas",
+     "musicbrainz": "6b67a6ba-ca9a-41bc-ae3e-af08cc717cbc",
+     "made_a_work_filed_under_the_style": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "¡Cimarrón! Joropo music from the Plains of Colombia",
+     "by": "Carlos Cuco Rojas",
+     "year": "2011",
+     "wikidata": "Q51401241",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "El vuelo",
+     "by": "Reynaldo Armas",
+     "year": "2003",
+     "wikidata": "Q5352519",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "held",
@@ -224,5 +263,5 @@
   "the_tradition_is_named": "Venezuela, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

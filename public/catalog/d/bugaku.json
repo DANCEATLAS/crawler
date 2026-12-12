@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bugaku",
  "name": "Bugaku",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -12,17 +12,21 @@
   "name": "Bugaku",
   "country": "Japan",
   "country_code": "JP",
+  "flag_emoji": "🇯🇵",
   "region": "Japan (imperial court)",
+  "family": "classical-court",
   "era": "Established Nara-Heian periods (8th-12th c.)",
-  "tagline": "Stately masked court dance performed to gagaku music",
-  "profile": "Bugaku is the ceremonial court dance of Japan, performed to gagaku music for over twelve hundred years, marked by slow, precise and regal movements, elaborate embroidered costumes and masks, on a roughly 6-by-6-yard platform (Wikipedia, Bugaku). Britannica describes its two basic forms: 'dances of the left' (saho no mai), accompanied by togaku derived from Chinese music and danced in red costumes, and 'dances of the right' (uho no mai), accompanied by komagaku from Korea in blue/green costumes, often performed alternately as paired dances (tsugaimai) (Britannica).",
-  "insight": "Britannica notes Bugaku's repertoire derives from dance forms imported from China, Korea, India and Southeast Asia - making it, with its allied music gagaku, among the oldest surviving court dance-and-music traditions in the world.",
+  "tagline": "The twelve-century-old masked court dance of the Japanese imperial palace",
+  "profile": "Bugaku is the ceremonial dance of the Japanese imperial court, performed to the accompaniment of gagaku music. Established during the Nara and Heian periods, it synthesizes indigenous Shinto ritual dances with masked drama traditions imported from China, Korea, and India. The form is defined by its extreme precision, slow majestic tempo, and the use of elaborate Buddhist-influenced costumes and masks. Historically restricted to the nobility, it was opened to the public following World War II and remains a living tradition maintained by the Imperial Household Agency.",
+  "insight": "Bugaku is the oldest surviving court dance in the world, preserved for 1,200 years by hereditary lineages like that of Tadamaro Ono, a 39th-generation palace musician.",
   "aliases": [
    "Court dance",
    "Gagaku dance",
    "Saho no mai / Uho no mai",
    "Bugaku court dance",
-   "Bugaku"
+   "Bugaku",
+   "Saho no mai",
+   "Uho no mai"
   ],
   "related": [
    "Gagaku",
@@ -33,7 +37,11 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Bugaku",
-   "https://www.britannica.com/art/bugaku-Japanese-dance"
+   "https://www.britannica.com/art/bugaku-Japanese-dance",
+   "https://www.wikidata.org/wiki/Q282337",
+   "https://fr.wikipedia.org/wiki/Bugaku",
+   "https://it.wikipedia.org/wiki/Bugaku",
+   "https://ich.unesco.org/en/RL/00275"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bugaku",
   "wikidata_qid": "Q282337",
@@ -41,7 +49,7 @@
   "hero_video_youtube_id": "y0sh5GScnQI",
   "lat": 35.68,
   "lng": 139.75,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_albums": [
    {
@@ -59,6 +67,37 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-12T03:26:53Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bugaku represents a unique synthesis of continental Asian performing arts and indigenous Japanese spiritual traditions. Its origins trace back to the 6th and 7th centuries when Buddhist culture arrived in Japan from Korea and China, bringing with it intricate dance-drama traditions involving processions and masks. These foreign styles, categorized as tōgaku (Chinese style) and komagaku (Korean style), were integrated with ancient Japanese dances such as yamatomai and kumemai. By the 8th century, the imperial court established the Gagaku-ryō, a dedicated department to oversee the training of teachers and students, ensuring the dance became an integral part of official state ceremonies. For over a millennium, Bugaku remained a secret art of the elite, known only to the nobility until it was shared with the general public after 1945.\n\nThe performance occurs on a specific architectural stage: a square wooden platform measuring approximately 5.5 to 6 yards on each side. The movements are characterized by a deliberate, regal slowness and a high degree of technical precision. Dancers often wear heavy, embroidered costumes based on traditional Buddhist attire and may wear expressive masks representing divine figures, legendary warriors, or mythical beasts. The repertoire is diverse, ranging from depictions of legendary battles to the frolicking of dragons or encounters with the phoenix. These movements are not merely aesthetic but are governed by ancient instruction manuals that use natural metaphors to guide the performer’s intent, such as imagining oneself as a tree swaying in a cool breeze.\n\nCentral to the tradition is the concept of lineage and spiritual focus. Musicians and dancers are expected to engage with a unified mind and body, a discipline maintained through hereditary lines. For example, the family of palace musician Tadamaro Ono has served the emperors for nearly 1,200 years. This continuity has allowed Bugaku to survive while the original continental forms that inspired it have long since vanished. Today, while the Imperial Household Agency (Kunaichō) remains the primary custodian, groups like the Nippon gagaku-kai work to promote the art to a wider audience, ensuring that this 'living fossil' of global performance art continues to expand alongside modern Japanese culture.",
+  "album_candidates": [
+   {
+    "title": "Not described in sources",
+    "artist": "Tadamaro Ono",
+    "source": "https://en.wikipedia.org/wiki/Bugaku",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/MET_DP232724_CRD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/MET_DP232724_CRD.jpg/1280px-MET_DP232724_CRD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 1994,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "attribution": "Wikimedia Commons / CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMET_DP232724_CRD.jpg",
+    "description": "Japan; Handscroll; Paintings"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Historically performed as entertainment for the gods and restricted to the imperial court; deeply tied to Shinto mythology and the imperial lineage.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -69,58 +108,149 @@
    "dainichido-bugaku"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "y0sh5GScnQI",
-   "url": "https://www.youtube.com/watch?v=y0sh5GScnQI",
-   "analysed_on": "2026-11-25",
-   "observation": {
-    "setting": "Outdoor Shinto shrine grounds at night, with a temporary stage and audience seating.",
-    "dancers": "Multiple dancers, both men and women, performing in separate groups.",
-    "formation_and_space": "Dancers perform in lines or small groups, moving across the stage area.",
-    "posture": "Upright, with controlled, deliberate movements; knees are often slightly bent.",
-    "footwork": "Slow, deliberate steps, often sliding or shuffling; exact weight transfer is difficult to see due to long robes.",
-    "arms_and_hands": "Arms are held in graceful, stylized positions, often with hands holding fans or ritual objects.",
-    "hips_and_torso": "Torso remains relatively still and upright, with minimal hip movement.",
-    "partnering": "None; dancers perform in unison or as a group.",
-    "levels_jumps_turns": "Mostly standing, with some slow, controlled turns and occasional kneeling.",
-    "costume_and_props": "Traditional Japanese robes (kimono-style), some with masks, others with fans or ritual branches.",
-    "cannot_infer": "The long, flowing robes obscure the precise footwork and weight transfer. The low-light conditions and camera angles make it difficult to see fine details of movement.",
-    "music_heard": {
-     "instruments": [
-      "flute",
-      "drums",
-      "stringed instruments"
-     ],
-     "vocals": "solo",
-     "tempo_feel": "slow",
-     "meter_feel": "free"
-    },
-    "signature_moments": [
-     {
-      "start_s": 10,
-      "end_s": 15,
-      "what": "A masked dancer in a yellow robe performs a slow, deliberate turn while holding a ritual object."
-     },
-     {
-      "start_s": 102,
-      "end_s": 108,
-      "what": "Two dancers in red robes perform a synchronized bow while holding a tray with ritual objects."
-     },
-     {
-      "start_s": 215,
-      "end_s": 220,
-      "what": "A group of female dancers in white and red robes perform a slow, synchronized movement while kneeling."
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Bugaku originated from the integration of indigenous dances like yamatomai and azuma-asobi with masked dances imported from the Asian continent during the 6th and 7th centuries. Under the ritsuryō administrative system, the Gagaku-ryō was formed to institutionalize the art. It survived the decline of court rituals during the Sengoku period through the protection of the military government (bakufu) and was later reorganized during the Meiji era by gathering musicians from Kyoto, Nara, and Osaka.",
+   "how_it_is_danced": "The dance is performed on a square platform, typically 5.5 to 6 yards wide. It is marked by slow, precise, and majestic movements that are often repeated in cycles. Dancers follow ancient manuals that prescribe specific postures and refined movements, sometimes using metaphors like a tree in the wind to dictate the quality of motion. The performance can involve soloists or groups, often depicting legendary or mythical narratives.",
+   "music_and_instruments": "The dance is accompanied by gagaku, the oldest surviving court music in the world. The repertoire is divided into bugaku (music for dance) and kangen (instrumental music). The music follows the same stylistic divisions as the dance: tōgaku (Chinese style) and komagaku (Korean style). Musicians must maintain a focused mind and body, mirroring the intensity and engagement of the dancers.",
+   "costume_and_setting": "Dancers wear elaborate, embroidered traditional Buddhist costumes and frequently use beautiful masks. The setting is typically a raised square platform. The costumes are sfarzosi (sumptuous) and complex, designed to reflect the status of the imperial court and the divine or mythical nature of the characters portrayed.",
+   "occasions_and_meaning": "Bugaku is deeply rooted in Shinto mythology, specifically the story of the sun goddess Amaterasu and the dance of Ame-no-uzume, which brought light back to the world. It serves as entertainment for the gods and a symbol of the imperial family's divine descent. Historically performed for elite ceremonies, it now serves as a cultural treasure representing the synergy between Japan's past and present.",
+   "notable_figures": "Tadamaro Ono is a prominent figure, representing the 39th generation of a family that has served as imperial palace musicians for twelve centuries. Ame-no-uzume is the mythological patron goddess of the dance.",
+   "regional_variants": "While the primary tradition is held by the Imperial Household Agency in Tokyo, historical centers include Kyoto, Nara, and Osaka. A related but distinct folk tradition, Dainichido Bugaku, is practiced in Hachimantai Town, involving nine sacred dances performed annually on January 2nd.",
+   "lineage": "The dance is a subclass of nihon-buyō. It is categorized into saho (style of the left, Chinese origin) and uho (style of the right, Korean origin). It also shares historical roots with sangaku, which later evolved into sarugaku and Noh theatre."
+  },
+  "claims": [
+   {
+    "text": "Bugaku has been performed for the Japanese imperial court for over twelve hundred years.",
+    "source": "https://en.wikipedia.org/wiki/Bugaku"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The dance is performed on a square platform of approximately 5.5 to 6 yards.",
+    "source": "https://fr.wikipedia.org/wiki/Bugaku"
+   },
+   {
+    "text": "The movements are characterized by natural metaphors such as a tree in a breeze.",
+    "source": "https://en.wikipedia.org/wiki/Bugaku"
+   },
+   {
+    "text": "The repertoire includes depictions of legendary battles and mythical beasts like dragons.",
+    "source": "https://it.wikipedia.org/wiki/Bugaku"
+   },
+   {
+    "text": "Tadamaro Ono is a 39th-generation musician in an unbroken line of gagaku performers.",
+    "source": "https://en.wikipedia.org/wiki/Bugaku"
+   },
+   {
+    "text": "The dance was kept secret from the public until after World War II.",
+    "source": "https://fr.wikipedia.org/wiki/Bugaku"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:MET DP232724 CRD.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/MET_DP232724_CRD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/MET_DP232724_CRD.jpg/1280px-MET_DP232724_CRD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 1994,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "",
+    "description": "Japan; Handscroll; Paintings",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMET_DP232724_CRD.jpg",
+    "attribution": "Wikimedia Commons / CC0"
+   }
+  ],
+  "gaps": [
+   "Specific musical instruments are not listed in the sources",
+   "Specific meter or BPM numbers are not provided, only descriptions of 'slow'",
+   "Detailed arm and hand positions are not described"
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "Very slow",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Cyclical and repetitive",
+   "instruments": [],
+   "vocal_style": "Utaimono (vocal repertoire) exists within gagaku, but bugaku is primarily instrumental accompaniment",
+   "musical_form": "Divided into tōgaku (Chinese style) and komagaku (Korean style)",
+   "mood_keywords": [
+    "majestic",
+    "solemn",
+    "ancient",
+    "precise"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music, known as gagaku, is the oldest surviving court music in the world, characterized by a slow, cyclical structure that mirrors the dancers' movements."
+  },
+  "episode_brief": {
+   "title_hook": "The Emperor's Secret Dance",
+   "logline": "Discover the 1,200-year-old ritual of the Japanese court, where every movement is a prayer and every mask tells a story of gods and dragons.",
+   "beats": [
+    "The silence of the Imperial Palace grounds in Tokyo",
+    "Close-up on the 39th generation musician Tadamaro Ono preparing his instrument",
+    "The donning of a heavy, embroidered Buddhist-style costume",
+    "The placement of a fierce dragon mask",
+    "The first slow, deliberate step onto the 6-yard square platform",
+    "The mythological flashback: Ame-no-uzume dancing to lure the Sun Goddess from her cave",
+    "The rhythmic repetition of a battle dance depicting ancient legends",
+    "The transition of the dance from a court secret to a global treasure"
+   ],
+   "visual_motifs": [
+    "The grain of the wooden square platform",
+    "Intricate gold embroidery on red and blue silk",
+    "The frozen, expressive features of a wooden mask",
+    "Natural elements: trees, wind, and sunlight"
+   ],
+   "music_cue": "A single, long-held flute note followed by a deep, resonant drum strike"
+  },
+  "connections": [
+   {
+    "name": "Gagaku",
+    "relation": "shares_music",
+    "note": "Gagaku is the instrumental court music that accompanies Bugaku."
+   },
+   {
+    "name": "Noh",
+    "relation": "influence",
+    "note": "The sangaku forms that did not become gagaku were precursors to Noh."
+   },
+   {
+    "name": "Dainichido Bugaku",
+    "relation": "variant",
+    "note": "A ritual folk version of bugaku performed in northern Japan."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-12T03:26:53Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "arms": "performance",
+   "sound": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "76cf425693e89086",
- "updated": "2026-11-25"
+ },
+ "teaching_withheld": "Historically performed as entertainment for the gods and restricted to the imperial court; deeply tied to Shinto mythology and the imperial lineage.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/bugaku.json"
+ },
+ "fingerprint": "20f29cb92afeb4f7",
+ "updated": "2026-12-12"
 }

@@ -1,6 +1,6 @@
 # Chacarera — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Paso básico: A three-movement waltz-like step starting with the left foot.
 NARRATION: Castañetas: Rhythmic finger-snapping with arms raised above head height.
-NARRATION: Count it: 1-2-3.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: Hemiola syncopation with accents on the 2nd and 3rd beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,7 +124,7 @@ NARRATION: Drill: Clapping the 3/4 bombo rhythm
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Palmas: Rhythmic hand-clapping during the musical introduction.
@@ -132,7 +132,7 @@ NARRATION: Step 4: Avance y retroceso: Two steps forward and two steps back in a
 NARRATION: Drill: The 3-beat 'paso básico' in place
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor. · For children: A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: Hemiola syncopation with accents on the 2nd and 3rd beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +195,7 @@ NARRATION: Drill: Avance y retroceso (4 bars)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Zapateo: Rhythmic foot-stomping performed by the man to demonstrate skill and vigor.
@@ -204,7 +204,7 @@ NARRATION: Drill: The Vuelta Entera circular path
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor. · For children: A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partners occupy an 'imaginary rectangle', moving in circular and linear paths without touching.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3. The meter is 6/8 and 3/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 6/8 and 3/4.
 NARRATION: Rhythm pattern: Hemiola syncopation with accents on the 2nd and 3rd beats..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,7 +268,7 @@ NARRATION: Drill: Basic 8-bar zapateo patterns
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Coronación: The final move where partners meet in the center, mimicking an embrace without touching.
@@ -276,7 +276,7 @@ NARRATION: Drill: Skirt manipulation (zarandeo) while moving
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3 · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -295,7 +295,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the castañetas and palmas while seated; use feet to tap the 3-beat rhythm on the floor. · For children: A 'follow the leader' game for the 'vuelta entera' path; a 'clapping battle' for the introduction. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partners occupy an 'imaginary rectangle', moving in circular and linear paths without touching.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: 1-2-3; izquierdo y derecho; avance
+Cues: adentro; 1-2-3; izquierdo y derecho; avance
 
 Sources (6): https://en.wikipedia.org/wiki/Chacarera; https://www.wikidata.org/wiki/Q597493; https://es.wikipedia.org/wiki/Chacarera; https://fr.wikipedia.org/wiki/Chacarera; https://pt.wikipedia.org/wiki/Chacarera; https://de.wikipedia.org/wiki/Chacarera

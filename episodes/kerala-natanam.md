@@ -1,6 +1,6 @@
 # Kerala Natanam — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Assume the modified tribhanga stance, departing from the wide Kathakali square pose.
 NARRATION: Practice angika abhinaya using gestures to represent specific characters or objects.
-NARRATION: Count it: te-ta-te-ta.
+NARRATION: Count it: tha-ka-di-ki-ta / tha-the-hi-tha.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: te-ta-te-ta.
+NARRATION: Count: tha-ka-di-ki-ta / tha-the-hi-tha.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -121,7 +121,7 @@ NARRATION: Drill: Transitioning from a neutral standing position to the tribhang
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: te-ta-te-ta · repetitions: 3
+COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute satvika abhinaya to convey facial expressions and internal emotions.
@@ -129,7 +129,7 @@ NARRATION: Step 4: Coordinate hand mudras with rhythmic footwork adapted from Ka
 NARRATION: Drill: Basic hand mudras for common objects (e.g., flower, bird).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: te-ta-te-ta · repetitions: 3
+COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +148,7 @@ OPTIONS: Seated or supported option: Focus on angika abhinaya (hand gestures) an
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: te-ta-te-ta.
+NARRATION: Count-in: tha-ka-di-ki-ta / tha-the-hi-tha.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: te-ta-te-ta.
+NARRATION: Count: tha-ka-di-ki-ta / tha-the-hi-tha.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -192,7 +192,7 @@ NARRATION: Step 2: Practice angika abhinaya using gestures to represent specific
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: te-ta-te-ta · repetitions: 3
+COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute satvika abhinaya to convey facial expressions and internal emotions.
@@ -202,7 +202,7 @@ NARRATION: Angika Abhinaya: The use of body movements and gestures to convey mea
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: te-ta-te-ta · repetitions: 3
+COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,7 +220,7 @@ OPTIONS: Seated or supported option: Focus on angika abhinaya (hand gestures) an
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: te-ta-te-ta.
+NARRATION: Count-in: tha-ka-di-ki-ta / tha-the-hi-tha.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo, male-female pairs, and large group formations for ballets.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: te-ta-te-ta.
+NARRATION: Count: tha-ka-di-ki-ta / tha-the-hi-tha.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -264,14 +264,14 @@ NARRATION: Step 2: Coordinate hand mudras with rhythmic footwork adapted from Ka
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: te-ta-te-ta · repetitions: 3
+COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Satvika Abhinaya: The use of facial expressions to convey deep emotional states.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: te-ta-te-ta · repetitions: 3
+COUNTS: tha-ka-di-ki-ta / tha-the-hi-tha · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -289,7 +289,7 @@ OPTIONS: Seated or supported option: Focus on angika abhinaya (hand gestures) an
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: te-ta-te-ta.
+NARRATION: Count-in: tha-ka-di-ki-ta / tha-the-hi-tha.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo, male-female pairs, and large group formations for ballets.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -327,8 +327,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
-Counting: te-ta-te-ta
+Counting: tha-ka-di-ki-ta / tha-the-hi-tha
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: thekkida thekkida; thei hitha hitha thei; kanna; tha-ka-di-ki-ta; tha-the-hi-tha
+Cues: tha-ka-di-ki-ta; tha-the-hi-tha; kanna; thekkida thekkida; thei hitha hitha thei
 
 Sources (2): https://en.wikipedia.org/wiki/Kerala_Natanam; https://www.wikidata.org/wiki/Q3595273

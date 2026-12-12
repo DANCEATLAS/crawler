@@ -1,0 +1,378 @@
+{
+ "slug": "bugaku",
+ "name": "Bugaku",
+ "pack_version": "e2",
+ "built_at": "2026-12-12T04:21:08Z",
+ "researched_at": "2026-12-12T03:26:53Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A soft-spoken hereditary master who emphasizes mental focus over physical exertion",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bugaku",
+   "Court dance",
+   "Gagaku dance",
+   "Saho no mai",
+   "Uho no mai"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bugaku",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Emperor's Secret Dance",
+     "This is Bugaku. 8th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (y0sh5GScnQI)",
+     "Title card: Bugaku · Japan · 8th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bugaku originated from the integration of indigenous dances like yamatomai and azuma-asobi with masked dances imported from the Asian continent during the 6th and 7th centuries.",
+     "Under the ritsuryō administrative system, the Gagaku-ryō was formed to institutionalize the art.",
+     "It survived the decline of court rituals during the Sengoku period through the protection of the military government (bakufu) and was later reorganized during the Meiji era by gathering musicians from Kyoto, Nara, and Osaka."
+    ],
+    "on_screen": [
+     "Map: Japan · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Bugaku is deeply rooted in Shinto mythology, specifically the story of the sun goddess Amaterasu and the dance of Ame-no-uzume, which brought light back to the world.",
+     "It serves as entertainment for the gods and a symbol of the imperial family's divine descent.",
+     "Historically performed for elite ceremonies, it now serves as a cultural treasure representing the synergy between Japan's past and present.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed on a square platform, typically 5.5 to 6 yards wide.",
+     "It is marked by slow, precise, and majestic movements that are often repeated in cycles.",
+     "Dancers follow ancient manuals that prescribe specific postures and refined movements, sometimes using metaphors like a tree in the wind to dictate the quality of motion.",
+     "Watch for Dragon frolicking, Tree in the breeze."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (y0sh5GScnQI)",
+     "Captions name each signature move as it appears",
+     "Formation: Performed on a square platform, usually 5.5m to 6 yards on each side"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is accompanied by gagaku, the oldest surviving court music in the world.",
+     "The repertoire is divided into bugaku (music for dance) and kangen (instrumental music).",
+     "The music, known as gagaku, is the oldest surviving court music in the world, characterized by a slow, cyclical structure that mirrors the dancers' movements."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Cyclical and repetitive"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear elaborate, embroidered traditional Buddhist costumes and frequently use beautiful masks.",
+     "The setting is typically a raised square platform.",
+     "The costumes are sfarzosi (sumptuous) and complex, designed to reflect the status of the imperial court and the divine or mythical nature of the characters portrayed."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Tadamaro Ono is a prominent figure, representing the 39th generation of a family that has served as imperial palace musicians for twelve centuries.",
+     "Ame-no-uzume is the mythological patron goddess of the dance.",
+     "While the primary tradition is held by the Imperial Household Agency in Tokyo, historical centers include Kyoto, Nara, and Osaka.",
+     "The dance is a subclass of nihon-buyō."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bugaku is shares music of Gagaku: Gagaku is the instrumental court music that accompanies Bugaku.",
+     "Bugaku is influence of Noh: The sangaku forms that did not become gagaku were precursors to Noh.",
+     "Bugaku is variant of Dainichido Bugaku: A ritual folk version of bugaku performed in northern Japan."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Historically performed as entertainment for the gods and restricted to the imperial court; deeply tied to Shinto mythology and the imperial lineage."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the 1,200-year-old ritual of the Japanese court, where every movement is a prayer and every mask tells a story of gods and dragons.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Cyclical and repetitive",
+  "instruments": [],
+  "vocal_style": "Utaimono (vocal repertoire) exists within gagaku, but bugaku is primarily instrumental accompaniment",
+  "musical_form": "Divided into tōgaku (Chinese style) and komagaku (Korean style)",
+  "mood": [
+   "majestic",
+   "solemn",
+   "ancient",
+   "precise"
+  ],
+  "sound_description": "The music, known as gagaku, is the oldest surviving court music in the world, characterized by a slow, cyclical structure that mirrors the dancers' movements.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Bugaku (Japan). Rhythm pattern: Cyclical and repetitive. Vocal style: Utaimono (vocal repertoire) exists within gagaku, but bugaku is primarily instrumental accompaniment. Form: Divided into tōgaku (Chinese style) and komagaku (Korean style). Mood: majestic, solemn, ancient, precise. It should sound like this: The music, known as gagaku, is the oldest surviving court music in the world, characterized by a slow, cyclical structure that mirrors the dancers' movements. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "y0sh5GScnQI",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers wear elaborate, embroidered traditional Buddhist costumes and frequently use beautiful masks. The setting is typically a raised square platform. The costumes are sfarzosi (sumptuous) and complex, designed to reflect the status of the imperial court and the divine or mythical nature of the characters portrayed.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMET_DP232724_CRD.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/MET_DP232724_CRD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/MET_DP232724_CRD.jpg/1280px-MET_DP232724_CRD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMET_DP232724_CRD.jpg",
+    "description": "Japan; Handscroll; Paintings"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The grain of the wooden square platform",
+   "Intricate gold embroidery on red and blue silk",
+   "The frozen, expressive features of a wooden mask",
+   "Natural elements: trees, wind, and sunlight"
+  ],
+  "costume_notes": "Dancers wear elaborate, embroidered traditional Buddhist costumes and frequently use beautiful masks. The setting is typically a raised square platform. The costumes are sfarzosi (sumptuous) and complex, designed to reflect the status of the imperial court and the divine or mythical nature of the characters portrayed.",
+  "setting_notes": "Bugaku is deeply rooted in Shinto mythology, specifically the story of the sun goddess Amaterasu and the dance of Ame-no-uzume, which brought light back to the world. It serves as entertainment for the gods and a symbol of the imperial family's divine descent. Historically performed for elite ceremonies, it now serves as a cultural treasure representing the synergy between Japan's past and present.",
+  "map": {
+   "country": "Japan",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "49 tutorial(s) of the classical-court family studied",
+  "videos_studied": 49,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two",
+   "sindhet",
+   "shoulders down",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "add the legs",
+   "use your back",
+   "reach to the wall"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bugaku",
+  "https://www.wikidata.org/wiki/Q282337",
+  "https://fr.wikipedia.org/wiki/Bugaku",
+  "https://it.wikipedia.org/wiki/Bugaku",
+  "https://ich.unesco.org/en/RL/00275"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "d64690487caeb5d6341cef72bc9264a1e32de76b42525e0f1f1313daab10d70d",
+ "hero_checked": "pass"
+}

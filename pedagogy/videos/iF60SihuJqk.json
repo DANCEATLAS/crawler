@@ -143,5 +143,102 @@
    }
   ],
   "verdict": "this_dance"
+ },
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-12T03:50:48Z",
+  "window": {
+   "start_s": 162,
+   "end_s": 642,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "03:42",
+      "name": "palmas clapping",
+      "counts": "1-2-3-4",
+      "feet": "feet together",
+      "body": "clapping hands in front of chest"
+     },
+     {
+      "t": "04:05",
+      "name": "palmas syncing",
+      "counts": "1-2-3-4",
+      "feet": "feet together",
+      "body": "cupping hands, syncing rhythm"
+     },
+     {
+      "t": "07:22",
+      "name": "wrist circles",
+      "counts": "1-2-3-4",
+      "feet": "feet in staggered stance",
+      "body": "arms rounded in front, wrists move inward and outward starting from pinky"
+     }
+    ],
+    "pattern": "a 4-count compas pattern repeated with palmas and arm/wrist drills",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "03:42",
+      "name": "Palmas",
+      "counts": "1-2-3-4",
+      "feet": "stationary",
+      "body": "hands cupped, thumbs on sides, clapping in a syncopated rhythm"
+     },
+     {
+      "t": "04:23",
+      "name": "Palmas",
+      "counts": "1-2-3-4",
+      "feet": "stationary",
+      "body": "hands cupped, clapping in a syncopated rhythm"
+     },
+     {
+      "t": "06:06",
+      "name": "Arm and upper body position",
+      "counts": "",
+      "feet": "one foot in front of the other",
+      "body": "arms rounded as if holding a beach ball, shoulders relaxed, upper back engaged"
+     },
+     {
+      "t": "06:52",
+      "name": "Wrist movement",
+      "counts": "",
+      "feet": "stationary",
+      "body": "holding forearm, making circles with the wrist"
+     },
+     {
+      "t": "07:16",
+      "name": "Hand movement",
+      "counts": "",
+      "feet": "stationary",
+      "body": "arms rounded, hands move in circles starting with the pinky, in and around, then open and flip"
+     },
+     {
+      "t": "08:48",
+      "name": "Drills",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "one foot in front of the other",
+      "body": "arms move in and out, then slowly up and down"
+     }
+    ],
+    "pattern": "The steps are taught as individual components (palmas, arm/hand movements) and then combined into a drill that repeats.",
+    "cannot_tell": "The speed of the music is not specified, and the exact footwork for the drills is partially obscured by the teacher's clothing.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.86
  }
 }

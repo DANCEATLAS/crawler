@@ -1,6 +1,6 @@
 # Brazilian Zouk — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed)
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Basic step (Passo básico)
 NARRATION: Viradinha
-NARRATION: Count it: 5-6-7-8 / 1-2-3-4-5-6-7-8 and.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8 and.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -122,14 +122,14 @@ NARRATION: Drill: Weight transfer on the Zouk beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 and · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Elástico
 NARRATION: Drill: Linear basic step in closed position
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 and · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,14 +142,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leading head movements without proper neck support and axis control to prevent injury.
-NARRATION: Teachers of this dance warn against: using your heels instead of tiptoes on quick steps
+NARRATION: Teachers of this dance warn against: lifting the arm up too high during the illusion
+NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping connection
+NARRATION: Teachers of this dance warn against: leading the follower forward instead of sideways
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8 and.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -180,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8 and.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -194,7 +196,7 @@ NARRATION: Drill: Chest isolations (side-to-side and circular)
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 and · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Elástico
@@ -204,7 +206,7 @@ NARRATION: Drill: Leading a Viradinha
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 and · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,14 +219,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leading head movements without proper neck support and axis control to prevent injury.
-NARRATION: Teachers of this dance warn against: using your heels instead of tiptoes on quick steps
+NARRATION: Teachers of this dance warn against: lifting the arm up too high during the illusion
+NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping connection
+NARRATION: Teachers of this dance warn against: leading the follower forward instead of sideways
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8 and.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be both linear and circular depending on the substyle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -255,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 5-6-7-8 / 1-2-3-4-5-6-7-8 and.
+NARRATION: Count: 1-2-3-4-5-6-7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -269,7 +273,7 @@ NARRATION: Drill: Counter-balance weight sharing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 and · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Off-axis head movements: The follower's head and upper body are led in circular or whip-like motions while tilted away from the vertical axis.
@@ -278,7 +282,7 @@ NARRATION: Drill: Basic head tilt preparation
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 5-6-7-8 / 1-2-3-4-5-6-7-8 and · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -291,14 +295,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid leading head movements without proper neck support and axis control to prevent injury.
-NARRATION: Teachers of this dance warn against: using your heels instead of tiptoes on quick steps
+NARRATION: Teachers of this dance warn against: lifting the arm up too high during the illusion
+NARRATION: Teachers of this dance warn against: dropping the hand instead of keeping connection
+NARRATION: Teachers of this dance warn against: leading the follower forward instead of sideways
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body isolations and rhythmic arm movements while seated, avoiding any head tilts. · For children: A 'follow the leader' game focusing on the 'Elástico' (elastic) step to understand tension and connection. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 5-6-7-8 / 1-2-3-4-5-6-7-8 and.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Can be both linear and circular depending on the substyle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -335,10 +341,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 5-6-7-8 / 1-2-3-4-5-6-7-8 and
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: slow quick quick; impulse control ground
-Common mistakes the studied teachers name: using your heels instead of tiptoes on quick steps
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: let it go; open lunge; simple turn; illusion; slow quick quick; impulse control ground
+Common mistakes the studied teachers name: lifting the arm up too high during the illusion; dropping the hand instead of keeping connection; leading the follower forward instead of sideways; using your heels instead of tiptoes on quick steps
 
 Sources (3): https://en.wikipedia.org/wiki/Brazilian_Zouk; https://www.wikidata.org/wiki/Q2735506; https://pt.wikipedia.org/wiki/Zouk_brasileiro

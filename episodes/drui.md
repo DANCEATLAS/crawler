@@ -1,6 +1,6 @@
 # Drui — episode pack
 
-*Status: withheld-chapters · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-12 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a hero video; licensed reference footage
 
@@ -115,9 +115,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 268 tutorial(s) of the folk-circle family studied · videos studied: 268
+Source: 281 tutorial(s) of the folk-circle family studied · videos studied: 281
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (3): https://en.wikipedia.org/wiki/Wren_Day; https://www.wikidata.org/wiki/Q1558616; https://de.wikipedia.org/wiki/Wrenboys

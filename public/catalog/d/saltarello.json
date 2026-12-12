@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "saltarello",
  "name": "Saltarello",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IT"
@@ -11,9 +11,23 @@
   "slug": "saltarello",
   "name": "Saltarello",
   "country": "Italy",
+  "country_code": "IT",
+  "flag_emoji": "🇮🇹",
   "region": "central-southern (Lazio, Abruzzo, Marche)",
+  "family": "folk-circle",
   "era": "14th c.",
-  "profile": "Lively Italian dance in fast triple metre named for its leaping step; first recorded in the late-14th/early-15th-c. Tuscan manuscript British Library Add MS 29987. Survives as a couples’ folk dance played on zampogna or organetto with tamburello. Distinct from the pizzica/tarantella family. NOT UNESCO.",
+  "tagline": "The leaping pulse of central Italy, from medieval courts to the Roman Carnival.",
+  "profile": "Saltarello is a historic and living dance family from central Italy, characterized by its signature leaping steps and fast triple meter. First documented in a 14th-century Tuscan manuscript, it evolved from a sophisticated courtly 'measure' into a vigorous folk tradition across Lazio, Abruzzo, and the Marche. Danced by couples to the sound of the organetto and tamburello, it serves as a test of endurance and a dramatic display of courtship, often accelerating until the dancers reach a state of exhaustion.",
+  "insight": "In 1831, Felix Mendelssohn witnessed the Roman Carnival and was so struck by the saltarello's energy that he used it for the finale of his Italian Symphony, marked 'Presto' to capture its frantic speed.",
+  "aliases": [
+   "saltarella",
+   "salterello",
+   "alta",
+   "alta danza",
+   "pas de Brabant",
+   "Hoppertanz",
+   "Hupfertanz"
+  ],
   "related": [
    "ballet",
    "tarantella",
@@ -21,6 +35,16 @@
    "beguine",
    "bacchu-ber"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saltarello",
+   "https://www.wikidata.org/wiki/Q657047",
+   "https://it.wikipedia.org/wiki/Saltarello",
+   "https://es.wikipedia.org/wiki/Saltarello",
+   "https://fr.wikipedia.org/wiki/Saltarello",
+   "https://de.wikipedia.org/wiki/Saltarello"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Saltarello",
+  "wikidata_qid": "Q657047",
   "unesco": false,
   "hero_video_youtube_id": "BOG_IVJK22w",
   "image_significance": {
@@ -29,8 +53,28 @@
    "captions": [],
    "curated_at": null
   },
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-12T03:15:37Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The saltarello represents one of the oldest continuous dance traditions in Europe, with its first musical notation appearing in the late 14th-century Tuscan manuscript 'Add MS 29987'. Its name is derived from the Italian verb 'saltare', meaning to jump, reflecting the 'passo brabante' or leaping step that defines its movement. During the Renaissance, it was codified as one of the four fundamental 'misure' or rhythms of courtly dance alongside the bassadanza, quadernaria, and piva. While it enjoyed high status in medieval courts, it simultaneously thrived as a rural dance among shepherds and peasants in the regions of Lazio, Abruzzo, Marche, and Umbria.\n\nIn its folk form, the saltarello is primarily a dance of courtship and challenge. It depicts a drama of love through galantries, resistance, and eventual triumph. Dancers typically perform in pairs, either face-to-face or side-by-side, executing intricate footwork that involves shifting weight rapidly from one foot to the other. The arms may intertwine or remain free to hold instruments like the tambourine or to lift a skirt. In historical Roman settings, particularly during the Carnival and the vintage festivals at Monte Testaccio, the dance was often performed by one couple at a time, surrounded by a circle of spectators who would eventually join in as the music reached a fever pitch.\n\nMusic for the saltarello is traditionally provided by the zampogna (bagpipe) or the organetto (diatonic button accordion), accompanied by the rhythmic drive of the tamburello (hand-drum). The tempo is notoriously fast, often accelerating as the dance progresses to test the stamina of the participants. This 'frantic' quality is a result of the musical structure, which uses short, repeating melodic sections that compel the dancers into continuous, energetic motion. While the dance is most commonly performed by mixed-gender couples, it is also documented as being performed by pairs of men or women, and historically by courtesans dressed in male attire during masquerades.\n\nToday, the saltarello remains a living tradition, though its practice varies by region. In Abruzzo and Molise, it is known by the feminine name 'Saltarella'. While ethnographic documentation has helped preserve older styles, the dance has also seen a modern revival among younger generations. This revival has occasionally led to the 'corruption' or transformation of traditional structures into more spectacular, choreographed forms used by folklore groups. Despite these changes, the saltarello continues to be a central feature of weddings, anniversaries, and regional festivals, maintaining its status as a symbolic 'national dance' of the Roman countryside.",
+  "albums": [
+   {
+    "title": "Aion",
+    "artist": "Dead Can Dance",
+    "year": "1990",
+    "mbid": "4cf40617-9a87-370b-b540-7014f168fd53",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/4cf40617-9a87-370b-b540-7014f168fd53",
+    "type": "Album",
+    "source": "https://it.wikipedia.org/wiki/Saltarello",
+    "verified": true
+   }
+  ],
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -43,6 +87,236 @@
    "beguine",
    "bacchu-ber"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The saltarello's origins are linked to the ancient Roman 'saltatio'. Its earliest written record is a 14th-century Tuscan manuscript in the British Library. By the 15th century, it was a staple of aristocratic dance manuals by masters like Antonio Cornazzano and Domenico da Piacenza. In the 16th century, it was frequently paired with the passamezzo or pavane as a faster 'after-dance'.",
+   "how_it_is_danced": "It is a couple's dance characterized by a leaping step where the weight shifts rapidly between feet. Dancers move face-to-face or side-by-side, sometimes intertwining arms. The movement is described as a 'race of endurance' lasting one to two minutes, featuring agile, light, and fast steps that increase in speed until the end.",
+   "music_and_instruments": "The primary instruments are the zampogna (bagpipe), organetto (diatonic accordion), and tamburello (tambourine). Historically, it was also played on the lute, guitar, and mandolin. The music consists of short, repeating sections of variable length that create a driving, repetitive rhythm in 3/4 or 6/8 time.",
+   "costume_and_setting": "Historically performed in the gardens, vineyards, and streets of Rome, notably at Monte Testaccio. Dancers wore regional folk costumes; women might lift their aprons gracefully while dancing, and men often played the guitar while moving. In courtly masquerades, women sometimes dressed as men to perform it.",
+   "occasions_and_meaning": "The saltarello is a dance of love and defiance. It represents the 'eternal drama of love' through resistance and triumph. It is a staple of the Roman Carnival, vintage festivals, weddings, and birthdays. It also serves as a competitive challenge between dancers to see who can endure the longest.",
+   "notable_figures": "Felix Mendelssohn (composer), Antonio Cornazzano (15th-century dance master), Fabritio Caroso (16th-century master), and the modern group Dead Can Dance, who popularized a medieval version in the 1990s.",
+   "regional_variants": "Variants include the Saltarello Laziale (Rome/Lazio), Saltarella (Abruzzo/Molise), Saltarello Marchigiano (Marche), and the Saltarello Romagnolo, which is a six-person contradanza.",
+   "lineage": "Descended from Roman saltatio; related to the tarantella, ballarella, and piva. It influenced the German 'quadernaria' and 'Hoppertanz'."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Weight shift: Rapidly alternate weight from one foot to the other.",
+    "The Leap: Execute a double step with a hop on the final or initial upbeat.",
+    "Intertwining: Cross or entwine arms with a partner while maintaining the hopping rhythm.",
+    "The Acceleration: Increase the speed of the hopping steps in sync with the organetto."
+   ],
+   "rhythm": "Fast triple meter (3/4 or 6/8), occasionally 2/4 or 4/4 in folk variants.",
+   "formation": "Couples (face-to-face or side-by-side) or six-person contradanza (Romagna).",
+   "level_notes": "Requires high cardiovascular endurance; the difficulty lies in the sustained speed rather than complex patterns."
+  },
+  "claims": [
+   {
+    "text": "The saltarello is named after the Italian verb for jumping.",
+    "source": "https://en.wikipedia.org/wiki/Saltarello"
+   },
+   {
+    "text": "The earliest mention of the dance is in a 14th-century manuscript.",
+    "source": "https://en.wikipedia.org/wiki/Saltarello"
+   },
+   {
+    "text": "In Abruzzo and Molise, the dance is referred to by a feminine name.",
+    "source": "https://it.wikipedia.org/wiki/Saltarello"
+   },
+   {
+    "text": "The dance is a test of endurance that lasts one or two minutes.",
+    "source": "https://fr.wikipedia.org/wiki/Saltarello"
+   },
+   {
+    "text": "Mendelssohn incorporated the dance into his Italian Symphony after seeing the Roman Carnival.",
+    "source": "https://de.wikipedia.org/wiki/Saltarello"
+   },
+   {
+    "text": "The saltarello was one of the four fundamental dance rhythms in the 15th century.",
+    "source": "https://it.wikipedia.org/wiki/Saltarello"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Aion",
+    "artist": "Dead Can Dance",
+    "year": "1990",
+    "mbid": "4cf40617-9a87-370b-b540-7014f168fd53",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/4cf40617-9a87-370b-b540-7014f168fd53",
+    "type": "Album",
+    "source": "https://it.wikipedia.org/wiki/Saltarello",
+    "verified": true
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "160",
+   "meter": "6/8",
+   "rhythm_pattern": "Fast triple meter with short, repeating melodic strains and an accelerating pulse.",
+   "instruments": [
+    "Organetto",
+    "Tamburello",
+    "Zampogna",
+    "Guitar",
+    "Mandolin"
+   ],
+   "vocal_style": "Instrumental focus; occasionally accompanied by shouting or rhythmic chants in folk settings.",
+   "musical_form": "Short sections of variable lengths, each repeated, with new sections using previous melodic figures.",
+   "mood_keywords": [
+    "frantic",
+    "joyous",
+    "energetic",
+    "competitive",
+    "persistent"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Saltarello (Aion)",
+     "artist": "Dead Can Dance"
+    },
+    {
+     "title": "Symphony No. 4 'Italian' (Finale)",
+     "artist": "Felix Mendelssohn"
+    }
+   ],
+   "sound_description": "A high-pitched, driving sound dominated by the rapid bellows of the organetto and the sharp, constant strike of the tambourine, creating a relentless triple-time pulse."
+  },
+  "movement_profile": {
+   "posture": "Upright but agile; the upper body is active, with men often mimicking guitar playing and women holding their skirts.",
+   "footwork": "A peculiar leaping step (saltato) involving a double step with a hop on the upbeat.",
+   "arms_and_hands": "Arms may be free, holding a tambourine, or entwined with the partner's arms in alternating directions.",
+   "hips_and_torso": "The torso moves with the leaps; the dance is described as being performed 'essentially with the upper body' in Roman variants.",
+   "formation_and_space": "Couples move in a restricted space, often surrounded by a circle of spectators; they go and come in 'opposing combinations'.",
+   "partnering": "Face-to-face or side-by-side; roles are differentiated but can be performed by same-sex pairs.",
+   "tempo_feel": "Presto; a 'race of endurance' that feels increasingly frantic as the tempo rises.",
+   "signature_moves": [
+    {
+     "name": "Passo Brabante",
+     "description": "A leaping step involving a double step with a hop on the upbeat."
+    },
+    {
+     "name": "Saltato",
+     "description": "The characteristic small jump or hop from which the dance takes its name."
+    }
+   ],
+   "levels_and_jumps": "Frequent small, rapid jumps (salti); no high aerials described.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid heavy-footedness; the dance requires 'lightness' and 'agility' to maintain the speed."
+  },
+  "episode_brief": {
+   "title_hook": "The Roman Jump",
+   "logline": "Follow the heartbeat of central Italy from the courts of the Renaissance to the dusty vineyards of the Roman Carnival.",
+   "beats": [
+    "Open on the British Library manuscript Add MS 29987 to show the 14th-century notation.",
+    "Cut to a modern festival in Lazio with an organetto player starting a slow 6/8 pulse.",
+    "Dancers enter the circle, demonstrating the 'passo brabante' leaping step.",
+    "A historian explains the 'challenge' aspect: dancers competing for endurance.",
+    "Visual montage of the Roman Carnival of 1831 via archival sketches.",
+    "The music accelerates; the dancers' movements become a blur of hops and turns.",
+    "Close on the final triumph: the couple finishes as the music stops abruptly."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "beginner",
+     "goal": "Master the basic 6/8 pulse",
+     "drills": [
+      "Step-hop in place to the beat of a tamburello",
+      "Side-to-side weight shifts with a light bounce",
+      "Coordinating the hop with the upbeat"
+     ]
+    },
+    {
+     "level": "intermediate",
+     "goal": "Partner coordination and speed",
+     "drills": [
+      "Face-to-face hopping while maintaining eye contact",
+      "Intertwining arms while performing the saltato step",
+      "Gradual tempo increase drills (120 to 160 BPM)"
+     ]
+    },
+    {
+     "level": "advanced",
+     "goal": "The Endurance Challenge",
+     "drills": [
+      "Continuous jumping for 2 minutes without losing rhythm",
+      "Improvising arm movements (skirt lifting/guitar miming) while leaping",
+      "Executing the 'passo brabante' at maximum Presto speed"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The bellows of the organetto expanding and contracting",
+    "Dust rising from the feet of dancers in a vineyard",
+    "The circular formation of a clapping crowd",
+    "The blur of a woman's apron being lifted during a turn"
+   ],
+   "instructor_persona": "An energetic elder from the Lazio countryside who emphasizes stamina and the 'spirit of the challenge'.",
+   "music_cue": "A traditional organetto saltarello that starts at a moderate pace and ends in a frantic Presto."
+  },
+  "connections": [
+   {
+    "name": "Tarantella",
+    "relation": "sibling",
+    "note": "Belongs to the same family of high-energy Italian folk dances."
+   },
+   {
+    "name": "Bassadanza",
+    "relation": "parent",
+    "note": "The saltarello was one of the four 'misure' derived from the bassadanza in the 15th century."
+   },
+   {
+    "name": "Quadernaria",
+    "relation": "sibling",
+    "note": "Also known as 'saltarello tedesco', a slower 4/4 variant."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the 6/8 rhythm using heel-toe taps while seated, mimicking the weight shifts.",
+    "standing_version": "Small rhythmic steps without the hop to protect joints; use a chair for balance.",
+    "tempo_and_range": "Maintain a steady, moderate tempo; avoid the acceleration phase.",
+    "counts": "1-2-3, 4-5-6",
+    "avoid": [
+     "Jumping",
+     "Rapid turns",
+     "High-impact landings"
+    ]
+   },
+   "children": {
+    "game_version": "The 'Endurance Race': children dance in a circle and must keep hopping until the music stops.",
+    "duration_minutes": "1",
+    "counts": "1-and-2, 3-and-4",
+    "avoid": [
+     "Complex arm intertwining",
+     "Over-exhaustion"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-12T03:15:37Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -95,6 +369,15 @@
    }
   }
  ],
- "fingerprint": "44f4a0282e38d95c",
- "updated": "2026-12-05"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/saltarello.json"
+ },
+ "fingerprint": "77f9c8c47b24c5d0",
+ "updated": "2026-12-12"
 }

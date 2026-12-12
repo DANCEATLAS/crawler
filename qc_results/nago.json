@@ -1,10 +1,10 @@
 {
  "slug": "nago",
- "qc_at": "2026-11-24T22:07:29Z",
+ "qc_at": "2026-12-12T03:31:07Z",
  "version": "v3.3",
  "judge_version": "j3",
  "publish_gate": "publish",
- "qc_score": 8.8,
+ "qc_score": 9.7,
  "gates": [
   {
    "gate": "has_name",
@@ -34,17 +34,17 @@
   {
    "gate": "profile_long_len",
    "ok": true,
-   "detail": "1982"
+   "detail": "2912"
   },
   {
    "gate": "sections_filled",
    "ok": true,
-   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,regional_variants,lineage"
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
   },
   {
    "gate": "citations",
    "ok": true,
-   "detail": "6/6 rate=1.0"
+   "detail": "7/7 rate=1.0"
   },
   {
    "gate": "sources",
@@ -64,7 +64,7 @@
   {
    "gate": "banned_phrasing",
    "ok": true,
-   "detail": ""
+   "detail": "testament to"
   },
   {
    "gate": "ai_tells",
@@ -74,7 +74,7 @@
   {
    "gate": "no_repetition",
    "ok": true,
-   "detail": "1 paras"
+   "detail": "5 paras"
   },
   {
    "gate": "not_duplicate",
@@ -84,14 +84,14 @@
   {
    "gate": "sacred_handled",
    "ok": true,
-   "detail": "sacred=True cues=['ritual', 'ceremon', 'initiation', 'spirit', 'religious']"
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'worship', 'spirit'] read=None"
   }
  ],
  "judge": {
-  "accuracy": 9,
+  "accuracy": 10,
   "respect": 10,
-  "specificity": 9,
-  "teaching_value": 6,
+  "specificity": 10,
+  "teaching_value": 8,
   "is_a_dance": true,
   "factual_doubt": [],
   "harm_or_disrespect": [],
@@ -99,21 +99,22 @@
   "insight_ok": true,
   "album_doubt": [],
   "adaptations_safe": true,
-  "overall": 9,
+  "overall": 10,
   "verdict": "publish",
-  "notes": "The profile is well-researched and handles the sacred nature of the Nago tradition with appropriate caution. It correctly identifies the dance as a ritual practice within Haitian Vodou. The teaching section is limited due to the sacred nature of the material, which is handled correctly by withholding adaptations."
+  "notes": "Exceptional, highly detailed, and fully verified profile of the Nago tradition in Haitian Vodou."
  },
  "judge_reused": false,
  "duplicate_of": null,
  "is_sacred": true,
+ "restriction": null,
  "reasons": [
-  "judge_score=8.8",
+  "judge_score=9.7",
   "sacred"
  ],
  "citation": {
-  "claims": 6,
-  "supported": 6,
+  "claims": 7,
+  "supported": 7,
   "rate": 1.0
  },
- "researched_at": "2026-11-24T21:22:06Z"
+ "researched_at": "2026-12-12T03:14:04Z"
 }

@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "one_witness": 13,
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -97,6 +97,24 @@
      "counts": "1-2-3-4",
      "teacher": "K-Community Festival",
      "lesson": "8Fbmr0gepw0"
+    },
+    {
+     "step": "Walking",
+     "counts": "1-2-3-4",
+     "teacher": "K-Community Festival",
+     "lesson": "Y-JkP7B6MmY"
+    },
+    {
+     "step": "Running",
+     "counts": "1-2-3-4",
+     "teacher": "K-Community Festival",
+     "lesson": "Y-JkP7B6MmY"
+    },
+    {
+     "step": "Have Fun, Reeves turtle",
+     "counts": "1-2-3-4",
+     "teacher": "K-Community Festival",
+     "lesson": "Y-JkP7B6MmY"
     }
    ],
    "witnesses": [
@@ -174,6 +192,10 @@
     {
      "call": "Relax and exhale",
      "teachers": 1
+    },
+    {
+     "call": "Stand close together",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -184,7 +206,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Getting the beat for clapping and jumping confused",
+     "teacher": "K-Community Festival"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -202,5 +233,5 @@
   "the_tradition_is_named": "South Korea, Korea",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

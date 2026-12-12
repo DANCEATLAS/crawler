@@ -1,13 +1,68 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "holding the waist of each other",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Semi-circle",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "holding the waist of each other",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Dambru"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "satirical"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "Satirical and joyful songs"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a semi-circle with other participants",
+        "Hold each other's waists"
+      ],
+      "formation": "Semi-circle holding the waist of each other",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e163ac0998372745ee8082e484cfbfeeb305ce60ee1e58b80a78c98d05b834db",
+  "fingerprint": "788c133ecfd7bb37ef6945a5115fa48038b1c585a70cf076db3ad4cb818012cf",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +70,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise footwork patterns and step-counts for Ekharia and Dohri variants? Evidence needed: Field recordings or ethnographic dance manuals of Nagpuri folk dances."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +100,18 @@
   ],
   "music_options": [],
   "name": "Domkach",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7c5ec9615842a302",
+      "next_evidence": "Field recordings or ethnographic dance manuals of Nagpuri folk dances.",
+      "question": "What are the precise footwork patterns and step-counts for Ekharia and Dohri variants?",
+      "source": "https://en.wikipedia.org/wiki/Domkach",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources list variants but do not describe the specific footwork or physical mechanics."
+    }
+  ],
+  "research_file": "research_results/domkach.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +123,7 @@
   "slug": "domkach",
   "sources": [
     "https://en.wikipedia.org/wiki/Domkach",
-    "https://www.ezcc-india.org/jharkhand.php"
+    "https://www.wikidata.org/wiki/Q60749916"
   ],
   "state": "researching",
   "video_evidence": []

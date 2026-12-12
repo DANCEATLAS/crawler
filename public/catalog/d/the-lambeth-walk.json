@@ -34,6 +34,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Lambeth_Walk",
   "wikidata_qid": "Q3180642",
   "unesco": false,
+  "hero_video_youtube_id": "6fgKn3SbCYQ",
+  "video_stack": [
+   {
+    "youtube_id": "6fgKn3SbCYQ",
+    "role": "hero",
+    "title": "The Lambeth Walk",
+    "channel": "watkinblog",
+    "hd": false
+   },
+   {
+    "youtube_id": "1iL3jKrWaDA",
+    "role": "rendition",
+    "title": "Let’s Do The Lambeth Walk",
+    "channel": "Jago Hazzard",
+    "hd": true
+   },
+   {
+    "youtube_id": "q5h_DmLIjnw",
+    "role": "rendition",
+    "title": "How to dance The Lambeth Walk",
+    "channel": "SwingdanceUK",
+    "hd": true
+   },
+   {
+    "youtube_id": "JfxFDT0XO-4",
+    "role": "rendition",
+    "title": "Me and My Girl | 1987 Tony Awards",
+    "channel": "Matt Hagmeier Curtis",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -60,7 +91,15 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-12T03:35:31Z",
+   "soft_fail": [
+    "hd"
+   ]
+  }
  },
  "profile": {
   "teaching": {
@@ -245,7 +284,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -257,28 +296,70 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "6fgKn3SbCYQ",
+   "url": "https://www.youtube.com/watch?v=6fgKn3SbCYQ",
+   "analysed_on": "2026-12-12",
+   "observation": {
+    "setting": "A stage performance of a musical, with a backdrop of a building exterior.",
+    "dancers": "A large group of men and women in formal evening wear, performing as a chorus.",
+    "formation_and_space": "The dancers move in lines and groups, often traveling across the stage in a procession.",
+    "posture": "Upright, with a relaxed, swaggering, and confident posture.",
+    "footwork": "A rhythmic, strutting walk, with steps taken on the beat. The footwork is simple and repetitive.",
+    "arms_and_hands": "Arms are often linked with partners or held at the sides, with hands sometimes on hips or gesturing. A signature move involves raising a thumb.",
+    "hips_and_torso": "The torso and hips sway and move with the swaggering walk.",
+    "partnering": "Couples link arms and walk together, with some lead and follow interaction.",
+    "levels_jumps_turns": "The dance is primarily on one level, with occasional small jumps and turns.",
+    "costume_and_props": "Men wear tuxedos with bow ties and bowler hats. Women wear formal evening gowns, some with feather boas and hats.",
+    "cannot_infer": "The video is a stage performance, so the dance may be stylized for the theater.",
+    "music_heard": {
+     "instruments": [
+      "piano",
+      "brass",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "The dancers perform a rhythmic, strutting walk while linked arm-in-arm."
+     },
+     {
+      "start_s": 10,
+      "end_s": 15,
+      "what": "The dancers stop, raise a thumb, and shout 'Oi!' in unison."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/the-lambeth-walk.json"
  },
- "fingerprint": "725c20ae2753dce9",
- "updated": "2026-12-11"
+ "fingerprint": "a169d793e27c528d",
+ "updated": "2026-12-12"
 }

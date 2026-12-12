@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher 老師什麼都得教, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "進場節奏",
+     "counts": "1-2-3-4",
+     "teacher": "老師什麼都得教",
+     "lesson": "NxgRXzNK_y8"
+    }
+   ],
+   "witnesses": [
+    "the teacher 老師什麼都得教, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -164,5 +181,5 @@
   "the_tradition_is_named": "China, East Asia",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-12"
 }

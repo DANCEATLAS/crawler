@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Kayleen Babel, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,24 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Jumping Jacks",
+     "counts": "1-8",
+     "teacher": "Kayleen Babel",
+     "lesson": "gPHuzx4fS3I"
+    },
+    {
+     "step": "Squats",
+     "counts": "1-8",
+     "teacher": "Kayleen Babel",
+     "lesson": "gPHuzx4fS3I"
+    }
+   ],
+   "witnesses": [
+    "the teacher Kayleen Babel, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -140,7 +163,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Don't you fall",
+     "teachers": 1
+    },
+    {
+     "call": "Shake it out",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -164,5 +200,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-12"
 }

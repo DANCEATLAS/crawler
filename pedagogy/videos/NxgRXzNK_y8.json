@@ -1,0 +1,170 @@
+{
+ "youtube_id": "NxgRXzNK_y8",
+ "slug": "lion-dance",
+ "dance": "Lion Dance",
+ "title": "【十分鐘學戰鼓】舞獅戰鼓教學：進場節奏",
+ "channel": "老師什麼都得教",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-12T03:46:40Z",
+ "url": "https://www.youtube.com/watch?v=NxgRXzNK_y8",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates drumming techniques and rhythms in a clear, step-by-step manner. He uses overhead and front camera angles to show hand placement, stick coordination, and footwork.",
+  "language": "Chinese",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "intro",
+    "note": "Introduction to lion dance entrance drumming rhythm"
+   },
+   {
+    "t": "1:37",
+    "segment": "breakdown",
+    "note": "Detailed rhythm teaching starting with right-hand lead"
+   },
+   {
+    "t": "3:33",
+    "segment": "breakdown",
+    "note": "Adding intro rhythm before the main rhythm"
+   },
+   {
+    "t": "6:00",
+    "segment": "breakdown",
+    "note": "Adding ending rhythm"
+   },
+   {
+    "t": "7:14",
+    "segment": "mistakes",
+    "note": "Common mistakes and correct drumstick grip technique"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "1 2 3 4",
+   "R L R L R R L R L"
+  ],
+  "metaphors": [
+   "跑步進場動作跟運動會的時候運動員進場的動作一樣"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror",
+    "overhead"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "鼓棒握法錯誤導致手很難整個舉起來"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "進場節奏",
+    "counts": "1-2-3-4",
+    "description": "Lion dance entrance drumming rhythm coordinating hand and foot steps"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear visual overlays showing stick order (R and L)",
+    "Multi-angle demonstration including feet and drum surface"
+   ],
+   "what_hinders": []
+  },
+  "quotes": [
+   {
+    "t": "0:09",
+    "text": "舞獅隊進場的時候，就獅子來說，他是扛著獅子這樣跑步進場的樣子"
+   },
+   {
+    "t": "1:45",
+    "text": "所有的拍點，腳踩下去的時間點，都是右手敲鼓"
+   },
+   {
+    "t": "7:21",
+    "text": "很多人習慣這樣子拿鼓棒"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 31,
+    "end_s": 52,
+    "topic": "movement",
+    "observation": "Instructor demonstrates footwork alongside slow drumming on a large drum",
+    "viewpoint": "side, unknown",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 141,
+    "end_s": 150,
+    "topic": "teaching",
+    "observation": "Overhead view focusing on drumsticks held over the drum surface",
+    "viewpoint": "overhead, mirrored",
+    "cannot_infer": "wrist tension",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Integrating footstep timing directly with right-hand drum beats to ensure coordination between drummer and dancer."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-12T03:55:09Z",
+  "window": {
+   "start_s": 77,
+   "end_s": 557,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "01:56",
+      "name": "Basic rhythm",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps on 1, 3; left foot steps on 2, 4",
+      "body": "Right hand hits the drum on 1, 2, 3, 4; left hand hits the drum on 1, 2, 3, 4"
+     },
+     {
+      "t": "04:30",
+      "name": "Rhythm with opening",
+      "counts": "5-6-7-8-1-2-3-4",
+      "feet": "Right foot steps on 5, 7, 1, 3; left foot steps on 6, 8, 2, 4",
+      "body": "Right hand hits the drum on 5, 6, 7, 8, 1, 2, 3, 4; left hand hits the drum on 5, 6, 7, 8, 1, 2, 3, 4"
+     },
+     {
+      "t": "06:09",
+      "name": "Rhythm with ending",
+      "counts": "1-2-3-4-1-2-3-4-1",
+      "feet": "Right foot steps on 1, 3, 1, 3, 1; left foot steps on 2, 4, 2, 4",
+      "body": "Right hand hits the drum on 1, 2, 3, 4, 1, 2, 3, 4, 1; left hand hits the drum on 1, 2, 3, 4, 1, 2, 3, 4"
+     }
+    ],
+    "pattern": "The basic rhythm is repeated, then the opening is added, and finally the ending is added to complete the pattern.",
+    "cannot_tell": "The exact speed of the rhythm as it is meant to be performed, as the teacher demonstrates at different speeds.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

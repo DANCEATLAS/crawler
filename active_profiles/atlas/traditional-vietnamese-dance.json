@@ -1,0 +1,169 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Prop manipulation handling fans (vũ phiến), lanterns (lục cúng hoa đăng), lotus blooms (múa sen), platters (múa mâm), flags, candles, scarves, and ribbons.",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Organized group lines and figures for imperial ceremonies; open outdoor paths for festival lion dances.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Festival lion dance incorporates martial arts and acrobatics; imperial dance levels not described in sources.",
+      "partnering": "Ensemble coordination in court suites; paired acrobatic performers inside lion costumes.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Lantern dance performed by court dancers carrying and arranging illuminated floral lantern props.",
+          "name": "Lục cúng hoa đăng"
+        },
+        {
+          "description": "Fan dance characterized by graceful manipulation and opening of ornate hand fans.",
+          "name": "Vũ phiến"
+        },
+        {
+          "description": "Platter dance involving balanced manipulation of decorative trays or platters.",
+          "name": "Múa mâm"
+        },
+        {
+          "description": "Lotus dance depicting or manipulating lotus blossoms.",
+          "name": "Múa sen"
+        },
+        {
+          "description": "Lion dance featuring martial arts postures and acrobatic routines to dispel evil spirits.",
+          "name": "Múa lân"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Avoid careless handling of ceremonial props like lanterns or platters."
+    },
+    "music_profile": {
+      "instruments": [
+        "Nhã nhạc court orchestra",
+        "festival percussion",
+        "theatre orchestra instruments"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "elegant",
+        "ceremonial",
+        "vibrant",
+        "acrobatic",
+        "theatrical"
+      ],
+      "musical_form": "Court ceremonial suites and theatrical accompaniment pieces.",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Vietnamese traditional dance music ranges from the measured, ornate modal resonance of Nhã nhạc imperial court ensembles to the booming, syncopated drums and clashing cymbals that drive festival lion dances.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Operatic theatrical vocals in Hát tuồng, Hát chèo, and Cải lương; court music accompaniment is largely instrumental Nhã nhạc."
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "Court ensemble formations, festival street processions, or operatic stage groupings depending on genre.",
+      "level_notes": "Court dances require great technical skill and balance with heavy props; theatrical dances are performed in a liberal manner without set rules.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "de45247b0fec097916eab80c4559aeca6fd1e9dd0f1df3aec079a76a7c15a5ad",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific codified arm hand positions and step patterns in Nguyễn dynasty court dances such as lục cúng hoa đăng and vũ phiến? Evidence needed: Historical manuals or ethnochoreological field studies documenting Huế imperial court dance choreography."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are prop handoffs and formation geometries executed across multi-dancer court suites in Huế festivals? Evidence needed: Archival video recordings of festival performances in Huế demonstrating full group formations."
+    ]
+  },
+  "id": "atlas:traditional-vietnamese-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Traditional Vietnamese dance",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "cea199ba99ccd3d2",
+      "next_evidence": "Historical manuals or ethnochoreological field studies documenting Huế imperial court dance choreography.",
+      "question": "What are the specific codified arm hand positions and step patterns in Nguyễn dynasty court dances such as lục cúng hoa đăng and vũ phiến?",
+      "source": "https://en.wikipedia.org/wiki/Dance_in_Vietnam",
+      "status": "candidate_unreviewed",
+      "why_needed": "Accurate movement profiles, feedback rules, and teaching ladders cannot be drafted without verified biomechanical instructions."
+    },
+    {
+      "domain": "video",
+      "id": "c45cad83ce46a10d",
+      "next_evidence": "Archival video recordings of festival performances in Huế demonstrating full group formations.",
+      "question": "How are prop handoffs and formation geometries executed across multi-dancer court suites in Huế festivals?",
+      "source": "https://en.wikipedia.org/wiki/Dance_in_Vietnam",
+      "status": "candidate_unreviewed",
+      "why_needed": "Video documentation is required to map spatial pathways and multi-performer feedback criteria for interactive platforms."
+    }
+  ],
+  "research_file": "research_results/traditional-vietnamese-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "traditional-vietnamese-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dance_in_Vietnam",
+    "https://www.wikidata.org/wiki/Q10822659"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

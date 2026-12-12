@@ -1,0 +1,121 @@
+{
+ "slug": "turkish-language",
+ "qc_at": "2026-12-12T03:31:51Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 8.65,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Turkish language"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "85"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "174"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1928, Mustafa Kemal Atatürk completely replaced the Ottoman Perso-Arabic scri"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "545"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "4062"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Turkey"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "8 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ceremon', 'ancestor'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 1,
+  "is_a_dance": false,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 2,
+  "verdict": "reject",
+  "notes": "The subject is a language, not a dance. While the linguistic information is accurate and well-researched, it fails the fundamental criteria of the Dancing Atlas, which is dedicated to dance traditions. The teaching and movement sections correctly identify that no dance data exists."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "judge_score=8.65",
+  "not_a_dance",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-12T02:45:27Z"
+}

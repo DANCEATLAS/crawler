@@ -1,6 +1,6 @@
 # La Chumaichada — episode pack
 
-*Status: draft · built 2026-12-11 · judge 8.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 8.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -283,9 +283,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 268 tutorial(s) of the folk-circle family studied · videos studied: 268
+Source: 281 tutorial(s) of the folk-circle family studied · videos studied: 281
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (4): https://en.wikipedia.org/wiki/Dance_in_Peru; https://www.wikidata.org/wiki/Q7171186; https://es.wikipedia.org/wiki/Danzas_del_Perú; https://fr.wikipedia.org/wiki/Danses_péruviennes

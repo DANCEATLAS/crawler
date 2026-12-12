@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gigue",
  "name": "Gigue",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -14,13 +14,18 @@
   "country_code": "FR",
   "region": "Europe",
   "era": "17th c. (imported into France from the British/Irish jig); Baroque suite movement",
-  "tagline": "Lively Baroque suite-closing dance; the French form of the jig.",
-  "profile": "The gigue (Italian giga) is a lively Baroque dance originating from the British/Irish jig, imported into France in the mid-17th century, where it usually appears as the final movement of the instrumental suite (Wikipedia; Britannica). It is usually in 3/8 or a compound metre (6/8, 6/4, 9/8, 12/8), often in fugal/contrapuntal texture with accents on the third beats. The French gigue was light and ornamented; the Italian giga faster and more virtuosic. The gigue was probably never a court dance but was danced by nobility on social occasions; in early French theatre, performances customarily ended with a gigue. Bach's suites and Pachelbel's 'Canon and Gigue' are well-known examples.",
-  "insight": "This is primarily a musical form / stylized concert dance rather than a living folk dance - Britannica notes true jigs were quick and wild solo dances while gigues were danced by couples in formal ballet style (Britannica).",
+  "tagline": "The spirited finale of the Baroque suite, defined by its leaping, fugal complexity.",
+  "profile": "The Gigue is a lively Baroque dance that evolved from the British and Irish jig into a sophisticated continental form. Imported to France in the mid-17th century, it became the standard final movement of the instrumental suite, characterized by compound meters and imitative, fugal textures. While the Italian 'giga' favored virtuosic speed and regular phrasing, the French 'gigue' was known for its complex, dotted rhythms and irregular phrases. Though it originated in folk traditions, the Gigue was refined for the nobility as both a social ballroom dance and a demanding theatrical performance.",
+  "insight": "In 1700, the French master Feuillet documented the Gigue as a dance for solo men or couples, requiring a 'noble style' of elegance despite its rapid, jumping footwork.",
   "aliases": [
    "giga (Italian)",
    "jig (English/Irish cognate)",
-   "gigg"
+   "gigg",
+   "giga",
+   "jig",
+   "gigge",
+   "gique",
+   "jiga"
   ],
   "related": [
    "jig",
@@ -34,13 +39,43 @@
   "updated_at": "2026-06-08",
   "sources": [
    "https://en.wikipedia.org/wiki/Gigue",
-   "https://www.britannica.com/art/gigue"
+   "https://www.britannica.com/art/gigue",
+   "https://www.wikidata.org/wiki/Q567915",
+   "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+   "https://es.wikipedia.org/wiki/Giga_(danza)",
+   "https://pt.wikipedia.org/wiki/Giga_(dança)",
+   "https://de.wikipedia.org/wiki/Gigue",
+   "https://archive.org/details/ausderjugendzeit00rege"
   ],
   "unesco": false,
   "_is_sacred": false,
   "lat": 48.8566,
   "lng": 2.3522,
+  "flag_emoji": "🇫🇷",
+  "family": "classical-court",
   "hero_video_youtube_id": "n_iivGo83Ts",
+  "research_gate": "publish",
+  "qc_score": 9.35,
+  "last_researched_at": "2026-12-12T03:24:01Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Gigue represents a unique cultural migration, beginning as a 'wild' folk dance in the British Isles before being transformed by the French court into a pinnacle of Baroque elegance. It was likely introduced to France around 1650 by the lutenist Jacques Gaultier, who had spent decades at the English court. By the late 17th century, it had secured its position as the definitive closing movement of the mature Baroque suite, following the Allemande, Courante, and Sarabande. In the French theatre of the era, it was customary to conclude a play with a Gigue, complete with music and dancing, serving as a high-energy finale for the audience.\n\nTechnically, the Gigue is divided into two distinct national styles: the French and the Italian. The French gigue is characterized by a moderate to fast tempo, often utilizing 6/4 or 6/8 time with a 'sautillant' (jumping) upbeat and complex, dotted rhythms. It frequently employs fugal imitation, where the second half of the dance begins with an inversion of the first half's theme. In contrast, the Italian giga is significantly faster, favoring a 'presto' tempo in 12/8 time with regular four-bar phrases and a homophonic texture that emphasizes sequential scales and triad figures. While the Italian style was primarily instrumental, the French style maintained a strong connection to physical choreography.\n\nIn the ballroom, the Gigue was performed by couples and, despite its speed, required the 'noble style'—a posture of effortless grace and upright dignity. The theatrical version was far more athletic, featuring professional dancers performing complex pirouettes and leaps. The footwork involved rapid 'striking and rubbing' of the feet, a precursor to modern percussive styles. By the mid-18th century, the dance began to fade from social use; by 1768, Jean-Jacques Rousseau noted that the Gigue was 'completely out of fashion' in both Italy and France. However, its influence persisted, migrating to the New World where it merged with other traditions to form the foundations of Quebecois gigue and American tap dance.",
+  "album_candidates": [
+   {
+    "title": "Pachelbel: Canon & Gigue",
+    "artist": "Musica Antiqua Köln",
+    "source": "https://en.wikipedia.org/wiki/Gigue",
+    "verified": false
+   },
+   {
+    "title": "Hounds of Love (Jig of Life)",
+    "artist": "Kate Bush",
+    "source": "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+    "verified": false
+   }
+  ],
+  "tier": "content_ready",
+  "movie_ready": true,
+  "tradition_status": "revived",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -54,6 +89,223 @@
    "allemande",
    "courante"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Gigue originated from the English and Irish jig, appearing in British literature as early as the 15th century. It was imported to France in the mid-17th century, where it was stylized for the lute and harpsichord by composers like Chambonnières and the Gaultier family. It became a staple of the court of Louis XIV, with Jean-Baptiste Lully incorporating seventeen gigues into his ballets between 1660 and 1687. While the English jig was often viewed as 'vulgar' or 'hot and hasty' by contemporary writers like Shakespeare, the continental Gigue achieved high status as a refined aristocratic pursuit.",
+   "how_it_is_danced": "The dance is performed either by a solo dancer (often male in theatrical settings) or by couples in a ballroom. It is a percussive dance characterized by rapid footwork, including striking and rubbing the feet against the floor. The 'noble style' of the French court required an elegant carriage and upright posture even during jumping movements. Choreographies from 1700, such as those by Feuillet and Pécour, show a mix of complex, skipped steps and pirouettes. In its folk-derived forms, such as the Quebecois tradition, it emphasizes a 'sustained rhythm' and virtuosic energy.",
+   "music_and_instruments": "Gigues are typically written in compound meters such as 3/8, 6/8, 6/4, 9/8, or 12/8, though rare examples exist in 2/2 or 4/4 with dotted rhythms. The texture is often contrapuntal or fugal, with accents frequently falling on the third beat of the bar. Primary instruments included the lute, harpsichord (clavecin), and violin. In the Italian tradition, the violin was central to the fast, virtuosic 'giga'. In French orchestral music, the Gigue often featured a 'sautillant' (jumping) upbeat and a texture known as 'style brisé' (broken style) when played on keyboard instruments.",
+   "costume_and_setting": "In the Baroque court, the Gigue was performed in formal aristocratic attire—heeled shoes, waistcoats, and heavy silk gowns—which necessitated a controlled, elegant execution of the quick steps. In theatrical settings, costumes were more varied to suit the character. In the later Quebecois and folk traditions, various types of shoes are used, including those with leather, iron-shod (ferré), or fiber soles to enhance the percussive sound of the footwork.",
+   "occasions_and_meaning": "The Gigue served as a social display of skill and 'noble' bearing for the aristocracy. In the theatre, it functioned as a celebratory finale to a performance. In the context of the Baroque suite, it provided a lively, optimistic resolution to the sequence of dances. In Quebec, where it was recognized as intangible cultural heritage in 2023, it remains a symbol of community identity and a 'quintessence' of traditional dance.",
+   "notable_figures": "Key figures include Jacques Gaultier, who brought the dance to France; Jean-Baptiste Lully, who popularized it in court ballets; and Raoul-Auger Feuillet and Guillaume-Louis Pécour, who recorded its choreography. In the musical realm, J.S. Bach, Handel, and Corelli defined its instrumental forms. In the Quebecois tradition, the fiddler Jean Carignan is a central figure for preserving specific regional variants like the 'valse-clog'.",
+   "regional_variants": "The 'French Gigue' is moderate-to-fast with irregular phrases and fugal texture. The 'Italian Giga' is very fast (presto) with regular phrases. The 'English/Scottish Jig' often involves pantomime or dancing over crossed clay pipes. The 'Quebecois Gigue' is a living tradition that blended European step-dancing with local influences, featuring specific forms like the 'grande gigue simple' and the 'brandy'.",
+   "lineage": "The Gigue is a direct descendant of the British/Irish jig. It influenced the development of the 'canary' and 'loure' (a slow gigue). In the 19th century, the Irish Gigue merged with African American shuffle in New York to create the 'buck and wing', a direct ancestor of modern tap dance."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Maintain an upright, 'noble' posture with an elegant carriage.",
+    "Execute a 'sautillant' (jumping) upbeat to initiate movement.",
+    "Perform rapid percussive footwork, alternating between striking and rubbing the feet.",
+    "Incorporate small, controlled leaps (jumps) on the compound beats.",
+    "For theatrical variants, integrate pirouettes into the sequence of steps."
+   ],
+   "rhythm": "Compound meter (6/8 or 12/8) with a lively, driving pulse and frequent accents on the third beat.",
+   "formation": "Solo or couple (facing each other or side-by-side).",
+   "level_notes": "Requires high cardiovascular endurance and precise ankle articulation. Beginners should focus on the 6/8 pulse before adding percussive elements."
+  },
+  "claims": [
+   {
+    "text": "The Gigue originated from the English jig and was imported to France in the mid-17th century.",
+    "source": "https://en.wikipedia.org/wiki/Gigue"
+   },
+   {
+    "text": "It is a percussive dance involving rapid striking and rubbing of the feet.",
+    "source": "https://fr.wikipedia.org/wiki/Gigue_(danse)"
+   },
+   {
+    "text": "The Gigue was recognized as intangible cultural heritage in Quebec in 2023.",
+    "source": "https://fr.wikipedia.org/wiki/Gigue_(danse)"
+   },
+   {
+    "text": "By 1768, the Gigue was considered completely out of fashion in Italy and France.",
+    "source": "https://de.wikipedia.org/wiki/Gigue"
+   },
+   {
+    "text": "The theatrical Gigue included virtuosic pirouettes to demonstrate professional technique.",
+    "source": "https://es.wikipedia.org/wiki/Giga_(danza)"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 5,
+   "rate": 0.833
+  },
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "100",
+   "meter": "6/8, 12/8, or 6/4",
+   "rhythm_pattern": "Dotted rhythms (long-short) with fugal imitation between voices.",
+   "instruments": [
+    "Violin",
+    "Harpsichord",
+    "Lute",
+    "Basso continuo"
+   ],
+   "vocal_style": "Instrumental (rarely sung, except in early English 'stage jigs').",
+   "musical_form": "Binary (two equal sections, often with the second section being an inversion of the first).",
+   "mood_keywords": [
+    "lively",
+    "cheerful",
+    "virtuosic",
+    "spirited",
+    "elegant"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Canon and Gigue in D major",
+     "artist": "Johann Pachelbel"
+    },
+    {
+     "title": "French Suite No. 4 in E-flat major, BWV 815: Gigue",
+     "artist": "Johann Sebastian Bach"
+    }
+   ],
+   "sound_description": "A dense, driving sound characterized by constant motion. The French style features complex, overlapping melodic lines (counterpoint), while the Italian style is a rapid-fire stream of notes, usually led by a virtuosic violin."
+  },
+  "movement_profile": {
+   "posture": "Upright and 'noble' (French noble style); the torso remains steady while the legs perform rapid movements.",
+   "footwork": "Rapid striking (frappant) and rubbing (frottant) of the feet; includes skipped steps and small jumps.",
+   "arms_and_hands": "Held in the standard Baroque positions (curved and slightly away from the body), moving in opposition to the feet to maintain balance.",
+   "hips_and_torso": "Quiet and stable; no swaying or excessive hip movement.",
+   "formation_and_space": "Linear or circular paths for couples; soloists often remain centered for theatrical display.",
+   "partnering": "Couples dance in proximity, often mirroring each other's footwork without constant physical contact.",
+   "tempo_feel": "Lively and energetic, but never frantic; must maintain an air of aristocratic ease.",
+   "signature_moves": [
+    {
+     "name": "Sautillant Upbeat",
+     "description": "A small hop or lift taken just before the first beat of a phrase."
+    },
+    {
+     "name": "Gigue Pirouette",
+     "description": "A rapid turn performed on one foot, characteristic of the theatrical Gigue."
+    }
+   ],
+   "levels_and_jumps": "Frequent small jumps (petit sauts) and hops; no high aerial work.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid slouching or looking at the feet; avoid 'heavy' landings—the dance must appear light and effortless."
+  },
+  "episode_brief": {
+   "title_hook": "The King's Finale: The Gigue",
+   "logline": "Discover how a 'vulgar' British folk dance was transformed into the most sophisticated and spirited finale of the French Royal Court.",
+   "beats": [
+    "A 17th-century French ballroom where a couple prepares for the final dance of the night.",
+    "The transition from the slow, somber Sarabande to the explosive energy of the Gigue.",
+    "Close-up on the feet: the 'striking and rubbing' technique that predates tap dance.",
+    "A composer's desk showing the complex fugal structure of a Bach Gigue.",
+    "The contrast between the elegant French ballroom and the virtuosic Italian stage.",
+    "The legacy: how the Gigue crossed the Atlantic to become the heart of Quebecois culture."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "1",
+     "goal": "Master the 6/8 pulse",
+     "drills": [
+      "Marching in place to a 6/8 beat with accents on 1 and 4.",
+      "The 'Sautillant' lift on the 'and' count.",
+      "Basic side-to-side step-hops."
+     ]
+    },
+    {
+     "level": "2",
+     "goal": "Percussive Footwork",
+     "drills": [
+      "The 'striking' step: hitting the floor with the ball of the foot.",
+      "The 'rubbing' step: a quick scuff forward and back.",
+      "Combining strikes and rubs into a 3-count pattern."
+     ]
+    },
+    {
+     "level": "3",
+     "goal": "The Noble Style",
+     "drills": [
+      "Performing the Level 2 steps while maintaining a perfectly still, upright torso.",
+      "Adding Baroque arm positions.",
+      "Executing a sequence of steps with a partner in mirror image."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Dust rising from a wooden floor during a percussive step.",
+    "The intricate patterns of a lace cuff moving in time with a violin bow.",
+    "A split-screen comparing a 1700s notation diagram with a modern dancer's feet."
+   ],
+   "instructor_persona": "A meticulous Baroque dance historian who emphasizes that 'speed is nothing without grace'.",
+   "music_cue": "The Gigue from Bach's French Suite No. 4, starting with the solo subject and building into the full fugue."
+  },
+  "connections": [
+   {
+    "name": "Jig",
+    "relation": "parent",
+    "note": "The Gigue is the continental, stylized evolution of the British/Irish folk jig."
+   },
+   {
+    "name": "Tap Dance",
+    "relation": "child",
+    "note": "The Gigue's percussive footwork merged with other styles in the 19th century to form the basis of tap."
+   },
+   {
+    "name": "Loure",
+    "relation": "variant",
+    "note": "The Loure is often described as a 'slow gigue'."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "revived",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility.",
+    "standing_version": "Hold the back of a chair for balance while performing the step-hops; eliminate the jumps.",
+    "tempo_and_range": "Reduce tempo by 30%; keep foot movements close to the floor.",
+    "counts": "Focus on a simple 1-2-3, 4-5-6 count without the dotted syncopation.",
+    "avoid": [
+     "Jumps",
+     "Rapid pirouettes",
+     "Unsupported balance shifts"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet.",
+    "duration_minutes": "15",
+    "counts": "Use 'Apple-Pie, Apple-Pie' as a verbal mnemonic for the 6/8 rhythm.",
+    "avoid": [
+     "Complex fugal theory",
+     "Strict 'noble' posture requirements",
+     "Heavy iron-shod shoes"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-12T03:24:01Z",
+  "qc_score": 9.35
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 13,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -106,6 +358,15 @@
    }
   }
  ],
- "fingerprint": "5caa0295bf5ba1cd",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/gigue.json"
+ },
+ "fingerprint": "aff3393d65f043fc",
+ "updated": "2026-12-12"
 }

@@ -1,6 +1,6 @@
 # The Mule — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -339,9 +339,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 150 tutorial(s) of the street-urban family studied · videos studied: 150
+Source: 154 tutorial(s) of the street-urban family studied · videos studied: 154
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; here we go; cross; dab; jump at the same time
+Cues: one two three four; cross; 5-6-7-8; let's go; step touch; drop; bend your knees; one and two; here we go; anchor in place; lock your arms; dab
 
 Sources (5): https://en.wikipedia.org/wiki/Mule_(dance); https://www.wikidata.org/wiki/Q7752610; https://archive.org/details/b10408654; https://archive.org/details/ADN_1917032901; https://archive.org/details/EPE_1917041201

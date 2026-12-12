@@ -2,7 +2,7 @@
  "slug": "argentine-tango",
  "name": "Argentine Tango",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:50Z",
+ "built_at": "2026-12-12T04:21:08Z",
  "researched_at": "2026-12-02T04:00:38Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -271,7 +271,7 @@
       "Drill: Listen to the 2/4 dos por cuatro pulse"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -416,7 +416,7 @@
       "Step 2: Cortes y quebradas pauses and poses"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -559,7 +559,7 @@
       "Step 2: Cortes y quebradas pauses and poses"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -803,41 +803,71 @@
   ]
  },
  "teaching_formula": {
-  "source": "150 tutorial(s) of the street-urban family studied",
-  "videos_studied": 150,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front, back, mirror",
+   "tempo progression: full"
   ],
   "cues": [
-   "5-6-7-8",
-   "one two three four",
-   "anchor in place",
-   "bend your knees",
-   "one and two",
-   "step touch",
-   "drop",
-   "lock your arms",
-   "here we go",
-   "cross",
-   "dab",
-   "jump at the same time"
+   "say the count before the move",
+   "name the body part, then the direction",
+   "one correction at a time"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
-   "layering",
-   "music_practice",
-   "recap"
+   "full_demo"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Salida",
+    "counts": "8",
+    "description": "8 Count Basic Tango foundation step"
+   },
+   {
+    "name": "Hamaca",
+    "counts": "",
+    "description": "Rock steps in tango embrace"
+   },
+   {
+    "name": "Ocho Al Frente",
+    "counts": "",
+    "description": "Forward figure 8 step"
+   },
+   {
+    "name": "Ocho Atras",
+    "counts": "",
+    "description": "Backward figure 8 step"
+   },
+   {
+    "name": "Lunge, Ocho to Gancho",
+    "counts": "",
+    "description": "Lunge leading to ochos and a hook"
+   },
+   {
+    "name": "Molinete CCW",
+    "counts": "",
+    "description": "Counter-clockwise windmill footwork"
+   },
+   {
+    "name": "Molinete CCW with Giro",
+    "counts": "",
+    "description": "Counter-clockwise windmill with spin"
+   },
+   {
+    "name": "Molinete CW",
+    "counts": "",
+    "description": "Clockwise windmill footwork"
+   },
+   {
+    "name": "Couple's Molinete CW",
+    "counts": "",
+    "description": "Couple windmill in clockwise rotation"
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -854,6 +884,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f3d046ff2ab27ffd80d1c4bd0c1293cd6a771b22a9e4cc5abeaa9ba06745295a",
+ "input_fingerprint": "99f26e932faab0f5f1f38dabfa9cc3f8f525940c6063c1ad754bdc1fd90f52ee",
  "hero_checked": "pass"
 }

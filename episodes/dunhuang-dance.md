@@ -1,6 +1,6 @@
 # Dunhuang dance — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage
 
@@ -336,7 +336,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: back, front; tempo progression: slow → full
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: right hand in the nice forked hand position; left hand has droopy fingers situation; fold those up behind your head; shift your weight into the left hip; buddha hand fold those up behind your head; wrist circle into buddha reciting scripture
 
 Sources (2): https://en.wikipedia.org/wiki/Dunhuang_dance; https://www.wikidata.org/wiki/Q5315282

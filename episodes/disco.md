@@ -1,6 +1,6 @@
 # Disco — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed reference footage
 
@@ -340,8 +340,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, mirror, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: one hold two hold three hold four step five six seven eight; touch step; push the hip; hold here; hit it; try it again; duck walk
+Demonstration: views used by most teachers: front, back, mirror; tempo progression: slow → full; repetitions per step: about 4
+Cues: push the hip; hold here; hit it; try it again; duck walk; one hold two hold three hold four step five six seven eight; touch step
 Common mistakes the studied teachers name: losing the hitchhiker hand coordination; forgetting to commit to the freeze
 
 Sources (9): https://en.wikipedia.org/wiki/Disco; https://www.wikidata.org/wiki/Q58339; https://es.wikipedia.org/wiki/Música_disco; https://fr.wikipedia.org/wiki/Disco; https://pt.wikipedia.org/wiki/Música_disco; https://de.wikipedia.org/wiki/Disco_(Musik); https://archive.org/details/smash-hits-1981-01-08; https://archive.org/details/smash-hits-1979-03-22

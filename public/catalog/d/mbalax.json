@@ -357,24 +357,116 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "HJK_3982XsY",
+   "url": "https://www.youtube.com/watch?v=HJK_3982XsY",
+   "title": "Mbalax Documentaire class",
+   "channel": "Babacar Top",
+   "analysed_on": "2026-12-12",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates foot and arm positioning for the movement."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "slow_practice",
+     "note": "Practicing the steps slowly with counts."
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "breakdown",
+     "note": "Introducing a new turning jump movement."
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "follow_along",
+     "note": "Putting the steps together from the beginning."
+    },
+    {
+     "t": "7:19",
+     "seconds": 439,
+     "segment": "recap",
+     "note": "Reviewing and combining all taught sequences."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Arm and Leg coordination step",
+     "counts": "1-2-3",
+     "description": "Swinging arm movement paired with stepping and jumping."
+    },
+    {
+     "name": "Turning Jump",
+     "counts": "1-2-3",
+     "description": "Jump and turn towards the back or front."
+    }
+   ],
+   "cues": [
+    "From the beginning, one more time",
+    "Open close",
+    "Right left",
+    "Let's go"
+   ],
+   "teacher_style": "The instructor breaks down movements step-by-step with continuous verbal counting and repetition. He demonstrates angles and encourages students to follow along directly.",
+   "distinctive_method": "Constant repetition of counts combined with immediate transition from slow breakdown to full tempo practice.",
+   "what_works": [
+    "Repetition of counts and movements",
+    "Breaking down complex turns into smaller parts"
+   ],
+   "what_hinders": [
+    "Camera angles occasionally obscure footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates arm positions while counting aloud.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "Demonstrating footwork transition from stationary to stepping.",
+     "viewpoint": "front",
+     "cannot_infer": "full body alignment",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -384,6 +476,6 @@
   "polished": false,
   "file": "episodes/mbalax.json"
  },
- "fingerprint": "49be98e7eec00a2b",
- "updated": "2026-12-10"
+ "fingerprint": "f61e025ebd355b1a",
+ "updated": "2026-12-12"
 }

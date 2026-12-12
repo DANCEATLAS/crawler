@@ -1,13 +1,105 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex partner coordination",
+          "High-speed footwork"
+        ],
+        "counts": "Stomp-clap-clap",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' game using the handkerchief invitation and the 'paseo' walk."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Vigorous stamping",
+          "Rapid turns",
+          "Sudden shoulder contact"
+        ],
+        "counts": "1-and-2, 1-and-2",
+        "seated_version": "Perform the 2/4 rhythm using hand-clapping on the lap and gentle heel-tapping.",
+        "standing_version": "Focus on the 'paseo' walk and light rhythmic stepping while holding a chair for balance.",
+        "tempo_and_range": "Maintain a steady, moderate tempo; avoid the accelerated 'fuga' section."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Man offers right arm; partners may link arms occasionally or use handkerchiefs.",
+      "difficulty": "intermediate",
+      "footwork": "Agile and vigorous stamping (zapateo) following the 2/4 beat.",
+      "formation_and_space": "Independent couples; often involves a promenade (paseo) followed by dancing in place or in a circle.",
+      "hips_and_torso": "Torso remains relatively stable while the lower body performs the stamping; shoulders are used for rhythmic contact.",
+      "levels_and_jumps": "Primarily ground-based; no significant jumps described.",
+      "partnering": "Face-to-face interaction with occasional shoulder contact and linked arms.",
+      "posture": "Upright but flexible, allowing for rapid rotation and vigorous footwork.",
+      "signature_moves": [
+        {
+          "description": "Vigorous rhythmic stamping of the feet against the ground.",
+          "name": "Zapateo"
+        },
+        {
+          "description": "The formal invitation gesture using the arm or a handkerchief.",
+          "name": "Wayñukuy"
+        }
+      ],
+      "tempo_feel": "Starts at a moderate pace and accelerates into a high-energy 'fuga'.",
+      "what_to_avoid": "Avoid excessive body contact; the interaction should be playful and roguish rather than intimate."
+    },
+    "music_profile": {
+      "instruments": [
+        "quena",
+        "siku",
+        "charango",
+        "harp",
+        "violin",
+        "guitar",
+        "saxophone",
+        "accordion"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "joyful",
+        "roguish",
+        "nostalgic",
+        "energetic"
+      ],
+      "musical_form": "Two-part structure: a calm introductory movement followed by a faster instrumental section.",
+      "reference_recordings": [
+        {
+          "artist": "Miguel Angel Hurtado",
+          "title": "Valicha"
+        },
+        {
+          "artist": "Estanislao Medina",
+          "title": "Adiós pueblo de Ayacucho"
+        }
+      ],
+      "rhythm_pattern": "One stressed beat followed by two short beats (quarter note, two eighth notes).",
+      "sound_description": "A bright, driving sound characterized by the sharp attack of the charango and the breathy tones of the quena, underpinned by a constant, galloping 2/4 rhythm.",
+      "tempo_bpm": "80-120",
+      "vocal_style": "High-pitched vocals, often sung in Quechua or Aymara, using verse pairs with slight variations."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Wayñukuy: The man offers his right arm or places a handkerchief on the woman's shoulder to invite her.",
+        "Paseo: The couple walks together around the dance area to establish the space.",
+        "Zapateo: Agile and vigorous stamping of the feet in time with the 2/4 rhythm.",
+        "Shoulder Brush: Partners face each other and turn, lightly touching shoulders as they rotate.",
+        "Fuga: An accelerated final section with intensified footwork and rhythmic energy."
+      ],
+      "formation": "Independent couples, sometimes moving in a circle around musicians.",
+      "level_notes": "Beginners should focus on the 2/4 pulse and the basic stamping step before attempting the turns and shoulder brushes.",
+      "rhythm": "Binary 2/4 time; one quarter note followed by two eighth notes (long-short-short)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "dda21886c1e8f7a681d9c703be78490f4359581c26dbe60e695cf516d3810ec0",
+  "fingerprint": "2ae2c78dc18aa9fa076e46e57bf9239bd18bfbaab67e9ff7b84256c07a116a27",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +107,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific footwork patterns for the 'fuga' section in the Ayacucho style versus the Cusco style? Evidence needed: https://es.wikipedia.org/wiki/Huayno"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +124,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific differences in zapateo intensity between the rural 'Hiyawa' and urban commercial Huayno? Evidence needed: https://en.wikipedia.org/wiki/Huayno"
     ]
   },
   "id": "atlas:huayno",
@@ -45,8 +136,27 @@
   ],
   "music_options": [],
   "name": "Huayno",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "243b4ee57ede9b3a",
+      "next_evidence": "https://en.wikipedia.org/wiki/Huayno",
+      "question": "What are the specific differences in zapateo intensity between the rural 'Hiyawa' and urban commercial Huayno?",
+      "source": "https://en.wikipedia.org/wiki/Huayno",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate difficulty levels and stylistic guidance for different variants."
+    },
+    {
+      "domain": "research",
+      "id": "df210e3c18c9f7aa",
+      "next_evidence": "https://es.wikipedia.org/wiki/Huayno",
+      "question": "What are the specific footwork patterns for the 'fuga' section in the Ayacucho style versus the Cusco style?",
+      "source": "https://es.wikipedia.org/wiki/Huayno",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention regional variants but do not detail the specific step counts for the high-speed finale."
+    }
+  ],
+  "research_file": "research_results/huayno.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +166,14 @@
     "session_modes": []
   },
   "slug": "huayno",
-  "sources": [],
-  "state": "researching",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Huayno",
+    "https://www.wikidata.org/wiki/Q2307786",
+    "https://es.wikipedia.org/wiki/Huayno",
+    "https://fr.wikipedia.org/wiki/Huayno",
+    "https://pt.wikipedia.org/wiki/Huaino",
+    "https://de.wikipedia.org/wiki/Huayno"
+  ],
+  "state": "teaching_withheld",
   "video_evidence": []
 }

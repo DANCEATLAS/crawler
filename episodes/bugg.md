@@ -1,6 +1,6 @@
 # Bugg — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out
 
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 699 tutorials across the atlas studied · videos studied: 699
+Source: 727 tutorials across the atlas studied · videos studied: 727
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; 1-2-3; 5-6-7-8; one two; rock step; bend your knees; let's go; right left right; one two three four; 1 2 3 4; triple step; side step
+Cues: 1-2-3-4; 1-2-3; 5-6-7-8; rock step; one two; let's go; bend your knees; 1 2 3 4; cross; one two three four; right left right; side step
 
 Sources (3): https://en.wikipedia.org/wiki/Bugg; https://www.wikidata.org/wiki/Q1002441; https://de.wikipedia.org/wiki/Bugg

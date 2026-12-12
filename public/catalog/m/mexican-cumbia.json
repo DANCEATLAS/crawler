@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "mexican-cumbia",
  "name": "Mexican cumbia",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 2,
   "one_witness": 8,
-  "missing": 21
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,10 +45,11 @@
    "state": "missing"
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher Baila Facilito, in a filmed lesson"
+    "the teacher Baila Facilito, in a filmed lesson",
+    "the teacher OneHowto, in a filmed lesson"
    ],
    "count": 7,
    "say_otherwise": 0
@@ -60,7 +61,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "lateral",
@@ -73,10 +74,29 @@
      "counts": "1-2-3 / 5-6-7",
      "teacher": "Baila Facilito",
      "lesson": "1PaHXhCUzR8"
+    },
+    {
+     "step": "Step 1: Base rhythm",
+     "counts": "1-2-3-5-6-7",
+     "teacher": "OneHowto",
+     "lesson": "zVi2p5aXsEk"
+    },
+    {
+     "step": "Step 2: Crossover variation",
+     "counts": "1-2-3-5-6-7",
+     "teacher": "OneHowto",
+     "lesson": "zVi2p5aXsEk"
+    },
+    {
+     "step": "Step 3: Forward variation",
+     "counts": "1-2-3-5-6-7",
+     "teacher": "OneHowto",
+     "lesson": "zVi2p5aXsEk"
     }
    ],
    "witnesses": [
-    "the teacher Baila Facilito, in a filmed lesson"
+    "the teacher Baila Facilito, in a filmed lesson",
+    "the teacher OneHowto, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -165,6 +185,14 @@
      "teachers": 1
     },
     {
+     "call": "Cross",
+     "teachers": 1
+    },
+    {
+     "call": "Step back",
+     "teachers": 1
+    },
+    {
      "call": "Tomamos pareja",
      "teachers": 1
     }
@@ -177,12 +205,27 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "not to cross or straight behind, maintaining the movements flow",
+     "teacher": "OneHowto"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -195,5 +238,5 @@
   "the_tradition_is_named": "Mexico, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

@@ -1,6 +1,6 @@
 # Marinera — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed)
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Handkerchief waving and introductory spacing between partners
 NARRATION: Circular progression and turning around the partner
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -122,6 +122,7 @@ NARRATION: Drill: Handkerchief wrist rotation exercises
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo and short virtuoso footwork steps by male and female dancers
@@ -129,6 +130,7 @@ NARRATION: Step 4: Final approach and symbolic union
 NARRATION: Drill: Basic weight shifts facing a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,13 +143,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
+NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking.
 MUSIC: silence
 OPTIONS: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +181,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -192,6 +195,7 @@ NARRATION: Drill: Introduction to simple step-turns
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Zapateo and short virtuoso footwork steps by male and female dancers
@@ -202,6 +206,7 @@ NARRATION: Drill: Spatial pacing and distancing drills
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,13 +219,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
+NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking.
 MUSIC: silence
 OPTIONS: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples start separated by two to three meters, circling and turning around each other in a dynamic spatial dialogue.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -265,6 +271,7 @@ NARRATION: Drill: Rhythmic foot-striking drills
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Courtship Circle: Partners trace circular paths around one another while twirling handkerchiefs to signal playful pursuit.
@@ -273,6 +280,7 @@ NARRATION: Drill: Expressive flirting and coquettish posture integration
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,13 +293,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Female dancers must avoid wearing any footwear in the Marinera Norteña; sandals, canvas shoes, or slippers are strictly unacceptable.
+NARRATION: Teachers of this dance warn against: tirarnos hacia adelante
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking.
 MUSIC: silence
 OPTIONS: Seated or supported option: Upper-body handkerchief waving and gentle torso swaying performed from a seated chair position. · For children: A playful handkerchief-tag game focusing on mirroring partner movements and simple circular walking. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples start separated by two to three meters, circling and turning around each other in a dynamic spatial dialogue.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -330,9 +339,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 22 tutorial(s) of the latin-caribbean family studied · videos studied: 22
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: vuelta; floreo; escobilla'o; zapateo; paseo; atrs cruza pisa; mujer pie derecho hombre pie izquierdo; tomamos pareja; left right left; right left right; shift your weight; hands above the waist
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 3
+Cues: mantener una postura recta; no olviden de sonrer
+Common mistakes the studied teachers name: tirarnos hacia adelante
 
 Sources (6): https://en.wikipedia.org/wiki/Marinera; https://www.wikidata.org/wiki/Q222445; https://es.wikipedia.org/wiki/Marinera; https://fr.wikipedia.org/wiki/Marinera; https://pt.wikipedia.org/wiki/Marinera; https://de.wikipedia.org/wiki/Marinera

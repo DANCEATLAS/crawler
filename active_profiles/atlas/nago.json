@@ -12,54 +12,60 @@
     },
     "movement_profile": {
       "arms_and_hands": "not described in sources",
-      "difficulty": "not described in sources",
-      "footwork": "fast footwork",
+      "difficulty": "advanced",
+      "footwork": "Fast footwork combined with pirouettes.",
       "formation_and_space": "not described in sources",
-      "hips_and_torso": "swaying and shoulder undulations",
+      "hips_and_torso": "Strong thrusting, swaying, and shoulder undulations.",
       "levels_and_jumps": "not described in sources",
-      "partnering": "not described in sources",
-      "posture": "muscular and strong",
+      "partnering": "none",
+      "posture": "Muscular and powerful; grounded and militant.",
       "signature_moves": [
         {
-          "description": "Strong, militant body movements reflecting the warrior nature of the Ogou.",
-          "name": "Thrusting"
+          "description": "Rhythmic, muscular rolling of the shoulders characteristic of Nago spirits.",
+          "name": "Shoulder Undulations"
+        },
+        {
+          "description": "Turns executed in combination with rapid footwork.",
+          "name": "Nago Pirouette"
         }
       ],
-      "tempo_feel": "varies from fast (Chaud) to slow (Grand Coup)",
+      "tempo_feel": "Alternates between fast/energetic and slow/heavy.",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
-        "three Rada cowhide-head drums"
+        "Three Rada cowhide-head drums"
       ],
       "meter": "not described in sources",
       "mood_keywords": [
         "militant",
+        "masculine",
         "powerful",
-        "masculine"
+        "heavy",
+        "hot"
       ],
-      "musical_form": "not described in sources",
+      "musical_form": "Call and response ritual structure",
       "reference_recordings": [],
-      "rhythm_pattern": "Nago Chaud (fast) or Nago Grand Coup (slow/heavy)",
-      "sound_description": "The music is driven by three Rada cowhide-head drums, alternating between fast-paced, high-energy rhythms and slow, heavy, grounding beats.",
+      "rhythm_pattern": "Nago Chaud (fast) and Nago Grand Coup (slow, heavy)",
+      "sound_description": "The sound is defined by the resonant strike of three cowhide-head drums. It alternates between the rapid, driving intensity of the Nago Chaud and the weighted, deliberate pulse of the Nago Grand Coup, often punctuated by ritual vocalizations.",
       "tempo_bpm": "not described in sources",
-      "vocal_style": "ritual calls and welcoming songs like the Haut Chant Nago"
+      "vocal_style": "Ritual calls (e.g., 'Awo che Nago') and welcoming songs (Haut Chant Nago)"
     },
     "teaching": {
       "basic_steps": [
-        "strong thrusting",
-        "swaying",
-        "shoulder undulations",
-        "pirouettes",
-        "fast footwork"
+        "Shoulder undulations (rhythmic rolling of the shoulders)",
+        "Strong thrusting motions (forward-driving movements)",
+        "Swaying (lateral torso movement)",
+        "Fast footwork (rapid stepping patterns)",
+        "Pirouettes (controlled turns)"
       ],
       "formation": "not described in sources",
-      "level_notes": "not described in sources",
-      "rhythm": "Nago Chaud (fast-paced) or Nago Grand Coup (slow, heavy)"
+      "level_notes": "Requires significant physical strength and muscular control due to the militant nature of the choreography.",
+      "rhythm": "Dual rhythms: Nago Chaud (fast) and Nago Grand Coup (slow/heavy)"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ddbe145a95f13d5d028379e40fc349829b6a87d9e86b80c52329342f2095ea67",
+  "fingerprint": "eb3d3b92543ac72a826d062ca4a876ce7d0b19d6a92a6d8a61e16bab9cee420c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -70,7 +76,7 @@
       "movement: formation_and_space, what_to_avoid",
       "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: Are there specific, non-sacred pedagogical exercises derived from Nago movements that can be safely taught to general audiences? Evidence needed: Ethnographic studies on secularized or performance-based Nago dance."
+      "Investigate: What are the specific rhythmic counts for the Nago Grand Coup versus the Nago Chaud? Evidence needed: https://en.wikipedia.org/wiki/Nago_lwa"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -86,7 +92,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there archival recordings of Nago-specific ceremonies in Northern Haiti that show the spatial formation of the dancers? Evidence needed: https://en.wikipedia.org/wiki/Nago_lwa"
     ]
   },
   "id": "atlas:nago",
@@ -99,13 +106,22 @@
   "name": "Nago",
   "open_questions": [
     {
-      "domain": "research",
-      "id": "a0249109ded2ed5a",
-      "next_evidence": "Ethnographic studies on secularized or performance-based Nago dance.",
-      "question": "Are there specific, non-sacred pedagogical exercises derived from Nago movements that can be safely taught to general audiences?",
+      "domain": "video",
+      "id": "81732228bbb4e94d",
+      "next_evidence": "https://en.wikipedia.org/wiki/Nago_lwa",
+      "question": "Are there archival recordings of Nago-specific ceremonies in Northern Haiti that show the spatial formation of the dancers?",
       "source": "https://en.wikipedia.org/wiki/Nago_lwa",
       "status": "candidate_unreviewed",
-      "why_needed": "The dance is sacred, and current sources do not provide non-sacred versions for teaching."
+      "why_needed": "The sources do not describe how dancers are arranged in space or their path of travel."
+    },
+    {
+      "domain": "research",
+      "id": "8862dbeea64ade1c",
+      "next_evidence": "https://en.wikipedia.org/wiki/Nago_lwa",
+      "question": "What are the specific rhythmic counts for the Nago Grand Coup versus the Nago Chaud?",
+      "source": "https://en.wikipedia.org/wiki/Nago_lwa",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate teaching material, the exact meter and subdivision of the drum beats are required."
     }
   ],
   "research_file": "research_results/nago.json",

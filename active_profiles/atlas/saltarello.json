@@ -1,13 +1,102 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex arm intertwining",
+          "Over-exhaustion"
+        ],
+        "counts": "1-and-2, 3-and-4",
+        "duration_minutes": "1",
+        "game_version": "The 'Endurance Race': children dance in a circle and must keep hopping until the music stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Rapid turns",
+          "High-impact landings"
+        ],
+        "counts": "1-2-3, 4-5-6",
+        "seated_version": "Perform the 6/8 rhythm using heel-toe taps while seated, mimicking the weight shifts.",
+        "standing_version": "Small rhythmic steps without the hop to protect joints; use a chair for balance.",
+        "tempo_and_range": "Maintain a steady, moderate tempo; avoid the acceleration phase."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Arms may be free, holding a tambourine, or entwined with the partner's arms in alternating directions.",
+      "difficulty": "intermediate",
+      "footwork": "A peculiar leaping step (saltato) involving a double step with a hop on the upbeat.",
+      "formation_and_space": "Couples move in a restricted space, often surrounded by a circle of spectators; they go and come in 'opposing combinations'.",
+      "hips_and_torso": "The torso moves with the leaps; the dance is described as being performed 'essentially with the upper body' in Roman variants.",
+      "levels_and_jumps": "Frequent small, rapid jumps (salti); no high aerials described.",
+      "partnering": "Face-to-face or side-by-side; roles are differentiated but can be performed by same-sex pairs.",
+      "posture": "Upright but agile; the upper body is active, with men often mimicking guitar playing and women holding their skirts.",
+      "signature_moves": [
+        {
+          "description": "A leaping step involving a double step with a hop on the upbeat.",
+          "name": "Passo Brabante"
+        },
+        {
+          "description": "The characteristic small jump or hop from which the dance takes its name.",
+          "name": "Saltato"
+        }
+      ],
+      "tempo_feel": "Presto; a 'race of endurance' that feels increasingly frantic as the tempo rises.",
+      "what_to_avoid": "Avoid heavy-footedness; the dance requires 'lightness' and 'agility' to maintain the speed."
+    },
+    "music_profile": {
+      "instruments": [
+        "Organetto",
+        "Tamburello",
+        "Zampogna",
+        "Guitar",
+        "Mandolin"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "frantic",
+        "joyous",
+        "energetic",
+        "competitive",
+        "persistent"
+      ],
+      "musical_form": "Short sections of variable lengths, each repeated, with new sections using previous melodic figures.",
+      "reference_recordings": [
+        {
+          "artist": "Dead Can Dance",
+          "title": "Saltarello (Aion)"
+        },
+        {
+          "artist": "Felix Mendelssohn",
+          "title": "Symphony No. 4 'Italian' (Finale)"
+        }
+      ],
+      "rhythm_pattern": "Fast triple meter with short, repeating melodic strains and an accelerating pulse.",
+      "sound_description": "A high-pitched, driving sound dominated by the rapid bellows of the organetto and the sharp, constant strike of the tambourine, creating a relentless triple-time pulse.",
+      "tempo_bpm": "160",
+      "vocal_style": "Instrumental focus; occasionally accompanied by shouting or rhythmic chants in folk settings."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Weight shift: Rapidly alternate weight from one foot to the other.",
+        "The Leap: Execute a double step with a hop on the final or initial upbeat.",
+        "Intertwining: Cross or entwine arms with a partner while maintaining the hopping rhythm.",
+        "The Acceleration: Increase the speed of the hopping steps in sync with the organetto."
+      ],
+      "formation": "Couples (face-to-face or side-by-side) or six-person contradanza (Romagna).",
+      "level_notes": "Requires high cardiovascular endurance; the difficulty lies in the sustained speed rather than complex patterns.",
+      "rhythm": "Fast triple meter (3/4 or 6/8), occasionally 2/4 or 4/4 in folk variants."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4a85cb35a82da7938ea63291e6e67c65b55756f592b35884efeebf9e1c1391d6",
+  "fingerprint": "7e3447eb499d53bc21cf01c5ae260558d7e2e72265d1598e73981529edfd8d5c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +104,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'opposing combinations' of movement mentioned in the French source? Evidence needed: https://fr.wikipedia.org/wiki/Saltarello"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +121,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific differences in footwork between the Saltarello Laziale and the Saltarella of Abruzzo? Evidence needed: https://it.wikipedia.org/wiki/Saltarello"
     ]
   },
   "id": "atlas:saltarello",
@@ -45,8 +133,27 @@
   ],
   "music_options": [],
   "name": "Saltarello",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c14c88ddd7419edf",
+      "next_evidence": "https://it.wikipedia.org/wiki/Saltarello",
+      "question": "What are the specific differences in footwork between the Saltarello Laziale and the Saltarella of Abruzzo?",
+      "source": "https://it.wikipedia.org/wiki/Saltarello",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention regional variants but do not detail the mechanical differences in steps needed for precise instruction."
+    },
+    {
+      "domain": "research",
+      "id": "b8600587f06711bf",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Saltarello",
+      "question": "What are the specific 'opposing combinations' of movement mentioned in the French source?",
+      "source": "https://fr.wikipedia.org/wiki/Saltarello",
+      "status": "candidate_unreviewed",
+      "why_needed": "To choreograph the partner interaction correctly, the spatial paths of these combinations must be defined."
+    }
+  ],
+  "research_file": "research_results/saltarello.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +163,14 @@
     "session_modes": []
   },
   "slug": "saltarello",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saltarello",
+    "https://www.wikidata.org/wiki/Q657047",
+    "https://it.wikipedia.org/wiki/Saltarello",
+    "https://es.wikipedia.org/wiki/Saltarello",
+    "https://fr.wikipedia.org/wiki/Saltarello",
+    "https://de.wikipedia.org/wiki/Saltarello"
+  ],
   "state": "researching",
   "video_evidence": []
 }

@@ -154,7 +154,20 @@
   ],
   "ich_ref": "188",
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "tutorials": [
+   {
+    "youtube_id": "8Fbmr0gepw0",
+    "title": "[K-Community Challenge] Ganggangsullae Tutorial #1",
+    "channel": "K-Community Festival",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -524,6 +537,161 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "Y-JkP7B6MmY",
+   "url": "https://www.youtube.com/watch?v=Y-JkP7B6MmY",
+   "title": "[K-Community Challenge] Ganggangsullae Tutorial #2",
+   "channel": "K-Community Festival",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Korean",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance."
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "The teacher explains the two ways of holding hands."
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "slow_practice",
+     "note": "The teacher demonstrates walking while holding hands."
+    },
+    {
+     "t": "2:32",
+     "seconds": 152,
+     "segment": "breakdown",
+     "note": "The teacher explains the running movement."
+    },
+    {
+     "t": "3:20",
+     "seconds": 200,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'Have Fun, Reeves turtle' move."
+    },
+    {
+     "t": "5:09",
+     "seconds": 309,
+     "segment": "breakdown",
+     "note": "The teacher explains 'The frog's song' move."
+    },
+    {
+     "t": "6:56",
+     "seconds": 416,
+     "segment": "breakdown",
+     "note": "The teacher explains the 'clapping and kicking' move."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hand-holding",
+     "description": "Two methods of holding hands with partners."
+    },
+    {
+     "name": "Walking",
+     "counts": "1-2-3-4",
+     "description": "Walking with heel-to-toe contact."
+    },
+    {
+     "name": "Running",
+     "counts": "1-2-3-4",
+     "description": "Hopping on one leg while running."
+    },
+    {
+     "name": "Have Fun, Reeves turtle",
+     "counts": "1-2-3-4",
+     "description": "Rotating in pairs while holding hands."
+    },
+    {
+     "name": "The frog's song",
+     "counts": "1-2-3-4",
+     "description": "Squatting and swaying while mimicking catching a frog."
+    },
+    {
+     "name": "Clapping and kicking",
+     "counts": "1-2-3-4",
+     "description": "Jumping and clapping, then kicking with hands on waist."
+    }
+   ],
+   "cues": [
+    "Stand close together",
+    "Don't forget to breathe",
+    "Don't think too much about the details",
+    "Move along to the music and beat"
+   ],
+   "images": [
+    "Imitating how turtles played with each other",
+    "Rolling up sleeves to catch a frog",
+    "Digging through a river bank"
+   ],
+   "common_mistakes": [
+    "Getting the beat for clapping and jumping confused"
+   ],
+   "safety": [
+    "None mentioned"
+   ],
+   "teacher_style": "The teacher uses a friendly, encouraging tone and provides clear, step-by-step instructions. She breaks down complex movements into smaller, manageable parts and uses visual demonstrations to ensure clarity.",
+   "distinctive_method": "The teacher uses specific, descriptive imagery (like 'rolling up sleeves' or 'digging through a river bank') to help students understand the intent behind the movements.",
+   "what_works": [
+    "Clear verbal instructions",
+    "Demonstrations with assistants",
+    "Repetition of steps"
+   ],
+   "what_hinders": [
+    "None identified"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 7,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and introduces the lesson.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 54,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first hand-holding method.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 148,
+     "end_s": 153,
+     "topic": "movement",
+     "observation": "The teacher and assistants walk in a circle.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 351,
+     "end_s": 354,
+     "topic": "movement",
+     "observation": "The assistants demonstrate the 'Have Fun, Reeves turtle' move.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -535,6 +703,6 @@
   "polished": false,
   "file": "episodes/ganggangsullae.json"
  },
- "fingerprint": "a6a82a3e8d53ce97",
- "updated": "2026-12-11"
+ "fingerprint": "5cc09b521538641d",
+ "updated": "2026-12-12"
 }

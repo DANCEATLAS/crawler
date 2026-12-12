@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-11T04:51:19Z_
+_Generated 2026-12-12T04:23:07Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -23,6 +23,8 @@ _Generated 2026-12-11T04:51:19Z_
 | gangnam-style | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | peruvian-dances | reject | 10.0 | sections_filled, judge_score=10.0, not_a_dance, sacred |  |
 | son-music | reject | 10.0 | judge_score=10.0, not_a_dance |  |
+| turn-dance-and-gymnastics | reject | 10.0 | country, judge_score=10.0, not_a_dance |  |
+| turnout-ballet | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
 | feather-step | reject | 9.85 | citations, country, region, judge_score=9.85, not_a_dance |  |
 | fleckerl | reject | 9.85 | judge_score=9.85, not_a_dance |  |
@@ -116,6 +118,7 @@ _Generated 2026-12-11T04:51:19Z_
 | classical-indian-dance | reject | 9.45 | banned_phrasing, judge_score=9.45, not_a_dance, sacred |  |
 | choreography | reject | 9.45 | country, judge_score=9.45, not_a_dance |  |
 | dance-on-television | reject | 9.45 | country, judge_score=9.45, not_a_dance |  |
+| traditional-dance | reject | 9.45 | country, judge_score=9.45, not_a_dance |  |
 | bodenwieser-ballet | reject | 9.4 | not_duplicate, judge_score=9.4, not_a_dance | expressionist-dance |
 | dartington-morris | reject | 9.4 | judge_score=9.4, not_a_dance |  |
 | icknield-way-morris-men | reject | 9.4 | judge_score=9.4, not_a_dance |  |
@@ -282,6 +285,9 @@ _Generated 2026-12-11T04:51:19Z_
 | sabaragamuwa-province-sri-lanka | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | scotland | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | sophisticated-swing | reject | 8.65 | judge_score=8.65, not_a_dance |  |
+| turkish-language | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
+| turkish-people | reject | 8.65 | judge_score=8.65, not_a_dance |  |
+| tutsa-naga | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 | vallenato | reject | 8.6 | citations, judge_score=8.6, not_a_dance |  |
 | japan-dance-delight | reject | 8.6 | judge_score=8.6, doubts=1, not_a_dance |  |
 | ballet-folklorico-de-mexico | reject | 8.6 | citations, sacred_handled, judge_score=8.6, not_a_dance, sacred |  |
@@ -297,12 +303,6 @@ _Generated 2026-12-11T04:51:19Z_
 | vintage-dance | reject | 8.5 | judge_score=8.5, not_a_dance |  |
 | ireng-mask-dance | reject | 8.45 | judge_score=8.45, harm |  |
 | animal-dance | reject | 8.45 | citations, judge_score=8.45, doubts=2, not_a_dance |  |
-| arja-theatre | reject | 8.45 | sections_filled, judge_score=8.45, not_a_dance, sacred |  |
-| prambanan-ramayana-ballet | reject | 8.45 | profile_long_len, sections_filled, judge_score=8.45, not_a_dance |  |
-| kalahandi | reject | 8.45 | judge_score=8.45, not_a_dance |  |
-| hotty-toddy | reject | 8.4 | judge_score=8.4, not_a_dance |  |
-| javotte-ballet | reject | 8.4 | sections_filled, judge_score=8.4, not_a_dance |  |
-| street-dance | reject | 8.4 | banned_phrasing, judge_score=8.4, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 
@@ -452,10 +452,11 @@ _Generated 2026-12-11T04:51:19Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (53) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (54) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| zouk-musical-movement | dance move/step/figure: Zouk is a musical movement and dance pioneered by the French Antillean band Kassav' in |
 | temani-dance | dance move/step/figure: The Yemenite step (Tza’ad Temani) is a dance step widely practiced by Yemenite Jewish  |
 | open-position | dance move/step/figure: In partner dancing, an open position is a position in which partners are connected pri |
 | mashed-potato-dance | dance move/step/figure: The Mashed Potato is a dance move which was a popular dance craze of 1962. The dance m |

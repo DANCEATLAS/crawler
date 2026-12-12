@@ -1,6 +1,6 @@
 # Baroque dance — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); two or more connections; what to avoid / common mistakes
 
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 48 tutorial(s) of the classical-court family studied · videos studied: 48
+Source: 49 tutorial(s) of the classical-court family studied · videos studied: 49
 Counting: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; right hand in the nice forked hand position; left hand has droopy fingers situation
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall
 
 Sources (5): https://en.wikipedia.org/wiki/Baroque_dance; https://www.wikidata.org/wiki/Q3015601; https://es.wikipedia.org/wiki/Danza_barroca; https://fr.wikipedia.org/wiki/Danse_baroque; https://pt.wikipedia.org/wiki/Belle_danse

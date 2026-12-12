@@ -1,6 +1,6 @@
 # Interpretive dance — episode pack
 
-*Status: draft · built 2026-12-11 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); what to avoid / common mistakes
 
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
+Source: 18 tutorial(s) of the stage-contemporary family studied · videos studied: 18
 Counting: count the Variable bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
+Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core
 
 Sources (4): https://en.wikipedia.org/wiki/Interpretive_dance; https://www.wikidata.org/wiki/Q17081731; https://it.wikipedia.org/wiki/Danza_interpretativa; https://archive.org/details/ERIC_ED175547

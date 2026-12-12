@@ -149,6 +149,17 @@
     "ratio": 0.5,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "8ZB1mnAwYeo",
+    "title": "Aprenda  o frevo em 10 passos",
+    "channel": "Prefeitura do Recife",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -859,6 +870,136 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "YDinGi2crCU",
+   "url": "https://www.youtube.com/watch?v=YDinGi2crCU",
+   "title": "Aprenda a dançar frevo",
+   "channel": "RioMar Recife",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Portuguese",
+   "counting_scheme": "the teacher does not use a formal counting scheme, but inste",
+   "parts": [
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "intro",
+     "note": "The teacher introduces the first step: 'Ponta de pé e calcanhar'."
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Tesoura' step."
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Saci-Pererê' step."
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'Ferrolho' step."
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "music_practice",
+     "note": "The teacher performs all the steps together to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ponta de pé e calcanhar",
+     "description": "Mark the toe and then the heel, alternating feet."
+    },
+    {
+     "name": "Tesoura",
+     "description": "Move the right leg back, then open to the side, alternating sides."
+    },
+    {
+     "name": "Saci-Pererê",
+     "description": "Place the right foot behind the left knee, closing and opening the knee."
+    },
+    {
+     "name": "Ferrolho",
+     "description": "Move the leg laterally to the right and left, alternating sides."
+    }
+   ],
+   "cues": [
+    "Ponta de pé",
+    "Calcanhar",
+    "Direita",
+    "Esquerda"
+   ],
+   "safety": [
+    "Não esqueça de alongar o corpo antes de dançar."
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each move. They demonstrate the steps at a slow pace before speeding up to the music.",
+   "distinctive_method": "The teacher uses verbal cues to guide the movements instead of a formal counting scheme.",
+   "what_works": [
+    "The teacher breaks down each step clearly.",
+    "The teacher demonstrates the steps at a slow pace before speeding up."
+   ],
+   "what_hinders": [
+    "The video does not use a formal counting scheme, which might make it difficult for some learners to follow the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 18,
+     "end_s": 44,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the 'Ponta de pé e calcanhar' step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 44,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the 'Tesoura' step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 108,
+     "end_s": 124,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the 'Saci-Pererê' step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 125,
+     "end_s": 138,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the 'Ferrolho' step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 138,
+     "end_s": 150,
+     "topic": "teaching",
+     "observation": "The teacher performs all the steps together to music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -926,6 +1067,6 @@
   "polished": false,
   "file": "episodes/frevo.json"
  },
- "fingerprint": "97eef36aca3bf201",
- "updated": "2026-12-11"
+ "fingerprint": "04280907f905af09",
+ "updated": "2026-12-12"
 }

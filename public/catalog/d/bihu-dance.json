@@ -398,29 +398,174 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "aev4tKHIHrE",
+   "url": "https://www.youtube.com/watch?v=aev4tKHIHrE",
+   "title": "Bihu Nach Paak | Sereki Paak, Pakhila Paak, Mourai Sali Dhora, Takuri Paak, Hauli Paak | Tutorial",
+   "channel": "M K",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Assamese",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "intro",
+     "note": "Welcome and greeting to viewers"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "context",
+     "note": "Introduction of the five Bihu paaks (steps)"
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Detailed explanation and demonstration of Sereki Pak"
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "breakdown",
+     "note": "Detailed explanation and demonstration of Pakhila Pak"
+    },
+    {
+     "t": "3:08",
+     "seconds": 188,
+     "segment": "breakdown",
+     "note": "Detailed explanation and demonstration of Mourai Sali Dhora"
+    },
+    {
+     "t": "4:01",
+     "seconds": 241,
+     "segment": "breakdown",
+     "note": "Detailed explanation and demonstration of Takuri Pak"
+    },
+    {
+     "t": "5:49",
+     "seconds": 349,
+     "segment": "breakdown",
+     "note": "Detailed explanation and demonstration of Hauli Pak"
+    },
+    {
+     "t": "6:28",
+     "seconds": 388,
+     "segment": "recap",
+     "note": "Summary of all five steps"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Sereki Pak",
+     "counts": "1-8",
+     "description": "Basic rotational step with arms held at shoulder level"
+    },
+    {
+     "name": "Pakhila Pak",
+     "counts": "1-8",
+     "description": "Butterfly step with flowing arm movements while turning"
+    },
+    {
+     "name": "Mourai Sali Dhora",
+     "counts": "1-8",
+     "description": "Step involving hand placement on forehead and waist with rotation"
+    },
+    {
+     "name": "Takuri Pak",
+     "counts": "1-8",
+     "description": "Reel-spinning arm movement while turning"
+    },
+    {
+     "name": "Hauli Pak",
+     "counts": "1-8",
+     "description": "Low-level bending and rising step with arms extended"
+    }
+   ],
+   "cues": [
+    "Sereki pak",
+    "Pakhila pak",
+    "Mourai sali dhora",
+    "Takuri pak",
+    "Hauli pak"
+   ],
+   "images": [
+    "Comparing hand and finger movements to gathering thread on a spinning reel (takuri)",
+    "Comparing arm movements to the fluttering of a butterfly (pakhila)"
+   ],
+   "teacher_style": "The instructor patiently explains the cultural names and meaning behind each Bihu dance step before demonstrating it with counts. She provides clear, step-by-step breakdowns focusing on hand and arm placements.",
+   "distinctive_method": "Categorizing traditional Bihu movement variants into numbered 'paaks' (turns/styles) with descriptive cultural names and demonstrating each from both front and back angles.",
+   "what_works": [
+    "Numbered list format introduced at the beginning",
+    "Clear front and back angle demonstrations",
+    "Repeated recap of steps at the end"
+   ],
+   "what_hinders": [
+    "Spoken explanations are long relative to visual demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 11,
+     "end_s": 23,
+     "topic": "teaching",
+     "observation": "Teacher stands in traditional attire in an indoor setting with hands in Namaste gesture while speaking.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact translation of spoken words",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 44,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "Teacher explains hand positioning verbally before demonstrating movement.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact muscle engagement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 153,
+     "end_s": 200,
+     "topic": "movement",
+     "observation": "Teacher turns around to demonstrate the step from the back angle, maintaining arm positions.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "weight distribution on feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 357,
+     "topic": "movement",
+     "observation": "Teacher turns to show hand placement behind the head and waist during rotation.",
+     "viewpoint": "back, mirrored",
+     "cannot_infer": "tension in fingers",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "hfocVCndlqg",
    "url": "https://www.youtube.com/watch?v=hfocVCndlqg",
@@ -540,6 +685,6 @@
   "polished": false,
   "file": "episodes/bihu-dance.json"
  },
- "fingerprint": "0b34cab56845aad4",
- "updated": "2026-12-02"
+ "fingerprint": "c7d9089aa7414d8c",
+ "updated": "2026-12-12"
 }

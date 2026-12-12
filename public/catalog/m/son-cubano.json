@@ -5,15 +5,19 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 4,
   "one_witness": 15,
-  "missing": 14
+  "missing": 10
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Son Cubano",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -170,13 +174,133 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Chan Chan",
+     "by": "Buena Vista Social Club",
+     "year": "1997",
+     "wikidata": "Q1061563",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Buena Vista Social Club",
+     "musicbrainz": "2a85ecff-41e9-4be1-aca6-c87054a4c334",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Abelardo Barroso",
+     "musicbrainz": "36d7768d-6005-4df4-9203-7f65f25cea88",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Afro‐Cuban Jazz Project",
+     "musicbrainz": "feedfcb0-6fb6-4b1e-aa23-ca0af57f0217",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Anacaona",
+     "musicbrainz": "d47d767f-11af-45df-a99f-498393180917",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Bienvenido Granda",
+     "musicbrainz": "2a4a80fa-dae0-4d2e-832f-f68b6789a6be",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Canelita Medina",
+     "musicbrainz": "eba9e469-99ce-4dff-8736-30666fc6594d",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Carlos Puebla",
+     "musicbrainz": "5bc8a04e-e68e-4775-bd1e-6a5f1d761f80",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Cristiano Malgioglio",
+     "musicbrainz": "f5a9929b-53f8-4412-a14b-a8b1d762c3b2",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Cuarteto Maisi",
+     "musicbrainz": "dd123450-8fb5-4ad3-832e-1e046a4102f0",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Cuba Son",
+     "musicbrainz": "12d7a1ff-c2c8-4667-899e-e98d3ec91b4b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Cándido Fabré",
+     "musicbrainz": "87acb6fa-86a4-4e0c-ba2f-41516cbc15e0",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Diego Gutiérrez",
+     "musicbrainz": "0e0057aa-9cfc-4b12-a53a-8cd502462057",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Dúo Karma",
+     "musicbrainz": "b1628976-240c-4a28-8663-d258dfd03ed2",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Elamo",
+     "musicbrainz": "1ad30e95-a79f-4964-a26b-7240ebcbfc43",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Elio Revé Jr",
+     "musicbrainz": "f769f425-cae0-4fd9-9cc1-84615f1ce12b",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Buena Vista Social Club at Carnegie Hall",
+     "by": "Buena Vista Social Club",
+     "year": "2008",
+     "wikidata": "Q20011414",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Lost and Found",
+     "by": "Buena Vista Social Club",
+     "year": "2015",
+     "wikidata": "Q21065521",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "one witness",
@@ -238,5 +362,5 @@
   "the_tradition_is_named": "Cuba, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

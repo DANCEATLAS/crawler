@@ -1,0 +1,844 @@
+{
+ "slug": "traditional-vietnamese-dance",
+ "name": "Traditional Vietnamese dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-12T04:21:10Z",
+ "researched_at": "2026-12-12T02:36:28Z",
+ "qc_score": 9.3,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A poised veteran practitioner of Huế court dance who teaches with ceremonial precision, emphasizing respect for court heritage and prop handling.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Traditional Vietnamese dance",
+   "traditional Vietnamese dance",
+   "Vietnamese traditional dance",
+   "múa",
+   "múa cung đình Huế"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Traditional Vietnamese dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Lanterns, Fans, and Royal Drums of Huế",
+     "This is Traditional Vietnamese dance. Trần dynasty to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Traditional Vietnamese dance · Vietnam · Trần dynasty to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Dance is considered an integral part of Vietnamese culture dating back to ancient times.",
+     "Across Vietnam's history, dance developed across 54 ethnic groups, with extensive historical preservation focused on the Kinh majority.",
+     "Formal court traditions coalesced significantly under the Trần dynasty and reached their current preserved state under the Nguyễn dynasty, whose royal court repertoire was enacted alongside Nhã nhạc orchestral music in the imperial citadel."
+    ],
+    "on_screen": [
+     "Map: Vietnam · Southeast Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Court dances served royal ceremonies and are currently performed at cultural festivals in Huế and special televised events to promote national heritage.",
+     "The lion dance is performed at Tết, the Mid-Autumn Festival, and business openings, functioning symbolically to ward off evil spirits.",
+     "Theatrical dances drive dramatic narrative in traditional operas.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "How traditional Vietnamese dance is danced varies by genre.",
+     "Court dances demand high technical skill, synchronization, and manipulation of physical items such as fans, lanterns, lotus flowers, platters, scarves, and ribbons.",
+     "In theatrical forms like Hát tuồng, Hát chèo, and Cải lương, dancers move in a liberal manner without rigid rules.",
+     "Watch for Lục cúng hoa đăng, Vũ phiến, Múa mâm."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Organized group lines and figures for imperial ceremonies; open outdoor paths for festival lion dances."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Imperial dances are accompanied directly by Nhã nhạc, meaning 'elegant music,' which developed from the Trần dynasty through the Nguyễn dynasty.",
+     "Theatrical dances are closely intertwined with traditional Vietnamese operatic singing and orchestral ensembles found in Hát tuồng, Hát chèo, and Cải lương.",
+     "Listen for the Nhã nhạc court orchestra, festival percussion, theatre orchestra instruments.",
+     "Vietnamese traditional dance music ranges from the measured, ornate modal resonance of Nhã nhạc imperial court ensembles to the booming, syncopated drums and clashing cymbals that drive festival lion dances."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers of imperial court dances wear extravagant costumes tailored for royal pageantry, staged in palace enclosures or modern festival platforms in Huế.",
+     "Festival lion dances take place outdoors on streets, open courtyards, and storefronts during holidays like Tết and Tết Trung Thu.",
+     "Theatrical dancing occurs on traditional wooden stages or opera houses."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The imperial court dance tradition is centered in Huế (known as múa cung đình Huế).",
+     "Court traditions descend from royal ceremonies of the Trần dynasty (1225–1400) through the Nguyễn dynasty (1802–1945)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Traditional Vietnamese dance is shares music of Nhã nhạc: Accompanied the intricate dances of the Vietnamese Imperial court from the Trần through the Nguyễn dynasties.",
+     "Traditional Vietnamese dance is variant of Hát tuồng: Classical Vietnamese theater form incorporating dance performed in a liberal manner without set rules.",
+     "Traditional Vietnamese dance is variant of Hát chèo: Traditional Vietnamese popular theater form integrating music and dance.",
+     "Traditional Vietnamese dance is variant of Cải lương: Vietnamese reformed theatrical genre featuring dramatic dance elements."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow",
+    "needs": [
+     "teaching steps"
+    ]
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how the imperial courts of Vietnam shaped a delicate tradition of prop dancing and theatrical movement that endures in modern festivals.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Introduce hand fan manipulation and gentle stage posture.",
+   "level": "Level 1: Foundations",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Introduce hand fan manipulation and gentle stage posture..",
+      "Level: Level 1: Foundations. Difficulty of the dance overall: advanced.",
+      "Your instructor: A poised veteran practitioner of Huế court dance who teaches with ceremonial precision, emphasizing respect for court heritage and prop handling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Prop manipulation handling fans (vũ phiến), lanterns (lục cúng hoa đăng), lotus blooms (múa sen), platters (múa mâm), flags, candles, scarves, and ribbons."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Practice rhythmic opening and closing of a Vietnamese dance fan"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Basic ceremonial walking step in synchronized ensemble timing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Static fan framing around the face and torso"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid careless handling of ceremonial props like lanterns or platters."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Introduce hand fan manipulation and gentle stage posture..",
+      "Court dances served royal ceremonies and are currently performed at cultural festivals in Huế and special televised events to promote national heritage.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Handle dual props and coordinate group formations.",
+   "level": "Level 2: Prop Integration",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Handle dual props and coordinate group formations..",
+      "Level: Level 2: Prop Integration. Difficulty of the dance overall: advanced.",
+      "Your instructor: A poised veteran practitioner of Huế court dance who teaches with ceremonial precision, emphasizing respect for court heritage and prop handling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Prop manipulation handling fans (vũ phiến), lanterns (lục cúng hoa đăng), lotus blooms (múa sen), platters (múa mâm), flags, candles, scarves, and ribbons."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Two-handed fan patterns moving from low to high positions"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Lục cúng hoa đăng: Lantern dance performed by court dancers carrying and arranging illuminated floral lantern props.",
+      "Vũ phiến: Fan dance characterized by graceful manipulation and opening of ornate hand fans.",
+      "Drill: Balancing mock decorative platters while maintaining steady footwork"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Spatial alignment drills imitating lotus dance geometry"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid careless handling of ceremonial props like lanterns or platters."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Organized group lines and figures for imperial ceremonies; open outdoor paths for festival lion dances."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Handle dual props and coordinate group formations..",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute a basic phrase of court-style prop presentation.",
+   "level": "Level 3: Performance Flow",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute a basic phrase of court-style prop presentation..",
+      "Level: Level 3: Performance Flow. Difficulty of the dance overall: advanced.",
+      "Your instructor: A poised veteran practitioner of Huế court dance who teaches with ceremonial precision, emphasizing respect for court heritage and prop handling."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Prop manipulation handling fans (vũ phiến), lanterns (lục cúng hoa đăng), lotus blooms (múa sen), platters (múa mâm), flags, candles, scarves, and ribbons."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Drill: Integrated fan and lantern presentation routine"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3,
+     "needs": [
+      "teaching steps"
+     ]
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Múa mâm: Platter dance involving balanced manipulation of decorative trays or platters.",
+      "Múa sen: Lotus dance depicting or manipulating lotus blossoms.",
+      "Múa lân: Lion dance featuring martial arts postures and acrobatic routines to dispel evil spirits.",
+      "Drill: Smooth transitions between floor formations to elegant music counts"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Expressive theatrical gesture sequence based on classical opera styles"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid careless handling of ceremonial props like lanterns or platters."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Organized group lines and figures for imperial ceremonies; open outdoor paths for festival lion dances."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute a basic phrase of court-style prop presentation..",
+      "Court traditions descend from royal ceremonies of the Trần dynasty (1225–1400) through the Nguyễn dynasty (1802–1945).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "Nhã nhạc court orchestra",
+   "festival percussion",
+   "theatre orchestra instruments"
+  ],
+  "vocal_style": "Operatic theatrical vocals in Hát tuồng, Hát chèo, and Cải lương; court music accompaniment is largely instrumental Nhã nhạc.",
+  "musical_form": "Court ceremonial suites and theatrical accompaniment pieces.",
+  "mood": [
+   "elegant",
+   "ceremonial",
+   "vibrant",
+   "acrobatic",
+   "theatrical"
+  ],
+  "sound_description": "Vietnamese traditional dance music ranges from the measured, ornate modal resonance of Nhã nhạc imperial court ensembles to the booming, syncopated drums and clashing cymbals that drive festival lion dances.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Traditional Vietnamese dance (Vietnam). Instruments: Nhã nhạc court orchestra, festival percussion, theatre orchestra instruments. Vocal style: Operatic theatrical vocals in Hát tuồng, Hát chèo, and Cải lương; court music accompaniment is largely instrumental Nhã nhạc.. Form: Court ceremonial suites and theatrical accompaniment pieces.. Mood: elegant, ceremonial, vibrant, acrobatic, theatrical. It should sound like this: Vietnamese traditional dance music ranges from the measured, ornate modal resonance of Nhã nhạc imperial court ensembles to the booming, syncopated drums and clashing cymbals that drive festival lion dances. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performers of imperial court dances wear extravagant costumes tailored for royal pageantry, staged in palace enclosures or modern festival platforms in Huế. Festival lion dances take place outdoors on streets, open courtyards, and storefronts during holidays like Tết and Tết Trung Thu. Theatrical dancing occurs on traditional wooden stages or opera houses.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AAodai_in_Purple.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AA_view_at_Apsara_Dance_in_My_Son%2C_Hindu_arts_in_Vietnam_2016.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AAmbassador_Ted_Osius%E2%80%99s_Visit_to_HIV_AIDS_Programs_in_Dien_Bien_%2829564030532%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Aodai_in_Purple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Aodai_in_Purple.JPG/1280px-Aodai_in_Purple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "self-made, Nguyễn Tấn Phát / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAodai_in_Purple.JPG",
+    "description": "My entire schoolmate danced with Áo Dài in the 95th anniversary of my senior highschool. It was taken in January 10, 2009."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/A_view_at_Apsara_Dance_in_My_Son%2C_Hindu_arts_in_Vietnam_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/A_view_at_Apsara_Dance_in_My_Son%2C_Hindu_arts_in_Vietnam_2016.jpg/1280px-A_view_at_Apsara_Dance_in_My_Son%2C_Hindu_arts_in_Vietnam_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "shankar s. from Dubai, united arab emirates / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AA_view_at_Apsara_Dance_in_My_Son%2C_Hindu_arts_in_Vietnam_2016.jpg",
+    "description": "hoian my son central vietnam cham temples \nhistoric arts of hinduism in vietnam \nan apsara dance plays stories from hindu mythology, a classical dance form found in Vietnam, Laos and Cambodia\nunesco world heritage site \n\nCham temple ruins, central vietnam"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ambassador_Ted_Osius%E2%80%99s_Visit_to_HIV_AIDS_Programs_in_Dien_Bien_%2829564030532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ambassador_Ted_Osius%E2%80%99s_Visit_to_HIV_AIDS_Programs_in_Dien_Bien_%2829564030532%29.jpg/1280px-Ambassador_Ted_Osius%E2%80%99s_Visit_to_HIV_AIDS_Programs_in_Dien_Bien_%2829564030532%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "USAID Vietnam / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAmbassador_Ted_Osius%E2%80%99s_Visit_to_HIV_AIDS_Programs_in_Dien_Bien_%2829564030532%29.jpg",
+    "description": "Thai dance by Sunflower group\n\nDien Bien, September 6, 2016. Photo: CCRD."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Ambassador_Ted_Osius%E2%80%99s_Visit_to_HIV_AIDS_Programs_in_Dien_Bien_%2829048653654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Ambassador_Ted_Osius%E2%80%99s_Visit_to_HIV_AIDS_Programs_in_Dien_Bien_%2829048653654%29.jpg/1280px-Ambassador_Ted_Osius%E2%80%99s_Visit_to_HIV_AIDS_Programs_in_Dien_Bien_%2829048653654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "USAID Vietnam / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAmbassador_Ted_Osius%E2%80%99s_Visit_to_HIV_AIDS_Programs_in_Dien_Bien_%2829048653654%29.jpg",
+    "description": "H'Mong Ethnic Minority Group Dance\n\nDien Bien, September 6, 2016. Photo: CCRD."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Elaborate silk imperial costumes",
+   "Illuminated floral lantern props",
+   "Unfurling painted fans",
+   "Energetic lion costume masks and martial arts leaps"
+  ],
+  "costume_notes": "Performers of imperial court dances wear extravagant costumes tailored for royal pageantry, staged in palace enclosures or modern festival platforms in Huế. Festival lion dances take place outdoors on streets, open courtyards, and storefronts during holidays like Tết and Tết Trung Thu. Theatrical dancing occurs on traditional wooden stages or opera houses.",
+  "setting_notes": "Court dances served royal ceremonies and are currently performed at cultural festivals in Huế and special televised events to promote national heritage. The lion dance is performed at Tết, the Mid-Autumn Festival, and business openings, functioning symbolically to ward off evil spirits. Theatrical dances drive dramatic narrative in traditional operas.",
+  "map": {
+   "country": "Vietnam",
+   "region": "Southeast Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "49 tutorial(s) of the classical-court family studied",
+  "videos_studied": 49,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two",
+   "sindhet",
+   "shoulders down",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "add the legs",
+   "use your back",
+   "reach to the wall"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage",
+  "notable figures",
+  "teaching steps written out"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dance_in_Vietnam",
+  "https://www.wikidata.org/wiki/Q10822659"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "3b22664e360b762c061d829a9d4cfcd5e24110c84d379f97de1a7210c281873c",
+ "hero_checked": null
+}

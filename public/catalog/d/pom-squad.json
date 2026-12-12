@@ -379,22 +379,129 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    }
   ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "gPHuzx4fS3I",
+   "url": "https://www.youtube.com/watch?v=gPHuzx4fS3I",
+   "title": "POM COMBO + TIPS/EXERCISES | Learn at Home!  (Beginner - Intermediate College Dance Team Style)",
+   "channel": "Kayleen Babel",
+   "analysed_on": "2026-12-12",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Teacher welcomes viewers, chats about setting up in her living room, and introduces herself."
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "context",
+     "note": "Outline of the lesson plan: warmup, arm exercises, and then the combo."
+    },
+    {
+     "t": "3:01",
+     "seconds": 181,
+     "segment": "warmup",
+     "note": "Starts the warmup with jumping jacks and squats to music."
+    },
+    {
+     "t": "6:53",
+     "seconds": 413,
+     "segment": "breakdown",
+     "note": "Explains arm exercises and targets specific muscle groups like triceps."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Jumping Jacks",
+     "counts": "1-8",
+     "description": "Standard jumping jacks performed during the warmup to music."
+    },
+    {
+     "name": "Squats",
+     "counts": "1-8",
+     "description": "Squats with alternating knee lifts to the chest."
+    }
+   ],
+   "cues": [
+    "Bring it up to your chest",
+    "Don't you fall",
+    "Shake it out"
+   ],
+   "safety": [
+    "Wait to do any kind of crazy stretching until after your workout."
+   ],
+   "teacher_style": "Friendly and conversational, the teacher walks through warmups and technique steps while explaining her background and checking comments. She breaks down body positioning and muscle engagement in a supportive tone.",
+   "distinctive_method": "Combining livestream format interactivity (acknowledging chat messages in real time) with a structured fitness warmup before moving into dance technique.",
+   "what_works": [
+    "Clear explanations of how to engage specific muscles like the triceps.",
+    "Gradual progression from greeting to warmup to breakdown."
+   ],
+   "what_hinders": [
+    "Long conversational intros delay the actual dancing."
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher speaks directly to the camera sitting on the floor with folded hands.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "any dance steps",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 351,
+     "end_s": 360,
+     "topic": "movement",
+     "observation": "Teacher performs jumping jacks facing forward.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement details due to distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 403,
+     "end_s": 412,
+     "topic": "movement",
+     "observation": "Teacher demonstrates high kicks / jogs in place from a side angle.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "full weight distribution on carpet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 414,
+     "end_s": 430,
+     "topic": "movement",
+     "observation": "Teacher performs squats with alternating knee lifts.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact knee alignment under load",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "yWO_ZqMzqZQ",
@@ -456,6 +563,6 @@
   "polished": false,
   "file": "episodes/pom-squad.json"
  },
- "fingerprint": "19d5bd79038e928f",
- "updated": "2026-12-11"
+ "fingerprint": "219f4b0da9faad45",
+ "updated": "2026-12-12"
 }

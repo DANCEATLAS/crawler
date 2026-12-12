@@ -305,32 +305,113 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "0uMNHXTAgCA",
+   "url": "https://www.youtube.com/watch?v=0uMNHXTAgCA",
+   "title": "KOLBASTI NASIL OYNANIR - 5 Dakikada İzle Öğren",
+   "channel": "Folklor Kültür ve Sanat",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Turkish",
+   "counting_scheme": "1-2 / çift sol çift sağ",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces himself and the topic of learning Kolbasti basics."
+    },
+    {
+     "t": "0:41",
+     "seconds": 41,
+     "segment": "breakdown",
+     "note": "Demonstrating the first basic step with knee bending and foot placement."
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "breakdown",
+     "note": "Demonstrating the walking/sliding movement step."
+    },
+    {
+     "t": "4:35",
+     "seconds": 275,
+     "segment": "breakdown",
+     "note": "Demonstrating the third foundational movement figure."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Temel Figür 1",
+     "counts": "çift",
+     "description": "Knees bent while tapping feet on the floor"
+    },
+    {
+     "name": "Yürüme Figürü",
+     "counts": "1-2",
+     "description": "Stepping and sliding back with knee action"
+    },
+    {
+     "name": "Üçüncü Figür",
+     "counts": "1-2",
+     "description": "Pair of stepping movements with posture variations"
+    }
+   ],
+   "cues": [
+    "Çift",
+    "Çift sol çift sağ"
+   ],
+   "common_mistakes": [
+    "Not bending knees properly during the steps"
+   ],
+   "teacher_style": "The instructor demonstrates basic Kolbasti movements step by step while facing the camera. He breaks down footwork and posture details clearly in a studio setting.",
+   "distinctive_method": "Breaking down street dance foundations slowly without music accompaniment before speeding up.",
+   "what_works": [
+    "Clear step-by-step breakdown",
+    "Demonstrations from multiple angles"
+   ],
+   "what_hinders": [
+    "Lacks background music practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 42,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Instructor bends knees and demonstrates foot placement facing front",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "vnT-ABhpSww",
@@ -396,11 +477,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kolbasti.json"
  },
- "fingerprint": "2dd44d13c04c12ff",
- "updated": "2026-12-08"
+ "fingerprint": "36a4b5cf4c96e873",
+ "updated": "2026-12-12"
 }

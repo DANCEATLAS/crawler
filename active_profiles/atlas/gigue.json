@@ -1,13 +1,103 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex fugal theory",
+          "Strict 'noble' posture requirements",
+          "Heavy iron-shod shoes"
+        ],
+        "counts": "Use 'Apple-Pie, Apple-Pie' as a verbal mnemonic for the 6/8 rhythm.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumps",
+          "Rapid pirouettes",
+          "Unsupported balance shifts"
+        ],
+        "counts": "Focus on a simple 1-2-3, 4-5-6 count without the dotted syncopation.",
+        "seated_version": "Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility.",
+        "standing_version": "Hold the back of a chair for balance while performing the step-hops; eliminate the jumps.",
+        "tempo_and_range": "Reduce tempo by 30%; keep foot movements close to the floor."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Held in the standard Baroque positions (curved and slightly away from the body), moving in opposition to the feet to maintain balance.",
+      "difficulty": "advanced",
+      "footwork": "Rapid striking (frappant) and rubbing (frottant) of the feet; includes skipped steps and small jumps.",
+      "formation_and_space": "Linear or circular paths for couples; soloists often remain centered for theatrical display.",
+      "hips_and_torso": "Quiet and stable; no swaying or excessive hip movement.",
+      "levels_and_jumps": "Frequent small jumps (petit sauts) and hops; no high aerial work.",
+      "partnering": "Couples dance in proximity, often mirroring each other's footwork without constant physical contact.",
+      "posture": "Upright and 'noble' (French noble style); the torso remains steady while the legs perform rapid movements.",
+      "signature_moves": [
+        {
+          "description": "A small hop or lift taken just before the first beat of a phrase.",
+          "name": "Sautillant Upbeat"
+        },
+        {
+          "description": "A rapid turn performed on one foot, characteristic of the theatrical Gigue.",
+          "name": "Gigue Pirouette"
+        }
+      ],
+      "tempo_feel": "Lively and energetic, but never frantic; must maintain an air of aristocratic ease.",
+      "what_to_avoid": "Avoid slouching or looking at the feet; avoid 'heavy' landings—the dance must appear light and effortless."
+    },
+    "music_profile": {
+      "instruments": [
+        "Violin",
+        "Harpsichord",
+        "Lute",
+        "Basso continuo"
+      ],
+      "meter": "6/8, 12/8, or 6/4",
+      "mood_keywords": [
+        "lively",
+        "cheerful",
+        "virtuosic",
+        "spirited",
+        "elegant"
+      ],
+      "musical_form": "Binary (two equal sections, often with the second section being an inversion of the first).",
+      "reference_recordings": [
+        {
+          "artist": "Johann Pachelbel",
+          "title": "Canon and Gigue in D major"
+        },
+        {
+          "artist": "Johann Sebastian Bach",
+          "title": "French Suite No. 4 in E-flat major, BWV 815: Gigue"
+        }
+      ],
+      "rhythm_pattern": "Dotted rhythms (long-short) with fugal imitation between voices.",
+      "sound_description": "A dense, driving sound characterized by constant motion. The French style features complex, overlapping melodic lines (counterpoint), while the Italian style is a rapid-fire stream of notes, usually led by a virtuosic violin.",
+      "tempo_bpm": "100",
+      "vocal_style": "Instrumental (rarely sung, except in early English 'stage jigs')."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain an upright, 'noble' posture with an elegant carriage.",
+        "Execute a 'sautillant' (jumping) upbeat to initiate movement.",
+        "Perform rapid percussive footwork, alternating between striking and rubbing the feet.",
+        "Incorporate small, controlled leaps (jumps) on the compound beats.",
+        "For theatrical variants, integrate pirouettes into the sequence of steps."
+      ],
+      "formation": "Solo or couple (facing each other or side-by-side).",
+      "level_notes": "Requires high cardiovascular endurance and precise ankle articulation. Beginners should focus on the 6/8 pulse before adding percussive elements.",
+      "rhythm": "Compound meter (6/8 or 12/8) with a lively, driving pulse and frequent accents on the third beat."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6adb079c63da88a406447e1c54d683ac23e653faa3b820240c2749768f80a7e0",
+  "fingerprint": "67e8aece4520f0bb11d0a1dd91cf83dcb6ffd4cf2890a87e928354c85f2dc9aa",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +105,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific physical mechanics of the 'rubbing' (frottant) footwork mentioned in the French source? Evidence needed: https://fr.wikipedia.org/wiki/Gigue_(danse)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +122,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there surviving visual records or reconstructions of the specific 'Gigue pour Homme' by Feuillet? Evidence needed: https://es.wikipedia.org/wiki/Giga_(danza)"
     ]
   },
   "id": "atlas:gigue",
@@ -45,8 +134,27 @@
   ],
   "music_options": [],
   "name": "Gigue",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "62d75184812fc00d",
+      "next_evidence": "https://es.wikipedia.org/wiki/Giga_(danza)",
+      "question": "Are there surviving visual records or reconstructions of the specific 'Gigue pour Homme' by Feuillet?",
+      "source": "https://es.wikipedia.org/wiki/Giga_(danza)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately model the 'noble style' and specific theatrical steps mentioned in the sources."
+    },
+    {
+      "domain": "research",
+      "id": "20c36aefe58f29d0",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+      "question": "What are the specific physical mechanics of the 'rubbing' (frottant) footwork mentioned in the French source?",
+      "source": "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish the Gigue's percussive style from modern tap or Irish step-dance."
+    }
+  ],
+  "research_file": "research_results/gigue.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +166,12 @@
   "slug": "gigue",
   "sources": [
     "https://en.wikipedia.org/wiki/Gigue",
-    "https://www.britannica.com/art/gigue"
+    "https://www.wikidata.org/wiki/Q567915",
+    "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+    "https://es.wikipedia.org/wiki/Giga_(danza)",
+    "https://pt.wikipedia.org/wiki/Giga_(dança)",
+    "https://de.wikipedia.org/wiki/Gigue",
+    "https://archive.org/details/ausderjugendzeit00rege"
   ],
   "state": "researching",
   "video_evidence": []

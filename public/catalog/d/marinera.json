@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "marinera",
  "name": "Marinera",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -372,24 +372,276 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Marinera y caballo de paso Perú.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Marinera_y_caballo_de_paso_Per%C3%BA.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Voka Kamer van Koophandel Limburg / Wikimedia Commons / CC BY 2.0",
+    "description": "Tondero La Mellicera, en marinera.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMarinera_y_caballo_de_paso_Per%C3%BA.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:Entrevista a Diego Caballero, campeón nacional de marinera..webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Entrevista_a_Diego_Caballero%2C_campe%C3%B3n_nacional_de_marinera..webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "KENGHIO CESAR SOTO CALDAS / Wikimedia Commons / CC BY 3.0",
+    "description": "Nos cuenta un poco sobre la actividad que realiza y su participación como danzante en esta ceremonia por los 201 años de independencia del Perú",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEntrevista_a_Diego_Caballero%2C_campe%C3%B3n_nacional_de_marinera..webm",
+    "source": "commons"
+   },
+   {
+    "title": "Get Ready for The Peru Flag Raising -Spanish",
+    "url": "https://archive.org/details/rtvma-Get_Ready_for_The_Peru_Flag_Raising_-Spanish",
+    "year": 2022,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Hola Comunidad Latina Concilio Latino los invita a todos los Peruanos y amigos de Massachusetts a celebrar 201 años del Izamiento de la Bandera del Peru tendremos representacion de diferente danzas folkloricas del nuestro querido Peru. Marinera Norteña es un baile más conocido de la costa del Peru e",
+    "source": "archive"
+   },
+   {
+    "title": "Peru Independence Day: Peruvian Traditional Dance",
+    "url": "https://archive.org/details/umcmb-Peru_Independence_Day_-_Peruvian_Traditional_Dance",
+    "year": 2023,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Two Peruvian associations in Winnipeg came together to celebrate Peru's Independence Day. Ana la Rosa and Alexandra Majarovich perform the \"Marinera Norteña,\" a dance which represents the courtship of birds. Join the digital celebration: https://u-channel.ca/ethno-fest-2023/ Website: https://u-chann",
+    "source": "archive"
+   },
+   {
+    "title": "Marinera: El Diálogo Romántico de las Culturas en Movimiento",
+    "url": "https://archive.org/details/umcmb-Marinera_-_El_Dialogo_Romantico_de_las_Culturas_en_Movimiento",
+    "year": 2024,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Maria Alejandra Figueroa habla sobre la rica historia de la marinera, el baile nacional de Perú 💃🇵🇪. La marinera es una forma de arte que fusiona danzas hispánicas, indígenas y africanas, conocida por la coquetería, elegancia y agilidad de los bailarines. En la introducción, la mujer coquetea con el",
+    "source": "archive"
+   },
+   {
+    "title": "2015 Smithsonian Folklife Festival - MARINERA DANCE",
+    "url": "https://archive.org/details/mctvafmd-2015_Smithsonian_Folklife_Festival_-_MARINERA_DANCE",
+    "year": 2018,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "The 2015 Smithsonian Folklife Festival featured a wide variety of arts, culture, and music. One of the most fascinating was the Marinera Dance. One of the origin theories behind Marinera dance is the story of a soldier who, when riding through a village in coastal Peru, noticed a beautiful young wom",
+    "source": "archive"
+   },
+   {
+    "title": "Marinera - Peruvian Dance",
+    "url": "https://archive.org/details/395557330801948",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Marinera - Peruvian Dance",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-11T03:40:49Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "rhythm": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "6yjw_JOXcHc",
+   "url": "https://www.youtube.com/watch?v=6yjw_JOXcHc",
+   "title": "PASOS DE MARINERA | FALDEO SIMPLE | GISELA GONZALES | PASO A PASO",
+   "channel": "Mi Marinera .com",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the dance step."
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "breakdown",
+     "note": "The teacher outlines the four parts of the step."
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "Detailed explanation of the 'caída' step."
+    },
+    {
+     "t": "1:24",
+     "seconds": 84,
+     "segment": "breakdown",
+     "note": "Detailed explanation of the '3 punta y taco' step."
+    },
+    {
+     "t": "1:58",
+     "seconds": 118,
+     "segment": "breakdown",
+     "note": "Detailed explanation of the 'cadera' movement."
+    },
+    {
+     "t": "2:24",
+     "seconds": 144,
+     "segment": "breakdown",
+     "note": "Detailed explanation of the arm movements."
+    },
+    {
+     "t": "3:14",
+     "seconds": 194,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the full step with the skirt."
+    },
+    {
+     "t": "3:42",
+     "seconds": 222,
+     "segment": "music_practice",
+     "note": "The teacher practices the step with music."
+    },
+    {
+     "t": "4:04",
+     "seconds": 244,
+     "segment": "recap",
+     "note": "The teacher concludes the lesson and provides contact information."
+    }
+   ],
+   "steps": [
+    {
+     "name": "3 punta y taco",
+     "counts": "1-2-3",
+     "description": "Left foot taps, then center, then right foot taps; Torso upright, arms extended to the sides",
+     "t": "1:32",
+     "seconds": 92
+    },
+    {
+     "name": "La Caída",
+     "counts": "1",
+     "description": "A step where the dancer pivots and extends one leg in a pointed position."
+    },
+    {
+     "name": "La Cadera",
+     "counts": "1-2",
+     "description": "A rhythmic hip movement coordinated with the leg steps."
+    },
+    {
+     "name": "Los Brazos",
+     "counts": "1-2-3",
+     "description": "Coordinated arm and wrist movements that complement the footwork."
+    }
+   ],
+   "cues": [
+    "Mantener una postura recta",
+    "No olviden de sonreír"
+   ],
+   "common_mistakes": [
+    "Tirarnos hacia adelante"
+   ],
+   "safety": [
+    "Mantener una postura recta"
+   ],
+   "teacher_style": "The teacher is professional, encouraging, and clearly breaks down complex movements into manageable segments. She maintains a friendly, instructional tone throughout the video, emphasizing both technique and the expressive nature of the dance.",
+   "distinctive_method": "The teacher explicitly breaks down the dance into four components: footwork, hip movement, arm movement, and the use of the prop (skirt), which is a very structured and logical way to teach a complex dance.",
+   "what_works": [
+    "The teacher breaks the step into four distinct parts.",
+    "The teacher uses slow-motion demonstrations for clarity.",
+    "The teacher provides clear verbal instructions for each part."
+   ],
+   "what_hinders": [
+    "The video does not include a mirror-view option, which might make it harder for some students to follow along."
+   ],
+   "evidence": [
+    {
+     "start_s": 104,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'caída' step by pivoting and extending her leg.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 133,
+     "end_s": 138,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the '3 punta y taco' step with her feet.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 205,
+     "end_s": 209,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hip movement coordinated with her legs.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 227,
+     "end_s": 233,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the arm and wrist movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 318,
+     "end_s": 324,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the full step while wearing a skirt.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 344,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "The teacher performs the step with music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 32,
+    "to_s": 512,
+    "asked_on": "2026-12-12",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "neGuXkDVT5o",
@@ -461,6 +713,6 @@
   "polished": false,
   "file": "episodes/marinera.json"
  },
- "fingerprint": "719d555924db0929",
- "updated": "2026-12-11"
+ "fingerprint": "f5c11d8c2265c961",
+ "updated": "2026-12-12"
 }

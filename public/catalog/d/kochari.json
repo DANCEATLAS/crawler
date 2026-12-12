@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kochari",
  "name": "Kochari",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AM"
@@ -461,24 +461,164 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "sound": "performance",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "rnTq01ke21Y",
+   "url": "https://www.youtube.com/watch?v=rnTq01ke21Y",
+   "title": "Видео урок Кочари от Nunik",
+   "channel": "Nor Par",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "ru",
+   "counting_scheme": "1-2-3 / 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces herself and the dance"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "context",
+     "note": "Teacher introduces assistant dancers and explains the basic hold"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "Teacher breaks down footwork step by step"
+    },
+    {
+     "t": "2:01",
+     "seconds": 121,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates footwork facing away from the camera"
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "slow_practice",
+     "note": "Teacher practices the full sequence slowly with counts"
+    },
+    {
+     "t": "5:43",
+     "seconds": 343,
+     "segment": "music_practice",
+     "note": "Teacher practices the routine with music"
+    },
+    {
+     "t": "6:13",
+     "seconds": 373,
+     "segment": "breakdown",
+     "note": "Teacher explains and adds arm movements"
+    },
+    {
+     "t": "7:30",
+     "seconds": 450,
+     "segment": "music_practice",
+     "note": "Teacher practices the full routine with arms and music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step part 1",
+     "counts": "1-2-3",
+     "description": "Right leg is support, left leg is free and starts on toe. Crouch down with weight in the center on 1, knees open. On 2-3 body returns to standing and right leg rotates.; Dancers hold hands in a circle",
+     "t": "0:56",
+     "seconds": 56
+    },
+    {
+     "name": "Basic step part 2",
+     "counts": "1-2-3",
+     "description": "Left leg goes forward, right is support. Crouch on 1, weight goes to left leg on 2-3 as right leg lifts up.; Upper body crouches down and rises back up.",
+     "t": "2:18",
+     "seconds": 138
+    }
+   ],
+   "cues": [
+    "otlichno",
+    "derzhim",
+    "probuem"
+   ],
+   "common_mistakes": [
+    "knees should not be closed, they should be open"
+   ],
+   "teacher_style": "The teacher guides the students through verbal counts and physical demonstrations with two assistant teachers. She breaks down the steps slowly from the front and back angles before practicing with music.",
+   "distinctive_method": "Using two assistant instructors positioned on either side to permanently display both front and back perspectives simultaneously.",
+   "what_works": [
+    "using assistant teachers to show front and back views",
+    "breaking down footwork before adding arms and music"
+   ],
+   "what_hinders": [
+    "speaking quickly while demonstrating"
+   ],
+   "evidence": [
+    {
+     "start_s": 38,
+     "end_s": 50,
+     "topic": "teaching",
+     "observation": "teacher stands holding hands with assistants and explains starting foot position verbally",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 109,
+     "end_s": 116,
+     "topic": "movement",
+     "observation": "teacher demonstrates squatting movement with turned out knees while holding hands",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "knee alignment from side angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 201,
+     "end_s": 214,
+     "topic": "teaching",
+     "observation": "teacher turns around to show the same footwork from the back",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "facial expression or subtle foot articulation",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 228,
+     "end_s": 231,
+     "topic": "movement",
+     "observation": "lifting the free leg across in front",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "height of the supporting heel lift",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 18,
+    "to_s": 498,
+    "asked_on": "2026-12-12",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "u4ah4o_vWTE",
    "url": "https://www.youtube.com/watch?v=u4ah4o_vWTE",
@@ -633,11 +773,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kochari.json"
  },
- "fingerprint": "579030d50bf3e91d",
- "updated": "2026-12-11"
+ "fingerprint": "63f006c696418403",
+ "updated": "2026-12-12"
 }

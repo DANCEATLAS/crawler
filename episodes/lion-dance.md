@@ -1,6 +1,6 @@
 # Lion Dance — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check
 
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Ma Bu (Horse Stance): Low, wide stance for stability
 NARRATION: Lion Walk: A rhythmic, heavy-footed step mimicking a predator
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 or free-form ritual timing.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4 or free-form ritual timing.
 NARRATION: Rhythm pattern: Heavy downbeats on the drum followed by rapid cymbal crashes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,7 +123,7 @@ NARRATION: Drill: Static Ma Bu hold
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Head Shake: Rapid side-to-side movement to show alertness
@@ -131,7 +131,7 @@ NARRATION: Step 4: Blinking: Pulling internal strings to close the eyelids
 NARRATION: Drill: Basic Lion Walk (3 steps forward, 1 back)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements · For children: A 'follow the leader' game where children mimic the lion's curiosity (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -184,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 or free-form ritual timing.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4 or free-form ritual timing.
 NARRATION: Rhythm pattern: Heavy downbeats on the drum followed by rapid cymbal crashes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +196,7 @@ NARRATION: Step 1: The Bow: Lowering the head to show respect to elders or deiti
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Choy Chang: The lion 'eats' greens and spits them out to spread luck
@@ -204,7 +204,7 @@ NARRATION: Jong Jumping: Leaping between high metal poles (Southern style)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -225,7 +225,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements · For children: A 'follow the leader' game where children mimic the lion's curiosity (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Fluid, moving through streets or around a central 'green' (lettuce)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -256,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4 or free-form ritual timing.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 4/4 or free-form ritual timing.
 NARRATION: Rhythm pattern: Heavy downbeats on the drum followed by rapid cymbal crashes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,7 +269,7 @@ NARRATION: Step 2: The Bow: Lowering the head to show respect to elders or deiti
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Choy Chang: The lion 'eats' greens and spits them out to spread luck
@@ -277,7 +277,7 @@ NARRATION: Jong Jumping: Leaping between high metal poles (Southern style)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -298,7 +298,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Manipulate a smaller lion mask while seated to focus on arm and eye movements · For children: A 'follow the leader' game where children mimic the lion's curiosity (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Fluid, moving through streets or around a central 'green' (lettuce)
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 120 bpm
@@ -337,10 +337,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: prep jump is just a little jump; straight up like a rocket; make sure your legs are in sync
-Common mistakes the studied teachers name: being out of sync and falling; pushing from the back or arms instead of legs; keeping legs back and risking kicking the partner
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror, overhead; tempo progression: slow → full
+Cues: prep jump is just a little jump; straight up like a rocket; make sure your legs are in sync; 1 2 3 4; r l r l r r l r l
+Common mistakes the studied teachers name: being out of sync and falling; pushing from the back or arms instead of legs; keeping legs back and risking kicking the partner; 鼓棒握法錯誤導致手很難整個舉起來
 
 Sources (8): https://en.wikipedia.org/wiki/Lion_dance; https://www.wikidata.org/wiki/Q713866; https://es.wikipedia.org/wiki/Danza_del_león; https://fr.wikipedia.org/wiki/Danse_du_lion; https://pt.wikipedia.org/wiki/Dança_do_leão; https://de.wikipedia.org/wiki/Löwentanz; https://archive.org/details/chinesepapercutscatalogue; https://archive.org/details/19870404program

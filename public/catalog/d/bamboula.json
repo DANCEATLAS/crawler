@@ -296,10 +296,91 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "JOWFsD-41aM",
+   "url": "https://www.youtube.com/watch?v=JOWFsD-41aM",
+   "title": "Bamboula Class with Allegra Christopher",
+   "channel": "DaraMonifah Cooper (DaraMonifah)",
+   "analysed_on": "2026-12-12",
+   "level": "mixed",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor addresses the class in a dance studio with live drummers present."
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "follow_along",
+     "note": "Students practice steps together following live drumming."
+    },
+    {
+     "t": "3:15",
+     "seconds": 195,
+     "segment": "other",
+     "note": "Instructor gives instructions for groups to take turns dancing."
+    },
+    {
+     "t": "3:33",
+     "seconds": 213,
+     "segment": "follow_along",
+     "note": "Students take turns dancing across the floor in groups to drum rhythms."
+    },
+    {
+     "t": "7:12",
+     "seconds": 432,
+     "segment": "recap",
+     "note": "Instructor explains when participants should enter the floor based on the music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Bamboula step",
+     "counts": "5-6-7-8",
+     "description": "Syncopated footwork and body movement danced to drum rhythms."
+    }
+   ],
+   "cues": [
+    "Welcome dance!",
+    "As much as you remember!",
+    "Let's go!"
+   ],
+   "teacher_style": "The instructor guides the class through rhythm practice and movement exploration while live drummers provide accompaniment. She demonstrates footwork and styling verbally and physically in front of the room.",
+   "distinctive_method": "Using live drummers in the studio to accompany the entire dance practice and group rotations.",
+   "what_works": [
+    "Live drumming provides clear musical cues.",
+    "Group turns allow participants to practice in a supportive setting."
+   ],
+   "what_hinders": [
+    "Minimal verbal breakdown of footwork mechanics."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Instructor stands at the front of the studio speaking to students while drummers play in the background.",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "iVQsnNzXXy0",
@@ -364,6 +445,6 @@
   "polished": false,
   "file": "episodes/bamboula.json"
  },
- "fingerprint": "a0460c8b694d854b",
- "updated": "2026-12-01"
+ "fingerprint": "64254e2df0adb5c8",
+ "updated": "2026-12-12"
 }

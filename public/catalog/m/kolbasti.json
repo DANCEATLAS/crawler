@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 4,
-  "missing": 25
+  "one_witness": 7,
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,7 +45,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Folklor Kültür ve Sanat, in a filmed lesson"
+   ],
+   "count": 2,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -54,7 +60,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Temel Figür 1",
+     "counts": "çift",
+     "teacher": "Folklor Kültür ve Sanat",
+     "lesson": "0uMNHXTAgCA"
+    },
+    {
+     "step": "Yürüme Figürü",
+     "counts": "1-2",
+     "teacher": "Folklor Kültür ve Sanat",
+     "lesson": "0uMNHXTAgCA"
+    },
+    {
+     "step": "Üçüncü Figür",
+     "counts": "1-2",
+     "teacher": "Folklor Kültür ve Sanat",
+     "lesson": "0uMNHXTAgCA"
+    }
+   ],
+   "witnesses": [
+    "the teacher Folklor Kültür ve Sanat, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -109,7 +138,16 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Çift",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -133,5 +171,5 @@
   "the_tradition_is_named": "Turkey, Trabzon",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-12"
 }

@@ -1,6 +1,6 @@
 # Frevo — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed)
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Hold a small umbrella in one hand for balance
 NARRATION: Execute rapid, syncopated leg movements in a semi-squatting position
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: the teacher does not use a formal counting scheme, but inste.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, but inste. The meter is 2/4.
 NARRATION: Rhythm pattern: Highly syncopated, binary marching rhythm with rapid brass flourishes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,7 +122,7 @@ NARRATION: Drill: Marching in place to a 2/4 beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform deep knee flexions (crouching) while maintaining the rhythm
@@ -130,7 +130,7 @@ NARRATION: Step 4: Incorporate high jumps or acrobatic leaps
 NARRATION: Drill: Holding the umbrella while shifting weight
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -149,7 +149,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair. · For children: Umbrella Relay: Pass the umbrella between legs while moving to the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but inste.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -180,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, but inste. The meter is 2/4.
 NARRATION: Rhythm pattern: Highly syncopated, binary marching rhythm with rapid brass flourishes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,7 +193,7 @@ NARRATION: Drill: Passing the umbrella under one leg while hopping
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbrella swing: Swinging the small umbrella and passing it hand-to-hand while executing steps
@@ -202,7 +202,7 @@ NARRATION: Drill: Rapid alternating kicks (tesoura)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -221,7 +221,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair. · For children: Umbrella Relay: Pass the umbrella between legs while moving to the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but inste.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Individualistic and improvisational within a moving street parade
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -252,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.
+NARRATION: Count: the teacher does not use a formal counting scheme, but inste. The meter is 2/4.
 NARRATION: Rhythm pattern: Highly syncopated, binary marching rhythm with rapid brass flourishes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -266,7 +266,7 @@ NARRATION: Drill: High jumps with mid-air leg tucks
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbrella swing: Swinging the small umbrella and passing it hand-to-hand while executing steps
@@ -275,7 +275,7 @@ NARRATION: Drill: Umbrella tosses and catches
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: the teacher does not use a formal counting scheme, but inste · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic foot tapping and umbrella arm movements while seated in a sturdy chair. · For children: Umbrella Relay: Pass the umbrella between legs while moving to the music. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: the teacher does not use a formal counting scheme, but inste.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Individualistic and improvisational within a moving street parade
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 150 bpm
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, mirror; tempo progression: full
-Cues: ponta de p; calcanhar; ponta; chute
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Counting: the teacher does not use a formal counting scheme, but inste
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
+Cues: ponta de p; calcanhar; ponta; chute; direita; esquerda
 
 Sources (7): https://en.wikipedia.org/wiki/Frevo; https://www.wikidata.org/wiki/Q1455932; https://pt.wikipedia.org/wiki/Frevo; https://es.wikipedia.org/wiki/Frevo; https://fr.wikipedia.org/wiki/Frevo; https://de.wikipedia.org/wiki/Frevo; https://ich.unesco.org/en/RL/00603

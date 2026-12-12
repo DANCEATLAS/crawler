@@ -1,0 +1,161 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Executing percussive heel taps (taconeado) in 6/8 metre in coordination with guitar rhythm.",
+          "source": "https://en.wikipedia.org/wiki/Zapateado_(Spain)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Gracious tapping and rapid heel strikes (taconeado) building from simple taps to complex percussive patterns.",
+      "formation_and_space": "Solo or featured percussive performance directly aligned with musicians.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Rapid percussive heel tapping demonstrating foot agility.",
+          "name": "Taconeado"
+        }
+      ],
+      "tempo_feel": "Lively, fast-paced, and highly rhythmic.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "Violin",
+        "Piano",
+        "Orchestra"
+      ],
+      "meter": "6/8",
+      "mood_keywords": [
+        "lively",
+        "virtuosic",
+        "percussive",
+        "gracious"
+      ],
+      "musical_form": "Repeated melodic theme building from simple taps to rapid complex footwork variations.",
+      "reference_recordings": [
+        {
+          "artist": "Paco de Lucía",
+          "title": "Percusión Flamenca"
+        },
+        {
+          "artist": "Sabicas",
+          "title": "Zapateado en Re"
+        },
+        {
+          "artist": "Pablo de Sarasate",
+          "title": "Zapateado, Op. 23, No. 2"
+        }
+      ],
+      "rhythm_pattern": "Lively movement marked on two beats, with the second beat strongly stressed.",
+      "sound_description": "A lively 6/8 acoustic soundscape led by percussive guitar tones or virtuosic violin, punctuated directly by the sharp, rhythmic foot tapping and heel clicks of the dancer.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Taconeado (heel tapping against the floor)",
+        "Simple foot taps matching clear guitar tones",
+        "Rapid percussive heel-toe accents on stressed second beats"
+      ],
+      "formation": "Solo dancer in direct rhythmic unison with guitarists",
+      "level_notes": "Requires high foot agility, precise timing, and control over heel and toe acoustic impacts.",
+      "rhythm": "6/8 metre, marked on two beats with a strong stress on the second beat"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "5c1f655c6a440458476a250454668c7ff840a1482b22ae68a0e3040066a02a01",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: posture, what_to_avoid",
+      "interaction: feedback_rules, social_formats, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact posture and arm positions (braceo) used during Spanish zapateado performance? Evidence needed: Video analysis of traditional Spanish flamenco zapateado performances."
+    ]
+  },
+  "id": "atlas:zapateado-spain",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Zapateado (Spain)",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "95a1aa75e58d8dc6",
+      "next_evidence": "Video analysis of traditional Spanish flamenco zapateado performances.",
+      "question": "What are the exact posture and arm positions (braceo) used during Spanish zapateado performance?",
+      "source": "https://en.wikipedia.org/wiki/Zapateado_(Spain)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile upper body parameters are not detailed in the text sources."
+    }
+  ],
+  "research_file": "research_results/zapateado-spain.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "zapateado-spain",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zapateado_(Spain)",
+    "https://www.wikidata.org/wiki/Q15623112",
+    "https://es.wikipedia.org/wiki/Zapateado_(España)",
+    "https://fr.wikipedia.org/wiki/Zapateado",
+    "https://it.wikipedia.org/wiki/Zapateado"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

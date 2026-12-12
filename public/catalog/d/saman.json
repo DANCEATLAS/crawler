@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "saman",
  "name": "Saman",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -12,7 +12,9 @@
   "name": "Saman",
   "country": "Indonesia",
   "country_code": "ID",
+  "flag_emoji": "🇮🇩",
   "region": "Aceh (Gayo)",
+  "family": "folk-circle",
   "era": "Roots attributed to 13th century; developed by Syekh Saman",
   "tagline": "Gayo seated dance of synchronized claps and Islamic verse",
   "profile": "The Saman is a seated dance of the Gayo people of Aceh province, Sumatra (UNESCO; Wikipedia). Boys and young men kneel in tight rows and clap their hands, slap their chests, thighs and the ground, click their fingers and sway and twist in time with a shifting rhythm, with no musical instruments. The sung verses - in the Gayo language - offer religious, romantic or humorous guidance and were historically a medium of Islamic preaching (dakwah) developed by Syekh Saman. A leader called the syekh directs the movements. Performances cement relationships between villages who invite each other to perform.",
@@ -21,7 +23,8 @@
    "Saman dance",
    "Tari Saman",
    "Saman Gayo",
-   "Thousand Hands dance"
+   "Thousand Hands dance",
+   "Dance of a thousand hands"
   ],
   "related": [
    "likok-pulo",
@@ -31,9 +34,15 @@
   ],
   "sources": [
    "https://ich.unesco.org/en/USL/saman-dance-00509",
-   "https://en.wikipedia.org/wiki/Saman_(dance)"
+   "https://en.wikipedia.org/wiki/Saman_(dance)",
+   "https://www.wikidata.org/wiki/Q2367252",
+   "https://es.wikipedia.org/wiki/Saman_(baile)",
+   "https://fr.wikipedia.org/wiki/Saman_(danse)",
+   "https://it.wikipedia.org/wiki/Saman_(danza)",
+   "https://ich.unesco.org/en/USL/00509"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Saman_(dance)",
+  "wikidata_qid": "Q2367252",
   "unesco": true,
   "hero_video_youtube_id": "NffM4mJ3Jd0",
   "video_stack": [
@@ -137,11 +146,439 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-12T03:20:39Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The Saman dance is a cornerstone of the cultural identity of the Gayo ethnic group, primarily located in Gayo Lues and Southeast Aceh. Its historical roots are tied to the 13th century, but it was significantly developed and refined by Syekh Saman, a prominent cleric who utilized the form as a vehicle for spreading Islamic teachings (dakwah). The dance is performed by a group of participants who sit in a single, dense line, often in a position similar to the Japanese seiza. Originally an exclusively male tradition performed by boys and young men, modern adaptations have seen the emergence of female troupes, though the core mechanics of the movement remain focused on the upper body and percussive interaction with the floor and the self.\n\nHow it is danced involves a sophisticated interplay of rhythm and physical coordination. Dancers begin in a seated position, often starting at a medium pace as a leader, known as the syekh, initiates the singing. The movements involve clapping hands, slapping the chest and thighs, clicking fingers, and swaying or twisting the torso and head. As the performance progresses, the tempo increases dramatically, requiring the dancers to maintain perfect unison or execute alternating patterns with precision. This 'thousand hands' effect is achieved through rigorous practice, as the dancers must respond to the shifting rhythms of the sung verses without the aid of melodic instruments. The lack of external instrumentation is a defining feature of the original Gayo Lues style, where the dancers themselves provide the entire percussive and vocal soundtrack.\n\nMusic and instruments in a traditional Saman performance are centered on the human voice and body. The lyrics, or syair, are typically in the Gayo language and cover a range of themes from religious guidance and cultural history to romantic or humorous anecdotes. While some modern variants or related Acehnese dances might incorporate the kendang drum, the purest form of Saman relies on the dancers' own strikes against their bodies and the ground to create a 'trepidante' or fast-paced rhythm. The leader sits in the center of the row, directing the flow of the verses and the speed of the movements, ensuring the group remains a single, homogeneous unit of motion.\n\nCostume and setting are vital to the ceremonial impact of the dance. Dancers wear black costumes elaborately embroidered with colorful Gayo motifs that represent nature and noble values. These performances are not merely entertainment but are staged for national and religious holidays, serving to strengthen ties between different village communities. When one village invites another to perform, it reinforces social bonds and shared heritage. However, the tradition faces modern challenges; UNESCO has noted that the high cost of these embroidered costumes and the migration of young people for education have contributed to a decline in informal transmission, placing the dance in a precarious state that requires active safeguarding efforts.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "description": "bali ubud danseur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/COLLECTIE_TROPENMUSEUM_Het_zogenaamde_Main_Thaman_te_Lokep_TMnr_10004908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a2/COLLECTIE_TROPENMUSEUM_Het_zogenaamde_Main_Thaman_te_Lokep_TMnr_10004908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 600,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Het_zogenaamde_Main_Thaman_te_Lokep_TMnr_10004908.jpg",
+    "description": "Negatief. Het zogenaamde Main Thaman te Lokep"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Semar_Kris_%28alt%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Semar_Kris_%28alt%29_2.jpg/1280px-Semar_Kris_%28alt%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1852,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Semar_Kris_(alt).jpg: Crisco 1492\nderivative work: Jbarta (talk) / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASemar_Kris_%28alt%29_2.jpg",
+    "description": "A gayaman-style kris, featuring Semar on the handle, floral etching on the sheathe, and a double naga design on the blade. It has thirteen curves, or kiluk.\nSizes\nSheathe: 40 centimetres (16 in) long through the middle, with the wooden guard being 17 centimetres (6.7 in) at its widest point. The sheathe proper tapers from 4.5 centimetres (1.8 in) to 3 centimetres (1.2 in) in width\nBlade: 36.5 cent"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Angklung_%282315119130%29.jpg/1280px-Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1417,
+    "height": 946,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "dicky satarman from bandung, indonesia / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAngklung_%282315119130%29.jpg",
+    "description": "Angklung."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Batik_pedalaman_-_sidha_drajat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Batik_pedalaman_-_sidha_drajat.JPG/1280px-Batik_pedalaman_-_sidha_drajat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3888,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Alteaven / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABatik_pedalaman_-_sidha_drajat.JPG",
+    "description": "Contemporary inland batik from Solo, Indonesia, with sidha drajat pattern."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Sea_Safari_VII%2C_Komodo%2C_2016_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sea_Safari_VII%2C_Komodo%2C_2016_%2804%29.jpg/1280px-Sea_Safari_VII%2C_Komodo%2C_2016_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4145,
+    "height": 2744,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Bahnfrend / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASea_Safari_VII%2C_Komodo%2C_2016_%2804%29.jpg",
+    "description": "Cruise ship Sea Safari VII anchored off Komodo island while her passengers explore the area."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kraton_Jogja-Gamelan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kraton_Jogja-Gamelan.jpg/1280px-Kraton_Jogja-Gamelan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "sbamueller / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKraton_Jogja-Gamelan.jpg",
+    "description": "Gamelan performance in Kraton Jogja"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "likok-pulo",
    "indang"
   ]
  },
- "fingerprint": "5a9fb146deb80040",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originated with the Gayo ethnic group in Aceh, Sumatra. It was developed by Syekh Saman, a cleric who used the performance as a method to spread Islam in the Gayo region. In 2011, it was recognized by UNESCO as Intangible Cultural Heritage in Need of Urgent Safeguarding.",
+   "how_it_is_danced": "Dancers sit in a tight row on their heels or kneeling. They perform synchronized movements including clapping, slapping their chests and thighs, clicking fingers, and swaying their bodies. The dance starts at a medium pace and accelerates to a very fast rhythm where all dancers must move in perfect unison.",
+   "music_and_instruments": "Traditional Saman is performed without musical instruments, relying on body percussion and singing. The dancers sing verses (syair) in the Gayo language. Some modern interpretations may include a kendang drum, but the core rhythm is generated by the dancers' strikes and voices.",
+   "costume_and_setting": "Dancers wear black costumes decorated with colorful Gayo embroidery symbolizing nature and values. Performances occur on stages or open areas during religious and national holidays, often as a social exchange between villages.",
+   "occasions_and_meaning": "Saman is used to celebrate important occasions and cement relationships between village groups. The movements symbolize the daily lives and natural environment of the Gayo people, while the lyrics provide moral and religious guidance.",
+   "notable_figures": "Syekh Saman is the central historical figure, credited with developing the dance into its current form for religious preaching. The 'syekh' or leader of a contemporary troupe continues this role by directing the rhythm and song.",
+   "regional_variants": "While originating in Gayo Lues, variants exist across Aceh, including Southeast Aceh and Southwest Aceh. Related but distinct forms include Ratoh Duek and Likok Pulo, which may use different instrumentation or gender compositions.",
+   "lineage": "Saman is a subclass of Indonesian dance and a primary cultural expression of the Gayo people. It has influenced various other Acehnese sitting dances and is now practiced widely across Indonesia in schools and universities."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Sit in seiza position (kneeling on heels) in a tight shoulder-to-shoulder line",
+    "Perform rhythmic hand claps in front of the chest",
+    "Alternating chest slaps and thigh slaps using both hands",
+    "Sway the torso left and right in synchronization with the row",
+    "Click fingers and slap the ground in front of the knees"
+   ],
+   "rhythm": "Accelerating tempo starting medium and reaching a fast, trepidant pace",
+   "formation": "A single, tightly packed horizontal line",
+   "level_notes": "Requires high endurance and extreme synchronization with neighbors."
+  },
+  "claims": [
+   {
+    "text": "Saman originated from the Gayo ethnic group in Aceh province.",
+    "source": "https://en.wikipedia.org/wiki/Saman_(dance)"
+   },
+   {
+    "text": "The dance was developed by Syekh Saman to spread Islam.",
+    "source": "https://en.wikipedia.org/wiki/Saman_(dance)"
+   },
+   {
+    "text": "Dancers perform in a seated position similar to seiza.",
+    "source": "https://en.wikipedia.org/wiki/Saman_(dance)"
+   },
+   {
+    "text": "The dance is characterized by body percussion and no instruments.",
+    "source": "https://fr.wikipedia.org/wiki/Saman_(danse)"
+   },
+   {
+    "text": "The dance involves swaying and twisting the upper body.",
+    "source": "https://ich.unesco.org/en/USL/00509"
+   },
+   {
+    "text": "Transmission is decreasing as elders age without successors.",
+    "source": "https://ich.unesco.org/en/USL/00509"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 6,
+   "rate": 0.857
+  },
+  "images": [
+   {
+    "title": "File:Bali-Danse 0710a.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bali-Danse_0710a.jpg/1280px-Bali-Danse_0710a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3504,
+    "height": 2336,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Yves Picq http://veton.picq.fr",
+    "description": "bali ubud danseur",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABali-Danse_0710a.jpg",
+    "attribution": "Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Balafon Jamie.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 690,
+    "height": 1038,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jamie Price",
+    "description": "And more love.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:COLLECTIE TROPENMUSEUM Het zogenaamde Main Thaman te Lokep TMnr 10004908.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/COLLECTIE_TROPENMUSEUM_Het_zogenaamde_Main_Thaman_te_Lokep_TMnr_10004908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a2/COLLECTIE_TROPENMUSEUM_Het_zogenaamde_Main_Thaman_te_Lokep_TMnr_10004908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 700,
+    "height": 600,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Unknown authorUnknown author",
+    "description": "Negatief. Het zogenaamde Main Thaman te Lokep",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACOLLECTIE_TROPENMUSEUM_Het_zogenaamde_Main_Thaman_te_Lokep_TMnr_10004908.jpg",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Semar Kris (alt) 2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Semar_Kris_%28alt%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Semar_Kris_%28alt%29_2.jpg/1280px-Semar_Kris_%28alt%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3000,
+    "height": 1852,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Semar_Kris_(alt).jpg: Crisco 1492\nderivative work: Jbarta (talk)",
+    "description": "A gayaman-style kris, featuring Semar on the handle, floral etching on the sheathe, and a double naga design on the blade. It has thirteen curves, or kiluk.\nSizes\nSheathe: 40 centimetres (16 in) long through the middle, with the wooden guard being 17 centimetres (6.7 in) at its widest point. The sheathe proper tapers from 4.5 centimetres (1.8 in) to 3 centimetres (1.2 in) in width\nBlade: 36.5 cent",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASemar_Kris_%28alt%29_2.jpg",
+    "attribution": "Semar_Kris_(alt).jpg: Crisco 1492\nderivative work: Jbarta (talk) / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Angklung (2315119130).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Angklung_%282315119130%29.jpg/1280px-Angklung_%282315119130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1417,
+    "height": 946,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "dicky satarman from bandung, indonesia",
+    "description": "Angklung.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAngklung_%282315119130%29.jpg",
+    "attribution": "dicky satarman from bandung, indonesia / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Batik pedalaman - sidha drajat.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Batik_pedalaman_-_sidha_drajat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Batik_pedalaman_-_sidha_drajat.JPG/1280px-Batik_pedalaman_-_sidha_drajat.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3888,
+    "height": 2592,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Alteaven",
+    "description": "Contemporary inland batik from Solo, Indonesia, with sidha drajat pattern.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABatik_pedalaman_-_sidha_drajat.JPG",
+    "attribution": "Alteaven / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Sea Safari VII, Komodo, 2016 (04).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Sea_Safari_VII%2C_Komodo%2C_2016_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sea_Safari_VII%2C_Komodo%2C_2016_%2804%29.jpg/1280px-Sea_Safari_VII%2C_Komodo%2C_2016_%2804%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4145,
+    "height": 2744,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Bahnfrend",
+    "description": "Cruise ship Sea Safari VII anchored off Komodo island while her passengers explore the area.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASea_Safari_VII%2C_Komodo%2C_2016_%2804%29.jpg",
+    "attribution": "Bahnfrend / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Kraton Jogja-Gamelan.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kraton_Jogja-Gamelan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kraton_Jogja-Gamelan.jpg/1280px-Kraton_Jogja-Gamelan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4000,
+    "height": 3000,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "sbamueller",
+    "description": "Gamelan performance in Kraton Jogja",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKraton_Jogja-Gamelan.jpg",
+    "attribution": "sbamueller / Wikimedia Commons / CC BY-SA 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific musical notation for the shifting rhythms is not provided in the text sources.",
+   "Detailed breakdown of the 'alternating moves of opposing dancers' mentioned by UNESCO is not described."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "Starts at ~80 BPM and accelerates to over 160 BPM",
+   "meter": "4/4 or 2/4",
+   "rhythm_pattern": "Rapid, syncopated body percussion strikes",
+   "instruments": [
+    "Body percussion",
+    "Human voice"
+   ],
+   "vocal_style": "Choral singing of verses (syair) led by a soloist (syekh)",
+   "musical_form": "Call and response between leader and group with accelerating sections",
+   "mood_keywords": [
+    "energetic",
+    "synchronized",
+    "spiritual",
+    "communal"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Saman Dance",
+     "artist": "Indonesia Students' Group in University of Malaya"
+    }
+   ],
+   "sound_description": "A percussive soundscape created entirely by the human body, featuring sharp claps, hollow chest thumps, and rhythmic chanting in the Gayo language."
+  },
+  "movement_profile": {
+   "posture": "Kneeling or sitting on heels (seiza-like), upright torso",
+   "footwork": "Static seated position; no footwork described in sources",
+   "arms_and_hands": "Clapping, finger clicking, and striking the chest and thighs",
+   "hips_and_torso": "Swaying, twisting, and bending the upper body in unison",
+   "formation_and_space": "Tight horizontal line, shoulder-to-shoulder",
+   "partnering": "None; group synchronization only",
+   "tempo_feel": "Starts steady and builds to an intense, rapid-fire speed",
+   "signature_moves": [
+    {
+     "name": "Thousand Hands",
+     "description": "Rapidly alternating arm movements that create a visual ripple effect across the line"
+    }
+   ],
+   "levels_and_jumps": "Low level (seated); no jumps",
+   "difficulty": "advanced",
+   "what_to_avoid": "Breaking the line's synchronization; moving out of time with the syekh's lead"
+  },
+  "episode_brief": {
+   "title_hook": "The Human Drum: The Thousand Hands of Aceh",
+   "logline": "Discover how a 13th-century Islamic cleric transformed a seated line of dancers into a high-speed percussive machine that cements village bonds.",
+   "beats": [
+    "The camera pans across a line of 15 men in black and gold, sitting in total silence.",
+    "The Syekh begins a low, melodic chant in the Gayo language.",
+    "The first claps ring out—slow, deliberate, and perfectly unified.",
+    "The tempo shifts; hands move from chest to thighs in a blurring rhythm.",
+    "Close-up on the intricate embroidery of the costumes as the dancers sway like a single organism.",
+    "The climax: the 'thousand hands' effect at maximum speed.",
+    "The sudden, silent stop as the dancers exit the stage."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Foundation",
+     "goal": "Master the seated posture and basic clap",
+     "drills": [
+      "Seiza sitting endurance (3 minutes)",
+      "Synchronized chest-clap-thigh sequence at 60 BPM",
+      "Eye contact with the 'syekh' while maintaining rhythm"
+     ]
+    },
+    {
+     "level": "The Ripple",
+     "goal": "Introduce torso swaying and alternating patterns",
+     "drills": [
+      "Left-right torso sway in 4 counts",
+      "Alternating chest slaps (Left hand, then Right hand)",
+      "Coordinated finger clicks on the off-beat"
+     ]
+    },
+    {
+     "level": "The Acceleration",
+     "goal": "Execute the full sequence at high speed",
+     "drills": [
+      "Tempo ramp-up from 80 to 140 BPM",
+      "Ground-slap integration without losing posture",
+      "Full 5-minute endurance run with the group"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Tight horizontal lines",
+    "Colorful Gayo embroidery on black fabric",
+    "Blurred hands against chests",
+    "Sweat and focused facial expressions"
+   ],
+   "instructor_persona": "A respected Gayo elder or 'syekh' who emphasizes discipline and communal harmony.",
+   "music_cue": "A solo vocal start that transitions into a rapid-fire body percussion ensemble."
+  },
+  "connections": [
+   {
+    "name": "Ratoh Duek",
+    "relation": "variant",
+    "note": "A similar Acehnese sitting dance often performed by women, sometimes confused with Saman."
+   },
+   {
+    "name": "Likok Pulo",
+    "relation": "sibling",
+    "note": "Another Acehnese dance involving seated rhythmic movements."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform in a standard chair to avoid knee strain from the seiza position.",
+    "standing_version": "Not recommended as the dance is fundamentally seated.",
+    "tempo_and_range": "Maintain a constant medium tempo; reduce the force of chest slaps.",
+    "counts": "Simple 1-2-3-4 patterns without acceleration.",
+    "avoid": [
+     "Rapid torso twisting",
+     "Deep kneeling",
+     "High-speed acceleration"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where children mimic the syekh's claps.",
+    "duration_minutes": "5",
+    "counts": "Basic 4-count rhythms.",
+    "avoid": [
+     "Complex alternating patterns",
+     "Extended periods of kneeling"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-12T03:20:39Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/saman.json"
+ },
+ "fingerprint": "40e704a948d0f7b6",
+ "updated": "2026-12-12"
 }

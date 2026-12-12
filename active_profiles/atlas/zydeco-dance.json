@@ -1,0 +1,145 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Jumping",
+          "Excessive hip wiggling"
+        ],
+        "counts": "Counts 1 through 8 in two 4-beat sections (SPSS SPSS).",
+        "duration_minutes": "15",
+        "game_version": "Call out 'Eat a beat!' on counts 2 and 6 for dancers to add a silly toe tap or heel tap while keeping their upper body still."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Sudden foot twists",
+          "Deep knee drops"
+        ],
+        "counts": "Counts 1-2 (slow weight shift), 3 (quick shift), 4 (quick shift), mirrored on 5-8.",
+        "seated_version": "Perform the 8-beat rhythm while seated, shifting weight between left and right thighs on counts 1-4 and 5-8, tapping toes on counts 2 and 6.",
+        "standing_version": "Execute small weight transfers in place with hand support on a chair, keeping upper body steady.",
+        "tempo_and_range": "Slower tempo with reduced lateral travel distance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Basic 8-beat weight transfer pattern (slow, quick, quick).",
+          "source": "https://en.wikipedia.org/wiki/Zydeco_(dance)"
+        },
+        {
+          "description": "Executing eat-a-beat fill-in accents on counts 2 and 6.",
+          "source": "https://en.wikipedia.org/wiki/Zydeco_(dance)"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Partner social dance with leader and follower roles in closed or open position, moving laterally or rotating.",
+          "source": "https://en.wikipedia.org/wiki/Zydeco_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "Small sidewise steps, shuffles in place, weight transfers, and fill-in accents such as kicks, toe/heel taps, flicks, brushes, or foot twists.",
+      "formation_and_space": "Partnered formation moving sideways or rotating in clockwise or counterclockwise directions.",
+      "hips_and_torso": "Steady upper body with no hip swinging or wiggling.",
+      "levels_and_jumps": "Low level with knee bends and dropped hips; no jumping.",
+      "partnering": "Leader guides weight changes; follower usually mirrors the leader but can execute independent improvised variations.",
+      "posture": "Grounded and down-directed posture with a relatively steady upper body.",
+      "signature_moves": [
+        {
+          "description": "A fill-in movement on count 2 or 6 using kicks, toe/heel taps, flicks, brushes, or foot twists.",
+          "name": "Eat-a-beat"
+        }
+      ],
+      "tempo_feel": "Lively and grounded with strong downward pulse.",
+      "what_to_avoid": "Avoid hip swinging, wiggling, upward bouncing, or jumping."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "4/4",
+      "mood_keywords": [
+        "lively",
+        "syncopated",
+        "energetic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Heavily syncopated rhythm with strong accents on the second and sixth beats of an 8-count phrase.",
+      "sound_description": "Lively, heavily syncopated music featuring strong rhythmic accents on counts 2 and 6.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Leader transfers weight onto the left foot for counts 1-2 (slow).",
+        "Leader shifts weight onto the right foot on count 3 (quick).",
+        "Leader shifts weight back onto the left foot on count 4 (quick).",
+        "Leader transfers weight onto the right foot for counts 5-6 (slow).",
+        "Leader shifts weight onto the left foot on count 7 (quick).",
+        "Leader shifts weight back onto the right foot on count 8 (quick)."
+      ],
+      "formation": "Partner dance executed face-to-face in social or performance settings.",
+      "level_notes": "Beginners focus on weight transfers and maintaining steady posture; intermediate dancers add 'eat-a-beat' taps, kicks, knee bends, and rotational turns.",
+      "rhythm": "8-beat cycle (slow, quick, quick pattern) with accents on beats 2 and 6."
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "d563843c3b323e280e3c21c08f4d3b28a7e7c1be546d1ca331a08e6af41b8bff",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:zydeco-dance",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Zydeco (dance)",
+  "open_questions": [],
+  "research_file": "research_results/zydeco-dance.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "zydeco-dance",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Zydeco_(dance)",
+    "https://www.wikidata.org/wiki/Q8075739"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

@@ -1,13 +1,127 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Sensual themes",
+          "Close chest-to-chest contact",
+          "Complex syncopations"
+        ],
+        "counts": "Simple 1-2-3-mark counts.",
+        "duration_minutes": "15",
+        "game_version": "A 'follow the leader' walking game where children must stop and 'mark' the floor when the music pauses."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Tight pivots",
+          "Deep weight shifts",
+          "Prolonged close embrace if balance is an issue"
+        ],
+        "counts": "Stick to a simple 1-2-3-4 walking count.",
+        "seated_version": "Focus on rhythmic torso swaying and arm styling while seated; use the 4/4 beat for foot tapping.",
+        "standing_version": "Reduce the closeness of the embrace for better balance; focus on the basic 'passada' walk without complex turns.",
+        "tempo_and_range": "Use slower tracks; limit hip rotations to avoid strain on the lower back."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Upper body must remain stable; excessive arm movement is a common error.",
+          "source": "https://es.wikipedia.org/wiki/Kizomba"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "The Basic Passada (The Walk)",
+          "source": "https://fr.wikipedia.org/wiki/Kizomba"
+        },
+        {
+          "description": "The Marqua (The Mark)",
+          "source": "https://fr.wikipedia.org/wiki/Kizomba"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to maintain a steady 4/4 walking rhythm with a partner.",
+          "source": "https://pt.wikipedia.org/wiki/Kizomba"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Close-embrace partner dance in a social 'kizombada' or party setting.",
+          "source": "https://en.wikipedia.org/wiki/Kizomba"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Leader's right hand on the follower's shoulder blade; follower's left arm around the leader's neck; other hands joined at chest level.",
+      "difficulty": "intermediate",
+      "footwork": "Grounded walking steps (passada) with frequent 'marqua' (marks) where feet close without weight transfer.",
+      "formation_and_space": "Linear or circular travel around the dance floor in a counter-clockwise direction.",
+      "hips_and_torso": "Subtle hip rotations (Ginga/Banga) coordinated between partners; torso provides the primary lead.",
+      "levels_and_jumps": "No jumps; movement stays low to the ground.",
+      "partnering": "Close embrace with chest-to-chest connection; synchronization is the primary goal.",
+      "posture": "Upright but relaxed; the torso remains relatively fixed while the lower body is fluid.",
+      "signature_moves": [
+        {
+          "description": "A rhythmic hip movement for women, often described as drawing a figure-8.",
+          "name": "Ginga"
+        },
+        {
+          "description": "A stylized, rhythmic walk for men with emphasized hip and body attitude.",
+          "name": "Banga"
+        }
+      ],
+      "tempo_feel": "Slow, smooth, and 'heavy' (grounded).",
+      "what_to_avoid": "Avoid rigidity in the upper body; do not use excessive arm tension for leading."
+    },
+    "music_profile": {
+      "instruments": [
+        "Bass guitar",
+        "Synthesizer",
+        "Drum machine",
+        "Electronic percussion",
+        "Surdo (bass drum)"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Sensual",
+        "Romantic",
+        "Insistent",
+        "Smooth"
+      ],
+      "musical_form": "Verse-chorus structure with instrumental bridges where the heavy beat may drop out.",
+      "reference_recordings": [
+        {
+          "artist": "Eduardo Paim",
+          "title": "Luanda, Minha Banda"
+        },
+        {
+          "artist": "Anselmo Ralph",
+          "title": "Não Me Toca"
+        }
+      ],
+      "rhythm_pattern": "Strong beat on 1, followed by two quick syncopated beats and a fourth softer beat.",
+      "sound_description": "A slow, heavy-bass driven rhythm with a steady 4/4 pulse. It features electronic textures and romantic melodies, creating a sound that is more sensuous and less frantic than its parent genre, semba.",
+      "tempo_bpm": "90",
+      "vocal_style": "Romantic, smooth, predominantly in Portuguese."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Two-step: Step to the side, then close the feet with a 'marqua' (mark).",
+        "Three-step: Step to the side, return to center, and mark.",
+        "Saida: The leader steps out of the line of dance to let the follower pass.",
+        "Virgula: A sequence of quarter turns with a syncopated mark in the middle.",
+        "Tarraxa: Rhythmic hip pulsing in place without walking steps."
+      ],
+      "formation": "Closed partner embrace, chest-to-chest or slightly offset.",
+      "level_notes": "Beginners focus on the 'passada' (walking) and maintaining a soft, connected frame before attempting complex syncopations.",
+      "rhythm": "4/4 time with a heavy downbeat and syncopated electronic percussion."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "61a26b8d3f36aa12bca3bd707d8374304e49c85114c8d7f789cb6ab2a9862c06",
+  "fingerprint": "929c03f50b256facbe96cd6adb67fa08351b0b4c970338aa1547018204cb3a73",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +129,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: What are the specific technical differences between 'Passada' and 'Tarraxinha' as described by Angolan masters? Evidence needed: https://es.wikipedia.org/wiki/Kizomba"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +144,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Can we obtain footage of 'Kizomba Na Rua' in Luanda to show the dance in its original social context? Evidence needed: https://en.wikipedia.org/wiki/Kizomba"
     ]
   },
   "id": "atlas:kizomba",
@@ -44,8 +156,27 @@
   ],
   "music_options": [],
   "name": "Kizomba",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "e1a02d9ac8935742",
+      "next_evidence": "https://es.wikipedia.org/wiki/Kizomba",
+      "question": "What are the specific technical differences between 'Passada' and 'Tarraxinha' as described by Angolan masters?",
+      "source": "https://es.wikipedia.org/wiki/Kizomba",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish between walking-based and stationary-based movements in a curriculum."
+    },
+    {
+      "domain": "video",
+      "id": "2f0058bf9524cc1d",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kizomba",
+      "question": "Can we obtain footage of 'Kizomba Na Rua' in Luanda to show the dance in its original social context?",
+      "source": "https://en.wikipedia.org/wiki/Kizomba",
+      "status": "candidate_unreviewed",
+      "why_needed": "To avoid the 'studio-only' stereotype and show the dance as a living community practice."
+    }
+  ],
+  "research_file": "research_results/kizomba.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,7 +188,11 @@
   "slug": "kizomba",
   "sources": [
     "https://en.wikipedia.org/wiki/Kizomba",
-    "https://angola.org/kizomba-roots/"
+    "https://www.wikidata.org/wiki/Q1597549",
+    "https://pt.wikipedia.org/wiki/Kizomba",
+    "https://es.wikipedia.org/wiki/Kizomba",
+    "https://fr.wikipedia.org/wiki/Kizomba",
+    "https://de.wikipedia.org/wiki/Kizomba"
   ],
   "state": "researching",
   "video_evidence": [

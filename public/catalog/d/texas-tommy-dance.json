@@ -67,6 +67,22 @@
   ],
   "movie_ready": true,
   "tradition_status": "historical",
+  "tutorials": [
+   {
+    "youtube_id": "N7RzWwENXwc",
+    "title": "Michael and Evita teach The Texas Tommy - Lindy Hop/Swing Dance Moves",
+    "channel": "Syncopated City",
+    "level": "general",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Thank you so much for these lovely details. I love your teaching styles, beautiful dances and voices.",
+     "So clear!!! !❤❤❤🌸🌸🌸"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "lindy-hop",
    "cakewalk",
@@ -281,7 +297,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -291,13 +307,111 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "N7RzWwENXwc",
+   "url": "https://www.youtube.com/watch?v=N7RzWwENXwc",
+   "title": "Michael and Evita teach The Texas Tommy - Lindy Hop/Swing Dance Moves",
+   "channel": "Syncopated City",
+   "analysed_on": "2026-12-12",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-and-4-5-6-7-and-8",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Instructors introduce the Texas Tommy."
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "breakdown",
+     "note": "Demonstration and breakdown of the basic Texas Tommy outside turn with hand placement."
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of wrist and hand connection technique."
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "full_demo",
+     "note": "Demonstrating the full move with counts."
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "mistakes",
+     "note": "Addressing common misconceptions about hand catching and tension."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Texas Tommy Turn",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "An outside turn where the leader places the follower's hand behind her back and unwinds her."
+    }
+   ],
+   "cues": [
+    "Long, long and low",
+    "Flick the wrist",
+    "Connect underneath the wrist"
+   ],
+   "images": [
+    "Thumb points down as if saying boo"
+   ],
+   "common_mistakes": [
+    "Trying to put the hand behind the back too early or into a standard handshake position"
+   ],
+   "safety": [
+    "Keep shoulders low and relaxed"
+   ],
+   "teacher_style": "The instructors teach in a collaborative, conversational style, alternating between demonstrating full figures and breaking down technique step by step. They combine demonstration with verbal explanations of body mechanics and connection.",
+   "distinctive_method": "Using close-up inserts of hand connections while explaining tactile cues like thumb direction and wrist positioning.",
+   "what_works": [
+    "Close-up insert shots of hand connections make intricate holds clear",
+    "Clear distinction between leader and follower roles"
+   ],
+   "what_hinders": [
+    "Fast transitions without verbal count prompts during some demonstrations"
+   ],
+   "evidence": [
+    {
+     "start_s": 14,
+     "end_s": 27,
+     "topic": "movement",
+     "observation": "Instructors demonstrate the Texas Tommy turning pattern in front of a white wall.",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer nuances",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 44,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "Close-up insert shot focusing on hand and wrist grip mechanics behind the back.",
+     "viewpoint": "side",
+     "cannot_infer": "full body posture",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -307,6 +421,6 @@
   "polished": false,
   "file": "episodes/texas-tommy-dance.json"
  },
- "fingerprint": "56ea7d7df6037b4a",
- "updated": "2026-12-11"
+ "fingerprint": "7d74aaab56971d16",
+ "updated": "2026-12-12"
 }

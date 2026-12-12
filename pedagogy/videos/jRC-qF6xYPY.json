@@ -1,0 +1,185 @@
+{
+ "youtube_id": "jRC-qF6xYPY",
+ "slug": "kete-akan",
+ "dance": "Kete",
+ "title": "Kete, Adowa and fontomfrom dance tutorials by Nana Boateng",
+ "channel": "Prince Agyenim Boateng ",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-12T03:48:16Z",
+ "url": "https://www.youtube.com/watch?v=jRC-qF6xYPY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher explains the cultural context and meaning of the dance before demonstrating the steps. He uses a combination of verbal instruction and physical demonstration to guide the student through the movements.",
+  "language": "Twi",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces himself and the dance."
+   },
+   {
+    "t": "0:52",
+    "segment": "context",
+    "note": "The teacher explains the cultural significance of the dance."
+   },
+   {
+    "t": "1:37",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the steps of the dance."
+   },
+   {
+    "t": "4:18",
+    "segment": "music_practice",
+    "note": "The teacher practices the steps with the music."
+   }
+  ],
+  "counting_scheme": "right-left",
+  "cues": [
+   "right",
+   "left"
+  ],
+  "metaphors": [
+   "The teacher compares the movement to the sound of a bell."
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "The teacher mentions that students often forget to move their hands."
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic step",
+    "counts": "right-left",
+    "description": "A simple step that involves moving the feet from side to side."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher's clear and concise explanations make the steps easy to follow."
+   ],
+   "what_hinders": [
+    "The lack of a mirror view makes it difficult to see the steps from all angles."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:58",
+    "text": "Asakyere, as the name implies, is a dance that is performed with grace and elegance."
+   },
+   {
+    "t": "1:38",
+    "text": "The basic step is simple, but it requires focus and attention to detail."
+   },
+   {
+    "t": "4:19",
+    "text": "Practice the steps slowly and gradually increase the tempo as you become more comfortable."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher is standing in front of a drum and explaining the dance.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 52,
+    "end_s": 60,
+    "topic": "teaching",
+    "observation": "The teacher is explaining the cultural significance of the dance.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 137,
+    "end_s": 145,
+    "topic": "movement",
+    "observation": "The teacher is demonstrating the basic step of the dance.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 418,
+    "end_s": 425,
+    "topic": "movement",
+    "observation": "The teacher is practicing the steps with the music.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a combination of verbal instruction and physical demonstration to guide the student through the movements."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-12T03:55:59Z",
+  "window": {
+   "start_s": 77,
+   "end_s": 557,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "right-left",
+    "steps": [
+     {
+      "t": "4:18",
+      "name": "Right-left step",
+      "counts": "",
+      "feet": "Step right foot to the right, then left foot to the left, alternating",
+      "body": "Arms are held out to the sides, slightly bent, with palms facing forward and fingers spread"
+     }
+    ],
+    "pattern": "The basic pattern is a continuous, rhythmic side-to-side step, alternating right and left, with the arms held in a fixed position.",
+    "cannot_tell": "The exact tempo of the music and the specific cultural context of the hand movements.",
+    "model": "gemini-3.1-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "k-k-k-k",
+    "steps": [
+     {
+      "t": "4:18",
+      "name": "Basic step with bell",
+      "counts": "",
+      "feet": "stepping right, then left, alternating",
+      "body": "arms swinging naturally with the step"
+     }
+    ],
+    "pattern": "The steps are combined into a basic continuous alternating pattern to the rhythm of the bell.",
+    "cannot_tell": "language spoken, exact step names in local language",
+    "model": "gemini-3.5-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

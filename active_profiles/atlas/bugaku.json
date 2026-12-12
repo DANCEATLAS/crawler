@@ -1,13 +1,68 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Slow, precise, and regal",
+      "formation_and_space": "Performed on a square platform, usually 5.5m to 6 yards on each side",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Primarily upright and grounded; no jumps described",
+      "partnering": "Can be performed as paired dances (tsugaimai)",
+      "posture": "Refined and majestic, often compared to a tree swaying in a cool breeze",
+      "signature_moves": [
+        {
+          "description": "A set-piece depicting two dragons in play",
+          "name": "Dragon frolicking"
+        },
+        {
+          "description": "A posture metaphor where the dancer sways like a tree in a cool breeze",
+          "name": "Tree in the breeze"
+        }
+      ],
+      "tempo_feel": "Extremely slow and solemn",
+      "what_to_avoid": "Avoid erratic or fast movements; the dance requires total mental and physical focus"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "majestic",
+        "solemn",
+        "ancient",
+        "precise"
+      ],
+      "musical_form": "Divided into tōgaku (Chinese style) and komagaku (Korean style)",
+      "reference_recordings": [],
+      "rhythm_pattern": "Cyclical and repetitive",
+      "sound_description": "The music, known as gagaku, is the oldest surviving court music in the world, characterized by a slow, cyclical structure that mirrors the dancers' movements.",
+      "tempo_bpm": "Very slow",
+      "vocal_style": "Utaimono (vocal repertoire) exists within gagaku, but bugaku is primarily instrumental accompaniment"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Enter the square platform (5.5m x 5.5m)",
+        "Assume a refined, upright posture based on natural metaphors",
+        "Execute slow, majestic steps with precise foot placement",
+        "Perform cyclical arm gestures corresponding to the gagaku rhythm",
+        "Repeat the movement pattern as dictated by the specific dance score"
+      ],
+      "formation": "Square platform (5.5m to 6 yards)",
+      "level_notes": "Requires extreme patience and mental focus; traditionally taught through hereditary lineages.",
+      "rhythm": "Cyclical and repetitive, synchronized with gagaku court music"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "711959e322f1f6520f3fd321f4196f168e4c8a414686afc26a3d21e411cf4483",
+  "fingerprint": "294aa956902aaf44b6ff2c0b56334b3c31b2c885fba597640e6d53ca7b84c7cf",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +70,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific names of the instruments used in the tōgaku vs komagaku ensembles? Evidence needed: https://fr.wikipedia.org/wiki/Bugaku"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +88,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand gestures (mudra-like) used in the 'two dragons' dance? Evidence needed: https://en.wikipedia.org/wiki/Bugaku"
     ]
   },
   "id": "atlas:bugaku",
@@ -45,8 +100,27 @@
   ],
   "music_options": [],
   "name": "Bugaku",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "36baa0d1a45441db",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bugaku",
+      "question": "What are the specific hand gestures (mudra-like) used in the 'two dragons' dance?",
+      "source": "https://en.wikipedia.org/wiki/Bugaku",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention the dance but not the specific hand positions required for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "358e9b8bd1b7c492",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Bugaku",
+      "question": "What are the specific names of the instruments used in the tōgaku vs komagaku ensembles?",
+      "source": "https://fr.wikipedia.org/wiki/Bugaku",
+      "status": "candidate_unreviewed",
+      "why_needed": "The music profile requires specific instruments to allow a composer to recreate the sound."
+    }
+  ],
+  "research_file": "research_results/bugaku.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +132,11 @@
   "slug": "bugaku",
   "sources": [
     "https://en.wikipedia.org/wiki/Bugaku",
-    "https://www.britannica.com/art/bugaku-Japanese-dance"
+    "https://www.wikidata.org/wiki/Q282337",
+    "https://fr.wikipedia.org/wiki/Bugaku",
+    "https://it.wikipedia.org/wiki/Bugaku",
+    "https://ich.unesco.org/en/RL/00275"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

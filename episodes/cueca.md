@@ -1,8 +1,8 @@
 # Cueca — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.5 · 6/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable folkloric dance instructor rooted in traditional Chilean cueca styling.
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Approaching partner and offering arm
 NARRATION: Walking around the room facing each other
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count it: 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 or 3/4 compound meter.
+NARRATION: Count: 1-2-3. The meter is 6/8 or 3/4 compound meter.
 NARRATION: Rhythm pattern: Ternary rhythm with handclaps on beats two and three, accompanied by guitar slaps on string rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -125,7 +125,7 @@ NARRATION: Drill: Holding and twirling the handkerchief in the right hand
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tracing circular figures with turns and half-turns using a handkerchief
@@ -133,7 +133,7 @@ NARRATION: Step 4: Finishing with the man kneeling and the woman placing her foo
 NARRATION: Drill: Walking in semi-circles facing a partner
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,14 +145,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: pañuelo muy adelante y muy atrás
+NARRATION: Teachers of this dance warn against: pañuelo muy abajo ni muy arriba
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -182,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 or 3/4 compound meter.
+NARRATION: Count: 1-2-3. The meter is 6/8 or 3/4 compound meter.
 NARRATION: Rhythm pattern: Ternary rhythm with handclaps on beats two and three, accompanied by guitar slaps on string rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -197,7 +198,7 @@ NARRATION: Drill: Executing half-turns on the ternary beat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tracing circular figures with turns and half-turns using a handkerchief
@@ -207,7 +208,7 @@ NARRATION: Drill: Matching footwork to the guitar slap rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -219,14 +220,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: pañuelo muy adelante y muy atrás
+NARRATION: Teachers of this dance warn against: pañuelo muy abajo ni muy arriba
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Loose couple formation tracing circular figures and semi-circles facing one another
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -256,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8 or 3/4 compound meter.
+NARRATION: Count: 1-2-3. The meter is 6/8 or 3/4 compound meter.
 NARRATION: Rhythm pattern: Ternary rhythm with handclaps on beats two and three, accompanied by guitar slaps on string rhythm.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,7 +273,7 @@ NARRATION: Drill: Executing the final kneeling pose and foot placement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Handkerchief Courtship Flourish: Tracing circular patterns and half-turns with a white handkerchief while circling the partner, ending with a kneeling pose.
@@ -279,7 +281,7 @@ NARRATION: Drill: Adapting style for regional variations like Cuyan or northern 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,14 +292,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: pañuelo muy adelante y muy atrás
+NARRATION: Teachers of this dance warn against: pañuelo muy abajo ni muy arriba
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated handkerchief waving and upper body tracing to the 6/8 rhythm · For children: Partner handkerchief-tag and circular follow-the-leader game mimicking animal courtship (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Loose couple formation tracing circular figures and semi-circles facing one another
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -336,9 +339,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, overhead, side; tempo progression: full
-Cues: vuelta; floreo; escobilla'o; zapateo; paseo
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3
+Demonstration: views used by most teachers: front, mirror, overhead; tempo progression: slow → half → full
+Cues: un dos tres un dos tres; de menor a mayor; con desplazamiento; vuelta; floreo; escobilla'o; zapateo; paseo
+Common mistakes the studied teachers name: pañuelo muy adelante y muy atrás; pañuelo muy abajo ni muy arriba
 
 Sources (6): https://en.wikipedia.org/wiki/Cueca; https://www.wikidata.org/wiki/Q766240; https://es.wikipedia.org/wiki/Cueca; https://fr.wikipedia.org/wiki/Cueca; https://pt.wikipedia.org/wiki/Cueca_(dança); https://de.wikipedia.org/wiki/Cueca

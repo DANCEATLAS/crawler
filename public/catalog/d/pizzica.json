@@ -151,6 +151,17 @@
     "ratio": 0.5,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "7VFVkP_5vns",
+    "title": "#Pizzica #Pizzica step by step with my children Daniel.",
+    "channel": "Iljazi Family Balkan Sound ",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -514,6 +525,107 @@
    }
   },
   {
+   "youtube_id": "qpxK-gpUq0U",
+   "url": "https://www.youtube.com/watch?v=qpxK-gpUq0U",
+   "title": "Lezione di prova: La pizzica | The Real Italia",
+   "channel": "The Real Italia",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Italian",
+   "counting_scheme": "2-3",
+   "parts": [
+    {
+     "t": "0:46",
+     "seconds": 46,
+     "segment": "intro",
+     "note": "Host introduces the segment and the guests from the band."
+    },
+    {
+     "t": "1:37",
+     "seconds": 97,
+     "segment": "context",
+     "note": "Instructor explains the origin of pizzica and the purpose of the lesson."
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "breakdown",
+     "note": "Instructor introduces the base rhythm and footwork steps with tambourine accompaniment."
+    },
+    {
+     "t": "3:20",
+     "seconds": 200,
+     "segment": "layering",
+     "note": "Instructor introduces the arm movements representing courtship."
+    },
+    {
+     "t": "6:00",
+     "seconds": 360,
+     "segment": "layering",
+     "note": "Instructor introduces the gaze and eye contact during courtship."
+    },
+    {
+     "t": "7:25",
+     "seconds": 445,
+     "segment": "follow_along",
+     "note": "Full practice combining steps, arms, and gaze with live music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Ritmo base",
+     "counts": "2-3",
+     "description": "Basic foot step and bounce to the tambourine rhythm."
+    }
+   ],
+   "cues": [
+    "Vieni con il tamburello",
+    "Concentrati",
+    "Lo sguardo deve essere intenso"
+   ],
+   "images": [
+    "Le mani simulano gli abbracci",
+    "Lo sguardo è l'unico momento che si corteggiava"
+   ],
+   "common_mistakes": [
+    "Confusing the arm movements and looking away during courtship"
+   ],
+   "teacher_style": "The instructor uses an energetic, conversational teaching method combining demonstrations with playful humor and cultural explanations. He guides students through rhythm and upper body expression step-by-step in a studio setting.",
+   "distinctive_method": "Breaking down a traditional folk dance into emotional components like 'the embrace' and 'the intense gaze'.",
+   "what_works": [
+    "Clear breakdown of individual elements like footwork, arms, and gaze",
+    "Live tambourine accompaniment helping to keep the beat"
+   ],
+   "what_hinders": [
+    "Fast transitions between concepts without extended repetition"
+   ],
+   "evidence": [
+    {
+     "start_s": 202,
+     "end_s": 220,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates footwork while a musician plays the tambourine.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 360,
+     "topic": "teaching",
+     "observation": "Instructor explains arm placement representing an embrace.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact muscle tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "xRhuN6ZKGt4",
    "url": "https://www.youtube.com/watch?v=xRhuN6ZKGt4",
    "title": "Pizzica Pizzica Step by step Training",
@@ -678,6 +790,6 @@
   "polished": false,
   "file": "episodes/pizzica.json"
  },
- "fingerprint": "2397b927d5789982",
- "updated": "2026-12-11"
+ "fingerprint": "69970e950f0b20a1",
+ "updated": "2026-12-12"
 }

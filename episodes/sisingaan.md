@@ -1,6 +1,6 @@
 # Sisingaan — episode pack
 
-*Status: draft · built 2026-12-10 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; notable figures; two or more connections
 
@@ -77,7 +77,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Carrying the palanquin in a group of two or four
 NARRATION: Coordinating movement with the rhythm of the kendang and gong
-NARRATION: Count it: the teacher does not use a verbal counting scheme, relying o.
+NARRATION: Count it: 7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher does not use a verbal counting scheme, relying o.
+NARRATION: Count: 7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -117,13 +117,13 @@ NARRATION: Step 2: Coordinating movement with the rhythm of the kendang and gong
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a verbal counting scheme, relying o · repetitions: 3
+COUNTS: 7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Performing acrobatic movements while supporting the effigy
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a verbal counting scheme, relying o · repetitions: 3
+COUNTS: 7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,7 +140,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying o.
+NARRATION: Count-in: 7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -169,7 +169,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher does not use a verbal counting scheme, relying o.
+NARRATION: Count: 7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -182,7 +182,7 @@ NARRATION: Step 2: Coordinating movement with the rhythm of the kendang and gong
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a verbal counting scheme, relying o · repetitions: 3
+COUNTS: 7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Performing acrobatic movements while supporting the effigy
@@ -190,7 +190,7 @@ NARRATION: Lion carrying: Supporting a lion-shaped effigy on a palanquin while p
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a verbal counting scheme, relying o · repetitions: 3
+COUNTS: 7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -207,7 +207,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying o.
+NARRATION: Count-in: 7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: The lion effigy is carried by four or two men using bamboo rods in a procession through the village.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -235,7 +235,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: the teacher does not use a verbal counting scheme, relying o.
+NARRATION: Count: 7-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -248,14 +248,14 @@ NARRATION: Step 2: Performing acrobatic movements while supporting the effigy
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a verbal counting scheme, relying o · repetitions: 3
+COUNTS: 7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Lion carrying: Supporting a lion-shaped effigy on a palanquin while performing dance movements.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: the teacher does not use a verbal counting scheme, relying o · repetitions: 3
+COUNTS: 7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -272,7 +272,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying o.
+NARRATION: Count-in: 7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: The lion effigy is carried by four or two men using bamboo rods in a procession through the village.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -310,7 +310,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: the teacher does not use a verbal counting scheme, relying o
+Counting: 7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
 Cues: 7-8; depan belakang; ke atas ke bawah; jangan diangkat segini
 Common mistakes the studied teachers name: lifting the leg too high during kicks; not moving together as a group

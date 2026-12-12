@@ -1,6 +1,6 @@
 # Venezuelan waltz — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.25 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the origins & history section; the occasions & meaning section; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; notable figures; lineage; teaching steps written out; what to avoid / common mistakes
 
@@ -293,6 +293,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 33 tutorial(s) of the ballroom-partner family studied · videos studied: 33
 Counting: 1-2-3, 2-2-3 (three counts a bar)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side close side; side together side; triple step; side step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side; weight on the left foot
+Cues: slow slow quick quick; side step; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; repeat many times
 
 Sources (3): https://en.wikipedia.org/wiki/Venezuelan_waltz; https://www.wikidata.org/wiki/Q7919873; https://es.wikipedia.org/wiki/Vals_venezolano

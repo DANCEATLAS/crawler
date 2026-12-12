@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
-  "one_witness": 10,
+  "held": 3,
+  "one_witness": 9,
   "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
@@ -56,7 +56,7 @@
     "the teacher Pilar Astola, in a filmed lesson"
    ],
    "count": 6,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -71,6 +71,24 @@
   "where_the_steps_land": {
    "state": "held",
    "value": [
+    {
+     "step": "Primer paso de la primera",
+     "counts": "1-2-3-4-5",
+     "teacher": "Academia de baile flamenco La Chana Écija",
+     "lesson": "ISCQCoykpRg"
+    },
+    {
+     "step": "Segundo paso de la primera",
+     "counts": "1-2-3-4",
+     "teacher": "Academia de baile flamenco La Chana Écija",
+     "lesson": "ISCQCoykpRg"
+    },
+    {
+     "step": "Tercer paso de la primera",
+     "counts": "1-2-3-4",
+     "teacher": "Academia de baile flamenco La Chana Écija",
+     "lesson": "ISCQCoykpRg"
+    },
     {
      "step": "Paseo de Sevillana",
      "counts": "1 to 6",
@@ -88,21 +106,10 @@
      "counts": "1-2-3",
      "teacher": "Pilar Astola",
      "lesson": "zzgF-D0CO6g"
-    },
-    {
-     "step": "paseíllo",
-     "counts": "left foot start",
-     "teacher": "Pilar Astola",
-     "lesson": "zzgF-D0CO6g"
-    },
-    {
-     "step": "vuelta",
-     "counts": "left to right",
-     "teacher": "Pilar Astola",
-     "lesson": "zzgF-D0CO6g"
     }
    ],
    "witnesses": [
+    "the teacher Academia de baile flamenco La Chana Écija, in a filmed lesson",
     "the teacher Espacio de Danza y Creación, in a filmed lesson",
     "the teacher Pilar Astola, in a filmed lesson"
    ]
@@ -176,8 +183,12 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "call": "Pie izquierdo",
+     "teachers": 2
+    },
     {
      "call": "arriba puntita abajo",
      "teachers": 1
@@ -195,7 +206,7 @@
      "teachers": 1
     },
     {
-     "call": "pie izquierdo",
+     "call": "Pie derecho",
      "teachers": 1
     }
    ],
@@ -231,5 +242,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

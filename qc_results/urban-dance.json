@@ -1,0 +1,128 @@
+{
+ "slug": "urban-dance",
+ "qc_at": "2026-12-12T03:32:38Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 1.0,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Urban Dance"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "50"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "161"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Released on tour on May 2, 2015, Japanese rock band Boris's album Urban Dance fe"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "441"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1592"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,music_and_instruments,costume_and_setting,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "7/7 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Japan"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "East Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "5 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=[] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 1,
+  "respect": 1,
+  "specificity": 1,
+  "teaching_value": 1,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "The subject is a music album by a rock band, not a dance tradition."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [
+   "urban dance",
+   "warpath",
+   "asia",
+   "NOISE"
+  ],
+  "adaptations_safe": true,
+  "overall": 1,
+  "verdict": "reject",
+  "notes": "The profile is entirely about a music album by the rock band Boris, not a dance tradition. It fails the is_a_dance criterion."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "judge_score=1.0",
+  "doubts=1",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 7,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-12T02:57:53Z"
+}

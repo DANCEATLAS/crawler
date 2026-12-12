@@ -1,6 +1,6 @@
 # Entrée de ballet — episode pack
 
-*Status: draft · built 2026-12-11 · judge 8.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 8.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -282,9 +282,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 48 tutorial(s) of the classical-court family studied · videos studied: 48
+Source: 49 tutorial(s) of the classical-court family studied · videos studied: 49
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; right hand in the nice forked hand position; left hand has droopy fingers situation
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall
 
 Sources (5): https://en.wikipedia.org/wiki/Entr%C3%A9e_de_ballet; https://www.wikidata.org/wiki/Q3055356; https://es.wikipedia.org/wiki/Entrée_de_ballet; https://fr.wikipedia.org/wiki/Entrée_de_ballet; https://pt.wikipedia.org/wiki/Entrée_(balé)

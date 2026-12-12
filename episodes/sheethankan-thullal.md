@@ -1,6 +1,6 @@
 # Sheethankan Thullal — episode pack
 
-*Status: draft · built 2026-12-11 · judge 8.65 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 8.65 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed reference footage; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -292,9 +292,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 57 tutorial(s) of the ritual-sacred family studied · videos studied: 57
+Source: 59 tutorial(s) of the ritual-sacred family studied · videos studied: 59
 Counting: count the Kakali bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Cues: uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (2): https://en.wikipedia.org/wiki/Sheethankan_Thullal; https://www.wikidata.org/wiki/Q16134567

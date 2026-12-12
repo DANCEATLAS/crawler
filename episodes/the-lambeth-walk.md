@@ -1,8 +1,8 @@
 # The Lambeth Walk — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An engaging, energetic social dance historian with a lively theatrical flair.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When London Taught the World to Strut
 NARRATION: This is The Lambeth Walk. 1930s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (6fgKn3SbCYQ)
 ON SCREEN: Title card: The Lambeth Walk · United Kingdom · 1930s
 MUSIC: theme (30 s)
 
@@ -31,7 +31,7 @@ NEEDS: occasions_and_meaning
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Cockney Strut, The Oi! Tag.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (6fgKn3SbCYQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples side-by-side moving along the counter-clockwise line of dance, or arranged in facing lines.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -307,7 +307,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '6fgKn3SbCYQ', 'checked_by_vision_model': True, 'title': 'The Lambeth Walk'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Black-and-white archival street photos of London market stalls, Stage pearly king and queen theatrical costumes, Vintage newsreel footage of ballroom dancers executing the thumb hitch, Bill Brandt's 1943 photograph of East End girls dancing on the street
@@ -320,6 +320,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 33 tutorial(s) of the ballroom-partner family studied · videos studied: 33
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side close side; side together side; triple step; side step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side; weight on the left foot
+Cues: slow slow quick quick; side step; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; repeat many times
 
 Sources (3): https://en.wikipedia.org/wiki/The_Lambeth_Walk; https://www.wikidata.org/wiki/Q3180642; https://de.wikipedia.org/wiki/Lambeth_Walk

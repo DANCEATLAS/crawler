@@ -2,7 +2,7 @@
  "slug": "bamboula",
  "name": "Bamboula",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:50Z",
+ "built_at": "2026-12-12T04:21:08Z",
  "researched_at": "2026-11-13T18:11:55Z",
  "qc_score": 8.5,
  "status": "draft",
@@ -249,7 +249,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 5-6-7-8.",
       "Rhythm pattern: 3+3+2 polyrhythmic pattern.",
       "Clap it first, then step it in place."
      ],
@@ -269,11 +269,11 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -288,7 +288,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -329,7 +329,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 5-6-7-8.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -393,7 +393,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 5-6-7-8.",
       "Rhythm pattern: 3+3+2 polyrhythmic pattern.",
       "Clap it first, then step it in place."
      ],
@@ -413,11 +413,11 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -432,7 +432,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "5-6-7-8",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -473,7 +473,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 5-6-7-8.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -537,7 +537,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 5-6-7-8.",
       "Rhythm pattern: 3+3+2 polyrhythmic pattern.",
       "Clap it first, then step it in place."
      ],
@@ -557,11 +557,11 @@
      "duration_s": 150,
      "narration": [],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "5-6-7-8",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -576,7 +576,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "5-6-7-8",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -617,7 +617,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 5-6-7-8.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -755,42 +755,32 @@
   ]
  },
  "teaching_formula": {
-  "source": "45 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 45,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front, mirror",
+   "tempo progression: full"
   ],
   "cues": [
-   "rock step",
-   "bend your knees",
-   "quick quick slow",
-   "keep your legs bent",
-   "engage your glutes",
-   "hit each point",
-   "one two",
-   "just like that",
-   "real quick",
-   "left and right",
-   "triple step",
-   "pop out"
+   "welcome dance",
+   "as much as you remember",
+   "let's go"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
-   "context",
-   "warmup",
-   "full_demo",
-   "breakdown",
-   "slow_practice",
    "follow_along",
-   "music_practice",
    "recap"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Bamboula step",
+    "counts": "5-6-7-8",
+    "description": "Syncopated footwork and body movement danced to drum rhythms."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -814,6 +804,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "085783f049a242441309f38296a714a26694225b3ccdd58c188a56ec1eebe678",
+ "input_fingerprint": "9d564f02f82bff70804ee11ca16ed3b6fea3471e06f7b9afcb56757881492dde",
  "hero_checked": "pass"
 }

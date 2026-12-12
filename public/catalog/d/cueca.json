@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "cueca",
  "name": "Cueca",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CL"
@@ -520,25 +520,79 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "La Cueca Brava, una fiesta interminable (Trailer) (Ricardo Romero) [Documental]",
+    "url": "https://archive.org/details/edcklvla-cueca-brava-una-fiesta-interminable-trailer-ricardo-romero-documental",
+    "year": 2008,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Cuando la ciudad comienza a teñirse de los colores patrios, la cueca se convierte poco a poco en la gran protagonista del mes de septiembre. En fiestas, fondas, colegios o en cualquier íntimo evento más de algún valiente, con mayor o menor suerte, intenta moverse al ritmo de nuestro baile patrio. En",
+    "source": "archive"
+   },
+   {
+    "title": "04 - Avivando La Cueca - III Barrios Bravos (13C) [Documental]",
+    "url": "https://archive.org/details/04-avivando-la-cueca-iii-barrios-bravos-13-c-documental",
+    "year": 2015,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Avivando La Cueca III. Barrios Bravos Zapateo, pañuelos al viento y guitarra, en 13C la cueca brava se toma la pantalla. Avivando la Cueca, serie documental de 5 capítulos que recorre las principales ciudades del país descubriendo las diferentes representaciones, exponentes y lugares donde se manifi",
+    "source": "archive"
+   },
+   {
+    "title": "03 - Avivando La Cueca - II Cueca Porteña (13C) [Documental]",
+    "url": "https://archive.org/details/03-avivando-la-cueca-ii-cueca-portena-13-c-documental",
+    "year": 2015,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Avivando La Cueca II. Cueca Porteña Zapateo, pañuelos al viento y guitarra, en 13C la cueca brava se toma la pantalla. Avivando la Cueca, serie documental de 5 capítulos que recorre las principales ciudades del país descubriendo las diferentes representaciones, exponentes y lugares donde se manifies",
+    "source": "archive"
+   },
+   {
+    "title": "La Cueca De Pikachu - Martes De Payadoras En El Chancho Seis (8M) (10/03/2020)",
+    "url": "https://archive.org/details/20200310-la-cueca-de-pikachu-martes-de-payadoras-en-el-chancho-seis-8m",
+    "year": 2020,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "attribution": "Internet Archive",
+    "description": "La Cueca de Pikachu Martes de Payadoras en El Chancho Seis 10/03/2020 Gabriela Muñoz Isidora Sánchez Camila Rojas Caro López Bailapikachu Oficial https://www.youtube.com/channel/UCWD9vUywwvySH31f4RKVU-Q Caro López https://www.youtube.com/user/caroband La Décima Feminista https://www.youtube.com/chan",
+    "source": "archive"
+   },
+   {
+    "title": "File:2015EncuentroChilenero011.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2015EncuentroChilenero011.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "Video clip of Chilena dance at the 2015 Encuentro Chilenero in Iztapalapa, Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2015EncuentroChilenero011.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:2015EncuentroChilenero094.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/2015EncuentroChilenero094.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "AlejandroLinaresGarcia / Wikimedia Commons / CC BY-SA 4.0",
+    "description": "People dancing chilena at the 2015 Encuentro Chilenero in Iztapalapa, Mexico City",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A2015EncuentroChilenero094.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-11T03:40:15Z",
   "qc_score": 9.5
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "signature_moves": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -655,6 +709,94 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "uwOtOHK1jOw",
+   "url": "https://www.youtube.com/watch?v=uwOtOHK1jOw",
+   "title": "COMO BAILAR CUECA TUTORIAL PARTE 1",
+   "channel": "BALLET TRADICIONES DE MI TIERRA BAFOTT",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "intro",
+     "note": "The male instructor and female co-instructor introduce themselves and the basic Cochabamba cueca course."
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "breakdown",
+     "note": "Explanation of the basic footwork (balseo) and rhythm."
+    },
+    {
+     "t": "4:06",
+     "seconds": 246,
+     "segment": "breakdown",
+     "note": "Demonstration and breakdown of how to hold and wave the handkerchief."
+    },
+    {
+     "t": "6:28",
+     "seconds": 388,
+     "segment": "breakdown",
+     "note": "Combining the footwork (balseo) with the handkerchief movements."
+    },
+    {
+     "t": "7:17",
+     "seconds": 437,
+     "segment": "other",
+     "note": "Introduction to dancing with a partner and preparing for the next segment."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Balseo",
+     "counts": "1-2-3, 1-2-3",
+     "description": "Basic side-to-side stepping matching the rhythm of the cueca."
+    },
+    {
+     "name": "Movimiento de pañuelo",
+     "counts": "1-2-3",
+     "description": "Figure-eight or infinite wrist movement holding the handkerchief."
+    }
+   ],
+   "cues": [
+    "Un dos tres, un dos tres",
+    "De menor a mayor",
+    "Con desplazamiento"
+   ],
+   "common_mistakes": [
+    "Pañuelo muy adelante y muy atrás",
+    "Pañuelo muy abajo ni muy arriba"
+   ],
+   "teacher_style": "The instructor explains foundational steps and hand movements clearly and methodically. He uses repetitive demonstration at varying tempos to guide beginners.",
+   "distinctive_method": "Isolating footwork entirely from arm and handkerchief movements first, practicing each separately before merging them together.",
+   "what_works": [
+    "Step-by-step progression from slow to normal speed",
+    "Clear separation between footwork and handkerchief movements before combining them"
+   ],
+   "what_hinders": [
+    "Long introductory talking segments before physical instruction begins"
+   ],
+   "evidence": [
+    {
+     "start_s": 202,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "Instructor demonstrates side-to-side stepping counting 1-2-3 facing the front mirror.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution across feet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -714,11 +856,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cueca.json"
  },
- "fingerprint": "fc5c7568b22709e0",
- "updated": "2026-12-11"
+ "fingerprint": "50530bd5cf3f575e",
+ "updated": "2026-12-12"
 }

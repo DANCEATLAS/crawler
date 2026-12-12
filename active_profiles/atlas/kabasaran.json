@@ -1,13 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Real weapons (use wooden or foam substitutes)",
+          "Over-extension of the shoulders during strikes"
+        ],
+        "counts": "Simple 4-count lateral patterns",
+        "duration_minutes": "10",
+        "game_version": "The 'Fighting Cock' game: children must maintain the fierce expression while mirror-matching the leader's lateral steps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid head movements",
+          "Deep lunges",
+          "Heavy stamping"
+        ],
+        "counts": "1-2 (left), 3-4 (right)",
+        "seated_version": "Focus on the nine jurus using arm movements only while seated; replace the lateral steps with rhythmic toe-tapping.",
+        "standing_version": "Perform the lateral steps with a smaller range of motion; use a chair for balance if needed during the jurus.",
+        "tempo_and_range": "Reduce the speed of the percussion to allow for controlled martial movements."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Wielding a sword (santi) and shield or a spear (wengkouw)",
+      "difficulty": "advanced",
+      "footwork": "Two steps to the left, two steps to the right",
+      "formation_and_space": "Group formation, often used for welcoming or guarding",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; individual martial display within a group",
+      "posture": "Alert, martial stance with wide eyes and fierce expression",
+      "signature_moves": [
+        {
+          "description": "Nine specific martial movements or strikes with the sword or spear",
+          "name": "Jurus"
+        },
+        {
+          "description": "Imitating the aggressive movements and posturing of a fighting cock",
+          "name": "Kawasalan"
+        }
+      ],
+      "tempo_feel": "Staccato and powerful",
+      "what_to_avoid": "Avoid casual or relaxed expressions; the dance requires a 'fierce' warrior persona."
+    },
+    "music_profile": {
+      "instruments": [
+        "Gongs",
+        "Drums",
+        "Kolintang"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Aggressive",
+        "Disciplined",
+        "Martial",
+        "Rhythmic"
+      ],
+      "musical_form": "Pa 'wasalen (percussion ensemble)",
+      "reference_recordings": [],
+      "rhythm_pattern": "Steady percussive beats for martial synchronization",
+      "sound_description": "A driving percussive soundscape dominated by the resonant strike of gongs and the sharp pulse of drums, creating a military atmosphere for weapon drills.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Assume a wide martial stance with sword and shield ready",
+        "Execute two rhythmic steps to the left",
+        "Execute two rhythmic steps to the right",
+        "Perform one of the nine jurus (martial strikes or blocks)"
+      ],
+      "formation": "Linear or group formation of warriors",
+      "level_notes": "Requires significant physical stamina and the ability to maintain a fierce, unblinking facial expression.",
+      "rhythm": "Steady percussive pulse provided by gongs and drums"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2e4e0f5e694dace961f8dbd964df48d4f2da2a499392d55dc740e1baeb0535f1",
+  "fingerprint": "93adcacc059f147b97bb05c0403b237ff699c3fc696fd2732e79cbecf34a8085",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +92,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns played by the pa 'wasalen ensemble? Evidence needed: https://en.wikipedia.org/wiki/Kabasaran"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific physical mechanics of the nine 'jurus'? Evidence needed: https://en.wikipedia.org/wiki/Kabasaran"
     ]
   },
   "id": "atlas:kabasaran",
@@ -45,8 +122,27 @@
   ],
   "music_options": [],
   "name": "Kabasaran",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "061239bbf1c1ca70",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kabasaran",
+      "question": "What are the specific physical mechanics of the nine 'jurus'?",
+      "source": "https://en.wikipedia.org/wiki/Kabasaran",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the dance accurately, the specific strikes and blocks must be visually identified and broken down."
+    },
+    {
+      "domain": "research",
+      "id": "9ec448bb8cb74989",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kabasaran",
+      "question": "What are the specific rhythmic patterns played by the pa 'wasalen ensemble?",
+      "source": "https://en.wikipedia.org/wiki/Kabasaran",
+      "status": "candidate_unreviewed",
+      "why_needed": "The music profile requires a specific rhythm pattern to allow a composer to recreate the sound."
+    }
+  ],
+  "research_file": "research_results/kabasaran.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +154,8 @@
   "slug": "kabasaran",
   "sources": [
     "https://en.wikipedia.org/wiki/Kabasaran",
-    "https://www.indonesia.travel/us/en/travel-ideas/culture/tari-kabasaran-the-warrior-dance-of-minahasa/"
+    "https://www.wikidata.org/wiki/Q12488302"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

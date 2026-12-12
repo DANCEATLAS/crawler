@@ -2,10 +2,10 @@
  "slug": "calypso-dance",
  "name": "Limbo",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:09Z",
+ "built_at": "2026-12-12T04:21:08Z",
  "researched_at": "2026-11-28T18:28:07Z",
  "qc_score": 10.0,
- "status": "draft",
+ "status": "complete",
  "release_status": "not_validated",
  "sacred": false,
  "chapters_note": null,
@@ -67,7 +67,7 @@
      "This is Limbo. 19th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (vyHSJj_DluI)",
      "Title card: Limbo · Trinidad and Tobago · 19th century to present"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for The Fire Pass, Human Bar."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (vyHSJj_DluI)",
      "Captions name each signature move as it appears",
      "Formation: Linear path moving forward under a fixed horizontal obstacle."
     ],
@@ -718,7 +718,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "vyHSJj_DluI",
+   "checked_by_vision_model": true,
+   "title": "Reaching New Lows With the Queen of Limbo"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -832,9 +836,7 @@
    }
   ]
  },
- "gaps": [
-  "a hero video"
- ],
+ "gaps": [],
  "sources": [
   "https://en.wikipedia.org/wiki/Limbo_(dance)",
   "https://www.wikidata.org/wiki/Q1756379",
@@ -846,6 +848,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0b2fa4b59091ec3d930d2698ed037e372251b627c449c0f361687162eed9650b",
- "hero_checked": null
+ "input_fingerprint": "87a2603ca7a2253e27db2e2a6b5b6eab139effae7fb1222faa9444a1885b097d",
+ "hero_checked": "pass"
 }

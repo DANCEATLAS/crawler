@@ -1,6 +1,6 @@
 # Oleg — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the music & instruments section
 
@@ -323,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
+Source: 18 tutorial(s) of the stage-contemporary family studied · videos studied: 18
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
+Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; keep your feet pointed; use your core
 
 Sources (4): https://en.wikipedia.org/wiki/Oleg_dance; https://www.wikidata.org/wiki/Q25240800; https://it.wikipedia.org/wiki/Oleg_(danza); https://archive.org/details/AHeritageOfOpenAirSquareTempleDiscoveredInRussia

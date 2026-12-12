@@ -2,7 +2,7 @@
  "slug": "balboa",
  "name": "Balboa",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:50Z",
+ "built_at": "2026-12-12T04:21:08Z",
  "researched_at": "2026-12-03T12:25:14Z",
  "qc_score": 9.65,
  "status": "draft",
@@ -319,9 +319,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
-      "Teachers of this dance warn against: not starting the direction change with the hold step",
-      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head",
-      "Teachers of this dance warn against: using the arm to squeeze the follower"
+      "Teachers of this dance warn against: using the arm to squeeze the follower",
+      "Teachers of this dance warn against: using the down as a stop",
+      "Teachers of this dance warn against: doing large steps"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -471,9 +471,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
-      "Teachers of this dance warn against: not starting the direction change with the hold step",
-      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head",
-      "Teachers of this dance warn against: using the arm to squeeze the follower"
+      "Teachers of this dance warn against: using the arm to squeeze the follower",
+      "Teachers of this dance warn against: using the down as a stop",
+      "Teachers of this dance warn against: doing large steps"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -620,9 +620,9 @@
      "duration_s": 60,
      "narration": [
       "Wide, expansive kicks or movements that require large amounts of floor space",
-      "Teachers of this dance warn against: not starting the direction change with the hold step",
-      "Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head",
-      "Teachers of this dance warn against: using the arm to squeeze the follower"
+      "Teachers of this dance warn against: using the arm to squeeze the follower",
+      "Teachers of this dance warn against: using the down as a stop",
+      "Teachers of this dance warn against: doing large steps"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -817,23 +817,23 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "rock step hold step",
-   "step step hold step",
-   "hold step",
-   "7-8 foot always left ladies right guys",
    "gather and replace",
    "lock into that connection",
    "keep the toothpaste in the follower",
    "flow through each down",
    "quick-quick-slow",
-   "5-6-7-8"
+   "5-6-7-8",
+   "rock step hold step",
+   "step step hold step",
+   "hold step",
+   "7-8 foot always left ladies right guys"
   ],
   "common_mistakes": [
-   "not starting the direction change with the hold step",
-   "starting walking with feet instead of leaning with the upper body/head",
    "using the arm to squeeze the follower",
    "using the down as a stop",
-   "doing large steps"
+   "doing large steps",
+   "not starting the direction change with the hold step",
+   "starting walking with feet instead of leaning with the upper body/head"
   ],
   "segment_order": [
    "intro",
@@ -844,16 +844,6 @@
    "music_practice"
   ],
   "steps_as_taught": [
-   {
-    "name": "Basic Rhythm",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "Rock step, hold step, step, step, hold step, step, step, hold."
-   },
-   {
-    "name": "Walks",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "Repeating middle steps and holds to travel between direction changes."
-   },
    {
     "name": "Uphold Basic",
     "counts": "1-2-3-4-5-6-7-8",
@@ -888,6 +878,16 @@
     "name": "basic step",
     "counts": "8",
     "description": "An 8-count step with quick-quick-slow rhythm"
+   },
+   {
+    "name": "Basic Rhythm",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Rock step, hold step, step, step, hold step, step, step, hold."
+   },
+   {
+    "name": "Walks",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Repeating middle steps and holds to travel between direction changes."
    }
   ]
  },
@@ -909,6 +909,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "27f5894590296e7b50b87a35707870f9a518386e90ff84bf3ff12849d6000110",
+ "input_fingerprint": "4825f0d2506e3a16c61d282c863ac327767c0e188344c6ca5b647a9ad7a004bc",
  "hero_checked": null
 }

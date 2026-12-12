@@ -737,11 +737,10 @@
   "history": []
  },
  "guapacha": {
-  "checked_at": "2026-12-11T03:59:54Z",
-  "hero": "uz6TyVer9pk",
+  "checked_at": "2026-12-12T03:35:49Z",
+  "hero": "PKqt1P_L5BM",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "not_poster",
    "looks_like_dance"
   ],
@@ -755,18 +754,18 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": false,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 7
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 0,
+   "dance_visible": true,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
@@ -775,8 +774,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "The thumbnail is a promotional graphic for a group dance choreography, not showing authentic Guapacha dancing."
+   "quality": 7,
+   "reason": "Thumbnail is a promotional poster for a flamenco-style dance video, not authentic Cuban Guapacha."
   },
   "history": [
    {
@@ -7230,10 +7229,11 @@
   "replaced_from": "XJ_1N9vaYx8"
  },
  "boston": {
-  "checked_at": "2026-12-11T03:57:40Z",
-  "hero": "CZqpylSu7jY",
+  "checked_at": "2026-12-12T03:34:54Z",
+  "hero": "9BsTgqctDxs",
   "verdict": "fail",
   "hard_fail": [
+   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -7246,18 +7246,18 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": true,
+   "dance_visible": false,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 7
+   "vision_quality": 8
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 20,
+   "dance_visible": false,
+   "people_count": 8,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -7266,8 +7266,8 @@
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "The thumbnail shows Chinese lion dancing in Boston, not the American ballroom Boston waltz."
+   "quality": 8,
+   "reason": "Shows a dragon and lion drum competition, not the Boston waltz dance."
   },
   "history": [],
   "remove_from_db": false
@@ -57772,8 +57772,8 @@
   "history": []
  },
  "harlem-shake": {
-  "checked_at": "2026-12-11T03:57:45Z",
-  "hero": "tehISBGnEnM",
+  "checked_at": "2026-12-12T03:34:58Z",
+  "hero": "hGgr8ZbeNgQ",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
@@ -57796,11 +57796,11 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 4
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": false,
-   "people_count": 50,
+   "people_count": 3,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
@@ -57809,8 +57809,8 @@
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 4,
-   "reason": "Thumbnail shows people sitting at tables in a hall, resembling the viral Harlem Shake meme setup, not the dance."
+   "quality": 5,
+   "reason": "People in a living room, no dancing depicted."
   },
   "history": [
    {
@@ -59814,8 +59814,8 @@
   "history": []
  },
  "pony": {
-  "checked_at": "2026-12-11T03:58:05Z",
-  "hero": "xuo9EBn3f8U",
+  "checked_at": "2026-12-12T03:35:15Z",
+  "hero": "5XejUsIN0O8",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -59841,17 +59841,17 @@
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 9,
+   "people_count": 4,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": true,
+   "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "Stage performance with dancers, not the 1960s Pony dance."
+   "reason": "Modern choreography to a pop song, not the 1960s Pony dance."
   },
   "history": [],
   "remove_from_db": false
@@ -68509,8 +68509,8 @@
   "history": []
  },
  "murga": {
-  "checked_at": "2026-12-11T03:59:01Z",
-  "hero": "5P4Vug_fUds",
+  "checked_at": "2026-12-12T03:35:23Z",
+  "hero": "dXIOnw5wJow",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -68532,21 +68532,21 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 6
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 20,
+   "people_count": 12,
    "talking_head": false,
    "text_poster_or_graphic": false,
-   "music_video_or_concert_crowd": false,
+   "music_video_or_concert_crowd": true,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "The video shows a comedy dance performance in India, unrelated to the Río de la Plata Murga."
+   "quality": 6,
+   "reason": "Dancers performing on stage, but it is not the Uruguayan or Argentine Murga dance."
   },
   "history": [],
   "remove_from_db": false
@@ -68682,5 +68682,99 @@
    "reason": "High school pom squad performing in uniform on a football field with poms."
   },
   "history": []
+ },
+ "the-lambeth-walk": {
+  "checked_at": "2026-12-12T03:35:31Z",
+  "hero": "6fgKn3SbCYQ",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [
+   "hd"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": false,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 6
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 20,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 6,
+   "reason": "Vintage stage performance of The Lambeth Walk with a group of dancers."
+  },
+  "history": []
+ },
+ "calypso-dance": {
+  "checked_at": "2026-12-12T03:35:36Z",
+  "hero": "vyHSJj_DluI",
+  "verdict": "pass",
+  "hard_fail": [
+   "looks_like_dance"
+  ],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 2,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "Dancer performing limbo under a low bar."
+  },
+  "history": [
+   {
+    "replaced": "UK7yzgVpnDA",
+    "with": "vyHSJj_DluI",
+    "at": "2026-12-12T03:35:46Z",
+    "reason": [
+     "looks_like_dance"
+    ]
+   }
+  ],
+  "replaced_from": "UK7yzgVpnDA"
  }
 }

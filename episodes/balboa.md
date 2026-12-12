@@ -1,6 +1,6 @@
 # Balboa — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.65 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed)
 
@@ -143,9 +143,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
-NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
-NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 NARRATION: Teachers of this dance warn against: using the arm to squeeze the follower
+NARRATION: Teachers of this dance warn against: using the down as a stop
+NARRATION: Teachers of this dance warn against: doing large steps
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
@@ -220,9 +220,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
-NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
-NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 NARRATION: Teachers of this dance warn against: using the arm to squeeze the follower
+NARRATION: Teachers of this dance warn against: using the down as a stop
+NARRATION: Teachers of this dance warn against: doing large steps
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
@@ -294,9 +294,9 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Wide, expansive kicks or movements that require large amounts of floor space
-NARRATION: Teachers of this dance warn against: not starting the direction change with the hold step
-NARRATION: Teachers of this dance warn against: starting walking with feet instead of leaning with the upper body/head
 NARRATION: Teachers of this dance warn against: using the arm to squeeze the follower
+NARRATION: Teachers of this dance warn against: using the down as a stop
+NARRATION: Teachers of this dance warn against: doing large steps
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform rhythmic weight shifts and upper body connection while seated. · For children: Mirroring game focusing on rhythmic shuffling.
 MUSIC: silence
@@ -345,7 +345,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: rock step hold step; step step hold step; hold step; 7-8 foot always left ladies right guys; gather and replace; lock into that connection; keep the toothpaste in the follower; flow through each down; quick-quick-slow; 5-6-7-8
-Common mistakes the studied teachers name: not starting the direction change with the hold step; starting walking with feet instead of leaning with the upper body/head; using the arm to squeeze the follower; using the down as a stop; doing large steps
+Cues: gather and replace; lock into that connection; keep the toothpaste in the follower; flow through each down; quick-quick-slow; 5-6-7-8; rock step hold step; step step hold step; hold step; 7-8 foot always left ladies right guys
+Common mistakes the studied teachers name: using the arm to squeeze the follower; using the down as a stop; doing large steps; not starting the direction change with the hold step; starting walking with feet instead of leaning with the upper body/head
 
 Sources (8): https://en.wikipedia.org/wiki/Balboa_(dance); https://www.wikidata.org/wiki/Q804690; https://es.wikipedia.org/wiki/Balboa_(baile); https://fr.wikipedia.org/wiki/Balboa_(danse); https://pt.wikipedia.org/wiki/Balboa_(dança); https://de.wikipedia.org/wiki/Balboa_(Tanz); https://archive.org/details/stankentonthisis00spar; https://archive.org/details/NPTG19360929

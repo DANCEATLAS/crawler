@@ -1,0 +1,827 @@
+{
+ "slug": "gigue",
+ "name": "Gigue",
+ "pack_version": "e2",
+ "built_at": "2026-12-12T04:21:09Z",
+ "researched_at": "2026-12-12T03:24:01Z",
+ "qc_score": 9.35,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A meticulous Baroque dance historian who emphasizes that 'speed is nothing without grace'.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Gigue",
+   "giga",
+   "jig",
+   "gigg",
+   "gigge"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Gigue",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The King's Finale: The Gigue",
+     "This is Gigue. 17th-18th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (n_iivGo83Ts)",
+     "Title card: Gigue · France · 17th-18th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Gigue originated from the English and Irish jig, appearing in British literature as early as the 15th century.",
+     "It was imported to France in the mid-17th century, where it was stylized for the lute and harpsichord by composers like Chambonnières and the Gaultier family.",
+     "It became a staple of the court of Louis XIV, with Jean-Baptiste Lully incorporating seventeen gigues into his ballets between 1660 and 1687."
+    ],
+    "on_screen": [
+     "Map: France · Europe",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Gigue served as a social display of skill and 'noble' bearing for the aristocracy.",
+     "In the theatre, it functioned as a celebratory finale to a performance.",
+     "In the context of the Baroque suite, it provided a lively, optimistic resolution to the sequence of dances.",
+     "Today it is a revived tradition."
+    ],
+    "on_screen": [
+     "Footage: La Naissance de Vénus (https://archive.org/details/Naissance_de_Venus)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed either by a solo dancer (often male in theatrical settings) or by couples in a ballroom.",
+     "It is a percussive dance characterized by rapid footwork, including striking and rubbing the feet against the floor.",
+     "The 'noble style' of the French court required an elegant carriage and upright posture even during jumping movements.",
+     "Watch for Sautillant Upbeat, Gigue Pirouette."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (n_iivGo83Ts)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear or circular paths for couples; soloists often remain centered for theatrical display."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Gigues are typically written in compound meters such as 3/8, 6/8, 6/4, 9/8, or 12/8, though rare examples exist in 2/2 or 4/4 with dotted rhythms.",
+     "The texture is often contrapuntal or fugal, with accents frequently falling on the third beat of the bar.",
+     "Listen for the Violin, Harpsichord, Lute, Basso continuo.",
+     "The pulse is 6/8, 12/8, or 6/4 at about 100 beats a minute.",
+     "A dense, driving sound characterized by constant motion. The French style features complex, overlapping melodic lines (counterpoint), while the Italian style is a rapid-fire stream of notes, usually led by a virtuosic violin."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Canon and Gigue in D major — Johann Pachelbel; French Suite No. 4 in E-flat major, BWV 815: Gigue — Johann Sebastian Bach",
+     "Waveform or rhythm-pattern graphic: Dotted rhythms (long-short) with fugal imitation between voices."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "In the Baroque court, the Gigue was performed in formal aristocratic attire—heeled shoes, waistcoats, and heavy silk gowns—which necessitated a controlled, elegant execution of the quick steps.",
+     "In theatrical settings, costumes were more varied to suit the character.",
+     "In the later Quebecois and folk traditions, various types of shoes are used, including those with leather, iron-shod (ferré), or fiber soles to enhance the percussive sound of the footwork."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures include Jacques Gaultier, who brought the dance to France; Jean-Baptiste Lully, who popularized it in court ballets; and Raoul-Auger Feuillet and Guillaume-Louis Pécour, who recorded its choreography.",
+     "In the musical realm, J.S. Bach, Handel, and Corelli defined its instrumental forms.",
+     "The 'French Gigue' is moderate-to-fast with irregular phrases and fugal texture.",
+     "The Gigue is a direct descendant of the British/Irish jig."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Gigue is parent of Jig: The Gigue is the continental, stylized evolution of the British/Irish folk jig.",
+     "Gigue is child of Tap Dance: The Gigue's percussive footwork merged with other styles in the 19th century to form the basis of tap.",
+     "Gigue is variant of Loure: The Loure is often described as a 'slow gigue'."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Maintain an upright, 'noble' posture with an elegant carriage.",
+     "Execute a 'sautillant' (jumping) upbeat to initiate movement.",
+     "Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a 'vulgar' British folk dance was transformed into the most sophisticated and spirited finale of the French Royal Court.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 6/8 pulse",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 6/8 pulse.",
+      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Your instructor: A meticulous Baroque dance historian who emphasizes that 'speed is nothing without grace'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and 'noble' (French noble style); the torso remains steady while the legs perform rapid movements.",
+      "Held in the standard Baroque positions (curved and slightly away from the body), moving in opposition to the feet to maintain balance.",
+      "Quiet and stable; no swaying or excessive hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8, 12/8, or 6/4.",
+      "Rhythm pattern: Dotted rhythms (long-short) with fugal imitation between voices..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain an upright, 'noble' posture with an elegant carriage.",
+      "Step 2: Execute a 'sautillant' (jumping) upbeat to initiate movement.",
+      "Footwork from the sources: Rapid striking (frappant) and rubbing (frottant) of the feet; includes skipped steps and small jumps.",
+      "Drill: Marching in place to a 6/8 beat with accents on 1 and 4."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Perform rapid percussive footwork, alternating between striking and rubbing the feet.",
+      "Step 4: Incorporate small, controlled leaps (jumps) on the compound beats.",
+      "Drill: The 'Sautillant' lift on the 'and' count."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic side-to-side step-hops."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slouching or looking at the feet; avoid 'heavy' landings—the dance must appear light and effortless."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility. · For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility.",
+      "For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 6/8 pulse.",
+      "The Gigue served as a social display of skill and 'noble' bearing for the aristocracy.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Percussive Footwork",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Percussive Footwork.",
+      "Level: 2. Difficulty of the dance overall: advanced.",
+      "Your instructor: A meticulous Baroque dance historian who emphasizes that 'speed is nothing without grace'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and 'noble' (French noble style); the torso remains steady while the legs perform rapid movements.",
+      "Held in the standard Baroque positions (curved and slightly away from the body), moving in opposition to the feet to maintain balance.",
+      "Quiet and stable; no swaying or excessive hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8, 12/8, or 6/4.",
+      "Rhythm pattern: Dotted rhythms (long-short) with fugal imitation between voices..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: For theatrical variants, integrate pirouettes into the sequence of steps.",
+      "Drill: The 'striking' step: hitting the floor with the ball of the foot."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Sautillant Upbeat: A small hop or lift taken just before the first beat of a phrase.",
+      "Gigue Pirouette: A rapid turn performed on one foot, characteristic of the theatrical Gigue.",
+      "Drill: The 'rubbing' step: a quick scuff forward and back."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combining strikes and rubs into a 3-count pattern."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slouching or looking at the feet; avoid 'heavy' landings—the dance must appear light and effortless."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility. · For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility.",
+      "For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Linear or circular paths for couples; soloists often remain centered for theatrical display."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Percussive Footwork.",
+      "Key figures include Jacques Gaultier, who brought the dance to France; Jean-Baptiste Lully, who popularized it in court ballets; and Raoul-Auger Feuillet and Guillaume-Louis Pécour, who recorded its choreography.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Noble Style",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Noble Style.",
+      "Level: 3. Difficulty of the dance overall: advanced.",
+      "Your instructor: A meticulous Baroque dance historian who emphasizes that 'speed is nothing without grace'."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and 'noble' (French noble style); the torso remains steady while the legs perform rapid movements.",
+      "Held in the standard Baroque positions (curved and slightly away from the body), moving in opposition to the feet to maintain balance.",
+      "Quiet and stable; no swaying or excessive hip movement."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8, 12/8, or 6/4.",
+      "Rhythm pattern: Dotted rhythms (long-short) with fugal imitation between voices..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 70 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Incorporate small, controlled leaps (jumps) on the compound beats.",
+      "Step 2: For theatrical variants, integrate pirouettes into the sequence of steps.",
+      "Drill: Performing the Level 2 steps while maintaining a perfectly still, upright torso."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Sautillant Upbeat: A small hop or lift taken just before the first beat of a phrase.",
+      "Gigue Pirouette: A rapid turn performed on one foot, characteristic of the theatrical Gigue.",
+      "Drill: Adding Baroque arm positions."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Executing a sequence of steps with a partner in mirror image."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid slouching or looking at the feet; avoid 'heavy' landings—the dance must appear light and effortless."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility. · For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the percussive 'striking and rubbing' footwork while seated, focusing on ankle flexibility.",
+      "For children: A 'follow the leader' game where children must mimic the percussive sounds made by the instructor's feet."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Linear or circular paths for couples; soloists often remain centered for theatrical display."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 100 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Noble Style.",
+      "The Gigue is a direct descendant of the British/Irish jig.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 100,
+  "meter": "6/8, 12/8, or 6/4",
+  "rhythm_pattern": "Dotted rhythms (long-short) with fugal imitation between voices.",
+  "instruments": [
+   "Violin",
+   "Harpsichord",
+   "Lute",
+   "Basso continuo"
+  ],
+  "vocal_style": "Instrumental (rarely sung, except in early English 'stage jigs').",
+  "musical_form": "Binary (two equal sections, often with the second section being an inversion of the first).",
+  "mood": [
+   "lively",
+   "cheerful",
+   "virtuosic",
+   "spirited",
+   "elegant"
+  ],
+  "sound_description": "A dense, driving sound characterized by constant motion. The French style features complex, overlapping melodic lines (counterpoint), while the Italian style is a rapid-fire stream of notes, usually led by a virtuosic violin.",
+  "listen_before_composing": [
+   "Canon and Gigue in D major — Johann Pachelbel",
+   "French Suite No. 4 in E-flat major, BWV 815: Gigue — Johann Sebastian Bach"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Gigue (France). Meter 6/8, 12/8, or 6/4. Tempo about 100 bpm. Rhythm pattern: Dotted rhythms (long-short) with fugal imitation between voices.. Instruments: Violin, Harpsichord, Lute, Basso continuo. Vocal style: Instrumental (rarely sung, except in early English 'stage jigs').. Form: Binary (two equal sections, often with the second section being an inversion of the first).. Mood: lively, cheerful, virtuosic, spirited, elegant. It should sound like this: A dense, driving sound characterized by constant motion. The French style features complex, overlapping melodic lines (counterpoint), while the Italian style is a rapid-fire stream of notes, usually led by a virtuosic violin. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 70
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 100
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "n_iivGo83Ts",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "In the Baroque court, the Gigue was performed in formal aristocratic attire—heeled shoes, waistcoats, and heavy silk gowns—which necessitated a controlled, elegant execution of the quick steps. In theatrical settings, costumes were more varied to suit the character. In the later Quebecois and folk traditions, various types of shoes are used, including those with leather, iron-shod (ferré), or fiber soles to enhance the percussive sound of the footwork.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [
+   {
+    "title": "La Naissance de Vénus",
+    "url": "https://archive.org/details/Naissance_de_Venus",
+    "year": 2008,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Dust rising from a wooden floor during a percussive step.",
+   "The intricate patterns of a lace cuff moving in time with a violin bow.",
+   "A split-screen comparing a 1700s notation diagram with a modern dancer's feet."
+  ],
+  "costume_notes": "In the Baroque court, the Gigue was performed in formal aristocratic attire—heeled shoes, waistcoats, and heavy silk gowns—which necessitated a controlled, elegant execution of the quick steps. In theatrical settings, costumes were more varied to suit the character. In the later Quebecois and folk traditions, various types of shoes are used, including those with leather, iron-shod (ferré), or fiber soles to enhance the percussive sound of the footwork.",
+  "setting_notes": "The Gigue served as a social display of skill and 'noble' bearing for the aristocracy. In the theatre, it functioned as a celebratory finale to a performance. In the context of the Baroque suite, it provided a lively, optimistic resolution to the sequence of dances. In Quebec, where it was recognized as intangible cultural heritage in 2023, it remains a symbol of community identity and a 'quintessence' of traditional dance.",
+  "map": {
+   "country": "France",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "49 tutorial(s) of the classical-court family studied",
+  "videos_studied": 49,
+  "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two",
+   "sindhet",
+   "shoulders down",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "add the legs",
+   "use your back",
+   "reach to the wall"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gigue",
+  "https://www.wikidata.org/wiki/Q567915",
+  "https://fr.wikipedia.org/wiki/Gigue_(danse)",
+  "https://es.wikipedia.org/wiki/Giga_(danza)",
+  "https://pt.wikipedia.org/wiki/Giga_(dança)",
+  "https://de.wikipedia.org/wiki/Gigue",
+  "https://archive.org/details/ausderjugendzeit00rege"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "e201e35ca100963d38425bb3e8df4f37e00f6e2498386c99719b46d7edda4d3a",
+ "hero_checked": "pass"
+}

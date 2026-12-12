@@ -1,6 +1,6 @@
 # Ngajat — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the origins & history section; lineage; two or more connections; what to avoid / common mistakes
 

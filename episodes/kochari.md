@@ -1,8 +1,8 @@
 # Kochari — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A community elder who emphasizes the strength of the grip and the historical weight of the steps.
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand abreast with other dancers
 NARRATION: Join hands with neighbors
-NARRATION: Count it: step by step verbal description.
+NARRATION: Count it: 1-2-3 / 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: step by step verbal description. The meter is 2/4 (for Pontic variant).
+NARRATION: Count: 1-2-3 / 1-2-3-4-5-6-7-8. The meter is 2/4 (for Pontic variant).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -121,7 +121,7 @@ NARRATION: Drill: Abreast standing alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: step by step verbal description · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute jumping movements imitating a goat
@@ -129,7 +129,7 @@ NARRATION: Step 4: Perform deep squats
 NARRATION: Drill: The hand-hold grip
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: step by step verbal description · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,14 +141,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: knees should not be closed, they should be open
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: step by step verbal description.
+NARRATION: Count-in: 1-2-3 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -179,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: step by step verbal description. The meter is 2/4 (for Pontic variant).
+NARRATION: Count: 1-2-3 / 1-2-3-4-5-6-7-8. The meter is 2/4 (for Pontic variant).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -192,7 +192,7 @@ NARRATION: Drill: The 'butting' squat
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: step by step verbal description · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Goat Imitation: Jumping movements that mimic the behavior of goats.
@@ -201,7 +201,7 @@ NARRATION: Drill: Low-to-high jump transitions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: step by step verbal description · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,14 +213,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: knees should not be closed, they should be open
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: step by step verbal description.
+NARRATION: Count-in: 1-2-3 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle dance; dancers stand abreast.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -251,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: step by step verbal description. The meter is 2/4 (for Pontic variant).
+NARRATION: Count: 1-2-3 / 1-2-3-4-5-6-7-8. The meter is 2/4 (for Pontic variant).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -265,7 +265,7 @@ NARRATION: Drill: The tremolo body shake
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: step by step verbal description · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Tremolo Step: A modern addition involving shaking the entire body.
@@ -273,7 +273,7 @@ NARRATION: Drill: Increasing tempo from moderate to fast
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: step by step verbal description · repetitions: 3
+COUNTS: 1-2-3 / 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,14 +285,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: knees should not be closed, they should be open
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the hand-holding and upper body 'tremolo' shake while seated; substitute high jumps with rhythmic toe-taps. · For children: A 'follow the leader' game where children compete to see who can jump the highest like a goat. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: step by step verbal description.
+NARRATION: Count-in: 1-2-3 / 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circle dance; dancers stand abreast.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -329,9 +329,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: step by step verbal description
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: step by step; a little bit faster
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3 / 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, back; tempo progression: slow → full
+Cues: otlichno; derzhim; probuem; step by step; a little bit faster
+Common mistakes the studied teachers name: knees should not be closed, they should be open
 
 Sources (3): https://en.wikipedia.org/wiki/Kochari; https://www.wikidata.org/wiki/Q86659934; https://ich.unesco.org/en/RL/01295

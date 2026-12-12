@@ -1,6 +1,6 @@
 # Hit Dem Folks — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -77,7 +77,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Cross arms twice in front of the body
 NARRATION: Raise arms in a 'U' shape
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -119,6 +119,7 @@ NARRATION: Drill: Cross arms twice smoothly in front of the chest
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bend arms inward toward the center of the body into a flexing pose
@@ -126,6 +127,7 @@ NARRATION: Step 4: Lift one leg simultaneously with the inward arm bend on the s
 NARRATION: Drill: Raise arms into a 'U' shape
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,7 +147,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -188,6 +190,7 @@ NARRATION: Drill: Bend arms inward toward the chest
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bend arms inward toward the center of the body into a flexing pose
@@ -197,6 +200,7 @@ NARRATION: Drill: Simultaneously lift one leg off the floor
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -216,7 +220,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: group dance circle-style videos and solo camera framing
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -245,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -259,6 +263,7 @@ NARRATION: Drill: Execute Hit Dem Folks consecutively with varied phrasing
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: The Hit: Performer raises their arms, bends them inward toward the center of the body, and lifts one leg in a flexing pose synchronized to the beat.
@@ -266,6 +271,7 @@ NARRATION: Drill: Incorporate pantomime or Memphis Jookin elements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-and-4-5-6-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -285,7 +291,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm crosses and U-shape movements while seated in a chair with upright posture. · For children: A rhythm game where children freeze in the 'flexing hit' pose whenever the music pauses. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-and-4-5-6-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: group dance circle-style videos and solo camera framing
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -324,10 +330,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-and-4-5-6-7-and-8
 Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: bounce with it; one leg go up; put a little bounce into it
+Cues: bounce with it; one leg go up; put a little bounce into it; in; hit; cross; pull
 Common mistakes the studied teachers name: doing it without a bounce; having your arm too close in your face
 
 Sources (2): https://en.wikipedia.org/wiki/Hit_Dem_Folks; https://www.wikidata.org/wiki/Q110921126

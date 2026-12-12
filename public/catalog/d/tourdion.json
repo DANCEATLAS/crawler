@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tourdion",
  "name": "Tourdion",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "FR"
@@ -91,19 +91,6 @@
     "verified": false
    }
   ],
-  "images": [
-   {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Tourdion%2C_Thoinoit_Arbeau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/Tourdion%2C_Thoinoit_Arbeau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "width": 1024,
-    "height": 683,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "attribution": "Nileida94 / Wikimedia Commons / CC BY-SA 4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ATourdion%2C_Thoinoit_Arbeau.jpg",
-    "description": "This photo has been taken in the country: Italy"
-   }
-  ],
   "movie_ready": true,
   "tradition_status": "revived",
   "hero_source": "crawler:qc_replaced",
@@ -170,22 +157,6 @@
    "supported": 5,
    "rate": 0.833
   },
-  "images": [
-   {
-    "title": "File:Tourdion, Thoinoit Arbeau.jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Tourdion%2C_Thoinoit_Arbeau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/Tourdion%2C_Thoinoit_Arbeau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "width": 1024,
-    "height": 683,
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Nileida94",
-    "description": "This photo has been taken in the country: Italy",
-    "source_page": "https://commons.wikimedia.org/wiki/File%3ATourdion%2C_Thoinoit_Arbeau.jpg",
-    "attribution": "Nileida94 / Wikimedia Commons / CC BY-SA 4.0",
-    "found_in": "the Commons category of its Wikidata item"
-   }
-  ],
   "confidence": 1.0,
   "music_profile": {
    "tempo_bpm": "120",
@@ -336,8 +307,14 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 14,
   "of": 15,
+  "missing": [
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
   "via": {
    "arms": "performance",
    "study_video": "performance"
@@ -393,6 +370,6 @@
   "polished": false,
   "file": "episodes/tourdion.json"
  },
- "fingerprint": "94f2f81b3c3c44db",
- "updated": "2026-11-24"
+ "fingerprint": "2f365eb98cf6c1f5",
+ "updated": "2026-12-12"
 }

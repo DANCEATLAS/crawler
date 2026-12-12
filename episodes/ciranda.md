@@ -1,6 +1,6 @@
 # Ciranda — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Hold hands in a circle facing the center
 NARRATION: Step clockwise around the ring
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: 1-2-3-4 / 1-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is quaternário simples.
+NARRATION: Count: 1-2-3-4 / 1-8. The meter is quaternário simples.
 NARRATION: Rhythm pattern: toque grave da zabumba na cabeça do compasso e toques abafados nos outros tempos.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,7 +121,7 @@ NARRATION: Drill: Hand-holding circle formation
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Stamp firmly with the left foot forward on the zabumba downbeat
@@ -129,7 +129,7 @@ NARRATION: Step 4: Take two steps backward
 NARRATION: Drill: Clockwise walking step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,15 +141,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 NARRATION: Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar
+NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / 1-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is quaternário simples.
+NARRATION: Count: 1-2-3-4 / 1-8. The meter is quaternário simples.
 NARRATION: Rhythm pattern: toque grave da zabumba na cabeça do compasso e toques abafados nos outros tempos.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -191,14 +191,14 @@ NARRATION: Step 1: Take two steps forward
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Left-foot stamp and step sequence: Stepping clockwise in the circle while stamping the left foot forward on the heavy zabumba beat, moving two steps back and two steps forward.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -209,15 +209,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 NARRATION: Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar
+NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / 1-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: large ring on beaches and squares, moving to the right, inner ring forms if too large
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is quaternário simples.
+NARRATION: Count: 1-2-3-4 / 1-8. The meter is quaternário simples.
 NARRATION: Rhythm pattern: toque grave da zabumba na cabeça do compasso e toques abafados nos outros tempos.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -260,14 +260,14 @@ NARRATION: Step 2: Take two steps forward
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Left-foot stamp and step sequence: Stepping clockwise in the circle while stamping the left foot forward on the heavy zabumba beat, moving two steps back and two steps forward.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 1-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -278,15 +278,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 NARRATION: Teachers of this dance warn against: ficar fazendo o passo da ciranda sem sair do lugar
+NARRATION: Teachers of this dance warn against: confusing the front and back stepping sequence
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Sit in a circle holding hands or a light cloth tether, tapping the left foot forward on the beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / 1-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: large ring on beaches and squares, moving to the right, inner ring forms if too large
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -326,9 +326,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2-3-4
-Demonstration: views used by most teachers: back, front, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: cruza abre cruza abre; chuto cruzo abro cruzo; pisa na frente e atrs; gira gira gira junto; balano balano balano junto
-Common mistakes the studied teachers name: confusing the front and back stepping sequence; ficar fazendo o passo da ciranda sem sair do lugar
+Counting: 1-2-3-4 / 1-8
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: pisa na frente e atrs; gira gira gira junto; balano balano balano junto; cruza abre cruza abre; chuto cruzo abro cruzo
+Common mistakes the studied teachers name: ficar fazendo o passo da ciranda sem sair do lugar; confusing the front and back stepping sequence
 
 Sources (5): https://en.wikipedia.org/wiki/Group_dance; https://www.wikidata.org/wiki/Q504476; https://pt.wikipedia.org/wiki/Ciranda; https://es.wikipedia.org/wiki/Ciranda; https://de.wikipedia.org/wiki/Ciranda

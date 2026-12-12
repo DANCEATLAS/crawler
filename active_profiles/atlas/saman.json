@@ -1,13 +1,91 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex alternating patterns",
+          "Extended periods of kneeling"
+        ],
+        "counts": "Basic 4-count rhythms.",
+        "duration_minutes": "5",
+        "game_version": "A 'follow the leader' game where children mimic the syekh's claps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid torso twisting",
+          "Deep kneeling",
+          "High-speed acceleration"
+        ],
+        "counts": "Simple 1-2-3-4 patterns without acceleration.",
+        "seated_version": "Perform in a standard chair to avoid knee strain from the seiza position.",
+        "standing_version": "Not recommended as the dance is fundamentally seated.",
+        "tempo_and_range": "Maintain a constant medium tempo; reduce the force of chest slaps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Clapping, finger clicking, and striking the chest and thighs",
+      "difficulty": "advanced",
+      "footwork": "Static seated position; no footwork described in sources",
+      "formation_and_space": "Tight horizontal line, shoulder-to-shoulder",
+      "hips_and_torso": "Swaying, twisting, and bending the upper body in unison",
+      "levels_and_jumps": "Low level (seated); no jumps",
+      "partnering": "None; group synchronization only",
+      "posture": "Kneeling or sitting on heels (seiza-like), upright torso",
+      "signature_moves": [
+        {
+          "description": "Rapidly alternating arm movements that create a visual ripple effect across the line",
+          "name": "Thousand Hands"
+        }
+      ],
+      "tempo_feel": "Starts steady and builds to an intense, rapid-fire speed",
+      "what_to_avoid": "Breaking the line's synchronization; moving out of time with the syekh's lead"
+    },
+    "music_profile": {
+      "instruments": [
+        "Body percussion",
+        "Human voice"
+      ],
+      "meter": "4/4 or 2/4",
+      "mood_keywords": [
+        "energetic",
+        "synchronized",
+        "spiritual",
+        "communal"
+      ],
+      "musical_form": "Call and response between leader and group with accelerating sections",
+      "reference_recordings": [
+        {
+          "artist": "Indonesia Students' Group in University of Malaya",
+          "title": "Saman Dance"
+        }
+      ],
+      "rhythm_pattern": "Rapid, syncopated body percussion strikes",
+      "sound_description": "A percussive soundscape created entirely by the human body, featuring sharp claps, hollow chest thumps, and rhythmic chanting in the Gayo language.",
+      "tempo_bpm": "Starts at ~80 BPM and accelerates to over 160 BPM",
+      "vocal_style": "Choral singing of verses (syair) led by a soloist (syekh)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Sit in seiza position (kneeling on heels) in a tight shoulder-to-shoulder line",
+        "Perform rhythmic hand claps in front of the chest",
+        "Alternating chest slaps and thigh slaps using both hands",
+        "Sway the torso left and right in synchronization with the row",
+        "Click fingers and slap the ground in front of the knees"
+      ],
+      "formation": "A single, tightly packed horizontal line",
+      "level_notes": "Requires high endurance and extreme synchronization with neighbors.",
+      "rhythm": "Accelerating tempo starting medium and reaching a fast, trepidant pace"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "421b361010d524a21887d74ef361128d787de413a625bf3ba5724670ab9c9744",
+  "fingerprint": "811f74013931b423d08b3e8dac1c56b8fb86f91a1bc545a684a59a6aecc09f21",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +93,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns (counts) for the 'thousand hands' sequence? Evidence needed: https://ich.unesco.org/en/USL/00509"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the 'alternating moves of opposing dancers' look in practice? Evidence needed: https://ich.unesco.org/en/USL/00509"
     ]
   },
   "id": "atlas:saman",
@@ -45,8 +122,27 @@
   ],
   "music_options": [],
   "name": "Saman",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "41b9b221eb4e3160",
+      "next_evidence": "https://ich.unesco.org/en/USL/00509",
+      "question": "What are the specific rhythmic patterns (counts) for the 'thousand hands' sequence?",
+      "source": "https://ich.unesco.org/en/USL/00509",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional material for the acceleration phase."
+    },
+    {
+      "domain": "video",
+      "id": "701bada2a3b5f746",
+      "next_evidence": "https://ich.unesco.org/en/USL/00509",
+      "question": "How do the 'alternating moves of opposing dancers' look in practice?",
+      "source": "https://ich.unesco.org/en/USL/00509",
+      "status": "candidate_unreviewed",
+      "why_needed": "UNESCO mentions alternating moves which contradict the 'homogeneous line' description in other sources."
+    }
+  ],
+  "research_file": "research_results/saman.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +153,13 @@
   },
   "slug": "saman",
   "sources": [
-    "https://ich.unesco.org/en/USL/saman-dance-00509",
-    "https://en.wikipedia.org/wiki/Saman_(dance)"
+    "https://en.wikipedia.org/wiki/Saman_(dance)",
+    "https://www.wikidata.org/wiki/Q2367252",
+    "https://es.wikipedia.org/wiki/Saman_(baile)",
+    "https://fr.wikipedia.org/wiki/Saman_(danse)",
+    "https://it.wikipedia.org/wiki/Saman_(danza)",
+    "https://ich.unesco.org/en/USL/00509"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

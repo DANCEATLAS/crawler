@@ -1,8 +1,8 @@
 # Butoh — episode pack
 
-*Status: draft · built 2026-12-11 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the music & instruments section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the music & instruments section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A practitioner with experience in both Japanese and international butoh lineages.
@@ -112,7 +112,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Visualization of internal or external forces to trigger movement.
 NARRATION: Step 2: Slow-motion control of limbs and facial expressions.
 NARRATION: Drill: Slow-motion walking
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -132,11 +132,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: sudden movement that will disintegrate your body
+NARRATION: Teachers of this dance warn against: going from side to side too much
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -179,7 +180,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Visualization of internal or external forces to trigger movement.
 NARRATION: Step 2: Slow-motion control of limbs and facial expressions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -198,11 +199,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: sudden movement that will disintegrate your body
+NARRATION: Teachers of this dance warn against: going from side to side too much
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -245,7 +247,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Visualization of internal or external forces to trigger movement.
 NARRATION: Step 2: Slow-motion control of limbs and facial expressions.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -264,11 +266,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: sudden movement that will disintegrate your body
+NARRATION: Teachers of this dance warn against: going from side to side too much
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery.
 MUSIC: silence
 OPTIONS: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: .
@@ -308,9 +311,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 16 tutorial(s) of the stage-contemporary family studied · videos studied: 16
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
+Demonstration: views used by most teachers: front; tempo progression: slow
+Cues: stay in one line; heels do not lift up
+Common mistakes the studied teachers name: sudden movement that will disintegrate your body; going from side to side too much
 
 Sources (6): https://en.wikipedia.org/wiki/Butoh; https://www.wikidata.org/wiki/Q1018001; https://es.wikipedia.org/wiki/Butō; https://fr.wikipedia.org/wiki/Butō; https://pt.wikipedia.org/wiki/Butoh; https://de.wikipedia.org/wiki/Butoh

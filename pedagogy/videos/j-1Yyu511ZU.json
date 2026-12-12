@@ -130,14 +130,57 @@
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-11T04:19:14Z",
+  "asked_at": "2026-12-12T03:54:47Z",
   "window": {
    "start_s": 33,
    "end_s": 513,
    "resolution": "low"
   },
   "human_verified": false,
-  "readings": [],
-  "status": "failed"
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "geda geda gden ta / ghed dita ta kee dita ta geda geda gden ",
+    "steps": [
+     {
+      "t": "03:48",
+      "name": "Basic Jhumair step",
+      "counts": "",
+      "feet": "Left foot steps first, lifting and tapping in rhythm.",
+      "body": "Both hands up in the air."
+     }
+    ],
+    "pattern": "Dancers form a line or circle, stepping in rhythm with the dhol beat and progressing forward or in a circle.",
+    "cannot_tell": "Speed of original steps cannot be fully determined due to demonstration pacing.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "tadhina ta ge geda ge tadhina tataketa / tadhina ta ge geda ",
+    "steps": [
+     {
+      "t": "3:48",
+      "name": "Basic step",
+      "counts": "",
+      "feet": "The dancer starts with feet together, then steps with the left foot, followed by a series of small, rhythmic steps, ending with the right foot.",
+      "body": "The dancer holds both arms up, slightly bent at the elbows, and moves them in a rhythmic, swaying motion."
+     },
+     {
+      "t": "3:52",
+      "name": "Basic step with sword",
+      "counts": "",
+      "feet": "The dancer performs the same footwork as the basic step.",
+      "body": "The dancer holds a sword in the right hand, moving it in a rhythmic, circular motion, while the left hand is on the hip."
+     }
+    ],
+    "pattern": "The dancers form a line and perform the basic step, moving in a rhythmic, swaying motion, while the drummer plays the rhythm.",
+    "cannot_tell": "The exact speed of the dance and the specific meaning of the lyrics could not be determined.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
  }
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "kuduro",
  "name": "Kuduro",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AO"
@@ -12,14 +12,18 @@
   "name": "Kuduro",
   "country": "Angola",
   "country_code": "AO",
+  "flag_emoji": "🇦🇴",
   "region": "Central Africa",
+  "family": "street-urban",
   "era": "Late 1980s–1990s (Angolan civil war era)",
   "tagline": "Angola's frenetic electronic street dance of survival and joy",
   "profile": "Kuduro is a high-energy Angolan electronic dance and music style that took shape in Luanda from the late 1980s into the 1990s, combining traditional Angolan semba with Western house and techno (Music of Angola, Wikipedia). It is danced at roughly 140 beats per minute with fast, stiff, often acrobatic footwork, hip thrusts and rapid arm gestures. Tony Amado is credited with naming and popularizing it, reportedly inspired by a stiff bar-dance scene in the film Kickboxer; the dance came before the music (FIELD journal; NPR).",
   "insight": "Born during a brutal civil war, kuduro became, in scholar Marissa Moorman's framing via NPR, \"a story of triumph over bone-crushing conditions\" — young men in Luanda's musseques turned hardship into a defiant celebration of being alive, and the style later went global through acts like Buraka Som Sistema.",
   "aliases": [
    "Kuduru",
-   "Koduro"
+   "Koduro",
+   "Cu Duro",
+   "Batida"
   ],
   "related": [
    "Semba",
@@ -28,7 +32,13 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Music_of_Angola",
-   "https://www.npr.org/sections/therecord/2012/12/26/167628341/kuduro-the-dance-that-keeps-angola-going"
+   "https://www.npr.org/sections/therecord/2012/12/26/167628341/kuduro-the-dance-that-keeps-angola-going",
+   "https://en.wikipedia.org/wiki/Kuduro",
+   "https://www.wikidata.org/wiki/Q1191544",
+   "https://pt.wikipedia.org/wiki/Kuduro",
+   "https://es.wikipedia.org/wiki/Kuduro",
+   "https://fr.wikipedia.org/wiki/Kuduro",
+   "https://de.wikipedia.org/wiki/Kuduro"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kuduro",
   "wikidata_qid": "Q1191544",
@@ -128,6 +138,35 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-12T03:21:27Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Kuduro emerged in the late 1980s in Luanda, Angola, as a direct response to the country's turbulent political climate and the hardships of the Angolan Civil War. The genre was born in the musseques—the informal, unpaved neighborhoods of the capital—where young producers began mixing African percussion samples with imported Caribbean sounds like soca and 'hard' zouk (zouk béton). This early style, known as Batida, was soon infused with European house and techno influences brought back by middle-class youth who had studied abroad. Tony Amado, the self-proclaimed creator of the genre, famously states that the dance predated the music; he was inspired by a scene in the 1989 film 'Kickboxer' where Jean-Claude Van Damme performs a stiff, unusual dance while intoxicated. The name 'Kuduro' itself translates from Portuguese ('cu duro') to 'hard buttocks,' referring to the rigid, aggressive posture of the dancers, though it also carries the Kimbundu locative meaning of being 'in a hard place' or 'hard times.'\n\nThe movement vocabulary of kuduro is deeply rooted in the physical reality of wartime Angola. Dancers often employ body movements that emanate stillness, incoordination, and falling, specifically mimicking the stature and movements of landmine victims and amputees. This 'performance of debility' serves as a powerful act of survival and social criticism, reclaiming space in a city marked by violence and displacement. The dance is traditionally performed in the streets, where groups gather in circles (rodas) and individuals take turns entering the center to showcase their dexterity, speed, and sexuality. Movements are characterized by staccato isolations, pop-and-lock techniques, and breakdancing elements, all performed at a frantic pace that matches the music's 140 BPM tempo. Popular dancers like Costuleta, an amputee himself, have become icons of the genre, demonstrating how kuduro expands inclusivity to disabled bodies while challenging normative notions of ability.\n\nTechnologically, kuduro is a 'DIY' genre whose evolution mirrors the availability of hardware and software in Angola. The first generation (early 1990s) relied on all-in-one sequencer/sampler workstations with limited memory, resulting in the short, loop-based instrumental tracks typical of early house and techno. The second generation saw a democratization of the genre through the proliferation of personal computers and pirated software, specifically Fruity Loops (FL Studio). This allowed producers in lower-income neighborhoods to create 'urgent' vocal-heavy tracks from home studios. By the third generation, the sound expanded further, incorporating Afrohouse and N'dombolo influences and moving toward more professional sequencing software like Cubase or Logic Pro. Today, kuduro is a global culture, popularized internationally by acts like Buraka Som Sistema and Titica, and remains a vital expression of Angolan identity across the diaspora.",
+  "albums": [
+   {
+    "title": "Black Diamond",
+    "artist": "Buraka Som Sistema",
+    "year": "2008",
+    "mbid": "50035819-c6d1-3060-9bda-7ee43983ff33",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/50035819-c6d1-3060-9bda-7ee43983ff33",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Kuduro",
+    "verified": true
+   },
+   {
+    "title": "From Buraka to the World",
+    "artist": "Buraka Som Sistema",
+    "year": "2006",
+    "mbid": "e9440b45-502e-3296-8b14-8ff877b9c2d3",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/e9440b45-502e-3296-8b14-8ff877b9c2d3",
+    "type": "EP",
+    "source": "https://fr.wikipedia.org/wiki/Kuduro",
+    "verified": true
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -155,6 +194,251 @@
    "semba",
    "kizomba"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Kuduro was developed in Luanda in the late 1980s during the Angolan Civil War. It began as a dance style inspired by Jean-Claude Van Damme's performance in the film 'Kickboxer' (1989). Musically, it evolved from 'Batida,' a mix of African percussion with Caribbean soca and zouk. The genre's aesthetic was shaped by the 'musseques' (slums) and the need for the younger generation to cope with political instability and repression. After independence, the MPLA party even adopted the genre for political campaigns due to its massive popularity among the youth.",
+   "how_it_is_danced": "The dance is performed in street circles where participants take turns in the center. It is characterized by 'broken' body parts, isolations, and staccato movements. Dancers often simulate disability, such as dancing on knees or crawling, to mimic landmine victims. The style is aggressive and agitated, featuring fast footwork, hip thrusts, and elements of breakdancing and pop-and-lock. The posture is often rigid, giving the impression of 'hard buttocks' (cu duro).",
+   "music_and_instruments": "Kuduro is primarily an electronic genre. Early tracks were made on sequencer/sampler workstations with limited memory, leading to short loops. Later, the use of Fruity Loops (FL Studio) democratized production. The music features a fast four-to-the-floor bass drum beat (approx. 140 BPM) with the first two hits of a tresillo pattern on snare or sidestick. It frequently samples everyday sounds like cellphones and keyboards, alongside 'urgent' vocal styles.",
+   "costume_and_setting": "Kuduro is a street-based culture, traditionally performed in the musseques of Luanda or in transit vans (candongueiros). Modern performers often use distinctive hair dye (as seen with Nagrelha) or typical costumes like those of the Namayer group. The setting is participatory, with audiences clapping and cheering in a circle formation.",
+   "occasions_and_meaning": "The dance serves as a means of artistic expression for marginalized Angolans to claim space in the city and criticize society. It is a celebration of survival ('triumph over bone-crushing conditions') and a way to turn the trauma of war and disability into a source of pride and sexuality. It is performed at festivals, clubs, and spontaneous street gatherings.",
+   "notable_figures": "Tony Amado is the self-proclaimed creator and 'King of Kuduro.' Sebem is considered a founder and the first MC to 'toast' over the beats. Costuleta is a famous amputee dancer known for his dexterity. Titica is an internationally renowned transgender kudurista. Buraka Som Sistema is credited with the genre's internationalization.",
+   "regional_variants": "The 'Lisbon variety' or 'Progressive Kuduro' mixes the original Angolan sound with heavy European house, techno, breakbeat, and grime. In Angola, the genre has seen three generations: the first was instrumental and loop-based; the second was faster (140 BPM) with urgent vocals; the third incorporates slower Afrohouse and N'dombolo rhythms.",
+   "lineage": "Kuduro is a hybrid of traditional Angolan semba and kilapanga with modern electronic influences like house, techno, and Caribbean soca/zouk. It shares a lineage with other African electronic styles like South African kwaito and Brazilian funk carioca."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Assume a rigid, slightly crouched posture with 'hard' glutes.",
+    "Execute fast, staccato footwork following the 140 BPM four-to-the-floor beat.",
+    "Incorporate isolations where body parts appear to 'break' or move independently.",
+    "Perform 'debility' moves: dropping to the knees or simulating a limp with rhythmic precision.",
+    "Enter the center of the circle to perform a high-energy solo sequence including hip thrusts."
+   ],
+   "rhythm": "Fast four-to-the-floor bass drum with a tresillo-influenced snare pattern.",
+   "formation": "Street circle (roda) with soloists in the center.",
+   "level_notes": "Requires high cardiovascular endurance and the ability to perform rapid isolations. Beginners should focus on the 140 BPM pulse before attempting acrobatic or floor-based 'debility' moves."
+  },
+  "claims": [
+   {
+    "text": "Kuduro was developed in Luanda, Angola, in the late 1980s.",
+    "source": "https://en.wikipedia.org/wiki/Kuduro"
+   },
+   {
+    "text": "The dance moves often emulate the stature and movements of disabled persons and amputees.",
+    "source": "https://en.wikipedia.org/wiki/Kuduro"
+   },
+   {
+    "text": "Tony Amado was inspired by Jean-Claude Van Damme's dance in the film Kickboxer.",
+    "source": "https://en.wikipedia.org/wiki/Kuduro"
+   },
+   {
+    "text": "The music is characterized by a fast four-to-the-floor beat at approximately 140 BPM.",
+    "source": "https://en.wikipedia.org/wiki/Kuduro"
+   },
+   {
+    "text": "The name 'Kuduro' refers to 'hard buttocks' in Portuguese.",
+    "source": "https://en.wikipedia.org/wiki/Kuduro"
+   },
+   {
+    "text": "Kuduro is a living tradition practiced as the dominant youth culture in Angola.",
+    "source": "https://de.wikipedia.org/wiki/Kuduro"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "albums": [
+   {
+    "title": "Black Diamond",
+    "artist": "Buraka Som Sistema",
+    "year": "2008",
+    "mbid": "50035819-c6d1-3060-9bda-7ee43983ff33",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/50035819-c6d1-3060-9bda-7ee43983ff33",
+    "type": "Album",
+    "source": "https://fr.wikipedia.org/wiki/Kuduro",
+    "verified": true
+   },
+   {
+    "title": "From Buraka to the World",
+    "artist": "Buraka Som Sistema",
+    "year": "2006",
+    "mbid": "e9440b45-502e-3296-8b14-8ff877b9c2d3",
+    "musicbrainz_url": "https://musicbrainz.org/release-group/e9440b45-502e-3296-8b14-8ff877b9c2d3",
+    "type": "EP",
+    "source": "https://fr.wikipedia.org/wiki/Kuduro",
+    "verified": true
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "140",
+   "meter": "4/4",
+   "rhythm_pattern": "Four-to-the-floor bass drum with the first two hits of a tresillo pattern on the snare.",
+   "instruments": [
+    "Drum machines",
+    "Synthesizers",
+    "Samplers",
+    "Sequencers",
+    "Vocal samples (cellphones, keyboards)"
+   ],
+   "vocal_style": "Urgent, rhythmic 'toasting' or chanting, often with low-fidelity recording aesthetics.",
+   "musical_form": "Loop-based, repetitive, and predominantly electronic.",
+   "mood_keywords": [
+    "Energetic",
+    "Aggressive",
+    "Uptempo",
+    "Urgent",
+    "Defiant"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Yah!",
+     "artist": "Buraka Som Sistema"
+    },
+    {
+     "title": "Amba Kuduro",
+     "artist": "Tony Amado"
+    },
+    {
+     "title": "Felicidade",
+     "artist": "SeBem"
+    }
+   ],
+   "sound_description": "A high-speed electronic sound defined by a relentless 140 BPM kick drum, metallic snare accents, and gritty, often pirated synth loops. Vocals are percussive and urgent, frequently delivered with a raw, low-fidelity edge."
+  },
+  "movement_profile": {
+   "posture": "Rigid and 'hard' (cu duro), often slightly crouched or tilted to simulate physical tension.",
+   "footwork": "Fast, staccato steps that match the 140 BPM pulse; includes rapid shifts in weight and 'broken' steps.",
+   "arms_and_hands": "Rapid gestures, often jerky or isolative, complementing the 'broken' aesthetic of the torso.",
+   "hips_and_torso": "Aggressive hip thrusts and torso isolations; the body appears to 'break down' into independent moving parts.",
+   "formation_and_space": "Performed in a participatory street circle (roda); dancers take up space aggressively to recast their environment.",
+   "partnering": "Primarily solo within a group context; participation is open to everyone in the circle.",
+   "tempo_feel": "Frenetic and urgent; the dancer must maintain high energy to match the electronic beat.",
+   "signature_moves": [
+    {
+     "name": "Performance of Debility",
+     "description": "Simulating the movements of an amputee or landmine victim, including dancing on knees or rhythmic limping."
+    },
+    {
+     "name": "Cu Duro",
+     "description": "A movement where the buttocks are held rigid while the rest of the body moves aggressively."
+    }
+   ],
+   "levels_and_jumps": "Frequent level changes, including dropping to the knees, crawling, and occasional acrobatic floor work.",
+   "difficulty": "advanced",
+   "what_to_avoid": "Avoid fluid, lyrical movements; the style must remain staccato and 'hard'. Respect the cultural origin of 'debility' moves—they are expressions of survival, not mockery."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Landmines",
+   "logline": "In the war-torn streets of Luanda, young Angolans transformed the trauma of survival into the world's most aggressive and inclusive electronic dance.",
+   "beats": [
+    "Open on a dusty street in a Luanda musseque, where a circle of youth claps to a 140 BPM beat.",
+    "Tony Amado explains his inspiration from a Van Damme movie and the birth of 'Cu Duro'.",
+    "A montage of the Angolan Civil War transitions into dancers mimicking the gait of landmine survivors.",
+    "Costuleta performs a high-energy solo, showing how disability is integrated into the dance's power.",
+    "The scene shifts to a home studio where a producer uses pirated software to create a new 'batida'.",
+    "The dance travels to Lisbon, showing Buraka Som Sistema bringing the sound to a massive European festival.",
+    "Final scene: A young kudurista in Luanda looks at the camera, stating the dance is about 'claiming space'."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Pulse",
+     "goal": "Master the 140 BPM four-to-the-floor bounce.",
+     "drills": [
+      "Static bounce with rigid glutes",
+      "Double-time foot taps",
+      "Basic 4/4 weight shifts"
+     ]
+    },
+    {
+     "level": "The Break",
+     "goal": "Learn the staccato isolations of the torso and limbs.",
+     "drills": [
+      "Shoulder pops on the snare hit",
+      "Hip thrust isolations",
+      "The 'broken' arm wave"
+     ]
+    },
+    {
+     "level": "The Survival",
+     "goal": "Incorporate level changes and 'debility' motifs.",
+     "drills": [
+      "Knee-drop transitions",
+      "The rhythmic limp step",
+      "Circle entry solo sequence"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Dust rising from unpaved streets",
+    "Brightly dyed hair (Nagrelha style)",
+    "Landmine warning signs juxtaposed with dancing feet",
+    "Fruity Loops interface on an old PC monitor"
+   ],
+   "instructor_persona": "A high-energy Luanda street dancer who emphasizes that every 'broken' movement is a sign of strength.",
+   "music_cue": "A raw, instrumental batida that starts with a cellphone ringtone sample before the 140 BPM kick hits."
+  },
+  "connections": [
+   {
+    "name": "Semba",
+    "relation": "parent",
+    "note": "Kuduro is a modernized, electronic evolution of traditional semba rhythms."
+   },
+   {
+    "name": "Afro house",
+    "relation": "sibling",
+    "note": "Shares electronic roots and often overlaps in modern Angolan club sets."
+   },
+   {
+    "name": "Kwaito",
+    "relation": "sibling",
+    "note": "Another African electronic genre (from South Africa) that reappropriates Western house music."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Focus on rhythmic arm isolations and shoulder pops while seated; maintain the 140 BPM pulse through hand claps.",
+    "standing_version": "Reduce the tempo to 70 BPM; focus on the 'hard' posture and gentle weight shifts without the high-impact jumps.",
+    "tempo_and_range": "Half-time tempo; limit range of motion in the hips to protect the lower back.",
+    "counts": "Simple 1-2-3-4 counts on the beat.",
+    "avoid": [
+     "Knee drops",
+     "Floor crawling",
+     "Rapid torso twisting"
+    ]
+   },
+   "children": {
+    "game_version": "A 'freeze' game where children must hold a 'hard' (rigid) pose whenever the music stops.",
+    "duration_minutes": "15",
+    "counts": "Focus on the 1-2-3-4 bass drum pulse.",
+    "avoid": [
+     "Highly sexualized hip thrusts",
+     "Complex acrobatic floor work"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-12T03:21:27Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -213,6 +497,15 @@
    }
   }
  ],
- "fingerprint": "d1cfa1ec0bf02646",
- "updated": "2026-12-10"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 1,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kuduro.json"
+ },
+ "fingerprint": "4b8f041b9adcd726",
+ "updated": "2026-12-12"
 }

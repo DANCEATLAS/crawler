@@ -1,0 +1,179 @@
+{
+ "youtube_id": "gkkL8xEiZiw",
+ "slug": "guaracha",
+ "dance": "Guaracha",
+ "title": "Pasos basicos para Aprender ah bailar Guaracha- Tibir & cumbia sonidera",
+ "channel": "The New Mambo ",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-12T03:46:32Z",
+ "url": "https://www.youtube.com/watch?v=gkkL8xEiZiw",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The lead teacher explains the steps clearly and demonstrates both male and female footwork with a partner. He uses counting and verbal instructions to guide the students through the movements.",
+  "language": "es",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces himself and his partner"
+   },
+   {
+    "t": "1:15",
+    "segment": "breakdown",
+    "note": "Teacher breaks down the basic step for men"
+   },
+   {
+    "t": "3:06",
+    "segment": "breakdown",
+    "note": "Partner demonstrates the basic step for women"
+   },
+   {
+    "t": "5:09",
+    "segment": "music_practice",
+    "note": "Dancing with music and partner"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "puntea hacia abajo",
+   "pateo y abro",
+   "1 2 3 4"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "paso basico de guaracha",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Basic step with front steps, toe tap, and open kick"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown for both men and women roles",
+    "Repetition of counts"
+   ],
+   "what_hinders": [
+    "None noted"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:43",
+    "text": "Yo cuento ocho tiempos, verdad, porque la música tiene tiempos"
+   },
+   {
+    "t": "1:18",
+    "text": "Empezamos con el pie derecho, piso hacia enfrente"
+   },
+   {
+    "t": "3:14",
+    "text": "Empiezan las mujeres con el pie izquierdo"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 115,
+    "end_s": 150,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates footwork counting out loud from one to eight",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution details",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down the exact opposite footwork for men and women side-by-side in front of a mirror."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-12T03:53:23Z",
+  "window": {
+   "start_s": 55,
+   "end_s": 535,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "01:24",
+      "name": "basic step (man)",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "1-2-3-4 step forward right, left, right, point left toe; 5-6 step side left, side right; 7-8 tap/cross right foot behind",
+      "body": "arms relaxed, weight transfers between feet"
+     },
+     {
+      "t": "03:25",
+      "name": "basic step (woman)",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "1-2-3-4 step back/left, right, left, point right toe; 5-6 step side right, side left; 7-8 tap/cross left foot behind",
+      "body": "facing partner, arms relaxed"
+     }
+    ],
+    "pattern": "The basic step alternates between man's footwork and woman's footwork, repeated continuously to the rhythm.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "1:24",
+      "name": "Basic step",
+      "counts": "1-2-3-4",
+      "feet": "Step forward with right foot on 1, step in place with left foot on 2, step in place with right foot on 3, touch left toe on 4",
+      "body": "Arms are relaxed at sides"
+     },
+     {
+      "t": "1:36",
+      "name": "Kick and open",
+      "counts": "5-6",
+      "feet": "Kick left foot forward on 5, step left foot to the side on 6",
+      "body": "Bend knees on 5, open arms to the sides on 6"
+     },
+     {
+      "t": "1:56",
+      "name": "Kick and point",
+      "counts": "7-8",
+      "feet": "Kick right foot forward on 7, point right toe behind left foot on 8",
+      "body": "Keep body upright"
+     }
+    ],
+    "pattern": "The basic step is a continuous 8-count pattern that repeats.",
+    "cannot_tell": "The video is in Spanish, which I cannot follow, but the counting is clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.67
+ }
+}

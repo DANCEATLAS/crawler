@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chacarera",
  "name": "Chacarera",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -412,24 +412,176 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "1563343202473",
+    "url": "https://archive.org/details/1563343202473",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Baile chacarera",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-11T03:38:50Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "nitnxuMFu-I",
+   "url": "https://www.youtube.com/watch?v=nitnxuMFu-I",
+   "title": "¿COMO BAILAR LA CHACARERA DOBLE?",
+   "channel": "PASION FOLKLORICA",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "intro",
+     "note": "Instructor introduces the lesson on Chacarera doble."
+    },
+    {
+     "t": "0:51",
+     "seconds": 51,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of the first figure: avance y retroceso."
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "Second figure explained."
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "breakdown",
+     "note": "Third figure: giro."
+    },
+    {
+     "t": "1:24",
+     "seconds": 84,
+     "segment": "breakdown",
+     "note": "Fourth figure: vuelta entera."
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "Fifth figure: zapateo y zarandeo."
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "breakdown",
+     "note": "Sixth figure: giro."
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "breakdown",
+     "note": "Seventh figure: vuelta entera."
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "breakdown",
+     "note": "Eighth figure: zapateo y zarandeo."
+    },
+    {
+     "t": "2:36",
+     "seconds": 156,
+     "segment": "breakdown",
+     "note": "Ninth figure: giro."
+    },
+    {
+     "t": "2:47",
+     "seconds": 167,
+     "segment": "breakdown",
+     "note": "Tenth figure: media vuelta."
+    },
+    {
+     "t": "2:57",
+     "seconds": 177,
+     "segment": "breakdown",
+     "note": "Eleventh figure: zapateo y zarandeo."
+    },
+    {
+     "t": "3:08",
+     "seconds": 188,
+     "segment": "breakdown",
+     "note": "Twelfth figure: giro final."
+    },
+    {
+     "t": "3:34",
+     "seconds": 214,
+     "segment": "music_practice",
+     "note": "Full demonstration of Chacarera doble with music and spoken figure callouts."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Avance y retroceso",
+     "counts": "4 compases",
+     "description": "Forward and back movement facing partner."
+    },
+    {
+     "name": "Giro",
+     "counts": "4 compases",
+     "description": "Small circular turn."
+    },
+    {
+     "name": "Vuelta entera",
+     "counts": "8 compases",
+     "description": "Full circle around partner."
+    },
+    {
+     "name": "Zapateo y zarandeo",
+     "counts": "8 compases",
+     "description": "Men's foot stomping and women's skirt movement."
+    }
+   ],
+   "cues": [
+    "Adentro"
+   ],
+   "teacher_style": "The instructor explains each figure of the Chacarera doble calmly and structured, demonstrating positions clearly with a partner. He breaks down the figures step by step with spoken counts and descriptions.",
+   "distinctive_method": "Structurally enumerating each figure of the Argentine folk dance sequentially from first to twelfth with numbered titles.",
+   "what_works": [
+    "Clear numbering of figures and visual demonstrations by dancers."
+   ],
+   "what_hinders": [
+    "Lacks close-up footwork instruction for complex steps like zapateo."
+   ],
+   "evidence": [
+    {
+     "start_s": 51,
+     "end_s": 103,
+     "topic": "movement",
+     "observation": "A male and female dancer demonstrate the avance y retroceso figure facing each other.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot weight placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "pn2pPBpUXAk",
    "url": "https://www.youtube.com/watch?v=pn2pPBpUXAk",
@@ -605,6 +757,6 @@
   "polished": false,
   "file": "episodes/chacarera.json"
  },
- "fingerprint": "385a97d0767b115e",
- "updated": "2026-12-11"
+ "fingerprint": "c88f3f0d74328fc5",
+ "updated": "2026-12-12"
 }

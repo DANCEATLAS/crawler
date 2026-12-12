@@ -1,0 +1,874 @@
+{
+ "slug": "tutting-dance",
+ "name": "Tutting (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-12T04:21:10Z",
+ "researched_at": "2026-12-12T02:50:14Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A focused, rhythm-driven popping veteran who treats joint angles with architectural discipline and musical precision.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Tutting (dance)",
+   "King Tut",
+   "Tetris",
+   "L'égyptien"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Tutting (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Human Protractor: Geometry on the Beat",
+     "This is Tutting (dance). Late 20th century (1970s)."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Tutting (dance) · United States · Late 20th century (1970s)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Tutting developed as a specialized style within the West Coast street dance and funk culture of California during the 1960s and 1970s, which originated around Oakland, the San Francisco Bay Area, and Fresno.",
+     "The dance drew direct visual inspiration from Ancient Egyptian artistic relief styles and was named after Pharaoh Tutankhamun ('King Tut')."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally developed for social exchange, talent shows, and competitive battles where dancers aim to outperform rivals through improvisation, illusion, and visual precision.",
+     "The dance serves as an artistic visual translation of two-dimensional historic iconography into modern funk rhythm.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: TUTTING - AVICII LEVEL (SCRILLEX MIX) BY NIMISH! (https://archive.org/details/tutting-avicii-level-scrillex-mix-by-nimish)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Tutting is performed standing upright, emphasizing upper-body isolation.",
+     "Dancers manipulate the arms, hands, wrists, and elbows to create geometric configurations and boxes predominantly characterized by 90-degree right angles.",
+     "Dancers rapidly shift these angular positions in rhythm, either as solo freestyles, choreographed domino sequences with groups, or direct rounds during battles.",
+     "Watch for Pharaoh, Box Formation, Finger Tutting."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Stationary standing space, cypher battle arenas, or linear group stages."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Tutting is danced primarily to funk, electro, and disco, typically featuring a 4/4 meter with a steady tempo ranging between 90 and 120 beats per minute.",
+     "Poppers favor a strong, crisp backbeat driven by snare drums, claps, or drum machines.",
+     "Listen for the Snare drum, Drum machine, Synthesizer, Electric bass.",
+     "The pulse is 4/4 at about 105 beats a minute.",
+     "Steady 4/4 funk and electro tempo between 90 and 120 bpm, marked by heavy, resonant snare hits or mechanical drum machine claps on the backbeat. Synthesizers provide rhythmic stabs that emphasize precise joint stops and angular line shifts."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: More Bounce to the Ounce — Zapp; Egypt, Egypt — Egyptian Lover; Tour de France — Kraftwerk",
+     "Waveform or rhythm-pattern graphic: Straight, steady backbeat with sharp accents on the snare drum or drum machine claps."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Pioneering poppers who integrate tutting and related funk styles include Boogaloo Sam (Sam Solomon), Boogaloo Shrimp (Michael Chambers), Popin' Pete, Mr. Wiggles, Suga Pop, Salah Benlemqawanssa, Skeeter Rabbit, Slim Boogie, Mr. Animation, and Poppin John.",
+     "Variants include finger tutting, an intricate micro-style focusing strictly on digit isolation that gained prominence within rave and electronic dance scenes; and 'Tetris' or 'l'égyptien', the European/French lineage of right-angled arm manipulation.",
+     "Rooted in the Oakland boogaloo cultural movement, pantomime influences (such as Robert Shields' robotic isolations), and the California funk styles propagated by the Electric Boogaloos; it influenced modern hip hop, liquid dance, digits, and turfing."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Tutting (dance) is parent of Popping: Tutting developed as a specialized technique and sub-style within the popping and funk dance umbrella.",
+     "Tutting (dance) is sibling of Boogaloo: Shared historical lineage in Oakland and California funk street dance culture.",
+     "Tutting (dance) is influence of Liquid dance: Tutting and popping principles directly influenced the development of liquid and digits in rave culture."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Set upright posture with feet shoulder-width apart and chest lifted",
+     "Raise both forearms to create strict 90-degree right angles at the elbows and wrists",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From Ancient Egyptian relief carvings to West Coast funk battles, a dancer learns to forge living geometric illusions using only right angles, wrist isolations, and steady funk beats.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master static right angles and basic wrist articulation.",
+   "level": "Level 1: The 90-Degree Frame",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master static right angles and basic wrist articulation..",
+      "Level: Level 1: The 90-Degree Frame. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A focused, rhythm-driven popping veteran who treats joint angles with architectural discipline and musical precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright standing posture with isolated shoulder, elbow, and wrist joints held under controlled tension.",
+      "Arms, elbows, wrists, and fingers actively articulate strict right angles, forming parallel planes, rectangles, and geometric boxes.",
+      "Held relatively steady to provide a stable, clean visual backdrop for intricate arm and hand patterns."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Straight, steady backbeat with sharp accents on the snare drum or drum machine claps..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 73 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Set upright posture with feet shoulder-width apart and chest lifted",
+      "Step 2: Raise both forearms to create strict 90-degree right angles at the elbows and wrists",
+      "Footwork from the sources: Standing base maintaining balance; complex footwork is secondary to upper-body hand, wrist, and arm positioning.",
+      "Drill: Elbow alignment check against a 90-degree wall frame"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Form the 'pharaoh' signature pose framing the head or chest with horizontal and vertical forearm lines",
+      "Step 4: Shift wrist angles sharply on the backbeat, forming a closed square or geometric box",
+      "Drill: Wrist hinges maintaining flat palm planes on counts 1, 2, 3, 4"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Holding the static 'pharaoh' pose for 8 steady counts"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Slanted, non-perpendicular angles, soft wrist bends, and losing rhythm during fast transitions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair. · For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair.",
+      "For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 105 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master static right angles and basic wrist articulation..",
+      "Originally developed for social exchange, talent shows, and competitive battles where dancers aim to outperform rivals through improvisation, illusion, and visual precision.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Connect two arms to form continuous closing and opening boxes.",
+   "level": "Level 2: The Geometric Box",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Connect two arms to form continuous closing and opening boxes..",
+      "Level: Level 2: The Geometric Box. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A focused, rhythm-driven popping veteran who treats joint angles with architectural discipline and musical precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright standing posture with isolated shoulder, elbow, and wrist joints held under controlled tension.",
+      "Arms, elbows, wrists, and fingers actively articulate strict right angles, forming parallel planes, rectangles, and geometric boxes.",
+      "Held relatively steady to provide a stable, clean visual backdrop for intricate arm and hand patterns."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Straight, steady backbeat with sharp accents on the snare drum or drum machine claps..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 73 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Transition arms sequentially between right-angled configurations in time with the snare hit",
+      "Drill: Upper and lower arm parallel matching drills"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pharaoh: Right-angled upper body framing gesture with wrists and elbows bent in imitation of Ancient Egyptian pictorial figures.",
+      "Box Formation: Aligning two forearms and hands to enclose a neat geometric rectangle or square.",
+      "Drill: Four-count box slide and lock"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Transitioning between three distinct angular levels on the backbeat"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Slanted, non-perpendicular angles, soft wrist bends, and losing rhythm during fast transitions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair. · For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair.",
+      "For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Stationary standing space, cypher battle arenas, or linear group stages."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 105 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Connect two arms to form continuous closing and opening boxes..",
+      "Pioneering poppers who integrate tutting and related funk styles include Boogaloo Sam (Sam Solomon), Boogaloo Shrimp (Michael Chambers), Popin' Pete, Mr. Wiggles, Suga Pop, Salah Benlemqawanssa, Skeeter Rabbit, Slim Boogie, Mr. Animation, and Poppin John.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Integrate rapid shifts and basic finger tutting geometry.",
+   "level": "Level 3: Micro-Speed and Finger Precision",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Integrate rapid shifts and basic finger tutting geometry..",
+      "Level: Level 3: Micro-Speed and Finger Precision. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A focused, rhythm-driven popping veteran who treats joint angles with architectural discipline and musical precision."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright standing posture with isolated shoulder, elbow, and wrist joints held under controlled tension.",
+      "Arms, elbows, wrists, and fingers actively articulate strict right angles, forming parallel planes, rectangles, and geometric boxes.",
+      "Held relatively steady to provide a stable, clean visual backdrop for intricate arm and hand patterns."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Straight, steady backbeat with sharp accents on the snare drum or drum machine claps..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 73 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Shift wrist angles sharply on the backbeat, forming a closed square or geometric box",
+      "Step 2: Transition arms sequentially between right-angled configurations in time with the snare hit",
+      "Drill: Finger-box square creation drill using thumbs and index fingers"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Finger Tutting: Sub-style isolating individual fingers and joints into miniature geometric boxes and angles.",
+      "Drill: Alternating large arm boxes with miniature finger tuts across 8 counts"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Freestyle angular improvisation within a 100 bpm funk groove"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Slanted, non-perpendicular angles, soft wrist bends, and losing rhythm during fast transitions."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair. · For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform all arm, wrist, and finger tutting sequences while comfortably seated upright in an armless chair.",
+      "For children: Play 'Shape Shifter' where dancers freeze their arms into squares, triangles, or Egyptian statues whenever the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Stationary standing space, cypher battle arenas, or linear group stages."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 105 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate rapid shifts and basic finger tutting geometry..",
+      "Rooted in the Oakland boogaloo cultural movement, pantomime influences (such as Robert Shields' robotic isolations), and the California funk styles propagated by the Electric Boogaloos; it influenced modern hip hop, liquid dance, digits, and turfing.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 105,
+  "meter": "4/4",
+  "rhythm_pattern": "Straight, steady backbeat with sharp accents on the snare drum or drum machine claps.",
+  "instruments": [
+   "Snare drum",
+   "Drum machine",
+   "Synthesizer",
+   "Electric bass"
+  ],
+  "vocal_style": "Often instrumental or accompanied by funk vocal shouts and rhythmic electro-funk phrases.",
+  "musical_form": "Cyclic 4/4 funk groove with repeated rhythmic backbeats and electronic synthesizer riffs.",
+  "mood": [
+   "robotic",
+   "precise",
+   "funky",
+   "mechanical",
+   "hypnotic"
+  ],
+  "sound_description": "Steady 4/4 funk and electro tempo between 90 and 120 bpm, marked by heavy, resonant snare hits or mechanical drum machine claps on the backbeat. Synthesizers provide rhythmic stabs that emphasize precise joint stops and angular line shifts.",
+  "listen_before_composing": [
+   "More Bounce to the Ounce — Zapp",
+   "Egypt, Egypt — Egyptian Lover",
+   "Tour de France — Kraftwerk",
+   "Computer World / Electric Cafe — Kraftwerk (1996)",
+   "On the Nile — The Egyptian Lover (1984)",
+   "Zapp — Zapp (1980)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Tutting (dance) (United States). Meter 4/4. Tempo about 105 bpm. Rhythm pattern: Straight, steady backbeat with sharp accents on the snare drum or drum machine claps.. Instruments: Snare drum, Drum machine, Synthesizer, Electric bass. Vocal style: Often instrumental or accompanied by funk vocal shouts and rhythmic electro-funk phrases.. Form: Cyclic 4/4 funk groove with repeated rhythmic backbeats and electronic synthesizer riffs.. Mood: robotic, precise, funky, mechanical, hypnotic. It should sound like this: Steady 4/4 funk and electro tempo between 90 and 120 bpm, marked by heavy, resonant snare hits or mechanical drum machine claps on the backbeat. Synthesizers provide rhythmic stabs that emphasize precise joint stops and angular line shifts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 73
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 105
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APopping.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Popping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/Popping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Stefan Bootin / Wikimedia Commons / CC BY-SA 2.5",
+    "license": "CC BY-SA 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APopping.jpg",
+    "description": "From a popping performance choreographed and performed by Stefan Bootin."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   }
+  ],
+  "footage": [
+   {
+    "title": "TUTTING - AVICII LEVEL (SCRILLEX MIX) BY NIMISH!",
+    "url": "https://archive.org/details/tutting-avicii-level-scrillex-mix-by-nimish",
+    "year": 2012,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "King Tut | Best Tutting Combination!",
+    "url": "https://archive.org/details/king-tut-best-tutting-combination",
+    "year": 2016,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Tutting-Dance-by-Himan-Gautam-on-Skrillex-First-of-year-Equinox.",
+    "url": "https://archive.org/details/tutting-dance-by-himan-gautam-on-skrillex-first-of-year-equinox",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Tutting + Finger Tutting routine. Song: 'Kraddy - Android Porn'.",
+    "url": "https://archive.org/details/tutting-finger-tutting-routine-song-kraddy-android-porn",
+    "year": 2011,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "TUTTING DANCE!",
+    "url": "https://archive.org/details/tutting",
+    "year": 2020,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Micheal Jackson | Beat It | Tutting Dance | Satyajit Chavan.",
+    "url": "https://archive.org/details/micheal-jackson-beat-it-tutting-dubstep-satyajit-chavan",
+    "year": 2018,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "High-contrast lighting accentuating the lines of the forearms and fingers",
+   "Visual geometric grids overlaid across the dancer's joints to display exact 90-degree angles",
+   "Historic imagery of Egyptian murals juxtaposed with street dancers in freeze positions"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Originally developed for social exchange, talent shows, and competitive battles where dancers aim to outperform rivals through improvisation, illusion, and visual precision. The dance serves as an artistic visual translation of two-dimensional historic iconography into modern funk rhythm.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "154 tutorial(s) of the street-urban family studied",
+  "videos_studied": 154,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two three four",
+   "cross",
+   "5-6-7-8",
+   "let's go",
+   "step touch",
+   "drop",
+   "bend your knees",
+   "one and two",
+   "here we go",
+   "anchor in place",
+   "lock your arms",
+   "dab"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a hero video",
+  "licensed images (3 needed)",
+  "the costume & setting section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Popping",
+  "https://www.wikidata.org/wiki/Q937440",
+  "https://es.wikipedia.org/wiki/Popping",
+  "https://fr.wikipedia.org/wiki/Popping",
+  "https://pt.wikipedia.org/wiki/Popping",
+  "https://de.wikipedia.org/wiki/Popping"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "2da9fb9922f15e3b8a1bf6db060cbd68e058af27650ea2d910691e266895e891",
+ "hero_checked": null
+}

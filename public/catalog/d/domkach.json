@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "domkach",
  "name": "Domkach",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,16 +12,19 @@
   "name": "Domkach",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "Jharkhand/Bihar",
+  "family": "folk-circle",
   "era": "Traditional folk (wedding-season dance)",
   "tagline": "Nagpuri wedding dance of joy and satire",
-  "profile": "Domkach (or Damkach) is a folk dance of Bihar, Jharkhand and Nepal's Madhesh province, performed during wedding ceremonies; in Bihar it features in the Mithila and Bhojpur regions and in Jharkhand it is a Nagpuri folk dance (Wikipedia). The women and men of the bride's and groom's families form a semicircle holding each other's waists and dance to satirical, joyful songs accompanied by dholak and ghungroo (Wikipedia). In its classic Chotanagpur form, the women of the groom's family perform it through the night after the baraat (wedding procession) has departed, keeping themselves awake and entertained (EZCC).",
-  "insight": "The dance is named after the Dambru/Dom musical instrument; Nagpuri Domkach is sub-classified into Ekharia, Dohri and Jhumta variants, and the wedding-season run extends from Deouthan in Kartik (Oct-Nov) to the Rath Yatra in Ashadh (Jun-Jul) (Wikipedia).",
+  "profile": "Domkach is a folk dance performed during marriage ceremonies in the Indian states of Bihar, Jharkhand, Uttar Pradesh, and Nepal's Madhesh province. Dancers form a semi-circle holding each other's waists, moving to satirical and joyful songs. In Jharkhand, it is recognized as a Nagpuri folk dance featuring variants like Ekharia, Dohri, and Jhumta.",
+  "insight": "Performed from October through July, Domkach unites wedding families in a joyful semi-circle of satirical songs.",
   "aliases": [
    "Damkach",
    "Nagpuri Domkach",
    "Ekharia Domkach",
-   "Dohri Domkach"
+   "Dohri Domkach",
+   "Jhumta"
   ],
   "related": [
    "Jhumair",
@@ -31,7 +34,8 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Domkach",
-   "https://www.ezcc-india.org/jharkhand.php"
+   "https://www.ezcc-india.org/jharkhand.php",
+   "https://www.wikidata.org/wiki/Q60749916"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Domkach",
   "wikidata_qid": "Q60749916",
@@ -39,10 +43,30 @@
   "hero_video_youtube_id": "v0irQQn05X0",
   "lat": 23.3441,
   "lng": 85.3096,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.3,
+  "last_researched_at": "2026-12-12T03:27:18Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Domkach or Damkach is a traditional folk dance native to the Indian states of Bihar, Jharkhand, Uttar Pradesh, and the Madhesh province of Nepal. Across these regions, the dance adapts to local cultural landscapes, functioning as a festival dance in Uttar Pradesh and as a prominent wedding-season celebration in Bihar, Nepal, and Jharkhand. In Bihar and Nepal, the dance is documented in the Magadh, Mithila, and Bhojpur regions, with its performance in the Magadh region notably anchored by the Dom community. In Jharkhand, Domkach is classified specifically as a Nagpuri folk dance. The tradition is deeply tied to the wedding calendar, beginning after Deouthan in the Hindu month of Kartik (spanning October and November) and continuing uninterrupted until the Rath Yatra festival in Ashadh (spanning June and July), which marks the arrival of the monsoon season. The name of the dance itself originates from the Dambru, a traditional musical instrument that accompanies the performances. Structurally, the dance involves participation from both women and men who belong to the families of the bride and the groom during marriage ceremonies. Dancers arrange themselves in a distinct semi-circle formation, physically linking to one another by holding each other's waists. The accompanying musical expression centers on lyrics that are explicitly satirical and filled with joy, providing lighthearted entertainment and social commentary during traditional wedding celebrations. Within Nagpuri traditions in Jharkhand, the dance form branches into three specific sub-variants known as Ekharia domkach, Dohri domkach, and Jhumta. Detailed footwork patterns, instrumental rhythms, costume designs, and specific pedagogical breakdowns are not described in sources.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Odissi_Performance_DS.jpg/1280px-Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1500,
+    "height": 2432,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdissi_Performance_DS.jpg",
+    "description": "Odissi Perfomance"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_weak",
   "hero_qc": {
    "verdict": "pass",
@@ -54,6 +78,175 @@
    "mardani-jhumar",
    "janani-jhumar"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Domkach or Damkach is a traditional folk dance originating across the Indian states of Bihar, Jharkhand, Uttar Pradesh, and the Madhesh province of Nepal. In the Magadh region of Bihar, the dance is primarily performed by the Dom community. Its name derives from the Dambru, a musical instrument associated with the tradition.",
+   "how_it_is_danced": "The dance is performed by women and men belonging to both the groom's and bride's families during marriage ceremonies. Participants form a semi-circle by holding each other's waists. Nagpuri domkach is further subdivided into three distinct variants: Ekharia domkach, Dohri domkach, and Jhumta.",
+   "music_and_instruments": "The musical accompaniment features satirical and joyful songs. The dance itself is named after the Dambru, a musical instrument. Further instrumental and vocal details are not described in sources.",
+   "costume_and_setting": "Costume details are not described in sources. The dance is set during marriage ceremonies and festival contexts, spanning from the month of Kartik after Deouthan until Rath Yatra in Ashadh.",
+   "occasions_and_meaning": "Domkach is performed during marriage ceremonies by the families of the bride and groom. The lyrics accompanying the movement are deeply satirical and full of joy, serving to celebrate and entertain during wedding festivities.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "The dance is distributed across several regions, including the Magadh, Mithila, and Bhojpur regions of Bihar and Nepal, as well as Uttar Pradesh where it functions as a festival. In Jharkhand, it is a Nagpuri folk dance, with Nagpuri domkach categorized into Ekharia domkach, Dohri domkach, and Jhumta. In the Magadh region, it is mainly performed by the Dom community.",
+   "lineage": "Classified as an Indian folk dance, with regional sub-traditions in Jharkhand, Bihar, Uttar Pradesh, and Nepal."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Form a semi-circle with other participants",
+    "Hold each other's waists"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "Semi-circle holding the waist of each other",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Domkach is a folk dance of the Indian states of Bihar, Jharkhand and Madhesh province of Nepal.",
+    "source": "https://en.wikipedia.org/wiki/Domkach"
+   },
+   {
+    "text": "In Jharkhand, it is Nagpuri folk dance performed by women and men of groom's and bridegroom's families during marriage ceremonies.",
+    "source": "https://en.wikipedia.org/wiki/Domkach"
+   },
+   {
+    "text": "Participants form a semi-circle holding the waist of each other.",
+    "source": "https://en.wikipedia.org/wiki/Domkach"
+   },
+   {
+    "text": "The lyrics of the song are satirical and full of joy.",
+    "source": "https://en.wikipedia.org/wiki/Domkach"
+   },
+   {
+    "text": "Nagpuri domkach is further divided into Ekharia domkach, Dohri domkach and Jhumta.",
+    "source": "https://en.wikipedia.org/wiki/Domkach"
+   },
+   {
+    "text": "The dance is named after Dambru, a musical instrument.",
+    "source": "https://en.wikipedia.org/wiki/Domkach"
+   },
+   {
+    "text": "It is mainly performed by Dom community of Magadh region.",
+    "source": "https://en.wikipedia.org/wiki/Domkach"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Odissi Performance DS.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Odissi_Performance_DS.jpg/1280px-Odissi_Performance_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1500,
+    "height": 2432,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Augustus Binu/ facebook",
+    "description": "Odissi Perfomance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOdissi_Performance_DS.jpg",
+    "attribution": "Augustus Binu/ facebook / Wikimedia Commons / CC BY-SA 3.0"
+   }
+  ],
+  "gaps": [
+   "Detailed footwork, tempo counts, posture, costume, and specific musical rhythms are not described in sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "Dambru"
+   ],
+   "vocal_style": "Satirical and joyful songs",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "joyful",
+    "satirical"
+   ],
+   "reference_recordings": [],
+   "sound_description": "not described in sources"
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "holding the waist of each other",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Semi-circle",
+   "partnering": "holding the waist of each other",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Wedding Circle of Domkach",
+   "logline": "Explore the joyful, satirical wedding dance of Jharkhand and Bihar.",
+   "beats": [
+    "Introduction to the regions of Bihar and Jharkhand",
+    "The wedding-season timeline from Kartik to Rath Yatra",
+    "The semi-circle formation holding waists",
+    "The role of the Dom community in Magadh",
+    "The Nagpuri variants: Ekharia, Dohri, and Jhumta"
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Semi-circle formation",
+    "Wedding gathering"
+   ],
+   "instructor_persona": "not described in sources",
+   "music_cue": "not described in sources"
+  },
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "0",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-12T03:27:18Z",
+  "qc_score": 9.3
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -106,6 +299,15 @@
    }
   }
  ],
- "fingerprint": "53fdfe0c4c7719e6",
- "updated": "2026-11-26"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 12,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/domkach.json"
+ },
+ "fingerprint": "9cf1a42d817bebee",
+ "updated": "2026-12-12"
 }

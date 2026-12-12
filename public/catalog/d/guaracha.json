@@ -403,9 +403,84 @@
    "posture": "performance",
    "arms": "performance",
    "signature_moves": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "gkkL8xEiZiw",
+   "url": "https://www.youtube.com/watch?v=gkkL8xEiZiw",
+   "title": "Pasos basicos para Aprender ah bailar Guaracha- Tibir & cumbia sonidera",
+   "channel": "The New Mambo ",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and his partner"
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the basic step for men"
+    },
+    {
+     "t": "3:06",
+     "seconds": 186,
+     "segment": "breakdown",
+     "note": "Partner demonstrates the basic step for women"
+    },
+    {
+     "t": "5:09",
+     "seconds": 309,
+     "segment": "music_practice",
+     "note": "Dancing with music and partner"
+    }
+   ],
+   "steps": [
+    {
+     "name": "paso basico de guaracha",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Basic step with front steps, toe tap, and open kick"
+    }
+   ],
+   "cues": [
+    "puntea hacia abajo",
+    "pateo y abro",
+    "1 2 3 4"
+   ],
+   "teacher_style": "The lead teacher explains the steps clearly and demonstrates both male and female footwork with a partner. He uses counting and verbal instructions to guide the students through the movements.",
+   "distinctive_method": "Breaking down the exact opposite footwork for men and women side-by-side in front of a mirror.",
+   "what_works": [
+    "Clear breakdown for both men and women roles",
+    "Repetition of counts"
+   ],
+   "what_hinders": [
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 115,
+     "end_s": 150,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates footwork counting out loud from one to eight",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "PCAHiPJ88LY",
@@ -467,6 +542,6 @@
   "polished": false,
   "file": "episodes/guaracha.json"
  },
- "fingerprint": "39b9208c29aee16d",
- "updated": "2026-12-11"
+ "fingerprint": "a769c65b70bba9d6",
+ "updated": "2026-12-12"
 }

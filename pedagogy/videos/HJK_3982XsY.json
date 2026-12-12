@@ -1,0 +1,180 @@
+{
+ "youtube_id": "HJK_3982XsY",
+ "slug": "mbalax",
+ "dance": "Mbalax",
+ "title": "Mbalax Documentaire class",
+ "channel": "Babacar Top",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-12T03:50:26Z",
+ "url": "https://www.youtube.com/watch?v=HJK_3982XsY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor breaks down movements step-by-step with continuous verbal counting and repetition. He demonstrates angles and encourages students to follow along directly.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "breakdown",
+    "note": "Teacher demonstrates foot and arm positioning for the movement."
+   },
+   {
+    "t": "0:56",
+    "segment": "slow_practice",
+    "note": "Practicing the steps slowly with counts."
+   },
+   {
+    "t": "2:18",
+    "segment": "breakdown",
+    "note": "Introducing a new turning jump movement."
+   },
+   {
+    "t": "3:58",
+    "segment": "follow_along",
+    "note": "Putting the steps together from the beginning."
+   },
+   {
+    "t": "7:19",
+    "segment": "recap",
+    "note": "Reviewing and combining all taught sequences."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "From the beginning, one more time",
+   "Open close",
+   "Right left",
+   "Let's go"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Arm and Leg coordination step",
+    "counts": "1-2-3",
+    "description": "Swinging arm movement paired with stepping and jumping."
+   },
+   {
+    "name": "Turning Jump",
+    "counts": "1-2-3",
+    "description": "Jump and turn towards the back or front."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Repetition of counts and movements",
+    "Breaking down complex turns into smaller parts"
+   ],
+   "what_hinders": [
+    "Camera angles occasionally obscure footwork"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "From the beginning, one more time."
+   },
+   {
+    "t": "1:17",
+    "text": "Let's go to the next movement."
+   },
+   {
+    "t": "7:19",
+    "text": "Let's put it together."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates arm positions while counting aloud.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 110,
+    "end_s": 120,
+    "topic": "movement",
+    "observation": "Demonstrating footwork transition from stationary to stepping.",
+    "viewpoint": "front",
+    "cannot_infer": "full body alignment",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Constant repetition of counts combined with immediate transition from slow breakdown to full tempo practice."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-12T03:57:03Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 5-6-7-8",
+    "steps": [
+     {
+      "t": "0:11",
+      "name": "Step 1",
+      "counts": "1-2",
+      "feet": "Step right foot to the right, then left foot to the left",
+      "body": "Arms swing from side to side"
+     },
+     {
+      "t": "1:25",
+      "name": "Step 2",
+      "counts": "1-2-3",
+      "feet": "Step right, left, right",
+      "body": "Arms swing from side to side"
+     },
+     {
+      "t": "2:22",
+      "name": "Step 3",
+      "counts": "1-2",
+      "feet": "Jump left, then right",
+      "body": "Turn to the front"
+     },
+     {
+      "t": "5:15",
+      "name": "Step 4",
+      "counts": "1-2",
+      "feet": "Step right, then left",
+      "body": "Arms swing from side to side"
+     }
+    ],
+    "pattern": "The steps are repeated in a sequence, with the teacher counting 5-6-7-8 before each repetition.",
+    "cannot_tell": "The speed of the music is not known, and the language spoken by the teacher is not clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

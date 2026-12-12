@@ -2,7 +2,7 @@
  "slug": "bihu-dance",
  "name": "Bihu",
  "pack_version": "e2",
- "built_at": "2026-12-02T05:13:39Z",
+ "built_at": "2026-12-12T04:21:08Z",
  "researched_at": "2026-12-02T04:04:45Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -804,16 +804,21 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side, back",
+   "views used by most teachers: front, back, side",
    "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
+   "sereki pak",
+   "pakhila pak",
+   "mourai sali dhora",
+   "takuri pak",
+   "hauli pak",
    "kokal bhanga",
    "hori gita"
   ],
@@ -823,11 +828,37 @@
   ],
   "segment_order": [
    "intro",
+   "context",
    "mistakes",
    "breakdown",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Sereki Pak",
+    "counts": "1-8",
+    "description": "Basic rotational step with arms held at shoulder level"
+   },
+   {
+    "name": "Pakhila Pak",
+    "counts": "1-8",
+    "description": "Butterfly step with flowing arm movements while turning"
+   },
+   {
+    "name": "Mourai Sali Dhora",
+    "counts": "1-8",
+    "description": "Step involving hand placement on forehead and waist with rotation"
+   },
+   {
+    "name": "Takuri Pak",
+    "counts": "1-8",
+    "description": "Reel-spinning arm movement while turning"
+   },
+   {
+    "name": "Hauli Pak",
+    "counts": "1-8",
+    "description": "Low-level bending and rising step with arms extended"
+   },
    {
     "name": "Kokal bhanga",
     "counts": "1-2-3-4",
@@ -853,6 +884,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "ca22106ccd4c9f3e80c170397955b059c09b05bb6ceab2764b93babc313b2302",
+ "input_fingerprint": "4ff2b4b812e587fceef74981f8812830ce91c024f23f223b2592e46c0b1c8a73",
  "hero_checked": null
 }

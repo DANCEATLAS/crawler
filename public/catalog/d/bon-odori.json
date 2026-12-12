@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bon-odori",
  "name": "Bon Odori",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "JP"
@@ -12,7 +12,9 @@
   "name": "Bon Odori",
   "country": "Japan",
   "country_code": "JP",
+  "flag_emoji": "🇯🇵",
   "region": "Japan",
+  "family": "folk-circle",
   "era": "Folk tradition with ~600-year history (Muromachi onward)",
   "tagline": "Buddhist summer ancestor-honoring folk dance, parent of regional Bon dances",
   "profile": "Bon Odori ('Bon dance') is the umbrella style of folk dancing performed during the Buddhist Obon festival to welcome and honour the spirits of ancestors, with a history of nearly 600 years originating in the Nenbutsu odori (Wikipedia, Obon). A typical Bon dance has people circling a raised wooden scaffold (yagura) in yukata, accompanied by regional min'yo folk songs - so the dance looks and sounds different region to region (e.g. Soran Bushi in Hokkaido, Gujo Odori in Gifu, Awa Odori in Tokushima) (Nippon.com).",
@@ -22,7 +24,9 @@
    "Bon-odori",
    "Obon dance",
    "Nenbutsu odori (ancestor)",
-   "Bon Odori"
+   "Bon Odori",
+   "Nenbutsu odori",
+   "Urabon'e"
   ],
   "related": [
    "Obon",
@@ -33,7 +37,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Obon",
-   "https://www.nippon.com/en/guide-to-japan/gu019003/"
+   "https://www.nippon.com/en/guide-to-japan/gu019003/",
+   "https://www.wikidata.org/wiki/Q1154888",
+   "https://es.wikipedia.org/wiki/O-bon",
+   "https://fr.wikipedia.org/wiki/O_bon",
+   "https://de.wikipedia.org/wiki/Obon",
+   "https://it.wikipedia.org/wiki/Bon_Festival"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Obon",
   "wikidata_qid": "Q1154888",
@@ -126,12 +135,449 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-12T03:17:16Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Bon Odori is the central performance of the Obon festival, a Japanese Buddhist-Confucian custom dedicated to honoring the spirits of one's ancestors. The tradition has been celebrated in Japan for more than 500 years, with recorded history tracing its Buddhist roots back to the reign of Empress Suiko in the late 6th century. The dance specifically is said to have emerged as public entertainment during the later years of the Muromachi period. It is fundamentally a 'dance of joy,' inspired by the Buddhist disciple Maha Maudgalyayana (Mokuren), who danced in celebration after his mother was saved from the suffering of the Realm of Hungry Ghosts. While the original religious meaning has faded for some, the dance remains a vital expression of gratitude for the sacrifices made by previous generations.\n\nTechnically, Bon Odori is characterized by its communal and inclusive nature. The most common formation is a large circle of participants moving around a yagura, a high wooden scaffold that serves as a bandstand for musicians and singers. Depending on the region, the dance may proceed clockwise or counter-clockwise, and some traditions involve moving toward and away from the center. In certain famous variants like the Awa Odori of Tokushima or the Ohara Bushi of Kagoshima, the dancers do not circle a tower but instead proceed in a straight line through the city streets. The movements are often mimetic, reflecting the local labor and history of the community; for instance, the Tankō Bushi of Kyushu mimics the digging and cart-pushing of coal miners, while the Soran Bushi of Hokkaido imitates fishermen hauling in heavy nets.\n\nMusic is the heartbeat of the festival, traditionally provided by live performers atop the yagura. The repertoire includes regional min'yō (folk songs), spiritual Obon music, and modern enka or children's tunes. Instruments such as the taiko drum, shamisen, and kachi-kachi (wooden clappers) provide the rhythmic foundation. The atmosphere is one of summer festivity, with participants of all ages wearing yukata—light cotton kimonos—to manage the heat. The festival often features a carnival-like setting with games, food stalls, and the lighting of lanterns. In many regions, the festivities conclude with Tōrō nagashi, where paper lanterns are floated down rivers to guide the spirits back to the other world.\n\nBeyond Japan, Bon Odori has become a global symbol of Japanese cultural identity. In the Japanese diaspora, particularly in Brazil, Argentina, Malaysia, and North America, the dance serves as a bridge between generations and a way to share Japanese heritage with the broader community. In Hawaii, the Obon season is a major cultural fixture spanning from June to August, where participants of all races join the circle. Whether performed in a quiet village temple or a bustling city plaza in São Paulo, Bon Odori remains a collective act of remembrance, turning the solemn duty of ancestor worship into a vibrant, rhythmic celebration of life and lineage.",
+  "album_candidates": [
+   {
+    "title": "Japanese Folk Songs",
+    "artist": "Various",
+    "source": "https://en.wikipedia.org/wiki/Obon",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gozanokuribi_Daimonji2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Gozanokuribi_Daimonji2.jpg/1280px-Gozanokuribi_Daimonji2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1800,
+    "height": 1350,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "J_o / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGozanokuribi_Daimonji2.jpg",
+    "description": "Gozan-no-okuribi Daimonji (Letter 大) Kyoto, Japan. Photo taken at Funaokayama Park, Kita-ward, Kyoto."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Osurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Osurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 934,
+    "height": 599,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOsurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Obon_offering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Obon_offering.jpg/1280px-Obon_offering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1922,
+    "height": 1442,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "Flickr.com user \"Blue Lotus\" / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AObon_offering.jpg",
+    "description": "An Obon offering at Okunoin Cemetery, Koyasan. Obon or Bon is a Japanese Buddhist holiday to honor the departed spirits of one's ancestors."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Syoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Syoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG/1280px-Syoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "katorisi / Wikimedia Commons / CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASyoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG",
+    "description": "syoryou-uma,obon,katori-city, Japan"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Albuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Albuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg/1280px-Albuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3008,
+    "height": 2000,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "U.S. Navy photo by Photographer's Mate 3rd Class Ian W. Anderson (Released, PH3 IAN W. ANDERSON, FLTIMAGFACPAC SASEBO JA) / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlbuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg",
+    "description": "Japanese volunteers place candle-lit lanterns into the Sasebo River during Japan's annual summer Bon Festival—Obon festival. *Illuminated by the Albuquerque Bridge, in Sasebo, Nagasaki,  Japan — on August 15, 2004. The Bon or Obon festival originated in the 7th century, and is held to honor the spirits of ancestors and of loved ones who have passed away."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Tokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg/1280px-Tokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4288,
+    "height": 2848,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Jakub Hałun / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg",
+    "description": "Festival  in Zōjō-ji temple, Tokyo"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Bon_Dance_in_Keei%2C_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bon_Dance_in_Keei%2C_Hawaii.jpg/1280px-Bon_Dance_in_Keei%2C_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4179,
+    "height": 2742,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Yoshi Canopus / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABon_Dance_in_Keei%2C_Hawaii.jpg",
+    "description": "Bon dance in Keei, Island of Hawaii (at Keei Buddhist mission &amp; cemetery), USA"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg/1280px-%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3264,
+    "height": 2448,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Pocsywe / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg",
+    "description": ""
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "related_slugs": [
    "awa-odori",
    "gujo-odori",
    "eisa"
   ]
  },
- "fingerprint": "d55406b48e76b5bf",
- "updated": "2026-11-28"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance originates from the story of Mokuren, a disciple of Buddha, who danced with joy after his mother was released from the Realm of Hungry Ghosts. Historically, Obon was practiced as a Buddhist tradition under Empress Suiko (592–628) and introduced to the court by 733. The specific Bon Odori style emerged as public entertainment in the late Muromachi period (approx. 600 years ago), evolving from earlier Nenbutsu folk dances intended to comfort the dead.",
+   "how_it_is_danced": "Participants typically form a circle around a yagura (wooden scaffold). Dancers perform the same sequence in unison, often moving clockwise or counter-clockwise. Some variants, like Awa Odori, proceed in straight lines through streets. Movements are often mimetic; for example, Tankō Bushi involves digging and cart-pushing gestures, while Soran Bushi mimics hauling fishing nets. Beginners typically join the outer circle and follow the repetitive motions of experienced dancers.",
+   "music_and_instruments": "Music is performed by singers and musicians on the yagura. Key instruments include the taiko (drum), shamisen (lute), and kachi-kachi (wooden clappers). The repertoire ranges from traditional min'yō folk songs like 'Tokyo Ondo' and 'Kawachi Ondo' to modern enka hits and children's songs like 'Pokémon Ondo'. The rhythm is generally steady and upbeat to maintain a joyful atmosphere for the visiting spirits.",
+   "costume_and_setting": "Dancers wear yukata (light cotton kimonos) due to the summer heat. Accessories often include uchiwa (fans) or tenugui (small towels) used as dance props. The setting is typically an open public space, temple grounds, or streets, decorated with lanterns. A central yagura tower is erected to serve as the focal point and bandstand.",
+   "occasions_and_meaning": "Performed during the Obon festival (July or August) to welcome, honor, and eventually see off the spirits of ancestors. It is a time of gratitude for the sacrifices of the deceased. The festival includes rituals like mukaebi (welcome fires), okuribi (sending fires), and the floating of lanterns (tōrō nagashi) to guide souls back to the spirit world.",
+   "notable_figures": "Maha Maudgalyayana (Mokuren) is the legendary founder whose 'dance of joy' established the tradition. Reverend Yoshio Iwanaga is credited with popularizing Bon Odori in the United States, organizing the first public event in San Francisco in 1931.",
+   "regional_variants": "Variants include the Awa Odori (Tokushima), known for its 'fool's dance' parade; Gujo Odori (Gifu), famous for all-night dancing; Soran Bushi (Hokkaido), which mimics fishing; and Eisa (Okinawa), which uses distinct percussion rhythms.",
+   "lineage": "Derived from Nenbutsu folk dances and influenced by Chinese 'Ghost Festival' (Zhongyuan) traditions. It has parented numerous regional folk variants across Japan and the diaspora."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step forward with the right foot while clapping hands",
+    "Step forward with the left foot while mimicking a digging or rowing motion (regional)",
+    "Turn slightly toward the center yagura",
+    "Step back or continue the circular path",
+    "Repeat the sequence in unison with the group"
+   ],
+   "rhythm": "Steady 2/4 or 4/4 folk beat (Ondo)",
+   "formation": "Circular (around a yagura) or processional (parade)",
+   "level_notes": "Beginner-friendly; the repetitive nature allows newcomers to learn by following the person in front."
+  },
+  "claims": [
+   {
+    "text": "Bon Odori has a history of nearly 600 years as a folk entertainment.",
+    "source": "https://en.wikipedia.org/wiki/Obon"
+   },
+   {
+    "text": "The dance originated from the joy of Mokuren upon his mother's release from suffering.",
+    "source": "https://en.wikipedia.org/wiki/Obon"
+   },
+   {
+    "text": "Dancers typically circle a high wooden scaffold called a yagura.",
+    "source": "https://en.wikipedia.org/wiki/Obon"
+   },
+   {
+    "text": "Regional dances often depict local history and specializations like mining.",
+    "source": "https://en.wikipedia.org/wiki/Obon"
+   },
+   {
+    "text": "Participants wear yukata, a light cotton kimono, due to the summer heat.",
+    "source": "https://en.wikipedia.org/wiki/Obon"
+   },
+   {
+    "text": "The tradition is currently practiced as a living custom across Japan and the diaspora.",
+    "source": "https://en.wikipedia.org/wiki/Obon"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Gozanokuribi Daimonji2.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Gozanokuribi_Daimonji2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Gozanokuribi_Daimonji2.jpg/1280px-Gozanokuribi_Daimonji2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1800,
+    "height": 1350,
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "J_o",
+    "description": "Gozan-no-okuribi Daimonji (Letter 大) Kyoto, Japan. Photo taken at Funaokayama Park, Kita-ward, Kyoto.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGozanokuribi_Daimonji2.jpg",
+    "attribution": "J_o / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Osurasma, or praying a soul out of purgatory-J. M. W. Silver.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Osurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Osurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 934,
+    "height": 599,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AOsurasma%2C_or_praying_a_soul_out_of_purgatory-J._M._W._Silver.jpg",
+    "attribution": "Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Obon offering.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Obon_offering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Obon_offering.jpg/1280px-Obon_offering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1922,
+    "height": 1442,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Flickr.com user \"Blue Lotus\"",
+    "description": "An Obon offering at Okunoin Cemetery, Koyasan. Obon or Bon is a Japanese Buddhist holiday to honor the departed spirits of one's ancestors.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AObon_offering.jpg",
+    "attribution": "Flickr.com user \"Blue Lotus\" / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Syoryou-uma,obon,katori-city,japan.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Syoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Syoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG/1280px-Syoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1600,
+    "height": 1200,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "katorisi",
+    "description": "syoryou-uma,obon,katori-city, Japan",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASyoryou-uma%2Cobon%2Ckatori-city%2Cjapan.JPG",
+    "attribution": "katorisi / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Albuquerque Bridge-Sasebo River, Sasebo.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Albuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Albuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg/1280px-Albuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3008,
+    "height": 2000,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "U.S. Navy photo by Photographer's Mate 3rd Class Ian W. Anderson (Released, PH3 IAN W. ANDERSON, FLTIMAGFACPAC SASEBO JA)",
+    "description": "Japanese volunteers place candle-lit lanterns into the Sasebo River during Japan's annual summer Bon Festival—Obon festival. *Illuminated by the Albuquerque Bridge, in Sasebo, Nagasaki,  Japan — on August 15, 2004. The Bon or Obon festival originated in the 7th century, and is held to honor the spirits of ancestors and of loved ones who have passed away.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAlbuquerque_Bridge-Sasebo_River%2C_Sasebo.jpg",
+    "attribution": "U.S. Navy photo by Photographer's Mate 3rd Class Ian W. Anderson (Released, PH3 IAN W. ANDERSON, FLTIMAGFACPAC SASEBO JA) / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "File:Tokyo Zōjō-ji temple festival 20100730 7109.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Tokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg/1280px-Tokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4288,
+    "height": 2848,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Jakub Hałun",
+    "description": "Festival  in Zōjō-ji temple, Tokyo",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATokyo_Z%C5%8Dj%C5%8D-ji_temple_festival_20100730_7109.jpg",
+    "attribution": "Jakub Hałun / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Bon Dance in Keei, Hawaii.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Bon_Dance_in_Keei%2C_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bon_Dance_in_Keei%2C_Hawaii.jpg/1280px-Bon_Dance_in_Keei%2C_Hawaii.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4179,
+    "height": 2742,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Yoshi Canopus",
+    "description": "Bon dance in Keei, Island of Hawaii (at Keei Buddhist mission &amp; cemetery), USA",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABon_Dance_in_Keei%2C_Hawaii.jpg",
+    "attribution": "Yoshi Canopus / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:六本木ヒルズ盆踊り三本締め.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg/1280px-%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3264,
+    "height": 2448,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Pocsywe",
+    "description": "",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%E5%85%AD%E6%9C%AC%E6%9C%A8%E3%83%92%E3%83%AB%E3%82%BA%E7%9B%86%E8%B8%8A%E3%82%8A%E4%B8%89%E6%9C%AC%E7%B7%A0%E3%82%81.jpg",
+    "attribution": "Pocsywe / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "80-120",
+   "meter": "2/4 or 4/4",
+   "rhythm_pattern": "Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe).",
+   "instruments": [
+    "Taiko",
+    "Shamisen",
+    "Fue (flute)",
+    "Kachi-kachi (clappers)"
+   ],
+   "vocal_style": "Min'yō style; robust, nasal, and melodic with call-and-response elements.",
+   "musical_form": "Strophic; repeating verses with a consistent rhythmic refrain.",
+   "mood_keywords": [
+    "joyful",
+    "rhythmic",
+    "communal",
+    "festive"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Tokyo Ondo",
+     "artist": "Various"
+    },
+    {
+     "title": "Tankō Bushi",
+     "artist": "Various"
+    }
+   ],
+   "sound_description": "A driving taiko drum beat provides the pulse, layered with the percussive pluck of the shamisen and high-pitched flute melodies. Singers perform regional folk lyrics, often interrupted by rhythmic shouts from the crowd."
+  },
+  "movement_profile": {
+   "posture": "Upright but relaxed; knees slightly bent to allow for rhythmic stepping.",
+   "footwork": "Rhythmic walking steps in a circle; feet stay close to the ground, often sliding or stepping firmly on the beat.",
+   "arms_and_hands": "Highly expressive; gestures often mimic daily labor (digging, hauling, throwing nets) or involve the use of fans (uchiwa).",
+   "hips_and_torso": "Minimal hip movement; the torso remains mostly stable while the arms and legs perform the rhythmic sequence.",
+   "formation_and_space": "Most commonly a large circle (bon-odori-wa) around a central tower (yagura).",
+   "partnering": "None; danced as a collective in unison.",
+   "tempo_feel": "Steady and grounded; the movement follows the pulse of the taiko drum.",
+   "signature_moves": [
+    {
+     "name": "Digging (Tankō Bushi)",
+     "description": "Hands mimic holding a shovel and digging coal over the shoulder."
+    },
+    {
+     "name": "Net Hauling (Soran Bushi)",
+     "description": "Arms pull back in a rhythmic rowing or hauling motion."
+    }
+   ],
+   "levels_and_jumps": "Low levels; no jumps; focus is on grounded stepping.",
+   "difficulty": "beginner",
+   "what_to_avoid": "Avoid rushing the beat; the beauty of the dance lies in the perfect unison of the large group."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Dead",
+   "logline": "Discover how a 600-year-old Buddhist ritual transforms grief into a rhythmic 'dance of joy' that unites communities across the globe.",
+   "beats": [
+    "The sun sets over a Japanese village as a yagura tower is illuminated by paper lanterns.",
+    "A grandmother helps her grandson tie his first yukata, explaining that they dance for those who are no longer here.",
+    "The first strike of the taiko drum echoes, and a small circle of elders begins the rhythmic walk.",
+    "Flashback to the legend of Mokuren, dancing with joy as his mother's spirit is freed.",
+    "The circle grows to hundreds of people, all moving in perfect unison to the 'Tankō Bushi'.",
+    "A montage of Bon Odori in Brazil and Hawaii shows the global reach of the tradition.",
+    "The festival ends with lanterns floating down a river, carrying the spirits home."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Pulse",
+     "goal": "Master the basic rhythmic walk",
+     "drills": [
+      "Step-touch in time with the taiko downbeat",
+      "Walking in a circle while maintaining spacing",
+      "Clapping on the fourth beat"
+     ]
+    },
+    {
+     "level": "The Story",
+     "goal": "Learn the mimetic arm gestures",
+     "drills": [
+      "The 'digging' motion (two counts)",
+      "The 'throwing the net' motion",
+      "The 'wiping sweat' gesture"
+     ]
+    },
+    {
+     "level": "The Unison",
+     "goal": "Combine steps and gestures in a continuous loop",
+     "drills": [
+      "Full sequence of Tankō Bushi at half speed",
+      "Full sequence at festival speed",
+      "Dancing with a handheld fan (uchiwa)"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Glow of paper lanterns against the night sky",
+    "The rhythmic blur of yukata sleeves in motion",
+    "The towering wooden yagura",
+    "Floating lanterns on dark water"
+   ],
+   "instructor_persona": "A local community leader or 'Ondo' master who emphasizes joy and community over technical perfection.",
+   "music_cue": "Start with a solo taiko roll, transitioning into the upbeat shamisen intro of 'Tokyo Ondo'."
+  },
+  "connections": [
+   {
+    "name": "Awa Odori",
+    "relation": "variant",
+    "note": "A processional version of Bon Odori from Tokushima."
+   },
+   {
+    "name": "Eisa",
+    "relation": "variant",
+    "note": "The Okinawan version of the Bon dance, featuring heavy drumming."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the arm gestures (digging, hauling, clapping) while seated in a circle.",
+    "standing_version": "Slow-paced walking with a hand on a chair for balance during turns.",
+    "tempo_and_range": "Reduce the speed of the music; limit arm reaches to shoulder height.",
+    "counts": "Simple 1-2-3-4 walking counts.",
+    "avoid": [
+     "Rapid pivots",
+     "Deep knee bends"
+    ]
+   },
+   "children": {
+    "game_version": "Follow-the-leader style where children mimic different animals or jobs (fishing, mining) to the beat.",
+    "duration_minutes": "15",
+    "counts": "Exaggerated 1-2-3-clap counts.",
+    "avoid": [
+     "Complex fan work",
+     "Long processional walks"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-12T03:17:16Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ],
+  "ritual_context": true
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 2,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/bon-odori.json"
+ },
+ "fingerprint": "5ff94c9199def19c",
+ "updated": "2026-12-12"
 }

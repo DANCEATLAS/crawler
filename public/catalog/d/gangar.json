@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gangar",
  "name": "Gangar",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NO"
@@ -11,12 +11,19 @@
   "slug": "gangar",
   "name": "Gangar",
   "country": "Norway",
+  "country_code": "NO",
+  "flag_emoji": "🇳🇴",
   "region": "Telemark/Setesdal",
+  "family": "folk-circle",
   "era": "predates springar",
   "tagline": "The stately walking dance of Telemark",
   "profile": "The stately walking dance of Telemark — Gangar (Norway, Telemark/Setesdal). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
-   "Gangar"
+   "Gangar",
+   "Telegangar",
+   "Setesdalgangar",
+   "Numedalsgangar",
+   "Bonde"
   ],
   "related": [
    "flamenco",
@@ -24,11 +31,24 @@
    "sevillanas",
    "ballet"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bygdedans",
+   "https://www.wikidata.org/wiki/Q4585173"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bygdedans",
+  "wikidata_qid": "Q4585173",
   "unesco": false,
   "hero_video_youtube_id": "hxQi1lhgok0",
   "image_significance": "The stately walking dance of Telemark. A representative image shows folk dress and patterned partner or group figures — Telemark/Setesdal, Norway.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-12T03:25:40Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "The gangar, or 'walking dance,' stands as a foundational pillar of the Norwegian bygdedans tradition, representing the oldest layer of folk choreography in the country. Historically, these dances flourished in the isolated farming communities of the interior, where the rugged geography protected local customs from the rapid cultural shifts seen in coastal and urban areas. While the arrival of the accordion and the rise of gammeldans (modern folk dance) displaced many older forms, the gangar maintained its grip in Telemark and Setesdal. In these regions, the dance is not merely a performance but a living link to a pre-industrial social fabric, where the music and movement were inextricably tied to the Hardanger fiddle's unique resonance.\n\nPhysically, the gangar is defined by its meter—typically 2/4 or 6/8—which dictates a steady, grounded pace compared to the more athletic and triple-meter springar. The dance is structured into three distinct phases that allow for both individual expression and communal connection. It begins with 'figuring,' where the couple moves through patterns while maintaining a loose connection. This often transitions into 'lausdans' (free dancing), where the partners may separate, allowing the man to demonstrate his agility and the woman to showcase her poise. The sequence culminates in 'samdans,' a closed-hold section where the couple rotates together, moving as a single unit across the floor. This progression reflects a social narrative of courtship and mutual skill.\n\nIn Western Norway, the gangar underwent a significant transformation, where its traditional tunes were largely absorbed by the 'rull' or 'rudl,' a dance influenced by more modern waltzing styles. Despite these shifts, the core gangar repertoire remains a vital part of the 'slått' (fiddle tune) tradition. The music is characterized by complex polyphonic structures and the sympathetic strings of the Hardanger fiddle, which create a drone-like backdrop for the dancer's steps. In Setesdal specifically, the relationship between song and dance is so intimate that the 'stev' (short poems or songs) are frequently performed between dance sets, creating a continuous cycle of oral and physical storytelling.\n\nThe preservation of the gangar is closely tied to the regional identity of the valleys it inhabits. In Telemark, the dance is noted for its specific rhythmic pulse, which differs subtly from the variations found in neighboring valleys. While the more athletic 'Halling' is often seen as a descendant of the gangar's more vigorous elements, the gangar itself remains a partner-oriented form. Today, it is recognized not just as a historical artifact but as a living tradition, maintained by local dance groups and celebrated at 'kappleik' (folk music and dance competitions) across Norway. Its inclusion in UNESCO's Intangible Cultural Heritage lists underscores its significance as a masterpiece of human creative expression that continues to resonate in the 21st century.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -43,6 +63,229 @@
    "sevillanas",
    "ballet"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Gangar is part of the bygdedans (village dance) category, which comprises the oldest and most distinctive Norwegian folk dances. These traditions survived primarily in isolated farming communities, while urban and coastal areas adopted newer styles like gammeldans following the introduction of the accordion. The gangar is considered a 'walking dance' and is a primary form alongside the springar.",
+   "how_it_is_danced": "The dance follows a three-part sequence: the figuring part, the free dancing part known as lausdans, and the closed hold part called samdans. It is characterized by a walking tempo in 2/4 or 6/8 time. In the lausdans section, dancers perform independently, while samdans involves a partner hold. The movement is less intense than the springar but requires precise rhythmic coordination with the fiddle.",
+   "music_and_instruments": "The Hardanger fiddle is the primary instrument for gangar. The music belongs to the 'slått' genre. In areas where the standard violin is more common, dances like the pols took on more modern traits, but the gangar remains tied to the Hardanger fiddle's traditional regions. In Setesdal, the melodies are often named after the dance itself.",
+   "costume_and_setting": "Traditionally performed in farming communities, the dance is often associated with the 'bunad' (Norwegian regional costume). The setting is typically a community hall or a local festival (kappleik) where the music of the Hardanger fiddle can be heard clearly.",
+   "occasions_and_meaning": "Gangar is a social dance used for community gatherings and celebrations. It serves as a marker of regional identity, particularly in Telemark and Setesdal. The transition from individual to partner dancing reflects social bonds and courtship rituals within the village structure.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "In Telemark and Setesdal, the gangar remains a living tradition. In Western Norway, the dance and its tunes were largely replaced by the rull, which features a more modern waltzing style. The Halling or Lausdans is also considered an athletic heir to the gangar, primarily performed by men.",
+   "lineage": "Gangar is a subclass of slått and folk dance. It is a sibling to the springar within the bygdedans family. It has influenced the Halling (lausdans) and was partially superseded by the rull in certain regions."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Walking step in duple meter",
+    "Figuring patterns with partner",
+    "Lausdans (free individual movement)",
+    "Samdans (closed hold rotation)"
+   ],
+   "rhythm": "2/4 or 6/8 duple time",
+   "formation": "Couples, transitioning between open and closed holds",
+   "level_notes": "Requires a strong sense of steady pulse and the ability to transition between independent and partnered movement."
+  },
+  "claims": [
+   {
+    "text": "Gangar is a walking dance in 2/4 or 3/8 time.",
+    "source": "https://en.wikipedia.org/wiki/Bygdedans"
+   },
+   {
+    "text": "The dance consists of three parts: figuring, lausdans, and samdans.",
+    "source": "https://en.wikipedia.org/wiki/Bygdedans"
+   },
+   {
+    "text": "Gangar is currently a living tradition in Telemark and Setesdal.",
+    "source": "https://en.wikipedia.org/wiki/Bygdedans"
+   },
+   {
+    "text": "Bygdedans traditions survived in isolated farming communities.",
+    "source": "https://en.wikipedia.org/wiki/Bygdedans"
+   },
+   {
+    "text": "The Hardanger fiddle is the primary instrument for these dances.",
+    "source": "https://en.wikipedia.org/wiki/Bygdedans"
+   },
+   {
+    "text": "In Western Norway, gangar was replaced by the rull.",
+    "source": "https://en.wikipedia.org/wiki/Bygdedans"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific posture details are not described in sources.",
+   "BPM ranges for the walking tempo are not explicitly stated.",
+   "Specific names of figuring patterns are not listed.",
+   "Detailed footwork beyond 'walking' is not described."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "2/4 or 6/8",
+   "rhythm_pattern": "Steady duple walking pulse",
+   "instruments": [
+    "Hardanger fiddle"
+   ],
+   "vocal_style": "Stev (short poems/songs) performed between dances",
+   "musical_form": "Slått (traditional fiddle tune)",
+   "mood_keywords": [
+    "stately",
+    "grounded",
+    "traditional",
+    "rhythmic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The sound is dominated by the Hardanger fiddle, featuring polyphonic melodies and a constant drone from sympathetic strings. The rhythm is a steady, walking duple meter that provides a grounded foundation for the dancers."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Walking steps in duple meter",
+   "arms_and_hands": "Used for figuring and closed hold (samdans)",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Couples moving through a sequence of figuring, free dancing, and closed hold",
+   "partnering": "Transitions from loose connection to independent dancing (lausdans) to closed hold (samdans)",
+   "tempo_feel": "Steady and walking, less intense than the springar",
+   "signature_moves": [
+    {
+     "name": "Lausdans",
+     "description": "A free dancing part where the dancer performs independently of the partner."
+    },
+    {
+     "name": "Samdans",
+     "description": "A closed hold part where the couple dances together."
+    },
+    {
+     "name": "Figuring",
+     "description": "The initial part of the dance involving patterned movements."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": ""
+  },
+  "episode_brief": {
+   "title_hook": "The Walking Pulse of the Valleys",
+   "logline": "Journey into the isolated heart of Norway to discover the gangar, a 'walking dance' that has survived for centuries through the strings of the Hardanger fiddle.",
+   "beats": [
+    "Opening shot of the rugged Telemark landscape and a Hardanger fiddle player.",
+    "Introduction to the bygdedans tradition as the 'oldest living musical tradition' in Norway.",
+    "Demonstration of the 'walking' step and the 2/4 rhythm that defines the gangar.",
+    "The transition from 'figuring' to the independent 'lausdans' section.",
+    "A scene in Setesdal showing the 'stev' songs performed between dance sets.",
+    "The climax of the dance: the 'samdans' closed hold rotation.",
+    "Closing reflection on the dance as a UNESCO-protected living heritage."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the walking pulse",
+     "drills": [
+      "Walk in time to a 2/4 Hardanger fiddle slått",
+      "Maintain a steady tempo without speeding up",
+      "Practice basic walking turns"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Partner transitions",
+     "drills": [
+      "Move from figuring patterns into a loose hold",
+      "Practice the transition into lausdans (independent movement)",
+      "Maintain rhythmic synchronization with a partner"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "The Samdans rotation",
+     "drills": [
+      "Execute the closed hold rotation smoothly",
+      "Coordinate complex figuring patterns while walking",
+      "Incorporate regional styling from Telemark or Setesdal"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The intricate carvings of a Hardanger fiddle",
+    "Traditional bunad embroidery in motion",
+    "The contrast between the dancer's steady feet and the fiddle's rapid notes",
+    "The circular path of the couple in the village hall"
+   ],
+   "instructor_persona": "A seasoned 'spelemann' (fiddler) or traditional dancer from Setesdal who emphasizes the connection between the land, the music, and the step.",
+   "music_cue": "A traditional gangar slått played on the Hardanger fiddle with a clear, resonant drone."
+  },
+  "connections": [
+   {
+    "name": "Springar",
+    "relation": "sibling",
+    "note": "Distinguished from gangar mainly by its faster tempo and triple meter."
+   },
+   {
+    "name": "Halling",
+    "relation": "child",
+    "note": "An athletic solo dance seen as an heir to the gangar's movements."
+   },
+   {
+    "name": "Rull",
+    "relation": "variant",
+    "note": "A more modern waltzing style that took over gangar tunes in Western Norway."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the walking pulse with rhythmic foot taps while seated; use arm movements to mimic the figuring patterns.",
+    "standing_version": "Maintain the walking step at a slower tempo; use a chair for balance during the turning sections.",
+    "tempo_and_range": "Reduce the range of the walking steps; keep the tempo slow and steady.",
+    "counts": "1, 2, 1, 2 (steady walking counts)",
+    "avoid": [
+     "Rapid rotations",
+     "High-intensity lausdans movements",
+     "Sudden changes in direction"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game using the figuring patterns and walking steps.",
+    "duration_minutes": "3",
+    "counts": "1, 2, 1, 2",
+    "avoid": [
+     "Complex closed holds",
+     "Long durations of repetitive stepping"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-12T03:25:40Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -89,6 +332,15 @@
    }
   }
  ],
- "fingerprint": "7e33b7097464cd5c",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 6,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/gangar.json"
+ },
+ "fingerprint": "39ab72696c89d5a1",
+ "updated": "2026-12-12"
 }

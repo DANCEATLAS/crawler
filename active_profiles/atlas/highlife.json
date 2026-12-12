@@ -1,13 +1,80 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar",
+        "Horns",
+        "Drums",
+        "Xylophone",
+        "Percussion",
+        "Synthesizer"
+      ],
+      "meter": "4/4 or 12/8",
+      "mood_keywords": [
+        "Lively",
+        "Social",
+        "Celebratory"
+      ],
+      "musical_form": "Verse-chorus structure with instrumental solos.",
+      "reference_recordings": [
+        {
+          "artist": "Kumasi Trio",
+          "title": "Yaa Amponsah"
+        },
+        {
+          "artist": "Guy Warren",
+          "title": "Africa Speaks, America Answers"
+        }
+      ],
+      "rhythm_pattern": "Syncopated, often incorporating 3-2 clave motifs.",
+      "sound_description": "A fusion of jazzy horn sections and multi-guitar arrangements, characterized by syncopated rhythms and a blend of traditional African polyrhythms with Western jazz and pop structures.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Call-and-response, lead singer with backup chorus."
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "Syncopated 4/4 or 12/8 polyrhythms."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0a0fdcc82355d7eaf8c29d77bac8b12b04c9d00a7dbda5fa6eb0d8ac7d395e5d",
+  "fingerprint": "e968b7e34a31e9d1b53b633b062e16ed710ab03d0aa97d49dc9e522605410b57",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +82,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific traditional dance steps associated with Highlife that have been documented by ethnographers? Evidence needed: Ethnographic studies or dance manuals focusing on West African social dance."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +111,18 @@
   ],
   "music_options": [],
   "name": "Highlife",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "7d7b939c069294f1",
+      "next_evidence": "Ethnographic studies or dance manuals focusing on West African social dance.",
+      "question": "Are there specific traditional dance steps associated with Highlife that have been documented by ethnographers?",
+      "source": "https://en.wikipedia.org/wiki/Highlife",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources focus almost exclusively on the musical and historical aspects, leaving the physical dance component undocumented."
+    }
+  ],
+  "research_file": "research_results/highlife.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +134,14 @@
   "slug": "highlife",
   "sources": [
     "https://en.wikipedia.org/wiki/Highlife",
-    "https://www.britannica.com/art/highlife-African-music"
+    "https://www.wikidata.org/wiki/Q963061",
+    "https://es.wikipedia.org/wiki/Highlife",
+    "https://fr.wikipedia.org/wiki/Highlife_(musique)",
+    "https://pt.wikipedia.org/wiki/Highlife",
+    "https://de.wikipedia.org/wiki/Highlife",
+    "https://ich.unesco.org/en/RL/02141",
+    "https://archive.org/details/breakoutprofiles00stew"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

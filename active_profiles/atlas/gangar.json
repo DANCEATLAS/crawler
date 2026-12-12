@@ -1,13 +1,93 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex closed holds",
+          "Long durations of repetitive stepping"
+        ],
+        "counts": "1, 2, 1, 2",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game using the figuring patterns and walking steps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid rotations",
+          "High-intensity lausdans movements",
+          "Sudden changes in direction"
+        ],
+        "counts": "1, 2, 1, 2 (steady walking counts)",
+        "seated_version": "Perform the walking pulse with rhythmic foot taps while seated; use arm movements to mimic the figuring patterns.",
+        "standing_version": "Maintain the walking step at a slower tempo; use a chair for balance during the turning sections.",
+        "tempo_and_range": "Reduce the range of the walking steps; keep the tempo slow and steady."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      " what_to_avoid": "Avoid the faster, more intense tempo of the springar; maintain the duple pulse.",
+      "arms_and_hands": "Used for figuring and closed hold (samdans)",
+      "difficulty": "intermediate",
+      "footwork": "Walking steps in duple meter",
+      "formation_and_space": "Couples moving through a sequence of figuring, free dancing, and closed hold",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Transitions from loose connection to independent dancing (lausdans) to closed hold (samdans)",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "A free dancing part where the dancer performs independently of the partner.",
+          "name": "Lausdans"
+        },
+        {
+          "description": "A closed hold part where the couple dances together.",
+          "name": "Samdans"
+        },
+        {
+          "description": "The initial part of the dance involving patterned movements.",
+          "name": "Figuring"
+        }
+      ],
+      "tempo_feel": "Steady and walking, less intense than the springar",
+      "what_to_avoid": ""
+    },
+    "music_profile": {
+      "instruments": [
+        "Hardanger fiddle"
+      ],
+      "meter": "2/4 or 6/8",
+      "mood_keywords": [
+        "stately",
+        "grounded",
+        "traditional",
+        "rhythmic"
+      ],
+      "musical_form": "Slått (traditional fiddle tune)",
+      "reference_recordings": [],
+      "rhythm_pattern": "Steady duple walking pulse",
+      "sound_description": "The sound is dominated by the Hardanger fiddle, featuring polyphonic melodies and a constant drone from sympathetic strings. The rhythm is a steady, walking duple meter that provides a grounded foundation for the dancers.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Stev (short poems/songs) performed between dances"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Walking step in duple meter",
+        "Figuring patterns with partner",
+        "Lausdans (free individual movement)",
+        "Samdans (closed hold rotation)"
+      ],
+      "formation": "Couples, transitioning between open and closed holds",
+      "level_notes": "Requires a strong sense of steady pulse and the ability to transition between independent and partnered movement.",
+      "rhythm": "2/4 or 6/8 duple time"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "095e3d2540fd68c73fdf732e44190b54c78ae32d134565baf7bcd7f07da7e0ed",
+  "fingerprint": "458a960301cc6aadb1c70c7d5863f5c424335392ede5c19dcee2391a98c02682",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +95,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture, what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic differences between the Telemark and Setesdal gangar variants? Evidence needed: https://en.wikipedia.org/wiki/Bygdedans"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +113,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand placements and body orientations during the 'samdans' closed hold? Evidence needed: https://en.wikipedia.org/wiki/Bygdedans"
     ]
   },
   "id": "atlas:gangar",
@@ -45,8 +125,27 @@
   ],
   "music_options": [],
   "name": "Gangar",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2c44870cc23d4a0f",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bygdedans",
+      "question": "What are the specific hand placements and body orientations during the 'samdans' closed hold?",
+      "source": "https://en.wikipedia.org/wiki/Bygdedans",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instruction for the partnering section which is currently only described as 'closed hold'."
+    },
+    {
+      "domain": "research",
+      "id": "4d0125827be59d89",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bygdedans",
+      "question": "What are the specific rhythmic differences between the Telemark and Setesdal gangar variants?",
+      "source": "https://en.wikipedia.org/wiki/Bygdedans",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions regional variation in springar pulse but is less specific about the gangar pulse variations."
+    }
+  ],
+  "research_file": "research_results/gangar.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +155,10 @@
     "session_modes": []
   },
   "slug": "gangar",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bygdedans",
+    "https://www.wikidata.org/wiki/Q4585173"
+  ],
   "state": "researching",
   "video_evidence": []
 }

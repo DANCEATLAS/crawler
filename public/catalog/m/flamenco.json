@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "held": 6,
+  "one_witness": 15,
+  "missing": 8
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Flamenco",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -39,16 +43,21 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
+   "state": "held",
    "value": "its music runs at 60-200",
    "witnesses": [
-    "the dance's research"
+    "the dance's research",
+    "a measure of DI MI NOMBRE (Cap.8: Éxtasis), ROSALÍA",
+    "a measure of Juro que, ROSALÍA"
    ],
    "beats_a_minute": [
     60,
     200
    ],
-   "measured": [],
+   "measured": [
+    92.0,
+    163.7
+   ],
    "say_otherwise": 0
   },
   "meter": {
@@ -92,7 +101,15 @@
    ]
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "one witness",
+   "value": 2,
+   "witnesses": [
+    "a measure of the sound of 2 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "1a5978a4-eeb1-46b9-88c9-3e1d9bae747c",
+    "6452b467-a078-4efd-94c0-629075757f23"
+   ]
   }
  },
  "sound": {
@@ -117,7 +134,18 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "major": 0,
+    "minor": 2,
+    "keys": {
+     "G# minor": 1,
+     "B minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 2 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -135,25 +163,318 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "shortest": 162,
+    "middle": 166,
+    "longest": 170
+   },
+   "witnesses": [
+    "the length of 2 real recordings"
+   ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Di mi nombre",
+     "by": "Rosalía",
+     "year": "2018",
+     "wikidata": "Q67379339",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Malamente",
+     "by": "Rosalía",
+     "year": "2018",
+     "wikidata": "Q58796880",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "El Pañuelo",
+     "by": "Rosalía",
+     "year": "2022",
+     "wikidata": "Q113686834",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Juro Qué",
+     "by": "Rosalía",
+     "year": "2020",
+     "wikidata": "Q84143876",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Como Camarón",
+     "by": "Estopa",
+     "year": "1999",
+     "wikidata": "Q131472311",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Por la raja de tu falda",
+     "by": "Estopa",
+     "year": "1999",
+     "wikidata": "Q131563936",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Gipsy Kings",
+     "musicbrainz": "44a7f7d5-79df-4f44-8f5e-02dfc0626904",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Paco de Lucía",
+     "musicbrainz": "7bc8dd01-35ea-4b18-a64d-3a364dc76a52",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "ROSALÍA",
+     "musicbrainz": "25f3abd9-63b5-471a-bd25-feb9672dfa11",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Camarón de la Isla",
+     "musicbrainz": "1f25c419-4084-40bc-9bac-c39f375384c5",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Rodrigo y Gabriela",
+     "musicbrainz": "a8ed28e3-5c08-4448-b889-867483e251f5",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Estopa",
+     "musicbrainz": "49fc7e46-5441-4b7e-996a-12dddf22a632",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Al Di Meola",
+     "musicbrainz": "09c0f334-f9de-4970-b9ee-ef799cd093be",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Antonio Mairena",
+     "musicbrainz": "0cd8be9d-e0a7-43b0-9e1b-fb654b5ea34e",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Ben Woods",
+     "musicbrainz": "bb086d02-2cc7-4f7b-a07c-47d9a33fb610",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Diego del Morao",
+     "musicbrainz": "043dfc4a-54b5-48aa-b11d-b7e11d5c19c7",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Israel Fernández",
+     "musicbrainz": "0951daa7-9457-4672-af9f-01e5b0b3adfc",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "La Niña de los Peines",
+     "musicbrainz": "00010eb3-ebfe-4965-81ef-0ac64cd49fde",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Las Migas",
+     "musicbrainz": "393c2ec5-e95d-41a0-a1bb-cebc3a5b5179",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Manzanita",
+     "musicbrainz": "71ee4b6b-d578-4ee0-817b-7fbbb5d8bd82",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Amália Rodrigues",
+     "musicbrainz": "6b605219-90fa-465e-82ae-60d2347bd030",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Mosaïque",
+     "by": "Gipsy Kings",
+     "year": "1989",
+     "wikidata": "Q4185386",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Allegria",
+     "by": "Gipsy Kings",
+     "year": "1989",
+     "wikidata": "Q1747614",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La leyenda del tiempo",
+     "by": "Camarón de la Isla",
+     "year": "1979",
+     "wikidata": "Q3282607",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Fuente y caudal",
+     "by": "Paco de Lucía",
+     "year": "1973",
+     "wikidata": "Q3090545",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Love and Liberté",
+     "by": "Gipsy Kings",
+     "year": "1993",
+     "wikidata": "Q6691638",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Somos Gitanos",
+     "by": "Gipsy Kings",
+     "year": "2001",
+     "wikidata": "Q4049740",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Compas",
+     "by": "Gipsy Kings",
+     "year": "1997",
+     "wikidata": "Q5156054",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "En vivo desde el Teatro Real",
+     "by": "Paco de Lucía",
+     "year": "1975",
+     "wikidata": "Q3053669",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Gipsy Kings - Greatest Hits",
+     "by": "Gipsy Kings",
+     "year": "1994",
+     "wikidata": "Q10291463",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Interpreta a Manuel de Falla",
+     "by": "Paco de Lucía",
+     "year": "1978",
+     "wikidata": "Q3153555",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "DI MI NOMBRE (Cap.8: Éxtasis)",
+     "performer": "ROSALÍA",
+     "musicbrainz": "1a5978a4-eeb1-46b9-88c9-3e1d9bae747c",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "MALAMENTE (Cap.1: Augurio)",
+     "performer": "ROSALÍA",
+     "musicbrainz": "9006672c-fc4c-419a-8ff3-125ac07da189",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "El Pañuelo",
+     "performer": "Romeo Santos & Rosalía",
+     "musicbrainz": "b69d0514-f321-4641-b368-d33d9fd4ba34",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Juro que",
+     "performer": "ROSALÍA",
+     "musicbrainz": "6452b467-a078-4efd-94c0-629075757f23",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Como camarón",
+     "performer": "Estopa",
+     "musicbrainz": "ca645908-a3a1-4dcf-8f29-f2b478fcf99e",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Por la raja de tu falda",
+     "performer": "Estopa",
+     "musicbrainz": "32d31e88-503f-48d0-97ae-024f839bf659",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 6
   }
  },
  "teaching": {
@@ -182,7 +503,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "its tempo lies in the span the style holds"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -195,5 +522,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

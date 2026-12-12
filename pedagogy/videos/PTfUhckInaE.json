@@ -132,5 +132,67 @@
   ],
   "distinctive_method": "Breaking down each slow-quick-quick pattern into three conceptual phases: impulse, control, and ground."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-12T03:52:51Z",
+  "window": {
+   "start_s": 10,
+   "end_s": 490,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "7-8-and-slow-quick-quick-slow",
+    "steps": [
+     {
+      "t": "1:00",
+      "name": "basic step back and forth",
+      "counts": "7-8-and-slow-quick-quick-slow",
+      "feet": "leader steps back on left foot (7-8), then slow on left foot, quick right, quick left, slow right",
+      "body": "facing partner in close embrace"
+     },
+     {
+      "t": "5:29",
+      "name": "basic step with prep",
+      "counts": "7-8-and-1-2-and-3-4-and-5-6-and-7-8-and-1",
+      "feet": "leader steps back on left foot on 7-8, prep on 1-2, stepping forward and back",
+      "body": "leading partner into prep before the basic step"
+     }
+    ],
+    "pattern": "The basic step alternates slow, quick, quick, slow, stepping back and forth with partner.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "slow-quick-quick",
+    "steps": [
+     {
+      "t": "0:54",
+      "name": "Basic Step",
+      "counts": "slow-quick-quick",
+      "feet": "Leader: left foot back, right foot in place, left foot in place. Follower: right foot forward, left foot in place, right foot in place.",
+      "body": "Partners are in a closed embrace, facing each other."
+     },
+     {
+      "t": "5:28",
+      "name": "Basic Step with Prep",
+      "counts": "slow-quick-quick",
+      "feet": "Leader: left foot forward, right foot in place, left foot in place. Follower: right foot back, left foot in place, right foot in place.",
+      "body": "Partners are in a closed embrace, facing each other."
+     }
+    ],
+    "pattern": "The basic step is a 3-count pattern (slow-quick-quick) that repeats.",
+    "cannot_tell": "The exact tempo of the music is not provided.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.28
+ }
 }

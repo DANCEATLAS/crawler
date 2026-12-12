@@ -1,6 +1,6 @@
 # Mbalax — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Pelvic gyration: rotate and isolate hips in sync with mbeng-mbeng rhythm patterns.
 NARRATION: Knee articulation: alternate knee lifts and bends matching the tempo of the tama and sabar.
-NARRATION: Count it: count the polyrhythmic bar out loud, then in pairs of bars.
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the polyrhythmic bar out loud, then in pairs of bars. The meter is polyrhythmic.
+NARRATION: Count: 5-6-7-8. The meter is polyrhythmic.
 NARRATION: Rhythm pattern: Interlocking sabar polyrhythms led by mbeng-mbeng accompaniment parts and punctuated by syncopated tama and nder breaks..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NEEDS: tempo
 NARRATION: Step 1: Pelvic gyration: rotate and isolate hips in sync with mbeng-mbeng rhythm patterns.
 NARRATION: Step 2: Knee articulation: alternate knee lifts and bends matching the tempo of the tama and sabar.
 NARRATION: Drill: Practice rhythmic knee bouncing while maintaining an upright, relaxed spine.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Moulaye chigin: coordinate rapid pelvic thrusts and knee pumps directly onto the drum break.
@@ -133,7 +133,7 @@ NARRATION: Step 4: Jelkati arm swing: bend both arms at the elbows and sweep for
 NARRATION: Drill: Execute continuous circular pelvic pulses in time with basic percussion.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the polyrhythmic bar out loud, then in pairs of bars.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the polyrhythmic bar out loud, then in pairs of bars. The meter is polyrhythmic.
+NARRATION: Count: 5-6-7-8. The meter is polyrhythmic.
 NARRATION: Rhythm pattern: Interlocking sabar polyrhythms led by mbeng-mbeng accompaniment parts and punctuated by syncopated tama and nder breaks..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -194,10 +194,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Xaj bi: lift one bent leg outward from the hip in imitation of a dog during accentuated breaks.
 NARRATION: Drill: Drill the ventilateur hip gyration while shifting weight between feet.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: ventilateur: Swirling pelvic and buttocks motion suggestive of an electric fan.
@@ -206,7 +206,7 @@ NARRATION: Drill: Execute the xaj bi leg lift on dynamic rhythmic accents.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -225,7 +225,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the polyrhythmic bar out loud, then in pairs of bars.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open social dance floors, individual displays in front of musicians, or spontaneous circle formations at celebrations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -256,7 +256,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the polyrhythmic bar out loud, then in pairs of bars. The meter is polyrhythmic.
+NARRATION: Count: 5-6-7-8. The meter is polyrhythmic.
 NARRATION: Rhythm pattern: Interlocking sabar polyrhythms led by mbeng-mbeng accompaniment parts and punctuated by syncopated tama and nder breaks..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,10 +268,10 @@ NEEDS: tempo
 NARRATION: Step 1: Jelkati arm swing: bend both arms at the elbows and sweep forearms in parallel from left to right.
 NARRATION: Step 2: Xaj bi: lift one bent leg outward from the hip in imitation of a dog during accentuated breaks.
 NARRATION: Drill: Listen to spoken sabar mnemonics (tawran tej) and match foot taps to syllables.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: moulaye chigin: Pelvic and knee isolations matching the explosive breaks of sabar drums.
@@ -281,7 +281,7 @@ NARRATION: Drill: Isolate sharp pelvic and knee accents into simulated drum brea
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the polyrhythmic bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -300,7 +300,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the jelkati parallel arm sweeps from left to right while seated, tapping alternate feet to the pulse and performing gentle seated torso and hip weight shifts. · For children: Play 'Sabar Freeze': children perform the ventilateur or jelkati arm waves while the drums play, freezing instantly on the sabar break or imitating the xaj bi leg lift on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the polyrhythmic bar out loud, then in pairs of bars.
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open social dance floors, individual displays in front of musicians, or spontaneous circle formations at celebrations.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -339,9 +339,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 150 tutorial(s) of the street-urban family studied · videos studied: 150
-Counting: count the polyrhythmic bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 5-6-7-8; one two three four; anchor in place; bend your knees; one and two; step touch; drop; lock your arms; here we go; cross; dab; jump at the same time
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: from the beginning one more time; open close; right left; let's go
 
 Sources (6): https://en.wikipedia.org/wiki/Mbalax; https://www.wikidata.org/wiki/Q556959; https://fr.wikipedia.org/wiki/Mbalax; https://es.wikipedia.org/wiki/Mbalax; https://de.wikipedia.org/wiki/Mbalax; https://it.wikipedia.org/wiki/Mbalax

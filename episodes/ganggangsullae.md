@@ -1,6 +1,6 @@
 # Ganggangsullae — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Wonmu: Form a circle and rotate counterclockwise.
 NARRATION: Walking: Step forward placing the heel on the ground first.
-NARRATION: Count it: 1-2-3-4.
+NARRATION: Count it: 1-2-3-4 / 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 12/8 or 6/8 (typical of jangdan patterns).
+NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 12/8 or 6/8 (typical of jangdan patterns).
 NARRATION: Rhythm pattern: Jangdan (jinyangjo, jungmori, jajinmori).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +121,10 @@ NARRATION: Step 1: Wonmu: Form a circle and rotate counterclockwise.
 NARRATION: Step 2: Walking: Step forward placing the heel on the ground first.
 NARRATION: Footwork from the sources: Heel-to-toe walking in slow sections; high-kneed running in fast sections.
 NARRATION: Drill: Practice the right-hand-over, left-hand-under grip in a line.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Running: Increase speed, lifting knees high while keeping legs close together.
@@ -132,7 +132,7 @@ NARRATION: Step 4: Call and Response: Lead singer chants a verse; group responds
 NARRATION: Drill: Slow heel-to-toe walking to a 12/8 count.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -145,16 +145,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Opening legs too wide during the running phase; breaking the hand-link during transitions.
+NARRATION: Teachers of this dance warn against: getting the beat for clapping and jumping confused
 NARRATION: Teachers of this dance warn against: hips or chest sticking out
 NARRATION: Teachers of this dance warn against: spreading out chest or shoulders too much
-NARRATION: Teachers of this dance warn against: moving arms and legs together like robots
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the call-and-response singing while swaying the upper body and mimicking hand-clapping rhythms. · For children: Focus on the 'Gatekeeper' and 'Catching the Mouse' games.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the call-and-response singing while swaying the upper body and mimicking hand-clapping rhythms. · For children: Focus on the 'Gatekeeper' and 'Catching the Mouse' games. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -185,7 +185,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 12/8 or 6/8 (typical of jangdan patterns).
+NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 12/8 or 6/8 (typical of jangdan patterns).
 NARRATION: Rhythm pattern: Jangdan (jinyangjo, jungmori, jajinmori).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,10 +195,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Game Interludes: Transition into mimetic shapes like 'tying herrings' or 'gatekeeper'.
 NARRATION: Drill: Walking to Jinyangjo (slow).
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wonmu: The primary counterclockwise circular spinning action.
@@ -207,7 +207,7 @@ NARRATION: Drill: Swaying to Jungmori (moderate).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,16 +220,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Opening legs too wide during the running phase; breaking the hand-link during transitions.
+NARRATION: Teachers of this dance warn against: getting the beat for clapping and jumping confused
 NARRATION: Teachers of this dance warn against: hips or chest sticking out
 NARRATION: Teachers of this dance warn against: spreading out chest or shoulders too much
-NARRATION: Teachers of this dance warn against: moving arms and legs together like robots
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the call-and-response singing while swaying the upper body and mimicking hand-clapping rhythms. · For children: Focus on the 'Gatekeeper' and 'Catching the Mouse' games.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the call-and-response singing while swaying the upper body and mimicking hand-clapping rhythms. · For children: Focus on the 'Gatekeeper' and 'Catching the Mouse' games. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular rotation (counterclockwise), transitioning into spirals and straight lines.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -260,7 +260,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4. The meter is 12/8 or 6/8 (typical of jangdan patterns).
+NARRATION: Count: 1-2-3-4 / 5-6-7-8. The meter is 12/8 or 6/8 (typical of jangdan patterns).
 NARRATION: Rhythm pattern: Jangdan (jinyangjo, jungmori, jajinmori).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,10 +271,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Call and Response: Lead singer chants a verse; group responds with 'Ganggangsullae'.
 NARRATION: Step 2: Game Interludes: Transition into mimetic shapes like 'tying herrings' or 'gatekeeper'.
 NARRATION: Drill: Leading the circle into a 'snail' spiral.
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wonmu: The primary counterclockwise circular spinning action.
@@ -283,7 +283,7 @@ NARRATION: Drill: Uncoiling the spiral without breaking hands.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 · repetitions: 3
+COUNTS: 1-2-3-4 / 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,16 +296,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Opening legs too wide during the running phase; breaking the hand-link during transitions.
+NARRATION: Teachers of this dance warn against: getting the beat for clapping and jumping confused
 NARRATION: Teachers of this dance warn against: hips or chest sticking out
 NARRATION: Teachers of this dance warn against: spreading out chest or shoulders too much
-NARRATION: Teachers of this dance warn against: moving arms and legs together like robots
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the call-and-response singing while swaying the upper body and mimicking hand-clapping rhythms. · For children: Focus on the 'Gatekeeper' and 'Catching the Mouse' games.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the call-and-response singing while swaying the upper body and mimicking hand-clapping rhythms. · For children: Focus on the 'Gatekeeper' and 'Catching the Mouse' games. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4.
+NARRATION: Count-in: 1-2-3-4 / 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Circular rotation (counterclockwise), transitioning into spirals and straight lines.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -344,10 +344,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2-3-4
-Demonstration: views used by most teachers: front, side; tempo progression: slow
-Cues: relax and exhale; keep your knees together; slightly tense your lower body muscles; keep your shoulders and neck relaxed
-Common mistakes the studied teachers name: hips or chest sticking out; spreading out chest or shoulders too much; moving arms and legs together like robots; being too rigid when moving
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-3-4 / 5-6-7-8
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: stand close together; don't forget to breathe; don't think too much about the details; move along to the music and beat; relax and exhale; keep your knees together; slightly tense your lower body muscles; keep your shoulders and neck relaxed
+Common mistakes the studied teachers name: getting the beat for clapping and jumping confused; hips or chest sticking out; spreading out chest or shoulders too much; moving arms and legs together like robots; being too rigid when moving
 
 Sources (6): https://en.wikipedia.org/wiki/Ganggangsullae; https://www.wikidata.org/wiki/Q499177; https://es.wikipedia.org/wiki/Ganggangsullae; https://fr.wikipedia.org/wiki/Ganggangsullae; https://de.wikipedia.org/wiki/Ganggangsullae; https://ich.unesco.org/en/RL/00188

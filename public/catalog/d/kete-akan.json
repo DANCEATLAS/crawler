@@ -270,7 +270,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -280,10 +280,6 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
@@ -291,11 +287,118 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "jRC-qF6xYPY",
+   "url": "https://www.youtube.com/watch?v=jRC-qF6xYPY",
+   "title": "Kete, Adowa and fontomfrom dance tutorials by Nana Boateng",
+   "channel": "Prince Agyenim Boateng ",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Twi",
+   "counting_scheme": "right-left",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the dance."
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "context",
+     "note": "The teacher explains the cultural significance of the dance."
+    },
+    {
+     "t": "1:37",
+     "seconds": 97,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps of the dance."
+    },
+    {
+     "t": "4:18",
+     "seconds": 258,
+     "segment": "music_practice",
+     "note": "The teacher practices the steps with the music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "right-left",
+     "description": "A simple step that involves moving the feet from side to side."
+    }
+   ],
+   "cues": [
+    "right",
+    "left"
+   ],
+   "images": [
+    "The teacher compares the movement to the sound of a bell."
+   ],
+   "common_mistakes": [
+    "The teacher mentions that students often forget to move their hands."
+   ],
+   "teacher_style": "The teacher explains the cultural context and meaning of the dance before demonstrating the steps. He uses a combination of verbal instruction and physical demonstration to guide the student through the movements.",
+   "distinctive_method": "The teacher uses a combination of verbal instruction and physical demonstration to guide the student through the movements.",
+   "what_works": [
+    "The teacher's clear and concise explanations make the steps easy to follow."
+   ],
+   "what_hinders": [
+    "The lack of a mirror view makes it difficult to see the steps from all angles."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is standing in front of a drum and explaining the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 52,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "The teacher is explaining the cultural significance of the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 137,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "The teacher is demonstrating the basic step of the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 418,
+     "end_s": 425,
+     "topic": "movement",
+     "observation": "The teacher is practicing the steps with the music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "L4dXTW0hb4M",
@@ -345,11 +448,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kete-akan.json"
  },
- "fingerprint": "36761930deb57c9b",
- "updated": "2026-12-04"
+ "fingerprint": "8588da6f9c3c7782",
+ "updated": "2026-12-12"
 }

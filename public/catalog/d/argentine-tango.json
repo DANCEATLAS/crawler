@@ -399,16 +399,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -417,10 +413,205 @@
   ],
   "via": {
    "arms": "performance",
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "9WyB6fnVsKk",
+   "url": "https://www.youtube.com/watch?v=9WyB6fnVsKk",
+   "title": "Beginner Argentine Tango Class Notes (Figures)",
+   "channel": "TangoCalgary",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Title card showing Tango Salida 8 Count Basic"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "full_demo",
+     "note": "Demonstration of Salida 8 Count Basic"
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "other",
+     "note": "Title card for Tango Hamaca Rock steps"
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "full_demo",
+     "note": "Demonstration of Hamaca Rock steps"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "other",
+     "note": "Title card for Tango Ocho Al Frente Fwd. Figure 8"
+    },
+    {
+     "t": "1:57",
+     "seconds": 117,
+     "segment": "full_demo",
+     "note": "Demonstration of Ocho Al Frente"
+    },
+    {
+     "t": "2:48",
+     "seconds": 168,
+     "segment": "other",
+     "note": "Title card for Tango Ocho Atras Bwd. Figure 8"
+    },
+    {
+     "t": "2:57",
+     "seconds": 177,
+     "segment": "full_demo",
+     "note": "Demonstration of Ocho Atras"
+    },
+    {
+     "t": "3:40",
+     "seconds": 220,
+     "segment": "other",
+     "note": "Title card for Tango Lunge, Ocho to Gancho The Hook"
+    },
+    {
+     "t": "3:49",
+     "seconds": 229,
+     "segment": "full_demo",
+     "note": "Demonstration of Lunge, Ocho to Gancho"
+    },
+    {
+     "t": "4:59",
+     "seconds": 299,
+     "segment": "other",
+     "note": "Title card for Tango Molinete CCW Windmill CCW"
+    },
+    {
+     "t": "5:08",
+     "seconds": 308,
+     "segment": "full_demo",
+     "note": "Demonstration of Molinete CCW"
+    },
+    {
+     "t": "5:43",
+     "seconds": 343,
+     "segment": "other",
+     "note": "Title card for Tango Molinete CCW with Giro Windmill CCW with Spin"
+    },
+    {
+     "t": "5:51",
+     "seconds": 351,
+     "segment": "full_demo",
+     "note": "Demonstration of Molinete CCW with Giro"
+    },
+    {
+     "t": "6:28",
+     "seconds": 388,
+     "segment": "other",
+     "note": "Title card for Tango Molinete CW Windmill CW"
+    },
+    {
+     "t": "6:37",
+     "seconds": 397,
+     "segment": "full_demo",
+     "note": "Demonstration of Molinete CW"
+    },
+    {
+     "t": "7:30",
+     "seconds": 450,
+     "segment": "other",
+     "note": "Title card for Tango Couple's Molinete CW Windmill CW"
+    },
+    {
+     "t": "7:37",
+     "seconds": 457,
+     "segment": "full_demo",
+     "note": "Demonstration of Couple's Molinete CW"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Salida",
+     "counts": "8",
+     "description": "8 Count Basic Tango foundation step"
+    },
+    {
+     "name": "Hamaca",
+     "description": "Rock steps in tango embrace"
+    },
+    {
+     "name": "Ocho Al Frente",
+     "description": "Forward figure 8 step"
+    },
+    {
+     "name": "Ocho Atras",
+     "description": "Backward figure 8 step"
+    },
+    {
+     "name": "Lunge, Ocho to Gancho",
+     "description": "Lunge leading to ochos and a hook"
+    },
+    {
+     "name": "Molinete CCW",
+     "description": "Counter-clockwise windmill footwork"
+    },
+    {
+     "name": "Molinete CCW with Giro",
+     "description": "Counter-clockwise windmill with spin"
+    },
+    {
+     "name": "Molinete CW",
+     "description": "Clockwise windmill footwork"
+    },
+    {
+     "name": "Couple's Molinete CW",
+     "description": "Couple windmill in clockwise rotation"
+    }
+   ],
+   "teacher_style": "The instructor provides silent visual demonstrations of tango figures with on-screen title cards. Each figure is shown from multiple angles including front and back view.",
+   "distinctive_method": "Silent visual reference guide format using title cards and multi-angle demonstrations without any spoken instruction.",
+   "what_works": [
+    "Clear on-screen titles for each figure",
+    "Demonstrations shown from multiple camera angles including back view"
+   ],
+   "what_hinders": [
+    "No verbal instruction or counting",
+    "No breakdown or slow practice segments"
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 19,
+     "topic": "movement",
+     "observation": "Dancers perform the 8 count basic in close embrace facing the front",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer mechanics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 32,
+     "topic": "movement",
+     "observation": "Camera angle shifts to show footwork from behind, reflected in mirror",
+     "viewpoint": "back",
+     "cannot_infer": "upper body tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "p_BiS4xKq3Q",
@@ -482,6 +673,6 @@
   "polished": false,
   "file": "episodes/argentine-tango.json"
  },
- "fingerprint": "74566e40f16d9a8c",
- "updated": "2026-12-02"
+ "fingerprint": "5b08f3b497ad72ea",
+ "updated": "2026-12-12"
 }

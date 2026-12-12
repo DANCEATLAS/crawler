@@ -1,8 +1,6 @@
 # Limbo — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
-
-**Gaps** (handed to the research queue): a hero video
+*Status: complete · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Trinidadian cultural ambassador who emphasizes both the physical challenge and the spiritual history.
@@ -13,7 +11,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: How Low Can You Go? The Secret History of Limbo
 NARRATION: This is Limbo. 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (vyHSJj_DluI)
 ON SCREEN: Title card: Limbo · Trinidad and Tobago · 19th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +36,7 @@ NARRATION: Dancers approach a horizontal bar and must pass under it with their b
 NARRATION: The body must bend backwards without any part other than the feet touching the ground.
 NARRATION: Turning the head or neck to the side is prohibited.
 NARRATION: Watch for The Fire Pass, Human Bar.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (vyHSJj_DluI)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Linear path moving forward under a fixed horizontal obstacle.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -325,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'vyHSJj_DluI', 'checked_by_vision_model': True, 'title': 'Reaching New Lows With the Queen of Limbo'}
 Images: 4 licensed — Mariegriffiths at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Anneli Salo / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Endlisnis / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Jarek Tuszyński / Wikimedia Commons / CC BY 4.0 (CC BY 4.0)
 Footage: The Man Who Can — https://archive.org/details/TheManWhoCan
 Motifs: The horizontal bar lowering notch by notch., Flames flickering on a wooden pole., The silhouette of a dancer arched perfectly parallel to the ground., Vibrant Caribbean colors and steel drums.

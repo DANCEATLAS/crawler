@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "pangalay",
  "name": "Pangalay",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PH"
@@ -120,6 +120,17 @@
     "pos": 0,
     "neg": 0,
     "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "964zVzDq784",
+    "title": "Pangalay Dance tutorial",
+    "channel": "DARWIN RAMOS VLOGS 2.0",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
     "evidence": [],
     "lesson_status": "candidate"
    }
@@ -403,16 +414,11 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "rhythm": "performance",
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -498,6 +504,174 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "hR-NSeDRSRo",
+   "url": "https://www.youtube.com/watch?v=hR-NSeDRSRo",
+   "title": "PANGALAY DANCE TUTORIAL ",
+   "channel": "Lheanne Genilan",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 1 and 2",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Figure 1 introduction and count-in"
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Figure 2 explanation"
+    },
+    {
+     "t": "1:39",
+     "seconds": 99,
+     "segment": "breakdown",
+     "note": "Figure 3 explanation"
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "breakdown",
+     "note": "Figure 4 explanation"
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "breakdown",
+     "note": "Figure 5 explanation"
+    },
+    {
+     "t": "5:22",
+     "seconds": 322,
+     "segment": "breakdown",
+     "note": "Figure 6 explanation"
+    },
+    {
+     "t": "6:30",
+     "seconds": 390,
+     "segment": "breakdown",
+     "note": "Figure 7 explanation"
+    },
+    {
+     "t": "7:16",
+     "seconds": 436,
+     "segment": "breakdown",
+     "note": "Saludo explanation"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Figure 1",
+     "counts": "1-2",
+     "description": "alternating steps; arms in lateral position, turning hands",
+     "t": "0:23",
+     "seconds": 23
+    },
+    {
+     "name": "Figure 2",
+     "counts": "1-2",
+     "description": "alternating steps; arms in lateral position, turning hands",
+     "t": "1:11",
+     "seconds": 71
+    },
+    {
+     "name": "Figure 3",
+     "counts": "1-2-3-4",
+     "description": "alternating steps; arms move from down to head level",
+     "t": "2:32",
+     "seconds": 152
+    },
+    {
+     "name": "Figure 4",
+     "counts": "1-2",
+     "description": "alternating steps; arms bent at shoulder level",
+     "t": "3:41",
+     "seconds": 221
+    },
+    {
+     "name": "Figure 5",
+     "counts": "1-2",
+     "description": "alternating steps; arms at eye level, right hand on top",
+     "t": "4:54",
+     "seconds": 294
+    },
+    {
+     "name": "Figure 6",
+     "counts": "1-2",
+     "description": "alternating steps; arms in lateral position",
+     "t": "6:05",
+     "seconds": 365
+    },
+    {
+     "name": "Figure 7",
+     "counts": "1-2",
+     "description": "shuffling steps; arms upward, elbows close to waist",
+     "t": "7:05",
+     "seconds": 425
+    },
+    {
+     "name": "Saludo",
+     "counts": "1-2-3",
+     "description": "right foot in front; crossed hands at waist",
+     "t": "7:33",
+     "seconds": 453
+    }
+   ],
+   "cues": [
+    "One two three go",
+    "Right shoulder toward the audience",
+    "Face audience"
+   ],
+   "teacher_style": "The instructor demonstrates the figures with a group of dancers while providing counts and step descriptions. The instruction is structured sequentially through numbered figures and saludo.",
+   "distinctive_method": "Reading through detailed step descriptions figure by figure before group demonstration.",
+   "what_works": [
+    "Clear figure-by-figure numbering and breakdown"
+   ],
+   "what_hinders": [
+    "Audio and visual quality can make fine details harder to see"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Instructor counts while dancers perform figure 1 movements in synchronization.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 43,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "Instructor reads out the description for figure 2 while dancers stand at attention.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "verbal instruction clarity",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.88,
+    "from_s": 23,
+    "to_s": 503,
+    "asked_on": "2026-12-12",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -560,6 +734,6 @@
   "polished": false,
   "file": "episodes/pangalay.json"
  },
- "fingerprint": "a8bdf78f913bcb45",
- "updated": "2026-12-11"
+ "fingerprint": "c551f01b31cc8a65",
+ "updated": "2026-12-12"
 }

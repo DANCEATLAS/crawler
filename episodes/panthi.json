@@ -2,7 +2,7 @@
  "slug": "panthi",
  "name": "Panthi",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:51Z",
+ "built_at": "2026-12-12T04:21:09Z",
  "researched_at": "2026-12-10T00:42:12Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -268,7 +268,7 @@
       "Drill: 4-count basic circle step"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -413,7 +413,7 @@
       "Drill: Spin-to-leap rhythm drill"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -561,7 +561,7 @@
       "Drill: Base-tier shoulder lock stance"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -773,41 +773,38 @@
   ]
  },
  "teaching_formula": {
-  "source": "268 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 268,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: full"
   ],
   "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1 2 3 4",
-   "let's go",
-   "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
-   "5-6-7-8",
-   "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "say the count before the move",
+   "name the body part, then the direction",
+   "one correction at a time"
   ],
   "common_mistakes": [],
   "segment_order": [
-   "intro",
-   "context",
-   "full_demo",
-   "breakdown",
-   "layering",
-   "follow_along",
-   "music_practice",
+   "welcome",
+   "body",
+   "count",
+   "step",
+   "step",
+   "combine",
+   "mistakes",
+   "music",
    "recap"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Panthi footwork and arm gestures",
+    "counts": "",
+    "description": "Traditional devotional stepping and rhythmic arm movements performed in group formation."
+   }
+  ]
  },
  "gaps": [
   "a verified recording to listen to",
@@ -829,6 +826,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "394b9524209a1505ee456bf3ce6bc2f40167a2985c66e72d44ce4202939a35d5",
+ "input_fingerprint": "9fba32abda6fb47df47a7b57a413960fc23ff86fa83fc263d3039456cd878a3e",
  "hero_checked": "pass"
 }

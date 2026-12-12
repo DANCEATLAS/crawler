@@ -2,7 +2,7 @@
  "slug": "dancehall",
  "name": "Dancehall",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:50Z",
+ "built_at": "2026-12-12T04:21:08Z",
  "researched_at": "2026-12-02T07:32:41Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -807,6 +807,9 @@
    "repetitions per step: about 8"
   ],
   "cues": [
+   "log on",
+   "online",
+   "step forward",
    "chest roll",
    "tick tock",
    "slow wine",
@@ -815,10 +818,7 @@
    "move your legs like this",
    "take it from the foundation",
    "slowly again",
-   "jump into it",
-   "log on",
-   "online",
-   "step forward"
+   "jump into it"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -829,6 +829,16 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Log On",
+    "counts": "1-8",
+    "description": "Stepping forward with the knee coming inward then outward."
+   },
+   {
+    "name": "Online",
+    "counts": "1-8",
+    "description": "Lifting and lowering the leg in an up and back motion."
+   },
    {
     "name": "Chest Roll",
     "counts": "8 counts",
@@ -868,16 +878,6 @@
     "name": "All Season",
     "counts": "1-2-3-4",
     "description": ""
-   },
-   {
-    "name": "Log On",
-    "counts": "1-8",
-    "description": "Stepping forward with the knee coming inward then outward."
-   },
-   {
-    "name": "Online",
-    "counts": "1-8",
-    "description": "Lifting and lowering the leg in an up and back motion."
    }
   ]
  },
@@ -899,6 +899,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "a7747c0801d90e0eb7ef62071511b0c0863657873635717057987bd09ed53d21",
+ "input_fingerprint": "3a5f4f60070ad116b93b0acdd63e73d5bff30f3b2ad4b6e5818165b40a7a8e98",
  "hero_checked": null
 }

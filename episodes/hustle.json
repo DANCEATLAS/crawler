@@ -2,7 +2,7 @@
  "slug": "hustle",
  "name": "Hustle",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:09Z",
+ "built_at": "2026-12-12T04:21:09Z",
  "researched_at": "2026-11-15T16:48:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -803,12 +803,12 @@
    "tempo progression: slow → full"
   ],
   "cues": [
-   "1 2 3 4",
-   "inside left turn",
-   "outside right turn",
    "rock step on 1-2",
    "palm to the sky",
-   "open the newspaper"
+   "open the newspaper",
+   "1 2 3 4",
+   "inside left turn",
+   "outside right turn"
   ],
   "common_mistakes": [
    "putting all weight on the rock step"
@@ -822,6 +822,16 @@
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Rock Step",
+    "counts": "1-2",
+    "description": "Stepping back with light weight on the heel"
+   },
+   {
+    "name": "Basic Hustle",
+    "counts": "1-2-3-4",
+    "description": "Rock step followed by two walking steps"
+   },
    {
     "name": "Stationary Basic",
     "counts": "1-2-3-4",
@@ -851,16 +861,6 @@
     "name": "Hammerlock",
     "counts": "1-2-3-4",
     "description": "Hammerlock turn pattern."
-   },
-   {
-    "name": "Rock Step",
-    "counts": "1-2",
-    "description": "Stepping back with light weight on the heel"
-   },
-   {
-    "name": "Basic Hustle",
-    "counts": "1-2-3-4",
-    "description": "Rock step followed by two walking steps"
    }
   ]
  },
@@ -877,6 +877,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "a1c7b35945f319c698147793e8b59acbf88f2806bc817da87b46e763f5d0f4df",
+ "input_fingerprint": "eb2048bfad232af471cab96549bd79bb0500ef6fc1e76ca83fc385eb8c4a9b08",
  "hero_checked": "pass"
 }

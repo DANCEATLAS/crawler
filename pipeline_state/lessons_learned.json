@@ -1,34 +1,34 @@
 {
- "updated_at": "2026-12-11T02:43:45Z",
- "qc_records_considered": 1599,
+ "updated_at": "2026-12-12T02:34:36Z",
+ "qc_records_considered": 1623,
  "gate_failures": [
   [
    "sections_filled",
-   246
-  ],
-  [
-   "banned_phrasing",
-   153
+   249
   ],
   [
    "not_duplicate",
-   144
+   160
+  ],
+  [
+   "banned_phrasing",
+   152
   ],
   [
    "citations",
-   112
+   111
   ],
   [
    "insight_concrete",
-   96
+   95
+  ],
+  [
+   "profile_long_len",
+   93
   ],
   [
    "country",
    92
-  ],
-  [
-   "profile_long_len",
-   89
   ],
   [
    "sources",
@@ -36,7 +36,7 @@
   ],
   [
    "sacred_handled",
-   33
+   35
   ],
   [
    "profile_len",
@@ -46,53 +46,53 @@
  "reasons": [
   [
    "sacred",
-   385
+   384
   ],
   [
    "not_a_dance",
-   314
+   330
   ],
   [
    "sections_filled",
-   246
-  ],
-  [
-   "banned_phrasing",
-   153
+   249
   ],
   [
    "not_duplicate",
-   144
+   160
+  ],
+  [
+   "banned_phrasing",
+   152
   ],
   [
    "citations",
-   112
+   111
   ],
   [
    "insight_concrete",
-   96
+   95
+  ],
+  [
+   "profile_long_len",
+   93
   ],
   [
    "country",
    92
   ],
   [
-   "profile_long_len",
-   89
-  ],
-  [
    "doubts=1",
-   85
+   86
   ]
  ],
  "judge_notes": [
   [
-   "judge notes mention 'unsupported'",
+   "judge notes mention 'missing'",
    25
   ],
   [
-   "judge notes mention 'missing'",
-   24
+   "judge notes mention 'unsupported'",
+   22
   ],
   [
    "judge notes mention 'thin'",
@@ -119,99 +119,100 @@
    2
   ],
   [
-   "doubt: Specific claims regarding Nakhchivan regional origins and instrumentation rely on general Yalli dance traits not fully d",
+   "doubt: The claim that the 'Harlem Shuffle' is a 25-step line dance originating in the Harlem Renaissance is historically unsubs",
    1
   ],
   [
-   "doubt: Specific towns like Álora as the single point of origin, while plausible, rely on unverified claims in the evidence bloc",
+   "doubt: There is no evidence of a standardized '25-step line dance' known as the Harlem Shuffle.",
    1
   ]
  ],
  "episode_gaps_top": [
   [
    "a verified recording to listen to",
-   907
+   921
   ],
   [
    "tempo (bpm)",
-   873
+   885
   ],
   [
    "licensed reference footage",
-   715
+   722
   ],
   [
    "licensed images (3 needed)",
-   706
+   717
   ],
   [
    "meter",
-   628
+   634
   ],
   [
    "two or more connections",
-   493
+   497
   ],
   [
    "what to avoid / common mistakes",
-   338
+   336
   ],
   [
    "instruments",
-   257
+   263
   ],
   [
    "notable figures",
-   248
-  ],
-  [
-   "a hero video",
-   242
+   251
   ],
   [
    "signature moves",
-   242
+   244
+  ],
+  [
+   "a hero video",
+   243
   ],
   [
    "the how-it-is-danced section",
-   222
+   224
   ]
  ],
  "avoid": [
-  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (246 pages in 30 days)",
-  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (153 pages in 30 days)",
-  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (112 pages in 30 days)",
-  "the insight line was vague — put a person, a place, a year or a number in it (96 pages in 30 days)"
+  "fewer than four sections had real content — fill every section the sources allow; say 'not described in sources' only when they truly do not (249 pages in 30 days)",
+  "banned phrasing slipped in — no hype, no 'the sources say', no AI talk (152 pages in 30 days)",
+  "too few claims had an exact quote from a source — give 6 or more claims, each with its verbatim quote (111 pages in 30 days)",
+  "the insight line was vague — put a person, a place, a year or a number in it (95 pages in 30 days)",
+  "profile_long was too short — 600 to 1200 words of continuous prose from the sections (93 pages in 30 days)"
  ],
  "help_most": [
   {
    "gap": "a verified recording to listen to",
-   "pages": 907,
+   "pages": 921,
    "what_helps": "a recording title the composer can verify in MusicBrainz (an album or single named in a source)"
   },
   {
    "gap": "tempo (bpm)",
-   "pages": 873,
+   "pages": 885,
    "what_helps": "a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json"
   },
   {
    "gap": "licensed reference footage",
-   "pages": 715,
+   "pages": 722,
    "what_helps": "a Commons video or an Internet Archive film naming the dance in its title"
   },
   {
    "gap": "licensed images (3 needed)",
-   "pages": 706,
+   "pages": 717,
    "what_helps": "a Wikimedia Commons category or file link in an editor note"
   },
   {
    "gap": "meter",
-   "pages": 628,
+   "pages": 634,
    "what_helps": "a source that states the time signature"
   },
   {
    "gap": "two or more connections",
-   "pages": 493,
+   "pages": 497,
    "what_helps": "sources that relate the dance to its relatives"
   }
  ]

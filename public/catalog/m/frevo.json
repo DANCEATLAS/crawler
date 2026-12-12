@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 11,
+  "held": 1,
+  "one_witness": 10,
   "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
@@ -147,22 +147,30 @@
  },
  "teaching": {
   "calls": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "call": "calcanhar",
-     "teachers": 1
+     "teachers": 2
+    },
+    {
+     "call": "ponta de pé",
+     "teachers": 2
     },
     {
      "call": "chute",
      "teachers": 1
     },
     {
-     "call": "ponta",
+     "call": "Direita",
      "teachers": 1
     },
     {
-     "call": "ponta de pé",
+     "call": "Esquerda",
+     "teachers": 1
+    },
+    {
+     "call": "ponta",
      "teachers": 1
     }
    ],
@@ -192,5 +200,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }

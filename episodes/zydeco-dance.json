@@ -1,0 +1,803 @@
+{
+ "slug": "zydeco-dance",
+ "name": "Zydeco (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-12T04:21:10Z",
+ "researched_at": "2026-12-12T03:08:48Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An encouraging instructor focusing on rhythm, weight tracking, and grounded stability.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Zydeco (dance)"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Zydeco (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Down to the Ground: The Louisiana Zydeco Step",
+     "This is Zydeco (dance). early 20th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Zydeco (dance) · United States · early 20th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Zydeco dance originated in the early 20th century among the Francophone Creole peoples of south central and southwest Louisiana.",
+     "It grew directly alongside heavily syncopated folk music traditions of the region."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance serves as a major medium of social interaction and cultural identity for Francophone Creole communities in Louisiana.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Lowell Folk Festival 2026 Artist Geno Delafose and French Rocking Boogie zydeco Dance Pavilion (https://archive.org/details/ltcma-Lowell_Folk_Festival_2026_Artist_Geno_Delafose_and_French_Rocking_Boogie_zyde-vQrl2U7XJVI)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Danced in pairs with a low, downward feeling, the style uses small sidewise steps, steady upper-body posture, and minimal hip movement or jumping.",
+     "Partners follow an 8-beat basic step composed of two mirrored 4-beat sections (memorized as SPSS SPSS or slow-quick-quick).",
+     "The second and sixth beats are accented with knees dropping or fill-in footwork such as kicks, taps, flicks, and brushes known as 'eat-a-beat'.",
+     "Watch for Eat-a-beat."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Partnered formation moving sideways or rotating in clockwise or counterclockwise directions."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is performed to syncopated zydeco music, which features prominent accents on the second and sixth beats of the rhythm.",
+     "The pulse is 4/4.",
+     "Lively, heavily syncopated music featuring strong rhythmic accents on counts 2 and 6."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Heavily syncopated rhythm with strong accents on the second and sixth beats of an 8-count phrase."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Zydeco is primarily danced socially at local venues and community gatherings across southwest and south central Louisiana, as well as in stage performances."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Derived from Louisiana Creole folk dances of the early 20th century and developed in tandem with syncopated zydeco music."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Leader transfers weight onto the left foot for counts 1-2 (slow).",
+     "Leader shifts weight onto the right foot on count 3 (quick).",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how Louisiana Creole communities transformed syncopated rhythms into a grounded 8-beat partner dance filled with personal improvisation.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 8-beat weight transfer pattern (slow, quick, quick).",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 8-beat weight transfer pattern (slow, quick, quick)..",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: An encouraging instructor focusing on rhythm, weight tracking, and grounded stability."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded and down-directed posture with a relatively steady upper body.",
+      "Steady upper body with no hip swinging or wiggling."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavily syncopated rhythm with strong accents on the second and sixth beats of an 8-count phrase..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Leader transfers weight onto the left foot for counts 1-2 (slow).",
+      "Step 2: Leader shifts weight onto the right foot on count 3 (quick).",
+      "Footwork from the sources: Small sidewise steps, shuffles in place, weight transfers, and fill-in accents such as kicks, toe/heel taps, flicks, brushes, or foot twists.",
+      "Drill: Practice weight shift on counts 1-2 (slow), 3 (quick), 4 (quick) in place."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Leader shifts weight back onto the left foot on count 4 (quick).",
+      "Step 4: Leader transfers weight onto the right foot for counts 5-6 (slow).",
+      "Drill: Repeat reverse weight shift on counts 5-6 (slow), 7 (quick), 8 (quick)."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid hip swinging, wiggling, upward bouncing, or jumping."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 8-beat rhythm while seated, shifting weight between left and right thighs on counts 1-4 and 5-8, tapping toes on counts 2 and 6. · For children: Call out 'Eat a beat!' on counts 2 and 6 for dancers to add a silly toe tap or heel tap while keeping their upper body still."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 8-beat rhythm while seated, shifting weight between left and right thighs on counts 1-4 and 5-8, tapping toes on counts 2 and 6.",
+      "For children: Call out 'Eat a beat!' on counts 2 and 6 for dancers to add a silly toe tap or heel tap while keeping their upper body still."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 8-beat weight transfer pattern (slow, quick, quick)..",
+      "The dance serves as a major medium of social interaction and cultural identity for Francophone Creole communities in Louisiana.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate small lateral movements and directional turns.",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate small lateral movements and directional turns..",
+      "Level: Intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: An encouraging instructor focusing on rhythm, weight tracking, and grounded stability."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded and down-directed posture with a relatively steady upper body.",
+      "Steady upper body with no hip swinging or wiggling."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavily syncopated rhythm with strong accents on the second and sixth beats of an 8-count phrase..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Leader shifts weight onto the left foot on count 7 (quick).",
+      "Step 2: Leader shifts weight back onto the right foot on count 8 (quick).",
+      "Drill: Execute the 8-beat step while shuffling slightly sideways."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Eat-a-beat: A fill-in movement on count 2 or 6 using kicks, toe/heel taps, flicks, brushes, or foot twists.",
+      "Drill: Perform the basic 8-beat pattern while turning clockwise with a partner."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid hip swinging, wiggling, upward bouncing, or jumping."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 8-beat rhythm while seated, shifting weight between left and right thighs on counts 1-4 and 5-8, tapping toes on counts 2 and 6. · For children: Call out 'Eat a beat!' on counts 2 and 6 for dancers to add a silly toe tap or heel tap while keeping their upper body still."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 8-beat rhythm while seated, shifting weight between left and right thighs on counts 1-4 and 5-8, tapping toes on counts 2 and 6.",
+      "For children: Call out 'Eat a beat!' on counts 2 and 6 for dancers to add a silly toe tap or heel tap while keeping their upper body still."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Partnered formation moving sideways or rotating in clockwise or counterclockwise directions."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate small lateral movements and directional turns..",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Apply eat-a-beat accents on counts 2 and 6.",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Apply eat-a-beat accents on counts 2 and 6..",
+      "Level: Advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: An encouraging instructor focusing on rhythm, weight tracking, and grounded stability."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Grounded and down-directed posture with a relatively steady upper body.",
+      "Steady upper body with no hip swinging or wiggling."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavily syncopated rhythm with strong accents on the second and sixth beats of an 8-count phrase..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Leader shifts weight onto the left foot on count 7 (quick).",
+      "Step 2: Leader shifts weight back onto the right foot on count 8 (quick).",
+      "Drill: Insert heel/toe taps or brushes on count 2 and count 6."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Eat-a-beat: A fill-in movement on count 2 or 6 using kicks, toe/heel taps, flicks, brushes, or foot twists.",
+      "Drill: Combine knee drops with unweighted foot flicks during fast syncopated passages."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid hip swinging, wiggling, upward bouncing, or jumping."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 8-beat rhythm while seated, shifting weight between left and right thighs on counts 1-4 and 5-8, tapping toes on counts 2 and 6. · For children: Call out 'Eat a beat!' on counts 2 and 6 for dancers to add a silly toe tap or heel tap while keeping their upper body still."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 8-beat rhythm while seated, shifting weight between left and right thighs on counts 1-4 and 5-8, tapping toes on counts 2 and 6.",
+      "For children: Call out 'Eat a beat!' on counts 2 and 6 for dancers to add a silly toe tap or heel tap while keeping their upper body still."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Partnered formation moving sideways or rotating in clockwise or counterclockwise directions."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Apply eat-a-beat accents on counts 2 and 6..",
+      "Derived from Louisiana Creole folk dances of the early 20th century and developed in tandem with syncopated zydeco music.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "Heavily syncopated rhythm with strong accents on the second and sixth beats of an 8-count phrase.",
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": null,
+  "mood": [
+   "lively",
+   "syncopated",
+   "energetic"
+  ],
+  "sound_description": "Lively, heavily syncopated music featuring strong rhythmic accents on counts 2 and 6.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Zydeco (dance) (United States). Meter 4/4. Rhythm pattern: Heavily syncopated rhythm with strong accents on the second and sixth beats of an 8-count phrase.. Mood: lively, syncopated, energetic. It should sound like this: Lively, heavily syncopated music featuring strong rhythmic accents on counts 2 and 6. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Zydeco is primarily danced socially at local venues and community gatherings across southwest and south central Louisiana, as well as in stage performances.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [
+   {
+    "title": "Lowell Folk Festival 2026 Artist Geno Delafose and French Rocking Boogie zydeco Dance Pavilion",
+    "url": "https://archive.org/details/ltcma-Lowell_Folk_Festival_2026_Artist_Geno_Delafose_and_French_Rocking_Boogie_zyde-vQrl2U7XJVI",
+    "year": 2026,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up footwork on small sidewise steps and heel taps.",
+   "Grounded posture showing minimal upper-body bounce.",
+   "Partners rotating smoothly across a wood floor."
+  ],
+  "costume_notes": "Zydeco is primarily danced socially at local venues and community gatherings across southwest and south central Louisiana, as well as in stage performances.",
+  "setting_notes": "The dance serves as a major medium of social interaction and cultural identity for Francophone Creole communities in Louisiana.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "33 tutorial(s) of the ballroom-partner family studied",
+  "videos_studied": 33,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "slow slow quick quick",
+   "side step",
+   "side close side",
+   "side together side",
+   "triple step",
+   "heel heel ball ball flat",
+   "side together",
+   "gentlemen left lady right",
+   "step point step point",
+   "slow quick quick slow",
+   "rock step",
+   "repeat many times"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "mistakes",
+   "recap",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "instruments",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Zydeco_(dance)",
+  "https://www.wikidata.org/wiki/Q8075739"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a0510dbfca5540cbf5af0679f0b256056d330cba6a57a4f0522d9fd242268eaa",
+ "hero_checked": null
+}

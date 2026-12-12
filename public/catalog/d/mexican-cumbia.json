@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mexican-cumbia",
  "name": "Mexican cumbia",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "MX"
@@ -92,6 +92,19 @@
    "checked_at": "2026-12-02T08:20:49Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "1PaHXhCUzR8",
+    "title": "COMO BAILAR CUMBIA MEXICANA | DESDE CERO 💃🕺🔥",
+    "channel": "Baila Facilito",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "porro"
   ]
@@ -293,14 +306,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "posture": "performance",
@@ -309,6 +316,7 @@
    "signature_moves": "lesson",
    "rhythm": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -433,6 +441,118 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "zVi2p5aXsEk",
+   "url": "https://www.youtube.com/watch?v=zVi2p5aXsEk",
+   "title": "Learn MEXICAN CUMBIA in Minutes 🫔Easy Cumbia Steps for Beginners",
+   "channel": "OneHowto",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-5-6-7",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Instructor introduces the topic of basic steps of Mexican cumbia."
+    },
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "context",
+     "note": "Explanation of cumbia roots and differences from salsa and Colombian cumbia."
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of Step 1."
+    },
+    {
+     "t": "2:09",
+     "seconds": 129,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of Step 2 with foot crossover."
+    },
+    {
+     "t": "2:44",
+     "seconds": 164,
+     "segment": "breakdown",
+     "note": "Demonstration and explanation of Step 3 with forward variation."
+    },
+    {
+     "t": "4:04",
+     "seconds": 244,
+     "segment": "recap",
+     "note": "Review of the steps learned and closing remarks."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 1: Base rhythm",
+     "counts": "1-2-3-5-6-7",
+     "description": "Step back diagonally, maintaining flow and emphasizing beats 1 and 5."
+    },
+    {
+     "name": "Step 2: Crossover variation",
+     "counts": "1-2-3-5-6-7",
+     "description": "Start with the same base, stepping forward and crossing one foot over the other."
+    },
+    {
+     "name": "Step 3: Forward variation",
+     "counts": "1-2-3-5-6-7",
+     "description": "Move forward with a hip movement while maintaining the essence of cumbia."
+    }
+   ],
+   "cues": [
+    "Step back",
+    "Cross",
+    "Always at a slight angle",
+    "Back to the base"
+   ],
+   "images": [
+    "building blocks for couples dancing"
+   ],
+   "common_mistakes": [
+    "not to cross or straight behind, maintaining the movements flow",
+    "forget those flashy spins you might see in salsa"
+   ],
+   "teacher_style": "The instructor provides clear historical context and differentiates Mexican cumbia from salsa. She breaks down steps progressively with verbal count-ins and detailed footwork explanations.",
+   "distinctive_method": "Breaking down cumbia by explicitly contrasting its subtler footwork and body movement with salsa.",
+   "what_works": [
+    "Clear breakdown of steps with verbal counting",
+    "Visual demonstration from multiple angles"
+   ],
+   "what_hinders": [
+    "No music playing during the breakdown to match timing with audio"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 7,
+     "topic": "teaching",
+     "observation": "Instructor standing facing forward and talking to the camera to introduce the lesson.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 127,
+     "end_s": 137,
+     "topic": "movement",
+     "observation": "Instructor demonstrating step 1 stepping back diagonally on counts.",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer detail",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -485,11 +605,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/mexican-cumbia.json"
  },
- "fingerprint": "e55b1b7a2a51ddc9",
- "updated": "2026-12-11"
+ "fingerprint": "4b3880052a84c6cc",
+ "updated": "2026-12-12"
 }

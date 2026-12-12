@@ -395,32 +395,196 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "04VzicPUsxE",
+   "url": "https://www.youtube.com/watch?v=04VzicPUsxE",
+   "title": "TUTORIAL | Tari Merak (Peacock Dance) | UPI Bandung",
+   "channel": "Pancawijaya Art Production",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "5-6-7-8 and 1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "intro",
+     "note": "Title screen showing tutorial name"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Gerak Peralihan Trisik"
+    },
+    {
+     "t": "1:09",
+     "seconds": 69,
+     "segment": "breakdown",
+     "note": "Gerak Pokok 1 Ngayun Soder"
+    },
+    {
+     "t": "1:36",
+     "seconds": 96,
+     "segment": "breakdown",
+     "note": "Gerak Pokok 2 Kiprah Merak Kuncung"
+    },
+    {
+     "t": "2:04",
+     "seconds": 124,
+     "segment": "breakdown",
+     "note": "Gerak Pokok 3 Keupat Merak"
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "breakdown",
+     "note": "Gerak Pokok 4 Merak Ulin"
+    },
+    {
+     "t": "2:52",
+     "seconds": 172,
+     "segment": "breakdown",
+     "note": "Gerak Pokok 5 Merak Ngibing Sosoderan"
+    },
+    {
+     "t": "3:20",
+     "seconds": 200,
+     "segment": "breakdown",
+     "note": "Gerak Pokok 6 Geleber Merak Mentang Buntut"
+    },
+    {
+     "t": "3:39",
+     "seconds": 219,
+     "segment": "breakdown",
+     "note": "Gerak Pokok 7 Gigibrig"
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "breakdown",
+     "note": "Gerak Pokok 8 Kokoer"
+    },
+    {
+     "t": "4:25",
+     "seconds": 265,
+     "segment": "breakdown",
+     "note": "Gerak Pokok 9 Bibintih"
+    },
+    {
+     "t": "5:04",
+     "seconds": 304,
+     "segment": "full_demo",
+     "note": "Full dance performance demonstration"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gerak Peralihan Trisik",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Transition movement connecting core steps"
+    },
+    {
+     "name": "Ngayun Soder",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Core peacock shawl waving movement"
+    },
+    {
+     "name": "Kiprah Merak Kuncung",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Head and hand coordination movement"
+    },
+    {
+     "name": "Keupat Merak",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Stepping movement adaptable to floor patterns"
+    },
+    {
+     "name": "Merak Ulin",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Detailed head and hand movement"
+    },
+    {
+     "name": "Merak Ngibing Sosoderan",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Side-to-side mincid footwork"
+    },
+    {
+     "name": "Geleber Merak Mentang Buntut",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Tail display movement"
+    },
+    {
+     "name": "Gigibrig",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Shaking movement"
+    },
+    {
+     "name": "Kokoer",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Leaning body movement to left and right"
+    },
+    {
+     "name": "Bibintih",
+     "counts": "5-6-7-8 1-2-3-4-5-6-7-8",
+     "description": "Movement performed to the right and left"
+    }
+   ],
+   "cues": [
+    "Dilakukan 1 kali Gong",
+    "Bergeser ke kiri 1 Gong Ke kanan 1 Gong",
+    "Dilakukan sebanyak 2 Kali Gong",
+    "Dilakukan ke Kiri dan Ke kanan dengan posisi badan doyong",
+    "Dilakukan ke arah kanan dan ke kiri"
+   ],
+   "teacher_style": "The instructor demonstrates the Merak dance movements clearly while counting aloud from 5 to 8 and 1 to 8. Step titles and performance notes are overlaid on screen in Indonesian to guide the viewer.",
+   "distinctive_method": "Structuring the entire tutorial into numbered core steps (Gerak Pokok 1 through 9) linked by a repeating transitional movement (Trisik).",
+   "what_works": [
+    "Clear on-screen text labels for each step name and count instructions",
+    "Consistent counting throughout every breakdown segment"
+   ],
+   "what_hinders": [
+    "Lacks verbal instruction or detailed explanations beyond numeric counts"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 48,
+     "topic": "teaching",
+     "observation": "Instructor stands facing front in a room, holding green fabric wings and counting aloud while demonstrating footwork and arm movements.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement details hidden by long clothing",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "nnvjLodpVQY",
@@ -493,6 +657,6 @@
   "polished": false,
   "file": "episodes/merak-dance.json"
  },
- "fingerprint": "c3d023984187fffe",
- "updated": "2026-12-08"
+ "fingerprint": "0dc8a17ee11f5754",
+ "updated": "2026-12-12"
 }

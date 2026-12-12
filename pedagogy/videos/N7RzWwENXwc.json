@@ -1,0 +1,159 @@
+{
+ "youtube_id": "N7RzWwENXwc",
+ "slug": "texas-tommy-dance",
+ "dance": "Texas Tommy (dance)",
+ "title": "Michael and Evita teach The Texas Tommy - Lindy Hop/Swing Dance Moves",
+ "channel": "Syncopated City",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-12-12T03:47:12Z",
+ "url": "https://www.youtube.com/watch?v=N7RzWwENXwc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructors teach in a collaborative, conversational style, alternating between demonstrating full figures and breaking down technique step by step. They combine demonstration with verbal explanations of body mechanics and connection.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:06",
+    "segment": "intro",
+    "note": "Instructors introduce the Texas Tommy."
+   },
+   {
+    "t": "0:14",
+    "segment": "breakdown",
+    "note": "Demonstration and breakdown of the basic Texas Tommy outside turn with hand placement."
+   },
+   {
+    "t": "0:44",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of wrist and hand connection technique."
+   },
+   {
+    "t": "1:51",
+    "segment": "full_demo",
+    "note": "Demonstrating the full move with counts."
+   },
+   {
+    "t": "2:19",
+    "segment": "mistakes",
+    "note": "Addressing common misconceptions about hand catching and tension."
+   }
+  ],
+  "counting_scheme": "1-2-3-and-4-5-6-7-and-8",
+  "cues": [
+   "Long, long and low",
+   "Flick the wrist",
+   "Connect underneath the wrist"
+  ],
+  "metaphors": [
+   "Thumb points down as if saying boo"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "Trying to put the hand behind the back too early or into a standard handshake position"
+  ],
+  "safety": [
+   "Keep shoulders low and relaxed"
+  ],
+  "steps_taught": [
+   {
+    "name": "Texas Tommy Turn",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "An outside turn where the leader places the follower's hand behind her back and unwinds her."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Close-up insert shots of hand connections make intricate holds clear",
+    "Clear distinction between leader and follower roles"
+   ],
+   "what_hinders": [
+    "Fast transitions without verbal count prompts during some demonstrations"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:14",
+    "text": "The Texas Tommy is just an outside turn."
+   },
+   {
+    "t": "0:47",
+    "text": "The technique is to pull the hand long, long and low."
+   },
+   {
+    "t": "2:23",
+    "text": "Don't panic, don't grasp for it."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 14,
+    "end_s": 27,
+    "topic": "movement",
+    "observation": "Instructors demonstrate the Texas Tommy turning pattern in front of a white wall.",
+    "viewpoint": "front",
+    "cannot_infer": "weight transfer nuances",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 44,
+    "end_s": 55,
+    "topic": "teaching",
+    "observation": "Close-up insert shot focusing on hand and wrist grip mechanics behind the back.",
+    "viewpoint": "side",
+    "cannot_infer": "full body posture",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using close-up inserts of hand connections while explaining tactile cues like thumb direction and wrist positioning."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-12T03:55:54Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3&4-5-6-7-8",
+    "steps": [
+     {
+      "t": "0:29",
+      "name": "Texas Tommy",
+      "counts": "1-2-3&4-5-6-7-8",
+      "feet": "The leader and follower perform a basic swing step, with the leader stepping back on 1, forward on 2, and a triple step on 3&4, then a step on 5, 6, 7, 8.",
+      "body": "The leader places their right hand on the follower's back, then leads the follower into an outside turn, with the leader's hand on the follower's back, then rel"
+     }
+    ],
+    "pattern": "The Texas Tommy is an outside turn that repeats as part of the swing dance pattern.",
+    "cannot_tell": "The exact footwork for the 5-6-7-8 counts is not clearly visible as the camera angle changes.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

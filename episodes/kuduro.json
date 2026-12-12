@@ -1,0 +1,856 @@
+{
+ "slug": "kuduro",
+ "name": "Kuduro",
+ "pack_version": "e2",
+ "built_at": "2026-12-12T04:21:09Z",
+ "researched_at": "2026-12-12T03:21:27Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A high-energy Luanda street dancer who emphasizes that every 'broken' movement is a sign of strength.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kuduro",
+   "Kuduru",
+   "Cu Duro",
+   "Batida"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kuduro",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of the Landmines",
+     "This is Kuduro. Late 1980s to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (-9DoqAGtPc8)",
+     "Title card: Kuduro · Angola · Late 1980s to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kuduro was developed in Luanda in the late 1980s during the Angolan Civil War.",
+     "It began as a dance style inspired by Jean-Claude Van Damme's performance in the film 'Kickboxer' (1989).",
+     "Musically, it evolved from 'Batida,' a mix of African percussion with Caribbean soca and zouk."
+    ],
+    "on_screen": [
+     "Map: Angola · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance serves as a means of artistic expression for marginalized Angolans to claim space in the city and criticize society.",
+     "It is a celebration of survival ('triumph over bone-crushing conditions') and a way to turn the trauma of war and disability into a source of pride and sexuality.",
+     "It is performed at festivals, clubs, and spontaneous street gatherings.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Kuduro - One of the Angolan National Dances.webm (https://upload.wikimedia.org/wikipedia/commons/a/af/Kuduro_-_One_of_the_Angolan_National_Dances.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed in street circles where participants take turns in the center.",
+     "It is characterized by 'broken' body parts, isolations, and staccato movements.",
+     "Dancers often simulate disability, such as dancing on knees or crawling, to mimic landmine victims.",
+     "Watch for Performance of Debility, Cu Duro."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (-9DoqAGtPc8)",
+     "Captions name each signature move as it appears",
+     "Formation: Performed in a participatory street circle (roda); dancers take up space aggressively to recast their environment."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Kuduro is primarily an electronic genre.",
+     "Early tracks were made on sequencer/sampler workstations with limited memory, leading to short loops.",
+     "Listen for the Drum machines, Synthesizers, Samplers, Sequencers.",
+     "The pulse is 4/4 at about 140 beats a minute.",
+     "A high-speed electronic sound defined by a relentless 140 BPM kick drum, metallic snare accents, and gritty, often pirated synth loops. Vocals are percussive and urgent, frequently delivered with a raw, low-fidelity edge."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Yah! — Buraka Som Sistema; Amba Kuduro — Tony Amado; Felicidade — SeBem",
+     "Waveform or rhythm-pattern graphic: Four-to-the-floor bass drum with the first two hits of a tresillo pattern on the snare."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Kuduro is a street-based culture, traditionally performed in the musseques of Luanda or in transit vans (candongueiros).",
+     "Modern performers often use distinctive hair dye (as seen with Nagrelha) or typical costumes like those of the Namayer group.",
+     "The setting is participatory, with audiences clapping and cheering in a circle formation."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Tony Amado is the self-proclaimed creator and 'King of Kuduro.' Sebem is considered a founder and the first MC to 'toast' over the beats.",
+     "Costuleta is a famous amputee dancer known for his dexterity.",
+     "The 'Lisbon variety' or 'Progressive Kuduro' mixes the original Angolan sound with heavy European house, techno, breakbeat, and grime.",
+     "Kuduro is a hybrid of traditional Angolan semba and kilapanga with modern electronic influences like house, techno, and Caribbean soca/zouk."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kuduro is parent of Semba: Kuduro is a modernized, electronic evolution of traditional semba rhythms.",
+     "Kuduro is sibling of Afro house: Shares electronic roots and often overlaps in modern Angolan club sets.",
+     "Kuduro is sibling of Kwaito: Another African electronic genre (from South Africa) that reappropriates Western house music."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Assume a rigid, slightly crouched posture with 'hard' glutes.",
+     "Execute fast, staccato footwork following the 140 BPM four-to-the-floor beat.",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the war-torn streets of Luanda, young Angolans transformed the trauma of survival into the world's most aggressive and inclusive electronic dance.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 140 BPM four-to-the-floor bounce.",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 140 BPM four-to-the-floor bounce..",
+      "Level: The Pulse. Difficulty of the dance overall: advanced.",
+      "Your instructor: A high-energy Luanda street dancer who emphasizes that every 'broken' movement is a sign of strength."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rigid and 'hard' (cu duro), often slightly crouched or tilted to simulate physical tension.",
+      "Rapid gestures, often jerky or isolative, complementing the 'broken' aesthetic of the torso.",
+      "Aggressive hip thrusts and torso isolations; the body appears to 'break down' into independent moving parts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Four-to-the-floor bass drum with the first two hits of a tresillo pattern on the snare..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume a rigid, slightly crouched posture with 'hard' glutes.",
+      "Step 2: Execute fast, staccato footwork following the 140 BPM four-to-the-floor beat.",
+      "Footwork from the sources: Fast, staccato steps that match the 140 BPM pulse; includes rapid shifts in weight and 'broken' steps.",
+      "Drill: Static bounce with rigid glutes"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Incorporate isolations where body parts appear to 'break' or move independently.",
+      "Step 4: Perform 'debility' moves: dropping to the knees or simulating a limp with rhythmic precision.",
+      "Drill: Double-time foot taps"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Basic 4/4 weight shifts"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid fluid, lyrical movements; the style must remain staccato and 'hard'. Respect the cultural origin of 'debility' moves—they are expressions of survival, not mockery."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic arm isolations and shoulder pops while seated; maintain the 140 BPM pulse through hand claps. · For children: A 'freeze' game where children must hold a 'hard' (rigid) pose whenever the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic arm isolations and shoulder pops while seated; maintain the 140 BPM pulse through hand claps.",
+      "For children: A 'freeze' game where children must hold a 'hard' (rigid) pose whenever the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 140 BPM four-to-the-floor bounce..",
+      "The dance serves as a means of artistic expression for marginalized Angolans to claim space in the city and criticize society.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Learn the staccato isolations of the torso and limbs.",
+   "level": "The Break",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Learn the staccato isolations of the torso and limbs..",
+      "Level: The Break. Difficulty of the dance overall: advanced.",
+      "Your instructor: A high-energy Luanda street dancer who emphasizes that every 'broken' movement is a sign of strength."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rigid and 'hard' (cu duro), often slightly crouched or tilted to simulate physical tension.",
+      "Rapid gestures, often jerky or isolative, complementing the 'broken' aesthetic of the torso.",
+      "Aggressive hip thrusts and torso isolations; the body appears to 'break down' into independent moving parts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Four-to-the-floor bass drum with the first two hits of a tresillo pattern on the snare..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Enter the center of the circle to perform a high-energy solo sequence including hip thrusts.",
+      "Drill: Shoulder pops on the snare hit"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Performance of Debility: Simulating the movements of an amputee or landmine victim, including dancing on knees or rhythmic limping.",
+      "Cu Duro: A movement where the buttocks are held rigid while the rest of the body moves aggressively.",
+      "Drill: Hip thrust isolations"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The 'broken' arm wave"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid fluid, lyrical movements; the style must remain staccato and 'hard'. Respect the cultural origin of 'debility' moves—they are expressions of survival, not mockery."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic arm isolations and shoulder pops while seated; maintain the 140 BPM pulse through hand claps. · For children: A 'freeze' game where children must hold a 'hard' (rigid) pose whenever the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic arm isolations and shoulder pops while seated; maintain the 140 BPM pulse through hand claps.",
+      "For children: A 'freeze' game where children must hold a 'hard' (rigid) pose whenever the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Performed in a participatory street circle (roda); dancers take up space aggressively to recast their environment."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Learn the staccato isolations of the torso and limbs..",
+      "Tony Amado is the self-proclaimed creator and 'King of Kuduro.' Sebem is considered a founder and the first MC to 'toast' over the beats.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Incorporate level changes and 'debility' motifs.",
+   "level": "The Survival",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Incorporate level changes and 'debility' motifs..",
+      "Level: The Survival. Difficulty of the dance overall: advanced.",
+      "Your instructor: A high-energy Luanda street dancer who emphasizes that every 'broken' movement is a sign of strength."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Rigid and 'hard' (cu duro), often slightly crouched or tilted to simulate physical tension.",
+      "Rapid gestures, often jerky or isolative, complementing the 'broken' aesthetic of the torso.",
+      "Aggressive hip thrusts and torso isolations; the body appears to 'break down' into independent moving parts."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Four-to-the-floor bass drum with the first two hits of a tresillo pattern on the snare..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 98 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform 'debility' moves: dropping to the knees or simulating a limp with rhythmic precision.",
+      "Step 2: Enter the center of the circle to perform a high-energy solo sequence including hip thrusts.",
+      "Drill: Knee-drop transitions"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Performance of Debility: Simulating the movements of an amputee or landmine victim, including dancing on knees or rhythmic limping.",
+      "Cu Duro: A movement where the buttocks are held rigid while the rest of the body moves aggressively.",
+      "Drill: The rhythmic limp step"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Circle entry solo sequence"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid fluid, lyrical movements; the style must remain staccato and 'hard'. Respect the cultural origin of 'debility' moves—they are expressions of survival, not mockery."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic arm isolations and shoulder pops while seated; maintain the 140 BPM pulse through hand claps. · For children: A 'freeze' game where children must hold a 'hard' (rigid) pose whenever the music stops."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic arm isolations and shoulder pops while seated; maintain the 140 BPM pulse through hand claps.",
+      "For children: A 'freeze' game where children must hold a 'hard' (rigid) pose whenever the music stops."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Performed in a participatory street circle (roda); dancers take up space aggressively to recast their environment."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 140 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate level changes and 'debility' motifs..",
+      "Kuduro is a hybrid of traditional Angolan semba and kilapanga with modern electronic influences like house, techno, and Caribbean soca/zouk.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 140,
+  "meter": "4/4",
+  "rhythm_pattern": "Four-to-the-floor bass drum with the first two hits of a tresillo pattern on the snare.",
+  "instruments": [
+   "Drum machines",
+   "Synthesizers",
+   "Samplers",
+   "Sequencers",
+   "Vocal samples (cellphones, keyboards)"
+  ],
+  "vocal_style": "Urgent, rhythmic 'toasting' or chanting, often with low-fidelity recording aesthetics.",
+  "musical_form": "Loop-based, repetitive, and predominantly electronic.",
+  "mood": [
+   "Energetic",
+   "Aggressive",
+   "Uptempo",
+   "Urgent",
+   "Defiant"
+  ],
+  "sound_description": "A high-speed electronic sound defined by a relentless 140 BPM kick drum, metallic snare accents, and gritty, often pirated synth loops. Vocals are percussive and urgent, frequently delivered with a raw, low-fidelity edge.",
+  "listen_before_composing": [
+   "Yah! — Buraka Som Sistema",
+   "Amba Kuduro — Tony Amado",
+   "Felicidade — SeBem",
+   "Black Diamond — Buraka Som Sistema (2008)",
+   "From Buraka to the World — Buraka Som Sistema (2006)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kuduro (Angola). Meter 4/4. Tempo about 140 bpm. Rhythm pattern: Four-to-the-floor bass drum with the first two hits of a tresillo pattern on the snare.. Instruments: Drum machines, Synthesizers, Samplers, Sequencers, Vocal samples (cellphones, keyboards). Vocal style: Urgent, rhythmic 'toasting' or chanting, often with low-fidelity recording aesthetics.. Form: Loop-based, repetitive, and predominantly electronic.. Mood: Energetic, Aggressive, Uptempo, Urgent, Defiant. It should sound like this: A high-speed electronic sound defined by a relentless 140 BPM kick drum, metallic snare accents, and gritty, often pirated synth loops. Vocals are percussive and urgent, frequently delivered with a raw, low-fidelity edge. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 98
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 140
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "-9DoqAGtPc8",
+   "checked_by_vision_model": true,
+   "title": "Afro Panico \"Matimba\" | Afro-House | Kuduro | Pantsula | AfroÐigital ←"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Kuduro is a street-based culture, traditionally performed in the musseques of Luanda or in transit vans (candongueiros). Modern performers often use distinctive hair dye (as seen with Nagrelha) or typical costumes like those of the Namayer group. The setting is participatory, with audiences clapping and cheering in a circle formation.",
+   "reference_images": [
+    "https://www.flickr.com/photos/88133570@N00/32641270321",
+    "https://www.flickr.com/photos/39802787@N00/3501517361"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://live.staticflickr.com/509/32641270321_05427b2371_b.jpg",
+    "thumb": "https://live.staticflickr.com/509/32641270321_05427b2371_b.jpg",
+    "attribution": "\"Erg séminaire/atelier 2017 : Initiation à la danse Kuduro\" by Marc Wathieu is marked with Public Domain Mark 1.0. To view the terms, visit https://creativecommons.org/publicdomain/mark/1.0/. Source: https://www.flickr.com/photos/88133570@N00/32641270321",
+    "license": "Public Domain Mark 1.0",
+    "source_page": "https://www.flickr.com/photos/88133570@N00/32641270321",
+    "description": ""
+   },
+   {
+    "url": "https://live.staticflickr.com/3388/3501517361_d16880f510_b.jpg",
+    "thumb": "https://live.staticflickr.com/3388/3501517361_d16880f510_b.jpg",
+    "attribution": "\"É o som do kuduro!\" by Marco Gomes is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/39802787@N00/3501517361",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/39802787@N00/3501517361",
+    "description": ""
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Kuduro - One of the Angolan National Dances.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Kuduro_-_One_of_the_Angolan_National_Dances.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Dorivaldo de C. M. dos Santos / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Titica on Kuduro and Raising Awareness With Her Music | Red Bull Music Academy",
+    "url": "https://archive.org/details/youtube-iNuoBKNMpBY",
+    "year": 2018,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Dust rising from unpaved streets",
+   "Brightly dyed hair (Nagrelha style)",
+   "Landmine warning signs juxtaposed with dancing feet",
+   "Fruity Loops interface on an old PC monitor"
+  ],
+  "costume_notes": "Kuduro is a street-based culture, traditionally performed in the musseques of Luanda or in transit vans (candongueiros). Modern performers often use distinctive hair dye (as seen with Nagrelha) or typical costumes like those of the Namayer group. The setting is participatory, with audiences clapping and cheering in a circle formation.",
+  "setting_notes": "The dance serves as a means of artistic expression for marginalized Angolans to claim space in the city and criticize society. It is a celebration of survival ('triumph over bone-crushing conditions') and a way to turn the trauma of war and disability into a source of pride and sexuality. It is performed at festivals, clubs, and spontaneous street gatherings.",
+  "map": {
+   "country": "Angola",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "154 tutorial(s) of the street-urban family studied",
+  "videos_studied": 154,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two three four",
+   "cross",
+   "5-6-7-8",
+   "let's go",
+   "step touch",
+   "drop",
+   "bend your knees",
+   "one and two",
+   "here we go",
+   "anchor in place",
+   "lock your arms",
+   "dab"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kuduro",
+  "https://www.wikidata.org/wiki/Q1191544",
+  "https://pt.wikipedia.org/wiki/Kuduro",
+  "https://es.wikipedia.org/wiki/Kuduro",
+  "https://fr.wikipedia.org/wiki/Kuduro",
+  "https://de.wikipedia.org/wiki/Kuduro"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "7e62d7b0928f0e3cba2645f47601827c7802a7d3133328ecd1a4e2d7bfb48cb9",
+ "hero_checked": "pass"
+}

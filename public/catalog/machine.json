@@ -1,42 +1,26 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-11T04:49:54Z",
+ "generated_at": "2026-12-12T04:22:13Z",
  "last_night": {
-  "date": "2026-12-11",
-  "started": "2026-12-11T02:43:45Z",
-  "finished": "2026-12-11T04:49:52Z",
-  "minutes": 126,
-  "questions": 417,
+  "date": "2026-12-12",
+  "started": "2026-12-12T02:34:36Z",
+  "finished": "2026-12-12T04:22:12Z",
+  "minutes": 108,
+  "questions": 416,
   "unanswered": 1,
   "stages": 17,
-  "errors": [
-   "teaching: open paper search: HTTP 503 https://www.ebi.ac.uk/europepmc/webservices/rest/search :: {\"errCode\":503,\"errMsg\":\"Search service is temporarily unavailable. Please retry later.\"}"
-  ],
+  "errors": [],
   "trouble": [
-   "research: model trouble: overloaded 10, day_quota_used_up 5, model_gone 1",
-   "qc: model trouble: overloaded 2",
-   "teaching: model trouble: waited_seconds 16, rate_limited 1",
-   "pedagogy: model trouble: waited_seconds 40, overloaded 3, unusable_answer 2, model_gone 1",
+   "research: model trouble: overloaded 5, day_quota_used_up 5, unusable_answer 1, model_gone 1",
+   "qc: model trouble: overloaded 1",
+   "teaching: model trouble: waited_seconds 66, model_gone 2, overloaded 1, rate_limited 1, timeout_or_network 1",
+   "pedagogy: model trouble: waited_seconds 141, overloaded 4, unusable_answer 2, model_gone 1",
    "footage: model trouble: overloaded 2",
-   "pictures: model trouble: overloaded 7",
-   "translate: model trouble: unusable_answer 1"
+   "pictures: model trouble: overloaded 2, unusable_answer 1",
+   "translate: model trouble: overloaded 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-22",
-   "minutes": 194,
-   "questions": 276,
-   "unanswered": 3,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-23",
-   "minutes": 197,
-   "questions": 221,
-   "unanswered": 59,
-   "errors": 0
-  },
   {
    "date": "2026-11-24",
    "minutes": 162,
@@ -158,23 +142,30 @@
   },
   {
    "date": "2026-12-11",
-   "minutes": 126,
+   "minutes": 128,
    "questions": 417,
    "unanswered": 1,
    "errors": 1
+  },
+  {
+   "date": "2026-12-12",
+   "minutes": 108,
+   "questions": 416,
+   "unanswered": 1,
+   "errors": 0
   }
  ],
  "counts": {
-  "listed": 1597,
-  "researched": 1209,
-  "published": 1058,
-  "active_ready": 158,
-  "one_short": 154,
+  "listed": 1607,
+  "researched": 1231,
+  "published": 1080,
+  "active_ready": 163,
+  "one_short": 162,
   "two_short": 100,
-  "three_to_five_short": 213,
-  "story_ready_teaching_withheld": 122,
-  "lessons_studied": 699,
-  "performances_observed": 822
+  "three_to_five_short": 215,
+  "story_ready_teaching_withheld": 123,
+  "lessons_studied": 727,
+  "performances_observed": 824
  },
  "line": [
   {
@@ -383,21 +374,30 @@
    "active_ready": 158,
    "lessons_studied": 699,
    "performances_observed": 822
+  },
+  {
+   "date": "2026-12-12",
+   "listed": 1607,
+   "researched": 1231,
+   "published": 1080,
+   "active_ready": 163,
+   "lessons_studied": 727,
+   "performances_observed": 824
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 13.0,
-   "published": 25.8,
-   "active_ready": 8.1
+   "listed": 12.0,
+   "published": 24.7,
+   "active_ready": 8.4
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 534
+   "profiles": 541
   },
   {
    "key": "mistakes",
@@ -407,52 +407,52 @@
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 307
+   "profiles": 318
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 267
+   "profiles": 276
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 235
+   "profiles": 243
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 193
+   "profiles": 196
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 160
+   "profiles": 161
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 150
+   "profiles": 153
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 143
+   "profiles": 148
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 132
+   "profiles": 135
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 111
+   "profiles": 114
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 107
+   "profiles": 110
   },
   {
    "key": "formation",
@@ -617,6 +617,16 @@
    ]
   },
   {
+   "slug": "bihu-dance",
+   "name": "Bihu",
+   "needs": [
+    "a hero video that passed the vision check"
+   ],
+   "need_keys": [
+    "hero_video"
+   ]
+  },
+  {
    "slug": "bossa-nova",
    "name": "Bossa Nova",
    "needs": [
@@ -634,6 +644,16 @@
    ],
    "need_keys": [
     "hero_video"
+   ]
+  },
+  {
+   "slug": "brazilian-zouk",
+   "name": "Brazilian Zouk",
+   "needs": [
+    "a licensed picture or licensed footage"
+   ],
+   "need_keys": [
+    "picture"
    ]
   },
   {
@@ -697,6 +717,16 @@
    ]
   },
   {
+   "slug": "calypso-dance",
+   "name": "Limbo",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
    "slug": "capoeira",
    "name": "Capoeira",
    "needs": [
@@ -744,16 +774,6 @@
    ],
    "need_keys": [
     "picture"
-   ]
-  },
-  {
-   "slug": "chacarera",
-   "name": "Chacarera",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
    ]
   },
   {
@@ -845,26 +865,6 @@
    "need_keys": [
     "footwork_counts"
    ]
-  },
-  {
-   "slug": "country-swing-dance",
-   "name": "Country Swing",
-   "needs": [
-    "a licensed picture or licensed footage"
-   ],
-   "need_keys": [
-    "picture"
-   ]
-  },
-  {
-   "slug": "crank-that-soulja-boy",
-   "name": "Crank That (Soulja Boy)",
-   "needs": [
-    "a licensed picture or licensed footage"
-   ],
-   "need_keys": [
-    "picture"
-   ]
   }
  ],
  "owner": {
@@ -880,25 +880,25 @@
    "read": 25
   },
   "papers_read": 47,
-  "lessons_studied": 271,
-  "teachers_studied": 252,
+  "lessons_studied": 281,
+  "teachers_studied": 262,
   "findings_checked": 382,
   "practices": 43,
   "practices_in_dna": 37
  },
  "last_crawl": {
-  "at": "2026-12-11T01:32:43Z",
+  "at": "2026-12-12T01:30:41Z",
   "hero": {
-   "to_try": 39,
-   "tried": 39,
-   "found": 13
+   "to_try": 29,
+   "tried": 29,
+   "found": 7
   },
   "lessons": {
-   "due": 13,
-   "looked_at": 13,
-   "found": 9,
+   "due": 18,
+   "looked_at": 18,
+   "found": 10,
    "second_looks": 0,
-   "one_more_lesson": 7,
+   "one_more_lesson": 13,
    "without_a_wider_articles_names": 0
   },
   "viral": {

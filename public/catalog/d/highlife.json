@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "highlife",
  "name": "Highlife",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GH"
@@ -12,7 +12,9 @@
   "name": "Highlife",
   "country": "Ghana",
   "country_code": "GH",
+  "flag_emoji": "🇬🇭",
   "region": "West Africa",
+  "family": "folk-circle",
   "era": "Originated late 19th century; flourished 1950s-1960s",
   "tagline": "Ghanaian popular music genre with associated social dancing",
   "profile": "Highlife is a Ghanaian music genre that originated along the coastal cities of present-day Ghana in the 19th century, fusing traditional Akan and Ga melodic/rhythmic structures with Western instruments, jazzy horns and two-finger guitar styles (Wikipedia; Britannica). Primarily a music genre rather than a single codified dance, it is nonetheless a social dance form encouraging individual expression (MoTCCA). It diverged into dance-band and guitar-band streams; Jacob Sam's Kumasi Trio recorded the early highlife 'Yaa Amponsah' in London in June 1928, and E.T. Mensah became the 'King of Highlife' (Wikipedia).",
@@ -21,7 +23,8 @@
    "High life",
    "Osibisaba (proto-form)",
    "Burger highlife",
-   "Gospel highlife"
+   "Gospel highlife",
+   "Osibisaba"
   ],
   "related": [
    "Hiplife",
@@ -31,7 +34,14 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Highlife",
-   "https://www.britannica.com/art/highlife-African-music"
+   "https://www.britannica.com/art/highlife-African-music",
+   "https://www.wikidata.org/wiki/Q963061",
+   "https://es.wikipedia.org/wiki/Highlife",
+   "https://fr.wikipedia.org/wiki/Highlife_(musique)",
+   "https://pt.wikipedia.org/wiki/Highlife",
+   "https://de.wikipedia.org/wiki/Highlife",
+   "https://ich.unesco.org/en/RL/02141",
+   "https://archive.org/details/breakoutprofiles00stew"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Highlife",
   "wikidata_qid": "Q963061",
@@ -77,6 +87,27 @@
   ],
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 8.7,
+  "last_researched_at": "2026-12-12T03:28:18Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Highlife originated in the coastal cities of Ghana during the late 19th century, developing as a fusion of traditional African rhythmic structures and Western musical influences. The genre was shaped by colonial history, trade routes, and the presence of European military brass bands. Local musicians, including members of the Kru ethnic group, integrated the guitar into their music, leading to the development of styles like palm-wine music, which was initially played in low-class bars at ports. By the 1920s, the music had gained a name as 'highlife,' a catch-phrase for the orchestrated indigenous songs played at exclusive clubs by dance bands like the Jazz Kings and the Accra Orchestra. These venues were frequented by the local aristocracy, who paid high entrance fees and wore formal evening dress. The genre diverged into distinct streams over the decades: dance band highlife, which flourished in urban settings with larger orchestras, and guitar band highlife, which was more common in rural areas and utilized the two-finger picking style. Following World War II, the music evolved further as foreign troops departed and Ghanaian audiences became the primary focus. Musicians like E.T. Mensah, known as the 'King of Highlife,' and bands such as the Tempos, redefined the sound by infusing it with jazz and swing elements. In the 1960s and 1970s, economic and political instability led to a mass migration of Ghanaians, resulting in the creation of new highlife subgenres abroad. 'Burger highlife,' developed by the diaspora in Germany, incorporated funk, disco, and electronic synthesizers. Simultaneously, 'gospel highlife' emerged, blurring the lines between religious institutions and pop culture. Today, Highlife remains a vibrant part of community life, serving as a medium for social commentary on health, education, and relationships. In December 2025, Highlife music and dance was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity, recognizing its role as a reflection of cultural identity and a shared cultural space.",
+  "album_candidates": [
+   {
+    "title": "Ghana: High-Life & Other Popular Music",
+    "artist": "Saka Acquaye and His African Ensemble",
+    "source": "https://pt.wikipedia.org/wiki/Highlife",
+    "verified": false
+   },
+   {
+    "title": "Highlife",
+    "artist": "Randy Weston",
+    "source": "https://en.wikipedia.org/wiki/Highlife",
+    "verified": false
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -89,6 +120,190 @@
    "borborbor",
    "azonto"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Highlife emerged in the 19th century along the Ghanaian coast, drawing from church music, military brass bands, jazz, and traditional rhythms like osibisaba. It spread inland and eventually to other West African countries through migrant workers. The genre was significantly influenced by the fusion of local stringed instruments like the seprewa with the guitar.",
+   "how_it_is_danced": "Technique not described in sources.",
+   "music_and_instruments": "Highlife features a mix of instruments including guitars, horns, drums, xylophones, and percussion. It is often built around call-and-response singing, with a lead singer echoed by a chorus. The music utilizes syncopated 4/4 or 12/8 polyrhythms and jazzy horn sections.",
+   "costume_and_setting": "Historically associated with exclusive clubs where attendees wore full evening dress, including top-hats. Today, it is performed at weddings, funerals, festivals, and naming ceremonies.",
+   "occasions_and_meaning": "Highlife is a medium for communication and social commentary, with lyrics reflecting current social issues such as health, education, relationships, and social norms.",
+   "notable_figures": "E.T. Mensah, Ebo Taylor, Nana Ampadu, Fela Kuti (early years), George Darko, Rex Lawson, and King Bruce.",
+   "regional_variants": "Palm-wine music, Brass-band highlife, Dance band highlife, Guitar band highlife, Burger highlife, and Gospel highlife.",
+   "lineage": "Highlife is considered an origin point for Afrobeat and has influenced various popular music styles in West Africa."
+  },
+  "teaching": {
+   "basic_steps": [],
+   "rhythm": "Syncopated 4/4 or 12/8 polyrhythms.",
+   "formation": "not described in sources",
+   "level_notes": "not described in sources"
+  },
+  "claims": [
+   {
+    "text": "Highlife is a Ghanaian music genre that originated along the coastal cities of present-day Ghana in the 19th century.",
+    "source": "https://en.wikipedia.org/wiki/Highlife"
+   },
+   {
+    "text": "The term 'highlife' appeared in the early 1920s as a catch-phrase for the orchestrated indigenous songs played at exclusive clubs.",
+    "source": "https://en.wikipedia.org/wiki/Highlife"
+   },
+   {
+    "text": "Jacob Sam and the Kumasi Trio recorded 'Yaa Amponsah' in 1928, widely regarded as the earliest example of Ghanaian guitar-band highlife.",
+    "source": "https://en.wikipedia.org/wiki/Highlife"
+   },
+   {
+    "text": "Highlife music and dance was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity in 2025.",
+    "source": "https://ich.unesco.org/en/RL/02141"
+   },
+   {
+    "text": "Highlife is performed during weddings, funerals, festivals and naming ceremonies.",
+    "source": "https://ich.unesco.org/en/RL/02141"
+   },
+   {
+    "text": "Highlife is characterized by jazzy horns and guitars which lead the band.",
+    "source": "https://en.wikipedia.org/wiki/Highlife"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific dance technique, footwork, and posture are not described in the sources.",
+   "Detailed pedagogical steps for teaching the dance are not available."
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "4/4 or 12/8",
+   "rhythm_pattern": "Syncopated, often incorporating 3-2 clave motifs.",
+   "instruments": [
+    "Guitar",
+    "Horns",
+    "Drums",
+    "Xylophone",
+    "Percussion",
+    "Synthesizer"
+   ],
+   "vocal_style": "Call-and-response, lead singer with backup chorus.",
+   "musical_form": "Verse-chorus structure with instrumental solos.",
+   "mood_keywords": [
+    "Lively",
+    "Social",
+    "Celebratory"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Yaa Amponsah",
+     "artist": "Kumasi Trio"
+    },
+    {
+     "title": "Africa Speaks, America Answers",
+     "artist": "Guy Warren"
+    }
+   ],
+   "sound_description": "A fusion of jazzy horn sections and multi-guitar arrangements, characterized by syncopated rhythms and a blend of traditional African polyrhythms with Western jazz and pop structures."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "not described in sources",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "not described in sources",
+   "partnering": "not described in sources",
+   "tempo_feel": "not described in sources",
+   "signature_moves": [],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "beginner",
+   "what_to_avoid": "not described in sources"
+  },
+  "episode_brief": {
+   "title_hook": "The Sound of the Coast: Highlife",
+   "logline": "Discover the vibrant history and evolution of Ghana's most iconic musical and social dance tradition.",
+   "beats": [
+    "Introduction to the coastal origins of Highlife in the 19th century.",
+    "The influence of brass bands and palm-wine bars on the genre's development.",
+    "The rise of the 'King of Highlife' E.T. Mensah and the dance band era.",
+    "The evolution of guitar band highlife and the two-finger picking style.",
+    "The diaspora's role in creating Burger and Gospel Highlife.",
+    "Highlife as a tool for social commentary and community storytelling.",
+    "The 2025 UNESCO recognition of Highlife music and dance."
+   ],
+   "lesson_ladder": [],
+   "visual_motifs": [
+    "Coastal Ghanaian landscapes",
+    "Vintage vinyl records",
+    "Brass instruments",
+    "Community festival gatherings"
+   ],
+   "instructor_persona": "Cultural historian or experienced Highlife musician.",
+   "music_cue": "Classic Highlife guitar riff with horn section accompaniment."
+  },
+  "connections": [
+   {
+    "name": "Afrobeat",
+    "relation": "child",
+    "note": "Highlife is considered one of the origins of Afrobeat."
+   },
+   {
+    "name": "Palm-wine music",
+    "relation": "parent",
+    "note": "A foundational style that influenced the development of Highlife."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-12T03:28:18Z",
+  "qc_score": 8.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 11,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  },
+  "ritual_context": true
  },
  "performances": [
   {
@@ -158,6 +373,15 @@
    }
   }
  ],
- "fingerprint": "b860e59f21ae736e",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 8,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/highlife.json"
+ },
+ "fingerprint": "39e53175a2048474",
+ "updated": "2026-12-12"
 }

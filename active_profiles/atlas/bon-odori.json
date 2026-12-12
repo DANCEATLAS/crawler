@@ -1,13 +1,100 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex fan work",
+          "Long processional walks"
+        ],
+        "counts": "Exaggerated 1-2-3-clap counts.",
+        "duration_minutes": "15",
+        "game_version": "Follow-the-leader style where children mimic different animals or jobs (fishing, mining) to the beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "Deep knee bends"
+        ],
+        "counts": "Simple 1-2-3-4 walking counts.",
+        "seated_version": "Perform the arm gestures (digging, hauling, clapping) while seated in a circle.",
+        "standing_version": "Slow-paced walking with a hand on a chair for balance during turns.",
+        "tempo_and_range": "Reduce the speed of the music; limit arm reaches to shoulder height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Highly expressive; gestures often mimic daily labor (digging, hauling, throwing nets) or involve the use of fans (uchiwa).",
+      "difficulty": "beginner",
+      "footwork": "Rhythmic walking steps in a circle; feet stay close to the ground, often sliding or stepping firmly on the beat.",
+      "formation_and_space": "Most commonly a large circle (bon-odori-wa) around a central tower (yagura).",
+      "hips_and_torso": "Minimal hip movement; the torso remains mostly stable while the arms and legs perform the rhythmic sequence.",
+      "levels_and_jumps": "Low levels; no jumps; focus is on grounded stepping.",
+      "partnering": "None; danced as a collective in unison.",
+      "posture": "Upright but relaxed; knees slightly bent to allow for rhythmic stepping.",
+      "signature_moves": [
+        {
+          "description": "Hands mimic holding a shovel and digging coal over the shoulder.",
+          "name": "Digging (Tankō Bushi)"
+        },
+        {
+          "description": "Arms pull back in a rhythmic rowing or hauling motion.",
+          "name": "Net Hauling (Soran Bushi)"
+        }
+      ],
+      "tempo_feel": "Steady and grounded; the movement follows the pulse of the taiko drum.",
+      "what_to_avoid": "Avoid rushing the beat; the beauty of the dance lies in the perfect unison of the large group."
+    },
+    "music_profile": {
+      "instruments": [
+        "Taiko",
+        "Shamisen",
+        "Fue (flute)",
+        "Kachi-kachi (clappers)"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "joyful",
+        "rhythmic",
+        "communal",
+        "festive"
+      ],
+      "musical_form": "Strophic; repeating verses with a consistent rhythmic refrain.",
+      "reference_recordings": [
+        {
+          "artist": "Various",
+          "title": "Tokyo Ondo"
+        },
+        {
+          "artist": "Various",
+          "title": "Tankō Bushi"
+        }
+      ],
+      "rhythm_pattern": "Strong downbeat on the first count, often punctuated by taiko strikes and rhythmic chanting (kakegoe).",
+      "sound_description": "A driving taiko drum beat provides the pulse, layered with the percussive pluck of the shamisen and high-pitched flute melodies. Singers perform regional folk lyrics, often interrupted by rhythmic shouts from the crowd.",
+      "tempo_bpm": "80-120",
+      "vocal_style": "Min'yō style; robust, nasal, and melodic with call-and-response elements."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward with the right foot while clapping hands",
+        "Step forward with the left foot while mimicking a digging or rowing motion (regional)",
+        "Turn slightly toward the center yagura",
+        "Step back or continue the circular path",
+        "Repeat the sequence in unison with the group"
+      ],
+      "formation": "Circular (around a yagura) or processional (parade)",
+      "level_notes": "Beginner-friendly; the repetitive nature allows newcomers to learn by following the person in front.",
+      "rhythm": "Steady 2/4 or 4/4 folk beat (Ondo)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c26c4e36fb1e92693ea8028fe31a35ee8b50175eee63cbb31e15414137af0847",
+  "fingerprint": "616002ce4fa5abec197b8a9a6147f45d7c712975ebe39de60cdb665ed9f476da",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +102,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +118,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there standardized 'textbook' versions of the arm gestures for Tankō Bushi versus regional variations? Evidence needed: https://en.wikipedia.org/wiki/Obon"
     ]
   },
   "id": "atlas:bon-odori",
@@ -45,8 +130,18 @@
   ],
   "music_options": [],
   "name": "Bon Odori",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "236d581b65957d8a",
+      "next_evidence": "https://en.wikipedia.org/wiki/Obon",
+      "question": "Are there standardized 'textbook' versions of the arm gestures for Tankō Bushi versus regional variations?",
+      "source": "https://en.wikipedia.org/wiki/Obon",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the interactive teaching module provides the most recognizable version while acknowledging regionality."
+    }
+  ],
+  "research_file": "research_results/bon-odori.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +153,12 @@
   "slug": "bon-odori",
   "sources": [
     "https://en.wikipedia.org/wiki/Obon",
-    "https://www.nippon.com/en/guide-to-japan/gu019003/"
+    "https://www.wikidata.org/wiki/Q1154888",
+    "https://es.wikipedia.org/wiki/O-bon",
+    "https://fr.wikipedia.org/wiki/O_bon",
+    "https://de.wikipedia.org/wiki/Obon",
+    "https://it.wikipedia.org/wiki/Bon_Festival"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

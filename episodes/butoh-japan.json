@@ -2,7 +2,7 @@
  "slug": "butoh-japan",
  "name": "Butoh",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:50Z",
+ "built_at": "2026-12-12T04:21:08Z",
  "researched_at": "2026-12-04T19:15:13Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -272,7 +272,7 @@
       "Drill: Slow-motion walking"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -316,9 +316,12 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: sudden movement that will disintegrate your body",
+      "Teachers of this dance warn against: going from side to side too much"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery."
      ],
      "music": "silence",
@@ -326,10 +329,7 @@
       "Seated or supported option: Focus on upper body and facial expression cues.",
       "For children: Animal transformation game using butoh-fu imagery."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -422,7 +422,7 @@
       "Step 2: Slow-motion control of limbs and facial expressions."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -463,9 +463,12 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: sudden movement that will disintegrate your body",
+      "Teachers of this dance warn against: going from side to side too much"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery."
      ],
      "music": "silence",
@@ -473,10 +476,7 @@
       "Seated or supported option: Focus on upper body and facial expression cues.",
       "For children: Animal transformation game using butoh-fu imagery."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -569,7 +569,7 @@
       "Step 2: Slow-motion control of limbs and facial expressions."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -610,9 +610,12 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: sudden movement that will disintegrate your body",
+      "Teachers of this dance warn against: going from side to side too much"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available",
+      "Side-by-side: source-supported correction",
       "Options card: Seated or supported option: Focus on upper body and facial expression cues. · For children: Animal transformation game using butoh-fu imagery."
      ],
      "music": "silence",
@@ -620,10 +623,7 @@
       "Seated or supported option: Focus on upper body and facial expression cues.",
       "For children: Animal transformation game using butoh-fu imagery."
      ],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -840,40 +840,33 @@
   ]
  },
  "teaching_formula": {
-  "source": "16 tutorial(s) of the stage-contemporary family studied",
-  "videos_studied": 16,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → full",
-   "repetitions per step: about 3"
+   "views used by most teachers: front",
+   "tempo progression: slow"
   ],
   "cues": [
-   "split your legs",
-   "be completely present",
-   "share weight",
-   "reach into the negative space",
-   "reach with your hands",
-   "lets warm up",
-   "lets start with arms",
-   "shoulders roll",
-   "shoulder pull",
-   "spot running",
-   "swing your elbow back",
-   "punch up punch down"
+   "stay in one line",
+   "heels do not lift up"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "sudden movement that will disintegrate your body",
+   "going from side to side too much"
+  ],
   "segment_order": [
    "intro",
-   "warmup",
-   "full_demo",
-   "context",
-   "follow_along",
-   "breakdown",
-   "music_practice"
+   "breakdown"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Ash Walk",
+    "counts": "",
+    "description": "A slow movement walking forward imagining the body is an ash pillar."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -881,8 +874,7 @@
   "instruments",
   "a verified recording to listen to",
   "the music & instruments section",
-  "teaching steps written out",
-  "what to avoid / common mistakes"
+  "teaching steps written out"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Butoh",
@@ -895,6 +887,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4f6841300b2438768ab9bf0ac05a248508f9366a5a2eca6005aba1e1ad05da10",
+ "input_fingerprint": "c7b0591f63e5c218d23e0133326b1815c3adac62f7bce69c101b29977c14b901",
  "hero_checked": "pass"
 }

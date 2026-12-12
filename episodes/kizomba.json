@@ -1,0 +1,861 @@
+{
+ "slug": "kizomba",
+ "name": "Kizomba",
+ "pack_version": "e2",
+ "built_at": "2026-12-12T04:21:09Z",
+ "researched_at": "2026-12-12T03:22:07Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder 'Mestre' from Luanda, emphasizing feeling and connection over 'tricks.'",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kizomba",
+   "Semba Social",
+   "Passada"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kizomba",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Heartbeat of Luanda",
+     "This is Kizomba. Late 1970s–early 1980s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (wR92ezX-AQI)",
+     "Title card: Kizomba · Angola · Late 1970s–early 1980s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Kizomba emerged in the late 1970s and early 1980s in Luanda.",
+     "It was pioneered by musicians like Eduardo Paim, who is widely recognized as the 'father of Kizomba.' The style resulted from the fusion of Angolan semba with Antillean zouk, which introduced a stronger bass line and slower cadence.",
+     "The term 'kizomba' itself comes from the Kimbundu language, meaning 'party.'"
+    ],
+    "on_screen": [
+     "Map: Angola · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Kizomba represents a 'party' or celebration of community.",
+     "It serves as a bridge between traditional Angolan heritage and modern urban life.",
+     "In the diaspora, it functions as a vital cultural link for Lusophone African communities in Europe and the Americas.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Kizomba leva turistas da Europa e Estados Unidos até Malanje.webm (https://upload.wikimedia.org/wikipedia/commons/3/3a/Kizomba_leva_turistas_da_Europa_e_Estados_Unidos_at%C3%A9_Malanje.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "It is a partner dance performed in a close embrace.",
+     "The leader's torso and right arm guide the follower, aiming for synchronized footwork and smooth body movement.",
+     "The dance features specific attitudes: 'Ginga' for women and 'Banga' for men.",
+     "Watch for Ginga, Banga."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (wR92ezX-AQI)",
+     "Captions name each signature move as it appears",
+     "Formation: Linear or circular travel around the dance floor in a counter-clockwise direction."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is characterized by a slow, insistent rhythm driven by electronic percussion and a heavy bass line.",
+     "It typically follows a 4/4 time signature with a strong beat on the first count, followed by syncopated softer beats.",
+     "Listen for the Bass guitar, Synthesizer, Drum machine, Electronic percussion.",
+     "The pulse is 4/4 at about 90 beats a minute.",
+     "A slow, heavy-bass driven rhythm with a steady 4/4 pulse. It features electronic textures and romantic melodies, creating a sound that is more sensuous and less frantic than its parent genre, semba."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Luanda, Minha Banda — Eduardo Paim; Não Me Toca — Anselmo Ralph; No controle — Kelly Key (2015)",
+     "Waveform or rhythm-pattern graphic: Strong beat on 1, followed by two quick syncopated beats and a fourth softer beat."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally danced in social settings such as family parties, weddings, and 'farras.' In modern contexts, it is a staple of nightclubs and specialized festivals.",
+     "There is no specific traditional costume, though dancers in 'Semba Show' variants may wear more theatrical attire; social Kizomba is performed in everyday or formal party wear."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Eduardo Paim is the central figure in the music's creation.",
+     "Other key artists include Anselmo Ralph, Yola Araujo, and the band SOS.",
+     "Variants include the Cape Verdean 'Cabo-Zouk' and 'Colá-Zouk,' which are often confused with Kizomba but sung in Creole.",
+     "Kizomba is a direct descendant of Semba."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kizomba is parent of Semba: Kizomba is essentially 'Semba Social,' a slower, more intimate version of traditional semba.",
+     "Kizomba is influence of Zouk: Antillean Zouk provided the electronic percussion and slower tempo that defined the Kizomba sound.",
+     "Kizomba is variant of UrbanKiz: A French derivative that uses more distance and linear, robotic movements."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Two-step: Step to the side, then close the feet with a 'marqua' (mark).",
+     "Three-step: Step to the side, return to center, and mark.",
+     "Count it: 1-2-3-4-5-6-7-8.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a war-torn nation fused traditional semba with Caribbean rhythms to create the world's most intimate social dance.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the basic walking connection",
+   "level": "Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the basic walking connection.",
+      "Level: Foundation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder 'Mestre' from Luanda, emphasizing feeling and connection over 'tricks.'"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed; the torso remains relatively fixed while the lower body is fluid.",
+      "Leader's right hand on the follower's shoulder blade; follower's left arm around the leader's neck; other hands joined at chest level.",
+      "Subtle hip rotations (Ginga/Banga) coordinated between partners; torso provides the primary lead."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 4/4.",
+      "Rhythm pattern: Strong beat on 1, followed by two quick syncopated beats and a fourth softer beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Two-step: Step to the side, then close the feet with a 'marqua' (mark).",
+      "Step 2: Three-step: Step to the side, return to center, and mark.",
+      "Footwork from the sources: Grounded walking steps (passada) with frequent 'marqua' (marks) where feet close without weight transfer.",
+      "Drill: Weight transfer in place on 4 counts"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Saida: The leader steps out of the line of dance to let the follower pass.",
+      "Step 4: Virgula: A sequence of quarter turns with a syncopated mark in the middle.",
+      "Drill: The 'Passada' walk in a straight line"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintaining the chest-to-chest frame"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigidity in the upper body; do not use excessive arm tension for leading.",
+      "Teachers of this dance warn against: bringing your heels up",
+      "Teachers of this dance warn against: bringing the balls of your feet up",
+      "Teachers of this dance warn against: pushing your bum out"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic torso swaying and arm styling while seated; use the 4/4 beat for foot tapping. · For children: A 'follow the leader' walking game where children must stop and 'mark' the floor when the music pauses."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic torso swaying and arm styling while seated; use the 4/4 beat for foot tapping.",
+      "For children: A 'follow the leader' walking game where children must stop and 'mark' the floor when the music pauses."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the basic walking connection.",
+      "Kizomba represents a 'party' or celebration of community.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Incorporate the 'marqua'",
+   "level": "Rhythm",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Incorporate the 'marqua'.",
+      "Level: Rhythm. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder 'Mestre' from Luanda, emphasizing feeling and connection over 'tricks.'"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed; the torso remains relatively fixed while the lower body is fluid.",
+      "Leader's right hand on the follower's shoulder blade; follower's left arm around the leader's neck; other hands joined at chest level.",
+      "Subtle hip rotations (Ginga/Banga) coordinated between partners; torso provides the primary lead."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 4/4.",
+      "Rhythm pattern: Strong beat on 1, followed by two quick syncopated beats and a fourth softer beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Tarraxa: Rhythmic hip pulsing in place without walking steps.",
+      "Drill: 2-step with a mark on count 4"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Ginga: A rhythmic hip movement for women, often described as drawing a figure-8.",
+      "Banga: A stylized, rhythmic walk for men with emphasized hip and body attitude.",
+      "Drill: 3-step with a mark on count 4"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Side-to-side weight shifts with hip softening"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigidity in the upper body; do not use excessive arm tension for leading.",
+      "Teachers of this dance warn against: bringing your heels up",
+      "Teachers of this dance warn against: bringing the balls of your feet up",
+      "Teachers of this dance warn against: pushing your bum out"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic torso swaying and arm styling while seated; use the 4/4 beat for foot tapping. · For children: A 'follow the leader' walking game where children must stop and 'mark' the floor when the music pauses."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic torso swaying and arm styling while seated; use the 4/4 beat for foot tapping.",
+      "For children: A 'follow the leader' walking game where children must stop and 'mark' the floor when the music pauses."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Linear or circular travel around the dance floor in a counter-clockwise direction."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Incorporate the 'marqua'.",
+      "Eduardo Paim is the central figure in the music's creation.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Lead and follow the Saida",
+   "level": "Connection",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Lead and follow the Saida.",
+      "Level: Connection. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder 'Mestre' from Luanda, emphasizing feeling and connection over 'tricks.'"
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed; the torso remains relatively fixed while the lower body is fluid.",
+      "Leader's right hand on the follower's shoulder blade; follower's left arm around the leader's neck; other hands joined at chest level.",
+      "Subtle hip rotations (Ginga/Banga) coordinated between partners; torso provides the primary lead."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4-5-6-7-8. The meter is 4/4.",
+      "Rhythm pattern: Strong beat on 1, followed by two quick syncopated beats and a fourth softer beat..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 62 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Virgula: A sequence of quarter turns with a syncopated mark in the middle.",
+      "Step 2: Tarraxa: Rhythmic hip pulsing in place without walking steps.",
+      "Drill: Leader's side-step exit"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Ginga: A rhythmic hip movement for women, often described as drawing a figure-8.",
+      "Banga: A stylized, rhythmic walk for men with emphasized hip and body attitude.",
+      "Drill: Follower's linear walk past the leader"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4-5-6-7-8",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Re-establishing the close embrace"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigidity in the upper body; do not use excessive arm tension for leading.",
+      "Teachers of this dance warn against: bringing your heels up",
+      "Teachers of this dance warn against: bringing the balls of your feet up",
+      "Teachers of this dance warn against: pushing your bum out"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic torso swaying and arm styling while seated; use the 4/4 beat for foot tapping. · For children: A 'follow the leader' walking game where children must stop and 'mark' the floor when the music pauses."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic torso swaying and arm styling while seated; use the 4/4 beat for foot tapping.",
+      "For children: A 'follow the leader' walking game where children must stop and 'mark' the floor when the music pauses."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4-5-6-7-8.",
+      "Full tempo, the whole sequence, twice. Formation: Linear or circular travel around the dance floor in a counter-clockwise direction."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 90 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Lead and follow the Saida.",
+      "Kizomba is a direct descendant of Semba.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 90,
+  "meter": "4/4",
+  "rhythm_pattern": "Strong beat on 1, followed by two quick syncopated beats and a fourth softer beat.",
+  "instruments": [
+   "Bass guitar",
+   "Synthesizer",
+   "Drum machine",
+   "Electronic percussion",
+   "Surdo (bass drum)"
+  ],
+  "vocal_style": "Romantic, smooth, predominantly in Portuguese.",
+  "musical_form": "Verse-chorus structure with instrumental bridges where the heavy beat may drop out.",
+  "mood": [
+   "Sensual",
+   "Romantic",
+   "Insistent",
+   "Smooth"
+  ],
+  "sound_description": "A slow, heavy-bass driven rhythm with a steady 4/4 pulse. It features electronic textures and romantic melodies, creating a sound that is more sensuous and less frantic than its parent genre, semba.",
+  "listen_before_composing": [
+   "Luanda, Minha Banda — Eduardo Paim",
+   "Não Me Toca — Anselmo Ralph",
+   "No controle — Kelly Key (2015)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Kizomba (Angola). Meter 4/4. Tempo about 90 bpm. Rhythm pattern: Strong beat on 1, followed by two quick syncopated beats and a fourth softer beat.. Instruments: Bass guitar, Synthesizer, Drum machine, Electronic percussion, Surdo (bass drum). Vocal style: Romantic, smooth, predominantly in Portuguese.. Form: Verse-chorus structure with instrumental bridges where the heavy beat may drop out.. Mood: Sensual, Romantic, Insistent, Smooth. It should sound like this: A slow, heavy-bass driven rhythm with a steady 4/4 pulse. It features electronic textures and romantic melodies, creating a sound that is more sensuous and less frantic than its parent genre, semba. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 62
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 90
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "wR92ezX-AQI",
+   "checked_by_vision_model": false,
+   "title": "Kizomba Dance - Get Inspired! #kizomba"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Traditionally danced in social settings such as family parties, weddings, and 'farras.' In modern contexts, it is a staple of nightclubs and specialized festivals. There is no specific traditional costume, though dancers in 'Semba Show' variants may wear more theatrical attire; social Kizomba is performed in everyday or formal party wear.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AEbo_Anderson_Jnr.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Ebo_Anderson_Jnr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ebo_Anderson_Jnr.jpg/1280px-Ebo_Anderson_Jnr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Clement H. Holloway / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEbo_Anderson_Jnr.jpg",
+    "description": "Ebo Anderson Jnr dancing Kizomba in Accra with his partner."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Kizomba leva turistas da Europa e Estados Unidos até Malanje.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Kizomba_leva_turistas_da_Europa_e_Estados_Unidos_at%C3%A9_Malanje.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "VOA Português / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "Salsa By The River",
+    "url": "https://archive.org/details/umcmb-Salsa_By_The_River",
+    "year": 2022,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Close-up of feet on red Angolan soil",
+   "The silhouette of a couple in a tight embrace against a sunset",
+   "Old vinyl records of Eduardo Paim",
+   "The 'Ginga' hip motion in slow motion"
+  ],
+  "costume_notes": "Traditionally danced in social settings such as family parties, weddings, and 'farras.' In modern contexts, it is a staple of nightclubs and specialized festivals. There is no specific traditional costume, though dancers in 'Semba Show' variants may wear more theatrical attire; social Kizomba is performed in everyday or formal party wear.",
+  "setting_notes": "Kizomba represents a 'party' or celebration of community. It serves as a bridge between traditional Angolan heritage and modern urban life. In the diaspora, it functions as a vital cultural link for Lusophone African communities in Europe and the Americas.",
+  "map": {
+   "country": "Angola",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4-5-6-7-8",
+  "counting_basis": "studied dance-specific tutorial",
+  "demonstration": [
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full"
+  ],
+  "cues": [
+   "relax one leg",
+   "weight on the ball of your foot",
+   "keep your body in a neutral position",
+   "take every single step"
+  ],
+  "common_mistakes": [
+   "bringing your heels up",
+   "bringing the balls of your feet up",
+   "pushing your bum out",
+   "pushing your body parts to the side",
+   "pushing forward"
+  ],
+  "segment_order": [
+   "intro",
+   "context",
+   "breakdown",
+   "music_practice"
+  ],
+  "steps_as_taught": [
+   {
+    "name": "Basic 1",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A basic step with feet together, shifting weight from one foot to the other."
+   },
+   {
+    "name": "Basic 2",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A side-to-side step with a weight shift and a mark."
+   },
+   {
+    "name": "Basic 3",
+    "counts": "1-2-3-1-2-3",
+    "description": "A forward and backward step with a mark."
+   }
+  ]
+ },
+ "gaps": [
+  "the hero video's vision check",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kizomba",
+  "https://www.wikidata.org/wiki/Q1597549",
+  "https://pt.wikipedia.org/wiki/Kizomba",
+  "https://es.wikipedia.org/wiki/Kizomba",
+  "https://fr.wikipedia.org/wiki/Kizomba",
+  "https://de.wikipedia.org/wiki/Kizomba"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "9796341f7b02adcb965f1658ac91d6faae51916c5d7bb69b5bec1d1b71c96e9b",
+ "hero_checked": null
+}

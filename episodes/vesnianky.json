@@ -1,0 +1,850 @@
+{
+ "slug": "vesnianky",
+ "name": "Vesnianky",
+ "pack_version": "e2",
+ "built_at": "2026-12-12T04:21:10Z",
+ "researched_at": "2026-12-12T02:59:24Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authentic Ukrainian ethnographer and folk ensemble dancer celebrating community heritage.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Vesnianky",
+   "hailka",
+   "hailky",
+   "hahilka",
+   "hahilky"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Vesnianky",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Awakening the Earth: The Spring Rituals of Ukraine",
+     "This is Vesnianky. Pre-Christian to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Vesnianky · Ukraine · Pre-Christian to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "For the ancient Slavs, the new year began in spring, retaining a March chronology until 1409.",
+     "Pre-dating Christianity, Vesnianky functioned as magical agricultural rituals to rouse Mother Earth from winter sleep, request rich harvests, and mark the awakening of nature.",
+     "Effigies representing winter, such as Kostrub or Mara, were drowned or burned, while spring was welcomed by girls wearing flower garlands."
+    ],
+    "on_screen": [
+     "Map: Ukraine · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed seasonally from the feast of Annunciation or early bird migrations through Easter and concluding on Green holidays (Trinity Sunday).",
+     "The dance-songs originally carried magical functions to secure agricultural fertility and luck.",
+     "Over time, the meaning shifted toward social entertainment, spring greeting, commemoration of ancestors, and community courtship games aimed at organizing marriages.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Vesnianky are danced in open-air choral formations (khorovody) featuring circular lines, mimetic staging, and interactive game movements.",
+     "Young girls form circles or winding lines outside villages, on elevated grounds, or in churchyards after Easter services.",
+     "Choreography incorporates symbolic agricultural and nature pantomime, such as imitating birds, plowing, sowing, and animal movements.",
+     "Watch for Bird Calling Gesture, Agricultural Pantomime."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Open-air circular chains (khorovody) or facing lines outdoors, in churchyards, or on elevated terrain"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical foundation consists of vocal choral singing characterized by simple, expressive melodies, lively tempos, and complex, shifting rhythmic patterns interrupted by frequent vocal calls.",
+     "The texts cover spring revival, romantic courtship, satire, political struggles, and historical figures including Prince Roman of Galicia, Zaporozhian Cossacks, and Jewish tenants.",
+     "Listen for the Unaccompanied vocal choir (a cappella).",
+     "Vesnianky feature bright, open-air vocal choral melodies driven by lively, varied rhythmic meters. Unaccompanied voices sing in unison or call-and-response, punctuated by sharp vocal exclamations and dramatic lyrical shifts."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rich variety of rhythms with frequent vocal exclamations"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditionally performed outdoors in open spaces, elevated fields, forests, or churchyards after the blessing of Easter bread.",
+     "Dancers, particularly young girls, traditionally wear folk attire, sometimes adorned with handcrafted floral and herbal garlands (wreaths) to personify spring.",
+     "Ritual props included carved wooden or straw effigies (Kostrub, Mara) for winter expulsion rites and bird-shaped baked bread used in spring invocation ceremonies."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Historical figures referenced in song lyrics include Prince Roman and Prince Daniel of Galicia.",
+     "In Western Ukraine (Galicia), the spring dance-songs are known primarily as Hajiwky (also spelled haivky, hahilky, hailky), where they retain stronger ritual, theatrical, and mimic elements performed exclusively around Easter.",
+     "Rooted in pre-Christian East Slavic agricultural rite songs (subclass of Slavic rite song)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Vesnianky is variant of Khorovod: Vesnianky utilize the traditional East Slavic khorovod circular structure.",
+     "Vesnianky is influence of Koliadky: Shares rhythmic patterns and musical parallels due to historical March New Year roots."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Choral circle walking with connected hands",
+     "Rhythmic stepping matching call-and-response vocal phrases",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how ancient Ukrainian spring dance-songs survived centuries of bans to celebrate the rebirth of nature and community.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic circular hand-held walking and vocal entry",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic circular hand-held walking and vocal entry.",
+      "Level: Beginner. Difficulty of the dance overall: beginner.",
+      "Your instructor: An authentic Ukrainian ethnographer and folk ensemble dancer celebrating community heritage."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, open stance suited for outdoor circular walking and choral singing",
+      "Joined hands in circular chain, raised hands during vocal exclamations, and expressive pantomime imitating birds or sowing",
+      "Natural movement aligned with circular walking and theatrical mimetic gestures"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rich variety of rhythms with frequent vocal exclamations.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Choral circle walking with connected hands",
+      "Step 2: Rhythmic stepping matching call-and-response vocal phrases",
+      "Footwork from the sources: Rhythmic walking and stepping in circle or line formations",
+      "Drill: Practice rhythmic walking in a joined circle while maintaining consistent spacing"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Mimetic arm gestures simulating bird flight or sowing seeds",
+      "Step 4: Interactive line-crossing and partner facing during courtship verses",
+      "Drill: Vocal projection drills combining simple step-touch with call-and-response refrains"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid ballroom posture or modern theatrical staging that obscures communal circle dynamics"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases.",
+      "For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic circular hand-held walking and vocal entry.",
+      "Performed seasonally from the feast of Annunciation or early bird migrations through Easter and concluding on Green holidays (Trinity Sunday).",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Vesnianky",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Vesnianky.",
+      "Level: intermediate. Difficulty of the dance overall: beginner.",
+      "Your instructor: An authentic Ukrainian ethnographer and folk ensemble dancer celebrating community heritage."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, open stance suited for outdoor circular walking and choral singing",
+      "Joined hands in circular chain, raised hands during vocal exclamations, and expressive pantomime imitating birds or sowing",
+      "Natural movement aligned with circular walking and theatrical mimetic gestures"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rich variety of rhythms with frequent vocal exclamations.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Choral circle walking with connected hands",
+      "Step 2: Rhythmic stepping matching call-and-response vocal phrases"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Mimetic arm gestures simulating bird flight or sowing seeds",
+      "Step 4: Interactive line-crossing and partner facing during courtship verses",
+      "Bird Calling Gesture: Mimetic arm movements reaching upward to imitate flying spring birds",
+      "Agricultural Pantomime: Stylized gestures representing plowing, sowing seeds, and crop growth"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid ballroom posture or modern theatrical staging that obscures communal circle dynamics"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases.",
+      "For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Open-air circular chains (khorovody) or facing lines outdoors, in churchyards, or on elevated terrain"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Vesnianky.",
+      "Historical figures referenced in song lyrics include Prince Roman and Prince Daniel of Galicia.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Vesnianky",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Vesnianky.",
+      "Level: advanced. Difficulty of the dance overall: beginner.",
+      "Your instructor: An authentic Ukrainian ethnographer and folk ensemble dancer celebrating community heritage."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, open stance suited for outdoor circular walking and choral singing",
+      "Joined hands in circular chain, raised hands during vocal exclamations, and expressive pantomime imitating birds or sowing",
+      "Natural movement aligned with circular walking and theatrical mimetic gestures"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rich variety of rhythms with frequent vocal exclamations.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Mimetic arm gestures simulating bird flight or sowing seeds",
+      "Step 2: Interactive line-crossing and partner facing during courtship verses"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Bird Calling Gesture: Mimetic arm movements reaching upward to imitate flying spring birds",
+      "Agricultural Pantomime: Stylized gestures representing plowing, sowing seeds, and crop growth"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid rigid ballroom posture or modern theatrical staging that obscures communal circle dynamics"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases. · For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated circle arm gestures mimicking bird flight and agricultural sowing while singing call-and-response phrases.",
+      "For children: Spring bird-calling game: children circle while tossing bird-shaped bread or cardboard birds into the air on vocal cues."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Open-air circular chains (khorovody) or facing lines outdoors, in churchyards, or on elevated terrain"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Vesnianky.",
+      "Rooted in pre-Christian East Slavic agricultural rite songs (subclass of Slavic rite song).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rich variety of rhythms with frequent vocal exclamations",
+  "instruments": [
+   "Unaccompanied vocal choir (a cappella)"
+  ],
+  "vocal_style": "Choral singing by young girls or mixed groups, characterized by call-and-response, rich melodic features, and vocal exclamations",
+  "musical_form": "Lyrical rite song with strophic structure, frequent exclamations, and vocal parallels to koliadky",
+  "mood": [
+   "lively",
+   "joyful",
+   "lyrical",
+   "ritualistic"
+  ],
+  "sound_description": "Vesnianky feature bright, open-air vocal choral melodies driven by lively, varied rhythmic meters. Unaccompanied voices sing in unison or call-and-response, punctuated by sharp vocal exclamations and dramatic lyrical shifts.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Vesnianky (Ukraine). Rhythm pattern: Rich variety of rhythms with frequent vocal exclamations. Instruments: Unaccompanied vocal choir (a cappella). Vocal style: Choral singing by young girls or mixed groups, characterized by call-and-response, rich melodic features, and vocal exclamations. Form: Lyrical rite song with strophic structure, frequent exclamations, and vocal parallels to koliadky. Mood: lively, joyful, lyrical, ritualistic. It should sound like this: Vesnianky feature bright, open-air vocal choral melodies driven by lively, varied rhythmic meters. Unaccompanied voices sing in unison or call-and-response, punctuated by sharp vocal exclamations and dramatic lyrical shifts. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditionally performed outdoors in open spaces, elevated fields, forests, or churchyards after the blessing of Easter bread. Dancers, particularly young girls, traditionally wear folk attire, sometimes adorned with handcrafted floral and herbal garlands (wreaths) to personify spring. Ritual props included carved wooden or straw effigies (Kostrub, Mara) for winter expulsion rites and bird-shaped baked bread used in spring invocation ceremonies.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8-%D0%A0%D1%83%D1%81%D1%96._1912._%D0%92%D0%B5%D1%81%D0%BD%D1%8F%D0%BD%D0%B0_%D1%83_%D1%81%D0%BB%D0%BE%D0%B2%D1%8F%D0%BD.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASerben_Dance.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AHajivkyShHaj.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8-%D0%A0%D1%83%D1%81%D1%96._1912._%D0%92%D0%B5%D1%81%D0%BD%D1%8F%D0%BD%D0%B0_%D1%83_%D1%81%D0%BB%D0%BE%D0%B2%D1%8F%D0%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8-%D0%A0%D1%83%D1%81%D1%96._1912._%D0%92%D0%B5%D1%81%D0%BD%D1%8F%D0%BD%D0%B0_%D1%83_%D1%81%D0%BB%D0%BE%D0%B2%D1%8F%D0%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "File:Микола Аркас. Історія України-Русі (1912).pdf / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%86%D1%81%D1%82%D0%BE%D1%80%D1%96%D1%8F_%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B8-%D0%A0%D1%83%D1%81%D1%96._1912._%D0%92%D0%B5%D1%81%D0%BD%D1%8F%D0%BD%D0%B0_%D1%83_%D1%81%D0%BB%D0%BE%D0%B2%D1%8F%D0%BD.jpg",
+    "description": "Історія України-Русі. 1912. Весняна у словян"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Serben_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Serben_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASerben_Dance.jpg",
+    "description": "Serben (Easter dance) in the Subcarpathian village Chortovets (Ukraine)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/HajivkyShHaj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/18/HajivkyShHaj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Валентин / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHajivkyShHaj.jpg",
+    "description": "Народне свято гаївок на Великдень відроджене Товариством Лева"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C_-_%D0%90%D1%80%D1%85%D0%B8%D0%BA%D0%B0%D1%82%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%A1%D0%BE%D0%B1%D0%BE%D1%80_-_%D0%93%D0%B0%D1%97%D0%B2%D0%BA%D0%B8_-_15045492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C_-_%D0%90%D1%80%D1%85%D0%B8%D0%BA%D0%B0%D1%82%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%A1%D0%BE%D0%B1%D0%BE%D1%80_-_%D0%93%D0%B0%D1%97%D0%B2%D0%BA%D0%B8_-_15045492.jpg/1280px-%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C_-_%D0%90%D1%80%D1%85%D0%B8%D0%BA%D0%B0%D1%82%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%A1%D0%BE%D0%B1%D0%BE%D1%80_-_%D0%93%D0%B0%D1%97%D0%B2%D0%BA%D0%B8_-_15045492.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Микола Василечко / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%BF%D1%96%D0%BB%D1%8C_-_%D0%90%D1%80%D1%85%D0%B8%D0%BA%D0%B0%D1%82%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%A1%D0%BE%D0%B1%D0%BE%D1%80_-_%D0%93%D0%B0%D1%97%D0%B2%D0%BA%D0%B8_-_15045492.jpg",
+    "description": "Гаївки біля Архикатедрального Собору Непорочного Зачаття Пресвятої Богородиці в Тернополі."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Woven floral wreaths worn on the head",
+   "Bird-shaped ritual baked bread",
+   "Sunlit elevated outdoor fields and traditional churchyards"
+  ],
+  "costume_notes": "Traditionally performed outdoors in open spaces, elevated fields, forests, or churchyards after the blessing of Easter bread. Dancers, particularly young girls, traditionally wear folk attire, sometimes adorned with handcrafted floral and herbal garlands (wreaths) to personify spring. Ritual props included carved wooden or straw effigies (Kostrub, Mara) for winter expulsion rites and bird-shaped baked bread used in spring invocation ceremonies.",
+  "setting_notes": "Performed seasonally from the feast of Annunciation or early bird migrations through Easter and concluding on Green holidays (Trinity Sunday). The dance-songs originally carried magical functions to secure agricultural fertility and luck. Over time, the meaning shifted toward social entertainment, spring greeting, commemoration of ancestors, and community courtship games aimed at organizing marriages.",
+  "map": {
+   "country": "Ukraine",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "281 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 281,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "1 2 3 4 5 6",
+   "let's go",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "layering",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Vesnianky",
+  "https://www.wikidata.org/wiki/Q3918025",
+  "https://de.wikipedia.org/wiki/Wesnjanky"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "955bd6d7316829a4596eb418801480c85a84a18787bd58c72f262bb3e8675802",
+ "hero_checked": null
+}

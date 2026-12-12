@@ -97,6 +97,19 @@
    "checked_at": "2026-12-04T19:35:27Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "YG_xpHGuWE4",
+    "title": "HOW TO HIT DEM FOLKS LIKE AYO & TEO | OFFICIAL TUTORIAL ❗️",
+    "channel": "Eli unique",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "dougie",
    "milly-rock"
@@ -313,13 +326,114 @@
   "via": {
    "posture": "performance",
    "signature_moves": "lesson",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "sound": "performance",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "ValGDkvJQMA",
+   "url": "https://www.youtube.com/watch?v=ValGDkvJQMA",
+   "title": "How to Hit Dem Folks | Viral Dance Moves",
+   "channel": "KAFQA Dance",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-and-4-5-6-7-and-8",
+   "parts": [
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "intro",
+     "note": "Instructor introduces himself and the dance name"
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "Step-by-step instruction of leg and arm movements"
+    },
+    {
+     "t": "2:11",
+     "seconds": 131,
+     "segment": "slow_practice",
+     "note": "Counting through eight counts of the move"
+    },
+    {
+     "t": "2:27",
+     "seconds": 147,
+     "segment": "music_practice",
+     "note": "Demonstrating the move to music"
+    },
+    {
+     "t": "2:40",
+     "seconds": 160,
+     "segment": "recap",
+     "note": "Closing remarks and sign-off"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hit Dem Folks",
+     "counts": "1-2-3 and 4 5-6-7 and 8",
+     "description": "Cross arms twice, pull up and hit with leg lift"
+    }
+   ],
+   "cues": [
+    "in",
+    "hit",
+    "cross",
+    "pull"
+   ],
+   "images": [
+    "Imagine there's like a ball in your hand"
+   ],
+   "teacher_style": "The instructor breaks down movements step-by-step outdoors, combining clear verbal explanations of arms and legs with physical demonstrations. He guides learners through counts and musical application in a calm, encouraging manner.",
+   "distinctive_method": "Visualizing holding a ball in the hand to motivate the upward arm throw and hit.",
+   "what_works": [
+    "breaking down arms and legs separately before combining",
+    "counting out loud with the movement"
+   ],
+   "what_hinders": [
+    "single angle demonstration makes footwork details harder to see"
+   ],
+   "evidence": [
+    {
+     "start_s": 34,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "Instructor stands on an outdoor path demonstrating leg pull-in motion",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact weight distribution on shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 136,
+     "end_s": 146,
+     "topic": "movement",
+     "observation": "Instructor demonstrates arm cross followed by throwing arm up",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "tension in upper body",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 214,
+     "end_s": 222,
+     "topic": "teaching",
+     "observation": "Instructor counts out loud from 1 to 8 while demonstrating the full combination slowly",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "rhythmic accuracy of feet against ground",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "YG_xpHGuWE4",
    "url": "https://www.youtube.com/watch?v=YG_xpHGuWE4",
@@ -478,6 +592,6 @@
   "polished": false,
   "file": "episodes/hit-dem-folks.json"
  },
- "fingerprint": "cd2d1facf7189f5a",
- "updated": "2026-12-11"
+ "fingerprint": "836c327a0642e01a",
+ "updated": "2026-12-12"
 }

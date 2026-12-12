@@ -187,6 +187,17 @@
     "ratio": 0.5,
     "evidence": [],
     "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "KWpbsoVo33g",
+    "title": "Primera Sevillana - Tutorial",
+    "channel": "Espacio de Danza y Creación",
+    "level": "general",
+    "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -482,6 +493,111 @@
  },
  "lessons": [
   {
+   "youtube_id": "ISCQCoykpRg",
+   "url": "https://www.youtube.com/watch?v=ISCQCoykpRg",
+   "title": "Video 1. Tutorial aprender a bailar sevillanas.1ª SEVILLANA. Curso Online. Academia La Chana Écija",
+   "channel": "Academia de baile flamenco La Chana Écija",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5",
+   "parts": [
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "intro",
+     "note": "The teacher introduces the structure of Sevillanas with four parts and three steps each."
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Breakdown of the first step of the first Sevillana."
+    },
+    {
+     "t": "1:42",
+     "seconds": 102,
+     "segment": "breakdown",
+     "note": "Repeating the first step with counts and footwork details."
+    },
+    {
+     "t": "3:08",
+     "seconds": 188,
+     "segment": "breakdown",
+     "note": "Teaching the second step of the first Sevillana."
+    },
+    {
+     "t": "4:41",
+     "seconds": 281,
+     "segment": "breakdown",
+     "note": "Teaching the third step of the first Sevillana."
+    },
+    {
+     "t": "7:39",
+     "seconds": 459,
+     "segment": "full_demo",
+     "note": "Putting all three steps together for the complete first Sevillana."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Primer paso de la primera",
+     "counts": "1-2-3-4-5",
+     "description": "Step out right, together, separate, toe behind, repeated with foot strikes."
+    },
+    {
+     "name": "Segundo paso de la primera",
+     "counts": "1-2-3-4",
+     "description": "Footwork sequence involving behind, open, front, and toe."
+    },
+    {
+     "name": "Tercer paso de la primera",
+     "counts": "1-2-3-4",
+     "description": "Crossing steps with back and front strikes and turns."
+    }
+   ],
+   "cues": [
+    "Sale, junto, separo, punta detrás",
+    "Pie derecho",
+    "Pie izquierdo"
+   ],
+   "teacher_style": "The instructor patiently explains each step by breaking down the footwork and counts while demonstrating in front of a mirror. She repeats combinations multiple times to ensure the students can follow along.",
+   "distinctive_method": "Breaking down each of the three steps into repetitive individual counts before combining them into a full sequence.",
+   "what_works": [
+    "Clear verbal counts corresponding directly to foot movements",
+    "Repetition of each sequence multiple times",
+    "Use of a mirror for visual reference"
+   ],
+   "what_hinders": [
+    "No music accompaniment during the initial breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 13,
+     "end_s": 25,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the mirror with hands on hips, explaining the structure verbally.",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "exact foot placement details from this distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 58,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork moving side to side and behind with steady counting.",
+     "viewpoint": "front and mirror",
+     "cannot_infer": "weight distribution between heels and toes",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "KWpbsoVo33g",
    "url": "https://www.youtube.com/watch?v=KWpbsoVo33g",
    "title": "Primera Sevillana - Tutorial",
@@ -746,6 +862,6 @@
   "polished": false,
   "file": "episodes/sevillanas.json"
  },
- "fingerprint": "d16e1c4ab7ed377c",
- "updated": "2026-12-11"
+ "fingerprint": "ac5c00f05baf4e33",
+ "updated": "2026-12-12"
 }

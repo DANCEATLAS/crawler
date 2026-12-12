@@ -446,6 +446,157 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "xCjtk9ggEWI",
+   "url": "https://www.youtube.com/watch?v=xCjtk9ggEWI",
+   "title": "10 Pasos basicos de SAYA",
+   "channel": "Zadanza Estudio",
+   "analysed_on": "2026-12-12",
+   "level": "beginner",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Video intro with title 10 Pasos basicos de SAYA"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "Paso N1 Punta-punta"
+    },
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "breakdown",
+     "note": "Paso N2 Laterales-hombros"
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "Paso N3 Laterales-cruzados"
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "breakdown",
+     "note": "Paso N4 Transicion"
+    },
+    {
+     "t": "1:32",
+     "seconds": 92,
+     "segment": "breakdown",
+     "note": "Paso N5 Laterales con caderas"
+    },
+    {
+     "t": "1:45",
+     "seconds": 105,
+     "segment": "breakdown",
+     "note": "Paso N6 Cruce alegre"
+    },
+    {
+     "t": "2:02",
+     "seconds": 122,
+     "segment": "breakdown",
+     "note": "Paso N7 Vuelta y palmas"
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "breakdown",
+     "note": "Paso N8 Avance Lateral"
+    },
+    {
+     "t": "2:44",
+     "seconds": 164,
+     "segment": "breakdown",
+     "note": "Paso N9 En espera"
+    },
+    {
+     "t": "2:52",
+     "seconds": 172,
+     "segment": "breakdown",
+     "note": "Paso N10 Jaladas con salto"
+    },
+    {
+     "t": "3:04",
+     "seconds": 184,
+     "segment": "music_practice",
+     "note": "Practica de todos los pasos"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Punta-punta",
+     "description": "Basic toe point step"
+    },
+    {
+     "name": "Laterales-hombros",
+     "description": "Side steps with shoulder movement"
+    },
+    {
+     "name": "Laterales-cruzados",
+     "description": "Crossed side steps"
+    },
+    {
+     "name": "Transicion",
+     "description": "Transition step"
+    },
+    {
+     "name": "Laterales con caderas",
+     "description": "Side steps with hip movement"
+    },
+    {
+     "name": "Cruce alegre",
+     "description": "Joyful cross step"
+    },
+    {
+     "name": "Vuelta y palmas",
+     "description": "Turn with claps"
+    },
+    {
+     "name": "Avance Lateral",
+     "description": "Lateral advance step"
+    },
+    {
+     "name": "En espera",
+     "description": "Waiting/holding step"
+    },
+    {
+     "name": "Jaladas con salto",
+     "description": "Pulls with a jump"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates basic steps sequentially with on-screen titles and text overlays. She practices each step to the music without speaking.",
+   "distinctive_method": "Silent demonstration of steps with on-screen titles rather than verbal instruction.",
+   "what_works": [
+    "Clear on-screen step titles",
+    "Consistent front-facing demonstration"
+   ],
+   "what_hinders": [
+    "No verbal explanation or counts",
+    "Music drowns out any instructional audio"
+   ],
+   "evidence": [
+    {
+     "start_s": 38,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "Instructor demonstrates foot pointing step facing front with mirror reflection",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -457,6 +608,6 @@
   "polished": false,
   "file": "episodes/saya.json"
  },
- "fingerprint": "5beda3babf45876a",
- "updated": "2026-12-10"
+ "fingerprint": "d49c2770799e80ac",
+ "updated": "2026-12-12"
 }

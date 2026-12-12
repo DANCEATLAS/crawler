@@ -2518,7 +2518,9 @@
    "Bon-odori",
    "Obon dance",
    "Nenbutsu odori (ancestor)",
-   "Bon Odori"
+   "Bon Odori",
+   "Nenbutsu odori",
+   "Urabon'e"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Obon",
   "country": "Japan",
@@ -2912,13 +2914,15 @@
    "Gagaku dance",
    "Saho no mai / Uho no mai",
    "Bugaku court dance",
-   "Bugaku"
+   "Bugaku",
+   "Saho no mai",
+   "Uho no mai"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Bugaku",
   "country": "Japan",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "bugg",
@@ -3502,7 +3506,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Limbo_(dance)",
   "country": "Trinidad and Tobago",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -5874,7 +5878,8 @@
    "Damkach",
    "Nagpuri Domkach",
    "Ekharia Domkach",
-   "Dohri Domkach"
+   "Dohri Domkach",
+   "Jhumta"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Domkach",
   "country": "India",
@@ -7049,9 +7054,13 @@
   "slug": "gangar",
   "name": "Gangar",
   "aliases": [
-   "Gangar"
+   "Gangar",
+   "Telegangar",
+   "Setesdalgangar",
+   "Numedalsgangar",
+   "Bonde"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bygdedans",
   "country": "Norway",
   "publish": true,
   "has_hero": true,
@@ -7400,7 +7409,12 @@
   "aliases": [
    "giga (Italian)",
    "jig (English/Irish cognate)",
-   "gigg"
+   "gigg",
+   "giga",
+   "jig",
+   "gigge",
+   "gique",
+   "jiga"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Gigue",
   "country": "France",
@@ -8166,7 +8180,8 @@
    "High life",
    "Osibisaba (proto-form)",
    "Burger highlife",
-   "Gospel highlife"
+   "Gospel highlife",
+   "Osibisaba"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Highlife",
   "country": "Ghana",
@@ -8604,9 +8619,12 @@
   "slug": "huayno",
   "name": "Huayno",
   "aliases": [
-   "Huayno"
+   "Huayno",
+   "waynu",
+   "huaino",
+   "guaino"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Huayno",
   "country": "Peru",
   "publish": true,
   "has_hero": true,
@@ -9601,7 +9619,7 @@
   "country": "Indonesia",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "kabuki",
@@ -10540,7 +10558,8 @@
   "aliases": [
    "Kizomba dance",
    "Semba social",
-   "Passada (related social style)"
+   "Passada (related social style)",
+   "Passada"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Kizomba",
   "country": "Angola",
@@ -10836,7 +10855,9 @@
   "name": "Kuduro",
   "aliases": [
    "Kuduru",
-   "Koduro"
+   "Koduro",
+   "Cu Duro",
+   "Batida"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Kuduro",
   "country": "Angola",
@@ -16464,8 +16485,16 @@
  {
   "slug": "saltarello",
   "name": "Saltarello",
-  "aliases": [],
-  "wikipedia": "",
+  "aliases": [
+   "saltarella",
+   "salterello",
+   "alta",
+   "alta danza",
+   "pas de Brabant",
+   "Hoppertanz",
+   "Hupfertanz"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Saltarello",
   "country": "Italy",
   "publish": true,
   "has_hero": true,
@@ -16492,7 +16521,8 @@
    "Saman dance",
    "Tari Saman",
    "Saman Gayo",
-   "Thousand Hands dance"
+   "Thousand Hands dance",
+   "Dance of a thousand hands"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Saman_(dance)",
   "country": "Indonesia",
@@ -18935,7 +18965,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/The_Lambeth_Walk",
   "country": "United Kingdom",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -19266,6 +19296,21 @@
   "is_sacred": false
  },
  {
+  "slug": "traditional-vietnamese-dance",
+  "name": "Traditional Vietnamese dance",
+  "aliases": [
+   "traditional Vietnamese dance",
+   "Vietnamese traditional dance",
+   "múa",
+   "múa cung đình Huế"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Dance_in_Vietnam",
+  "country": "Vietnam",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "tranky-doo",
   "name": "Tranky Doo",
   "aliases": [
@@ -19391,6 +19436,18 @@
   "country": "Russia",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "troika-dance",
+  "name": "Troika (dance)",
+  "aliases": [
+   "Trojka"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Troika_(dance)",
+  "country": "Russia",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -19599,6 +19656,20 @@
   "is_sacred": true
  },
  {
+  "slug": "tutting-dance",
+  "name": "Tutting (dance)",
+  "aliases": [
+   "King Tut",
+   "Tetris",
+   "L'égyptien"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Popping",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "twist",
   "name": "Twist",
   "aliases": [
@@ -19608,6 +19679,16 @@
   "country": "United States",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "twist-dance",
+  "name": "Twist (dance)",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Twist_(dance)",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -19623,6 +19704,20 @@
   "country": "United States",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "twoubadou",
+  "name": "Twoubadou",
+  "aliases": [
+   "misik twoubadou",
+   "mizik twoubadou",
+   "troubadour"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Twoubadou",
+  "country": "Haiti",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -19957,6 +20052,25 @@
   "country": "Hungary",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "vesnianky",
+  "name": "Vesnianky",
+  "aliases": [
+   "hailka",
+   "hailky",
+   "hahilka",
+   "hahilky",
+   "haivka",
+   "haivky",
+   "vesnianka",
+   "hajiwky"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Vesnianky",
+  "country": "Ukraine",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -20335,6 +20449,19 @@
   "country": "Scotland",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "winterguard",
+  "name": "Winterguard",
+  "aliases": [
+   "winter guard",
+   "indoor color guard"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Winter_guard",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  },
  {
@@ -20855,6 +20982,16 @@
   "is_sacred": false
  },
  {
+  "slug": "zapateado-spain",
+  "name": "Zapateado (Spain)",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Zapateado_(Spain)",
+  "country": "Spain",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "zapin",
   "name": "Zapin",
   "aliases": [
@@ -20890,6 +21027,18 @@
   "aliases": [],
   "wikipedia": "https://en.wikipedia.org/wiki/Zaramo_(dance)",
   "country": "North Macedonia, Greece",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
+  "slug": "zaramo-dance",
+  "name": "Zaramo (dance)",
+  "aliases": [
+   "Зарамо"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Zaramo_(dance)",
+  "country": "North Macedonia",
   "publish": true,
   "has_hero": false,
   "is_sacred": false
@@ -21061,6 +21210,16 @@
   "country": "United States",
   "publish": true,
   "has_hero": true,
+  "is_sacred": false
+ },
+ {
+  "slug": "zydeco-dance",
+  "name": "Zydeco (dance)",
+  "aliases": [],
+  "wikipedia": "https://en.wikipedia.org/wiki/Zydeco_(dance)",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
   "is_sacred": false
  }
 ]

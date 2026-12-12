@@ -1,0 +1,184 @@
+{
+ "youtube_id": "gPHuzx4fS3I",
+ "slug": "pom-squad",
+ "dance": "Pom Squad",
+ "title": "POM COMBO + TIPS/EXERCISES | Learn at Home!  (Beginner - Intermediate College Dance Team Style)",
+ "channel": "Kayleen Babel",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-12T03:46:00Z",
+ "url": "https://www.youtube.com/watch?v=gPHuzx4fS3I",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Friendly and conversational, the teacher walks through warmups and technique steps while explaining her background and checking comments. She breaks down body positioning and muscle engagement in a supportive tone.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:04",
+    "segment": "intro",
+    "note": "Teacher welcomes viewers, chats about setting up in her living room, and introduces herself."
+   },
+   {
+    "t": "0:47",
+    "segment": "context",
+    "note": "Outline of the lesson plan: warmup, arm exercises, and then the combo."
+   },
+   {
+    "t": "3:01",
+    "segment": "warmup",
+    "note": "Starts the warmup with jumping jacks and squats to music."
+   },
+   {
+    "t": "6:53",
+    "segment": "breakdown",
+    "note": "Explains arm exercises and targets specific muscle groups like triceps."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "Bring it up to your chest",
+   "Don't you fall",
+   "Shake it out"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [
+   "Wait to do any kind of crazy stretching until after your workout."
+  ],
+  "steps_taught": [
+   {
+    "name": "Jumping Jacks",
+    "counts": "1-8",
+    "description": "Standard jumping jacks performed during the warmup to music."
+   },
+   {
+    "name": "Squats",
+    "counts": "1-8",
+    "description": "Squats with alternating knee lifts to the chest."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear explanations of how to engage specific muscles like the triceps.",
+    "Gradual progression from greeting to warmup to breakdown."
+   ],
+   "what_hinders": [
+    "Long conversational intros delay the actual dancing."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "Hello everybody. It says there's already seven people in here."
+   },
+   {
+    "t": "1:36",
+    "text": "Pom is actually so much harder than people think it is."
+   },
+   {
+    "t": "3:23",
+    "text": "You also should wait to do any kind of crazy stretching until after your workout."
+   },
+   {
+    "t": "7:13",
+    "text": "If I'm telling you to sharpen your movements by engaging your tricep muscle..."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 3,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Teacher speaks directly to the camera sitting on the floor with folded hands.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "any dance steps",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 351,
+    "end_s": 360,
+    "topic": "movement",
+    "observation": "Teacher performs jumping jacks facing forward.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact foot placement details due to distance",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 403,
+    "end_s": 412,
+    "topic": "movement",
+    "observation": "Teacher demonstrates high kicks / jogs in place from a side angle.",
+    "viewpoint": "side, unmirrored",
+    "cannot_infer": "full weight distribution on carpet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 414,
+    "end_s": 430,
+    "topic": "movement",
+    "observation": "Teacher performs squats with alternating knee lifts.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact knee alignment under load",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining livestream format interactivity (acknowledging chat messages in real time) with a structured fitness warmup before moving into dance technique."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-12T03:55:26Z",
+  "window": {
+   "start_s": 393,
+   "end_s": 873,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8-9-10",
+    "steps": [
+     {
+      "t": "09:21",
+      "name": "Tricep Dips",
+      "counts": "1-10",
+      "feet": "legs extended straight out in front, heels on the floor",
+      "body": "arms placed behind the body, hands on the floor, fingers pointing towards toes; lower and raise the body by bending and straightening the elbows"
+     },
+     {
+      "t": "11:39",
+      "name": "Plank",
+      "counts": "1-30 seconds",
+      "feet": "knees on the floor, feet extended back",
+      "body": "arms extended, palms on the floor, body in a straight line from head to knees"
+     }
+    ],
+    "pattern": "The exercises are performed in sets of 10 or 30 seconds, with a brief rest between sets.",
+    "cannot_tell": "The exact duration of the rest periods between sets is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}
