@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "bundle", "experience", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "bundle", "experience", "sync", "report"]
 
 
 def stages_of(stage):
@@ -123,6 +123,8 @@ def main(argv=None):
                 from . import crossref; results[st] = crossref.run()
             elif st == "teaching_music":   # 7 December 2026: the music card of each dance, what a maker of teaching music must know, point by point with its witnesses
                 from . import teaching_music; results[st] = teaching_music.run()
+            elif st == "music_orders":     # 7 December 2026, evening: an order for teaching music from each card, only authenticated facts; the gate and the line of the go moment (asks nothing without the owner's go)
+                from . import music_orders; results[st] = music_orders.run()
             elif st == "bundle":     # the small file a mentor reads first, for every dance on the starting line
                 from . import bundle; results[st] = bundle.run()
             elif st == "experience": # 7 December 2026: the scene the library exists for, run line by line against the data of every ready dance; a hole that is not counted is a hole nobody sees
