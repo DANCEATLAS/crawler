@@ -14,6 +14,25 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+      - name: Keep the schedules on (GitHub switches a public repository's schedules off after 60 days with no activity)
+        # 13 December 2026. The owner: the machine goes on for half a year with nobody. GitHub's documentation: "In a public
+        # repository, scheduled workflows are automatically disabled when no repository activity has occurred in 60 days."
+        # It does not say whether the night's own commits count as activity. So every run of this watchdog asks GitHub to
+        # enable each workflow that has a schedule (this one too), which starts its 60 days again. A workflow somebody
+        # switched off by hand is left off: that was a decision. Nothing here can fail the watchdog.
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          for path in $(grep -lE '^[[:space:]]*schedule:' .github/workflows/*.yml); do
+            f=$(basename "$path")
+            STATE=$(gh api "repos/$REPO/actions/workflows/$f" --jq '.state' 2>/dev/null || echo "not read")
+            case "$STATE" in
+              active|disabled_inactivity)
+                if gh api -X PUT "repos/$REPO/actions/workflows/$f/enable" >/dev/null 2>&1; then echo "$f: was $STATE, kept on"; else echo "$f: was $STATE, GitHub did not take the request"; fi ;;
+              *) echo "$f: $STATE, left as it is" ;;
+            esac
+          done
       - name: Daily run — restart it when the schedule was dropped
         env:
           GH_TOKEN: ${{ github.token }}
