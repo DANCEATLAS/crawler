@@ -45,13 +45,13 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 ## The picture on 2026-12-13
 
-- **932 lines**: 352 written by hand, 580 counted by the machine. This is its first count.
-- **524 do not work, 308 work in part, 100 work.** By state: nightly 73, kept 27, partial 308, unknown 82, nothing 257, paper 70, gap 115.
-- **176 questions nobody has answered** are written on the lines.
-- **Ties: 434 declared. 6 hold, with what made them hold. 18 do not fit. 410 are open.** In 127 of the open ones a line is ahead of the line it needs. 95 lines written by hand are tied to nothing.
+- **933 lines**: 353 written by hand, 580 counted by the machine. This is its first count.
+- **524 do not work, 309 work in part, 100 work.** By state: nightly 73, kept 27, partial 309, unknown 82, nothing 257, paper 70, gap 115.
+- **179 questions nobody has answered** are written on the lines.
+- **Ties: 436 declared. 6 hold, with what made them hold. 18 do not fit. 412 are open.** In 128 of the open ones a line is ahead of the line it needs. 95 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
-- **652 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 198 are still one line; 94 say nothing of what is not understood.
-- **Documents: 35 in the repository; 8 read for this list, 20 never read for it, 7 made by the machine.** Outside the repository 4 were never read for it.
+- **652 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 199 are still one line; 94 say nothing of what is not understood.
+- **Documents: 35 in the repository; 8 read for this list, 20 never read for it, 7 made by the machine.** Outside the repository 3 were never read for it.
 - **Forecasts: 10 made, 0 due.** The next comes due on 2027-07-01.
 - **The red team: 5 candidates wait for a judgement.**
 - **Nothing the machine counts and no document of the repository is missing from the list.** What was said and never written down cannot be checked this way.
@@ -65,14 +65,14 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **F** Foresight | 29 | 26 | 26 (90%) | 3 | 0 | 7 | 0 |
 | **K** Community | 20 | 11 | 18 (90%) | 2 | 0 | 5 | 0 |
 | **L** The launch: the stage at which we go to market | 55 | 44 | 49 (89%) | 5 | 1 | 43 | 0 |
-| **X** Truth | 67 | 21 | 54 (81%) | 13 | 0 | 11 | 0 |
+| **X** Truth | 68 | 22 | 54 (79%) | 14 | 0 | 13 | 0 |
 | **V** The movement: the dance itself | 27 | 15 | 20 (74%) | 6 | 1 | 5 | 0 |
 | **R** Returning: boredom, the feed, staying | 20 | 12 | 14 (70%) | 4 | 2 | 5 | 0 |
 | **W** The worlds | 35 | 14 | 24 (69%) | 8 | 3 | 5 | 0 |
 | **C** Care and law | 22 | 12 | 15 (68%) | 5 | 2 | 3 | 0 |
 | **D** Devices and platforms | 15 | 10 | 10 (67%) | 3 | 2 | 6 | 0 |
 | **P** The person | 76 | 18 | 51 (67%) | 22 | 3 | 12 | 0 |
-| **N** The machine | 124 | 12 | 77 (62%) | 12 | 35 | 10 | 0 |
+| **N** The machine | 124 | 12 | 77 (62%) | 12 | 35 | 11 | 0 |
 | **M** The music school | 90 | 25 | 51 (57%) | 37 | 2 | 6 | 0 |
 | **A** The library | 72 | 49 | 28 (39%) | 30 | 14 | 22 | 0 |
 | **O** Money and organisation | 46 | 42 | 12 (26%) | 7 | 27 | 13 | 0 |
@@ -108,9 +108,9 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 - **A10 ↔ D3.** The door's list of files names the small ready file of every dance (door, bundle; 2 December). *(since 2026-12-13)*
 - **T1 ↔ R10.** Each practice of the teachers carries what learners said about it under the lessons (the mentor's system, learner_voice). *(since 2026-12-13)*
 
-Every other tie is open: 410 of them. A tie is not taken to hold because both of its ends look well.
+Every other tie is open: 412 of them. A tie is not taken to hold because both of its ends look well.
 
-### A line ahead of the line it needs (127)
+### A line ahead of the line it needs (128)
 
 - **M6** (partial) needs **L1.7** (nothing): Teaching music of our own: orders, levels, the gate, the line, what the go day needs ← Music plays with the lesson, lawfully and in time with the figure
 - **T5** (partial) needs **L1.8** (nothing): The shape of a lesson: the first five minutes, a win at once, small pieces, a recap, the next visit ← A person's first five minutes succeed with no help
@@ -142,6 +142,7 @@ Every other tie is open: 410 of them. A tie is not taken to hold because both of
 - **C7** (partial) needs **K6** (nothing): The peoples: what is sacred is never taught; dances protected by a law of their own; who must be asked ← The people a dance belongs to, as part of its community
 - **W1** (partial) needs **R7.1** (nothing): Where and when the dance belongs, by two witnesses ← The calendar of dance: which dance belongs to which day, festival, season
 - **T2** (partial) needs **R10** (unknown): The science of learning movement: topics read of topics listed ← Why people stop: what is known of why learners leave a dance class or an app
+- **X10.1** (partial) needs **X11** (nothing): The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night and 27 rules kept on trust; no line is 'proven' ← One meaning for each word of state across all files: held, ready, published, may be taught
 - **C11** (partial) needs **F4** (paper): The rules of every service the library touches: the video service, the catalogues, the listening services ← The law as it changes
 - **O7** (partial) needs **N10** (nothing): The handover from one AI to the next: the ledger, the note that says where to start, this list ← The records stay short enough to be read
 - **L0.1** (partial) needs **L0** (nothing): The best teacher ← The product, as the owner defined it on 13 December: the best teacher, with the widest knowledge, able to fit its behaviour to each person, in a product people want to keep using
@@ -295,7 +296,7 @@ Every other tie is open: 410 of them. A tie is not taken to hold because both of
 - the project's notes on the assistant's platform, Dance Atlas: start here: read for this list; carried by O7.3
 - the project's notes on the assistant's platform, Polly Bennett: research brief (the owner, 30 November): **never read for this list**; carried by T3. its finding is recorded in PRODUCT_VISION.md; the brief itself was not read again
 - the project's notes on the assistant's platform, Dance Atlas: Lovable credit plan: **never read for this list**; carried by D5
-- the window's platform, the project instructions saved there: **never read for this list**; carried by N11.1
+- the window's platform, the project instructions saved there: read for this list; carried by N11.1. read on 13 December: it held the revision of 21 November; replaced the same day by the revision of 13 December
 - this chat, everything the owner wrote before 7 December: **never read for this list**; carried by X14. known through PRODUCT_VISION.md and the session's own summaries, not from the chat itself
 
 ## What the owner said, and the lines that carry it (101)
@@ -1085,13 +1086,17 @@ Why a bored person turns to BDF and not to short videos, and comes back. *20 lin
 
 ### X. Truth
 
-How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *67 lines: 54 do not work, 13 in part, 0 work; 11 questions.*
+How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *68 lines: 54 do not work, 14 in part, 0 work; 13 questions.*
 
 - [~] **X1** Nothing is put before a person on one witness (rule 12) — *partial*
   - [~] **X.board.by_rule** Cross-reference by rule: how teachers count, and how fast the music is — *partial*; the board: level 2; built 7 December (rule 12): 70 dances counted the same by two teachers; 16 tempos held by the research and a measure; the dissent is named
   - [ ] **T.drill.cross_checked** The mentor says only what sources that do not depend on each other agree on — *nothing*; 0 of 170 dances on the starting line; 0 of 849 that may be taught; waits for the cross-reference machine (the package)
 - [ ] **X10** This list itself: that it grows, that every line is gone over, that it does not flatter — *paper*
   - ? It was written in one sitting by one model. What is not on it because that model cannot see it?
+  - [~] **X10.1** The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night and 27 rules kept on trust; no line is 'proven' — *partial*
+    - ? Its 'in part' is too wide. 149 of the mentor's 206 lines are 'in part' because each is a machine's reading tested on no learner; elsewhere 'in part' means 'exists for a few dances'. One word covers two different weaknesses. Should the states be split?
+    - ? A stage is 'nightly' when its last run had no error. A run with no error is not proof that the work was done (the ledger's own rule).
+    - with: X11, X2
   - [~] **O.board.checklist** The checklist: every element as one growing list, read first at every status update — *partial*; the board: level 2; written in one sitting by one model on 13 December; the machine refills its bound lines every night; most lines were never gone over one by one and 20 documents were not read for it
 - [ ] **X11** One meaning for each word of state across all files: held, ready, published, may be taught — *nothing*
   - ? The words are used in six files; nobody has compared their meanings.
@@ -1265,7 +1270,7 @@ Grants and no investors, costs, continuity, the handover from one AI to the next
 
 ### N. The machine
 
-The nightly work, its engines, its window, its records. *124 lines: 77 do not work, 12 in part, 35 work; 10 questions.*
+The nightly work, its engines, its window, its records. *124 lines: 77 do not work, 12 in part, 35 work; 11 questions.*
 
 - [~] **N1** The night runs by itself; a failure is seen and said — *partial*
   - [x] **F.board.watchdog** A watchdog for failed runs — *nightly*; the board: level 3; no fact written
@@ -1277,11 +1282,12 @@ The nightly work, its engines, its window, its records. *124 lines: 77 do not wo
   - with: O7, X10
   - [ ] **N.hole.J7** Nothing limits what a new session has to read before it can think. — *gap*; a named gap of the register (VULNERABILITIES.md, J7)
 - [~] **N11** This list is seen on every platform: the repository, the project's notes, the site — *partial*
-  - ? It is in the repository and named in the project's note. The site does not show it: that needs a prepared batch and credits.
-  - ? On 11 November the same record was to live in the window's own project instructions and in a mirror in the database as well. When either was last brought up to date: not checked.
+  - ? It is in the repository, in the project's notes on the assistant's platform (a short copy), and named in the window's saved instructions since 13 December. The site does not show it: that needs a prepared batch and credits.
+  - ? The mirror of the record in the database, named on 11 November, was not looked at (N11.2).
   - with: D5
   - [~] **N11.1** The window's own project instructions (LOVABLE_KNOWLEDGE.md, and what is saved inside the window) — *partial*
-    - ? The file was a revision of 21 November until 13 December. What is saved inside the window's platform itself was not looked at: it may be older still.
+    - ? Looked at on 13 December: what was saved inside the window was the revision of 21 November, three weeks behind the ledger. The revision of 13 December was saved there the same day, and no build was started.
+    - ? Nothing reminds a session to save it again when LOVABLE_KNOWLEDGE.md changes: it fell behind once and nothing stops it from falling behind again.
     - with: D5
     - [ ] **N.hole.J4** The window's instructions were of 21 November. — *gap*; a named gap of the register (VULNERABILITIES.md, J4)
   - [ ] **N11.2** The mirror of the record in the database (11 November) — *unknown*

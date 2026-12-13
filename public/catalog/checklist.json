@@ -396,33 +396,33 @@
   ]
  },
  "picture": {
-  "lines": 932,
-  "written_by_hand": 352,
+  "lines": 933,
+  "written_by_hand": 353,
   "counted_by_the_machine": 580,
   "by_state": {
    "nightly": 73,
    "proven": 0,
    "kept": 27,
-   "partial": 308,
+   "partial": 309,
    "unknown": 82,
    "nothing": 257,
    "paper": 70,
    "gap": 115
   },
   "work": 100,
-  "partly": 308,
+  "partly": 309,
   "do_not_work": 524,
-  "questions_nobody_has_answered": 176,
+  "questions_nobody_has_answered": 179,
   "never_gone_over_by_a_session": 652,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 198,
+  "still_one_line": 199,
   "say_nothing_of_what_is_not_understood": 94,
   "ties": {
-   "declared": 434,
+   "declared": 436,
    "hold_with_what_made_them_hold": 6,
    "do_not_fit": 18,
-   "open": 410,
-   "a_line_ahead_of_the_line_it_needs": 127,
+   "open": 412,
+   "a_line_ahead_of_the_line_it_needs": 128,
    "lines_by_hand_tied_to_nothing": 95
   },
   "not_reached_from_the_launch": 0,
@@ -437,7 +437,7 @@
    "read_for_this_list": 8,
    "never_read_for_this_list": 20,
    "made_by_the_machine": 7,
-   "outside_the_repository_never_read": 4
+   "outside_the_repository_never_read": 3
   },
   "not_on_the_list": {},
   "bound_to_something_that_is_gone": 0,
@@ -523,13 +523,13 @@
    "name": "Truth",
    "he": "אמת",
    "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
-   "lines": 67,
-   "by_hand": 21,
+   "lines": 68,
+   "by_hand": 22,
    "work": 0,
-   "partly": 13,
+   "partly": 14,
    "do_not": 54,
-   "questions": 11,
-   "share_that_does_not_work": 0.81,
+   "questions": 13,
+   "share_that_does_not_work": 0.79,
    "not_reached_from_the_launch": 0
   },
   {
@@ -626,7 +626,7 @@
    "work": 35,
    "partly": 12,
    "do_not": 77,
-   "questions": 10,
+   "questions": 11,
    "share_that_does_not_work": 0.62,
    "not_reached_from_the_launch": 0
   },
@@ -1496,6 +1496,14 @@
    [
     "X6",
     "O4"
+   ],
+   [
+    "X10.1",
+    "X11"
+   ],
+   [
+    "X10.1",
+    "X2"
    ],
    [
     "C8",
@@ -2708,6 +2716,12 @@
     "whose_state_is": "unknown"
    },
    {
+    "line": "X10.1",
+    "state": "partial",
+    "waits_for": "X11",
+    "whose_state_is": "nothing"
+   },
+   {
     "line": "C11",
     "state": "partial",
     "waits_for": "F4",
@@ -3473,6 +3487,7 @@
    "R8",
    "R9",
    "R11",
+   "X10.1",
    "X11",
    "C3",
    "C8",
@@ -4094,10 +4109,11 @@
    {
     "where": "the window's platform",
     "what": "the project instructions saved there",
-    "read_for_this_list": false,
+    "read_for_this_list": true,
     "lines": [
      "N11.1"
-    ]
+    ],
+    "note": "read on 13 December: it held the revision of 21 November; replaced the same day by the revision of 13 December"
    },
    {
     "where": "this chat",
@@ -6853,6 +6869,23 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "X10.1",
+   "parent": "X10",
+   "domain": "X",
+   "text": "The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night and 27 rules kept on trust; no line is 'proven'",
+   "state": "partial",
+   "not_understood": [
+    "Its 'in part' is too wide. 149 of the mentor's 206 lines are 'in part' because each is a machine's reading tested on no learner; elsewhere 'in part' means 'exists for a few dances'. One word covers two different weaknesses. Should the states be split?",
+    "A stage is 'nightly' when its last run had no error. A run with no error is not proof that the work was done (the ledger's own rule)."
+   ],
+   "with": [
+    "X11",
+    "X2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
    "id": "X11",
    "parent": "X",
    "domain": "X",
@@ -7178,8 +7211,8 @@
    "text": "This list is seen on every platform: the repository, the project's notes, the site",
    "state": "partial",
    "not_understood": [
-    "It is in the repository and named in the project's note. The site does not show it: that needs a prepared batch and credits.",
-    "On 11 November the same record was to live in the window's own project instructions and in a mirror in the database as well. When either was last brought up to date: not checked."
+    "It is in the repository, in the project's notes on the assistant's platform (a short copy), and named in the window's saved instructions since 13 December. The site does not show it: that needs a prepared batch and credits.",
+    "The mirror of the record in the database, named on 11 November, was not looked at (N11.2)."
    ],
    "with": [
     "D5"
@@ -16803,7 +16836,8 @@
    "text": "The window's own project instructions (LOVABLE_KNOWLEDGE.md, and what is saved inside the window)",
    "state": "partial",
    "not_understood": [
-    "The file was a revision of 21 November until 13 December. What is saved inside the window's platform itself was not looked at: it may be older still."
+    "Looked at on 13 December: what was saved inside the window was the revision of 21 November, three weeks behind the ledger. The revision of 13 December was saved there the same day, and no build was started.",
+    "Nothing reminds a session to save it again when LOVABLE_KNOWLEDGE.md changes: it fell behind once and nothing stops it from falling behind again."
    ],
    "with": [
     "D5"
