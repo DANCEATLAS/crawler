@@ -26,7 +26,7 @@
    "id": "L",
    "name": "The launch: the stage at which we go to market",
    "he": "ההשקה: באיזה שלב יוצאים לשוק",
-   "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it."
+   "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps."
   },
   {
    "id": "P",
@@ -366,7 +366,7 @@
     "F6"
    ],
    "found": "2026-12-13",
-   "why": "The stage of the launch is read from numbers: units sold, price, field of view. What the watch reads for nothing is studies, and no study reports those numbers."
+   "why": "The stage of the launch is read from what a device on sale can do: answer at the speed of talk, show a place, see a person stand up. What the watch reads for nothing is studies, and no study says what a device on sale can do today."
   },
   {
    "between": [
@@ -383,6 +383,14 @@
    ],
    "found": "2026-12-13",
    "why": "The activation standard asks for a named person in each of six roles and forbids a model to certify itself. What works on this list every night is two models confirming each other."
+  },
+  {
+   "between": [
+    "L1.12.8",
+    "X3"
+   ],
+   "found": "2026-12-13",
+   "why": "The gate opens when a trial shows that people give up passive apps for it. There are no people before the launch, and no prototype is shown: nothing yet can open the gate but the launch itself."
   }
  ],
  "documents": [
@@ -1635,6 +1643,27 @@
     "F8.1",
     "N1.2"
    ]
+  },
+  {
+   "id": "W103",
+   "on": "2026-12-13",
+   "says": "The launch is not when the best device exists nor when everyone has one. It is when there is a device on which the experience, tried, shows an interaction so satisfying that a person gives up passive apps: a dialogue that shows, teaches and takes them to places in the world through dance, music and culture, so responsive that it feels like travelling; it moves the person to say 'I want to dance', stand up, take a first step and a second, laugh, let go, and come to calm, pleasure and harmony. Less than that and it stays a niche. The parameters of the product: an experience, challenging, responsive, social, 'I really enjoy doing it'; better for me than computer games or passive watching",
+   "lines": [
+    "L1.12",
+    "L1.12.1",
+    "L1.12.2",
+    "L1.12.3",
+    "L1.12.4",
+    "L1.12.5",
+    "L1.12.6",
+    "L1.12.7",
+    "L1.12.8",
+    "L1.1",
+    "R14",
+    "R15",
+    "R16",
+    "R17"
+   ]
   }
  ],
  "items": [
@@ -1644,7 +1673,7 @@
    "text": "The launch gate: every condition that must hold on the day we go to market",
    "state": "nothing",
    "not_understood": [
-    "No such list existed before 13 December; these conditions are the session's reading of the owner's words, not his."
+    "The gate itself is in the owner's words since 13 December, 15:35 (L1.12 and the lines under it): not the best device and not a device everyone has, but the first device on which the experience, tried, makes a person give up passive apps. The other conditions are still the session's reading of his words, not his."
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -1652,12 +1681,12 @@
   {
    "id": "L1.1",
    "parent": "L1",
-   "text": "Glasses of augmented reality are as common among children as phones are",
+   "text": "A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping",
    "state": "nothing",
    "not_understood": [
-    "How common is common enough: what share of which ages in which countries?",
-    "Makers set ages: headsets from 10 with a parent's account, most at 13; no display glasses were found that allow a child. A kindergarten child cannot wear one. Who wears the device when the learner is five?",
-    "The trackers' own forecast is about 12 million display glasses a year in 2030. If the gate needs every child, the gate is years after 2027. Is that the intention?"
+    "Until 13 December, 15:35, this line read 'glasses as common among children as phones'. The owner: the device will never be with everyone and the best device never exists; that is not the question.",
+    "What must a device be able to do for this? No list is written: how fast it answers, what it shows, what it hears and sees of a person who stands up, how long it can be worn while dancing.",
+    "Makers set ages: headsets from 10 with a parent's account, most at 13; no display glasses were found that allow a child. A kindergarten child cannot wear one. Who wears the device when the learner is five?"
    ],
    "with": [
     "F1.1",
@@ -1854,7 +1883,7 @@
    "id": "L1.12",
    "parent": "L1",
    "text": "A written test says when the gate is open, and who decides",
-   "state": "nothing",
+   "state": "paper",
    "added": "2026-12-13",
    "examined": "2026-12-13",
    "with": [
@@ -1863,7 +1892,128 @@
     "T12",
     "L8",
     "L9"
+   ],
+   "not_understood": [
+    "The owner gave the test in words on 13 December (15:35); the lines under this one are his. No measure is written for any of them, and nobody is named who decides that the gate is open."
    ]
+  },
+  {
+   "id": "L1.12.1",
+   "parent": "L1.12",
+   "text": "A person who tried it gives up other, passive apps for it",
+   "state": "nothing",
+   "not_understood": [
+    "Who is asked, and when? The gate is a claim about people, and there are no people before the launch."
+   ],
+   "with": [
+    "L1.3",
+    "L4",
+    "X3",
+    "R6"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.2",
+   "parent": "L1.12",
+   "text": "The person says with certainty: this is good for me, better than computer games or platforms for watching",
+   "state": "nothing",
+   "not_understood": [
+    "Better than which games and which platforms? Dance games on consoles have sold for fifteen years (L2.4): what people say of them was never read."
+   ],
+   "with": [
+    "L4",
+    "L2.4"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.3",
+   "parent": "L1.12",
+   "text": "It is an experience: the person is shown things and taken to places, through dance, music and culture",
+   "state": "nothing",
+   "with": [
+    "R14",
+    "W2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.4",
+   "parent": "L1.12",
+   "text": "It challenges the person",
+   "state": "nothing",
+   "not_understood": [
+    "What is the right size of a challenge for a person who has never danced, in the first minute? Level and progress are not defined (P10)."
+   ],
+   "with": [
+    "P10",
+    "T5"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.5",
+   "parent": "L1.12",
+   "text": "It answers: so responsive that the person feels they are travelling the world through it",
+   "state": "nothing",
+   "not_understood": [
+    "How fast is fast enough? Nobody measured how long the library takes to answer a question about one of its dances, and no figure is written for how long a person waits before talk stops feeling like talk."
+   ],
+   "with": [
+    "L1.6",
+    "F1.6",
+    "R14"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.6",
+   "parent": "L1.12",
+   "text": "It is social",
+   "state": "nothing",
+   "with": [
+    "L1.4",
+    "K1",
+    "K2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.7",
+   "parent": "L1.12",
+   "text": "'I really enjoy doing it'",
+   "state": "nothing",
+   "with": [
+    "R16",
+    "R17",
+    "R5"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.8",
+   "parent": "L1.12",
+   "text": "The trial itself ('the user experience in a simulation'): the experience run on the device before the launch, and what it shows",
+   "state": "nothing",
+   "not_understood": [
+    "Who is in the trial? There are no people before the launch (the owner, 2 December: automation only; people's feedback comes later). The session's reading: the machine rehearses the visit on paper every night (the drill), and the first trial with people is the first days of the launch itself. He has not confirmed this reading.",
+    "No prototype is shown to him (2 December). Then who watches the trial and says the gate is open?"
+   ],
+   "with": [
+    "X3",
+    "L2.6",
+    "L2.1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
   },
   {
    "id": "L2",
@@ -1944,10 +2094,12 @@
    "state": "nothing",
    "not_understood": [
     "What do the nearest products measure (fitness in a headset, dance games, language apps), and what do they reach? One weak source says 35 to 45 in a hundred of committed users are still there after 90 days; it is one witness.",
-    "How is anything learned about staying before a launch, with no people?"
+    "How is anything learned about staying before a launch, with no people?",
+    "Since 13 December (15:35) the measure has a name: the person gives up passive apps and says this is better for them (L1.12.1, L1.12.2). Still no numbers, no trial and nobody to ask."
    ],
    "with": [
-    "R6"
+    "R6",
+    "L1.12.1"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -2386,6 +2538,20 @@
    "state": "unknown",
    "not_understood": [
     "Never examined: is a style a dance of its own in the list, or a branch?"
+   ],
+   "with": [
+    "A13"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "V5.m1",
+   "parent": "V5",
+   "text": "What in the body tells one style of a dance from another",
+   "state": "nothing",
+   "not_understood": [
+    "Never examined for any dance."
    ],
    "with": [
     "A13"
@@ -3286,6 +3452,17 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "R10.m1",
+   "parent": "R10",
+   "text": "At which points of a lesson learners stop",
+   "state": "nothing",
+   "not_understood": [
+    "Not read anywhere. The films studied are whole lessons; they do not show who left and when."
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
    "id": "R11",
    "parent": "R",
    "text": "Thirty seconds: something worth having for a person with half a minute",
@@ -3387,7 +3564,8 @@
     "First real nights (13 December, atlas_daily 109 and 110): the first entered nothing and could not be read; after the question was changed to two steps the second entered five lines, refused sixteen proposals, and the checker refused the false proposal every time. It also refused every tie and every question by misreading its rule (the register, J10); changed the same day.",
     "Read by eye, the model unpacks what a line and its questions already say. It brings nothing from outside the list. Without a search (F8) the list's own work rearranges what is known; it does not learn.",
     "A session went through the machine's first ten lines on 13 December: six were kept in the session's own words and four thrown out (two were procedures, one restated its parent, one repeated another line). The six kept are the parts their parent's own sentence names. The machine unpacked; it did not find.",
-    "Since 13 December the watch reads studies (F8.1.1). That is the one thing that reaches the list from outside by itself."
+    "Since 13 December the watch reads studies (F8.1.1). That is the one thing that reaches the list from outside by itself.",
+    "Of the machine's next three lines (the fourth run), two were kept in a session's words and one thrown out: it was line E2 in other words, and the checker had not seen that."
    ],
    "with": [
     "X6",
@@ -3755,8 +3933,10 @@
    "id": "N1.2",
    "parent": "N1",
    "text": "GitHub switches a public repository's schedules off after 60 days with no activity: the night's own commits, and a keeper in the watchdog that asks GitHub to keep every schedule on",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
+    "First run on the real service (13 December, watchdog 78): GitHub took the request for all eight schedules from the watchdog's own token. That the request starts the 60 days again is still only what users of GitHub report.",
+    "The watchdog is set for every six hours; GitHub starts it once or twice a day.",
     "GitHub's documentation does not say what counts as activity. Whether the night's own commits count is not known.",
     "That asking GitHub to enable a workflow that is already on starts its 60 days again is what users of GitHub report. GitHub's documentation does not say it.",
     "The first proof either way comes about 11 February 2027, sixty days after the last change made by a person. If the schedules stop, the night, the crawl, the weekly e-mail and the watchdog itself all stop together, and nothing is left running to say so. GitHub writes to the owner before it switches a schedule off."
@@ -3946,7 +4126,10 @@
     "F1.1"
    ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-13",
+   "not_understood": [
+    "Since 13 December (15:35) the launch does not wait for units sold. What should be followed is what a device can do (L1.1); the numbers for that are not chosen."
+   ]
   },
   {
    "id": "F7",
@@ -3972,10 +4155,9 @@
    "id": "F8.1",
    "parent": "F8",
    "text": "A watch with no search, from open sources a machine may read for nothing",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
-    "Built on 13 December for studies only (F8.1.1). What no study answers is still unanswered: six of the watch's eleven subjects.",
-    "Its first real night is not read yet."
+    "Built on 13 December for studies only (F8.1.1). What no study answers is still unanswered: six of the watch's eleven subjects."
    ],
    "with": [
     "F1",
@@ -3989,11 +4171,12 @@
    "id": "F8.1.1",
    "parent": "F8.1",
    "text": "The newest studies on the five subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
+    "First real night (13 December, atlas_daily 112): 25 studies in the index on the makers of motion, 5 read, 2 readings kept, 1 dropped for repeating the abstract's words, the false claim refused. Both kept readings are about making a figure move from words or from speech; neither is about dance.",
+    "The index did not give the studies in the order of their first publication. Whether the five read were the newest is not known.",
     "The two models are small and of one family (X6). The false claim catches a checker that says yes to everything. It does not catch a reading that is wrong in a small way.",
-    "A reading says what one abstract reports. Nobody reads the study itself, and a study is not the world: one trial with forty students is entered next to a review of a hundred.",
-    "Whether the open index gives the newest first is recorded each night and has not been seen yet."
+    "A reading says what one abstract reports. Nobody reads the study itself, and a study is not the world: one trial with forty students is entered next to a review of a hundred."
    ],
    "with": [
     "X6",
@@ -7159,7 +7342,11 @@
     "M7",
     "M15",
     "M16",
-    "A14"
+    "A14",
+    "R14",
+    "R15",
+    "R16",
+    "R17"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -10267,8 +10454,7 @@
    "text": "Reachable by as many people as possible around the world (the owner, 7 December)",
    "state": "nothing",
    "not_understood": [
-    "The gate is a device that costs about 2,200 dollars today and that few will own for years; the aim is everyone. The two do not fit yet.",
-    "Which is the launch: the device at its best, or the device that everyone has?"
+    "The gate is a device that costs about 2,200 dollars today and that few will own for years; the aim is everyone. The two do not fit yet."
    ],
    "with": [
     "L1.1",
@@ -10528,6 +10714,75 @@
    "with": [
     "L1.8",
     "T5"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "R14",
+   "parent": "R",
+   "text": "The journey before the dance: a talk in which BDF shows, teaches and takes the person to places in the world, with dance, music and culture as one journey (the owner, 13 December)",
+   "state": "nothing",
+   "not_understood": [
+    "Everything has to be at hand at once for it to feel like travelling. What the library holds about a place, its music and its dance was gathered as separate files; nothing has tried to give them as one answer."
+   ],
+   "with": [
+    "R1",
+    "W2",
+    "M1",
+    "P2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "R15",
+   "parent": "R",
+   "text": "The moment a person who is sitting and watching decides to dance and stands up: what brings it, how BDF knows it has come, what BDF does next",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing in the library is about this moment. Every lesson studied begins with a learner who already came to learn.",
+    "What does a device see or hear of a person standing up?"
+   ],
+   "with": [
+    "P2",
+    "T5",
+    "E5",
+    "L1.8",
+    "L1.6"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "R16",
+   "parent": "R",
+   "text": "After standing up: a first step that succeeds at once, then a second; laughing; letting go",
+   "state": "nothing",
+   "not_understood": [
+    "What makes a beginner laugh, and not feel judged, in the first minute? Not among the topics the mentor reads."
+   ],
+   "with": [
+    "R13",
+    "T5",
+    "V11"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "R17",
+   "parent": "R",
+   "text": "What it does to the person: the nervous system comes to rest; calm, pleasure, a feeling of being in harmony (the owner, 13 December)",
+   "state": "nothing",
+   "not_understood": [
+    "What shows that it happened: the person's own word, or something a device measures, such as the pulse on a watch? Not decided.",
+    "Said to the public, this is a claim about health, and such claims have rules (C2)."
+   ],
+   "with": [
+    "E1",
+    "C2",
+    "R5"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -11560,6 +11815,7 @@
   "L9.m3",
   "L9.m4",
   "B3.m4",
-  "K9.m1"
+  "K9.m1",
+  "V11.m1"
  ]
 }
