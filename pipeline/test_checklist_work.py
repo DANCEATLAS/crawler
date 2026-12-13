@@ -114,8 +114,8 @@ class Lines(Base):
         root = self.folder(about_T1())                   # T1 is then the weakest line never visited
         with open(os.path.join(root, "pipeline_state", "checklist.json"), "rb") as fh:
             before = fh.read()
-        llm = Models(GOOD, yes_to("length of a silence", "cannot work without E1", "pulls against O1", "How long does a beginner"))
-        rec = W.run(root, llm)
+        llm = Models(GOOD, yes_to("length of a silence", "cannot work without E1", "pulls against O1", "How long does a beginner", already={"cannot work without E1": "E1", "How long does a beginner": "T1"}))
+        rec = W.run(root, llm)                                                                          # a checker that calls a tie or a question "already on the list" has only said what a tie and a question are
         m = self.machine(root)
         self.assertEqual((rec["errors"], rec["counters"]["questions"], rec["counters"]["proposed"], rec["counters"]["confirmed"], rec["counters"]["refused"], rec["counters"]["control_failed"]), ([], 2, 5, 4, 1, 0))
         self.assertEqual([(l["id"], l["parent"], l["by"]) for l in m["lines"]], [("T1.m1", "T1", {"proposed": "lite-a", "confirmed": "lite-b"})])
