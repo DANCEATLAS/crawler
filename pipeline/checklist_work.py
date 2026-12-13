@@ -50,9 +50,11 @@ FAR = {"N": ("V", "W"), "O": ("V", "W"), "F": ("V", "W"), "X": ("V", "W")}      
 FAR_DEFAULT = ("N", "O")
 FIRST = "LBEKRPTVMWXCDFONA"                 # among lines equally weak: the launch first, then the product from its weakest part (the body, the eyes, community, returning) to the machine and the library
 
-ASKED_AS = 2                                # the way the models are asked. When it changes, the round starts again: what was gone over with an older question is gone over anew.
+ASKED_AS = 3                                # the way the models are asked. When it changes, the round starts again: what was gone over with an older question is gone over anew.
                                             # 1 (13 December): "what is missing around this line?"; four lines and a document on the real service all came back empty.
-                                            # 2 (13 December): two steps: first what the line needs, then which of that the list does not have.
+                                            # 2 (13 December): two steps: first what the line needs, then which of that the list does not have. Five lines entered; the checker
+                                            #    refused every tie ("already on the list": both ends of a tie always are) and every question ("not an element").
+                                            # 3 (13 December): the checker is told how a part, a tie and a question are each judged.
 
 PROPOSE = """You are going over ONE LINE of a checklist. The checklist holds every element a product depends on, as a tree of lines.
 
@@ -85,14 +87,15 @@ CHECK = """You check proposals made for a checklist that holds every element a p
 
 THE PRODUCT: %s
 
-For each numbered proposal answer whether it should enter the list. Say NO when:
-- it restates the line it is offered under, or something already under that line, or a line of the INDEX (then give that line's id in "already");
-- it is not a part of the line it is offered under: the line could work without it, or it belongs to another part of the list;
-- it is a solution, a piece of advice or a task, and not an element that must exist or be known;
-- it states a fact about the world;
-- for a tie: the two lines can work without each other and do not pull against each other;
-- for a question: it can be answered from the list itself, or it is not a question.
-Be strict. A list of proposals usually holds some that must be refused. Judge each on its own.
+Each numbered proposal is one of three kinds. Judge each on its own, by the rule of its kind.
+
+"A part of X: ..." offers a new line under the line X. Say NO when: it restates X, or something already under X, or a line of the INDEX (then give that line's id in "already"); it is not a part of X, because X could work without it or it belongs elsewhere in the list; it is a solution, a piece of advice or a task, and not an element that must exist or be known; it states a fact about the world.
+
+"A tie: X cannot work without Y" or "A tie: X pulls against Y" joins two lines that are BOTH on the list already: that is what a tie is, so leave "already" empty. Say YES when X truly cannot work on the day of the launch unless Y works, or when making X work makes Y harder. Say NO when the two can work without each other and do not pull against each other, or when all they share is a word.
+
+"A question about X: ..." is something nobody can answer today. Say YES when it is a real question about X, the list itself does not answer it, and its answer would change what has to be built. Say NO when it is not a question, when it asks how to carry out a task, or when it only repeats X.
+
+Be strict with parts: a list of proposals usually holds some that must be refused.
 
 Return only JSON: {"verdicts": [{"n": 1, "ok": true, "already": "", "why": "at most 15 words"}]}"""
 
@@ -336,8 +339,9 @@ def go_over(llm, id_, doc, lines, kids, idx, machine, day, night, seen):
     by = {"proposed": first, "confirmed": second}
     for k, p in enumerate(proposals):
         v = verdicts.get(k) or {}
-        if v.get("ok") is not True or v.get("already"):
-            refuse(machine, id_, p.get("text") or p["say"], ("already on the list as %s. " % v["already"] if v.get("already") else "") + str(v.get("why") or "the checker did not say yes"), by, day)
+        already = v.get("already") if p["kind"] == "child" else ""            # both ends of a tie are on the list by nature; a question is not a line
+        if v.get("ok") is not True or already:
+            refuse(machine, id_, p.get("text") or p["say"], ("already on the list as %s. " % already if already else "") + str(v.get("why") or "the checker did not say yes"), by, day)
             score(machine, first, "refused")
             night["refused"] += 1
             continue
