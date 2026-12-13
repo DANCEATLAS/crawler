@@ -190,7 +190,7 @@
   },
   "owner_action": {
     "status": "resolved",
-    "verified_at": "2026-12-02",
+    "verified_at": "2026-12-13",
     "valid_days": 7,
     "reason": "Nothing needs you. The machine runs every night at no cost."
   },
@@ -1332,9 +1332,9 @@
         "V17",
         "V18"
       ],
-      "status": "Current on 1 December",
-      "text": "One short ledger (LEDGER.md) leads every AI to the current state. This register stood still from 21 November to 1 December while the work went on; since 1 December every report to the owner opens with it.",
-      "next": "Review this register in every session; nothing is called done unless a level rose with evidence.",
+      "status": "The checklist leads since 13 December; the records are long",
+      "text": "The ledger leads every AI to the current state and, since 13 December, to the checklist first (rule 14). The ledger itself is far past the two pages it asks for, the file an AI reads first (AGENTS.md) and the window's instructions were weeks behind until 13 December, and 20 documents were never read against the list (VULNERABILITIES.md, part J).",
+      "next": "Go over the checklist in every session and add to it; read the 20 documents; keep what a new session must read short enough to read.",
       "moves": [
         "session"
       ],
@@ -1358,6 +1358,13 @@
           "en": "The board opens every report",
           "level": 2,
           "fact": "from 1 December"
+        },
+        {
+          "id": "checklist",
+          "he": "הצ'קליסט: כל אלמנט של החזון כרשימה אחת שגדלה, נקראת ראשונה בכל עדכון",
+          "en": "The checklist: every element as one growing list, read first at every status update",
+          "level": 2,
+          "fact": "written in one sitting by one model on 13 December; the machine refills its bound lines every night; most lines were never gone over one by one and 20 documents were not read for it"
         }
       ],
       "levels": {
