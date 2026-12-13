@@ -1,0 +1,89 @@
+{
+ "lines": [],
+ "ties": [],
+ "questions": [],
+ "refused": [],
+ "nights": [
+  {
+   "day": "2026-12-13",
+   "visited": [
+    {
+     "line": "L11",
+     "how": "nothing to add"
+    },
+    {
+     "line": "L8",
+     "how": "nothing to add"
+    },
+    {
+     "line": "L9",
+     "how": "nothing to add"
+    },
+    {
+     "line": "B3",
+     "how": "nothing to add"
+    }
+   ],
+   "documents": [
+    {
+     "document": "ACTIVE_PROFILE_STANDARD.md",
+     "part": 1,
+     "of": 1,
+     "how": "read: nothing to add"
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R1",
+     "how": "known"
+    },
+    {
+     "candidate": "R2",
+     "how": "known"
+    }
+   ],
+   "proposed": 0,
+   "confirmed": 0,
+   "refused": 0,
+   "control_failed": 0,
+   "new_lines": 0,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
+  }
+ ],
+ "visited": {
+  "L11": "2026-12-13",
+  "L8": "2026-12-13",
+  "L9": "2026-12-13",
+  "B3": "2026-12-13"
+ },
+ "documents": {
+  "ACTIVE_PROFILE_STANDARD.md": {
+   "mark": "b6efa6e29edb",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-13",
+   "by": "gemini-3.5-flash-lite"
+  }
+ },
+ "candidates_judged": {
+  "R1": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-13",
+   "why": "The existing line E8 covers room safety and furniture awareness.",
+   "as": "E8"
+  },
+  "R2": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-13",
+   "why": "The index already includes attention span duration as a requirement for age-specific design under P4.",
+   "as": "P4"
+  }
+ },
+ "score": {},
+ "contract": "da_checklist_machine_v1"
+}

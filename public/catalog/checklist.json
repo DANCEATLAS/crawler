@@ -396,34 +396,38 @@
   ]
  },
  "picture": {
-  "lines": 935,
-  "written_by_hand": 354,
-  "counted_by_the_machine": 581,
+  "lines": 958,
+  "written_by_hand": 362,
+  "counted_by_the_machine": 596,
+  "proposed_by_the_machine_and_confirmed_by_a_second_model": 0,
   "by_state": {
-   "nightly": 74,
+   "nightly": 76,
    "proven": 0,
-   "kept": 27,
-   "partial": 309,
-   "unknown": 82,
-   "nothing": 257,
-   "paper": 70,
-   "gap": 116
+   "kept": 31,
+   "partial": 312,
+   "unknown": 84,
+   "nothing": 266,
+   "paper": 72,
+   "gap": 117
   },
-  "work": 101,
-  "partly": 309,
-  "do_not_work": 525,
-  "questions_nobody_has_answered": 181,
-  "never_gone_over_by_a_session": 653,
+  "work": 107,
+  "partly": 312,
+  "do_not_work": 539,
+  "questions_nobody_has_answered": 191,
+  "questions_asked_by_the_machine": 0,
+  "never_gone_over_by_a_session": 668,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 199,
+  "still_one_line": 201,
   "say_nothing_of_what_is_not_understood": 94,
   "ties": {
-   "declared": 438,
+   "declared": 450,
    "hold_with_what_made_them_hold": 7,
-   "do_not_fit": 18,
-   "open": 413,
-   "a_line_ahead_of_the_line_it_needs": 128,
-   "lines_by_hand_tied_to_nothing": 95
+   "do_not_fit": 21,
+   "open": 422,
+   "a_line_ahead_of_the_line_it_needs": 132,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 73,
+   "lines_by_hand_tied_to_nothing": 99,
+   "do_not_fit_proposed_by_the_machine": 0
   },
   "not_reached_from_the_launch": 0,
   "forecasts": {
@@ -431,7 +435,7 @@
    "due": 0,
    "next_due": "2027-07-01"
   },
-  "what_the_owner_said": 101,
+  "what_the_owner_said": 102,
   "documents": {
    "in_the_repository": 35,
    "read_for_this_list": 8,
@@ -442,6 +446,20 @@
   "not_on_the_list": {},
   "bound_to_something_that_is_gone": 0,
   "red_team_candidates_waiting_for_a_judgement": 5,
+  "the_list_works_on_itself": {
+   "nights_it_worked": 1,
+   "last_worked_on": "2026-12-13",
+   "lines_it_has_gone_over": 4,
+   "documents_it_has_read": 1,
+   "red_team_candidates_it_judged": 2,
+   "times_its_checker_failed_the_control": 0
+  },
+  "moved_in_the_last_7_days": {
+   "better": 0,
+   "worse": 0,
+   "new": 0,
+   "gone": 0
+  },
   "grew_by": null,
   "since": null,
   "last_grew_on": null,
@@ -481,13 +499,13 @@
    "name": "Foresight",
    "he": "ראיית הנולד",
    "why": "Where the technology, the market, the science and the law are going; forecasts that are scored.",
-   "lines": 29,
+   "lines": 39,
    "by_hand": 26,
    "work": 0,
    "partly": 3,
-   "do_not": 26,
-   "questions": 7,
-   "share_that_does_not_work": 0.9,
+   "do_not": 36,
+   "questions": 9,
+   "share_that_does_not_work": 0.92,
    "not_reached_from_the_launch": 0
   },
   {
@@ -509,27 +527,13 @@
    "name": "The launch: the stage at which we go to market",
    "he": "ההשקה: באיזה שלב יוצאים לשוק",
    "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it.",
-   "lines": 55,
-   "by_hand": 44,
+   "lines": 56,
+   "by_hand": 45,
    "work": 1,
    "partly": 5,
-   "do_not": 49,
-   "questions": 43,
+   "do_not": 50,
+   "questions": 45,
    "share_that_does_not_work": 0.89,
-   "not_reached_from_the_launch": 0
-  },
-  {
-   "id": "X",
-   "name": "Truth",
-   "he": "אמת",
-   "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
-   "lines": 68,
-   "by_hand": 22,
-   "work": 0,
-   "partly": 14,
-   "do_not": 54,
-   "questions": 13,
-   "share_that_does_not_work": 0.79,
    "not_reached_from_the_launch": 0
   },
   {
@@ -544,6 +548,20 @@
    "do_not": 20,
    "questions": 5,
    "share_that_does_not_work": 0.74,
+   "not_reached_from_the_launch": 0
+  },
+  {
+   "id": "X",
+   "name": "Truth",
+   "he": "אמת",
+   "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
+   "lines": 76,
+   "by_hand": 29,
+   "work": 4,
+   "partly": 17,
+   "do_not": 55,
+   "questions": 19,
+   "share_that_does_not_work": 0.72,
    "not_reached_from_the_launch": 0
   },
   {
@@ -621,11 +639,11 @@
    "name": "The machine",
    "he": "המכונה",
    "why": "The nightly work, its engines, its window, its records.",
-   "lines": 126,
+   "lines": 130,
    "by_hand": 13,
-   "work": 36,
+   "work": 38,
    "partly": 12,
-   "do_not": 78,
+   "do_not": 80,
    "questions": 13,
    "share_that_does_not_work": 0.62,
    "not_reached_from_the_launch": 0
@@ -832,6 +850,30 @@
     ],
     "found": "2026-12-13",
     "why": "This list must grow at every update. The records must stay short enough for the next AI to read."
+   },
+   {
+    "between": [
+     "X10.2",
+     "X6"
+    ],
+    "found": "2026-12-13",
+    "why": "The list is to develop by itself for half a year. What develops it is two small models of one family: the second checks the form of what the first said, and nobody reads what they enter."
+   },
+   {
+    "between": [
+     "X10.2",
+     "N10"
+    ],
+    "found": "2026-12-13",
+    "why": "The list's own work adds lines every night. The list is already longer than a session can read at one sitting."
+   },
+   {
+    "between": [
+     "X10.4",
+     "N9"
+    ],
+    "found": "2026-12-13",
+    "why": "The machine is to go on for half a year with no session. Any correction to the machine itself reaches the repository only through the owner's browser, with a session."
    }
   ],
   "that_hold": [
@@ -1512,6 +1554,22 @@
    [
     "X10.1",
     "X2"
+   ],
+   [
+    "X10.2",
+    "X8"
+   ],
+   [
+    "X10.2",
+    "X14"
+   ],
+   [
+    "X10.3",
+    "X2"
+   ],
+   [
+    "X10.4",
+    "O7"
    ],
    [
     "C8",
@@ -2544,6 +2602,26 @@
    [
     "L10",
     "L2"
+   ],
+   [
+    "L11",
+    "L0"
+   ],
+   [
+    "L11",
+    "X11"
+   ],
+   [
+    "L11",
+    "X12"
+   ],
+   [
+    "L11",
+    "D3"
+   ],
+   [
+    "L11",
+    "A10"
    ]
   ],
   "a_line_ahead_of_the_line_it_needs": [
@@ -2731,6 +2809,18 @@
     "line": "X10.1",
     "state": "partial",
     "waits_for": "X11",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "X10.2",
+    "state": "partial",
+    "waits_for": "X14",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "O7",
+    "state": "partial",
+    "waits_for": "X10.4",
     "whose_state_is": "nothing"
    },
    {
@@ -3073,7 +3163,7 @@
     "line": "L6",
     "state": "partial",
     "waits_for": "F8",
-    "whose_state_is": "nothing"
+    "whose_state_is": "paper"
    },
    {
     "line": "L6",
@@ -3283,7 +3373,7 @@
     "line": "F9",
     "state": "partial",
     "waits_for": "F8",
-    "whose_state_is": "nothing"
+    "whose_state_is": "paper"
    },
    {
     "line": "O7.2",
@@ -3314,9 +3404,316 @@
     "state": "kept",
     "waits_for": "L2",
     "whose_state_is": "nothing"
+   },
+   {
+    "line": "D3",
+    "state": "partial",
+    "waits_for": "L11",
+    "whose_state_is": "unknown"
+   },
+   {
+    "line": "A10",
+    "state": "partial",
+    "waits_for": "L11",
+    "whose_state_is": "unknown"
    }
+  ],
+  "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": [
+   [
+    "L1.11",
+    "A5"
+   ],
+   [
+    "L1.11",
+    "A2"
+   ],
+   [
+    "L1.11",
+    "A3"
+   ],
+   [
+    "L2.2",
+    "N4"
+   ],
+   [
+    "P3",
+    "T2"
+   ],
+   [
+    "M6",
+    "C4"
+   ],
+   [
+    "R7",
+    "A14"
+   ],
+   [
+    "X10.1",
+    "X2"
+   ],
+   [
+    "X10.2",
+    "X8"
+   ],
+   [
+    "X10.3",
+    "X2"
+   ],
+   [
+    "N1.1",
+    "X10.1"
+   ],
+   [
+    "N11",
+    "D5"
+   ],
+   [
+    "L0.1",
+    "T1"
+   ],
+   [
+    "L0.1",
+    "T2"
+   ],
+   [
+    "L0.1",
+    "T3"
+   ],
+   [
+    "L0.1",
+    "T5"
+   ],
+   [
+    "L0.1",
+    "T8"
+   ],
+   [
+    "L0.1",
+    "T13"
+   ],
+   [
+    "L0.1",
+    "T17"
+   ],
+   [
+    "L0.1",
+    "T19"
+   ],
+   [
+    "L0.1",
+    "E7"
+   ],
+   [
+    "L0.2",
+    "A1"
+   ],
+   [
+    "L0.2",
+    "A5"
+   ],
+   [
+    "L0.2",
+    "M1"
+   ],
+   [
+    "L0.2",
+    "W1"
+   ],
+   [
+    "L0.2",
+    "X1"
+   ],
+   [
+    "L0.2",
+    "A2"
+   ],
+   [
+    "L0.2",
+    "A3"
+   ],
+   [
+    "L0.2",
+    "A6"
+   ],
+   [
+    "L0.2",
+    "A7"
+   ],
+   [
+    "L0.2",
+    "A9"
+   ],
+   [
+    "L0.2",
+    "A10"
+   ],
+   [
+    "L0.2",
+    "A12"
+   ],
+   [
+    "L0.2",
+    "A13"
+   ],
+   [
+    "L0.2",
+    "A15"
+   ],
+   [
+    "L0.2",
+    "V8"
+   ],
+   [
+    "L0.2",
+    "V15"
+   ],
+   [
+    "L0.2",
+    "M2"
+   ],
+   [
+    "L0.2",
+    "M4"
+   ],
+   [
+    "L0.2",
+    "M5"
+   ],
+   [
+    "L0.2",
+    "M11"
+   ],
+   [
+    "L0.2",
+    "W7"
+   ],
+   [
+    "L0.2",
+    "W12"
+   ],
+   [
+    "L0.2",
+    "X2"
+   ],
+   [
+    "L0.2",
+    "K7"
+   ],
+   [
+    "L6",
+    "X1"
+   ],
+   [
+    "L6",
+    "F3"
+   ],
+   [
+    "L6",
+    "F9"
+   ],
+   [
+    "L6",
+    "X8"
+   ],
+   [
+    "A1",
+    "N1"
+   ],
+   [
+    "A2",
+    "A1"
+   ],
+   [
+    "A3",
+    "A2"
+   ],
+   [
+    "A3",
+    "C7"
+   ],
+   [
+    "A7",
+    "A6"
+   ],
+   [
+    "W7",
+    "C6"
+   ],
+   [
+    "M11",
+    "M1"
+   ],
+   [
+    "T17",
+    "A10"
+   ],
+   [
+    "T19",
+    "T2"
+   ],
+   [
+    "T19",
+    "T13"
+   ],
+   [
+    "W12",
+    "W1"
+   ],
+   [
+    "A15",
+    "A1"
+   ],
+   [
+    "N15",
+    "N1"
+   ],
+   [
+    "X8.2",
+    "P1"
+   ],
+   [
+    "X8.5",
+    "X2"
+   ],
+   [
+    "X8.6",
+    "X2"
+   ],
+   [
+    "O7.3",
+    "N11"
+   ],
+   [
+    "N11.1",
+    "D5"
+   ],
+   [
+    "L10",
+    "O5"
+   ],
+   [
+    "L10",
+    "O11"
+   ],
+   [
+    "L10",
+    "O12"
+   ],
+   [
+    "L10",
+    "O13"
+   ],
+   [
+    "L10",
+    "O14"
+   ],
+   [
+    "L10",
+    "D5"
+   ]
   ]
  },
+ "what_moved": [],
  "forecasts": [
   {
    "id": "F5.8",
@@ -3422,7 +3819,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 653,
+  "never_gone_over_by_a_session": 668,
   "still_one_line": [
    "L1.1",
    "L1.2",
@@ -3500,6 +3897,7 @@
    "R9",
    "R11",
    "X10.1",
+   "X10.3",
    "X11",
    "C3",
    "C8",
@@ -3622,7 +4020,8 @@
    "N11.2",
    "N16",
    "F10",
-   "L1.14"
+   "L1.14",
+   "L11"
   ],
   "say_nothing_of_what_is_not_understood": [
    "L1.5",
@@ -3724,6 +4123,10 @@
    "L2.4",
    "P4.2",
    "P4.4",
+   "X10.4.1",
+   "X10.4.2",
+   "X10.4.3",
+   "X10.4.4",
    "F1.2",
    "F1.3",
    "F5.1",
@@ -5055,6 +5458,19 @@
     "X12",
     "X10",
     "L0"
+   ]
+  },
+  {
+   "id": "W102",
+   "on": "2026-12-13",
+   "says": "It stays the assistant's responsibility to solve the map every time it is opened; every AI must be able to go on; the solving goes on while nobody works, for half a year if need be; the checklist develops by itself; 'the product is the language'",
+   "lines": [
+    "X10.2",
+    "X10.3",
+    "X10.4",
+    "F8",
+    "O7",
+    "L11"
    ]
   }
  ],
@@ -6898,6 +7314,107 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "X10.2",
+   "parent": "X10",
+   "domain": "X",
+   "text": "The list works on itself every night: lines gone over, a document read, the red team's candidates judged, by two different models with a control",
+   "state": "partial",
+   "not_understood": [
+    "The two models are small and of one family. The second confirms the form of what the first proposed; it is not a second mind (X6).",
+    "After half a year of this, is the list better understood or only longer? Nobody will have read the machine's lines. The one measure kept is how many of them a session later throws out.",
+    "Built and tested on 13 December. No scheduled night has run it yet."
+   ],
+   "with": [
+    "X6",
+    "N10",
+    "X8",
+    "X14"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.3",
+   "parent": "X10",
+   "domain": "X",
+   "text": "The list knows by itself what rose and what fell since the last count",
+   "state": "partial",
+   "not_understood": [
+    "It sees a state change. It does not see why. A line that rose because a figure was counted differently looks the same as a line that was solved."
+   ],
+   "with": [
+    "X2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4",
+   "parent": "X10",
+   "domain": "X",
+   "text": "What only a session can do, and what becomes of it in half a year with no session",
+   "state": "nothing",
+   "not_understood": [
+    "The library, the counts, the watch and the machine's own lines go on. The lines written by hand stay as they were on the last day a session worked. Is a stale line written by hand worse than a machine's guess? Not decided.",
+    "Code is published only through the owner's browser. With no session nothing in the machine itself can be corrected."
+   ],
+   "with": [
+    "N9",
+    "O7"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4.1",
+   "parent": "X10.4",
+   "domain": "X",
+   "text": "The state of a line written by hand is changed only by a session",
+   "state": "kept",
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4.2",
+   "parent": "X10.4",
+   "domain": "X",
+   "text": "What made a tie hold is written only by a session",
+   "state": "kept",
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4.3",
+   "parent": "X10.4",
+   "domain": "X",
+   "text": "The machine's lines are adopted or thrown out only by a session",
+   "state": "kept",
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4.4",
+   "parent": "X10.4",
+   "domain": "X",
+   "text": "A first real run is read by eye only by a session",
+   "state": "kept",
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "O.board.list_works_on_itself",
+   "parent": "X10.2",
+   "domain": "X",
+   "text": "The list works on itself every night: two models, a control, the machine's hand always marked",
+   "state": "partial",
+   "figure": "the board: level 2; built and tested on 13 December; no scheduled night has run it yet; its two models are of one family",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "board",
+    "ref": "list_works_on_itself"
+   }
+  },
+  {
    "id": "X11",
    "parent": "X",
    "domain": "X",
@@ -7399,9 +7916,143 @@
    "parent": "F",
    "domain": "F",
    "text": "The watch every night, by a question with a search",
-   "state": "nothing",
+   "state": "paper",
+   "not_understood": [
+    "Built on 13 December (the stage watch): nine subjects in a round. Whether any free model may search was not known when it was built: the provider's price page gives the free search to one older lite model only. The stage finds out by asking.",
+    "A reading is one model's, read by no session. In half a year with no session nobody will have checked one of them."
+   ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "F.board.watch_by_search",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch every night: one question with a search, from a free model",
+   "state": "paper",
+   "figure": "the board: level 1; built on 13 December; whether a free model may search is found out by asking",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "board",
+    "ref": "watch_by_search"
+   }
+  },
+  {
+   "id": "F.watch.glasses",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch: glasses",
+   "state": "nothing",
+   "figure": "no free model has answered it with a search yet",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "watch",
+    "ref": "glasses"
+   }
+  },
+  {
+   "id": "F.watch.assistants",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch: assistants",
+   "state": "nothing",
+   "figure": "no free model has answered it with a search yet",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "watch",
+    "ref": "assistants"
+   }
+  },
+  {
+   "id": "F.watch.makers_of_motion",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch: makers of motion",
+   "state": "nothing",
+   "figure": "no free model has answered it with a search yet",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "watch",
+    "ref": "makers_of_motion"
+   }
+  },
+  {
+   "id": "F.watch.makers_of_music",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch: makers of music",
+   "state": "nothing",
+   "figure": "no free model has answered it with a search yet",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "watch",
+    "ref": "makers_of_music"
+   }
+  },
+  {
+   "id": "F.watch.children_and_the_law",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch: children and the law",
+   "state": "nothing",
+   "figure": "no free model has answered it with a search yet",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "watch",
+    "ref": "children_and_the_law"
+   }
+  },
+  {
+   "id": "F.watch.rights_in_a_dance",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch: rights in a dance",
+   "state": "nothing",
+   "figure": "no free model has answered it with a search yet",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "watch",
+    "ref": "rights_in_a_dance"
+   }
+  },
+  {
+   "id": "F.watch.funders",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch: funders",
+   "state": "nothing",
+   "figure": "no free model has answered it with a search yet",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "watch",
+    "ref": "funders"
+   }
+  },
+  {
+   "id": "F.watch.the_market",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch: the market",
+   "state": "nothing",
+   "figure": "no free model has answered it with a search yet",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "watch",
+    "ref": "the_market"
+   }
+  },
+  {
+   "id": "F.watch.why_people_stay",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The watch: why people stay",
+   "state": "nothing",
+   "figure": "no free model has answered it with a search yet",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "watch",
+    "ref": "why_people_stay"
+   }
   },
   {
    "id": "A5",
@@ -12716,6 +13367,32 @@
    }
   },
   {
+   "id": "N.stage.watch",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The night's stage: watch",
+   "state": "nightly",
+   "figure": "last ran 2026-12-13; no error",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "stage",
+    "ref": "watch"
+   }
+  },
+  {
+   "id": "N.stage.checklist_work",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The night's stage: checklist_work",
+   "state": "nightly",
+   "figure": "last ran 2026-12-13; no error",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "stage",
+    "ref": "checklist_work"
+   }
+  },
+  {
    "id": "N.stage.sync",
    "parent": "N1",
    "domain": "N",
@@ -14939,6 +15616,19 @@
    }
   },
   {
+   "id": "N.rule.15",
+   "parent": "N14",
+   "domain": "N",
+   "text": "The ledger's rule 15: The list works on itself every night, and the machine's hand is always marked",
+   "state": "unknown",
+   "figure": "a standing rule; nothing checks that it is kept",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "ledger",
+    "ref": "rule 15"
+   }
+  },
+  {
    "id": "L.months.1",
    "parent": "L6",
    "domain": "L",
@@ -15521,6 +16211,19 @@
    "bound": {
     "kind": "ledger",
     "ref": "open 37"
+   }
+  },
+  {
+   "id": "N.open.38",
+   "parent": "N12",
+   "domain": "N",
+   "text": "Open work 38: The list works on itself",
+   "state": "gap",
+   "figure": "LEDGER.md, open, in order",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 38"
    }
   },
   {
@@ -17135,6 +17838,26 @@
     "D5",
     "X4",
     "L2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L11",
+   "parent": "L",
+   "domain": "L",
+   "text": "'The product is the language' (the owner, 13 December): in the end the list's own words and ties are what the product is made from",
+   "state": "unknown",
+   "not_understood": [
+    "His words. The session's reading: when every line has one meaning and every tie says what a line needs, the list is the description an AI reads in order to be BDF, and the files at the door are its first pages. He has not confirmed this reading.",
+    "What would make the list a language and not a pile: one meaning for each word (X11), a tie an agent can follow, and a way to say that a sentence in it is true. None of the three is defined."
+   ],
+   "with": [
+    "L0",
+    "X11",
+    "X12",
+    "D3",
+    "A10"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
