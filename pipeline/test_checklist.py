@@ -1,0 +1,197 @@
+"""The checklist (checklist.py): a bound line takes its state from what the machine counts, what exists and has no line is
+said, a tie holds only when what made it hold is written, and what a session left undone is counted."""
+import json
+import os
+import tempfile
+import unittest
+
+from . import checklist as C
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DOMAINS = [{"id": "L", "name": "The launch"}, {"id": "T", "name": "The mentor"}, {"id": "B", "name": "The body"}]
+
+
+def line(id_, parent, state="nothing", text=None, **more):
+    return dict({"id": id_, "parent": parent, "text": text or "the line " + id_, "state": state, "added": "2026-12-13"}, **more)
+
+
+def source(items, **more):
+    return dict({"what_this_is": "a test", "how_to_use": ["read it all"], "domains": DOMAINS, "items": items}, **more)
+
+
+class Base(unittest.TestCase):
+    def folder(self, **files):
+        root = tempfile.mkdtemp()
+        for rel, obj in files.items():
+            path = os.path.join(root, *rel.split("/"))
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write(obj if isinstance(obj, str) else json.dumps(obj))
+        return root
+
+    def read(self, doc, root=None, day="2026-12-13", history=()):
+        world = C.World(root or self.folder())
+        lines, faults = C.read_lines(doc, world)
+        pic, detail = C.picture(doc, lines, world, day, list(history))
+        return lines, faults, pic, detail
+
+
+class Bound(Base):
+    FILES = {"pipeline_state/vision_status.json": {"areas": [{"id": "mentor", "elements": [{"id": "science", "en": "Research on how movement is taught", "level": 3, "fact": "112 topics"},
+                                                                                         {"id": "agent", "en": "The agent itself", "level": 1, "fact": "on paper"}]}]},
+             "public/catalog/experience.json": {"lines": [{"id": "names_a_song", "part": "music", "the_mentor": "names a real recording", "have": 69, "of": 170, "in_the_library": {"have": 220, "of": 849}},
+                                                          {"id": "remembers_the_learner", "part": "people", "the_mentor": "remembers the person", "have": 0, "of": 170, "state": "not made yet", "waits_for": "a learner's record"}]},
+             "public/catalog/person.json": {"needs": {"young_children": {"says": "a teacher made a lesson of it for children", "dances_held": 0, "dances_with_one_witness": 4, "a_second_witness_is_possible": False}},
+                                            "nothing_answers": {"for_an_ailment": {"a_person_asks": "a dance for back pain", "what_would_answer_it": "published evidence"}}},
+             "public/catalog/music_cards.json": {"points": {"danced_to": {"held": 50, "one_witness": 73, "missing": 720}}},
+             "VULNERABILITIES.md": "# The register\n\n- **I9. Room, floor, shoes.** Nothing is held.\n",
+             "LEDGER.md": "# LEDGER\n\n## Rules that bind\n\n1. **Truth over volume.** text\n\n## Open, in order\n\n1. **Judge the candidates.** text\n\n## When you finish\n"}
+
+    def test_a_bound_line_takes_its_state_and_its_figure_from_what_the_machine_counts(self):
+        root = self.folder(**self.FILES)
+        items = [{"id": "T.board.science", "parent": "T", "bound": {"kind": "board", "ref": "science"}}, {"id": "T.board.agent", "parent": "T", "bound": {"kind": "board", "ref": "agent"}},
+                 {"id": "T.drill.a", "parent": "T", "bound": {"kind": "drill", "ref": "names_a_song"}}, {"id": "T.drill.b", "parent": "T", "bound": {"kind": "drill", "ref": "remembers_the_learner"}},
+                 {"id": "T.need.a", "parent": "T", "bound": {"kind": "need", "ref": "young_children"}}, {"id": "T.need.b", "parent": "T", "bound": {"kind": "need", "ref": "for_an_ailment"}},
+                 {"id": "T.card.a", "parent": "T", "bound": {"kind": "card", "ref": "danced_to"}}, {"id": "T.hole.I9", "parent": "T", "bound": {"kind": "hole", "ref": "I9"}},
+                 {"id": "T.rule.1", "parent": "T", "bound": {"kind": "ledger", "ref": "rule 1"}}, {"id": "T.open.1", "parent": "T", "bound": {"kind": "ledger", "ref": "open 1"}}]
+        lines, faults, pic, _ = self.read(source(items), root)
+        self.assertEqual(faults, [])
+        self.assertEqual([lines[i["id"]]["state"] for i in items], ["nightly", "paper", "partial", "nothing", "nothing", "nothing", "partial", "gap", "unknown", "gap"])
+        self.assertEqual(lines["T.board.science"]["text"], "Research on how movement is taught")
+        self.assertIn("69 of 170", lines["T.drill.a"]["figure"])
+        self.assertIn("waits for a learner's record", lines["T.drill.b"]["figure"])
+        self.assertIn("no second witness can exist yet", lines["T.need.a"]["figure"])                 # one witness is not held: the need is answered by nothing yet
+        self.assertEqual(lines["T.hole.I9"]["text"], "Room, floor, shoes.")
+        self.assertIn("nothing checks that it is kept", lines["T.rule.1"]["figure"])                  # a rule written down is not a rule kept
+        self.assertEqual((pic["work"], pic["partly"], pic["do_not_work"]), (1, 2, 7))
+
+    def test_a_line_bound_to_something_that_is_gone_is_said_and_nothing_breaks(self):
+        root = self.folder(**self.FILES)
+        lines, faults, pic, _ = self.read(source([{"id": "T.hole.Z9", "parent": "T", "bound": {"kind": "hole", "ref": "Z9"}}, {"id": "T.board.x", "parent": "T", "bound": {"kind": "board", "ref": "gone"}}]), root)
+        self.assertEqual((pic["bound_to_something_that_is_gone"], lines["T.hole.Z9"]["state"], lines["T.hole.Z9"].get("broken")), (2, "unknown", True))
+
+    def test_what_exists_and_has_no_line_is_said(self):
+        root = self.folder(**dict(self.FILES, **{"MUSIC_STRATEGY.md": "# Music", "CHECKLIST.md": "# made"}))
+        doc = source([{"id": "T.board.science", "parent": "T", "bound": {"kind": "board", "ref": "science"}}, line("T1", "T")],
+                     documents=[{"file": "LEDGER.md", "read_for_this_list": True, "lines": ["T1"]}])
+        lines, faults, pic, detail = self.read(doc, root)
+        self.assertEqual(detail["missing"]["board"], ["agent"])
+        self.assertEqual(detail["missing"]["hole"], ["I9"])
+        self.assertEqual(detail["missing"]["ledger"], ["rule 1", "open 1"])
+        self.assertEqual(detail["missing"]["document"], ["MUSIC_STRATEGY.md", "VULNERABILITIES.md"])
+        self.assertEqual(pic["documents"]["in_the_repository"], 3)                                   # the list's own readable copy is not counted among the documents
+
+
+class Ties(Base):
+    def test_a_tie_holds_only_when_what_made_it_hold_is_written(self):
+        items = [line("T1", "T", "nightly", **{"with": ["T2", "B1"]}), line("T2", "T", "nightly"), line("B1", "B", "nothing"), line("B2", "B", "partial", **{"with": ["T2"]}), line("B3", "B", "nothing")]
+        _, _, pic, detail = self.read(source(items))
+        self.assertEqual((pic["ties"]["declared"], pic["ties"]["hold_with_what_made_them_hold"], pic["ties"]["open"]), (3, 0, 3))        # two ends that look well are still an open tie
+        self.assertEqual([(x["line"], x["waits_for"]) for x in detail["ties"]["ahead_of_their_partner"]], [("T1", "B1")])
+        self.assertEqual(detail["alone"], ["B3"])
+        doc = source(items, ties_that_hold=[{"between": ["T1", "T2"], "since": "2026-12-13", "what_made_it": "a measure that can say no"}], ties_that_do_not_fit=[{"between": ["B2", "B3"], "why": "they pull apart"}])
+        _, faults, pic, detail = self.read(doc)
+        self.assertEqual((faults, pic["ties"]["declared"], pic["ties"]["hold_with_what_made_them_hold"], pic["ties"]["do_not_fit"], pic["ties"]["open"], detail["alone"]), ([], 4, 1, 1, 2, []))
+
+    def test_a_part_of_the_product_rests_on_the_lines_tied_to_it_and_on_everything_under_them(self):
+        items = [line("L0", "L", "nothing"), line("L0.1", "L0", "nothing", "The best teacher", **{"with": ["T1"]}), line("L0.2", "L0", "nothing", "The widest knowledge"), line("L1", "L"),
+                 line("L1.1", "L1", "nothing", "The body dances", **{"with": ["B1"]}), line("T1", "T", "partial", not_understood=["how?"]), line("T1.1", "T1", "nightly"), line("T1.2", "T1", "unknown"),
+                 line("B1", "B", "nothing"), line("B2", "B", "nothing")]
+        _, _, pic, detail = self.read(source(items))
+        best, widest = detail["parts"]
+        self.assertEqual((best["rests_on"], best["work"], best["partly"], best["do_not"], best["questions"], best["weakest"]), (3, 1, 1, 1, 1, ["T1.2"]))
+        self.assertEqual((widest["rests_on"], detail["gate"][0]["rests_on"]), (0, 1))
+        self.assertEqual((pic["not_reached_from_the_launch"], detail["unreached"]), (1, ["B2"]))                                    # no line of the launch leads to it: nobody said what it serves
+
+
+class Undone(Base):
+    def test_what_a_session_left_undone_is_counted(self):
+        items = [line("T1", "T", "partial", examined="2026-12-13"), line("T1.1", "T1", "nothing", examined="2026-11-01", not_understood=["what is it?"]), line("T1.2", "T1", "nothing"),
+                 line("T2", "T", "kept"), line("T3", "T", "paper", forecast={"by": "2027-01-01", "probability": 0.3, "came_true": None})]
+        _, _, pic, detail = self.read(source(items), day="2026-12-13")
+        self.assertEqual((pic["never_gone_over_by_a_session"], pic["gone_over_more_than_30_days_ago"], detail["stale"]), (3, 1, ["T1.1"]))
+        self.assertEqual((detail["one_line"], detail["silent"]), (["T1.1", "T1.2"], ["T1.2"]))                                      # a rule kept and a forecast are not asked to be broken down
+        self.assertEqual(pic["questions_nobody_has_answered"], 1)
+
+    def test_a_forecast_comes_due_on_its_day(self):
+        items = [line("T1", "T", "paper", forecast={"by": "2027-01-01", "probability": 0.3, "came_true": None}), line("T2", "T", "paper", forecast={"by": "2027-06-01", "probability": 0.7, "came_true": None}),
+                 line("T3", "T", "paper", forecast={"by": "2026-12-01", "probability": 0.5, "came_true": False})]
+        _, _, pic, detail = self.read(source(items), day="2027-01-01")
+        self.assertEqual((pic["forecasts"]["made"], pic["forecasts"]["due"], pic["forecasts"]["next_due"], [f["id"] for f in detail["forecasts"] if f["due"]]), (3, 1, "2027-06-01", ["T1"]))
+
+    def test_a_list_that_stopped_growing_is_said(self):
+        items = [line("T1", "T"), line("T2", "T")]
+        history = [{"day": "2026-12-01", "lines": 1}, {"day": "2026-12-05", "lines": 2}, {"day": "2026-12-20", "lines": 2}]
+        _, _, pic, _ = self.read(source(items), day="2026-12-20", history=history)
+        self.assertEqual((pic["grew_by"], pic["since"], pic["last_grew_on"], pic["days_since_it_grew"]), (0, "2026-12-05", "2026-12-05", 15))
+        _, _, pic, _ = self.read(source(items), day="2026-12-13", history=[])
+        self.assertEqual((pic["grew_by"], pic["last_grew_on"]), (None, None))
+
+
+class Faults(Base):
+    def test_the_faults_of_the_source_are_said(self):
+        doc = source([line("T1", "T"), line("T1", "T"), line("T2", "Z"), line("T3", "T", "splendid", **{"with": ["T9"]}), {"id": "T4", "parent": "T", "state": "nothing", "text": ""}],
+                     the_owner_said=[{"on": "2026-12-13", "says": "everything works together", "lines": []}, {"on": "2026-12-13", "says": "a checklist", "lines": ["T8"]}],
+                     ties_that_hold=[{"between": ["T1", "T7"], "what_made_it": "x"}], documents=[{"file": "A.md", "lines": ["T6"]}])
+        _, faults, _, _ = self.read(doc)
+        said = " | ".join(faults)
+        for part in ("no id of its own: 'T1'", "T2 hangs under 'Z'", "T3 has a state the list does not know", "T3 is tied to 'T9'", "T4 says nothing", "is carried by no line", "points at 'T8'", "names 'T7'", "A.md points at 'T6'"):
+            self.assertIn(part, said)
+
+
+class Run(Base):
+    def test_a_run_writes_the_file_for_agents_and_the_file_for_readers_and_keeps_its_own_history(self):
+        doc = source([line("L0", "L"), line("L0.1", "L0", "nothing", "The best teacher", **{"with": ["T1"]}), line("T1", "T", "partial", not_understood=["how is the best known?"])],
+                     ties_that_do_not_fit=[{"between": ["L0.1", "T1"], "why": "best by whose judgement", "found": "2026-12-13"}], the_owner_said=[{"on": "2026-12-13", "says": "the best teacher", "lines": ["L0.1"]}])
+        root = self.folder(**{"pipeline_state/checklist.json": doc})
+        rec = C.run(root)
+        self.assertEqual((rec["errors"], rec["counters"]["lines"], rec["counters"]["ties_that_do_not_fit"], rec["counters"]["questions_nobody_has_answered"]), ([], 3, 1, 1))
+        with open(os.path.join(root, "public", "catalog", "checklist.json"), encoding="utf-8") as fh:
+            out = json.load(fh)
+        self.assertEqual((out["contract"], len(out["lines"]), out["the_product"]["parts"][0]["rests_on"], out["picture"]["grew_by"]), ("da_checklist_v1", 3, 1, None))
+        with open(os.path.join(root, "CHECKLIST.md"), encoding="utf-8") as fh:
+            text = fh.read()
+        for part in ("## Where the ties do not fit (1)", "best by whose judgement", "- [~] **T1** the line T1", "  - ? how is the best known?", "## What the owner said"):
+            self.assertIn(part, text)
+        with open(os.path.join(root, "pipeline_state", "checklist_state.json"), encoding="utf-8") as fh:
+            self.assertEqual([h["lines"] for h in json.load(fh)["history"]], [3])
+        before = os.path.getmtime(os.path.join(root, "CHECKLIST.md"))
+        C.run(root)                                                                                    # nothing changed: nothing is written again
+        self.assertEqual(os.path.getmtime(os.path.join(root, "CHECKLIST.md")), before)
+
+    def test_a_night_with_no_list_does_not_fail(self):
+        rec = C.run(self.folder())
+        self.assertEqual((rec["errors"], "no checklist is kept yet" in rec["notes"][0]), ([], True))
+
+
+class TheRealList(Base):
+    """The list this repository keeps: it is closed, it has no fault, and every line leads to the launch."""
+
+    def setUp(self):
+        path = os.path.join(ROOT, *C.SOURCE)
+        if not os.path.exists(path):
+            self.skipTest("no checklist is kept here")
+        with open(path, encoding="utf-8") as fh:
+            self.doc = json.load(fh)
+        self.lines, self.faults, self.pic, self.detail = self.read(self.doc, ROOT)
+
+    def test_the_source_has_no_fault(self):
+        self.assertEqual(self.faults, [])
+
+    def test_whatever_a_session_adds_to_the_machine_or_to_the_records_has_a_line(self):
+        for kind in C.CLOSED_BY_SESSIONS + ("document",):
+            self.assertEqual(self.detail["missing"].get(kind, []), [], "the checklist has no line for these (%s): add one to pipeline_state/checklist.json" % kind)
+        gone = [i for i, l in self.lines.items() if l.get("broken") and l["bound"]["kind"] in C.CLOSED_BY_SESSIONS]
+        self.assertEqual(gone, [], "these lines are bound to something that is gone: say on the line what became of it")
+
+    def test_every_line_leads_to_the_launch(self):
+        self.assertEqual(self.detail["unreached"], [], "these lines serve no part of the product and no condition of the gate: tie each, or say why it is on the list")
+        self.assertEqual(len(self.detail["parts"]), 4)
+        for part in self.detail["parts"] + self.detail["gate"]:
+            self.assertGreater(part["rests_on"], 0, "%s rests on nothing" % part["id"])
+
+    def test_everything_the_owner_said_is_carried_by_a_line_and_the_protocol_is_there(self):
+        self.assertGreaterEqual(len(self.doc["the_owner_said"]), 100)
+        self.assertTrue(all(s.get("lines") and s.get("on") for s in self.doc["the_owner_said"]))
+        self.assertGreaterEqual(len(self.doc["how_to_use"]), 8)
+        self.assertGreaterEqual(len(self.doc["ties_that_do_not_fit"]), 18)

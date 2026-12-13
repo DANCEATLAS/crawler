@@ -1,0 +1,691 @@
+"""The checklist (13 December 2026).
+
+The owner, 13 December: every element that BDF and Dance Atlas depend on stands on one list that grows from within. When he
+asks where things stand, the list is read first, all of it; what does not yet work by itself, or together with the rest, is
+what the answer is made of. The ties between the lines are the work: everything is built toward the product he defined that
+day (the best teacher, with the widest knowledge, fitted to each person, in a product people want to keep using).
+
+The list is kept by hand in pipeline_state/checklist.json by every AI that works here. This stage cannot think; it does what
+a machine can do for such a list every night:
+
+  1. fills the figure of every line that is bound to something the machine counts (an element of the board, a gap of the
+     register, a line of the drill, a point of the music card, a need of the person, a stage, a topic of the research, a
+     practice of the teachers, a rule or an open item of the ledger, a chair of the red team, a workflow);
+  2. checks that the list is closed: whatever exists in those places, and every document of the repository, has a line.
+     What has none is said;
+  3. says what a session left undone: lines never gone over, lines gone over long ago, lines that are still one line, lines
+     that say nothing of what is not understood;
+  4. reads the ties: a tie holds only when it is written down with what made it hold; a tie may be written as one that does
+     not fit; every other tie is open, however good its two ends look;
+  5. says what each of the four parts of the product rests on, and which lines no part of the launch reaches;
+  6. says which forecasts have come due;
+  7. keeps the history of the list's own size: a list that stopped growing is the failure this stage exists to show.
+
+It writes public/catalog/checklist.json (for any agent) and CHECKLIST.md at the root (for whoever reads). It never changes
+the source, asks no model and costs nothing.
+"""
+import glob
+import json
+import os
+import re
+from collections import Counter, OrderedDict
+
+from .near import save_if_changed
+
+CONTRACT = "da_checklist_v1"
+SOURCE = ("pipeline_state", "checklist.json")
+WORKS, PARTLY, NOT = ("nightly", "proven", "kept"), ("partial",), ("unknown", "nothing", "paper", "gap")
+STATES = WORKS + PARTLY + NOT
+MARK = dict([(s, "x") for s in WORKS] + [(s, "~") for s in PARTLY] + [(s, " ") for s in NOT])
+FOLD_AFTER = 9                                           # in CHECKLIST.md a longer run of machine-counted lines of one kind under one parent is written as one line
+STALE_AFTER = 30                                         # days after which a line gone over is to be gone over again
+LEVEL = {0: "nothing", 1: "paper", 2: "partial", 3: "nightly", 4: "proven", 5: "proven"}
+THE_PRODUCT, THE_GATE = "L0", "L1"
+CLOSED_BY_SESSIONS = ("board", "hole", "drill", "card", "need", "stage", "topic", "ledger", "chair", "workflow")      # a session adds to these, so a session adds the line
+
+
+def plain(key):
+    return str(key).replace("_", " ")
+
+
+def natural(id_):
+    return [(0, int(p)) if p.isdigit() else (1, p) for p in re.split(r"[.]", id_)]
+
+
+def days_between(a, b):
+    from datetime import date
+    try:
+        return (date.fromisoformat(b[:10]) - date.fromisoformat(a[:10])).days
+    except Exception:
+        return None
+
+
+def jread(path, default=None):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:
+        return default
+
+
+def ledger_blocks(text):
+    """The ledger's numbered lines, by the block they stand in: its standing rules, what takes months, the open work."""
+    out = OrderedDict()
+    for title, name in (("Rules that bind", "rule"), ("What takes months", "months"), ("Open, in order", "open")):
+        if "\n## " + title not in text:
+            continue
+        block = text.split("\n## " + title, 1)[1].split("\n## ", 1)[0]
+        for n, head in re.findall(r"^(\d+)\. \*\*(.+?)\*\*", block, re.M):
+            out["%s %s" % (name, n)] = head.strip().rstrip(".:")
+    return out
+
+
+class World:
+    """Everything the machine counts that a line may be bound to, read once."""
+
+    def __init__(self, root="."):
+        cat, st = os.path.join(root, "public", "catalog"), os.path.join(root, "pipeline_state")
+        self.root = root
+        self.board = OrderedDict((e["id"], e) for a in (jread(os.path.join(st, "vision_status.json"), {}) or {}).get("areas") or [] for e in a.get("elements") or [])
+        self.hole = OrderedDict()
+        try:
+            from .redteam import known
+            for g in known(root):
+                hid, _, title = g.partition(". ")
+                self.hole[hid] = title.strip()
+        except Exception:
+            pass
+        self.drill = OrderedDict((l["id"], l) for l in (jread(os.path.join(cat, "experience.json"), {}) or {}).get("lines") or [])
+        self.card = (jread(os.path.join(cat, "music_cards.json"), {}) or {}).get("points") or {}
+        person = jread(os.path.join(cat, "person.json"), {}) or {}
+        self.need = OrderedDict(list((person.get("needs") or {}).items()) + list((person.get("nothing_answers") or {}).items()))
+        self.unanswered = set(person.get("nothing_answers") or {})
+        self.stage = {}
+        for r in jread(os.path.join(st, "runs.json"), []) or []:
+            if isinstance(r, dict) and r.get("stage"):
+                self.stage[r["stage"]] = r
+        self.topic = {}
+        for f in glob.glob(os.path.join(root, "pedagogy", "science", "*.json")):
+            note = jread(f, {}) or {}
+            self.topic[note.get("key") or os.path.basename(f)[:-5]] = note
+        self.practice = OrderedDict((p["tag"], p) for p in (jread(os.path.join(root, "pedagogy", "bdf_system.json"), {}) or {}).get("practices") or [] if p.get("tag"))
+        try:
+            with open(os.path.join(root, "LEDGER.md"), encoding="utf-8") as fh:
+                self.ledger = ledger_blocks(fh.read())
+        except Exception:
+            self.ledger = OrderedDict()
+        red = jread(os.path.join(st, "redteam.json"), {}) or {}
+        self.sat = red.get("sat") or {}
+        self.candidates = red.get("candidates") or []
+        self.judged = jread(os.path.join(st, "redteam_judged.json"), {}) or {}
+        self.workflow = OrderedDict()
+        for f in sorted(glob.glob(os.path.join(root, ".github", "workflows", "*.yml"))):
+            try:
+                with open(f, encoding="utf-8") as fh:
+                    crons = re.findall(r"cron:\s*[\"']([^\"']+)[\"']", fh.read())
+            except Exception:
+                crons = []
+            self.workflow[os.path.basename(f)[:-4]] = crons
+        self.documents = sorted(os.path.basename(f) for f in glob.glob(os.path.join(root, "*.md")) if os.path.basename(f) != "CHECKLIST.md")      # the list's own readable copy is not a document to cover
+
+    def everything(self, kind):
+        """Every reference of one kind that exists now: the list must have a line for each."""
+        if kind == "stage":
+            try:
+                from .run import DAILY
+                return list(DAILY)
+            except Exception:
+                return sorted(self.stage)
+        if kind == "topic":
+            try:
+                from .teaching import SCIENCE
+                return [t[0] for t in SCIENCE]
+            except Exception:
+                return sorted(self.topic)
+        if kind == "chair":
+            try:
+                from .redteam import CHAIRS
+                return [c[0] for c in CHAIRS]
+            except Exception:
+                return sorted(self.sat)
+        if kind == "drill" and not self.drill:
+            try:
+                from .experience import LINES
+                return [l[0] for l in LINES]
+            except Exception:
+                return []
+        if kind == "need" and not self.need:
+            try:
+                from .person import NEEDS, NO_READER
+                return list(NEEDS) + list(NO_READER)
+            except Exception:
+                return []
+        if kind == "card" and not self.card:
+            try:
+                from .teaching_music import PARTS
+                return [k for keys in PARTS.values() for k in keys]
+            except Exception:
+                return []
+        return list(getattr(self, kind, {}) or {})
+
+    def resolve(self, kind, ref):
+        """(what the line says, its state, its figure) for a bound line; None when what it is bound to is gone."""
+        if kind == "board":
+            e = self.board.get(ref)
+            return e and (e.get("en") or plain(ref), LEVEL.get(e.get("level"), "unknown"), "the board: level %s; %s" % (e.get("level"), e.get("fact") or "no fact written"))
+        if kind == "hole":
+            return (self.hole[ref], "gap", "a named gap of the register (VULNERABILITIES.md, %s)" % ref) if ref in self.hole else None
+        if kind == "drill":
+            l = self.drill.get(ref)
+            if not l:
+                return (("The mentor: " + plain(ref)), "unknown", "the drill has not counted it yet") if ref in self.everything("drill") else None
+            have, of, lib = l.get("have") or 0, l.get("of") or 0, l.get("in_the_library") or {}
+            state = "nothing" if not have or l.get("state") == "not made yet" else "nightly" if of and have >= of else "partial"
+            figure = "%d of %d dances on the starting line; %d of %d that may be taught" % (have, of, lib.get("have") or 0, lib.get("of") or 0)
+            return "The mentor " + (l.get("the_mentor") or plain(ref)), state, figure + ("; waits for " + l["waits_for"] if l.get("waits_for") else "")
+        if kind == "card":
+            c = self.card.get(ref)
+            if not c:
+                return (("The music card: " + plain(ref)), "unknown", "not counted yet") if ref in self.everything("card") else None
+            held, one, missing = c.get("held") or 0, c.get("one_witness") or 0, c.get("missing") or 0
+            state = "nothing" if not held else "nightly" if not one and not missing else "partial"
+            return "The music card: %s" % plain(ref), state, "held for %d dances, one witness for %d, missing for %d" % (held, one, missing)
+        if kind == "need":
+            n = self.need.get(ref)
+            if not n:
+                return (("A person asks for: " + plain(ref)), "unknown", "not read yet") if ref in self.everything("need") else None
+            if ref in self.unanswered:
+                return "A person asks for: %s" % (n.get("a_person_asks") or plain(ref)), "nothing", "nothing reads it; what would answer it: %s" % (n.get("what_would_answer_it") or "not written")
+            held, one = n.get("dances_held") or 0, n.get("dances_with_one_witness") or 0
+            return ("A person asks for: %s (%s)" % (plain(ref), n.get("says") or ""), "partial" if held else "nothing",
+                    "held for %d dances; one witness for %d%s" % (held, one, "" if n.get("a_second_witness_is_possible", True) else "; no second witness can exist yet"))
+        if kind == "stage":
+            r = self.stage.get(ref)
+            if not r:
+                return (("The night's stage: " + ref), "unknown", "no run of it is in the record") if ref in self.everything("stage") else None
+            errors = len(r.get("errors") or [])
+            return "The night's stage: " + ref, "partial" if errors else "nightly", "last ran %s; %s" % ((r.get("finished") or r.get("started") or "")[:10], "%d errors" % errors if errors else "no error")
+        if kind == "topic":
+            if ref not in self.everything("topic"):
+                return None
+            note = self.topic.get(ref)
+            if not note:
+                return "The science of learning movement: " + plain(ref), "nothing", "no note of it yet"
+            findings = note.get("findings")
+            n = len(findings) if isinstance(findings, list) else int(findings or 0)
+            return "The science of learning movement: " + plain(ref), "partial" if n else "nothing", "%d findings with checked quotes; a machine's reading, tested on no learner" % n
+        if kind == "practice":
+            p = self.practice.get(ref)
+            return p and ("The teachers' practice: %s" % (p.get("meaning") or plain(ref)), "partial", "%s lessons, %s teachers; a machine's reading, tested on no learner" % (p.get("lessons", 0), p.get("teachers", 0)))
+        if kind == "ledger":
+            if ref not in self.ledger:
+                return None
+            block = ref.split(" ")[0]
+            if block == "rule":
+                return "The ledger's rule %s: %s" % (ref.split(" ")[1], self.ledger[ref]), "unknown", "a standing rule; nothing checks that it is kept"
+            return ("%s: %s" % ("What takes months" if block == "months" else "Open work %s" % ref.split(" ")[1], self.ledger[ref]), "gap", "LEDGER.md, %s" % ("what takes months" if block == "months" else "open, in order"))
+        if kind == "chair":
+            if ref not in self.everything("chair"):
+                return None
+            named = sum(1 for c in self.candidates if any((n.get("chair") if isinstance(n, dict) else n) == ref for n in c.get("named_by") or []))
+            sat = int(self.sat.get(ref) or 0)
+            return "The red team's chair: " + plain(ref), "partial" if sat else "nothing", "sat %d times; named %d candidates" % (sat, named)
+        if kind == "workflow":
+            if ref not in self.workflow:
+                return None
+            crons = self.workflow[ref]
+            return "The workflow " + ref, "unknown", ("on a schedule (%s); the machine cannot see from inside whether it ran" % ", ".join(crons)) if crons else "started by hand only"
+        return None
+
+
+def read_lines(doc, world):
+    """Every line of the source with its text, state and figure filled; the faults of the source itself."""
+    faults, lines = [], OrderedDict()
+    domains = [d["id"] for d in doc.get("domains") or []]
+    for item in doc.get("items") or []:
+        id_ = item.get("id")
+        if not id_ or id_ in lines or id_ in domains:
+            faults.append("a line with no id of its own: %r" % (id_,))
+            continue
+        line = {"id": id_, "parent": item.get("parent"), "added": item.get("added"), "examined": item.get("examined"), "not_understood": list(item.get("not_understood") or []), "with": list(item.get("with") or [])}
+        bound = item.get("bound")
+        if bound:
+            got = world.resolve(bound.get("kind"), bound.get("ref"))
+            line["bound"] = dict(bound)
+            if got:
+                line["text"], line["state"], line["figure"] = got
+            else:
+                line["text"], line["state"], line["broken"] = item.get("text") or "%s %s" % (bound.get("kind"), bound.get("ref")), "unknown", True
+        else:
+            line["text"], line["state"] = item.get("text") or "", item.get("state") or "unknown"
+            if line["state"] not in STATES:
+                faults.append("%s has a state the list does not know: %r" % (id_, line["state"]))
+                line["state"] = "unknown"
+            if not line["text"]:
+                faults.append("%s says nothing" % id_)
+        if item.get("forecast"):
+            line["forecast"] = dict(item["forecast"])
+        lines[id_] = line
+    for id_, line in lines.items():
+        if line["parent"] not in lines and line["parent"] not in domains:
+            faults.append("%s hangs under %r, which is not on the list" % (id_, line["parent"]))
+        for w in line["with"]:
+            if w not in lines:
+                faults.append("%s is tied to %r, which is not on the list" % (id_, w))
+        seen, at = set(), id_
+        while at in lines and at not in seen:
+            seen.add(at)
+            at = lines[at]["parent"]
+        line["domain"] = at if at in domains else None
+        line["depth"] = len(seen)
+    for name in ("ties_that_hold", "ties_that_do_not_fit"):
+        for t in doc.get(name) or []:
+            for id_ in t.get("between") or []:
+                if id_ not in lines:
+                    faults.append("%s names %r, which is not on the list" % (name, id_))
+    for said in doc.get("the_owner_said") or []:
+        for id_ in said.get("lines") or []:
+            if id_ not in lines and id_ not in domains:
+                faults.append("what the owner said on %s points at %r, which is not on the list" % (said.get("on"), id_))
+        if not said.get("lines"):
+            faults.append("what the owner said on %s is carried by no line: %s" % (said.get("on"), (said.get("says") or "")[:60]))
+    for d in (doc.get("documents") or []) + (doc.get("outside_the_repository") or []):
+        for id_ in d.get("lines") or []:
+            if id_ not in lines and id_ not in domains:
+                faults.append("the document %s points at %r, which is not on the list" % (d.get("file") or d.get("what"), id_))
+    return lines, faults
+
+
+def children_of(lines):
+    kids = {}
+    for id_, line in lines.items():
+        kids.setdefault(line["parent"], []).append(id_)
+    for k in kids:
+        kids[k].sort(key=lambda i: (1 if "bound" in lines[i] else 0, (lines[i].get("bound") or {}).get("kind", ""), natural(i)))
+    return kids
+
+
+def under(id_, kids):
+    out, stack = [], list(kids.get(id_) or [])
+    while stack:
+        at = stack.pop()
+        out.append(at)
+        stack.extend(kids.get(at) or [])
+    return out
+
+
+def not_on_the_list(doc, world, lines):
+    """What exists and has no line: the list is closed only when this is empty."""
+    bound = {}
+    for line in lines.values():
+        b = line.get("bound")
+        if b:
+            bound.setdefault(b["kind"], set()).add(b["ref"])
+    out = OrderedDict()
+    for kind in CLOSED_BY_SESSIONS + ("practice",):
+        missing = [r for r in world.everything(kind) if r not in bound.get(kind, ())]
+        if missing:
+            out[kind] = missing
+    named = {d.get("file") for d in doc.get("documents") or []}
+    missing = [f for f in world.documents if f not in named]
+    if missing:
+        out["document"] = missing
+    return out
+
+
+def ties(doc, lines):
+    declared = OrderedDict()
+    for id_, line in lines.items():
+        for w in line["with"]:
+            if w in lines and w != id_:
+                declared.setdefault(frozenset((id_, w)), (id_, w))
+    hold = OrderedDict((frozenset(t["between"]), t) for t in doc.get("ties_that_hold") or [] if len(t.get("between") or []) == 2)
+    unfit = OrderedDict((frozenset(t["between"]), t) for t in doc.get("ties_that_do_not_fit") or [] if len(t.get("between") or []) == 2)
+    open_ = [pair for key, pair in declared.items() if key not in hold and key not in unfit]
+    tied = set(i for key in list(declared) + list(hold) + list(unfit) for i in key)
+    ahead = []
+    for a, b in open_:
+        for x, y in ((a, b), (b, a)):
+            if lines[x]["state"] in WORKS + PARTLY and lines[y]["state"] in NOT:
+                ahead.append({"line": x, "state": lines[x]["state"], "waits_for": y, "whose_state_is": lines[y]["state"]})
+    return {"declared": len(set(declared) | set(hold) | set(unfit)), "hold": list(hold.values()), "do_not_fit": list(unfit.values()), "open": open_, "ahead_of_their_partner": ahead, "tied": tied}
+
+
+def rests_on(id_, lines, kids):
+    """What a part of the product rests on: the lines it is tied to, and everything under them."""
+    out = []
+    for w in lines[id_]["with"]:
+        if w in lines:
+            for x in [w] + under(w, kids):
+                if x not in out:
+                    out.append(x)
+    return out
+
+
+def picture(doc, lines, world, day, history):
+    kids = children_of(lines)
+    t = ties(doc, lines)
+    hand = [l for l in lines.values() if "bound" not in l]
+    states = Counter(l["state"] for l in lines.values())
+    never = [i for i, l in lines.items() if not l.get("examined")]
+    stale = [i for i, l in lines.items() if l.get("examined") and (days_between(l["examined"], day) or 0) > STALE_AFTER]
+    one_line = [l["id"] for l in hand if not kids.get(l["id"]) and l["state"] not in WORKS and "forecast" not in l]
+    silent = [l["id"] for l in hand if not kids.get(l["id"]) and l["state"] not in WORKS and not l["not_understood"] and "forecast" not in l]
+    alone = [l["id"] for l in hand if l["id"] not in t["tied"]]
+    reached = set()
+    for start in [i for i, l in lines.items() if l["domain"] == "L"]:                # the launch leads to a line through a tie from any line of the launch, and to everything under that line
+        reached.update(rests_on(start, lines, kids))
+    unreached = [i for i in lines if i not in reached and lines[i]["domain"] != "L"]
+
+    def stands(part):
+        rest = [i for i in rests_on(part, lines, kids) if lines[i]["domain"] != "L"]
+        count = Counter("works" if lines[i]["state"] in WORKS else "partly" if lines[i]["state"] in PARTLY else "not" for i in rest)
+        hand_rest = [i for i in rest if "bound" not in lines[i]]
+        return {"id": part, "says": lines[part]["text"], "state": lines[part]["state"], "rests_on": len(rest), "work": count["works"], "partly": count["partly"], "do_not": count["not"],
+                "by_hand": len(hand_rest), "by_hand_that_do_not_work": sum(1 for i in hand_rest if lines[i]["state"] in NOT), "questions": sum(len(lines[i]["not_understood"]) for i in rest),
+                "weakest": [i for i in hand_rest if lines[i]["state"] in ("unknown", "nothing")][:14]}
+
+    parts = [stands(part) for part in kids.get(THE_PRODUCT) or []]
+    gate = [stands(part) for part in kids.get(THE_GATE) or []]
+    domains = []
+    for d in doc.get("domains") or []:
+        mine = [l for l in lines.values() if l["domain"] == d["id"]]
+        count = Counter("works" if l["state"] in WORKS else "partly" if l["state"] in PARTLY else "not" for l in mine)
+        domains.append({"id": d["id"], "name": d["name"], "he": d.get("he"), "why": d.get("why"), "lines": len(mine), "by_hand": sum(1 for l in mine if "bound" not in l), "work": count["works"], "partly": count["partly"],
+                        "do_not": count["not"], "questions": sum(len(l["not_understood"]) for l in mine), "share_that_does_not_work": round(count["not"] / len(mine), 2) if mine else None,
+                        "not_reached_from_the_launch": sum(1 for i in unreached if lines[i]["domain"] == d["id"])})
+    forecasts = []
+    for l in lines.values():
+        f = l.get("forecast")
+        if f:
+            forecasts.append({"id": l["id"], "says": l["text"], "by": f.get("by"), "probability": f.get("probability"), "made": f.get("made"), "basis": f.get("basis"), "came_true": f.get("came_true"),
+                              "due": bool(f.get("by") and f["by"] <= day and f.get("came_true") is None)})
+    forecasts.sort(key=lambda f: f.get("by") or "")
+    missing = not_on_the_list(doc, world, lines)
+    docs = doc.get("documents") or []
+    waiting = [c.get("id") for c in world.candidates if c.get("id") not in world.judged]
+    now = {"lines": len(lines), "by_hand": len(hand), "questions": sum(len(l["not_understood"]) for l in lines.values()), "ties": t["declared"], "hold": len(t["hold"]), "do_not_fit": len(t["do_not_fit"]),
+           "the_owner_said": len(doc.get("the_owner_said") or [])}
+    past = [h for h in history if h.get("day") != day]
+    before = past[-1] if past else None
+    grew_on = None
+    for a, b in zip(history, history[1:]):
+        if b.get("lines", 0) > a.get("lines", 0):
+            grew_on = b.get("day")
+    if history and history[-1].get("day") == day and before and history[-1].get("lines", 0) > before.get("lines", 0):
+        grew_on = day
+    out = OrderedDict()
+    out["lines"] = len(lines)
+    out["written_by_hand"] = len(hand)
+    out["counted_by_the_machine"] = len(lines) - len(hand)
+    out["by_state"] = OrderedDict((s, states.get(s, 0)) for s in STATES)
+    out["work"], out["partly"], out["do_not_work"] = sum(states[s] for s in WORKS), sum(states[s] for s in PARTLY), sum(states[s] for s in NOT)
+    out["questions_nobody_has_answered"] = now["questions"]
+    out["never_gone_over_by_a_session"] = len(never)
+    out["gone_over_more_than_%d_days_ago" % STALE_AFTER] = len(stale)
+    out["still_one_line"] = len(one_line)
+    out["say_nothing_of_what_is_not_understood"] = len(silent)
+    out["ties"] = OrderedDict((("declared", t["declared"]), ("hold_with_what_made_them_hold", len(t["hold"])), ("do_not_fit", len(t["do_not_fit"])), ("open", len(t["open"])),
+                               ("a_line_ahead_of_the_line_it_needs", len(t["ahead_of_their_partner"])), ("lines_by_hand_tied_to_nothing", len(alone))))
+    out["not_reached_from_the_launch"] = len(unreached)
+    out["forecasts"] = OrderedDict((("made", len(forecasts)), ("due", sum(1 for f in forecasts if f["due"])), ("next_due", next((f["by"] for f in forecasts if f["came_true"] is None and not f["due"]), None))))
+    out["what_the_owner_said"] = now["the_owner_said"]
+    out["documents"] = OrderedDict((("in_the_repository", len(world.documents)), ("read_for_this_list", sum(1 for d in docs if d.get("read_for_this_list") is True)),
+                                    ("never_read_for_this_list", sum(1 for d in docs if d.get("read_for_this_list") is False)), ("made_by_the_machine", sum(1 for d in docs if d.get("made_by_the_machine"))),
+                                    ("outside_the_repository_never_read", sum(1 for d in doc.get("outside_the_repository") or [] if d.get("read_for_this_list") is False))))
+    out["not_on_the_list"] = OrderedDict((k, len(v)) for k, v in missing.items())
+    out["bound_to_something_that_is_gone"] = sum(1 for l in lines.values() if l.get("broken"))
+    out["red_team_candidates_waiting_for_a_judgement"] = len(waiting)
+    out["grew_by"] = (now["lines"] - before["lines"]) if before else None
+    out["since"] = before["day"] if before else None
+    out["last_grew_on"] = grew_on
+    out["days_since_it_grew"] = days_between(grew_on, day) if grew_on else None
+    detail = {"parts": parts, "gate": gate, "domains": domains, "forecasts": forecasts, "missing": missing, "ties": t, "never": never, "stale": stale, "one_line": one_line, "silent": silent, "alone": alone, "unreached": unreached,
+              "waiting": waiting, "now": now}
+    return out, detail
+
+
+def box(line):
+    return "[%s]" % MARK.get(line["state"], " ")
+
+
+def markdown(doc, lines, pic, detail, faults, day):
+    kids = children_of(lines)
+    w = []
+    add = w.append
+    add("# The checklist")
+    add("")
+    add("*Written by the machine on %s from `pipeline_state/checklist.json`. Do not edit this file: add to the source, and the night writes this again.*" % day)
+    add("")
+    add(doc.get("what_this_is") or "")
+    add("")
+    add("## How to use it (rule 14 of the ledger)")
+    add("")
+    for n, step in enumerate(doc.get("how_to_use") or [], 1):
+        add("%d. %s" % (n, step))
+    add("")
+    add("## The product, as the owner defined it")
+    add("")
+    if THE_PRODUCT in lines:
+        add("**%s**" % lines[THE_PRODUCT]["text"])
+        add("")
+        for title, rows in (("Part of the product", detail["parts"]), ("Condition of the launch gate", detail["gate"])):
+            add("| %s | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |" % title)
+            add("| --- | --- | --- | --- | --- | --- | --- |")
+            for p in rows:
+                add("| **%s** %s | %d lines | %d | %d | %d | %d | %s |" % (p["id"], p["says"], p["rests_on"], p["do_not"], p["partly"], p["work"], p["questions"], ", ".join(p["weakest"]) or ("nothing is tied to it" if not p["rests_on"] else "none")))
+            add("")
+    add("## The picture on %s" % day)
+    add("")
+    add("- **%d lines**: %d written by hand, %d counted by the machine. %s" % (pic["lines"], pic["written_by_hand"], pic["counted_by_the_machine"],
+        ("The list grew by %d since %s." % (pic["grew_by"], pic["since"])) if pic["grew_by"] else "The list has not grown since %s." % pic["since"] if pic["since"] else "This is its first count."))
+    add("- **%d do not work, %d work in part, %d work.** By state: %s." % (pic["do_not_work"], pic["partly"], pic["work"], ", ".join("%s %d" % (s, n) for s, n in pic["by_state"].items() if n)))
+    add("- **%d questions nobody has answered** are written on the lines." % pic["questions_nobody_has_answered"])
+    t = pic["ties"]
+    add("- **Ties: %d declared. %d hold, with what made them hold. %d do not fit. %d are open.** In %d of the open ones a line is ahead of the line it needs. %d lines written by hand are tied to nothing." %
+        (t["declared"], t["hold_with_what_made_them_hold"], t["do_not_fit"], t["open"], t["a_line_ahead_of_the_line_it_needs"], t["lines_by_hand_tied_to_nothing"]))
+    if pic["not_reached_from_the_launch"]:
+        add("- **%d lines are reached by no line of the launch**: nothing says which part of the product or which condition of the gate they serve.%s" % (pic["not_reached_from_the_launch"],
+            " They are: %s." % ", ".join(detail["unreached"][:40]) if len(detail["unreached"]) <= 40 else ""))
+    else:
+        add("- **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.")
+    add("- **%d lines were never gone over by a session**; %d were gone over more than %d days ago; %d are still one line; %d say nothing of what is not understood." %
+        (pic["never_gone_over_by_a_session"], pic["gone_over_more_than_%d_days_ago" % STALE_AFTER], STALE_AFTER, pic["still_one_line"], pic["say_nothing_of_what_is_not_understood"]))
+    d = pic["documents"]
+    add("- **Documents: %d in the repository; %d read for this list, %d never read for it, %d made by the machine.** Outside the repository %d were never read for it." %
+        (d["in_the_repository"], d["read_for_this_list"], d["never_read_for_this_list"], d["made_by_the_machine"], d["outside_the_repository_never_read"]))
+    f = pic["forecasts"]
+    add("- **Forecasts: %d made, %d due.**%s" % (f["made"], f["due"], " The next comes due on %s." % f["next_due"] if f["next_due"] else ""))
+    add("- **The red team: %d candidates wait for a judgement.**" % pic["red_team_candidates_waiting_for_a_judgement"])
+    if pic["not_on_the_list"]:
+        add("- **Not on the list** (the list is not closed): " + "; ".join("%s: %s" % (plain(k), ", ".join(map(str, detail["missing"][k][:12])) + (" and %d more" % (len(detail["missing"][k]) - 12) if len(detail["missing"][k]) > 12 else ""))
+                                                                              for k in pic["not_on_the_list"]) + ".")
+    else:
+        add("- **Nothing the machine counts and no document of the repository is missing from the list.** What was said and never written down cannot be checked this way.")
+    if pic["bound_to_something_that_is_gone"]:
+        add("- **%d lines are bound to something that is gone:** %s." % (pic["bound_to_something_that_is_gone"], ", ".join(i for i, l in lines.items() if l.get("broken"))))
+    if faults:
+        add("- **The source has %d faults:** %s" % (len(faults), "; ".join(faults[:20])))
+    add("")
+    add("### The domains, weakest first")
+    add("")
+    add("| Domain | Lines | By hand | Do not work | Partly | Work | Questions | Not reached from the launch |")
+    add("| --- | --- | --- | --- | --- | --- | --- | --- |")
+    for dm in sorted(detail["domains"], key=lambda x: (-(x["share_that_does_not_work"] or 0), x["id"])):
+        add("| **%s** %s | %d | %d | %d (%d%%) | %d | %d | %d | %d |" % (dm["id"], dm["name"], dm["lines"], dm["by_hand"], dm["do_not"], round(100 * (dm["share_that_does_not_work"] or 0)), dm["partly"], dm["work"], dm["questions"],
+                                                                     dm["not_reached_from_the_launch"]))
+    add("")
+    add("## Where the ties do not fit (%d)" % len(detail["ties"]["do_not_fit"]))
+    add("")
+    for tie in detail["ties"]["do_not_fit"]:
+        a, b = tie["between"]
+        add("- **%s ↔ %s.** %s *(%s: %s. %s: %s. Found %s.)*" % (a, b, tie.get("why") or "", a, lines[a]["text"], b, lines[b]["text"], tie.get("found") or ""))
+    add("")
+    add("## Ties that hold, and what made them hold (%d)" % len(detail["ties"]["hold"]))
+    add("")
+    for tie in detail["ties"]["hold"]:
+        a, b = tie["between"]
+        add("- **%s ↔ %s.** %s *(since %s)*" % (a, b, tie.get("what_made_it") or "", tie.get("since") or ""))
+    add("")
+    add("Every other tie is open: %d of them. A tie is not taken to hold because both of its ends look well." % len(detail["ties"]["open"]))
+    add("")
+    if detail["ties"]["ahead_of_their_partner"]:
+        add("### A line ahead of the line it needs (%d)" % len(detail["ties"]["ahead_of_their_partner"]))
+        add("")
+        for x in detail["ties"]["ahead_of_their_partner"]:
+            add("- **%s** (%s) needs **%s** (%s): %s ← %s" % (x["line"], x["state"], x["waits_for"], x["whose_state_is"], lines[x["line"]]["text"], lines[x["waits_for"]]["text"]))
+        add("")
+    add("## Forecasts")
+    add("")
+    add("| Line | By | Chance | What is forecast | Came true |")
+    add("| --- | --- | --- | --- | --- |")
+    for fc in detail["forecasts"]:
+        add("| %s | %s | %s | %s | %s |" % (fc["id"], fc["by"], ("%d%%" % round(100 * fc["probability"])) if fc.get("probability") is not None else "", fc["says"],
+                                         "**due: to be scored**" if fc["due"] else "not yet due" if fc["came_true"] is None else "yes" if fc["came_true"] else "no"))
+    add("")
+    add("## The documents")
+    add("")
+    for dd in doc.get("documents") or []:
+        how = "made by the machine" if dd.get("made_by_the_machine") else "read for this list" if dd.get("read_for_this_list") else "**never read for this list**"
+        add("- `%s`: %s; carried by %s%s" % (dd["file"], how, ", ".join(dd.get("lines") or []), ". " + dd["note"] if dd.get("note") else ""))
+    for dd in doc.get("outside_the_repository") or []:
+        add("- %s, %s: %s; carried by %s%s" % (dd.get("where"), dd.get("what"), "read for this list" if dd.get("read_for_this_list") else "**never read for this list**", ", ".join(dd.get("lines") or []),
+                                                ". " + dd["note"] if dd.get("note") else ""))
+    add("")
+    add("## What the owner said, and the lines that carry it (%d)" % len(doc.get("the_owner_said") or []))
+    add("")
+    for said in doc.get("the_owner_said") or []:
+        add("- %s · %s → %s" % (said.get("on"), said.get("says"), ", ".join(said.get("lines") or [])))
+    add("")
+    add("## The lines")
+    add("")
+    add("`[x]` works (the machine makes it every night for all, or people confirmed it, or a rule that is kept) · `[~]` in part · `[ ]` does not work yet (nobody examined it, nothing exists, on paper only, or a named gap)")
+    add("")
+
+    def write(id_, depth):
+        line = lines[id_]
+        pad = "  " * depth
+        tail = " — *%s*" % line["state"] + ("; %s" % line["figure"] if line.get("figure") else "") + (" **(what it was bound to is gone)**" if line.get("broken") else "")
+        if line.get("forecast"):
+            tail += "; forecast for %s at %d%%" % (line["forecast"].get("by"), round(100 * (line["forecast"].get("probability") or 0)))
+        add("%s- %s **%s** %s%s" % (pad, box(line), id_, line["text"], tail))
+        for q in line["not_understood"]:
+            add("%s  - ? %s" % (pad, q))
+        if line["with"]:
+            add("%s  - with: %s" % (pad, ", ".join(line["with"])))
+        fold(kids.get(id_) or [], depth + 1)
+
+    def fold(children, depth):
+        """Lines written by hand in full; a long run of lines the machine counts, of one kind under one parent, as one line (each is whole in public/catalog/checklist.json)."""
+        runs = OrderedDict()
+        for kid in children:
+            runs.setdefault((lines[kid].get("bound") or {}).get("kind"), []).append(kid)
+        for kind, run_ in runs.items():
+            if kind is None or len(run_) <= FOLD_AFTER:
+                for kid in run_:
+                    write(kid, depth)
+                continue
+            count = Counter("x" if lines[i]["state"] in WORKS else "~" if lines[i]["state"] in PARTLY else " " for i in run_)
+            weak = [plain(lines[i]["bound"]["ref"]) for i in run_ if lines[i]["state"] in NOT]
+            add("%s- %d lines counted by the machine (%s): %d do not work, %d in part, %d work.%s" % ("  " * depth, len(run_), kind, count[" "], count["~"], count["x"],
+                (" Those that do not: %s." % "; ".join(weak[:60]) + (" and %d more." % (len(weak) - 60) if len(weak) > 60 else "")) if weak else ""))
+
+    by_domain = {dm["id"]: dm for dm in detail["domains"]}
+    for d0 in doc.get("domains") or []:
+        dm = by_domain.get(d0["id"]) or {}
+        add("### %s. %s" % (d0["id"], d0["name"]))
+        add("")
+        add("%s *%d lines: %d do not work, %d in part, %d work; %d questions.*" % (d0.get("why") or "", dm.get("lines", 0), dm.get("do_not", 0), dm.get("partly", 0), dm.get("work", 0), dm.get("questions", 0)))
+        add("")
+        fold(kids.get(d0["id"]) or [], 0)
+        add("")
+    return "\n".join(w).rstrip() + "\n"
+
+
+def run(root="."):
+    from .common import Report, today
+    rep = Report("checklist")
+    day = today()
+    doc = jread(os.path.join(root, *SOURCE))
+    cat = os.path.join(root, "public", "catalog")
+    if not isinstance(doc, dict) or not doc.get("items"):
+        rep.note("no checklist is kept yet (pipeline_state/checklist.json): nothing written")
+        return rep.finish()
+    world = World(root)
+    lines, faults = read_lines(doc, world)
+    state_path = os.path.join(root, "pipeline_state", "checklist_state.json")
+    state = jread(state_path, {}) or {}
+    history = list(state.get("history") or [])
+    _, first = picture(doc, lines, world, day, history)
+    entry = dict(first["now"], day=day)
+    if history and history[-1].get("day") == day:
+        history[-1] = entry
+    elif not history or {k: v for k, v in history[-1].items() if k != "day"} != first["now"]:
+        history.append(entry)
+    history = history[-400:]
+    pic, detail = picture(doc, lines, world, day, history)
+    if history != (state.get("history") or []):
+        os.makedirs(os.path.dirname(state_path), exist_ok=True)
+        with open(state_path, "w", encoding="utf-8") as fh:
+            json.dump({"history": history}, fh, ensure_ascii=False, indent=1)
+    t = detail["ties"]
+    out = OrderedDict()
+    out["contract"] = CONTRACT
+    out["what_this_is"] = doc.get("what_this_is")
+    out["how_to_use"] = doc.get("how_to_use")
+    out["states"] = doc.get("states")
+    out["the_product"] = {"says": lines[THE_PRODUCT]["text"] if THE_PRODUCT in lines else None, "parts": detail["parts"]}
+    out["the_launch_gate"] = {"says": lines[THE_GATE]["text"] if THE_GATE in lines else None, "conditions": detail["gate"]}
+    out["picture"] = pic
+    out["domains"] = sorted(detail["domains"], key=lambda x: (-(x["share_that_does_not_work"] or 0), x["id"]))
+    out["ties"] = {"that_do_not_fit": t["do_not_fit"], "that_hold": t["hold"], "open": [list(p) for p in t["open"]], "a_line_ahead_of_the_line_it_needs": t["ahead_of_their_partner"]}
+    out["forecasts"] = detail["forecasts"]
+    out["not_on_the_list"] = detail["missing"]
+    out["faults_of_the_source"] = faults
+    out["to_go_over"] = {"never_gone_over_by_a_session": len(detail["never"]), "still_one_line": detail["one_line"], "say_nothing_of_what_is_not_understood": detail["silent"], "tied_to_nothing": detail["alone"],
+                         "red_team_candidates_waiting": detail["waiting"]}
+    out["documents"] = {"in_the_repository": doc.get("documents"), "outside": doc.get("outside_the_repository")}
+    out["the_owner_said"] = doc.get("the_owner_said")
+    out["lines"] = [OrderedDict((k, l[k]) for k in ("id", "parent", "domain", "text", "state", "figure", "not_understood", "with", "added", "examined", "forecast", "bound", "broken") if l.get(k) not in (None, [], ""))
+                    for l in lines.values()]
+    save_if_changed(os.path.join(cat, "checklist.json"), out, day)
+    text = markdown(doc, lines, pic, detail, faults, day)
+    path = os.path.join(root, "CHECKLIST.md")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            old = fh.read()
+    except Exception:
+        old = None
+    strip = lambda s: re.sub(r"on \d{4}-\d{2}-\d{2}", "", s or "")
+    if strip(old) != strip(text):
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(text)
+    rep.inc("lines", pic["lines"])
+    rep.inc("written_by_hand", pic["written_by_hand"])
+    rep.inc("do_not_work", pic["do_not_work"])
+    rep.inc("work_in_part", pic["partly"])
+    rep.inc("work", pic["work"])
+    rep.inc("questions_nobody_has_answered", pic["questions_nobody_has_answered"])
+    rep.inc("ties_declared", pic["ties"]["declared"])
+    rep.inc("ties_that_hold", pic["ties"]["hold_with_what_made_them_hold"])
+    rep.inc("ties_that_do_not_fit", pic["ties"]["do_not_fit"])
+    rep.inc("ties_open", pic["ties"]["open"])
+    rep.inc("never_gone_over_by_a_session", pic["never_gone_over_by_a_session"])
+    rep.inc("still_one_line", pic["still_one_line"])
+    rep.inc("not_reached_from_the_launch", pic["not_reached_from_the_launch"])
+    rep.inc("documents_never_read_for_the_list", pic["documents"]["never_read_for_this_list"])
+    rep.inc("not_on_the_list", sum(pic["not_on_the_list"].values()))
+    rep.inc("bound_to_something_that_is_gone", pic["bound_to_something_that_is_gone"])
+    rep.inc("forecasts_due", pic["forecasts"]["due"])
+    rep.inc("faults_of_the_source", len(faults))
+    if pic["grew_by"] is not None:
+        rep.inc("grew_by", pic["grew_by"])
+    if pic["not_on_the_list"]:
+        rep.note("not on the list: " + "; ".join("%s %s" % (k, ", ".join(map(str, v[:8]))) for k, v in detail["missing"].items()))
+    if faults:
+        rep.note("the source has faults: " + "; ".join(faults[:6]))
+    if pic["days_since_it_grew"] and pic["days_since_it_grew"] > 7:
+        rep.note("the list has not grown for %d days" % pic["days_since_it_grew"])
+    weakest = out["domains"][:3]
+    rep.note("weakest domains: " + "; ".join("%s %s (%d of %d lines do not work)" % (d["id"], d["name"], d["do_not"], d["lines"]) for d in weakest))
+    return rep.finish()
