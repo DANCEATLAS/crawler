@@ -359,6 +359,30 @@
    ],
    "found": "2026-12-13",
    "why": "The list is to foresee the technology and the market by itself. The only door to the web the provider gives a machine costs money, and nothing may cost money."
+  },
+  {
+   "between": [
+    "F8.1",
+    "F6"
+   ],
+   "found": "2026-12-13",
+   "why": "The stage of the launch is read from numbers: units sold, price, field of view. What the watch reads for nothing is studies, and no study reports those numbers."
+  },
+  {
+   "between": [
+    "N1.2",
+    "X10.4"
+   ],
+   "found": "2026-12-13",
+   "why": "The machine is to go on for half a year with nobody. GitHub switches a public repository's schedules off after 60 days with no activity and does not say what activity is; what is meant to keep them on is not proven before February 2027."
+  },
+  {
+   "between": [
+    "L9.m1",
+    "X10.2"
+   ],
+   "found": "2026-12-13",
+   "why": "The activation standard asks for a named person in each of six roles and forbids a model to certify itself. What works on this list every night is two models confirming each other."
   }
  ],
  "documents": [
@@ -450,10 +474,16 @@
   },
   {
    "file": "ACTIVE_PROFILE_STANDARD.md",
-   "read_for_this_list": false,
+   "read_for_this_list": true,
    "lines": [
-    "L9"
-   ]
+    "L9",
+    "L9.m1",
+    "L9.m2",
+    "L9.m5",
+    "L9.1",
+    "K9"
+   ],
+   "note": "read in full by a session on 13 December, after the machine's own reading of it; three of the machine's lines from it and under L9 were kept in the session's words"
   },
   {
    "file": "AI_BRIEF.md",
@@ -1601,7 +1631,9 @@
     "X10.4",
     "F8",
     "O7",
-    "L11"
+    "L11",
+    "F8.1",
+    "N1.2"
    ]
   }
  ],
@@ -2754,6 +2786,43 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "B3.m1",
+   "parent": "B3",
+   "text": "A list of the sets of motion that exist, and who holds each",
+   "state": "nothing",
+   "not_understood": [
+    "No list was ever made. The newer sets are taken from films on the internet, so behind who holds the set stands who holds the films."
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "B3.m2",
+   "parent": "B3",
+   "text": "Which of the library's dances have motion in any set",
+   "state": "nothing",
+   "not_understood": [
+    "Never counted against the library."
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "B3.m3",
+   "parent": "B3",
+   "text": "The terms each set may be used under: for research only, or in a product",
+   "state": "nothing",
+   "not_understood": [
+    "Not read for any set."
+   ],
+   "with": [
+    "C6",
+    "C5"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
    "id": "B4",
    "parent": "B",
    "text": "What BDF looks like: one figure or many, its dress in each world, its form for a child",
@@ -3316,7 +3385,9 @@
     "The two models are small and of one family. The second confirms the form of what the first proposed; it is not a second mind (X6).",
     "After half a year of this, is the list better understood or only longer? Nobody will have read the machine's lines. The one measure kept is how many of them a session later throws out.",
     "First real nights (13 December, atlas_daily 109 and 110): the first entered nothing and could not be read; after the question was changed to two steps the second entered five lines, refused sixteen proposals, and the checker refused the false proposal every time. It also refused every tie and every question by misreading its rule (the register, J10); changed the same day.",
-    "Read by eye, the model unpacks what a line and its questions already say. It brings nothing from outside the list. Without a search (F8) the list's own work rearranges what is known; it does not learn."
+    "Read by eye, the model unpacks what a line and its questions already say. It brings nothing from outside the list. Without a search (F8) the list's own work rearranges what is known; it does not learn.",
+    "A session went through the machine's first ten lines on 13 December: six were kept in the session's own words and four thrown out (two were procedures, one restated its parent, one repeated another line). The six kept are the parts their parent's own sentence names. The machine unpacked; it did not find.",
+    "Since 13 December the watch reads studies (F8.1.1). That is the one thing that reaches the list from outside by itself."
    ],
    "with": [
     "X6",
@@ -3352,7 +3423,8 @@
    ],
    "with": [
     "N9",
-    "O7"
+    "O7",
+    "N1.2"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -3680,6 +3752,32 @@
    "added": "2026-12-13"
   },
   {
+   "id": "N1.2",
+   "parent": "N1",
+   "text": "GitHub switches a public repository's schedules off after 60 days with no activity: the night's own commits, and a keeper in the watchdog that asks GitHub to keep every schedule on",
+   "state": "paper",
+   "not_understood": [
+    "GitHub's documentation does not say what counts as activity. Whether the night's own commits count is not known.",
+    "That asking GitHub to enable a workflow that is already on starts its 60 days again is what users of GitHub report. GitHub's documentation does not say it.",
+    "The first proof either way comes about 11 February 2027, sixty days after the last change made by a person. If the schedules stop, the night, the crawl, the weekly e-mail and the watchdog itself all stop together, and nothing is left running to say so. GitHub writes to the owner before it switches a schedule off."
+   ],
+   "with": [
+    "X10.4",
+    "O7"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "N.hole.J11",
+   "parent": "N1.2",
+   "bound": {
+    "kind": "hole",
+    "ref": "J11"
+   },
+   "added": "2026-12-13"
+  },
+  {
    "id": "N4",
    "parent": "N",
    "text": "The site reads only the public files",
@@ -3867,21 +3965,93 @@
    "examined": "2026-12-13",
    "not_understood": [
     "Tried on the real service on 13 December: no free model answers with a search (the register, J9). The stage is in the night, asks nothing, and tries again every 30 days.",
-    "With no search, nothing outside the library reaches the list by itself: not a new device, not a new law, not a rival. In half a year with no session the lines of foresight stay as they were on 13 December."
+    "Since 13 December studies reach the list by themselves (F8.1.1). Devices, prices, laws, rivals and grants do not: in half a year with no session those lines of foresight stay as they were on 13 December."
    ]
   },
   {
    "id": "F8.1",
    "parent": "F8",
-   "text": "A watch from the free sources the machine already reads: what changed in a fixed set of encyclopedia articles, and the new papers on a fixed set of questions",
-   "state": "nothing",
+   "text": "A watch with no search, from open sources a machine may read for nothing",
+   "state": "paper",
    "not_understood": [
-    "Which articles and which questions? An article on a device changes when the device does, but late and unevenly. Not designed."
+    "Built on 13 December for studies only (F8.1.1). What no study answers is still unanswered: six of the watch's eleven subjects.",
+    "Its first real night is not read yet."
    ],
    "with": [
     "F1",
     "F3",
     "X1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "F8.1.1",
+   "parent": "F8.1",
+   "text": "The newest studies on the five subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them",
+   "state": "paper",
+   "not_understood": [
+    "The two models are small and of one family (X6). The false claim catches a checker that says yes to everything. It does not catch a reading that is wrong in a small way.",
+    "A reading says what one abstract reports. Nobody reads the study itself, and a study is not the world: one trial with forty students is entered next to a review of a hundred.",
+    "Whether the open index gives the newest first is recorded each night and has not been seen yet."
+   ],
+   "with": [
+    "X6",
+    "X1",
+    "F3"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "F8.1.2",
+   "parent": "F8.1",
+   "text": "What changed in a fixed set of encyclopedia articles",
+   "state": "nothing",
+   "not_understood": [
+    "An article's history is noisy: which changes are news and which are tidying is not known. Not designed."
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "F8.1.3",
+   "parent": "F8.1",
+   "text": "An open source for the six subjects no study answers: devices and their prices, assistants, the law, rights in a dance, funders, the market",
+   "state": "nothing",
+   "not_understood": [
+    "No open source is known for prices and units sold. These are the numbers the stage of the launch is read from (F6).",
+    "The United States' federal register of rules and its register of grants have open interfaces. Nobody has read their terms for this use, and they cover one country."
+   ],
+   "with": [
+    "F6",
+    "F2",
+    "F4"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "F8.1.4",
+   "parent": "F8.1",
+   "text": "A second open index of papers: the makers of motion and of music post their newest work as preprints outside the index read now",
+   "state": "unknown",
+   "not_understood": [
+    "The preprint server's interface refused the session's reader on 13 December, so its terms for a machine were not read and it was not added. Whether a machine may read it is not known."
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "F8.1.5",
+   "parent": "F8.1",
+   "text": "A reading marked 'about something the list lacks' becomes a line of the list",
+   "state": "nothing",
+   "not_understood": [
+    "A reading is a finding about the world. A line is an element that must exist or be known. Turning one into the other is a judgement no machine makes here yet; until then such readings wait for a session."
+   ],
+   "with": [
+    "X10.2"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -3982,6 +4152,24 @@
    "bound": {
     "kind": "watch",
     "ref": "why_people_stay"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.teaching_with_devices",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "teaching_with_devices"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.children_and_devices",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "children_and_devices"
    },
    "added": "2026-12-13"
   },
@@ -4154,6 +4342,21 @@
     "probability": 0.25,
     "made": "2026-12-13",
     "basis": "the session's reading of an afternoon's sources, 13 December 2026; low confidence; to be revised by the watch",
+    "came_true": null
+   },
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "F5.11",
+   "parent": "F5",
+   "text": "On 20 February 2027 all eight scheduled workflows are switched on, with no person having touched the repository since 13 December 2026",
+   "state": "paper",
+   "forecast": {
+    "by": "2027-02-20",
+    "probability": 0.85,
+    "made": "2026-12-13",
+    "basis": "the night commits every day and the watchdog asks GitHub to keep every schedule on; GitHub's documentation does not say what counts as activity; to be read on GitHub's Actions page, not by a search",
     "came_true": null
    },
    "added": "2026-12-13",
@@ -10114,12 +10317,72 @@
    "text": "The activation standard of 11 November: review by people, rights, tests on the platform",
    "state": "unknown",
    "not_understood": [
-    "Since 2 December nobody is approached and no person reviews. Which of the standard's conditions still stand? Not decided."
+    "Since 2 December nobody is approached and no person reviews. Which of the standard's conditions still stand? Not decided.",
+    "Read in full against this list on 13 December. The standard asks for a named person in each of six roles and says a model must never certify itself. What works on this list every night is two models confirming each other (X10.2): by the standard that is not review."
    ],
    "with": [
     "X3",
     "L8",
     "O14.12"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L9.m1",
+   "parent": "L9",
+   "text": "Review by people in six roles (a practitioner, teaching, what learners achieved, language, rights, social and access), with a record of each review",
+   "state": "nothing",
+   "not_understood": [
+    "The record of approvals asks for a named person in each role. Since 2 December there are no people. Which cross-reference stands for which role is written nowhere, so by the standard's own words no profile can be made active."
+   ],
+   "with": [
+    "X1",
+    "X3"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L9.m2",
+   "parent": "L9",
+   "text": "Rights cleared for every use a profile is meant for; the first gate is two cleared recordings of its music",
+   "state": "nothing",
+   "not_understood": [
+    "The standard says every music approval is empty. Nobody is approached about rights, so by the standard no recording can be cleared. The owner's answer is teaching music of our own (M6), which the standard does not know."
+   ],
+   "with": [
+    "C5",
+    "M6"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L9.m5",
+   "parent": "L9",
+   "text": "What an editor decides for a profile (its movement, music, interaction, and its scope: languages, audiences, kinds of session, territories), kept in a public registry",
+   "state": "nothing",
+   "not_understood": [
+    "The registry exists and holds no profile. Much of what it asks for is in the machine's own research files; nothing carries it there, and nobody decided whether the registry is still the way."
+   ],
+   "with": [
+    "A5"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L9.1",
+   "parent": "L9",
+   "text": "Acceptance of a pilot on a real device, as the standard lists it: a learner can stop, repeat and recover; corrections are shown to help; cues in the person's language keep their timing; the person controls camera, sound, matching, contact and recording; blocking, reporting, separation by age and a caregiver's mode are tested; the network is tested; the cost is measured against a ceiling",
+   "state": "nothing",
+   "not_understood": [
+    "No platform exists to test on. The standard says production is not scaled to thousands until these pass on a pilot."
+   ],
+   "with": [
+    "L8",
+    "K5"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -11287,9 +11550,16 @@
   "Every night, with no session, the stage checklist_work goes over a few lines (the never visited and the weakest first), reads one part of one document no session read, and judges two of the red team's candidates.",
   "One model proposes; a different model, not shown the reasons, says yes or no. Among the proposals there is always one that is false by construction; a checker that says yes to it enters nothing that night.",
   "What the two agree on is entered in pipeline_state/checklist_machine.json, in the state 'unknown', with the names of both models. The source kept by hand is never touched. One model alone enters nothing.",
-  "The stage watch asks one question a night about the world outside of a free model that searches the web, and keeps the answer only with the addresses it was found at. It is one model's reading: a lead, never a fact.",
+  "The stage watch asks one question a night about the world outside of a free model that searches the web, and keeps the answer only with the addresses it was found at. No free model searches (13 December), so it also reads studies: for the five subjects studies can answer, one a night, the newest studies of an open index of papers. One model says in its own words what each abstract found and which line it bears on; a different model checks the reading against the abstract, with a false claim among them. A reading is a lead for a session, never a fact, and it changes the state of no line written by hand.",
   "The stage checklist writes what moved since the last count: the lines that rose, that fell, that are new, that are gone. This is how the list knows what was solved.",
   "A session's first work, after reading the list, is the machine's lines since the last session: each is written into the source in the session's own words, or named in the source's machine_lines_thrown_out. What is thrown out is the machine's score.",
-  "No machine does these, and they wait for a session: the state of a line written by hand; what made a tie hold; the launch gate; reading a first real run by eye; publishing code."
+  "No machine does these, and they wait for a session: the state of a line written by hand; what made a tie hold; the launch gate; reading a first real run by eye; publishing code.",
+  "GitHub switches a public repository's schedules off after 60 days with no activity. The night commits every day, and every six hours the watchdog asks GitHub to keep each schedule on (line N1.2). Neither is proven before February 2027."
+ ],
+ "machine_lines_thrown_out": [
+  "L9.m3",
+  "L9.m4",
+  "B3.m4",
+  "K9.m1"
  ]
 }
