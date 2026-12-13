@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "person", "bundle", "experience", "redteam", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "person", "bundle", "experience", "redteam", "checklist", "sync", "report"]
 
 
 def stages_of(stage):
@@ -129,6 +129,8 @@ def main(argv=None):
                 from . import person; results[st] = person.run()
             elif st == "redteam":          # 13 December 2026: one chair a night before one part of the vision, asked by two free models what nobody has named; candidates, never believed unjudged
                 from . import redteam; results[st] = redteam.run()
+            elif st == "checklist":        # 13 December 2026: every element BDF and Dance Atlas depend on, as one list; what exists and has no line, the ties, what a session left undone
+                from . import checklist; results[st] = checklist.run()
             elif st == "bundle":     # the small file a mentor reads first, for every dance on the starting line
                 from . import bundle; results[st] = bundle.run()
             elif st == "experience": # 7 December 2026: the scene the library exists for, run line by line against the data of every ready dance; a hole that is not counted is a hole nobody sees

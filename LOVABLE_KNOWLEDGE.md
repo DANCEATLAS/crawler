@@ -1,7 +1,8 @@
 DANCE ATLAS — INSTRUCTIONS FOR ANY AI IN THIS PROJECT
-Revision 21 November 2026. Kept short on purpose: every word here is read on every prompt.
+Revision 13 December 2026. Kept short on purpose: every word here is read on every prompt.
 
 READ FIRST
+The checklist, every element the vision depends on and what does not work yet: https://github.com/DANCEATLAS/crawler/blob/main/CHECKLIST.md
 Current state, rules and open work: https://github.com/DANCEATLAS/crawler/blob/main/LEDGER.md
 Website batches, their order and cost: https://github.com/DANCEATLAS/crawler/blob/main/LOVABLE_BATCHES.md
 Whole vision (V01–V18): https://github.com/DANCEATLAS/crawler/blob/main/PRODUCT_VISION.md
@@ -13,6 +14,9 @@ Lovable is the window only. All content is made and filtered in the GitHub repos
 THE DIRECTION (owner, 16, 17 and 21 November 2026)
 The product is not a phone app of profiles that people click through. The destination is BDF (Best Dance Friend): an agent that holds a consistent virtual-reality interaction with a person, a full conversation, drawing on the whole dance library and on the education of how to teach it. Until that technology arrives the work is knowledge: (1) the starting line, many thousands of active-ready profiles (everything a teaching service needs for a dance, gathered and source-checked by the machine); (2) the DNA of BDF, the mentor: how to teach anyone to dance, built from evidence every night. Everything is kept ready so that all profiles can be activated overnight. These are requirements, not built features.
 This website is the window on that library and the proof that a machine can read it. It must be extremely robust. Do not build click-to-learn experiences (guided lessons, practice players, course flows).
+
+DECEMBER 2026 (owner)
+The product: the best teacher, with the widest knowledge, fitted to each person, in a product people want to keep using. It is launched not as an app but at the stage of the technology at which the experience itself makes people stay (augmented-reality glasses common among children; a bored person turning to BDF and not to short videos). Nothing of that experience is built or shown here now: no prototype, no scene, no demo. Only instruments that cost no money. The checklist above is the one list of everything; a page of this site may show it only through a prepared batch.
 
 NO PAYMENT, NO ACCOUNTS (owner, 21 November 2026)
 The concept of payment is erased. Never add or restore prices, memberships, trials, checkout, referral or influencer features, sign-in, or any form that asks for an e-mail address. Every screen is open to everyone. Saved items stay on the device.
