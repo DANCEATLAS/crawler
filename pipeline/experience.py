@@ -78,7 +78,10 @@ LINES = (
     ("its_own_words", "world", "teaches a few of the dance's own words and how they sound", None, "a short glossary per dance, with the sound of each word"),
     ("dress_and_place_as_data", "world", "changes dress and place to the dance's own", None, "dress and setting as data, not as a paragraph"),
     ("care_notes", "world", "knows what must not be done or said about this dance", None, "notes of care from sources, per dance"),
-    ("a_seated_version", "people", "offers a way to dance it seated", lambda b, c, f, fr, k, t, m, x, mc: bool((b.get("care") or {}).get("seated_version")), None),
+    # 13 December 2026 (the red team, reading its own sheet): this line counted 824 dances by a seated version that the writer of the
+    # profile proposed from the dance's description. A proposal is not a witness: nobody checked one of them.
+    ("a_seated_version", "people", "offers a way to dance it seated that a teacher or a published source stands behind", None,
+     "lessons that teachers made for seated dancers (the lesson search never asked for one: none is held) or published guidance; what the profiles carry today is their writer's own proposal, checked against nothing"),
     ("a_next_dance", "people", "leads to a next dance that is ready", lambda b, c, f, fr, k, t, m, x, mc: any(r.get("ready") for r in ((b.get("next") or {}).get("near") or [])), None),
     ("ten_things_to_offer", "people", "has ten small things to put before a person without being asked", lambda b, c, f, fr, k, t, m, x, mc: offers(b, c) >= 10, None),
     ("knows_when_to_speak", "people", "offers, waits, and does not repeat itself when nobody answers", None, "the rules of an open microphone, written down and tried on a simulated learner"),

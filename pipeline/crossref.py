@@ -73,6 +73,11 @@ def _fold(bpm):
     return bpm
 
 
+def too_wide(span):
+    """True when every tempo lies in the span at some reading (as measured, at half, at double), by the same give `fits` allows."""
+    return span[1] * 1.08 >= 2 * span[0] * 0.92
+
+
 def tempo(text, meter, measured):
     """text, meter: what the dance's research gives. measured: [{"bpm", "performer", "title", "recording", "named_by"}]
     of the recordings offered for the dance. A performer is one witness however many of their recordings were measured."""
@@ -83,8 +88,14 @@ def tempo(text, meter, measured):
     if span:
         agree = [dict(r, how=fits(r["bpm"], span)) for r in measured if fits(r["bpm"], span) != "outside"]
         other = [r for r in measured if fits(r["bpm"], span) == "outside"]
-        held_by = 1 + people(agree)
-        out = {"says": "its music runs at " + " ".join(str(text).split())[:80], "beats_a_minute": span, "witnesses": [{"who": "the dance's research", "says": " ".join(str(text).split())[:80]}] + agree[:6]}
+        # A witness must be able to say no. A measure is read as it is, at half or at double, with a twelfth of give on each
+        # side: so a span whose top is twice its bottom holds every tempo, and no measure can confirm it (found on 13 December
+        # reading the first orders for teaching music: flamenco, "60-200", was "held" by two recordings at 92 and 164).
+        wide = too_wide(span)
+        held_by = 1 + (0 if wide else people(agree))
+        out = {"says": "its music runs at " + " ".join(str(text).split())[:80], "beats_a_minute": span, "witnesses": [{"who": "the dance's research", "says": " ".join(str(text).split())[:80]}] + ([] if wide else agree[:6])}
+        if wide:
+            out["too_wide_for_a_measure_to_test"] = "the research gives a span whose top is about twice its bottom or more: every tempo lies in it at some reading, so it names several forms and a measure can neither confirm nor refuse it"
     else:                                                            # the research gives no tempo: recordings can still agree with each other
         middle = statistics.median(_fold(r["bpm"]) for r in measured)
         agree = [r for r in measured if abs(_fold(r["bpm"]) - middle) <= middle * 0.08]
@@ -128,7 +139,8 @@ def compute(studies, names, profiles, music, tempos):
               "counted_held_with_a_teacher_who_says_otherwise": has("counted", lambda c: c["held"] and c["against"]),
               "dances_with_a_tempo_from_the_research_or_a_measure": has("tempo", lambda t: True), "tempo_held_by_two_witnesses": has("tempo", lambda t: t["held"]),
               "tempo_with_one_witness_waiting_for_a_second": has("tempo", lambda t: not t["held"] and not t["against"]),
-              "tempo_where_the_measure_says_otherwise": has("tempo", lambda t: not t["held"] and t["against"])}
+              "tempo_where_the_measure_says_otherwise": has("tempo", lambda t: not t["held"] and t["against"]),
+              "tempo_where_the_research_span_is_too_wide_to_test": has("tempo", lambda t: bool(t.get("too_wide_for_a_measure_to_test")))}
     return {"contract": CONTRACT,
             "what_this_is": "For each dance, statements compared across witnesses that do not depend on each other, by rule. counted: how teachers of different channels count the dance aloud (what they say, not the meter). tempo: how fast its music is, by the dance's research and by the measured tempo of recordings offered for it. held is true when at least two witnesses agree and outnumber those who say otherwise; say_otherwise names the dissent. One witness is not a conclusion.",
             "counts": counts, "dances": dances}
