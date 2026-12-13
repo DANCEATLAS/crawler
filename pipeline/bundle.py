@@ -141,7 +141,9 @@ def make(doc, near=None, music=None, held=None, started=None, films=None, studie
                          "from": "what the open catalogues file under the style, each held by two witnesses (the performer is filed under the style by a second catalogue, or the work's own title names the style); nobody listened"},
             "next": {"entry": n.get("entry"), "near": [{"slug": r["slug"], "name": r["name"], "ready": bool(r.get("ready")), "why": r["why"][:3]} for r in (n.get("near") or [])[:5]]},
             "care": {"taught": True, "where_it_belongs": str((p.get("sections") or {}).get("occasions_and_meaning") or "")[:260],
-                     "seated_version": str(seniors.get("seated_version") or "")[:220] or None if isinstance(seniors, dict) else None},
+                     "seated_version": str(seniors.get("seated_version") or "")[:220] or None if isinstance(seniors, dict) else None,
+                     # 13 December 2026: said beside it, so that no agent offers it as knowledge (LEDGER.md, rule 12)
+                     "seated_version_is": "proposed by the writer of the profile from the dance's description; no teacher's lesson and no published source stands behind it; not to be offered as advice"},
             "held": dict(held or {}, clock_started=started),
             "more": "d/" + str(doc.get("slug")) + ".json"}
 

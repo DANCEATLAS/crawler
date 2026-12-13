@@ -65,7 +65,10 @@ class Order(unittest.TestCase):
     def test_levels_are_the_styles_own_tempos(self):
         # 97.4 and 109.6 are salsa read at half its speed; 126.9 lies outside the span at any reading
         self.assertEqual(O.real_tempos([160, 220], [97.4, 109.6, 126.9]), [194.8, 219.2])
-        self.assertEqual(O.levels([160, 220], [97.4, 109.6, 126.9]), [{"level": "slow", "beats_a_minute": 160}, {"level": "faster", "beats_a_minute": 184}, {"level": "full", "beats_a_minute": 207}])
+        # salsa is counted near 200 and a measure reads it near 100: a maker is handed both numbers
+        self.assertEqual(O.levels([160, 220], [97.4, 109.6, 126.9]), [{"level": "slow", "beats_a_minute": 160, "a_measure_reads_about": 80}, {"level": "faster", "beats_a_minute": 184, "a_measure_reads_about": 92},
+                                                                      {"level": "full", "beats_a_minute": 207, "a_measure_reads_about": 104}])
+        self.assertEqual(O.levels([60, 60], [120.1, 126.0, 153.6]), [{"level": "full", "beats_a_minute": 60, "a_measure_reads_about": 120}])            # bossa nova, the other way
         self.assertEqual(O.levels([100, 160], [125.0, 126.0, 129.0]), [{"level": "slow", "beats_a_minute": 100}, {"level": "faster", "beats_a_minute": 113}, {"level": "full", "beats_a_minute": 126}])
         self.assertEqual(O.levels([100, 160], []), [{"level": "slow", "beats_a_minute": 100}, {"level": "faster", "beats_a_minute": 115}, {"level": "full", "beats_a_minute": 130}])
         self.assertEqual(O.levels([90, 90], [91.0]), [{"level": "full", "beats_a_minute": 90}])           # one tempo is one level

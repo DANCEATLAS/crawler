@@ -94,7 +94,11 @@ def levels(span, measured):
             out.append(bpm)
     out.reverse()
     names = {1: ("full",), 2: ("slow", "full"), 3: ("slow", "faster", "full")}[len(out)]
-    return [{"level": name, "beats_a_minute": round(bpm)} for name, bpm in zip(names, out)]
+    # The dance is counted at one speed and a measure may read the same sound at half or at double (salsa is counted near 200
+    # and measured near 100; bossa nova the other way). A maker thinks as a measure does, so both numbers are handed over.
+    how = collections.Counter(fits(bpm, span) for bpm in measured or [] if fits(bpm, span) != "outside").most_common(1)
+    reads = {"at double": 0.5, "at half": 2.0}.get(how[0][0] if how else "", 1.0)
+    return [dict({"level": name, "beats_a_minute": round(bpm)}, **({"a_measure_reads_about": round(bpm * reads)} if reads != 1.0 else {})) for name, bpm in zip(names, out)]
 
 
 def one_mode(key_and_mode):

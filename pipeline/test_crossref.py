@@ -45,7 +45,11 @@ class Tempo(unittest.TestCase):
         self.assertEqual((t["held_by"], t["against"], t["held"], t["measured"]), (3, 0, True, [116.6, 129.0]))
         alone = crossref.tempo("100-160 bpm", None, [])
         self.assertEqual((alone["held_by"], alone["held"]), (1, False))
-        self.assertEqual(crossref.tempo("28-52 measures per minute", "4/4", [self.R(165.3, "Pinetop Smith")])["held"], True)     # measures are beats by the meter
+        self.assertEqual(crossref.tempo("28-40 measures per minute", "4/4", [self.R(140.3, "Pinetop Smith")])["held"], True)     # measures are beats by the meter
+        # a witness must be able to say no: a span whose top is twice its bottom holds every tempo at some reading, so no measure confirms it
+        wide = crossref.tempo("60-200", None, [self.R(92.0, "A"), self.R(163.7, "B")])
+        self.assertEqual((wide["held"], wide["held_by"], len(wide["witnesses"]), wide["measured"], "too_wide_for_a_measure_to_test" in wide), (False, 1, 1, [92.0, 163.7], True))
+        self.assertEqual((crossref.too_wide([160, 220]), crossref.too_wide([100, 160]), crossref.too_wide([112, 208]), crossref.too_wide([60, 200])), (False, False, True, True))
 
     def test_with_no_tempo_in_the_research_two_performers_can_still_agree(self):
         t = crossref.tempo("not described in sources", None, [self.R(95.0, "A"), self.R(195.8, "B")])
