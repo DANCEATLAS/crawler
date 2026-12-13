@@ -164,6 +164,29 @@ class Run(Base):
         self.assertEqual((rec["errors"], "no checklist is kept yet" in rec["notes"][0]), ([], True))
 
 
+class TheRecordOfRuns(Base):
+    def test_the_suite_leaves_the_record_of_real_runs_as_it_was(self):
+        from .selftest import kept
+        root = self.folder(**{"pipeline_state/runs.json": [{"stage": "research", "started": "2026-12-13T04:00:00Z", "errors": []}]})
+        path = os.path.join(root, "pipeline_state", "runs.json")
+        with kept(path):
+            with open(path, "w", encoding="utf-8") as fh:                                              # what a test that runs a stage does to the record
+                json.dump([{"stage": "redteam", "started": "2026-12-13T07:02:06Z", "errors": ["a test of an error"]}], fh)
+        with open(path, encoding="utf-8") as fh:
+            self.assertEqual([r["stage"] for r in json.load(fh)], ["research"])
+        gone = os.path.join(root, "pipeline_state", "none.json")
+        with kept(gone):
+            with open(gone, "w", encoding="utf-8") as fh:
+                fh.write("[]")
+        self.assertFalse(os.path.exists(gone))                                                         # a record that was not there is not left behind
+
+    def test_a_stage_line_reads_the_last_record_of_its_stage(self):
+        root = self.folder(**{"pipeline_state/runs.json": [{"stage": "research", "started": "2026-12-12T16:00:00Z", "finished": "2026-12-12T17:00:00Z", "errors": []},
+                                                           {"stage": "research", "started": "2026-12-13T16:00:00Z", "finished": "2026-12-13T17:00:00Z", "errors": ["the provider did not answer"]}]})
+        text, state, figure = C.World(root).resolve("stage", "research")
+        self.assertEqual((state, figure), ("partial", "last ran 2026-12-13; 1 errors"))
+
+
 class TheRealList(Base):
     """The list this repository keeps: it is closed, it has no fault, and every line leads to the launch."""
 
