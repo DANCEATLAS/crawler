@@ -1,15 +1,15 @@
 {
  "history": [
   {
-   "lines": 981,
-   "by_hand": 377,
-   "by_the_machine": 3,
-   "questions": 215,
+   "lines": 992,
+   "by_hand": 391,
+   "by_the_machine": 0,
+   "questions": 234,
    "questions_by_the_machine": 9,
-   "ties": 483,
+   "ties": 525,
    "hold": 7,
-   "do_not_fit": 26,
-   "the_owner_said": 102,
+   "do_not_fit": 27,
+   "the_owner_said": 103,
    "day": "2026-12-13"
   }
  ],
@@ -26,7 +26,15 @@
   "L1.9": "nothing",
   "L1.10": "nothing",
   "L1.11": "partial",
-  "L1.12": "nothing",
+  "L1.12": "paper",
+  "L1.12.1": "nothing",
+  "L1.12.2": "nothing",
+  "L1.12.3": "nothing",
+  "L1.12.4": "nothing",
+  "L1.12.5": "nothing",
+  "L1.12.6": "nothing",
+  "L1.12.7": "nothing",
+  "L1.12.8": "nothing",
   "L2": "nothing",
   "L2.1": "paper",
   "L2.2": "partial",
@@ -69,6 +77,7 @@
   "V3": "nothing",
   "V4": "nothing",
   "V5": "unknown",
+  "V5.m1": "nothing",
   "V6": "nothing",
   "V7": "nothing",
   "V8": "partial",
@@ -146,6 +155,7 @@
   "R8": "nothing",
   "R9": "nothing",
   "R10": "unknown",
+  "R10.m1": "nothing",
   "R11": "nothing",
   "X1": "partial",
   "X2": "partial",
@@ -188,7 +198,7 @@
   "N1": "partial",
   "N1.1": "partial",
   "N.hole.J8": "gap",
-  "N1.2": "paper",
+  "N1.2": "partial",
   "N.hole.J11": "gap",
   "N4": "partial",
   "N9": "partial",
@@ -209,8 +219,8 @@
   "F6": "nothing",
   "F7": "nothing",
   "F8": "nothing",
-  "F8.1": "paper",
-  "F8.1.1": "paper",
+  "F8.1": "partial",
+  "F8.1.1": "partial",
   "F8.1.2": "nothing",
   "F8.1.3": "nothing",
   "F8.1.4": "unknown",
@@ -891,6 +901,10 @@
   "T20": "paper",
   "R12": "nothing",
   "R13": "nothing",
+  "R14": "nothing",
+  "R15": "nothing",
+  "R16": "nothing",
+  "R17": "nothing",
   "M15": "nothing",
   "M6.1": "nothing",
   "M6.2": "unknown",
@@ -991,10 +1005,7 @@
   "N.workflow.weekly_report": "unknown",
   "L1.14": "nothing",
   "L10": "kept",
-  "L11": "unknown",
-  "R10.m1": "unknown",
-  "V11.m1": "unknown",
-  "V5.m1": "unknown"
+  "L11": "unknown"
  },
  "moved": [
   {
@@ -1270,6 +1281,138 @@
   {
    "day": "2026-12-13",
    "id": "K9.m1",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12",
+   "how": "better",
+   "from": "nothing",
+   "to": "paper"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.4",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.5",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.7",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.8",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "V5.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R10.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "N1.2",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "F8.1",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "F8.1.1",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R14",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R15",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R16",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R17",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "V11.m1",
    "how": "gone",
    "from": "unknown"
   }

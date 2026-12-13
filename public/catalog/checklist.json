@@ -28,12 +28,12 @@
     "id": "L0.1",
     "says": "The best teacher",
     "state": "partial",
-    "rests_on": 212,
+    "rests_on": 211,
     "work": 8,
     "partly": 150,
-    "do_not": 54,
-    "by_hand": 29,
-    "by_hand_that_do_not_work": 17,
+    "do_not": 53,
+    "by_hand": 28,
+    "by_hand_that_do_not_work": 16,
     "questions": 16,
     "weakest": [
      "T6",
@@ -46,7 +46,6 @@
      "V9",
      "V10",
      "V11",
-     "V11.m1",
      "V17"
     ]
    },
@@ -60,7 +59,7 @@
     "do_not": 109,
     "by_hand": 85,
     "by_hand_that_do_not_work": 46,
-    "questions": 36,
+    "questions": 37,
     "weakest": [
      "V3",
      "A8",
@@ -110,13 +109,13 @@
     "id": "L0.4",
     "says": "People want to keep using it",
     "state": "nothing",
-    "rests_on": 46,
+    "rests_on": 50,
     "work": 2,
     "partly": 7,
-    "do_not": 37,
-    "by_hand": 26,
-    "by_hand_that_do_not_work": 24,
-    "questions": 8,
+    "do_not": 41,
+    "by_hand": 30,
+    "by_hand_that_do_not_work": 28,
+    "questions": 15,
     "weakest": [
      "R1",
      "R5",
@@ -141,7 +140,7 @@
   "conditions": [
    {
     "id": "L1.1",
-    "says": "Glasses of augmented reality are as common among children as phones are",
+    "says": "A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping",
     "state": "nothing",
     "rests_on": 9,
     "work": 0,
@@ -149,7 +148,7 @@
     "do_not": 9,
     "by_hand": 5,
     "by_hand_that_do_not_work": 5,
-    "questions": 2,
+    "questions": 3,
     "weakest": [
      "C1",
      "P4.1",
@@ -351,7 +350,7 @@
    {
     "id": "L1.12",
     "says": "A written test says when the gate is open, and who decides",
-    "state": "nothing",
+    "state": "paper",
     "rests_on": 16,
     "work": 0,
     "partly": 0,
@@ -400,36 +399,36 @@
   ]
  },
  "picture": {
-  "lines": 981,
-  "written_by_hand": 377,
+  "lines": 992,
+  "written_by_hand": 391,
   "counted_by_the_machine": 601,
-  "proposed_by_the_machine_and_confirmed_by_a_second_model": 3,
+  "proposed_by_the_machine_and_confirmed_by_a_second_model": 0,
   "by_state": {
    "nightly": 76,
    "proven": 0,
    "kept": 31,
-   "partial": 313,
-   "unknown": 88,
-   "nothing": 278,
-   "paper": 75,
+   "partial": 316,
+   "unknown": 85,
+   "nothing": 291,
+   "paper": 73,
    "gap": 120
   },
   "work": 107,
-  "partly": 313,
-  "do_not_work": 561,
-  "questions_nobody_has_answered": 215,
+  "partly": 316,
+  "do_not_work": 569,
+  "questions_nobody_has_answered": 234,
   "questions_asked_by_the_machine": 9,
   "never_gone_over_by_a_session": 673,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 210,
-  "say_nothing_of_what_is_not_understood": 93,
+  "still_one_line": 224,
+  "say_nothing_of_what_is_not_understood": 95,
   "ties": {
-   "declared": 483,
+   "declared": 525,
    "hold_with_what_made_them_hold": 7,
-   "do_not_fit": 26,
-   "open": 450,
-   "a_line_ahead_of_the_line_it_needs": 143,
-   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 73,
+   "do_not_fit": 27,
+   "open": 491,
+   "a_line_ahead_of_the_line_it_needs": 145,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 78,
    "lines_by_hand_tied_to_nothing": 104,
    "do_not_fit_proposed_by_the_machine": 1
   },
@@ -439,7 +438,7 @@
    "due": 0,
    "next_due": "2027-02-20"
   },
-  "what_the_owner_said": 102,
+  "what_the_owner_said": 103,
   "documents": {
    "in_the_repository": 35,
    "read_for_this_list": 9,
@@ -469,10 +468,10 @@
    "lines_a_reading_bears_on": 1
   },
   "moved_in_the_last_7_days": {
-   "better": 2,
+   "better": 6,
    "worse": 1,
-   "new": 27,
-   "gone": 4
+   "new": 39,
+   "gone": 5
   },
   "grew_by": null,
   "since": null,
@@ -509,17 +508,17 @@
    "not_reached_from_the_launch": 0
   },
   {
-   "id": "F",
-   "name": "Foresight",
-   "he": "ראיית הנולד",
-   "why": "Where the technology, the market, the science and the law are going; forecasts that are scored.",
-   "lines": 49,
-   "by_hand": 33,
-   "work": 0,
-   "partly": 4,
-   "do_not": 45,
-   "questions": 19,
-   "share_that_does_not_work": 0.92,
+   "id": "L",
+   "name": "The launch: the stage at which we go to market",
+   "he": "ההשקה: באיזה שלב יוצאים לשוק",
+   "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps.",
+   "lines": 68,
+   "by_hand": 57,
+   "work": 1,
+   "partly": 5,
+   "do_not": 62,
+   "questions": 57,
+   "share_that_does_not_work": 0.91,
    "not_reached_from_the_launch": 0
   },
   {
@@ -537,17 +536,31 @@
    "not_reached_from_the_launch": 0
   },
   {
-   "id": "L",
-   "name": "The launch: the stage at which we go to market",
-   "he": "ההשקה: באיזה שלב יוצאים לשוק",
-   "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it.",
-   "lines": 60,
-   "by_hand": 49,
-   "work": 1,
-   "partly": 5,
-   "do_not": 54,
-   "questions": 50,
-   "share_that_does_not_work": 0.9,
+   "id": "F",
+   "name": "Foresight",
+   "he": "ראיית הנולד",
+   "why": "Where the technology, the market, the science and the law are going; forecasts that are scored.",
+   "lines": 49,
+   "by_hand": 33,
+   "work": 0,
+   "partly": 6,
+   "do_not": 43,
+   "questions": 20,
+   "share_that_does_not_work": 0.88,
+   "not_reached_from_the_launch": 0
+  },
+  {
+   "id": "R",
+   "name": "Returning: boredom, the feed, staying",
+   "he": "לחזור: שעמום, הפיד, להישאר",
+   "why": "Why a bored person turns to BDF and not to short videos, and comes back.",
+   "lines": 25,
+   "by_hand": 17,
+   "work": 2,
+   "partly": 4,
+   "do_not": 19,
+   "questions": 12,
+   "share_that_does_not_work": 0.76,
    "not_reached_from_the_launch": 0
   },
   {
@@ -555,13 +568,13 @@
    "name": "The movement: the dance itself",
    "he": "התנועה: הריקוד עצמו",
    "why": "What is danced: steps, counts, the map of movement, levels, roles, what goes wrong.",
-   "lines": 29,
-   "by_hand": 17,
+   "lines": 28,
+   "by_hand": 16,
    "work": 1,
    "partly": 6,
-   "do_not": 22,
-   "questions": 5,
-   "share_that_does_not_work": 0.76,
+   "do_not": 21,
+   "questions": 6,
+   "share_that_does_not_work": 0.75,
    "not_reached_from_the_launch": 0
   },
   {
@@ -574,22 +587,8 @@
    "work": 4,
    "partly": 17,
    "do_not": 56,
-   "questions": 22,
+   "questions": 23,
    "share_that_does_not_work": 0.73,
-   "not_reached_from_the_launch": 0
-  },
-  {
-   "id": "R",
-   "name": "Returning: boredom, the feed, staying",
-   "he": "לחזור: שעמום, הפיד, להישאר",
-   "why": "Why a bored person turns to BDF and not to short videos, and comes back.",
-   "lines": 21,
-   "by_hand": 13,
-   "work": 2,
-   "partly": 4,
-   "do_not": 15,
-   "questions": 5,
-   "share_that_does_not_work": 0.71,
    "not_reached_from_the_launch": 0
   },
   {
@@ -656,10 +655,10 @@
    "lines": 132,
    "by_hand": 14,
    "work": 38,
-   "partly": 12,
-   "do_not": 82,
-   "questions": 16,
-   "share_that_does_not_work": 0.62,
+   "partly": 13,
+   "do_not": 81,
+   "questions": 18,
+   "share_that_does_not_work": 0.61,
    "not_reached_from_the_launch": 0
   },
   {
@@ -903,7 +902,7 @@
      "F6"
     ],
     "found": "2026-12-13",
-    "why": "The stage of the launch is read from numbers: units sold, price, field of view. What the watch reads for nothing is studies, and no study reports those numbers."
+    "why": "The stage of the launch is read from what a device on sale can do: answer at the speed of talk, show a place, see a person stand up. What the watch reads for nothing is studies, and no study says what a device on sale can do today."
    },
    {
     "between": [
@@ -920,6 +919,14 @@
     ],
     "found": "2026-12-13",
     "why": "The activation standard asks for a named person in each of six roles and forbids a model to certify itself. What works on this list every night is two models confirming each other."
+   },
+   {
+    "between": [
+     "L1.12.8",
+     "X3"
+    ],
+    "found": "2026-12-13",
+    "why": "The gate opens when a trial shows that people give up passive apps for it. There are no people before the launch, and no prototype is shown: nothing yet can open the gate but the launch itself."
    },
    {
     "between": [
@@ -1242,6 +1249,90 @@
     "L9"
    ],
    [
+    "L1.12.1",
+    "L1.3"
+   ],
+   [
+    "L1.12.1",
+    "L4"
+   ],
+   [
+    "L1.12.1",
+    "X3"
+   ],
+   [
+    "L1.12.1",
+    "R6"
+   ],
+   [
+    "L1.12.2",
+    "L4"
+   ],
+   [
+    "L1.12.2",
+    "L2.4"
+   ],
+   [
+    "L1.12.3",
+    "R14"
+   ],
+   [
+    "L1.12.3",
+    "W2"
+   ],
+   [
+    "L1.12.4",
+    "P10"
+   ],
+   [
+    "L1.12.4",
+    "T5"
+   ],
+   [
+    "L1.12.5",
+    "L1.6"
+   ],
+   [
+    "L1.12.5",
+    "F1.6"
+   ],
+   [
+    "L1.12.5",
+    "R14"
+   ],
+   [
+    "L1.12.6",
+    "L1.4"
+   ],
+   [
+    "L1.12.6",
+    "K1"
+   ],
+   [
+    "L1.12.6",
+    "K2"
+   ],
+   [
+    "L1.12.7",
+    "R16"
+   ],
+   [
+    "L1.12.7",
+    "R17"
+   ],
+   [
+    "L1.12.7",
+    "R5"
+   ],
+   [
+    "L1.12.8",
+    "L2.6"
+   ],
+   [
+    "L1.12.8",
+    "L2.1"
+   ],
+   [
     "L2.1",
     "D1"
    ],
@@ -1408,6 +1499,10 @@
    [
     "V5",
     "V10"
+   ],
+   [
+    "V5.m1",
+    "A13"
    ],
    [
     "V9",
@@ -2246,6 +2341,22 @@
     "A14"
    ],
    [
+    "L0.4",
+    "R14"
+   ],
+   [
+    "L0.4",
+    "R15"
+   ],
+   [
+    "L0.4",
+    "R16"
+   ],
+   [
+    "L0.4",
+    "R17"
+   ],
+   [
     "L6",
     "F1"
    ],
@@ -2578,6 +2689,66 @@
     "T5"
    ],
    [
+    "R14",
+    "R1"
+   ],
+   [
+    "R14",
+    "W2"
+   ],
+   [
+    "R14",
+    "M1"
+   ],
+   [
+    "R14",
+    "P2"
+   ],
+   [
+    "R15",
+    "P2"
+   ],
+   [
+    "R15",
+    "T5"
+   ],
+   [
+    "R15",
+    "E5"
+   ],
+   [
+    "R15",
+    "L1.8"
+   ],
+   [
+    "R15",
+    "L1.6"
+   ],
+   [
+    "R16",
+    "R13"
+   ],
+   [
+    "R16",
+    "T5"
+   ],
+   [
+    "R16",
+    "V11"
+   ],
+   [
+    "R17",
+    "E1"
+   ],
+   [
+    "R17",
+    "C2"
+   ],
+   [
+    "R17",
+    "R5"
+   ],
+   [
     "M15",
     "M7"
    ],
@@ -2838,6 +3009,12 @@
     "whose_state_is": "paper"
    },
    {
+    "line": "T5",
+    "state": "partial",
+    "waits_for": "L1.12.4",
+    "whose_state_is": "nothing"
+   },
+   {
     "line": "D4",
     "state": "partial",
     "waits_for": "L5",
@@ -2902,6 +3079,12 @@
     "state": "partial",
     "waits_for": "V5",
     "whose_state_is": "unknown"
+   },
+   {
+    "line": "A13",
+    "state": "partial",
+    "waits_for": "V5.m1",
+    "whose_state_is": "nothing"
    },
    {
     "line": "M4",
@@ -3018,34 +3201,16 @@
     "whose_state_is": "nothing"
    },
    {
-    "line": "O7",
+    "line": "F8.1",
     "state": "partial",
-    "waits_for": "N1.2",
+    "waits_for": "F1",
     "whose_state_is": "paper"
    },
    {
-    "line": "F3",
+    "line": "F8.1.1",
     "state": "partial",
-    "waits_for": "F8.1",
-    "whose_state_is": "paper"
-   },
-   {
-    "line": "X1",
-    "state": "partial",
-    "waits_for": "F8.1",
-    "whose_state_is": "paper"
-   },
-   {
-    "line": "X1",
-    "state": "partial",
-    "waits_for": "F8.1.1",
-    "whose_state_is": "paper"
-   },
-   {
-    "line": "F3",
-    "state": "partial",
-    "waits_for": "F8.1.1",
-    "whose_state_is": "paper"
+    "waits_for": "X6",
+    "whose_state_is": "nothing"
    },
    {
     "line": "X10.2",
@@ -3570,6 +3735,24 @@
     "whose_state_is": "nothing"
    },
    {
+    "line": "M1",
+    "state": "partial",
+    "waits_for": "R14",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "T5",
+    "state": "partial",
+    "waits_for": "R15",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "T5",
+    "state": "partial",
+    "waits_for": "R16",
+    "whose_state_is": "nothing"
+   },
+   {
     "line": "M11",
     "state": "partial",
     "waits_for": "M15",
@@ -3700,8 +3883,28 @@
     "X10.1"
    ],
    [
+    "N1.2",
+    "O7"
+   ],
+   [
     "N11",
     "D5"
+   ],
+   [
+    "F8.1",
+    "F3"
+   ],
+   [
+    "F8.1",
+    "X1"
+   ],
+   [
+    "F8.1.1",
+    "X1"
+   ],
+   [
+    "F8.1.1",
+    "F3"
    ],
    [
     "L0.1",
@@ -3950,6 +4153,138 @@
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-13",
+   "id": "V11.m1",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R17",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R16",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R15",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R14",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "F8.1.1",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "F8.1",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "N1.2",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "R10.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "V5.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.8",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.7",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.5",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.4",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L1.12",
+   "how": "better",
+   "from": "nothing",
+   "to": "paper"
+  },
   {
    "day": "2026-12-13",
    "id": "K9.m1",
@@ -4355,7 +4690,14 @@
    "L1.9",
    "L1.10",
    "L1.11",
-   "L1.12",
+   "L1.12.1",
+   "L1.12.2",
+   "L1.12.3",
+   "L1.12.4",
+   "L1.12.5",
+   "L1.12.6",
+   "L1.12.7",
+   "L1.12.8",
    "L2.2",
    "L2.3",
    "L2.4",
@@ -4375,9 +4717,11 @@
    "T11",
    "T13",
    "V4",
+   "V5.m1",
    "V8",
    "V9",
    "V10",
+   "V11",
    "V13",
    "V14",
    "V15",
@@ -4419,6 +4763,7 @@
    "R6",
    "R8",
    "R9",
+   "R10.m1",
    "R11",
    "X10.1",
    "X10.3",
@@ -4526,6 +4871,10 @@
    "T20",
    "R12",
    "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
    "M15",
    "M6.2",
    "M16",
@@ -4559,7 +4908,9 @@
    "L1.5",
    "L1.6",
    "L1.7",
-   "L1.12",
+   "L1.12.3",
+   "L1.12.6",
+   "L1.12.7",
    "L2.2",
    "L3",
    "P4.2",
@@ -4571,6 +4922,7 @@
    "V4",
    "V8",
    "V10",
+   "V11",
    "V13",
    "V14",
    "V16",
@@ -4606,7 +4958,6 @@
    "F1.4",
    "F3",
    "F4",
-   "F6",
    "F7",
    "L0.2",
    "L0.3",
@@ -4651,11 +5002,11 @@
    "O7.3"
   ],
   "tied_to_nothing": [
-   "L2.4",
    "P4.2",
    "P4.4",
    "B3.m1",
    "B3.m2",
+   "R10.m1",
    "X10.4.1",
    "X10.4.2",
    "X10.4.3",
@@ -6016,6 +6367,27 @@
     "F8.1",
     "N1.2"
    ]
+  },
+  {
+   "id": "W103",
+   "on": "2026-12-13",
+   "says": "The launch is not when the best device exists nor when everyone has one. It is when there is a device on which the experience, tried, shows an interaction so satisfying that a person gives up passive apps: a dialogue that shows, teaches and takes them to places in the world through dance, music and culture, so responsive that it feels like travelling; it moves the person to say 'I want to dance', stand up, take a first step and a second, laugh, let go, and come to calm, pleasure and harmony. Less than that and it stays a niche. The parameters of the product: an experience, challenging, responsive, social, 'I really enjoy doing it'; better for me than computer games or passive watching",
+   "lines": [
+    "L1.12",
+    "L1.12.1",
+    "L1.12.2",
+    "L1.12.3",
+    "L1.12.4",
+    "L1.12.5",
+    "L1.12.6",
+    "L1.12.7",
+    "L1.12.8",
+    "L1.1",
+    "R14",
+    "R15",
+    "R16",
+    "R17"
+   ]
   }
  ],
  "lines": [
@@ -6026,7 +6398,7 @@
    "text": "The launch gate: every condition that must hold on the day we go to market",
    "state": "nothing",
    "not_understood": [
-    "No such list existed before 13 December; these conditions are the session's reading of the owner's words, not his."
+    "The gate itself is in the owner's words since 13 December, 15:35 (L1.12 and the lines under it): not the best device and not a device everyone has, but the first device on which the experience, tried, makes a person give up passive apps. The other conditions are still the session's reading of his words, not his."
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -6035,12 +6407,12 @@
    "id": "L1.1",
    "parent": "L1",
    "domain": "L",
-   "text": "Glasses of augmented reality are as common among children as phones are",
+   "text": "A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping",
    "state": "nothing",
    "not_understood": [
-    "How common is common enough: what share of which ages in which countries?",
-    "Makers set ages: headsets from 10 with a parent's account, most at 13; no display glasses were found that allow a child. A kindergarten child cannot wear one. Who wears the device when the learner is five?",
-    "The trackers' own forecast is about 12 million display glasses a year in 2030. If the gate needs every child, the gate is years after 2027. Is that the intention?"
+    "Until 13 December, 15:35, this line read 'glasses as common among children as phones'. The owner: the device will never be with everyone and the best device never exists; that is not the question.",
+    "What must a device be able to do for this? No list is written: how fast it answers, what it shows, what it hears and sees of a person who stands up, how long it can be worn while dancing.",
+    "Makers set ages: headsets from 10 with a parent's account, most at 13; no display glasses were found that allow a child. A kindergarten child cannot wear one. Who wears the device when the learner is five?"
    ],
    "with": [
     "F1.1",
@@ -6248,13 +6620,142 @@
    "parent": "L1",
    "domain": "L",
    "text": "A written test says when the gate is open, and who decides",
-   "state": "nothing",
+   "state": "paper",
+   "not_understood": [
+    "The owner gave the test in words on 13 December (15:35); the lines under this one are his. No measure is written for any of them, and nobody is named who decides that the gate is open."
+   ],
    "with": [
     "L3",
     "F5",
     "T12",
     "L8",
     "L9"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.1",
+   "parent": "L1.12",
+   "domain": "L",
+   "text": "A person who tried it gives up other, passive apps for it",
+   "state": "nothing",
+   "not_understood": [
+    "Who is asked, and when? The gate is a claim about people, and there are no people before the launch."
+   ],
+   "with": [
+    "L1.3",
+    "L4",
+    "X3",
+    "R6"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.2",
+   "parent": "L1.12",
+   "domain": "L",
+   "text": "The person says with certainty: this is good for me, better than computer games or platforms for watching",
+   "state": "nothing",
+   "not_understood": [
+    "Better than which games and which platforms? Dance games on consoles have sold for fifteen years (L2.4): what people say of them was never read."
+   ],
+   "with": [
+    "L4",
+    "L2.4"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.3",
+   "parent": "L1.12",
+   "domain": "L",
+   "text": "It is an experience: the person is shown things and taken to places, through dance, music and culture",
+   "state": "nothing",
+   "with": [
+    "R14",
+    "W2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.4",
+   "parent": "L1.12",
+   "domain": "L",
+   "text": "It challenges the person",
+   "state": "nothing",
+   "not_understood": [
+    "What is the right size of a challenge for a person who has never danced, in the first minute? Level and progress are not defined (P10)."
+   ],
+   "with": [
+    "P10",
+    "T5"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.5",
+   "parent": "L1.12",
+   "domain": "L",
+   "text": "It answers: so responsive that the person feels they are travelling the world through it",
+   "state": "nothing",
+   "not_understood": [
+    "How fast is fast enough? Nobody measured how long the library takes to answer a question about one of its dances, and no figure is written for how long a person waits before talk stops feeling like talk."
+   ],
+   "with": [
+    "L1.6",
+    "F1.6",
+    "R14"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.6",
+   "parent": "L1.12",
+   "domain": "L",
+   "text": "It is social",
+   "state": "nothing",
+   "with": [
+    "L1.4",
+    "K1",
+    "K2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.7",
+   "parent": "L1.12",
+   "domain": "L",
+   "text": "'I really enjoy doing it'",
+   "state": "nothing",
+   "with": [
+    "R16",
+    "R17",
+    "R5"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.8",
+   "parent": "L1.12",
+   "domain": "L",
+   "text": "The trial itself ('the user experience in a simulation'): the experience run on the device before the launch, and what it shows",
+   "state": "nothing",
+   "not_understood": [
+    "Who is in the trial? There are no people before the launch (the owner, 2 December: automation only; people's feedback comes later). The session's reading: the machine rehearses the visit on paper every night (the drill), and the first trial with people is the first days of the launch itself. He has not confirmed this reading.",
+    "No prototype is shown to him (2 December). Then who watches the trial and says the gate is open?"
+   ],
+   "with": [
+    "X3",
+    "L2.6",
+    "L2.1"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -6345,10 +6846,12 @@
    "state": "nothing",
    "not_understood": [
     "What do the nearest products measure (fitness in a headset, dance games, language apps), and what do they reach? One weak source says 35 to 45 in a hundred of committed users are still there after 90 days; it is one witness.",
-    "How is anything learned about staying before a launch, with no people?"
+    "How is anything learned about staying before a launch, with no people?",
+    "Since 13 December (15:35) the measure has a name: the person gives up passive apps and says this is better for them (L1.12.1, L1.12.2). Still no numbers, no trial and nobody to ask."
    ],
    "with": [
-    "R6"
+    "R6",
+    "L1.12.1"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -6834,6 +7337,21 @@
    "with_by_the_machine": [
     "V3",
     "V10"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "V5.m1",
+   "parent": "V5",
+   "domain": "V",
+   "text": "What in the body tells one style of a dance from another",
+   "state": "nothing",
+   "not_understood": [
+    "Never examined for any dance."
+   ],
+   "with": [
+    "A13"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -7836,6 +8354,18 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "R10.m1",
+   "parent": "R10",
+   "domain": "R",
+   "text": "At which points of a lesson learners stop",
+   "state": "nothing",
+   "not_understood": [
+    "Not read anywhere. The films studied are whole lessons; they do not show who left and when."
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
    "id": "R11",
    "parent": "R",
    "domain": "R",
@@ -7946,7 +8476,8 @@
     "First real nights (13 December, atlas_daily 109 and 110): the first entered nothing and could not be read; after the question was changed to two steps the second entered five lines, refused sixteen proposals, and the checker refused the false proposal every time. It also refused every tie and every question by misreading its rule (the register, J10); changed the same day.",
     "Read by eye, the model unpacks what a line and its questions already say. It brings nothing from outside the list. Without a search (F8) the list's own work rearranges what is known; it does not learn.",
     "A session went through the machine's first ten lines on 13 December: six were kept in the session's own words and four thrown out (two were procedures, one restated its parent, one repeated another line). The six kept are the parts their parent's own sentence names. The machine unpacked; it did not find.",
-    "Since 13 December the watch reads studies (F8.1.1). That is the one thing that reaches the list from outside by itself."
+    "Since 13 December the watch reads studies (F8.1.1). That is the one thing that reaches the list from outside by itself.",
+    "Of the machine's next three lines (the fourth run), two were kept in a session's words and one thrown out: it was line E2 in other words, and the checker had not seen that."
    ],
    "with": [
     "X6",
@@ -8357,8 +8888,10 @@
    "parent": "N1",
    "domain": "N",
    "text": "GitHub switches a public repository's schedules off after 60 days with no activity: the night's own commits, and a keeper in the watchdog that asks GitHub to keep every schedule on",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
+    "First run on the real service (13 December, watchdog 78): GitHub took the request for all eight schedules from the watchdog's own token. That the request starts the 60 days again is still only what users of GitHub report.",
+    "The watchdog is set for every six hours; GitHub starts it once or twice a day.",
     "GitHub's documentation does not say what counts as activity. Whether the night's own commits count is not known.",
     "That asking GitHub to enable a workflow that is already on starts its 60 days again is what users of GitHub report. GitHub's documentation does not say it.",
     "The first proof either way comes about 11 February 2027, sixty days after the last change made by a person. If the schedules stop, the night, the crawl, the weekly e-mail and the watchdog itself all stop together, and nothing is left running to say so. GitHub writes to the owner before it switches a schedule off."
@@ -8565,6 +9098,9 @@
    "domain": "F",
    "text": "Numbers followed month by month: units sold, price, field of view",
    "state": "nothing",
+   "not_understood": [
+    "Since 13 December (15:35) the launch does not wait for units sold. What should be followed is what a device can do (L1.1); the numbers for that are not chosen."
+   ],
    "with": [
     "F1.1"
    ],
@@ -8598,10 +9134,9 @@
    "parent": "F8",
    "domain": "F",
    "text": "A watch with no search, from open sources a machine may read for nothing",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
-    "Built on 13 December for studies only (F8.1.1). What no study answers is still unanswered: six of the watch's eleven subjects.",
-    "Its first real night is not read yet."
+    "Built on 13 December for studies only (F8.1.1). What no study answers is still unanswered: six of the watch's eleven subjects."
    ],
    "with": [
     "F1",
@@ -8616,11 +9151,12 @@
    "parent": "F8.1",
    "domain": "F",
    "text": "The newest studies on the five subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
+    "First real night (13 December, atlas_daily 112): 25 studies in the index on the makers of motion, 5 read, 2 readings kept, 1 dropped for repeating the abstract's words, the false claim refused. Both kept readings are about making a figure move from words or from speech; neither is about dance.",
+    "The index did not give the studies in the order of their first publication. Whether the five read were the newest is not known.",
     "The two models are small and of one family (X6). The false claim catches a checker that says yes to everything. It does not catch a reading that is wrong in a small way.",
-    "A reading says what one abstract reports. Nobody reads the study itself, and a study is not the world: one trial with forty students is entered next to a review of a hundred.",
-    "Whether the open index gives the newest first is recorded each night and has not been seen yet."
+    "A reading says what one abstract reports. Nobody reads the study itself, and a study is not the world: one trial with forty students is entered next to a review of a hundred."
    ],
    "with": [
     "X6",
@@ -13025,7 +13561,11 @@
     "M7",
     "M15",
     "M16",
-    "A14"
+    "A14",
+    "R14",
+    "R15",
+    "R16",
+    "R17"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -17231,8 +17771,7 @@
    "text": "Reachable by as many people as possible around the world (the owner, 7 December)",
    "state": "nothing",
    "not_understood": [
-    "The gate is a device that costs about 2,200 dollars today and that few will own for years; the aim is everyone. The two do not fit yet.",
-    "Which is the launch: the device at its best, or the device that everyone has?"
+    "The gate is a device that costs about 2,200 dollars today and that few will own for years; the aim is everyone. The two do not fit yet."
    ],
    "with": [
     "L1.1",
@@ -17514,6 +18053,79 @@
    "with": [
     "L1.8",
     "T5"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "R14",
+   "parent": "R",
+   "domain": "R",
+   "text": "The journey before the dance: a talk in which BDF shows, teaches and takes the person to places in the world, with dance, music and culture as one journey (the owner, 13 December)",
+   "state": "nothing",
+   "not_understood": [
+    "Everything has to be at hand at once for it to feel like travelling. What the library holds about a place, its music and its dance was gathered as separate files; nothing has tried to give them as one answer."
+   ],
+   "with": [
+    "R1",
+    "W2",
+    "M1",
+    "P2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "R15",
+   "parent": "R",
+   "domain": "R",
+   "text": "The moment a person who is sitting and watching decides to dance and stands up: what brings it, how BDF knows it has come, what BDF does next",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing in the library is about this moment. Every lesson studied begins with a learner who already came to learn.",
+    "What does a device see or hear of a person standing up?"
+   ],
+   "with": [
+    "P2",
+    "T5",
+    "E5",
+    "L1.8",
+    "L1.6"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "R16",
+   "parent": "R",
+   "domain": "R",
+   "text": "After standing up: a first step that succeeds at once, then a second; laughing; letting go",
+   "state": "nothing",
+   "not_understood": [
+    "What makes a beginner laugh, and not feel judged, in the first minute? Not among the topics the mentor reads."
+   ],
+   "with": [
+    "R13",
+    "T5",
+    "V11"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "R17",
+   "parent": "R",
+   "domain": "R",
+   "text": "What it does to the person: the nervous system comes to rest; calm, pleasure, a feeling of being in harmony (the owner, 13 December)",
+   "state": "nothing",
+   "not_understood": [
+    "What shows that it happened: the person's own word, or something a device measures, such as the pulse on a watch? Not decided.",
+    "Said to the public, this is a claim about health, and such claims have rules (C2)."
+   ],
+   "with": [
+    "E1",
+    "C2",
+    "R5"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -18755,45 +19367,6 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
-  },
-  {
-   "id": "R10.m1",
-   "parent": "R10",
-   "domain": "R",
-   "text": "Common points in a lesson where learners decide to quit",
-   "state": "unknown",
-   "added": "2026-12-13",
-   "machine": {
-    "proposed": "gemini-3.5-flash-lite",
-    "confirmed": "gemini-3.1-flash-lite"
-   },
-   "why": "Identifying drop-off moments helps fix the teaching flow."
-  },
-  {
-   "id": "V11.m1",
-   "parent": "V11",
-   "domain": "V",
-   "text": "The threshold of physical accuracy that qualifies a single step as successfully learned.",
-   "state": "unknown",
-   "added": "2026-12-13",
-   "machine": {
-    "proposed": "gemini-3.5-flash-lite",
-    "confirmed": "gemini-3.1-flash-lite"
-   },
-   "why": "Without a definition of a finished step, counting them becomes arbitrary and untestable."
-  },
-  {
-   "id": "V5.m1",
-   "parent": "V5",
-   "domain": "V",
-   "text": "The physical markers that distinguish one regional style from another within the same dance family",
-   "state": "unknown",
-   "added": "2026-12-13",
-   "machine": {
-    "proposed": "gemini-3.5-flash-lite",
-    "confirmed": "gemini-3.1-flash-lite"
-   },
-   "why": "The mentor cannot adjust its body without knowing what specific visual traits define each style."
   }
  ],
  "updated": "2026-12-13"
