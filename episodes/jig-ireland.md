@@ -1,6 +1,6 @@
 # Jig — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
@@ -345,7 +345,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 281 tutorial(s) of the folk-circle family studied · videos studied: 281
+Source: 294 tutorial(s) of the folk-circle family studied · videos studied: 294
 Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe

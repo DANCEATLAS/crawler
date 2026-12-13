@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gumboot",
  "name": "Gumboot",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZA"
@@ -11,7 +11,10 @@
   "slug": "gumboot",
   "name": "Gumboot",
   "country": "South Africa",
+  "country_code": "ZA",
+  "flag_emoji": "🇿🇦",
   "region": "Southern Africa",
+  "family": "folk-circle",
   "era": "1880s South African gold mine origin",
   "tagline": "South African gold mines — workers communicated by stomping gumboots and slapping chains when speech was forbidden in the mineshafts.",
   "profile": "The gumboot dance (or Isicathulo) is a South African dance that is performed by dancers wearing Wellington boots. In South Africa these are more commonly called gumboots. The boots may be embellished with bells, so that they ring as the dancers stamp on the ground. This sound would be a code or a different calling to say something to another person a short distance away. This was used to communicate in the mines as there was strictly no talking otherwise there would be severe, drastic punishments at the discretion of their superior.",
@@ -21,7 +24,9 @@
    "Gumboot (danse)",
    "gumboots",
    "kilby.sac.on.ca",
-   "gumboot dance"
+   "gumboot dance",
+   "Isicathulo",
+   "Gumboot dancing"
   ],
   "related": [
    "pantsula",
@@ -32,7 +37,11 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Gumboot_dance",
-   "Source: Gumboot dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Gumboot_dance"
+   "Source: Gumboot dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Gumboot_dance",
+   "https://www.wikidata.org/wiki/Q1434111",
+   "https://es.wikipedia.org/wiki/Gumboot",
+   "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+   "https://de.wikipedia.org/wiki/Gummistiefel-Tanz"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gumboot_dance",
   "wikidata_qid": "Q1434111",
@@ -100,6 +109,34 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-13T01:52:22Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "### Origins and History\nGumboot dancing, or Isicathulo, originated in the dark gold mine tunnels of the Witwatersrand near Johannesburg during the late 19th century and developed significantly under South Africa's apartheid regime. Miners were forced to work long shifts in knee-deep, infested water, prompting management to issue rubber Wellington boots—gumboots—rather than drain the tunnels. Under strict prohibitions against speaking, workers created a secret non-verbal language, slapping their boots, stomping, and rattling foot chains to pass messages across noisy mineshafts. On the surface, miners transformed these codes during their off-hours into elaborate dances. Though initially restricted, mine managers eventually permitted and sponsored competing company teams to entertain workers and visitors, giving rise to organized mine amphitheater competitions.\n\n### How It Is Danced\nPerformed traditionally in lines or group formations, gumboot relies on intense body percussion using the torso, hands, and rubber boots. Dancers execute rhythmic slaps against the calf, thigh, and boot soles paired with heavy heel stamps. The movement vocabulary integrates polyrhythm and full body articulation drawn from traditional African dances. Many step routines incorporate slapstick elements and sharp parodies of the rigid marching postures and gestures of mine overseers and guards.\n\n### Music and Instruments\nOriginally performed entirely acapella using only idiophones—the dancers' own bodies and rubber boots—the genre later incorporated vocal chants in isiZulu, Sesotho, and isiXhosa. Over the decades, accompanying ensembles evolved to include acoustic guitar, accordion, and violin. The sound features distinct polyrhythms, accented boot slaps, and metallic ringing produced by bottle caps or bells attached to the dancers' ankles.\n\n### Costume and Setting\nThe core costume consists of rubber Wellington boots (gumboots), often fitted with foam lining for protection or painted in bright patterns like zebra stripes. To mirror the noise of historical foot chains, dancers affix bottle caps (kronkorkendeckel) or small bells around their ankles. Outfits vary depending on the context, ranging from traditional miner work attire and hard hats to school uniforms or formal concert dress.\n\n### Occasions and Meaning\nWhat began as a survival mechanism and subterranean secret language grew into a vehicle for social commentary, solidarity, and cultural expression. Early songs encoded complaints about low wages, brutal superiors, and nostalgia for home in metaphors that guards could not decipher. Today, gumboot is performed at urban plazas like Cape Town's Victoria & Alfred Waterfront, cultural festivals, school showcases, and international theater tours.\n\n### Regional Variants and Lineage\nWhile rooted in South African township and mining culture, gumboot has expanded across borders. Zimbabwe's folk ensemble Black Umfolosi made the dance a centerpiece of their repertoire. Educational and performance institutions internationally, such as Pearson College UWC in Canada and the Drakensberg Boys' Choir, have maintained dedicated gumboot troupes for decades.",
+  "album_candidates": [
+   {
+    "title": "Gumboot guitar. Zulu street guitar music from South Africa",
+    "artist": "Janet Topp Fargion, Albert Nene",
+    "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gumboot_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gumboot_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 835,
+    "height": 1484,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "attribution": "Michal Maňas / Wikimedia Commons / CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGumboot_dancer.jpg",
+    "description": "Gumboot dancer. (Taken in Olomouc, The Czech Republic at the show about Zulu culture.)"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "tutorials": [
    {
     "youtube_id": "S_WgaAU0mSI",
@@ -124,6 +161,243 @@
    "indlamu"
   ]
  },
- "fingerprint": "761ac4e85f314a7e",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "Gumboot dancing, or Isicathulo, originated in the dark gold mine tunnels of the Witwatersrand near Johannesburg during the late 19th century and developed significantly under South Africa's apartheid regime. Miners were forced to work long shifts in knee-deep, infested water, prompting management to issue rubber Wellington boots—gumboots—rather than drain the tunnels. Under strict prohibitions against speaking, workers created a secret non-verbal language, slapping their boots, stomping, and rattling foot chains to pass messages across noisy mineshafts. On the surface, miners transformed these codes during their off-hours into elaborate dances. Though initially restricted, mine managers eventually permitted and sponsored competing company teams to entertain workers and visitors, giving rise to organized mine amphitheater competitions.",
+   "how_it_is_danced": "Performed traditionally in lines or group formations, gumboot relies on intense body percussion using the torso, hands, and rubber boots. Dancers execute rhythmic slaps against the calf, thigh, and boot soles paired with heavy heel stamps. The movement vocabulary integrates polyrhythm and full body articulation drawn from traditional African dances. Many step routines incorporate slapstick elements and sharp parodies of the rigid marching postures and gestures of mine overseers and guards.",
+   "music_and_instruments": "Originally performed entirely acapella using only idiophones—the dancers' own bodies and rubber boots—the genre later incorporated vocal chants in isiZulu, Sesotho, and isiXhosa. Over the decades, accompanying ensembles evolved to include acoustic guitar, accordion, and violin. The sound features distinct polyrhythms, accented boot slaps, and metallic ringing produced by bottle caps or bells attached to the dancers' ankles.",
+   "costume_and_setting": "The core costume consists of rubber Wellington boots (gumboots), often fitted with foam lining for protection or painted in bright patterns like zebra stripes. To mirror the noise of historical foot chains, dancers affix bottle caps (kronkorkendeckel) or small bells around their ankles. Outfits vary depending on the context, ranging from traditional miner work attire and hard hats to school uniforms or formal concert dress.",
+   "occasions_and_meaning": "What began as a survival mechanism and subterranean secret language grew into a vehicle for social commentary, solidarity, and cultural expression. Early songs encoded complaints about low wages, brutal superiors, and nostalgia for home in metaphors that guards could not decipher. Today, gumboot is performed at urban plazas like Cape Town's Victoria & Alfred Waterfront, cultural festivals, school showcases, and international theater tours.",
+   "notable_figures": "Zenzi Mbuli directed the Rishile Gumboot Dancers of Soweto, who toured Europe and North America with their stage production. International artists such as Zimbabwean group Black Umfolosi and South African recording project Boyoyo Boys helped popularize the style globally.",
+   "regional_variants": "Variants include street performance styles seen in Johannesburg and Cape Town, institutional choir adaptions such as the Drakensberg Boys' Choir white-boot performances, and international folk adaptations such as Black Umfolosi's repertoire in Zimbabwe.",
+   "lineage": "Derived from traditional Southern African dance forms brought by migrant workers to the mines, gumboot influenced modern percussive step traditions, township jive (mbaqanga), and international percussive arts platforms such as World of Step."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Stomp right heel firmly onto the floor to sound the heavy boot rubber.",
+    "Slap the outer right boot calf with the open palm of the right hand.",
+    "Slap the inner left boot ankle with the left hand while standing on the right leg.",
+    "Execute a synchronized double stomp (right-left) to establish a baseline meter."
+   ],
+   "rhythm": "Polyrhythmic ground meter, accentuated by synced body slapping and boot stamps.",
+   "formation": "Linear rows, semicircles, or opposing group lines.",
+   "level_notes": "Beginners focus on clear open-hand slaps against rubber boots and steady foot-stamping rhythm before combining multi-surface body taps."
+  },
+  "claims": [
+   {
+    "text": "Gumboot dance is performed by dancers wearing Wellington boots, known in South Africa as gumboots.",
+    "source": "https://en.wikipedia.org/wiki/Gumboot_dance"
+   },
+   {
+    "text": "The dance originated among black miners working in the gold mines of Witwatersrand near Johannesburg.",
+    "source": "https://es.wikipedia.org/wiki/Gumboot"
+   },
+   {
+    "text": "Talking was strictly forbidden in the mines, leading workers to use boot tapping as a coded language.",
+    "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz"
+   },
+   {
+    "text": "Many of the dance steps and routines parody the officers and guards who controlled the mine barracks.",
+    "source": "https://en.wikipedia.org/wiki/Gumboot_dance"
+   },
+   {
+    "text": "Gumboot dancers perform in tourist centers like the Victoria & Alfred Waterfront in Cape Town.",
+    "source": "https://en.wikipedia.org/wiki/Gumboot_dance"
+   },
+   {
+    "text": "Paul Simon featured the song Gumboots on his 1986 album Graceland.",
+    "source": "https://es.wikipedia.org/wiki/Gumboot"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Gumboot dancer.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gumboot_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Gumboot_dancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 835,
+    "height": 1484,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Michal Maňas",
+    "description": "Gumboot dancer. (Taken in Olomouc, The Czech Republic at the show about Zulu culture.)",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGumboot_dancer.jpg",
+    "attribution": "Michal Maňas / Wikimedia Commons / CC BY 4.0"
+   }
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "110-130",
+   "meter": "4/4",
+   "rhythm_pattern": "Syncopated polyrhythmic stamping combined with off-beat hand slaps and ankle bell accents.",
+   "instruments": [
+    "Idiophones (rubber boots, body slaps)",
+    "Ankle bells / bottle caps",
+    "Acoustic guitar",
+    "Accordion",
+    "Violin"
+   ],
+   "vocal_style": "Group call-and-response chants sung in isiZulu, Sesotho, or isiXhosa.",
+   "musical_form": "Sectional call-and-response led by a lead caller, interspersed with percussive break routines.",
+   "mood_keywords": [
+    "percussive",
+    "energetic",
+    "defiant",
+    "rhythmic",
+    "joyful"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Gumboot Guitar: Zulu Street Guitar Music from South Africa",
+     "artist": "Janet Topp Fargion and Albert Nene"
+    },
+    {
+     "title": "Gumboots",
+     "artist": "Paul Simon featuring Boyoyo Boys"
+    }
+   ],
+   "sound_description": "A sharp, heavy metallic and rubberized acoustic texture created by syncopated open-palm boot slaps, ringing ankle bells, and grounded heel thuds, frequently underlaid by acoustic guitar or vocal harmonies."
+  },
+  "movement_profile": {
+   "posture": "Upright to slightly forward-bent athletic stance with knees bent to absorb impact and bring the legs within easy reach of hand slaps.",
+   "footwork": "Stomping, heel strikes, and weight shifts executing precise syncopated patterns in rubber boots.",
+   "arms_and_hands": "Active hand slaps targeted at the outer calf, inner ankle, thighs, and boots, alternating rapidly between left and right.",
+   "hips_and_torso": "Dynamic torso articulation supporting rapid directional hand reach to lower legs.",
+   "formation_and_space": "Synchronized rows or semicircles with dancers executing spatial turns and line maneuvers.",
+   "partnering": "Non-contact rhythmic call-and-response between solo leaders and the ensemble line.",
+   "tempo_feel": "Driving, grounded, and percussive.",
+   "signature_moves": [
+    {
+     "name": "Boot Slap",
+     "description": "Striking the outer or inner side of the rubber boot with an open palm to produce a loud popping sound."
+    },
+    {
+     "name": "Chain Stamp",
+     "description": "Heavy grounded heel strike designed to vibrate ankle-attached bells or bottle caps."
+    }
+   ],
+   "levels_and_jumps": "Low to medium grounded levels with occasional explosive low hops to double-slap both boots in mid-air.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid striking knees directly or performing without proper footwear/padding to prevent impact injuries."
+  },
+  "episode_brief": {
+   "title_hook": "Rhythms from the Dark: The South African Gold Mine Code",
+   "logline": "Discover how South African miners turned silence and leg irons into an internationally celebrated percussive dance.",
+   "beats": [
+    "Archival story: Miners working in flooded Witwatersrand gold shafts under strict speech bans.",
+    "Sound breakdown: How slapping boots and rattling ankle caps formed a secret acoustic code.",
+    "Street performance: Modern gumboot dancers performing at Cape Town's Victoria & Alfred Waterfront.",
+    "Movement breakdown: Mastering basic boot slaps, stamps, and polyrhythmic patterns.",
+    "Ensemble finale: A full group routine combining vocal call-and-response with synchronized boot percussion."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master basic grounded stamps and single boot slaps.",
+     "drills": [
+      "Alternating heel stamps on 4/4 counts.",
+      "Right-hand slap to right boot calf on count 2 and 4.",
+      "Combining alternating stomps with single-hand calf slaps."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute syncopated polyrhythms using double boot slaps.",
+     "drills": [
+      "Inner and outer boot slap combinations.",
+      "Call-and-response clapping and boot tapping routines."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Perform full speed group choreographies with vocal lead calls.",
+     "drills": [
+      "Mid-air double boot slap jumps.",
+      "Fast tempo parody marching and percussive break sequences."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close-ups of decorated Wellington boots and bottle-cap ankle bells.",
+    "Wide shots of synchronized troupe lines stomping in unison.",
+    "Historic contrast imagery of mine shafts versus modern open-air plazas."
+   ],
+   "instructor_persona": "High-energy, grounded, and culturally respectful, emphasizing precise rhythmic execution and historical context.",
+   "music_cue": "Grounded acoustic guitar riff blending into sharp, unassisted boot slaps and group chant vocals."
+  },
+  "connections": [
+   {
+    "name": "Pantsula",
+    "relation": "sibling",
+    "note": "Shares South African township street dance heritage and high-energy footwork."
+   },
+   {
+    "name": "Indlamu",
+    "relation": "influence",
+    "note": "Traditional Zulu stamping dance that informed the body articulation of mine workers."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform hand slaps against thighs and calves while seated in a supportive chair, executing light heel taps on the floor.",
+    "standing_version": "Gentle standing heel taps and thigh slaps while holding onto a balance barre or chair back.",
+    "tempo_and_range": "Reduced tempo (80-90 BPM) with smaller hand motion range.",
+    "counts": "Simple 1-2-3-4 steady pulse.",
+    "avoid": [
+     "Jumping",
+     "High leg lifts",
+     "Heavy impact stomping"
+    ]
+   },
+   "children": {
+    "game_version": "Call-and-response rhythm game where children copy pattern slaps made by the leader on their boots.",
+    "duration_minutes": "15",
+    "counts": "Basic 4-count patterns.",
+    "avoid": [
+     "Excessive force when slapping boots",
+     "Complex fast polyrhythms"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-13T01:52:22Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 12,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/gumboot.json"
+ },
+ "fingerprint": "6654c79dbdbc32da",
+ "updated": "2026-12-13"
 }

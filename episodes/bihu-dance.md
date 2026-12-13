@@ -1,6 +1,6 @@
 # Bihu — episode pack
 
-*Status: draft · built 2026-12-12 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); notable figures; two or more connections
 
@@ -118,7 +118,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Slow walk into the performance space
 NARRATION: Step 2: Placement of hands above hips with palms facing outwards
 NARRATION: Drill: Practice the inverted triangle hand placement
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -141,8 +141,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: bending the knees too much while breaking the waist
+NARRATION: Teachers of this dance warn against: moving too roughly instead of smoothly
 NARRATION: Teachers of this dance warn against: placing hands on the sides of the waist instead of the back
-NARRATION: Teachers of this dance warn against: moving shoulders and back instead of hips
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -188,7 +189,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Slow walk into the performance space
 NARRATION: Step 2: Placement of hands above hips with palms facing outwards
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -211,8 +212,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: bending the knees too much while breaking the waist
+NARRATION: Teachers of this dance warn against: moving too roughly instead of smoothly
 NARRATION: Teachers of this dance warn against: placing hands on the sides of the waist instead of the back
-NARRATION: Teachers of this dance warn against: moving shoulders and back instead of hips
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -257,7 +259,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Swaying while bending forward from the waist
 NARRATION: Step 2: Pelvic and breast thrusts in time with the music
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
@@ -278,8 +280,9 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
+NARRATION: Teachers of this dance warn against: bending the knees too much while breaking the waist
+NARRATION: Teachers of this dance warn against: moving too roughly instead of smoothly
 NARRATION: Teachers of this dance warn against: placing hands on the sides of the waist instead of the back
-NARRATION: Teachers of this dance warn against: moving shoulders and back instead of hips
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -321,10 +324,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-4-5-6-7-8
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: sereki pak; pakhila pak; mourai sali dhora; takuri pak; hauli pak; kokal bhanga; hori gita
-Common mistakes the studied teachers name: placing hands on the sides of the waist instead of the back; moving shoulders and back instead of hips
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 8
+Cues: 1 2 3 4 5 6 7 8; sereki pak; pakhila pak; mourai sali dhora; takuri pak; hauli pak; kokal bhanga; hori gita
+Common mistakes the studied teachers name: bending the knees too much while breaking the waist; moving too roughly instead of smoothly; placing hands on the sides of the waist instead of the back; moving shoulders and back instead of hips
 
 Sources (4): https://en.wikipedia.org/wiki/Bihu_dance; https://www.wikidata.org/wiki/Q3351768; https://archive.org/details/kacharis009491mbp; https://archive.org/details/celebrationoflif0000pani

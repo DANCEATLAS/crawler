@@ -1,6 +1,6 @@
 # Janger — episode pack
 
-*Status: draft · built 2026-12-12 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; the music & instruments section; the costume & setting section
 
@@ -114,7 +114,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Tableau vivant opening posture
 NARRATION: Step 2: Elaborate male kecak movement sequence
 NARRATION: Drill: Hold the static opening tableau vivant position for 30 seconds
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -181,7 +181,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Fluid, undulating arm movements
 NARRATION: Step 2: Perimeter seating forming theatrical playing boundary
 NARRATION: Drill: Isolate wrist and elbow articulation in slow tempo
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -249,7 +249,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Fluid, undulating arm movements
 NARRATION: Step 2: Perimeter seating forming theatrical playing boundary
 NARRATION: Drill: Sing the welcoming song while holding group alignment
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -313,9 +313,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 281 tutorial(s) of the folk-circle family studied · videos studied: 281
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (2): https://en.wikipedia.org/wiki/Janger_dance; https://www.wikidata.org/wiki/Q1195657

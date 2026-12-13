@@ -1,13 +1,13 @@
 {
  "contract": "da_music_card_v1",
  "slug": "calypso-dance",
- "name": "Limbo",
+ "name": "Calypso (dance)",
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 11,
-  "missing": 18
+  "one_witness": 10,
+  "missing": 19
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -31,7 +31,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "A driving, syncopated percussion-heavy sound characterized by the bright timbre of steelpans and a steady, mid-tempo beat that facilitates rhythmic shuffling.",
+   "value": "A drive of syncopated Afro-Caribbean drumming paired with steelpan percussion or clave rhythms, punctuated by vocal chants encouraging the dancer's descent under the bar.",
    "witnesses": [
     "the dance's research"
    ]
@@ -39,17 +39,7 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
-   "value": "its music runs at 110-130",
-   "witnesses": [
-    "the dance's research"
-   ],
-   "beats_a_minute": [
-    110,
-    130
-   ],
-   "measured": [],
-   "say_otherwise": 0
+   "state": "missing"
   },
   "meter": {
    "state": "one witness",
@@ -63,7 +53,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Clave-based or syncopated Afro-Caribbean drum patterns.",
+   "value": "Specific Afro-Caribbean drum patterns and key Caribbean clave rhythms.",
    "witnesses": [
     "the dance's research"
    ]
@@ -82,10 +72,8 @@
   "instruments": {
    "state": "one witness",
    "value": [
-    "Drums",
-    "Steelpan",
-    "Guitar",
-    "Percussion"
+    "Afro-Caribbean drums",
+    "steelpan"
    ],
    "witnesses": [
     "the dance's research"
@@ -94,7 +82,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Chanted or melodic Calypso/Soca vocals.",
+   "value": "Calypso and soca call-and-response vocal chants.",
    "witnesses": [
     "the dance's research"
    ]
@@ -112,7 +100,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Strophic with repetitive rhythmic hooks.",
+   "value": "Strophic rhythmic song structure with drum breaks.",
    "witnesses": [
     "the dance's research"
    ]
@@ -190,5 +178,5 @@
   "the_tradition_is_named": "Trinidad and Tobago, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

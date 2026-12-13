@@ -1,6 +1,6 @@
 # Texas Tommy (dance) — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
 
@@ -145,6 +145,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.
 NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
+NARRATION: Teachers of this dance warn against: holding the follower's hand too tightly
+NARRATION: Teachers of this dance warn against: stopping the momentum
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the hop-kick footwork tap rhythm seated in a chair while maintaining gentle arm sway. · For children: The Spin and Catch Game: partners dance in place and perform a single-hand spin on count 5, freezing in place when caught.
 MUSIC: silence
@@ -218,6 +220,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.
 NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
+NARRATION: Teachers of this dance warn against: holding the follower's hand too tightly
+NARRATION: Teachers of this dance warn against: stopping the momentum
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the hop-kick footwork tap rhythm seated in a chair while maintaining gentle arm sway. · For children: The Spin and Catch Game: partners dance in place and perform a single-hand spin on count 5, freezing in place when caught.
 MUSIC: silence
@@ -289,6 +293,8 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.
 NARRATION: Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position
+NARRATION: Teachers of this dance warn against: holding the follower's hand too tightly
+NARRATION: Teachers of this dance warn against: stopping the momentum
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the hop-kick footwork tap rhythm seated in a chair while maintaining gentle arm sway. · For children: The Spin and Catch Game: partners dance in place and perform a single-hand spin on count 5, freezing in place when caught.
 MUSIC: silence
@@ -334,10 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-and-4-5-6-7-and-8
-Demonstration: views used by most teachers: front, side; tempo progression: full
-Cues: long long and low; flick the wrist; connect underneath the wrist
-Common mistakes the studied teachers name: trying to put the hand behind the back too early or into a standard handshake position
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
+Cues: long long and low; flick the wrist; connect underneath the wrist; keep moving; pass the hand; catch her
+Common mistakes the studied teachers name: trying to put the hand behind the back too early or into a standard handshake position; holding the follower's hand too tightly; stopping the momentum
 
 Sources (3): https://en.wikipedia.org/wiki/Texas_Tommy_(dance); https://www.wikidata.org/wiki/Q7708173; https://fr.wikipedia.org/wiki/Texas_Tommy

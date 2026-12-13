@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "winterguard",
  "name": "Winterguard",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -35,6 +35,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Winter_guard",
   "wikidata_qid": "Q8026379",
   "unesco": false,
+  "hero_video_youtube_id": "G94t1PFl8Ws",
+  "video_stack": [
+   {
+    "youtube_id": "G94t1PFl8Ws",
+    "role": "hero",
+    "title": "University of Georgia Winterguard 2015 \"Chandelier\"",
+    "channel": "Bridget Bott",
+    "hd": true
+   },
+   {
+    "youtube_id": "b_oi_Nqxe6I",
+    "role": "rendition",
+    "title": "Aimachi Winterguard WGI 2015 - A Thousand Cranes",
+    "channel": "พี่โจ้ ประถมบันเทิงศิลป์",
+    "hd": true
+   },
+   {
+    "youtube_id": "r-unZDbQ7UU",
+    "role": "rendition",
+    "title": "JMU Nuance Winterguard 2016 - \"Roses in Bloom\"",
+    "channel": "Keezfocer",
+    "hd": true
+   },
+   {
+    "youtube_id": "MSQWlBcihK0",
+    "role": "rendition",
+    "title": "Clear Brook JV Winter Guard - Toxic",
+    "channel": "Adam Presley",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -71,7 +102,13 @@
    }
   ],
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-13T02:07:14Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -299,37 +336,199 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "BNEWS Sports Feature: Burlington High School Winter Guard",
+    "url": "https://archive.org/details/bcatvma-BNEWS_Sports_Feature_-_Burlington_High_School_Winter_Guard",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Burlington High School has many sports and activities throughout the years. One of the newest additions to the mix, is Winter Guard A sport that uses both dance routines and equipment Winter Guard.",
+    "source": "archive"
+   },
+   {
+    "title": "LCHS Winter Guard performance. 2/13/23",
+    "url": "https://archive.org/details/lcpsva-LCHS_Winter_Guard_performance._2_13_23",
+    "year": 2023,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "A three song performance from the colorful LCHS Winter Guard. Director of Bands - Mr. Frederick Color Guard advisor - Ms. Romero Produced by LCPS.TV #aroundthedistrict #dance #bulldawgs #LCHS",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-12T03:05:04Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   }
-  ]
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "MM1zii91WAs",
+   "url": "https://www.youtube.com/watch?v=MM1zii91WAs",
+   "title": "USF Colorguard/ Winterguard Social Distance Dance Tutorial",
+   "channel": "USF Colorguard, Feature Twirlers, & Winterguard",
+   "analysed_on": "2026-12-13",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "full_demo",
+     "note": "Full demonstration of the routine from the front view with music"
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "full_demo",
+     "note": "Full demonstration of the routine from the back view with music"
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "breakdown",
+     "note": "Detailed step-by-step breakdown of the choreography with counts and terminology"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pencil turn",
+     "counts": "1-2",
+     "description": "Turn on right foot, point left leg; Arms follow the turn",
+     "t": "1:07",
+     "seconds": 67
+    },
+    {
+     "name": "Land",
+     "counts": "3",
+     "description": "Land on both feet in front; Arms in front",
+     "t": "1:09",
+     "seconds": 69
+    },
+    {
+     "name": "Throw",
+     "counts": "4",
+     "description": "Right foot in coupe; Circle arms and throw",
+     "t": "1:12",
+     "seconds": 72
+    }
+   ],
+   "cues": [
+    "Pencil turn on my right foot",
+    "Hold the coupé",
+    "Starfish jump",
+    "Throw down"
+   ],
+   "teacher_style": "The instructor provides a detailed step-by-step walkthrough of the choreography, explaining both footwork and arm placement. She combines counts and technical dance terminology throughout the demonstration.",
+   "distinctive_method": "Breaking down continuous contemporary dance phrases directly into numbered counts while incorporating classical ballet terminology.",
+   "what_works": [
+    "Clear verbal descriptions accompanying each movement",
+    "Showing both front and back views for the full demonstration"
+   ],
+   "what_hinders": [
+    "Demonstrating at full speed during the breakdown can make complex transitions hard to follow"
+   ],
+   "evidence": [
+    {
+     "start_s": 54,
+     "end_s": 80,
+     "topic": "teaching",
+     "observation": "Teacher stands outdoors on grass demonstrating initial turn and arm movements while talking.",
+     "viewpoint": "Side view, unknown mirroring",
+     "cannot_infer": "Exact foot placement and weight distribution on grass",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 33,
+    "to_s": 513,
+    "asked_on": "2026-12-13",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "performances": [
+  {
+   "youtube_id": "G94t1PFl8Ws",
+   "url": "https://www.youtube.com/watch?v=G94t1PFl8Ws",
+   "analysed_on": "2026-12-13",
+   "observation": {
+    "setting": "indoor arena or gymnasium with stadium seating around a large tarp floor",
+    "dancers": "group of about 25 young women",
+    "formation_and_space": "dynamic shifting formations: scattered, circles, lines, moving across the entire floor tarp",
+    "posture": "upright contemporary dance posture alternating with floor-bound and low crouching positions",
+    "footwork": "contemporary dance steps including leaps, turns, kicks, floor slides, and rapid footwork on bare feet",
+    "arms_and_hands": "expressive contemporary arm gestures, extensions, spinning and holding flags and prop rifles",
+    "hips_and_torso": "fluid contractions, arches, bends, and torso isolations",
+    "partnering": "none",
+    "levels_jumps_turns": "leaps, high kicks, floor work, rolls, and turns",
+    "costume_and_props": "matching purple skirt with high slit, purple sequined floral crop top, bare feet; holding flags and prop rifles",
+    "cannot_infer": "exact footwork details during fast group sections due to wide camera angles",
+    "music_heard": {
+     "instruments": [
+      "keyboard",
+      "synthesizer",
+      "percussion"
+     ],
+     "vocals": "female solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 30,
+      "end_s": 39,
+      "what": "solo dancer performing leaps and kicks while other dancers lie on the floor"
+     },
+     {
+      "start_s": 130,
+      "end_s": 138,
+      "what": "dancers rising together holding pink flags and spinning them in unison"
+     },
+     {
+      "start_s": 220,
+      "end_s": 229,
+      "what": "dancers spinning white prop rifles while performing synchronized leg extensions and turns"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/winterguard.json"
  },
- "fingerprint": "237c6817981800e8",
- "updated": "2026-12-12"
+ "fingerprint": "92d75badbdcdfcc3",
+ "updated": "2026-12-13"
 }

@@ -297,19 +297,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   }
  },
@@ -356,6 +353,13 @@
     }
    ],
    "steps": [
+    {
+     "name": "Texas Tommy",
+     "counts": "1-2-3&4-5-6-7-8",
+     "description": "The leader and follower step back on 1, 2, then do a triple step on 3&4, then step on 5, 6, 7, 8.; The leader leads the follower into an outside turn, placing his right hand behind her back on count 4",
+     "t": "0:29",
+     "seconds": 29
+    },
     {
      "name": "Texas Tommy Turn",
      "counts": "1-2-3-4-5-6-7-8",
@@ -405,6 +409,153 @@
      "verification": "model_candidate"
     }
    ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-13",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
+   "youtube_id": "OlVEvYT6cyc",
+   "url": "https://www.youtube.com/watch?v=OlVEvYT6cyc",
+   "title": "Swingout with Texas Tommy Snap Around (Advanced) Tutorial - technique, rotational, keeping flow",
+   "channel": "swinginstyle",
+   "analysed_on": "2026-12-13",
+   "level": "advanced",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8-9-10",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the dance variation."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "full_demo",
+     "note": "The teachers perform the full move from multiple angles."
+    },
+    {
+     "t": "0:27",
+     "seconds": 27,
+     "segment": "breakdown",
+     "note": "The teachers break down the move into smaller, manageable parts."
+    },
+    {
+     "t": "0:42",
+     "seconds": 42,
+     "segment": "other",
+     "note": "The teachers discuss the importance of connection and momentum."
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "breakdown",
+     "note": "The teachers focus on the footwork."
+    },
+    {
+     "t": "4:44",
+     "seconds": 284,
+     "segment": "other",
+     "note": "The teachers provide a final recap from multiple angles."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Texas Tommy variation",
+     "counts": "1-10",
+     "description": "A partner dance move involving a breakaway spin and a hand pass."
+    }
+   ],
+   "cues": [
+    "keep moving",
+    "pass the hand",
+    "catch her"
+   ],
+   "images": [
+    "slingshot action",
+    "circular feeling"
+   ],
+   "common_mistakes": [
+    "holding the follower's hand too tightly",
+    "stopping the momentum"
+   ],
+   "safety": [
+    "avoid leaning over the partner"
+   ],
+   "teacher_style": "The teachers use a collaborative, conversational approach, frequently checking in with each other to ensure clarity. They emphasize the importance of maintaining momentum and flow throughout the movement.",
+   "distinctive_method": "The teachers use a collaborative, conversational style, frequently checking in with each other to ensure clarity and emphasize the importance of maintaining momentum.",
+   "what_works": [
+    "The teachers provide multiple angles and slow-motion demonstrations.",
+    "The teachers explain the 'why' behind the movements, such as the importance of momentum."
+   ],
+   "what_hinders": [
+    "The lesson is fast-paced and assumes prior knowledge of swing dance terminology."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teachers stand side-by-side and introduce the dance.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 13,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teachers perform the move together.",
+     "viewpoint": "side",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 27,
+     "end_s": 40,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates the footwork slowly.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 42,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "The teacher explains the hand connection.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 335,
+     "end_s": 345,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork for the follower.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 444,
+     "end_s": 460,
+     "topic": "movement",
+     "observation": "The teachers perform the move from a new angle.",
+     "viewpoint": "back",
+     "verification": "model_candidate"
+    }
+   ],
    "seen": {
     "from_s": 0,
     "to_s": 480,
@@ -421,6 +572,6 @@
   "polished": false,
   "file": "episodes/texas-tommy-dance.json"
  },
- "fingerprint": "7d74aaab56971d16",
- "updated": "2026-12-12"
+ "fingerprint": "1c2fe29f1bb75384",
+ "updated": "2026-12-13"
 }

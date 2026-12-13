@@ -1,13 +1,79 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rounded, wave-like motions; gestures (mudras) express longing or cheer",
+      "difficulty": "advanced",
+      "footwork": "Soft, gliding steps; the front of the foot touches the ground first",
+      "formation_and_space": "Circular formations (Mandal Rasak) or geometric patterns (Danda Rasak)",
+      "hips_and_torso": "Continuous figure-eight or elliptical movements",
+      "levels_and_jumps": "Low to medium levels for lasya; high jumps and spins for tandava (male)",
+      "partnering": "Gopis dance in relation to a central Krishna character",
+      "posture": "Upright but fluid, with knees slightly bent to act as shock absorbers",
+      "signature_moves": [
+        {
+          "description": "The foundational basic dance movement in Raas dances",
+          "name": "Chali"
+        },
+        {
+          "description": "A vigorous drum dance involving jumps, squats, and spins while playing the Pung",
+          "name": "Pung Cholom"
+        }
+      ],
+      "tempo_feel": "Dreamy and wavelike, dissolving one movement into the next",
+      "what_to_avoid": "Avoid jerky movements, straight lines, or striking the floor with the heel"
+    },
+    "music_profile": {
+      "instruments": [
+        "Pung (barrel drum)",
+        "Kartal (cymbals)",
+        "Pena (fiddle)",
+        "Bansi (flute)",
+        "Harmonium"
+      ],
+      "meter": "Complex rhythmic cycles (Talas)",
+      "mood_keywords": [
+        "Devotional",
+        "Peaceful",
+        "Spiritual",
+        "Lyrical"
+      ],
+      "musical_form": "Sankirtana-based devotional suites",
+      "reference_recordings": [
+        {
+          "artist": "Traditional Meitei Artists",
+          "title": "Nata Sankirtana"
+        }
+      ],
+      "rhythm_pattern": "Syncopated beats where dance accents may fall slightly before or after the drum strike",
+      "sound_description": "A blend of high-pitched flute melodies, the rhythmic thrum of the Pung drum, and choral singing in Braj Bhasha or Sanskrit.",
+      "tempo_bpm": "Variable, often starting slow and meditative",
+      "vocal_style": "Devotional singing of classical poetry (Padavali)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Chali (basic movement sequence)",
+        "Toe-first landing with soft knees",
+        "Rounded arm movements (avoiding straight lines)",
+        "Figure-eight torso undulations",
+        "Subdued footwork without ankle bells"
+      ],
+      "formation": "Circular (Mandal) or geometric patterns with Krishna at the center",
+      "level_notes": "Beginners focus on the 'lasya' grace and the 'Chali' steps; advanced students learn the 'tandava' drum dances.",
+      "rhythm": "Complex cycles set by the Pung drum and Kartal cymbals"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "34953c33849ac9e502118500d078728c00bb5fb67df1066c5d61fd7001bdaa39",
+  "fingerprint": "6465ac01b319b30b12888225205898db399ebb606302cb748072a5ee37de6464",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +81,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic counts for the 'Achouba Bhangi Pareng'? Evidence needed: https://en.wikipedia.org/wiki/Manipuri_dance"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +98,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How does the 'Potloi' skirt's stiffness specifically restrict or enable the 'floating' leg movement? Evidence needed: https://fr.wikipedia.org/wiki/Manipuri_(danse)"
     ]
   },
   "id": "atlas:manipuri",
@@ -45,8 +110,27 @@
   ],
   "music_options": [],
   "name": "Manipuri",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "1299b6e4aa6efc74",
+      "next_evidence": "https://en.wikipedia.org/wiki/Manipuri_dance",
+      "question": "What are the specific rhythmic counts for the 'Achouba Bhangi Pareng'?",
+      "source": "https://en.wikipedia.org/wiki/Manipuri_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate instructional counts for the most foundational classical sequence."
+    },
+    {
+      "domain": "video",
+      "id": "5f1b83c6a50d53c9",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Manipuri_(danse)",
+      "question": "How does the 'Potloi' skirt's stiffness specifically restrict or enable the 'floating' leg movement?",
+      "source": "https://fr.wikipedia.org/wiki/Manipuri_(danse)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To understand the mechanical interaction between the costume and the 'Chali' step for digital modeling."
+    }
+  ],
+  "research_file": "research_results/manipuri.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +142,11 @@
   "slug": "manipuri",
   "sources": [
     "https://en.wikipedia.org/wiki/Manipuri_dance",
-    "https://www.britannica.com/art/manipuri"
+    "https://www.wikidata.org/wiki/Q511116",
+    "https://es.wikipedia.org/wiki/Manipuri",
+    "https://fr.wikipedia.org/wiki/Manipuri_(danse)",
+    "https://de.wikipedia.org/wiki/Manipuri_(Tanz)"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

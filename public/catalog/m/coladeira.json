@@ -1,0 +1,233 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "coladeira",
+ "name": "Coladeira",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 1,
+  "one_witness": 13,
+  "missing": 15
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Cape Verde, Africa",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "Bright, buoyant Cape Verdean string ensemble music defined by rhythmic cavaquinho strumming, rolling guitar thumb-bass lines, crisp percussive accents, and lyrical vocal refrain melodies.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "held",
+   "value": "its music runs at 60-120 BPM",
+   "witnesses": [
+    "the dance's research",
+    "a measure of Tchapéu di Padja, Simentera"
+   ],
+   "beats_a_minute": [
+    60,
+    120
+   ],
+   "measured": [
+    116.8
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "2-beat bar (2/4)",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "missing"
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Mãozada guitar strumming pairing thumb bass notes on main beats with rhythmic finger chord strikes, syncopated melodies over binary meter",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "missing"
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "9331dd99-be39-40fa-884e-64f7cbfe0a56"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Guitar (violão)",
+    "Cavaquinho",
+    "Violin (rabeca)",
+    "Clarinet",
+    "Trumpet",
+    "Percussion (shaker, güiro/reco-reco, cowbell, congas)",
+    "Electric bass",
+    "Synthesizer"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Joyful, lyrical lead vocal executing verse-refrain structures with satirical or romantic expression",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "D major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Instrumental soloist introduction leading into alternating strophes and chorus, featuring middle instrumental soloist improvisation",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 342,
+    "middle": 342,
+    "longest": 342
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "one witness",
+   "value": [
+    {
+     "title": "Sodade",
+     "performer": "Cesária Évora",
+     "musicbrainz": "06f459b2-b454-41ac-a1f9-96e56efcf9e2",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Tchapéu di Padja",
+     "performer": "Simentera",
+     "musicbrainz": "9331dd99-be39-40fa-884e-64f7cbfe0a56",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Paródia Familiar",
+     "performer": "Ildo Lobo",
+     "musicbrainz": "b6f2945d-f86c-48c9-8193-a2c9e42543a1",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "missing"
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "one witness",
+   "value": [
+    "its tempo lies in the span the style holds"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Cape Verde, Africa",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-13"
+}

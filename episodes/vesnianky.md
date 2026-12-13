@@ -1,8 +1,8 @@
 # Vesnianky — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authentic Ukrainian ethnographer and folk ensemble dancer celebrating community heritage.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Awakening the Earth: The Spring Rituals of Ukraine
 NARRATION: This is Vesnianky. Pre-Christian to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (4uwBvpkB_JM)
 ON SCREEN: Title card: Vesnianky · Ukraine · Pre-Christian to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Vesnianky are danced in open-air choral formations (khorovody) featur
 NARRATION: Young girls form circles or winding lines outside villages, on elevated grounds, or in churchyards after Easter services.
 NARRATION: Choreography incorporates symbolic agricultural and nature pantomime, such as imitating birds, plowing, sowing, and animal movements.
 NARRATION: Watch for Bird Calling Gesture, Agricultural Pantomime.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (4uwBvpkB_JM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Open-air circular chains (khorovody) or facing lines outdoors, in churchyards, or on elevated terrain
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -315,7 +315,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '4uwBvpkB_JM', 'checked_by_vision_model': True, 'title': 'Vesnianka. Kalyna State Academic Folk Ensemble'}
 Images: 4 licensed — File:Микола Аркас. Історія України-Русі (1912).pdf / Wikimedia Commons / Public domain (Public domain); Unknown authorUnknown author / Wikimedia Commons / Public domain (Public domain); Валентин / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Микола Василечко / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Woven floral wreaths worn on the head, Bird-shaped ritual baked bread, Sunlit elevated outdoor fields and traditional churchyards
@@ -325,7 +325,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 281 tutorial(s) of the folk-circle family studied · videos studied: 281
+Source: 294 tutorial(s) of the folk-circle family studied · videos studied: 294
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe

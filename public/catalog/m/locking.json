@@ -6,14 +6,17 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 2,
-  "one_witness": 10,
-  "missing": 17
+  "one_witness": 12,
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "one witness",
+   "value": "Locking",
+   "witnesses": [
+    "one catalogue"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -31,7 +34,7 @@
   },
   "described": {
    "state": "one witness",
-   "value": "Classic 1970s funk driven by prominent, syncopated electric basslines, crisp snare backbeats, and punchy horn arrangements. Dancers react directly to sudden stops and accents in the track, matching rhythmic fills with wrist rolls and freezes.",
+   "value": "Upbeat classic funk driven by a prominent syncopated bassline, sharp brass accents, rhythmic guitar strumming, and steady drum grooves.",
    "witnesses": [
     "the dance's research"
    ]
@@ -39,7 +42,17 @@
  },
  "time": {
   "tempo": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "its music runs at 100-125 BPM",
+   "witnesses": [
+    "the dance's research"
+   ],
+   "beats_a_minute": [
+    100,
+    125
+   ],
+   "measured": [],
+   "say_otherwise": 0
   },
   "meter": {
    "state": "one witness",
@@ -60,7 +73,7 @@
   },
   "rhythm_cell": {
    "state": "one witness",
-   "value": "Syncopated funk grooves emphasizing backbeats and strong horn or bass accents.",
+   "value": "Heavy syncopated funk beat with strong accents on counts 2 and 4.",
    "witnesses": [
     "the dance's research"
    ]
@@ -124,7 +137,7 @@
     "Electric bass",
     "Drums",
     "Brass section",
-    "Rhythm guitar"
+    "Electric guitar"
    ],
    "witnesses": [
     "the dance's research"
@@ -133,7 +146,7 @@
   },
   "voice": {
    "state": "one witness",
-   "value": "Soulful, energetic funk vocal calls and shouts.",
+   "value": "Exclamatory, energetic funk vocals with call-and-response elements",
    "witnesses": [
     "the dance's research"
    ]
@@ -151,7 +164,7 @@
  "form": {
   "form": {
    "state": "one witness",
-   "value": "Rhythmic verse-chorus funk grooves built on repeated vamps.",
+   "value": "Strophic groove-based funk compositions with extended breakdown sections",
    "witnesses": [
     "the dance's research"
    ]
@@ -175,7 +188,7 @@
   },
   "free_recordings": {
    "state": "missing",
-   "candidates_not_read": 0
+   "candidates_not_read": 1
   }
  },
  "teaching": {
@@ -227,5 +240,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

@@ -395,6 +395,114 @@
  },
  "lessons": [
   {
+   "youtube_id": "VEuubP-u5FI",
+   "url": "https://www.youtube.com/watch?v=VEuubP-u5FI",
+   "title": "Armenian Dance Tutorial- Gyovnd Գյովնդ",
+   "channel": "Lernazang Ensemble",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Demonstration with music"
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "intro",
+     "note": "Introduction of instructor and ensemble"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "context",
+     "note": "Explanation of zspanak technique"
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "breakdown",
+     "note": "Knee bending and rhythm practice"
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "breakdown",
+     "note": "Adding basic steps to the right"
+    },
+    {
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "breakdown",
+     "note": "Adding the pattern of two right and one left with touch"
+    },
+    {
+     "t": "1:54",
+     "seconds": 114,
+     "segment": "music_practice",
+     "note": "Full dance practice with live music and guest dancers"
+    }
+   ],
+   "steps": [
+    {
+     "name": "zspanak (spring)",
+     "counts": "1-2",
+     "description": "Knee bending and bouncing rhythm serving as the primary technique"
+    },
+    {
+     "name": "Gyovnd basic step pattern",
+     "counts": "1-2",
+     "description": "Two steps to the right with a touch, followed by one step to the left with a touch"
+    }
+   ],
+   "cues": [
+    "move to your right",
+    "two to the right",
+    "one to the left"
+   ],
+   "images": [
+    "spring"
+   ],
+   "teacher_style": "The instructor teaches in a calm, encouraging manner, combining verbal explanations with live accompaniment from fellow ensemble members. She breaks down the foundational technique step by step before adding directional patterns.",
+   "distinctive_method": "Integrating live traditional instruments (dhol and shvi) directly into the tutorial setting.",
+   "what_works": [
+    "Clear breakdown of technique before adding steps",
+    "Live musical accompaniment helps establish rhythm"
+   ],
+   "what_hinders": [
+    "Lack of back view or mirrored demonstration makes directional learning harder"
+   ],
+   "evidence": [
+    {
+     "start_s": 38,
+     "end_s": 57,
+     "topic": "teaching",
+     "observation": "Instructor stands facing camera explaining cultural context and technique name",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 58,
+     "end_s": 78,
+     "topic": "movement",
+     "observation": "Instructor demonstrates knee bending to a steady beat",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "subtle weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "jvzpnqYsLpw",
    "url": "https://www.youtube.com/watch?v=jvzpnqYsLpw",
    "title": "World Dance with Olga | 5 Easy Steps | Armenian Folk Dance Tutorial",
@@ -508,6 +616,6 @@
   "polished": false,
   "file": "episodes/armenian-dance.json"
  },
- "fingerprint": "86b575cee644fec6",
- "updated": "2026-12-06"
+ "fingerprint": "b6ec8320a9d8c999",
+ "updated": "2026-12-13"
 }

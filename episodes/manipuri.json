@@ -1,0 +1,474 @@
+{
+ "slug": "manipuri",
+ "name": "Manipuri",
+ "pack_version": "e2",
+ "built_at": "2026-12-13T02:48:15Z",
+ "researched_at": "2026-12-13T01:57:28Z",
+ "qc_score": 9.5,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A serene Guru from the Jhaveri lineage, emphasizing devotion over athleticism.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Manipuri",
+   "Jagoi",
+   "Manipuri Raas Leela",
+   "Jagoi Raas",
+   "Manipuri Nartanam"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Manipuri",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Floating Saints of Manipur",
+     "This is Manipuri. 18th century (formalized)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (VfnwDXQbrnU)",
+     "Title card: Manipuri · India · 18th century (formalized)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "While oral traditions link the dance to the Gandharvas of the Ramayana and Mahabharata, reliable records begin in the early 18th century.",
+     "King Pitambar Charairongba adopted Vaishnavism in 1704, but it was King Rajarshi Bhagyachandra (r. 1759–1798) who codified the style and designed the iconic Kumil costume.",
+     "In 1919, Rabindranath Tagore witnessed a Goshtha Lila performance in Sylhet and was so moved that he invited Guru Budhimantra Singh to teach the form at Shantiniketan, sparking a modern revival."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Manipuri is a purely spiritual experience centered on 'Madhura Raas' (divine love).",
+     "Major performances occur on full moon nights: Maha Raas in Kartik (November) and Basanta Raas during Holi (April).",
+     "It depicts the 'Ashta Nayika' (eight shades of a heroine) and the longing of the Gopis for Krishna, serving as a communal act of devotion.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Kalpana - 1948 - Uday Shankar, Amala.webm (https://upload.wikimedia.org/wikipedia/commons/9/90/Kalpana_-_1948_-_Uday_Shankar%2C_Amala.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is based on 'Chali' or 'Chari', the basic movement pattern.",
+     "It emphasizes rounded, fluid motions, avoiding sharp edges or straight lines.",
+     "Dancers land on the front of the foot first, using joints as shock absorbers.",
+     "Watch for Chali, Pung Cholom."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (VfnwDXQbrnU)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular formations (Mandal Rasak) or geometric patterns (Danda Rasak)"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary instrument is the Pung (barrel drum), which is often played by the dancers themselves in Pung Cholom.",
+     "Other instruments include the Kartal (cymbals), Pena (stringed fiddle), Bansi (flute), and Sembong.",
+     "Listen for the Pung (barrel drum), Kartal (cymbals), Pena (fiddle), Bansi (flute).",
+     "The pulse is Complex rhythmic cycles (Talas).",
+     "A blend of high-pitched flute melodies, the rhythmic thrum of the Pung drum, and choral singing in Braj Bhasha or Sanskrit."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Nata Sankirtana — Traditional Meitei Artists",
+     "Waveform or rhythm-pattern graphic: Syncopated beats where dance accents may fall slightly before or after the drum strike"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Women wear the 'Potloi' ensemble: the 'Kumil' (stiff cylindrical skirt), 'Koknam' (silver-zari gauze overhead), and 'Meikhumbi' (transparent veil).",
+     "Men wear a yellow-orange 'dhoti' for Krishna and a green/blue one for Balaram, topped with a peacock feather crown.",
+     "Performances traditionally take place in temple courtyards or 'Mandaps' under the light of the full moon."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include King Bhagyachandra, King Gambhir Singh, and King Chandrakirti Singh.",
+     "Modern revivalists include Guru Budhimantra Singh, Guru Naba Kumar, and the Jhaveri sisters (Nayana, Suverna, Darshana, and Ranjana), who popularized the form in Mumbai.",
+     "Variants include the 'Tal Rasak' (clapping dance), 'Danda Rasak' (stick dance), and 'Mandal Rasak' (circle dance).",
+     "The dance follows the Natya Shastra traditions fused with local Meitei art forms."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Manipuri is parent of Lai Haraoba: An ancient ritual tradition that contributed to Manipuri's identity.",
+     "Manipuri is sibling of Thang Ta: The martial art form of Manipur, sharing the 'tandava' energy.",
+     "Manipuri is shares music of Sankirtana: The ritual singing and drumming that accompanies the dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The dance is a purely religious act of worship; the Potloi costume is designed to avoid 'unhealthy stimulus' and maintain a spiritual atmosphere."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a king's dream transformed a remote mountain ritual into a world-renowned classical dance of divine love.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Complex rhythmic cycles (Talas)",
+  "rhythm_pattern": "Syncopated beats where dance accents may fall slightly before or after the drum strike",
+  "instruments": [
+   "Pung (barrel drum)",
+   "Kartal (cymbals)",
+   "Pena (fiddle)",
+   "Bansi (flute)",
+   "Harmonium"
+  ],
+  "vocal_style": "Devotional singing of classical poetry (Padavali)",
+  "musical_form": "Sankirtana-based devotional suites",
+  "mood": [
+   "Devotional",
+   "Peaceful",
+   "Spiritual",
+   "Lyrical"
+  ],
+  "sound_description": "A blend of high-pitched flute melodies, the rhythmic thrum of the Pung drum, and choral singing in Braj Bhasha or Sanskrit.",
+  "listen_before_composing": [
+   "Nata Sankirtana — Traditional Meitei Artists"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Manipuri (India). Meter Complex rhythmic cycles (Talas). Rhythm pattern: Syncopated beats where dance accents may fall slightly before or after the drum strike. Instruments: Pung (barrel drum), Kartal (cymbals), Pena (fiddle), Bansi (flute), Harmonium. Vocal style: Devotional singing of classical poetry (Padavali). Form: Sankirtana-based devotional suites. Mood: Devotional, Peaceful, Spiritual, Lyrical. It should sound like this: A blend of high-pitched flute melodies, the rhythmic thrum of the Pung drum, and choral singing in Braj Bhasha or Sanskrit. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "VfnwDXQbrnU",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Women wear the 'Potloi' ensemble: the 'Kumil' (stiff cylindrical skirt), 'Koknam' (silver-zari gauze overhead), and 'Meikhumbi' (transparent veil). Men wear a yellow-orange 'dhoti' for Krishna and a green/blue one for Balaram, topped with a peacock feather crown. Performances traditionally take place in temple courtyards or 'Mandaps' under the light of the full moon.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AManipuri_Dance.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APung_cholom_performer%2C_Manipur.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ARasa_Lila_in_Manipuri_dance_style.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Manipuri_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/74/Manipuri_Dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Matsukin / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AManipuri_Dance.jpg",
+    "description": "Manipuri Dance - http://en.wikipedia.org/wiki/Manipuri_dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Pung_cholom_performer%2C_Manipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Pung_cholom_performer%2C_Manipur.jpg/1280px-Pung_cholom_performer%2C_Manipur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "https://www.flickr.com/photos/matsukin/ / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APung_cholom_performer%2C_Manipur.jpg",
+    "description": "Pung cholom performer, Manipur."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Rasa_Lila_in_Manipuri_dance_style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Rasa_Lila_in_Manipuri_dance_style.jpg/1280px-Rasa_Lila_in_Manipuri_dance_style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "https://www.flickr.com/photos/matsukin/ / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARasa_Lila_in_Manipuri_dance_style.jpg",
+    "description": "Rasa Lila in Manipuri dance style."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/A_group_of_musicians_and_instruments_at_Jagoi%2C_the_Manipuri_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/A_group_of_musicians_and_instruments_at_Jagoi%2C_the_Manipuri_dance.jpg/1280px-A_group_of_musicians_and_instruments_at_Jagoi%2C_the_Manipuri_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Matsukin from Zushi, Japan / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AA_group_of_musicians_and_instruments_at_Jagoi%2C_the_Manipuri_dance.jpg",
+    "description": "classical Indian dance drama, Manipur"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Stamp_of_Armenia_-_2018_-_Colnect_806145_-_Indian_Dance_Manipuri.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/06/Stamp_of_Armenia_-_2018_-_Colnect_806145_-_Indian_Dance_Manipuri.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Post of Armenia / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AStamp_of_Armenia_-_2018_-_Colnect_806145_-_Indian_Dance_Manipuri.jpeg",
+    "description": "Printed Se-tenant with the other stamp in this series"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sudip_kumar_ghosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Sudip_kumar_ghosh.jpg/1280px-Sudip_kumar_ghosh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Sudip kumar ghosh(classical manipuri dancer) / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASudip_kumar_ghosh.jpg",
+    "description": "sudip kumar ghosh( çlassical manipuri dancer)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Manippuri_dance_of_India_by_Shagil_Kannur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Manippuri_dance_of_India_by_Shagil_Kannur.jpg/1280px-Manippuri_dance_of_India_by_Shagil_Kannur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AManippuri_dance_of_India_by_Shagil_Kannur.jpg",
+    "description": "This image was uploaded as part of Wiki Loves Folklore 2023 photographic contest."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Manipuri_dance_of_India_by_Shagil_Kannur_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Manipuri_dance_of_India_by_Shagil_Kannur_01.jpg/1280px-Manipuri_dance_of_India_by_Shagil_Kannur_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AManipuri_dance_of_India_by_Shagil_Kannur_01.jpg",
+    "description": "This image was uploaded as part of Wiki Loves Folklore 2023 photographic contest."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Kalpana - 1948 - Uday Shankar, Amala.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Kalpana_-_1948_-_Uday_Shankar%2C_Amala.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "Public domain",
+    "attribution": "tommydan55 / Wikimedia Commons / Public domain"
+   },
+   {
+    "title": "Yelhou Jagoi",
+    "url": "https://archive.org/details/IGNCA.Yelhou.Jagoi",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Manipuri: Subtle, Sublime, and Seren",
+    "url": "https://archive.org/details/dli.pb.manipuri",
+    "year": 2007,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Manipuri Folk Dance performances by Harimati Dance and Music Centre",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-992-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Folk and Classical Dance of Manipur",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-1320-VHS",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Mirror reflections from the Kumil skirt",
+   "Peacock feathers",
+   "Full moon lighting",
+   "The Pung drum's white strap"
+  ],
+  "costume_notes": "Women wear the 'Potloi' ensemble: the 'Kumil' (stiff cylindrical skirt), 'Koknam' (silver-zari gauze overhead), and 'Meikhumbi' (transparent veil). Men wear a yellow-orange 'dhoti' for Krishna and a green/blue one for Balaram, topped with a peacock feather crown. Performances traditionally take place in temple courtyards or 'Mandaps' under the light of the full moon.",
+  "setting_notes": "Manipuri is a purely spiritual experience centered on 'Madhura Raas' (divine love). Major performances occur on full moon nights: Maha Raas in Kartik (November) and Basanta Raas during Holi (April). It depicts the 'Ashta Nayika' (eight shades of a heroine) and the longing of the Gopis for Krishna, serving as a communal act of devotion.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "52 tutorial(s) of the classical-court family studied",
+  "videos_studied": 52,
+  "counting": "count the Complex rhythmic cycles (Talas) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "one two",
+   "sindhet",
+   "shoulders down",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "one boure",
+   "contretemps",
+   "temps de courante"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "follow_along",
+   "slow_practice",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Manipuri_dance",
+  "https://www.wikidata.org/wiki/Q511116",
+  "https://es.wikipedia.org/wiki/Manipuri",
+  "https://fr.wikipedia.org/wiki/Manipuri_(danse)",
+  "https://de.wikipedia.org/wiki/Manipuri_(Tanz)"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "5c9b9fa589aeb67becac58561911deb4c48e28393e5e8bae39f2b573c2200efe",
+ "hero_checked": "pass"
+}

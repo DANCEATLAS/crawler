@@ -1,6 +1,6 @@
 # Saltarello — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Weight shift: Rapidly alternate weight from one foot to the other.
 NARRATION: The Leap: Execute a double step with a hop on the final or initial upbeat.
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count it: 5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: Fast triple meter with short, repeating melodic strains and an accelerating pulse..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +121,10 @@ NARRATION: Step 1: Weight shift: Rapidly alternate weight from one foot to the o
 NARRATION: Step 2: The Leap: Execute a double step with a hop on the final or initial upbeat.
 NARRATION: Footwork from the sources: A peculiar leaping step (saltato) involving a double step with a hop on the upbeat.
 NARRATION: Drill: Step-hop in place to the beat of a tamburello
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Intertwining: Cross or entwine arms with a partner while maintaining the hopping rhythm.
@@ -132,7 +132,7 @@ NARRATION: Step 4: The Acceleration: Increase the speed of the hopping steps in 
 NARRATION: Drill: Side-to-side weight shifts with a light bounce
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 6/8 rhythm using heel-toe taps while seated, mimicking the weight shifts. · For children: The 'Endurance Race': children dance in a circle and must keep hopping until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 160 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: Fast triple meter with short, repeating melodic strains and an accelerating pulse..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -193,10 +193,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Weight shift: Rapidly alternate weight from one foot to the other.
 NARRATION: Step 2: The Leap: Execute a double step with a hop on the final or initial upbeat.
 NARRATION: Drill: Face-to-face hopping while maintaining eye contact
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Intertwining: Cross or entwine arms with a partner while maintaining the hopping rhythm.
@@ -207,7 +207,7 @@ NARRATION: Drill: Intertwining arms while performing the saltato step
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -226,7 +226,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 6/8 rhythm using heel-toe taps while seated, mimicking the weight shifts. · For children: The 'Endurance Race': children dance in a circle and must keep hopping until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move in a restricted space, often surrounded by a circle of spectators; they go and come in 'opposing combinations'.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 160 bpm
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 5-6-7-8. The meter is 6/8.
 NARRATION: Rhythm pattern: Fast triple meter with short, repeating melodic strains and an accelerating pulse..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -268,10 +268,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Intertwining: Cross or entwine arms with a partner while maintaining the hopping rhythm.
 NARRATION: Step 2: The Acceleration: Increase the speed of the hopping steps in sync with the organetto.
 NARRATION: Drill: Continuous jumping for 2 minutes without losing rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Passo Brabante: A leaping step involving a double step with a hop on the upbeat.
@@ -280,7 +280,7 @@ NARRATION: Drill: Improvising arm movements (skirt lifting/guitar miming) while 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 6/8 rhythm using heel-toe taps while seated, mimicking the weight shifts. · For children: The 'Endurance Race': children dance in a circle and must keep hopping until the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples move in a restricted space, often surrounded by a circle of spectators; they go and come in 'opposing combinations'.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 160 bpm
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 281 tutorial(s) of the folk-circle family studied · videos studied: 281
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: pie izquierdo adelante; step kick step kick; skip; patadita
 
 Sources (6): https://en.wikipedia.org/wiki/Saltarello; https://www.wikidata.org/wiki/Q657047; https://it.wikipedia.org/wiki/Saltarello; https://es.wikipedia.org/wiki/Saltarello; https://fr.wikipedia.org/wiki/Saltarello; https://de.wikipedia.org/wiki/Saltarello

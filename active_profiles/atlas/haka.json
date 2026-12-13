@@ -1,13 +1,101 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Aggressive physical contact",
+          "Inappropriate use of the whetero"
+        ],
+        "counts": "Simple 1-2-3-4 stamping patterns.",
+        "duration_minutes": "5",
+        "game_version": "The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Deep squats",
+          "Rapid neck movements"
+        ],
+        "counts": "Standard 4/4 counts.",
+        "seated_version": "Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair.",
+        "standing_version": "Maintain a narrower stance; use a chair for balance during the takahi (stamping).",
+        "tempo_and_range": "Reduce the force of the stamps to protect joints; focus on vocal and hand expression."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Trembling hands (wiri); rhythmic slapping of the chest and thighs; arms often extended in defiance.",
+      "difficulty": "intermediate",
+      "footwork": "Vigorous rhythmic stamping (takahi). In the peruperu variant, high jumps with legs tucked under the body.",
+      "formation_and_space": "Performers stand in ranks (kapa), usually in a stationary block, though some variants involve sideways jumping.",
+      "hips_and_torso": "Hips follow the rhythm of the leg movements; torso is used to project vocal power.",
+      "levels_and_jumps": "Mostly low level; peruperu involves high vertical jumps where both feet leave the ground simultaneously.",
+      "partnering": "None; performed as a synchronized collective.",
+      "posture": "Low, wide stance with knees deeply bent; torso slightly forward but chest expanded.",
+      "signature_moves": [
+        {
+          "description": "Facial expression involving widening the eyes to show the whites.",
+          "name": "Pūkana"
+        },
+        {
+          "description": "Protruding the tongue (men only) as a sign of defiance.",
+          "name": "Whetero"
+        },
+        {
+          "description": "Rapid quivering of the hands representing the shimmering heat of Tāne-rore.",
+          "name": "Wiri"
+        }
+      ],
+      "tempo_feel": "Powerful and driving, emphasizing the weight of the body against the earth.",
+      "what_to_avoid": "Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message."
+    },
+    "music_profile": {
+      "instruments": [
+        "Human voice",
+        "Hands (body percussion)",
+        "Feet (stamping)"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "fierce",
+        "defiant",
+        "unified",
+        "intense",
+        "celebratory"
+      ],
+      "musical_form": "Strophic with a lead caller (kaitataki) initiating phrases.",
+      "reference_recordings": [
+        {
+          "artist": "Pātea Māori Club",
+          "title": "Poi E"
+        }
+      ],
+      "rhythm_pattern": "Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats.",
+      "sound_description": "A percussive wall of sound created by deep-chested vocal chants, sharp hand-to-thigh slaps, and the resonant thud of collective foot stamping.",
+      "tempo_bpm": "120",
+      "vocal_style": "Rhythmically shouted, guttural chanting; often call-and-response between leader and group."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in a wide, stable stance with knees bent (parua).",
+        "Wiri: Tremble the hands rapidly to represent the shimmering summer air.",
+        "Pāpaki: Slap the hands against the thighs and chest in a sharp, rhythmic pulse.",
+        "Takahi: Stamp the right foot (or both) rhythmically against the ground.",
+        "Pūkana: Open the eyes wide, showing the whites to express intensity."
+      ],
+      "formation": "Kapa (rows or ranks) facing the audience or opponent.",
+      "level_notes": "Beginners focus on the 'wiri' (hand trembling) and 'takahi' (foot stamping) while maintaining a low center of gravity.",
+      "rhythm": "Aggressive, syncopated 4/4 pulse driven by foot stamps and vocal accents."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "1f36dfcfe80480096f8486b712e75059cb93569f24018fdeca9076fa5119c96a",
+  "fingerprint": "3bb2ef7c3f594818cc127b4062d1914a07c22b3c127900a1e47c493fd9c32ca5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +103,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic differences between the 'Ka Mate' and 'Kapa o Pango' haka as performed by the All Blacks? Evidence needed: https://en.wikipedia.org/wiki/Kapa_o_Pango"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +120,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific 'wiri' (hand trembling) variations between different iwi (tribes)? Evidence needed: https://en.wikipedia.org/wiki/Kapa_haka"
     ]
   },
   "id": "atlas:haka",
@@ -45,8 +132,27 @@
   ],
   "music_options": [],
   "name": "Haka",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "4dbcbcc06b82389c",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kapa_o_Pango",
+      "question": "What are the specific rhythmic differences between the 'Ka Mate' and 'Kapa o Pango' haka as performed by the All Blacks?",
+      "source": "https://en.wikipedia.org/wiki/Haka",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate music_profile data for the two most globally recognized variants."
+    },
+    {
+      "domain": "video",
+      "id": "fd8f42e26db60c65",
+      "next_evidence": "https://en.wikipedia.org/wiki/Kapa_haka",
+      "question": "Are there specific 'wiri' (hand trembling) variations between different iwi (tribes)?",
+      "source": "https://en.wikipedia.org/wiki/Haka",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the movement_profile reflects regional diversity rather than just the 'All Blacks' style."
+    }
+  ],
+  "research_file": "research_results/haka.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +164,13 @@
   "slug": "haka",
   "sources": [
     "https://en.wikipedia.org/wiki/Haka",
-    "Source: Haka on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Haka"
+    "https://www.wikidata.org/wiki/Q3595586",
+    "https://es.wikipedia.org/wiki/Haka",
+    "https://fr.wikipedia.org/wiki/Haka",
+    "https://pt.wikipedia.org/wiki/Haka",
+    "https://de.wikipedia.org/wiki/Haka",
+    "https://archive.org/details/NPCM19311208"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

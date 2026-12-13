@@ -1,6 +1,6 @@
 # Armenian dance — episode pack
 
-*Status: draft · built 2026-12-05 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; posture, arms and hands; two or more connections
 
@@ -312,10 +312,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full
-Cues: step with your right swing your left; walk four times; down up up down lean
+Cues: step with your right swing your left; walk four times; down up up down lean; move to your right; two to the right; one to the left
 Common mistakes the studied teachers name: clashing with others on the dance floor by not following counter-clockwise direction
 
 Sources (2): https://en.wikipedia.org/wiki/Armenian_dance; https://www.wikidata.org/wiki/Q4793264

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "argentine-tango",
  "name": "Argentine Tango",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "AR"
@@ -399,22 +399,14 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
    "signature_moves": "lesson",
    "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
@@ -610,6 +602,152 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "OZJyRAJSLYQ",
+   "url": "https://www.youtube.com/watch?v=OZJyRAJSLYQ",
+   "title": "¿Cómo bailar TANGO ARGENTINO? 💃 Pasos Básicos MUJER (Tutorial)",
+   "channel": "unComo",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the follower's role in Argentine tango"
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "Counting and breaking down the footwork of the basic step"
+    },
+    {
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "breakdown",
+     "note": "Explaining torso movement and posture"
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "breakdown",
+     "note": "Tips on movement and weight transfer for each step"
+    },
+    {
+     "t": "3:14",
+     "seconds": 194,
+     "segment": "full_demo",
+     "note": "Demonstration with a partner"
+    }
+   ],
+   "steps": [
+    {
+     "name": "forward",
+     "counts": "1",
+     "description": "step forward with right foot; torso moves forward on axis",
+     "t": "0:46",
+     "seconds": 46
+    },
+    {
+     "name": "back 1",
+     "counts": "3",
+     "description": "step back with right foot; torso stays upright",
+     "t": "0:49",
+     "seconds": 49
+    },
+    {
+     "name": "back 2",
+     "counts": "4",
+     "description": "step back with left foot; torso stays upright",
+     "t": "0:50",
+     "seconds": 50
+    },
+    {
+     "name": "back",
+     "counts": "6",
+     "description": "step back; weight transfers back",
+     "t": "0:54",
+     "seconds": 54
+    },
+    {
+     "name": "close",
+     "counts": "8",
+     "description": "close feet together; weight is settled",
+     "t": "0:56",
+     "seconds": 56
+    }
+   ],
+   "cues": [
+    "adelante",
+    "lateral",
+    "atrás",
+    "cruce"
+   ],
+   "common_mistakes": [
+    "No pongáis la cadera dura porque se os va a ir para atrás"
+   ],
+   "safety": [
+    "Tratad de soltar la cadera, no la pongáis dura"
+   ],
+   "teacher_style": "The instructor uses a structured, step-by-step approach starting from footwork before adding upper body posture. She emphasizes active engagement from the follower rather than passive movement.",
+   "distinctive_method": "Breaking down the movement explicitly into lower body footwork first, then upper body torso and dissociation second.",
+   "what_works": [
+    "Separating footwork from torso movement makes the lesson easier to digest",
+    "Clear counting of the eight steps"
+   ],
+   "what_hinders": [
+    "Detailed posture explanation comes after the footwork rather than integrated simultaneously"
+   ],
+   "evidence": [
+    {
+     "start_s": 44,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Instructor demonstrates the footwork of the basic step moving forward and to the side.",
+     "viewpoint": "side",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "Instructor demonstrates the full 8 counts of footwork slowly.",
+     "viewpoint": "side",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 202,
+     "end_s": 209,
+     "topic": "movement",
+     "observation": "Instructor isolates torso and ribcage rotation while keeping hips stable.",
+     "viewpoint": "side",
+     "cannot_infer": "internal muscle engagement",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.62,
+    "from_s": 14,
+    "to_s": 494,
+    "asked_on": "2026-12-13",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -668,11 +806,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/argentine-tango.json"
  },
- "fingerprint": "5b08f3b497ad72ea",
- "updated": "2026-12-12"
+ "fingerprint": "37267922ad037345",
+ "updated": "2026-12-13"
 }

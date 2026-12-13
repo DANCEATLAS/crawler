@@ -1,8 +1,8 @@
 # Active-ready — the starting line
 
-_Measured 2026-12-12 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
+_Measured 2026-12-13 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
 
-## 163 profiles are active-ready
+## 170 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -12,37 +12,37 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 
 | Step | Profiles |
 |---|---:|
-| In the atlas | 1,607 |
-| Researched from sources (in the atlas) | 1,231 |
-| Published (passed every gate) | 1,080 |
-| **Active-ready** | **163** |
-| One item short | 162 |
-| Two items short | 100 |
-| Three to five short | 215 |
-| Story-ready, teaching withheld (sacred or restricted) | 123 |
+| In the atlas | 1,611 |
+| Researched from sources (in the atlas) | 1,255 |
+| Published (passed every gate) | 1,103 |
+| **Active-ready** | **170** |
+| One item short | 173 |
+| Two items short | 102 |
+| Three to five short | 211 |
+| Story-ready, teaching withheld (sacred or restricted) | 127 |
 
-Video studied so far: 727 lessons, 824 performances.
+Video studied so far: 756 lessons, 829 performances.
 
-Pace over the last two weeks: +58 active-ready a week.
-Pace over the last two weeks: +173 published a week.
+Pace over the last two weeks: +61 active-ready a week.
+Pace over the last two weeks: +174 published a week.
 
 ## What holds profiles back most
 
 | Missing item | Profiles |
 |---|---:|
-| the steps with their counts | 541 |
+| the steps with their counts | 544 |
 | what to avoid: common mistakes or safety | 328 |
-| a hero video that passed the vision check | 318 |
-| a lesson or performance the machine studied, with timestamps | 276 |
-| a licensed picture or licensed footage | 243 |
-| two or more signature moves | 196 |
-| ordered basic steps or a lesson ladder | 161 |
-| posture | 153 |
-| tempo, meter or the teacher's count | 148 |
-| arms and hands | 135 |
-| the instruments and what the music sounds like | 114 |
-| origins, meaning and occasions, dress and setting — written from sources | 110 |
-| formation and use of space | 61 |
+| a hero video that passed the vision check | 321 |
+| a lesson or performance the machine studied, with timestamps | 278 |
+| a licensed picture or licensed footage | 246 |
+| two or more signature moves | 198 |
+| ordered basic steps or a lesson ladder | 162 |
+| posture | 152 |
+| tempo, meter or the teacher's count | 147 |
+| arms and hands | 137 |
+| the instruments and what the music sounds like | 115 |
+| origins, meaning and occasions, dress and setting — written from sources | 113 |
+| formation and use of space | 62 |
 | known to be living, revived or historical | 9 |
 
 ## Closest to the line
@@ -59,6 +59,7 @@ Pace over the last two weeks: +173 published a week.
 - **Ballet** — needs: a hero video that passed the vision check
 - **Bandari dance** — needs: a hero video that passed the vision check
 - **Barn dance** — needs: what to avoid: common mistakes or safety
+- **Baroque dance** — needs: what to avoid: common mistakes or safety
 - **Bèlè** — needs: the steps with their counts
 - **Belly dance** — needs: a hero video that passed the vision check
 - **Biguine** — needs: the steps with their counts
@@ -72,7 +73,7 @@ Pace over the last two weeks: +173 published a week.
 - **Cachimbo** — needs: a licensed picture or licensed footage
 - **Cajun music** — needs: the steps with their counts
 - **Cakewalk** — needs: the steps with their counts
-- **Limbo** — needs: the steps with their counts
+- **Calypso (dance)** — needs: the steps with their counts
 - **Capoeira** — needs: the steps with their counts
 - **Carimbó** — needs: what to avoid: common mistakes or safety
 - **Cariñosa** — needs: what to avoid: common mistakes or safety
@@ -85,8 +86,7 @@ Pace over the last two weeks: +173 published a week.
 - **Chopi Timbila** — needs: the steps with their counts
 - **Chunaengjeon** — needs: the steps with their counts
 - **Cinta Sayang** — needs: a licensed picture or licensed footage
-- **Conga line** — needs: a lesson or performance the machine studied, with timestamps
-- **Contact Improvisation** — needs: the steps with their counts
+- **Coladeira** — needs: the steps with their counts
 
 ## The fifteen items
 

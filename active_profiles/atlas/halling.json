@@ -1,13 +1,109 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic step sequences individually ordered by the dancer, incorporating low hooked movements (kruking) and high leaping kicks.",
+      "formation_and_space": "Solo performance space allowing freedom to travel and launch vertical jumps towards a target held on a stick.",
+      "hips_and_torso": "Requires both strength and softness (elation) through the torso to perform neck jumps and head inversions.",
+      "levels_and_jumps": "Extensive level changes ranging from ground-level kruking to extreme vertical jumps (hallingkast) kicking targets up to 280 cm high.",
+      "partnering": "Traditionally solo (laus), though coupled halling is documented in western Norway; another person holds the hat target on a stick.",
+      "posture": "Flexible and balanced posture accommodating both low crouched positions and explosive vertical leaps.",
+      "signature_moves": [
+        {
+          "description": "A high leaping kick targeting a hat held on a stick 230 to 280 cm above the floor.",
+          "name": "hallingkast"
+        },
+        {
+          "description": "Hooked dancing performed close to the ground.",
+          "name": "kruking"
+        },
+        {
+          "description": "A neck jump maneuver.",
+          "name": "nakkespretten"
+        },
+        {
+          "description": "An acrobatic move going over the head.",
+          "name": "hodestift"
+        }
+      ],
+      "tempo_feel": "Fast, sharp, and highly energetic.",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle",
+        "Hardanger fiddle",
+        "Piano"
+      ],
+      "meter": "2/4 or 6/8",
+      "mood_keywords": [
+        "quick",
+        "sharp",
+        "athletic",
+        "rhythmic",
+        "exalted"
+      ],
+      "musical_form": "Instrumental dance music with driving sharp pulses, traditionally forming a suite structure alongside the springar.",
+      "reference_recordings": [
+        {
+          "artist": "Edvard Grieg",
+          "title": "Lyric Pieces"
+        },
+        {
+          "artist": "Geirr Tveitt",
+          "title": "Piano Concerto No. 5 (Finale: Tempo di Halling)"
+        },
+        {
+          "artist": "Alexander Rybak",
+          "title": "Fairytale"
+        }
+      ],
+      "rhythm_pattern": "Fast, sharp binary or compound duple rhythm providing high driving impetus.",
+      "sound_description": "A driving, sharp 2/4 or 6/8 instrumental piece played at 95 to 115 bpm, characterized by clear rhythmic impetus designed to propel dancers into high leaps and acrobatic maneuvers.",
+      "tempo_bpm": "95-115 bpm",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step rhythmically in 2/4 or 6/8 meter to establish impetus.",
+        "Execute kruking (hooked dancing) close to the floor.",
+        "Perform acrobatic maneuvers such as nakkespretten or hodestift.",
+        "Leap into the air to attempt the hallingkast, kicking a target held 230-280 cm high."
+      ],
+      "formation": "Solo performance (lausdans), though western Norwegian traditions include couple formations.",
+      "level_notes": "Requires significant physical strength, flexibility, and acrobatic ability.",
+      "rhythm": "Fast 2/4 or 6/8 meter, sharp quality, 95 to 115 bpm."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "6e66dae063d4a87d98086d564905fa12f9110e1dd300081015462d6b7e80a2f7",
+  "fingerprint": "9ffdf642df552de7c5b19bd324d483af48951083cbb83b191f272333ec5055e3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +111,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: what_to_avoid",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +128,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact footwork mechanics prepare the takeoff for the hallingkast kick? Evidence needed: Motion capture or high-frame-rate video analysis of competitive halling dancers executing the hallingkast."
     ]
   },
   "id": "atlas:halling",
@@ -45,8 +140,18 @@
   ],
   "music_options": [],
   "name": "Halling",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d3d40d51fece0b57",
+      "next_evidence": "Motion capture or high-frame-rate video analysis of competitive halling dancers executing the hallingkast.",
+      "question": "What exact footwork mechanics prepare the takeoff for the hallingkast kick?",
+      "source": "https://en.wikipedia.org/wiki/Halling_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "To break down the signature vertical kick movement into safe, step-by-step instructional units."
+    }
+  ],
+  "research_file": "research_results/halling.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +161,12 @@
     "session_modes": []
   },
   "slug": "halling",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Halling_(dance)",
+    "https://www.wikidata.org/wiki/Q1571738",
+    "https://fr.wikipedia.org/wiki/Halling_(danse)",
+    "https://de.wikipedia.org/wiki/Halling"
+  ],
   "state": "researching",
   "video_evidence": []
 }

@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "argentine-tango",
  "name": "Argentine Tango",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "held": 1,
+  "one_witness": 11,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -52,7 +52,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher unComo, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -65,17 +71,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Salida",
      "counts": "8",
      "teacher": "TangoCalgary",
      "lesson": "9WyB6fnVsKk"
+    },
+    {
+     "step": "forward",
+     "counts": "1",
+     "teacher": "unComo",
+     "lesson": "OZJyRAJSLYQ"
+    },
+    {
+     "step": "back 1",
+     "counts": "3",
+     "teacher": "unComo",
+     "lesson": "OZJyRAJSLYQ"
+    },
+    {
+     "step": "back 2",
+     "counts": "4",
+     "teacher": "unComo",
+     "lesson": "OZJyRAJSLYQ"
+    },
+    {
+     "step": "back",
+     "counts": "6",
+     "teacher": "unComo",
+     "lesson": "OZJyRAJSLYQ"
+    },
+    {
+     "step": "close",
+     "counts": "8",
+     "teacher": "unComo",
+     "lesson": "OZJyRAJSLYQ"
     }
    ],
    "witnesses": [
-    "the teacher TangoCalgary, in a filmed lesson"
+    "the teacher TangoCalgary, in a filmed lesson",
+    "the teacher unComo, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -146,7 +183,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "adelante",
+     "teachers": 1
+    },
+    {
+     "call": "atrás",
+     "teachers": 1
+    },
+    {
+     "call": "cruce",
+     "teachers": 1
+    },
+    {
+     "call": "lateral",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -170,5 +228,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }

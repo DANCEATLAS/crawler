@@ -2,7 +2,7 @@
  "slug": "chicago-stepping",
  "name": "Chicago stepping",
  "pack_version": "e2",
- "built_at": "2026-12-02T09:33:42Z",
+ "built_at": "2026-12-13T02:48:15Z",
  "researched_at": "2026-12-02T07:40:55Z",
  "qc_score": 9.55,
  "status": "draft",
@@ -277,7 +277,7 @@
       "Step 2: Two-handed connection"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -319,7 +319,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: stepping on the wrong foot",
-      "Teachers of this dance warn against: not turning at the right count"
+      "Teachers of this dance warn against: not turning at the right count",
+      "Teachers of this dance warn against: not keeping the rhythm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -419,7 +420,7 @@
       "Step 2: Two-handed connection"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -461,7 +462,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: stepping on the wrong foot",
-      "Teachers of this dance warn against: not turning at the right count"
+      "Teachers of this dance warn against: not turning at the right count",
+      "Teachers of this dance warn against: not keeping the rhythm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -561,7 +563,7 @@
       "Step 2: Side-to-side body motion"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -604,7 +606,8 @@
      "duration_s": 60,
      "narration": [
       "Teachers of this dance warn against: stepping on the wrong foot",
-      "Teachers of this dance warn against: not turning at the right count"
+      "Teachers of this dance warn against: not turning at the right count",
+      "Teachers of this dance warn against: not keeping the rhythm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -749,26 +752,33 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3 4-5-6 7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
    "views used by most teachers: front",
-   "tempo progression: slow → full"
+   "tempo progression: slow → full",
+   "repetitions per step: about 3"
   ],
   "cues": [
    "1-2-3 4-5-6 7-8",
    "cross step",
-   "boomerang right here"
+   "boomerang right here",
+   "left foot all the time",
+   "left right left right left right",
+   "remember there's a pause"
   ],
   "common_mistakes": [
    "stepping on the wrong foot",
-   "not turning at the right count"
+   "not turning at the right count",
+   "not keeping the rhythm",
+   "not staying in the correct position"
   ],
   "segment_order": [
-   "breakdown",
-   "slow_practice"
+   "intro",
+   "slow_practice",
+   "breakdown"
   ],
   "steps_as_taught": [
    {
@@ -780,6 +790,26 @@
     "name": "Boomerang",
     "counts": "1-2-3 4-5-6 7-8",
     "description": "Turning partner movement ending in closed position"
+   },
+   {
+    "name": "First basic step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A basic step starting with the left foot."
+   },
+   {
+    "name": "Forward basic step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A forward-moving basic step."
+   },
+   {
+    "name": "Last basic step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A basic step moving to the right."
+   },
+   {
+    "name": "Fake step",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "A step involving a left foot step back."
    }
   ]
  },
@@ -799,6 +829,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "8833eeae097ccd314fd6220bc5d39d4b5171bd265a46a0ea24b7ec7f542398c0",
+ "input_fingerprint": "e6cf4ed112c1180a9b29b9710e239746eb77f07f062d26997ab3f1b8fe2ac141",
  "hero_checked": null
 }

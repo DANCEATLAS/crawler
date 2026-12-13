@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 2,
-  "missing": 27
+  "one_witness": 3,
+  "missing": 26
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -101,7 +101,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "flat foot",
+     "teachers": 1
+    },
+    {
+     "call": "twist your waist",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -125,5 +138,5 @@
   "the_tradition_is_named": "Ghana, West Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-13"
 }

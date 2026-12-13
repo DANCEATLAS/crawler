@@ -240,6 +240,17 @@
   "tradition_status": "living",
   "tutorials": [
    {
+    "youtube_id": "NxgRXzNK_y8",
+    "title": "【十分鐘學戰鼓】舞獅戰鼓教學：進場節奏",
+    "channel": "老師什麼都得教",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "F5dyW8eDCZQ",
     "title": "How to do basic lion dance tricks",
     "channel": "EHS Lion Dance",
@@ -608,24 +619,156 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "BIt5izcLtSI",
+   "url": "https://www.youtube.com/watch?v=BIt5izcLtSI",
+   "title": "Traditional Lion Dance Drumming Lesson #1",
+   "channel": "Hawaii Lion Dance Association (HLDA)",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5 / dun-da-da-dun",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Teacher introduces playing three bowls"
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "full_demo",
+     "note": "Demonstration of the drumming pattern"
+    },
+    {
+     "t": "1:18",
+     "seconds": 78,
+     "segment": "breakdown",
+     "note": "Explanation of the purpose of the video and breaking down sections"
+    },
+    {
+     "t": "2:10",
+     "seconds": 130,
+     "segment": "slow_practice",
+     "note": "Slow practice of the three bowls pattern"
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "breakdown",
+     "note": "Explaining Hec (raising the lion) section"
+    },
+    {
+     "t": "5:16",
+     "seconds": 316,
+     "segment": "breakdown",
+     "note": "Explaining Sam Sing (three star) beat"
+    },
+    {
+     "t": "5:57",
+     "seconds": 357,
+     "segment": "breakdown",
+     "note": "Explaining five star beat"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Three Bowls",
+     "counts": "3",
+     "description": "Playing three sections with rim taps before each bowl"
+    },
+    {
+     "name": "Hec",
+     "counts": "varies",
+     "description": "Raising the lion section involving single beats and triplets"
+    },
+    {
+     "name": "Sam Sing",
+     "counts": "3",
+     "description": "Three star basic beat with variations"
+    },
+    {
+     "name": "Five Star",
+     "counts": "1-2-3-4-5",
+     "description": "Five star beat combined with triplets"
+    }
+   ],
+   "cues": [
+    "three bowls",
+    "Hec",
+    "Sam Sing",
+    "five star",
+    "triplets"
+   ],
+   "teacher_style": "The teacher demonstrates drumming patterns clearly on a large drum while explaining the breakdown of each section. He uses verbal repetition of rhythms and breaks down complex sections into smaller parts for students to follow.",
+   "distinctive_method": "Breaking down traditional lion dance percussion into named sections (Three Bowls, Hec, Sam Sing, Five Star) and isolating triplets for intensive practice.",
+   "what_works": [
+    "breaking down complex rhythms into sections",
+    "auditory demonstration on the drum"
+   ],
+   "what_hinders": [
+    "lack of visual sheet music or written notation"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "Teacher strikes the drum face with two drumsticks while an assistant plays a gong next to him.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact wrist technique due to angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 210,
+     "end_s": 220,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates slow rhythm for the three bowls pattern, hitting the rim and drum head alternately.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "student comprehension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 318,
+     "end_s": 328,
+     "topic": "movement",
+     "observation": "Demonstrating the Hec drumming rhythm with steady alternating strikes.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "precise finger grip on sticks",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 403,
+     "end_s": 410,
+     "topic": "movement",
+     "observation": "Playing triplet rhythms on the drum edge and center.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "foot positioning",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "F5dyW8eDCZQ",
    "url": "https://www.youtube.com/watch?v=F5dyW8eDCZQ",
@@ -824,6 +967,6 @@
   "polished": false,
   "file": "episodes/lion-dance.json"
  },
- "fingerprint": "0de1d8db6066ea8b",
- "updated": "2026-12-12"
+ "fingerprint": "ef7825ceef060b5b",
+ "updated": "2026-12-13"
 }

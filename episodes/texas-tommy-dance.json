@@ -2,7 +2,7 @@
  "slug": "texas-tommy-dance",
  "name": "Texas Tommy (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:10Z",
+ "built_at": "2026-12-13T02:48:16Z",
  "researched_at": "2026-12-11T03:26:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -317,7 +317,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.",
-      "Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position"
+      "Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position",
+      "Teachers of this dance warn against: holding the follower's hand too tightly",
+      "Teachers of this dance warn against: stopping the momentum"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -465,7 +467,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.",
-      "Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position"
+      "Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position",
+      "Teachers of this dance warn against: holding the follower's hand too tightly",
+      "Teachers of this dance warn against: stopping the momentum"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -611,7 +615,9 @@
      "duration_s": 60,
      "narration": [
       "Avoid losing single-hand tension during the breakaway, which can cause the follower to lose balance or overshoot the spin.",
-      "Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position"
+      "Teachers of this dance warn against: trying to put the hand behind the back too early or into a standard handshake position",
+      "Teachers of this dance warn against: holding the follower's hand too tightly",
+      "Teachers of this dance warn against: stopping the momentum"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -762,33 +768,49 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-and-4-5-6-7-and-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side",
-   "tempo progression: full"
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → full"
   ],
   "cues": [
    "long long and low",
    "flick the wrist",
-   "connect underneath the wrist"
+   "connect underneath the wrist",
+   "keep moving",
+   "pass the hand",
+   "catch her"
   ],
   "common_mistakes": [
-   "trying to put the hand behind the back too early or into a standard handshake position"
+   "trying to put the hand behind the back too early or into a standard handshake position",
+   "holding the follower's hand too tightly",
+   "stopping the momentum"
   ],
   "segment_order": [
    "intro",
-   "breakdown",
    "full_demo",
+   "breakdown",
    "mistakes"
   ],
   "steps_as_taught": [
    {
+    "name": "Texas Tommy",
+    "counts": "1-2-3&4-5-6-7-8",
+    "description": "The leader and follower step back on 1, 2, then do a triple step on 3&4, then step on 5, 6, 7, 8.; The leader leads the follower into an outside turn, placing his right hand behind her back on count 4",
+    "t": "0:29"
+   },
+   {
     "name": "Texas Tommy Turn",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "An outside turn where the leader places the follower's hand behind her back and unwinds her."
+   },
+   {
+    "name": "Texas Tommy variation",
+    "counts": "1-10",
+    "description": "A partner dance move involving a breakaway spin and a hand pass."
    }
   ]
  },
@@ -806,6 +828,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "8415db74a0968ca013ea8ce31637de389974646c895e066a599086d07b37d2b1",
+ "input_fingerprint": "eca2f1a3d5f0cf3e4b5670f06aa8eee2c4f297210c4fc34a2952333e8a8fc002",
  "hero_checked": null
 }

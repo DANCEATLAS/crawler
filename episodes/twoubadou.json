@@ -2,7 +2,7 @@
  "slug": "twoubadou",
  "name": "Twoubadou",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:10Z",
+ "built_at": "2026-12-13T02:48:16Z",
  "researched_at": "2026-12-12T02:52:44Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Twoubadou. Early 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (GWNVCDGs63A)",
      "Title card: Twoubadou · Haiti · Early 20th century"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (GWNVCDGs63A)",
      "Signature moves — MISSING",
      "Formation: Couples and social groups dancing in small nightclubs, restaurants, and outdoor feasts"
     ],
@@ -722,7 +722,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "GWNVCDGs63A",
+   "checked_by_vision_model": true,
+   "title": "Twoubadou Dancing At Blayi Kiltirel Night"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -797,7 +801,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -814,6 +817,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "9d84ea5b9cff9252c7cff5b03f04e670399714993722b6d37ecca77bb6ec6ae7",
- "hero_checked": null
+ "input_fingerprint": "6dccbda1a11ce795629de1df81a74f1145bc4f3e15f701661a156805642757a7",
+ "hero_checked": "pass"
 }

@@ -1,13 +1,68 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Mimetic gestures representing the orixá's tools or elements (e.g., fans, swords, mirrors)",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic stepping in a circular path; specific footwork varies by the deity being honored",
+      "formation_and_space": "Circular movement around the 'axé' (spiritual center) of the terreiro",
+      "hips_and_torso": "Fluid or percussive movements depending on the 'hot' or 'cool' nature of the spirit",
+      "levels_and_jumps": "Generally low to the ground; jumps may occur during specific 'hot' orixá manifestations",
+      "partnering": "None; dancers move individually within the communal circle",
+      "posture": "Grounded, knees slightly bent, torso often leaning slightly forward",
+      "signature_moves": [
+        {
+          "description": "The transition from human movement to the specific stylized gestures of a possessing deity",
+          "name": "Incorporation"
+        }
+      ],
+      "tempo_feel": "Shifts from steady communal dancing to intense, erratic movements during possession",
+      "what_to_avoid": "Avoid mimicking possession or entering the sacred circle without initiation or explicit invitation."
+    },
+    "music_profile": {
+      "instruments": [
+        "Atabaque (three sizes: Rum, Rumpi, Lê)",
+        "Agogô (metal bell)",
+        "Xequerê (shaker)"
+      ],
+      "meter": "Variable",
+      "mood_keywords": [
+        "sacred",
+        "trance-inducing",
+        "energetic",
+        "devotional"
+      ],
+      "musical_form": "Liturgical cycles of chants and drum patterns",
+      "reference_recordings": [],
+      "rhythm_pattern": "Specific 'toques' for each orixá",
+      "sound_description": "The sound is defined by the interlocking polyrhythms of three atabaque drums and a metal bell, supporting melodic call-and-response chanting in archaic African languages.",
+      "tempo_bpm": "Variable",
+      "vocal_style": "Call and response chants in sacred African languages (Yoruba, Fon, or Bantu)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle (roda) around the central ritual space",
+        "Step in synchronization with the specific 'toque' (rhythm) of the atabaque",
+        "Maintain a grounded posture with slightly bent knees",
+        "Execute specific hand gestures (e.g., mimicking a mirror for Oxum or a machete for Ogum) when the spirit is present",
+        "Follow the lead of the priest/priestess in the circular progression"
+      ],
+      "formation": "Circular (roda) around a central altar or space",
+      "level_notes": "Technique is learned through years of initiation and communal participation rather than formal classes.",
+      "rhythm": "Polyrhythmic, driven by three atabaque drums and agogô"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0b71c5f0998e7102176da40ac9df1a09b04b7645b58485102397086d15026ef4",
+  "fingerprint": "d32775765fe9814423af7336d8d441005f1ee20d9049305fe2e9ee6ff2b6930a",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +70,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic notations for the 'toques' of the major orixás (e.g., Ogum, Oxum)? Evidence needed: https://pt.wikipedia.org/wiki/Candomblé"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +87,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific visual markers or protocols for filming a 'roda' that distinguish public festivals from private rituals? Evidence needed: https://en.wikipedia.org/wiki/Candombl%C3%A9"
     ]
   },
   "id": "atlas:candomble",
@@ -45,8 +99,27 @@
   ],
   "music_options": [],
   "name": "Candomble",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "5d0e179e36c67b49",
+      "next_evidence": "https://en.wikipedia.org/wiki/Candombl%C3%A9",
+      "question": "Are there specific visual markers or protocols for filming a 'roda' that distinguish public festivals from private rituals?",
+      "source": "https://en.wikipedia.org/wiki/Candombl%C3%A9",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure respectful and accurate visual representation without violating sacred space rules."
+    },
+    {
+      "domain": "research",
+      "id": "be08c8c6f14c58a2",
+      "next_evidence": "https://pt.wikipedia.org/wiki/Candomblé",
+      "question": "What are the specific rhythmic notations for the 'toques' of the major orixás (e.g., Ogum, Oxum)?",
+      "source": "https://pt.wikipedia.org/wiki/Candomblé",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately profile the music for a composer or student."
+    }
+  ],
+  "research_file": "research_results/candomble.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +131,12 @@
   "slug": "candomble",
   "sources": [
     "https://en.wikipedia.org/wiki/Candombl%C3%A9",
-    "https://www.ibge.gov.br/en/"
+    "https://www.wikidata.org/wiki/Q752660",
+    "https://pt.wikipedia.org/wiki/Candomblé",
+    "https://es.wikipedia.org/wiki/Candomblé",
+    "https://fr.wikipedia.org/wiki/Candomblé",
+    "https://de.wikipedia.org/wiki/Candomblé"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -29,11 +29,6 @@
   "tempo": "not described in sources",
   "counted_steps_from_lessons": [
    {
-    "name": "Crossover step",
-    "counts": "uncounted",
-    "from_lesson": "u4ah4o_vWTE"
-   },
-   {
     "name": "Basic step part 1",
     "counts": "1-2-3",
     "from_lesson": "rnTq01ke21Y"
@@ -42,6 +37,11 @@
     "name": "Basic step part 2",
     "counts": "1-2-3",
     "from_lesson": "rnTq01ke21Y"
+   },
+   {
+    "name": "Crossover step",
+    "counts": "uncounted",
+    "from_lesson": "u4ah4o_vWTE"
    }
   ],
   "avoid": "not described in sources"
@@ -51,10 +51,10 @@
    "knees should not be closed, they should be open"
   ],
   "what_teachers_say": [
-   "step by step",
-   "a little bit faster",
    "otlichno",
-   "derzhim"
+   "derzhim",
+   "probuem",
+   "step by step"
   ],
   "pictures_teachers_use": [
    "dance of the rams"
@@ -73,11 +73,12 @@
   },
   {
    "what": "breakdown",
-   "youtube_id": "u4ah4o_vWTE",
-   "start": 102,
-   "end": 122,
-   "note": "Step-by-step breakdown at a slow tempo",
-   "from": "the lesson study"
+   "youtube_id": "rnTq01ke21Y",
+   "start": 38,
+   "end": 78,
+   "note": "Teacher breaks down footwork step by step",
+   "from": "the lesson study",
+   "part_ends": 121
   },
   {
    "what": "slow",
@@ -90,10 +91,10 @@
   },
   {
    "what": "practice",
-   "youtube_id": "u4ah4o_vWTE",
-   "start": 154,
-   "end": 194,
-   "note": "Group dance performance",
+   "youtube_id": "rnTq01ke21Y",
+   "start": 343,
+   "end": 373,
+   "note": "Teacher practices the routine with music",
    "from": "the lesson study"
   }
  ],
@@ -101,6 +102,21 @@
   "film": "4xt11pOA-dg",
   "film_published": "2019-05-09",
   "lessons": [
+   {
+    "youtube_id": "rnTq01ke21Y",
+    "title": "Видео урок Кочари от Nunik",
+    "level": "beginner",
+    "published": "2020-05-03",
+    "minutes": 8,
+    "counting": "1-2-3 / 1-2-3-4-5-6-7-8",
+    "works": "using assistant teachers to show front and back views",
+    "hinders": "speaking quickly while demonstrating",
+    "learners": {
+     "comments_read": 53,
+     "say_they_are_stuck": 0,
+     "say_it_fell_into_place": 0
+    }
+   },
    {
     "youtube_id": "u4ah4o_vWTE",
     "title": "How to Dance the Armenian Kochari",
@@ -110,14 +126,6 @@
     "counting": "step by step verbal description",
     "works": "Clear step-by-step breakdown",
     "hinders": "No counts provided audibly"
-   },
-   {
-    "youtube_id": "rnTq01ke21Y",
-    "title": "Видео урок Кочари от Nunik",
-    "level": "beginner",
-    "counting": "1-2-3 / 1-2-3-4-5-6-7-8",
-    "works": "using assistant teachers to show front and back views",
-    "hinders": "speaking quickly while demonstrating"
    }
   ]
  },
@@ -203,7 +211,7 @@
    "oldest_since": "2026-12-02"
   },
   "lesson": {
-   "held": 1,
+   "held": 2,
    "oldest_since": "2026-12-11"
   },
   "picture": {
@@ -217,5 +225,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/kochari.json",
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }

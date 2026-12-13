@@ -10409,16 +10409,16 @@
   "restriction_read": "2026-12-02T08:02:45Z"
  },
  "calypso-dance": {
-  "qc_at": "2026-11-30T23:42:04Z",
+  "qc_at": "2026-12-13T02:01:51Z",
   "publish_gate": "publish",
   "qc_score": 10.0,
-  "researched_at": "2026-11-28T18:28:07Z",
+  "researched_at": "2026-12-13T01:41:48Z",
   "version": "v3.3",
   "reasons": [
    "judge_score=10.0"
   ],
   "restriction": "open",
-  "restriction_read": "2026-11-30T23:37:50Z"
+  "restriction_read": "2026-12-13T01:59:04Z"
  },
  "punto-music": {
   "qc_at": "2026-11-20T19:50:20Z",
@@ -15731,12 +15731,13 @@
   ]
  },
  "locking": {
-  "qc_at": "2026-11-30T12:26:44Z",
+  "qc_at": "2026-12-13T02:01:55Z",
   "publish_gate": "publish",
   "qc_score": 10.0,
-  "researched_at": "2026-11-30T12:24:05Z",
+  "researched_at": "2026-12-13T01:44:44Z",
   "version": "v3.3",
   "reasons": [
+   "banned_phrasing",
    "judge_score=10.0"
   ]
  },
@@ -23216,5 +23217,575 @@
   ],
   "restriction": "open",
   "restriction_read": "2026-12-12T03:29:33Z"
+ },
+ "bailecito": {
+  "qc_at": "2026-12-13T02:01:59Z",
+  "publish_gate": "review",
+  "qc_score": 6.0,
+  "researched_at": "2026-12-13T01:16:49Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=6.0"
+  ]
+ },
+ "cajun-waltz": {
+  "qc_at": "2026-12-13T02:02:04Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:17:35Z",
+  "version": "v3.3",
+  "reasons": [
+   "banned_phrasing",
+   "judge_score=10.0"
+  ]
+ },
+ "cowboy": {
+  "qc_at": "2026-12-13T02:02:08Z",
+  "publish_gate": "reject",
+  "qc_score": 8.65,
+  "researched_at": "2026-12-13T01:19:17Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=8.65",
+   "not_a_dance"
+  ]
+ },
+ "dance-vira": {
+  "qc_at": "2026-12-13T02:02:12Z",
+  "publish_gate": "review",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:20:13Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "insight_concrete",
+   "judge_score=10.0"
+  ]
+ },
+ "dance-in-cuba": {
+  "qc_at": "2026-12-13T02:02:16Z",
+  "publish_gate": "reject",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:21:21Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0",
+   "not_a_dance",
+   "sacred"
+  ],
+  "restriction": null,
+  "restriction_read": "2026-12-13T02:00:51Z"
+ },
+ "dances-of-georgia": {
+  "qc_at": "2026-12-13T02:02:21Z",
+  "publish_gate": "review",
+  "qc_score": 9.15,
+  "researched_at": "2026-12-13T01:22:31Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "judge_score=9.15",
+   "doubts=2"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:00:55Z"
+ },
+ "dances-of-sri-lanka": {
+  "qc_at": "2026-12-13T02:02:25Z",
+  "publish_gate": "review",
+  "qc_score": 9.7,
+  "researched_at": "2026-12-13T01:23:41Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "judge_score=9.7",
+   "sacred"
+  ]
+ },
+ "earl-of-erroll-reel": {
+  "qc_at": "2026-12-13T02:02:29Z",
+  "publish_gate": "review",
+  "qc_score": 9.7,
+  "researched_at": "2026-12-13T01:24:47Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "judge_score=9.7"
+  ]
+ },
+ "folk-dance-in-india": {
+  "qc_at": "2026-12-13T02:02:33Z",
+  "publish_gate": "reject",
+  "qc_score": 9.6,
+  "researched_at": "2026-12-13T01:25:35Z",
+  "version": "v3.3",
+  "reasons": [
+   "profile_long_len",
+   "judge_score=9.6",
+   "not_a_dance"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:00Z"
+ },
+ "galala-dance": {
+  "qc_at": "2026-12-13T02:02:37Z",
+  "publish_gate": "reject",
+  "qc_score": 8.65,
+  "researched_at": "2026-12-13T01:26:04Z",
+  "version": "v3.3",
+  "reasons": [
+   "profile_long_len",
+   "sections_filled",
+   "judge_score=8.65",
+   "not_a_dance"
+  ]
+ },
+ "gnawa-music": {
+  "qc_at": "2026-12-13T02:02:41Z",
+  "publish_gate": "review",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:26:30Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "judge_score=10.0",
+   "sacred"
+  ]
+ },
+ "haitian-carnival": {
+  "qc_at": "2026-12-13T02:02:46Z",
+  "publish_gate": "reject",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:27:26Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0",
+   "not_a_dance"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:04Z"
+ },
+ "kachaashii": {
+  "qc_at": "2026-12-13T02:02:50Z",
+  "publish_gate": "review",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:28:21Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "judge_score=10.0"
+  ]
+ },
+ "karahod": {
+  "qc_at": "2026-12-13T02:02:54Z",
+  "publish_gate": "review",
+  "qc_score": 8.95,
+  "researched_at": "2026-12-13T01:28:59Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "banned_phrasing",
+   "judge_score=8.95"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:12Z"
+ },
+ "kartuli-dance": {
+  "qc_at": "2026-12-13T02:02:58Z",
+  "publish_gate": "review",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:29:55Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "judge_score=10.0"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:16Z"
+ },
+ "kazbeguri": {
+  "qc_at": "2026-12-13T02:03:03Z",
+  "publish_gate": "publish",
+  "qc_score": 9.85,
+  "researched_at": "2026-12-13T01:30:50Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.85"
+  ]
+ },
+ "kryzhachok": {
+  "qc_at": "2026-12-13T02:03:07Z",
+  "publish_gate": "review",
+  "qc_score": 9.7,
+  "researched_at": "2026-12-13T01:31:47Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "judge_score=9.7"
+  ]
+ },
+ "lundu-dance": {
+  "qc_at": "2026-12-13T02:03:11Z",
+  "publish_gate": "review",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:32:24Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "judge_score=10.0"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:21Z"
+ },
+ "lyavonikha": {
+  "qc_at": "2026-12-13T02:03:15Z",
+  "publish_gate": "review",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:33:43Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "judge_score=10.0"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:25Z"
+ },
+ "manang-biday": {
+  "qc_at": "2026-12-13T02:03:19Z",
+  "publish_gate": "publish",
+  "qc_score": 7.65,
+  "researched_at": "2026-12-13T01:34:42Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=7.65",
+   "doubts=1"
+  ]
+ },
+ "paru-parong-bukid": {
+  "qc_at": "2026-12-13T02:03:23Z",
+  "publish_gate": "reject",
+  "qc_score": 8.65,
+  "researched_at": "2026-12-13T01:35:36Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=8.65",
+   "not_a_dance"
+  ]
+ },
+ "pleskach": {
+  "qc_at": "2026-12-13T02:03:28Z",
+  "publish_gate": "reject",
+  "qc_score": 8.65,
+  "researched_at": "2026-12-13T01:36:06Z",
+  "version": "v3.3",
+  "reasons": [
+   "sections_filled",
+   "judge_score=8.65",
+   "not_a_dance"
+  ]
+ },
+ "punjabi-dance": {
+  "qc_at": "2026-12-13T02:03:32Z",
+  "publish_gate": "reject",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:36:41Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0",
+   "not_a_dance"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:33Z"
+ },
+ "raboday": {
+  "qc_at": "2026-12-13T02:03:36Z",
+  "publish_gate": "reject",
+  "qc_score": 8.7,
+  "researched_at": "2026-12-13T01:37:56Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=8.7",
+   "not_a_dance"
+  ]
+ },
+ "raibeshe": {
+  "qc_at": "2026-12-13T02:03:40Z",
+  "publish_gate": "review",
+  "qc_score": 9.85,
+  "researched_at": "2026-12-13T01:38:36Z",
+  "version": "v3.3",
+  "reasons": [
+   "not_duplicate",
+   "profile_long_len",
+   "judge_score=9.85"
+  ]
+ },
+ "rasin": {
+  "qc_at": "2026-12-13T02:03:44Z",
+  "publish_gate": "reject",
+  "qc_score": 9.3,
+  "researched_at": "2026-12-13T01:38:59Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.3",
+   "not_a_dance",
+   "sacred"
+  ]
+ },
+ "reel-of-the-51st-highlanders": {
+  "qc_at": "2026-12-13T02:03:49Z",
+  "publish_gate": "publish",
+  "qc_score": 9.7,
+  "researched_at": "2026-12-13T01:39:31Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.7"
+  ]
+ },
+ "shevchyky": {
+  "qc_at": "2026-12-13T02:03:53Z",
+  "publish_gate": "review",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:39:56Z",
+  "version": "v3.3",
+  "reasons": [
+   "sections_filled",
+   "banned_phrasing",
+   "judge_score=10.0"
+  ]
+ },
+ "shirabyoshi": {
+  "qc_at": "2026-12-13T02:03:57Z",
+  "publish_gate": "review",
+  "qc_score": 8.85,
+  "researched_at": "2026-12-13T01:40:15Z",
+  "version": "v3.3",
+  "reasons": [
+   "citations",
+   "judge_score=8.85",
+   "sacred"
+  ]
+ },
+ "halling": {
+  "qc_at": "2026-12-13T02:05:02Z",
+  "publish_gate": "publish",
+  "qc_score": 9.7,
+  "researched_at": "2026-12-13T01:46:52Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.7"
+  ]
+ },
+ "pung-cholom": {
+  "qc_at": "2026-12-13T02:05:06Z",
+  "publish_gate": "publish",
+  "qc_score": 9.55,
+  "researched_at": "2026-12-13T01:47:17Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.55"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:29Z"
+ },
+ "buta-kola": {
+  "qc_at": "2026-12-13T02:05:10Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:47:32Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0",
+   "sacred"
+  ]
+ },
+ "bhagavata-mela": {
+  "qc_at": "2026-12-13T02:05:14Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:48:30Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0",
+   "sacred"
+  ]
+ },
+ "dollu-kunitha": {
+  "qc_at": "2026-12-13T02:05:18Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:48:57Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0",
+   "sacred"
+  ]
+ },
+ "lakalaka": {
+  "qc_at": "2026-12-13T02:05:22Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:49:13Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0"
+  ]
+ },
+ "springar": {
+  "qc_at": "2026-12-13T02:05:26Z",
+  "publish_gate": "publish",
+  "qc_score": 9.85,
+  "researched_at": "2026-12-13T01:49:39Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.85"
+  ]
+ },
+ "morenada": {
+  "qc_at": "2026-12-13T02:05:31Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:50:01Z",
+  "version": "v3.3",
+  "reasons": [
+   "sections_filled",
+   "judge_score=10.0"
+  ]
+ },
+ "ring-shout": {
+  "qc_at": "2026-12-13T02:05:35Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:51:05Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0",
+   "sacred"
+  ]
+ },
+ "coladeira": {
+  "qc_at": "2026-12-13T02:05:39Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:51:34Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0"
+  ]
+ },
+ "gumboot": {
+  "qc_at": "2026-12-13T02:05:43Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:52:22Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0"
+  ]
+ },
+ "tinikling": {
+  "qc_at": "2026-12-13T02:05:48Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:53:00Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0"
+  ]
+ },
+ "yangko": {
+  "qc_at": "2026-12-13T02:05:52Z",
+  "publish_gate": "publish",
+  "qc_score": 9.15,
+  "researched_at": "2026-12-13T01:53:31Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.15",
+   "doubts=1"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:42Z"
+ },
+ "barynya": {
+  "qc_at": "2026-12-13T02:05:56Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:54:08Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0"
+  ]
+ },
+ "haka": {
+  "qc_at": "2026-12-13T02:06:00Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:54:57Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:08Z"
+ },
+ "candomble": {
+  "qc_at": "2026-12-13T02:06:04Z",
+  "publish_gate": "reject",
+  "qc_score": 9.7,
+  "researched_at": "2026-12-13T01:55:38Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.7",
+   "not_a_dance",
+   "sacred"
+  ]
+ },
+ "tumba-francesa": {
+  "qc_at": "2026-12-13T02:06:08Z",
+  "publish_gate": "publish",
+  "qc_score": 10.0,
+  "researched_at": "2026-12-13T01:56:09Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=10.0"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:01:38Z"
+ },
+ "manipuri": {
+  "qc_at": "2026-12-13T02:06:13Z",
+  "publish_gate": "publish",
+  "qc_score": 9.5,
+  "researched_at": "2026-12-13T01:57:28Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.5",
+   "sacred"
+  ]
+ },
+ "agbekor": {
+  "qc_at": "2026-12-13T02:06:17Z",
+  "publish_gate": "publish",
+  "qc_score": 9.45,
+  "researched_at": "2026-12-13T01:58:28Z",
+  "version": "v3.3",
+  "reasons": [
+   "judge_score=9.45"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T02:00:00Z"
+ },
+ "adumu": {
+  "qc_at": "2026-12-13T02:06:21Z",
+  "publish_gate": "publish",
+  "qc_score": 9.6,
+  "researched_at": "2026-12-13T01:58:46Z",
+  "version": "v3.3",
+  "reasons": [
+   "insight_concrete",
+   "judge_score=9.6"
+  ],
+  "restriction": "open",
+  "restriction_read": "2026-12-13T01:59:09Z"
  }
 }

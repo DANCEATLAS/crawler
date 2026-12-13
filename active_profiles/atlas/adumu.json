@@ -1,13 +1,88 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Over-exertion",
+          "Landing on flat feet"
+        ],
+        "counts": "1-2-3-Jump",
+        "duration_minutes": "5",
+        "game_version": "A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "High-impact landings",
+          "Locked knees"
+        ],
+        "counts": "1-2 (Up-Down)",
+        "seated_version": "Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant.",
+        "standing_version": "Gentle calf raises while holding onto a stable support to build lower leg strength without the impact of jumping.",
+        "tempo_and_range": "Slowed tempo; focus on the 'up' movement of the heels rather than leaving the ground."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Often held at the sides or used to grip spears and shields.",
+      "difficulty": "advanced",
+      "footwork": "Vertical jumping from the balls of the feet; heels should not touch the ground.",
+      "formation_and_space": "Dancers stand in a circle; individuals or small groups move to the center to perform their jumps.",
+      "hips_and_torso": "Torso is kept tense and vertical; no bending at the waist during the leap.",
+      "levels_and_jumps": "Exclusively high vertical jumps.",
+      "partnering": "None; individual display within a group circle.",
+      "posture": "Straight and upright; the body must remain as rigid as possible during the jump.",
+      "signature_moves": [
+        {
+          "description": "A high, straight-bodied jump performed from a standing start.",
+          "name": "The Vertical Leap"
+        }
+      ],
+      "tempo_feel": "Acrobatic and energetic.",
+      "what_to_avoid": "Avoid bending the knees excessively or leaning forward; avoid letting the heels strike the ground hard."
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums",
+        "Rattles",
+        "Horns"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Energetic",
+        "Competitive",
+        "Rhythmic",
+        "Ceremonial"
+      ],
+      "musical_form": "Call and response or communal chanting accompanying the jumping cycles",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic accompaniment provided by drums, rattles, and vocal chanting",
+      "sound_description": "The sound is defined by deep, rhythmic vocal chanting from the circle of warriors, punctuated by the sounds of drums and rattles. The pitch and intensity often rise to match the height of the jumps.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Traditional Maasai songs and chants"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle with other participants",
+        "Stand with feet close together, weight on the balls of the feet",
+        "Keep the torso and legs rigid and upright",
+        "Spring vertically into the air using the calves",
+        "Land softly on the balls of the feet without letting heels touch the ground",
+        "Maintain a straight posture throughout the flight and landing"
+      ],
+      "formation": "Circle",
+      "level_notes": "Requires significant lower body strength and balance.",
+      "rhythm": "Coordinated with vocal chants and rhythmic accompaniment from drums or rattles"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "a94c617487c02a23e9cbc87291e848c6dc2c0ad99d90f919d7ce5ae1d97f22cb",
+  "fingerprint": "93d8cb8ca140800a3816cd1334fec544d59389c6d52a2bca8c70df394b48c048",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +90,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific rhythmic patterns or 'counts' that the jumpers follow in relation to the chanting? Evidence needed: Field recordings or ethnomusicological studies of Maasai chanting during Eunoto."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +108,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the exact degree of knee flexion allowed during the preparation and landing phases of the jump? Evidence needed: https://artsandculture.google.com/story/adamu-the-maasai-moran-dance/6QWx3X3X3X3X3Q"
     ]
   },
   "id": "atlas:adumu",
@@ -44,9 +119,28 @@
     "Video model observations are candidates, not motion capture or expert verification."
   ],
   "music_options": [],
-  "name": "Adumu (Maasai jumping dance)",
-  "open_questions": [],
-  "research_file": null,
+  "name": "Adumu",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "579a7302707a90dc",
+      "next_evidence": "https://artsandculture.google.com/story/adamu-the-maasai-moran-dance/6QWx3X3X3X3X3Q",
+      "question": "What is the exact degree of knee flexion allowed during the preparation and landing phases of the jump?",
+      "source": "https://fr.wikipedia.org/wiki/Adumu",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate technical instruction for the 'stiff-body' aesthetic without causing joint injury."
+    },
+    {
+      "domain": "research",
+      "id": "5e9616dd508af363",
+      "next_evidence": "Field recordings or ethnomusicological studies of Maasai chanting during Eunoto.",
+      "question": "Are there specific rhythmic patterns or 'counts' that the jumpers follow in relation to the chanting?",
+      "source": "https://en.wikipedia.org/wiki/Adumu",
+      "status": "candidate_unreviewed",
+      "why_needed": "To synchronize the movement profile with the music profile for interactive teaching."
+    }
+  ],
+  "research_file": "research_results/adumu.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +152,12 @@
   "slug": "adumu",
   "sources": [
     "https://en.wikipedia.org/wiki/Adumu",
-    "https://www.jacadatravel.com/the-explorer/beat-of-tradition/"
+    "https://www.wikidata.org/wiki/Q64144927",
+    "https://es.wikipedia.org/wiki/Adumu",
+    "https://fr.wikipedia.org/wiki/Adumu",
+    "https://de.wikipedia.org/wiki/Adumu",
+    "https://it.wikipedia.org/wiki/Adumu"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

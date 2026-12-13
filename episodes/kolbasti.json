@@ -2,7 +2,7 @@
  "slug": "kolbasti",
  "name": "Kolbastı",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:09Z",
+ "built_at": "2026-12-13T02:48:15Z",
  "researched_at": "2026-11-04T18:27:52Z",
  "qc_score": 8.15,
  "status": "draft",
@@ -274,7 +274,7 @@
       "Drill: Observe and mimic simple steps"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -322,7 +322,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: not bending knees properly during the steps"
+      "Teachers of this dance warn against: not bending knees properly during the steps",
+      "Teachers of this dance warn against: not keeping the arms engaged",
+      "Teachers of this dance warn against: not maintaining a consistent rhythm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -421,7 +423,7 @@
       "Drill: Combine footwork with arm movements"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -469,7 +471,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: not bending knees properly during the steps"
+      "Teachers of this dance warn against: not bending knees properly during the steps",
+      "Teachers of this dance warn against: not keeping the arms engaged",
+      "Teachers of this dance warn against: not maintaining a consistent rhythm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -568,7 +572,7 @@
       "Drill: Master fast footwork"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); three repetitions",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -616,7 +620,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: not bending knees properly during the steps"
+      "Teachers of this dance warn against: not bending knees properly during the steps",
+      "Teachers of this dance warn against: not keeping the arms engaged",
+      "Teachers of this dance warn against: not maintaining a consistent rhythm"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -759,24 +765,33 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2 / çift sol çift sağ",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side",
-   "tempo progression: slow → full"
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
   ],
   "cues": [
    "ift",
-   "ift sol ift sa"
+   "ift sol ift sa",
+   "step step step hop",
+   "arms out arms in",
+   "keep it moving"
   ],
   "common_mistakes": [
-   "not bending knees properly during the steps"
+   "not bending knees properly during the steps",
+   "not keeping the arms engaged",
+   "not maintaining a consistent rhythm"
   ],
   "segment_order": [
+   "full_demo",
    "intro",
-   "breakdown"
+   "breakdown",
+   "slow_practice",
+   "follow_along"
   ],
   "steps_as_taught": [
    {
@@ -793,6 +808,16 @@
     "name": "Üçüncü Figür",
     "counts": "1-2",
     "description": "Pair of stepping movements with posture variations"
+   },
+   {
+    "name": "Basic Step",
+    "counts": "1-2-3-4",
+    "description": "A simple step-touch movement with arm swings."
+   },
+   {
+    "name": "Hop Step",
+    "counts": "1-2-3-4",
+    "description": "A hop followed by a step, with arm movements."
    }
   ]
  },
@@ -818,6 +843,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "b05c065ffe18b3a721c42dece1d61891741cca40900fd1ba4d605396b7d5ee76",
+ "input_fingerprint": "42b9852dd3cb9be2682b467127e460cca26c2d7988d2048725cf74cfec6ee62e",
  "hero_checked": "pass"
 }

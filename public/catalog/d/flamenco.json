@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "flamenco",
  "name": "Flamenco",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ES"
@@ -609,15 +609,10 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -725,6 +720,155 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "uLkIa5TZ-cc",
+   "url": "https://www.youtube.com/watch?v=uLkIa5TZ-cc",
+   "title": "Aprende a bailar rumba con 4 pasos básicos - FLAMENCO",
+   "channel": "Jose Manuel Álvarez",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and overview of the activity"
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "context",
+     "note": "Explanation of compas de cuatro (compas)"
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Hand and wrist rotation exercises"
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "breakdown",
+     "note": "Step 1 instruction and demonstration"
+    },
+    {
+     "t": "2:47",
+     "seconds": 167,
+     "segment": "breakdown",
+     "note": "Step 2 instruction and demonstration"
+    },
+    {
+     "t": "3:54",
+     "seconds": 234,
+     "segment": "breakdown",
+     "note": "Step 3 instruction and demonstration"
+    },
+    {
+     "t": "5:05",
+     "seconds": 305,
+     "segment": "breakdown",
+     "note": "Step 4 instruction and demonstration"
+    },
+    {
+     "t": "6:05",
+     "seconds": 365,
+     "segment": "music_practice",
+     "note": "Full routine practice with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "counts": "1-2-3-4",
+     "description": "Marking feet alternately with soft heel taps"
+    },
+    {
+     "name": "Paso 2",
+     "counts": "1-2",
+     "description": "Stomp and clap together with small jumps"
+    },
+    {
+     "name": "Paso 3",
+     "counts": "1-2-3-4",
+     "description": "Alternating heel touches crossing in front"
+    },
+    {
+     "name": "Paso 4",
+     "counts": "1-2-3-4",
+     "description": "Foot drag with rhythmic taps"
+    }
+   ],
+   "cues": [
+    "1, 2, 3, 4",
+    "golpe y palmas",
+    "derecha",
+    "izquierda"
+   ],
+   "teacher_style": "The instructor calmly explains and demonstrates each basic step of rumba flamenco in a structured, progressive manner. He breaks down movements from sitting to standing and from feet to arms.",
+   "distinctive_method": "Starting the entire footwork and rhythm breakdown while seated in a chair before standing up to execute the steps.",
+   "what_works": [
+    "Clear breakdown of steps sitting down first",
+    "Demonstrating both from front and back angles"
+   ],
+   "what_hinders": [
+    "Rapid transition between steps during full practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 25,
+     "end_s": 45,
+     "topic": "teaching",
+     "observation": "Instructor sitting on a chair demonstrating compas by stomping feet and clapping hands",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact foot pressure",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "Instructor demonstrating wrist and finger rotations while sitting",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact finger tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 203,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "Instructor standing, marking step 1 with alternate foot taps",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 226,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "Instructor demonstrating step 1 from the back view",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "floor grip of shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 253,
+     "end_s": 260,
+     "topic": "movement",
+     "observation": "Instructor showing step 2 stomp and clap from behind",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "impact force",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -791,6 +935,6 @@
   ],
   "file": "episodes/flamenco.json"
  },
- "fingerprint": "443d25591cb92973",
- "updated": "2026-12-12"
+ "fingerprint": "374afde4cd983144",
+ "updated": "2026-12-13"
 }

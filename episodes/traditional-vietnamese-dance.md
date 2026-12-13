@@ -1,8 +1,8 @@
 # Traditional Vietnamese dance — episode pack
 
-*Status: draft · built 2026-12-12 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 9.3 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; notable figures; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; notable figures; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A poised veteran practitioner of Huế court dance who teaches with ceremonial precision, emphasizing respect for court heritage and prop handling.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Lanterns, Fans, and Royal Drums of Huế
 NARRATION: This is Traditional Vietnamese dance. Trần dynasty to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (tSjqx_0RarU)
 ON SCREEN: Title card: Traditional Vietnamese dance · Vietnam · Trần dynasty to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: How traditional Vietnamese dance is danced varies by genre.
 NARRATION: Court dances demand high technical skill, synchronization, and manipulation of physical items such as fans, lanterns, lotus flowers, platters, scarves, and ribbons.
 NARRATION: In theatrical forms like Hát tuồng, Hát chèo, and Cải lương, dancers move in a liberal manner without rigid rules.
 NARRATION: Watch for Lục cúng hoa đăng, Vũ phiến, Múa mâm.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (tSjqx_0RarU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Organized group lines and figures for imperial ceremonies; open outdoor paths for festival lion dances.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -299,7 +299,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'tSjqx_0RarU', 'checked_by_vision_model': True, 'title': '[VCD2015] Vietnamese Traditional Dance'}
 Images: 4 licensed — self-made, Nguyễn Tấn Phát / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); shankar s. from Dubai, united arab emirates / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); USAID Vietnam / Wikimedia Commons / Public domain (Public domain); USAID Vietnam / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Elaborate silk imperial costumes, Illuminated floral lantern props, Unfurling painted fans, Energetic lion costume masks and martial arts leaps
@@ -309,9 +309,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 49 tutorial(s) of the classical-court family studied · videos studied: 49
+Source: 52 tutorial(s) of the classical-court family studied · videos studied: 52
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; one boure; contretemps; temps de courante
 
 Sources (2): https://en.wikipedia.org/wiki/Dance_in_Vietnam; https://www.wikidata.org/wiki/Q10822659

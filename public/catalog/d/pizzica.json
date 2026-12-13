@@ -142,6 +142,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "qpxK-gpUq0U",
+    "title": "Lezione di prova: La pizzica | The Real Italia",
+    "channel": "The Real Italia",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "xRhuN6ZKGt4",
     "title": "Pizzica Pizzica Step by step Training",
     "channel": "Iljazi Family Balkan Sound ",
@@ -459,6 +470,105 @@
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "5e8wm4dIWB8",
+   "url": "https://www.youtube.com/watch?v=5e8wm4dIWB8",
+   "title": "COME IMPARARE LA PIZZICA  MARANOLA 2014 o",
+   "channel": "tonimicheleandrea",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "Italian",
+   "counting_scheme": "1-2 / ta-oh",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the rhythm and concept of the dance steps"
+    },
+    {
+     "t": "0:28",
+     "seconds": 28,
+     "segment": "full_demo",
+     "note": "Teacher demonstrates basic steps with a tambourine"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Explaining variations of jumps and weight shifts"
+    },
+    {
+     "t": "3:41",
+     "seconds": 221,
+     "segment": "follow_along",
+     "note": "Group practices dancing together outdoors"
+    },
+    {
+     "t": "4:43",
+     "seconds": 283,
+     "segment": "breakdown",
+     "note": "Explaining arm positions for men and women"
+    },
+    {
+     "t": "5:26",
+     "seconds": 326,
+     "segment": "follow_along",
+     "note": "Practicing turns and traveling steps with the group"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Saltelli",
+     "counts": "1-2",
+     "description": "Small synchronized jumps matching the tambourine rhythm with weight shift"
+    }
+   ],
+   "cues": [
+    "sposta il peso",
+    "proviamo insieme"
+   ],
+   "common_mistakes": [
+    "falcate grosse"
+   ],
+   "safety": [
+    "Non spostate, non inarcate la schiena all'indietro"
+   ],
+   "teacher_style": "The instructor explains foundational steps clearly while demonstrating alongside a group outdoors. She breaks down weight shifts and rhythm verbally before encouraging participants to follow along.",
+   "distinctive_method": "Integrating live tambourine playing while verbally guiding students through weight shifts in an open public space.",
+   "what_works": [
+    "Clear verbal explanation of weight transfer",
+    "Demonstrating with music and live tambourine"
+   ],
+   "what_hinders": [
+    "Large outdoor crowd makes footwork visibility difficult at times"
+   ],
+   "evidence": [
+    {
+     "start_s": 28,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "Teacher demonstrates basic step movements holding a tambourine in an outdoor setting",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement details due to long skirt",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 342,
+     "end_s": 355,
+     "topic": "teaching",
+     "observation": "Group of participants following along with teacher in a circle formation",
+     "viewpoint": "front",
+     "cannot_infer": "individual footwork accuracy for all participants",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "7VFVkP_5vns",
    "url": "https://www.youtube.com/watch?v=7VFVkP_5vns",
@@ -790,6 +900,6 @@
   "polished": false,
   "file": "episodes/pizzica.json"
  },
- "fingerprint": "69970e950f0b20a1",
- "updated": "2026-12-12"
+ "fingerprint": "bb1a91033c12b1c3",
+ "updated": "2026-12-13"
 }

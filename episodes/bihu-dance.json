@@ -2,7 +2,7 @@
  "slug": "bihu-dance",
  "name": "Bihu",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:08Z",
+ "built_at": "2026-12-13T02:48:15Z",
  "researched_at": "2026-12-02T04:04:45Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -283,7 +283,7 @@
       "Drill: Practice the inverted triangle hand placement"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -327,8 +327,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
-      "Teachers of this dance warn against: moving shoulders and back instead of hips"
+      "Teachers of this dance warn against: bending the knees too much while breaking the waist",
+      "Teachers of this dance warn against: moving too roughly instead of smoothly",
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -429,7 +430,7 @@
       "Step 2: Placement of hands above hips with palms facing outwards"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -473,8 +474,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
-      "Teachers of this dance warn against: moving shoulders and back instead of hips"
+      "Teachers of this dance warn against: bending the knees too much while breaking the waist",
+      "Teachers of this dance warn against: moving too roughly instead of smoothly",
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -574,7 +576,7 @@
       "Step 2: Pelvic and breast thrusts in time with the music"
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 8",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -616,8 +618,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back",
-      "Teachers of this dance warn against: moving shoulders and back instead of hips"
+      "Teachers of this dance warn against: bending the knees too much while breaking the waist",
+      "Teachers of this dance warn against: moving too roughly instead of smoothly",
+      "Teachers of this dance warn against: placing hands on the sides of the waist instead of the back"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction"
@@ -804,16 +807,17 @@
   ]
  },
  "teaching_formula": {
-  "source": "2 tutorial(s) of this dance studied",
-  "videos_studied": 2,
+  "source": "3 tutorial(s) of this dance studied",
+  "videos_studied": 3,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
+   "views used by most teachers: front, side, back",
    "tempo progression: slow → full",
-   "repetitions per step: about 4"
+   "repetitions per step: about 8"
   ],
   "cues": [
+   "1 2 3 4 5 6 7 8",
    "sereki pak",
    "pakhila pak",
    "mourai sali dhora",
@@ -823,17 +827,25 @@
    "hori gita"
   ],
   "common_mistakes": [
+   "bending the knees too much while breaking the waist",
+   "moving too roughly instead of smoothly",
    "placing hands on the sides of the waist instead of the back",
    "moving shoulders and back instead of hips"
   ],
   "segment_order": [
    "intro",
    "context",
-   "mistakes",
+   "slow_practice",
    "breakdown",
+   "mistakes",
    "recap"
   ],
   "steps_as_taught": [
+   {
+    "name": "Kokal bhanga",
+    "counts": "1-8",
+    "description": "Waist breaking movement in Bihu dance"
+   },
    {
     "name": "Sereki Pak",
     "counts": "1-8",
@@ -884,6 +896,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4ff2b4b812e587fceef74981f8812830ce91c024f23f223b2592e46c0b1c8a73",
+ "input_fingerprint": "01722d74b7039ae29066c0b48718cf85c477173307aeddc3880a1cc53d20a7e9",
  "hero_checked": null
 }

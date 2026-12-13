@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex patois lyrics",
+          "Rigid formal posture for long periods"
+        ],
+        "counts": "Simple 1-2-3-4 marching counts.",
+        "duration_minutes": "10",
+        "game_version": "The 'Cinta' ribbon dance: children braid and unbraid ribbons around a central pole."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid pivots",
+          "Long duration yubá improvisation",
+          "Fast frenté footwork"
+        ],
+        "counts": "Focus on a steady 4-count walk.",
+        "seated_version": "Perform the arm movements and scarf waving while seated; tap the 'paso básico' rhythm with feet.",
+        "standing_version": "Perform the masón figures at a reduced tempo, focusing on the upright posture.",
+        "tempo_and_range": "Reduce tempo by 30%; limit the 'deslizado' to small, controlled slides."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Women hold colorful silk scarves or fans; arms are used to frame the torso or wave scarves.",
+      "difficulty": "intermediate",
+      "footwork": "Gliding steps (deslizado) and basic walking steps (paso básico) that do not leave the floor.",
+      "formation_and_space": "Quadrille-style figures including circles, tunnels, and chains.",
+      "hips_and_torso": "Torso remains largely stationary and upright during masón; more fluid during yubá.",
+      "levels_and_jumps": "Low levels; no jumps; emphasis on groundedness.",
+      "partnering": "Couples dance in proximity but often without physical contact, following the Mayora's cues.",
+      "posture": "Straight-backed, held-torso, French-style elegance.",
+      "signature_moves": [
+        {
+          "description": "Quick, short displacements where feet stay in contact with the ground.",
+          "name": "Deslizado"
+        },
+        {
+          "description": "A competitive improvisation performed directly in front of the lead drum.",
+          "name": "Frenté"
+        }
+      ],
+      "tempo_feel": "Stately and measured during masón; energetic and frantic during yubá.",
+      "what_to_avoid": "Avoid lifting the feet high off the ground; avoid excessive hip movement during the masón section."
+    },
+    "music_profile": {
+      "instruments": [
+        "Catá",
+        "Premier (Manma)",
+        "Bulá",
+        "Segón",
+        "Tamborita",
+        "Chachá (Maruga)"
+      ],
+      "meter": "4/4 or 6/8",
+      "mood_keywords": [
+        "elegant",
+        "pulsating",
+        "festive",
+        "rhythmic"
+      ],
+      "musical_form": "Introductory solo (composé), followed by instrumental entry and choral response.",
+      "reference_recordings": [
+        {
+          "artist": "Various (Produced by Danilo Orozco)",
+          "title": "Antología de la música afrocubana VII"
+        }
+      ],
+      "rhythm_pattern": "Catá establishes a steady pulse; tumbas provide syncopated counter-rhythms.",
+      "sound_description": "A sharp, wooden clacking of the catá provides the backbone, over which deep, resonant hand drums and metallic shakers layer. The vocals are high-pitched and melodic, often switching between languages.",
+      "tempo_bpm": "110",
+      "vocal_style": "Call-and-response in Spanish and French-Haitian patois."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Paso básico: Advance right foot, bring left foot to meet it, repeat.",
+        "Deslizado: Short, rapid sliding steps without lifting feet from the floor.",
+        "Molinete: Circular figure performed by couples using the basic step.",
+        "Túnel: Couples form an arch for others to pass through.",
+        "Frenté: Improvised solo steps performed directly in front of the premier drum."
+      ],
+      "formation": "Eight couples in quadrille-style figures for masón; solo or pairs for yubá.",
+      "level_notes": "Requires high torso control and the ability to switch from rigid European posture to fluid African improvisation.",
+      "rhythm": "Polyrhythmic; catá establishes the timeline, followed by three-drum interlocking patterns."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4609298f729908c0f9903f09b0dd887c8342817e3297058d36dae583411c6bb1",
+  "fingerprint": "096ac4aa7a3b0f4b991d33433da2a200bf06414d0d51c153fd9199435da90c17",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic patterns (toques) for the 'macota' and 'cobrero' subtypes of yubá? Evidence needed: https://en.wikipedia.org/wiki/Tumba_francesa"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +118,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand signals used by the Mayora de Plaza to transition between the masón and yubá? Evidence needed: https://ich.unesco.org/en/RL/00052"
     ]
   },
   "id": "atlas:tumba-francesa",
@@ -45,8 +130,27 @@
   ],
   "music_options": [],
   "name": "Tumba Francesa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d90ac90b56bc60b6",
+      "next_evidence": "https://ich.unesco.org/en/RL/00052",
+      "question": "What are the specific hand signals used by the Mayora de Plaza to transition between the masón and yubá?",
+      "source": "https://ich.unesco.org/en/RL/00052",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention she directs the dance but do not detail the non-verbal cues required for an interactive simulation."
+    },
+    {
+      "domain": "research",
+      "id": "3614d4561466c8f8",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tumba_francesa",
+      "question": "What are the specific rhythmic patterns (toques) for the 'macota' and 'cobrero' subtypes of yubá?",
+      "source": "https://en.wikipedia.org/wiki/Tumba_francesa",
+      "status": "candidate_unreviewed",
+      "why_needed": "To recreate the music accurately, the distinction between these two subtypes is necessary."
+    }
+  ],
+  "research_file": "research_results/tumba-francesa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +162,13 @@
   "slug": "tumba-francesa",
   "sources": [
     "https://en.wikipedia.org/wiki/Tumba_francesa",
-    "https://ich.unesco.org/en/RL/la-tumba-francesa-00052"
+    "https://www.wikidata.org/wiki/Q976802",
+    "https://es.wikipedia.org/wiki/Tumba_francesa",
+    "https://fr.wikipedia.org/wiki/Tumba_francesa",
+    "https://pt.wikipedia.org/wiki/Tumba_francesa",
+    "https://it.wikipedia.org/wiki/Tumba_francesa",
+    "https://ich.unesco.org/en/RL/00052"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

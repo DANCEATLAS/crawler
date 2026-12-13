@@ -1,6 +1,6 @@
 # Flamenco — episode pack
 
-*Status: complete · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-13 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection.
@@ -120,7 +120,7 @@ NARRATION: Step 1: Postura: Stand with a straight spine, shoulders down, and wei
 NARRATION: Step 2: Braceo: Practice circular arm movements, moving from the shoulder with soft elbows.
 NARRATION: Footwork from the sources: Zapateado: rhythmic striking of the floor using the toe (punta), ball (planta), and heel (tacón).
 NARRATION: Drill: Clapping on beats 3, 6, 8, 10, 12
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -194,7 +194,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Zapateado (Tacón): Strike the floor with the heel while the ball of the foot remains down.
 NARRATION: Step 2: Palmas: Practice 'sordas' (muffled claps) and 'secas' (sharp claps) to the 12-beat compás.
 NARRATION: Drill: Slow wrist rotations (inward/outward)
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -269,7 +269,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Zapateado (Tacón): Strike the floor with the heel while the ball of the foot remains down.
 NARRATION: Step 2: Palmas: Practice 'sordas' (muffled claps) and 'secas' (sharp claps) to the 12-beat compás.
 NARRATION: Drill: Planta-tacón-tacón patterns
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 · repetitions: 3
@@ -340,10 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: stay in compas; rounded arms; keep your arms up; start off with the pinky
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: stay in compas; rounded arms; keep your arms up; start off with the pinky; 1 2 3 4; golpe y palmas; derecha; izquierda
 Common mistakes the studied teachers name: keeping arms straight instead of rounded; moving arms along with the hands
 
 Sources (7): https://en.wikipedia.org/wiki/Flamenco; https://www.wikidata.org/wiki/Q9764; https://es.wikipedia.org/wiki/Flamenco; https://fr.wikipedia.org/wiki/Flamenco; https://pt.wikipedia.org/wiki/Flamenco; https://de.wikipedia.org/wiki/Flamenco; https://ich.unesco.org/en/RL/00363

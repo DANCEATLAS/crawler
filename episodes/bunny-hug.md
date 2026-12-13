@@ -1,6 +1,6 @@
 # bunny hug — episode pack
 
-*Status: draft · built 2026-12-12 · judge 8.6 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 8.6 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed reference footage; posture, arms and hands; signature moves; teaching steps written out; what to avoid / common mistakes
 
@@ -286,9 +286,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 154 tutorial(s) of the street-urban family studied · videos studied: 154
+Source: 163 tutorial(s) of the street-urban family studied · videos studied: 163
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; let's go; step touch; drop; bend your knees; one and two; here we go; anchor in place; lock your arms; dab
+Cues: one two three four; cross; 5-6-7-8; let's go; step touch; hit; out; in; drop; bend your knees; one and two; here we go
 
 Sources (3): https://en.wikipedia.org/wiki/Bunny_hug; https://www.wikidata.org/wiki/Q851981; https://fr.wikipedia.org/wiki/Bunny_hug

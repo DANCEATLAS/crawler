@@ -2,7 +2,7 @@
  "slug": "tutting-dance",
  "name": "Tutting (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:10Z",
+ "built_at": "2026-12-13T02:48:16Z",
  "researched_at": "2026-12-12T02:50:14Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Tutting (dance). Late 20th century (1970s)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (yJwPydpJHyA)",
      "Title card: Tutting (dance) · United States · Late 20th century (1970s)"
     ],
     "music": "theme (30 s)"
@@ -111,7 +111,7 @@
      "Watch for Pharaoh, Box Formation, Finger Tutting."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (yJwPydpJHyA)",
      "Captions name each signature move as it appears",
      "Formation: Stationary standing space, cypher battle arenas, or linear group stages."
     ],
@@ -719,7 +719,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "yJwPydpJHyA",
+   "checked_by_vision_model": true,
+   "title": "\"DUBSTEP FINGERS\" | Finger Tutting Hand Dance | PNUT | Skrillex Kill everybody"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -817,8 +821,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "154 tutorial(s) of the street-urban family studied",
-  "videos_studied": 154,
+  "source": "163 tutorial(s) of the street-urban family studied",
+  "videos_studied": 163,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -832,13 +836,13 @@
    "5-6-7-8",
    "let's go",
    "step touch",
+   "hit",
+   "out",
+   "in",
    "drop",
    "bend your knees",
    "one and two",
-   "here we go",
-   "anchor in place",
-   "lock your arms",
-   "dab"
+   "here we go"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -854,7 +858,6 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "a hero video",
   "licensed images (3 needed)",
   "the costume & setting section"
  ],
@@ -869,6 +872,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "2da9fb9922f15e3b8a1bf6db060cbd68e058af27650ea2d910691e266895e891",
- "hero_checked": null
+ "input_fingerprint": "1a01f1a5df9845a8aefcd1634c5c7122c00f4e13934ecb13bb4ad8e72e6901e2",
+ "hero_checked": "pass"
 }

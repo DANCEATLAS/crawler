@@ -1,0 +1,139 @@
+{
+ "youtube_id": "xwTG9CbUifw",
+ "slug": "sevillanas",
+ "dance": "Sevillanas",
+ "title": "Tutorial para bailar sevillanas: la primera y la segunda",
+ "channel": "Sevilla.net, la red social de los sevillanos",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-13T02:14:11Z",
+ "url": "https://www.youtube.com/watch?v=xwTG9CbUifw",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates choreography clearly from the front while facing a mirror, breaking down steps at a steady pace. She uses spoken counts and vocalized rhythm syllables while dancing to guide the viewer.",
+  "language": "es",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction to the video tutorial."
+   },
+   {
+    "t": "0:16",
+    "segment": "breakdown",
+    "note": "Breakdown of la primera (first sevillana)."
+   },
+   {
+    "t": "1:33",
+    "segment": "breakdown",
+    "note": "Breakdown of la segunda (second sevillana)."
+   },
+   {
+    "t": "2:44",
+    "segment": "music_practice",
+    "note": "Dancing la primera with music."
+   },
+   {
+    "t": "3:36",
+    "segment": "music_practice",
+    "note": "Dancing la segunda with music."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6 / 1-2-3",
+  "cues": [
+   "punta",
+   "detrás",
+   "abro",
+   "vuelta"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "La Primera",
+    "counts": "1-2-3-4-5-6",
+    "description": "First sevillana movement sequence."
+   },
+   {
+    "name": "La Segunda",
+    "counts": "1-2-3-4-5-6",
+    "description": "Second sevillana movement sequence."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstration facing the mirror allowing the viewer to follow easily",
+    "Consistent vocal counting and rhythm guidance"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation of footwork details, relying purely on demonstration"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:17",
+    "text": "Aquí va la primera sevillana."
+   },
+   {
+    "t": "1:33",
+    "text": "Vamos a bailar la segunda sevillana."
+   },
+   {
+    "t": "2:45",
+    "text": "Bueno, pues ahora que tenemos la primera y la segunda ya vamos a meter un poco de música, ¿vale?"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 16,
+    "end_s": 35,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates footwork and arm positions facing forward with a mirror behind her.",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution on the feet",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 105,
+    "end_s": 125,
+    "topic": "movement",
+    "observation": "Turning and stepping with arms raised in classical sevillana style.",
+    "viewpoint": "front",
+    "cannot_infer": "precise foot articulation under the skirt",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 248,
+    "end_s": 270,
+    "topic": "teaching",
+    "observation": "Teacher stands back as music starts, preparing to demonstrate with accompaniment.",
+    "viewpoint": "front",
+    "cannot_infer": "whether students are present off-camera",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Vocalizing rhythmic syllables ('tararí torito') to match the musical phrasing while demonstrating steps."
+ },
+ "attempts": 1
+}

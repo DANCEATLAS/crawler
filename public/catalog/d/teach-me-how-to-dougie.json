@@ -358,9 +358,103 @@
    "arms": "performance",
    "signature_moves": "performance",
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "6meLfQFjIZI",
+   "url": "https://www.youtube.com/watch?v=6meLfQFjIZI",
+   "title": "TEACH ME HOW TO DOUGIE (full version) #Kenmoves",
+   "channel": "KEN MOVES",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "none",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance routine to the song 'Teach Me How to Dougie' from start to finish."
+    }
+   ],
+   "steps": [
+    {
+     "name": "The Dougie",
+     "description": "A rhythmic, casual hip-hop dance involving shoulder movements and side-to-side steps."
+    }
+   ],
+   "teacher_style": "The teacher performs the dance in a continuous, rhythmic manner while wearing a mask. The instruction is entirely non-verbal, relying on visual demonstration rather than spoken explanation.",
+   "distinctive_method": "The teacher uses a completely non-verbal, performance-based approach to teaching, relying solely on visual demonstration.",
+   "what_works": [
+    "The video provides a clear, full-body view of the dance from the front, allowing for easy imitation."
+   ],
+   "what_hinders": [
+    "The lack of verbal instruction or breakdown of steps makes it difficult for a beginner to understand the specific mechanics of the movement."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher performs a rhythmic, side-to-side movement with shoulder engagement.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 11,
+     "end_s": 20,
+     "topic": "movement",
+     "observation": "The teacher incorporates arm movements while continuing the side-to-side step.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 21,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a variation of the step with more pronounced shoulder movement.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 31,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher performs a sequence of steps while leaning against a tree.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 41,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The teacher continues the routine with consistent, rhythmic movement.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 51,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The teacher repeats the core steps of the dance.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "C1RFlyo8PgE",
@@ -427,6 +521,6 @@
   "polished": false,
   "file": "episodes/teach-me-how-to-dougie.json"
  },
- "fingerprint": "76528260082bf487",
- "updated": "2026-12-05"
+ "fingerprint": "be123e868ee79a29",
+ "updated": "2026-12-13"
 }

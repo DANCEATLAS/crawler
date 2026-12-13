@@ -1,6 +1,6 @@
 # Chicago stepping — episode pack
 
-*Status: draft · built 2026-12-02 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; the hero video's vision check; licensed images (3 needed); licensed reference footage; signature moves
 
@@ -115,7 +115,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Linear north-south movement
 NARRATION: Step 2: Two-handed connection
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 4-5-6 7-8 · repetitions: 3
@@ -137,6 +137,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: stepping on the wrong foot
 NARRATION: Teachers of this dance warn against: not turning at the right count
+NARRATION: Teachers of this dance warn against: not keeping the rhythm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -181,7 +182,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Linear north-south movement
 NARRATION: Step 2: Two-handed connection
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 4-5-6 7-8 · repetitions: 3
@@ -203,6 +204,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: stepping on the wrong foot
 NARRATION: Teachers of this dance warn against: not turning at the right count
+NARRATION: Teachers of this dance warn against: not keeping the rhythm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -247,7 +249,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Two-handed connection
 NARRATION: Step 2: Side-to-side body motion
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 4-5-6 7-8 · repetitions: 3
@@ -269,6 +271,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: stepping on the wrong foot
 NARRATION: Teachers of this dance warn against: not turning at the right count
+NARRATION: Teachers of this dance warn against: not keeping the rhythm
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -312,10 +315,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3 4-5-6 7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: 1-2-3 4-5-6 7-8; cross step; boomerang right here
-Common mistakes the studied teachers name: stepping on the wrong foot; not turning at the right count
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
+Cues: 1-2-3 4-5-6 7-8; cross step; boomerang right here; left foot all the time; left right left right left right; remember there's a pause
+Common mistakes the studied teachers name: stepping on the wrong foot; not turning at the right count; not keeping the rhythm; not staying in the correct position
 
 Sources (2): https://en.wikipedia.org/wiki/Chicago_stepping; https://www.wikidata.org/wiki/Q16987027

@@ -1,0 +1,119 @@
+{
+ "youtube_id": "R9j2Bifbg2g",
+ "slug": "twist-dance",
+ "dance": "Twist (dance)",
+ "title": "Twist, Twist line dance(Beginner) 트위스트 트위스트 라인댄스",
+ "channel": "김기주라인댄스Linedancekijukim",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-13T02:16:05Z",
+ "url": "https://www.youtube.com/watch?v=R9j2Bifbg2g",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor performs the routine facing front alongside a group of dancers to music without speaking or breaking down steps. The video serves as a full demonstration performance of the line dance choreography rather than an instructional breakdown tutorial.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:08",
+    "segment": "intro",
+    "note": "Title slide showing dance details"
+   },
+   {
+    "t": "0:15",
+    "segment": "full_demo",
+    "note": "Full demonstration of the dance to music"
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear music and steady group demonstration"
+   ],
+   "what_hinders": [
+    "No verbal instruction or step breakdown provided"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:08",
+    "text": "Come on everybody clap your hands"
+   },
+   {
+    "t": "0:15",
+    "text": "We're going to do the twist and it goes like this"
+   },
+   {
+    "t": "0:21",
+    "text": "Come on let's twist again"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 15,
+    "end_s": 45,
+    "topic": "movement",
+    "observation": "Four dancers performing coordinated twisting and arm movements facing front in a studio setting",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "exact footwork details due to wide shot",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Pure demonstration format with no spoken instruction or verbal breakdown of counts."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-13T02:24:25Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group performance/dance-along without any breakdown of steps.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video is a performance of a line dance, not a tutorial.",
+    "cannot_tell": "The video does not contain a breakdown of the steps.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

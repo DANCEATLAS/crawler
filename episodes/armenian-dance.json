@@ -2,7 +2,7 @@
  "slug": "armenian-dance",
  "name": "Armenian dance",
  "pack_version": "e2",
- "built_at": "2026-12-05T20:45:01Z",
+ "built_at": "2026-12-13T02:48:15Z",
  "researched_at": "2026-12-05T19:22:21Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -785,8 +785,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4-5-6-7-8",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -796,13 +796,18 @@
   "cues": [
    "step with your right swing your left",
    "walk four times",
-   "down up up down lean"
+   "down up up down lean",
+   "move to your right",
+   "two to the right",
+   "one to the left"
   ],
   "common_mistakes": [
    "clashing with others on the dance floor by not following counter-clockwise direction"
   ],
   "segment_order": [
+   "full_demo",
    "intro",
+   "context",
    "breakdown",
    "music_practice"
   ],
@@ -821,6 +826,16 @@
     "name": "Step Hop (X2), Walk (X4)",
     "counts": "1-8",
     "description": "Step and hop on each leg alternating sides, followed by four walking steps."
+   },
+   {
+    "name": "zspanak (spring)",
+    "counts": "1-2",
+    "description": "Knee bending and bouncing rhythm serving as the primary technique"
+   },
+   {
+    "name": "Gyovnd basic step pattern",
+    "counts": "1-2",
+    "description": "Two steps to the right with a touch, followed by one step to the left with a touch"
    }
   ]
  },
@@ -839,6 +854,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "1610ebd3e2f8570216fafc9a24aa6397613d63921f559368b0274efa9e6c68ae",
+ "input_fingerprint": "d39669826b280f6969dd34fc271ee769c221d77cfeaf268300f890a40a955438",
  "hero_checked": null
 }

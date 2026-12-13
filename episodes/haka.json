@@ -1,0 +1,906 @@
+{
+ "slug": "haka",
+ "name": "Haka",
+ "pack_version": "e2",
+ "built_at": "2026-12-13T02:48:15Z",
+ "researched_at": "2026-12-13T01:54:57Z",
+ "qc_score": 10.0,
+ "status": "complete",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Haka",
+   "Kapa haka",
+   "Ka Mate",
+   "Peruperu",
+   "Taparahi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Haka",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of the Sun's Son",
+     "This is Haka. Pre-European to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (lt6GRghrmaU)",
+     "Title card: Haka · New Zealand · Pre-European to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "According to Māori tradition, haka originated from Tāne-rore, the son of the sun god Tama-nui-te-rā and the Summer Maid, Hine-raumati.",
+     "Historically, it was used for war preparations, welcoming guests, and social commentary.",
+     "In the 19th century, missionaries tried to replace it with hymns, but its use in welcoming British royalty helped preserve its status."
+    ],
+    "on_screen": [
+     "Map: New Zealand · Oceania",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Haka is performed for welcoming guests (haka pōwhiri), funerals (waiata tangi), celebrating achievements, and intimidating adversaries (peruperu).",
+     "It is a celebration of life, a tool for protest, and a means of asserting mana (prestige) and identity.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:New zealand maori haka at karara mine site in western australia.webm (https://upload.wikimedia.org/wikipedia/commons/4/41/New_zealand_maori_haka_at_karara_mine_site_in_western_australia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers perform in rows (kapa), led by a leader who shouts cues.",
+     "Movements include rhythmic foot stamping, slapping hands against the body (thighs and chest), and intense facial expressions.",
+     "The pūkana (eye widening) and whetero (tongue protrusion) are key.",
+     "Watch for Pūkana, Whetero, Wiri."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (lt6GRghrmaU)",
+     "Captions name each signature move as it appears",
+     "Formation: Performers stand in ranks (kapa), usually in a stationary block, though some variants involve sideways jumping."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary instrument is the human body and voice.",
+     "Performance consists of rhythmically shouted or chanted songs (waiata).",
+     "Listen for the Human voice, Hands (body percussion), Feet (stamping).",
+     "The pulse is 4/4 at about 120 beats a minute.",
+     "A percussive wall of sound created by deep-chested vocal chants, sharp hand-to-thigh slaps, and the resonant thud of collective foot stamping."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Poi E — Pātea Māori Club; Poi-E — Pātea Māori Club (1983)",
+     "Waveform or rhythm-pattern graphic: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional performances often involve Māori dress such as the piupiu (flax skirt).",
+     "It is performed on the marae (communal plaza) for ceremonies, on sports fields, or in modern theaters for kapa haka competitions.",
+     "In sports contexts, it is performed in the team's athletic uniform."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Te Rauparaha (1760s–1849), the Ngāti Toa chief who composed 'Ka Mate'; Tāne-rore, the mythological progenitor; Hana-Rawhiti Maipi-Clarke, who led a haka in Parliament in 2024.",
+     "Variants include the peruperu (war dance with weapons), tūtū ngārahu (with sideways jumping), whakatū waewae (no jumping), and manawa wera (ceremonial, associated with death).",
+     "Derived from Proto-Polynesian 'saka'."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Haka is sibling of Cibi: The Fijian war dance performed before rugby matches.",
+     "Haka is sibling of Siva Tau: The Samoan war dance/challenge.",
+     "Haka is variant of Hula: Shares the 'ha'a' linguistic root and Polynesian origins."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Stand in a wide, stable stance with knees bent (parua).",
+     "Wiri: Tremble the hands rapidly to represent the shimmering summer air.",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a shimmering heatwave on a summer day became the world's most fearsome and respected display of collective identity.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "The Foundation of Mana",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: The Foundation of Mana.",
+      "Level: 1. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, wide stance with knees deeply bent; torso slightly forward but chest expanded.",
+      "Trembling hands (wiri); rhythmic slapping of the chest and thighs; arms often extended in defiance.",
+      "Hips follow the rhythm of the leg movements; torso is used to project vocal power."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Stand in a wide, stable stance with knees bent (parua).",
+      "Step 2: Wiri: Tremble the hands rapidly to represent the shimmering summer air.",
+      "Footwork from the sources: Vigorous rhythmic stamping (takahi). In the peruperu variant, high jumps with legs tucked under the body.",
+      "Drill: The Parua: Finding the wide, low-center-of-gravity stance."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Pāpaki: Slap the hands against the thighs and chest in a sharp, rhythmic pulse.",
+      "Step 4: Takahi: Stamp the right foot (or both) rhythmically against the ground.",
+      "Drill: The Wiri: Mastering the rapid trembling of the hands."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: The Takahi: Rhythmic right-foot stamping in 4/4 time."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair. · For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair.",
+      "For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Foundation of Mana.",
+      "Haka is performed for welcoming guests (haka pōwhiri), funerals (waiata tangi), celebrating achievements, and intimidating adversaries (peruperu).",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "The Body as Instrument",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: The Body as Instrument.",
+      "Level: 2. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, wide stance with knees deeply bent; torso slightly forward but chest expanded.",
+      "Trembling hands (wiri); rhythmic slapping of the chest and thighs; arms often extended in defiance.",
+      "Hips follow the rhythm of the leg movements; torso is used to project vocal power."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pūkana: Open the eyes wide, showing the whites to express intensity.",
+      "Drill: Chest and thigh slapping (pāpaki) in sync with the stamp."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Pūkana: Facial expression involving widening the eyes to show the whites.",
+      "Whetero: Protruding the tongue (men only) as a sign of defiance.",
+      "Drill: Coordinating the 'Ka Mate' chant with physical accents."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Breath control: Projecting the voice from the diaphragm."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair. · For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair.",
+      "For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Performers stand in ranks (kapa), usually in a stationary block, though some variants involve sideways jumping."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Body as Instrument.",
+      "Te Rauparaha (1760s–1849), the Ngāti Toa chief who composed 'Ka Mate'; Tāne-rore, the mythological progenitor; Hana-Rawhiti Maipi-Clarke, who led a haka in Parliament in 2024.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Spirit of the Face",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Spirit of the Face.",
+      "Level: 3. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A respected Kaumātua (elder) or Kapa Haka champion who emphasizes that the power comes from the 'ihi' (essential force) within."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low, wide stance with knees deeply bent; torso slightly forward but chest expanded.",
+      "Trembling hands (wiri); rhythmic slapping of the chest and thighs; arms often extended in defiance.",
+      "Hips follow the rhythm of the leg movements; torso is used to project vocal power."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 84 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Takahi: Stamp the right foot (or both) rhythmically against the ground.",
+      "Step 2: Pūkana: Open the eyes wide, showing the whites to express intensity.",
+      "Drill: Pūkana: Eye widening without losing focus."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Wiri: Rapid quivering of the hands representing the shimmering heat of Tāne-rore.",
+      "Drill: Whetero (for men): Controlled tongue protrusion."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Full sequence: Combining chant, percussion, and facial intensity."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid 'parodying' gestures or performing the whetero (tongue protrusion) if female; avoid lack of facial intensity as the face is central to the message."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair. · For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the wiri (hand trembling) and pāpaki (thigh slapping) while seated in a firm chair.",
+      "For children: The 'Tāne-rore' game: children must 'shimmer' their hands whenever the 'sun' (teacher) looks at them."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Performers stand in ranks (kapa), usually in a stationary block, though some variants involve sideways jumping."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 120 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: The Spirit of the Face.",
+      "Derived from Proto-Polynesian 'saka'.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 120,
+  "meter": "4/4",
+  "rhythm_pattern": "Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats.",
+  "instruments": [
+   "Human voice",
+   "Hands (body percussion)",
+   "Feet (stamping)"
+  ],
+  "vocal_style": "Rhythmically shouted, guttural chanting; often call-and-response between leader and group.",
+  "musical_form": "Strophic with a lead caller (kaitataki) initiating phrases.",
+  "mood": [
+   "fierce",
+   "defiant",
+   "unified",
+   "intense",
+   "celebratory"
+  ],
+  "sound_description": "A percussive wall of sound created by deep-chested vocal chants, sharp hand-to-thigh slaps, and the resonant thud of collective foot stamping.",
+  "listen_before_composing": [
+   "Poi E — Pātea Māori Club",
+   "Poi-E — Pātea Māori Club (1983)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Haka (New Zealand). Meter 4/4. Tempo about 120 bpm. Rhythm pattern: Heavy downbeats on 1 and 3, with vocal syncopation on the 'and' of beats.. Instruments: Human voice, Hands (body percussion), Feet (stamping). Vocal style: Rhythmically shouted, guttural chanting; often call-and-response between leader and group.. Form: Strophic with a lead caller (kaitataki) initiating phrases.. Mood: fierce, defiant, unified, intense, celebratory. It should sound like this: A percussive wall of sound created by deep-chested vocal chants, sharp hand-to-thigh slaps, and the resonant thud of collective foot stamping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 84
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 120
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "lt6GRghrmaU",
+   "checked_by_vision_model": true,
+   "title": "High School Boys Honor Retiring Teacher With Moving Haka"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditional performances often involve Māori dress such as the piupiu (flax skirt). It is performed on the marae (communal plaza) for ceremonies, on sports fields, or in modern theaters for kapa haka competitions. In sports contexts, it is performed in the team's athletic uniform.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMaoriWardance.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMaoriWardanceKahuroa.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMaori_dancers.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/MaoriWardance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/50/MaoriWardance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "scan by User:Kahuroa / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaoriWardance.jpg",
+    "description": "Māori war dance, New Zealand, 19th century"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/MaoriWardanceKahuroa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/MaoriWardanceKahuroa.jpg/1280px-MaoriWardanceKahuroa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Merrett, Joseph Jenner, 1816-1854. / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaoriWardanceKahuroa.jpg",
+    "description": "War dance, New Zealand"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Maori_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Maori_dancers.jpg/1280px-Maori_dancers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Henryhbk / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaori_dancers.jpg",
+    "description": "A performance by the Kahurangi Maori Dance group. (Maori Dancers from Kahurangi Maori Dance of New Zealand performing at the Leeming Hangi in Canterbury, New Hampshire, USA)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Haka_for_Lord_Ranfurly_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/47/Haka_for_Lord_Ranfurly_1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ross, Malcolm, 1862-1930 / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHaka_for_Lord_Ranfurly_1904.jpg",
+    "description": "Group of Maori men and women performing a haka in Ruatoki during a visit by Governor of New Zealand Lord Ranfurly and party, photographed in March 1904 by Malcolm Ross."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/E_003261_E_Maoris_in_North_Africa_July_1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/E_003261_E_Maoris_in_North_Africa_July_1941.jpg/1280px-E_003261_E_Maoris_in_North_Africa_July_1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Unidentified New Zealand official photographer; Restoration by Adam Cuerden / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AE_003261_E_Maoris_in_North_Africa_July_1941.jpg",
+    "description": "Māori Battalion survivors of action in Greece, performing a haka in Helwan, Egypt for the King of Greece. From left to right, the four men in the foreground are John Manuel, Maaka White, Te Kooti Reihana, and Rangi Henderson.A cropped version of this photo featured on an ANZAC commemorative stamp issued in 2008.[2]"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/New_Zealand_Maori_Culture_001_%285396249586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/97/New_Zealand_Maori_Culture_001_%285396249586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Steve Evans from Citizen of the World / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANew_Zealand_Maori_Culture_001_%285396249586%29.jpg",
+    "description": "New Zealand: Maori Culture  001"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:New zealand maori haka at karara mine site in western australia.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/New_zealand_maori_haka_at_karara_mine_site_in_western_australia.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "richardperth2002 / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:All Blacks Haka - Dunedin, 14-06-2014.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/All_Blacks_Haka_-_Dunedin%2C_14-06-2014.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Sarah Bennett / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:Haka Video - Chicago Soldier Field 2016.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Haka_Video_-_Chicago_Soldier_Field_2016.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Brian Irwin / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:B&A HAKA.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/B%26A_HAKA.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "Westone Productions / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "File:RWC flash mob Maori Haka - queen street intersection.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/RWC_flash_mob_Maori_Haka_-_queen_street_intersection.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 3.0",
+    "attribution": "kash1n21 / Wikimedia Commons / CC BY 3.0"
+   },
+   {
+    "title": "Viral | New Zealand's Youngest MP Stuns Parliament With First Speech; Performs Maori Haka",
+    "url": "https://archive.org/details/youtube-xPiJftYyovw",
+    "year": 2024,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Heat haze rising from the ground",
+   "The whites of the eyes (pūkana) in close-up",
+   "Dust rising from a collective foot stamp",
+   "The piupiu flax skirt swaying"
+  ],
+  "costume_notes": "Traditional performances often involve Māori dress such as the piupiu (flax skirt). It is performed on the marae (communal plaza) for ceremonies, on sports fields, or in modern theaters for kapa haka competitions. In sports contexts, it is performed in the team's athletic uniform.",
+  "setting_notes": "Haka is performed for welcoming guests (haka pōwhiri), funerals (waiata tangi), celebrating achievements, and intimidating adversaries (peruperu). It is a celebration of life, a tool for protest, and a means of asserting mana (prestige) and identity.",
+  "map": {
+   "country": "New Zealand",
+   "region": "Oceania",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "61 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 61,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Haka",
+  "https://www.wikidata.org/wiki/Q3595586",
+  "https://es.wikipedia.org/wiki/Haka",
+  "https://fr.wikipedia.org/wiki/Haka",
+  "https://pt.wikipedia.org/wiki/Haka",
+  "https://de.wikipedia.org/wiki/Haka",
+  "https://archive.org/details/NPCM19311208"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "a276026fe5dae2511643c91ba2d0e24b27508e5989a0b232092b3b23093595e6",
+ "hero_checked": "pass"
+}

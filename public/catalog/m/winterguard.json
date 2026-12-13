@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "winterguard",
  "name": "Winterguard",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 8,
-  "missing": 21
+  "one_witness": 11,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,7 +49,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher USF Colorguard, Feature Twirlers, & Winterguard, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +68,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Pencil turn",
+     "counts": "1-2",
+     "teacher": "USF Colorguard, Feature Twirlers, & Winterguard",
+     "lesson": "MM1zii91WAs"
+    },
+    {
+     "step": "Land",
+     "counts": "3",
+     "teacher": "USF Colorguard, Feature Twirlers, & Winterguard",
+     "lesson": "MM1zii91WAs"
+    },
+    {
+     "step": "Throw",
+     "counts": "4",
+     "teacher": "USF Colorguard, Feature Twirlers, & Winterguard",
+     "lesson": "MM1zii91WAs"
+    }
+   ],
+   "witnesses": [
+    "the teacher USF Colorguard, Feature Twirlers, & Winterguard, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -131,7 +160,24 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Hold the coupé",
+     "teachers": 1
+    },
+    {
+     "call": "Starfish jump",
+     "teachers": 1
+    },
+    {
+     "call": "Throw down",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -155,5 +201,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }

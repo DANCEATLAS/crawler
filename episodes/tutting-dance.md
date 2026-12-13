@@ -1,8 +1,8 @@
 # Tutting (dance) — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); the costume & setting section
+**Gaps** (handed to the research queue): licensed images (3 needed); the costume & setting section
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A focused, rhythm-driven popping veteran who treats joint angles with architectural discipline and musical precision.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Human Protractor: Geometry on the Beat
 NARRATION: This is Tutting (dance). Late 20th century (1970s).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (yJwPydpJHyA)
 ON SCREEN: Title card: Tutting (dance) · United States · Late 20th century (1970s)
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Tutting is performed standing upright, emphasizing upper-body isolati
 NARRATION: Dancers manipulate the arms, hands, wrists, and elbows to create geometric configurations and boxes predominantly characterized by 90-degree right angles.
 NARRATION: Dancers rapidly shift these angular positions in rhythm, either as solo freestyles, choreographed domino sequences with groups, or direct rounds during battles.
 NARRATION: Watch for Pharaoh, Box Formation, Finger Tutting.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (yJwPydpJHyA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Stationary standing space, cypher battle arenas, or linear group stages.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -320,7 +320,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'yJwPydpJHyA', 'checked_by_vision_model': True, 'title': '"DUBSTEP FINGERS" | Finger Tutting Hand Dance | PNUT | Skrillex Kill everybody'}
 Images: 2 licensed — Stefan Bootin / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5); William H. Johnson / Wikimedia Commons / Public domain (Public domain)
 Footage: TUTTING - AVICII LEVEL (SCRILLEX MIX) BY NIMISH! — https://archive.org/details/tutting-avicii-level-scrillex-mix-by-nimish; King Tut | Best Tutting Combination! — https://archive.org/details/king-tut-best-tutting-combination; Tutting-Dance-by-Himan-Gautam-on-Skrillex-First-of-year-Equinox. — https://archive.org/details/tutting-dance-by-himan-gautam-on-skrillex-first-of-year-equinox; Tutting + Finger Tutting routine. Song: 'Kraddy - Android Porn'. — https://archive.org/details/tutting-finger-tutting-routine-song-kraddy-android-porn; TUTTING DANCE! — https://archive.org/details/tutting; Micheal Jackson | Beat It | Tutting Dance | Satyajit Chavan. — https://archive.org/details/micheal-jackson-beat-it-tutting-dubstep-satyajit-chavan
 Motifs: High-contrast lighting accentuating the lines of the forearms and fingers, Visual geometric grids overlaid across the dancer's joints to display exact 90-degree angles, Historic imagery of Egyptian murals juxtaposed with street dancers in freeze positions
@@ -330,9 +330,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 154 tutorial(s) of the street-urban family studied · videos studied: 154
+Source: 163 tutorial(s) of the street-urban family studied · videos studied: 163
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; let's go; step touch; drop; bend your knees; one and two; here we go; anchor in place; lock your arms; dab
+Cues: one two three four; cross; 5-6-7-8; let's go; step touch; hit; out; in; drop; bend your knees; one and two; here we go
 
 Sources (6): https://en.wikipedia.org/wiki/Popping; https://www.wikidata.org/wiki/Q937440; https://es.wikipedia.org/wiki/Popping; https://fr.wikipedia.org/wiki/Popping; https://pt.wikipedia.org/wiki/Popping; https://de.wikipedia.org/wiki/Popping

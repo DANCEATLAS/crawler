@@ -2,14 +2,14 @@
  "contract": "da_music_card_v1",
  "slug": "flamenco",
  "name": "Flamenco",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 6,
-  "one_witness": 15,
+  "held": 9,
+  "one_witness": 12,
   "missing": 8
  },
- "a_first_piece_could_be_asked_for": false,
+ "a_first_piece_could_be_asked_for": true,
  "the_music": {
   "danced_to": {
    "state": "held",
@@ -68,9 +68,10 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
+    "the teacher Jose Manuel Álvarez, in a filmed lesson",
     "the teacher Rina Orellana Flamenco, in a filmed lesson"
    ],
    "count": 4,
@@ -87,16 +88,41 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Hand clapping rhythm in compas",
      "counts": "1-2-3-4",
      "teacher": "Rina Orellana Flamenco",
      "lesson": "iF60SihuJqk"
+    },
+    {
+     "step": "Paso 1",
+     "counts": "1-2-3-4",
+     "teacher": "Jose Manuel Álvarez",
+     "lesson": "uLkIa5TZ-cc"
+    },
+    {
+     "step": "Paso 2",
+     "counts": "1-2",
+     "teacher": "Jose Manuel Álvarez",
+     "lesson": "uLkIa5TZ-cc"
+    },
+    {
+     "step": "Paso 3",
+     "counts": "1-2-3-4",
+     "teacher": "Jose Manuel Álvarez",
+     "lesson": "uLkIa5TZ-cc"
+    },
+    {
+     "step": "Paso 4",
+     "counts": "1-2-3-4",
+     "teacher": "Jose Manuel Álvarez",
+     "lesson": "uLkIa5TZ-cc"
     }
    ],
    "witnesses": [
+    "the teacher Jose Manuel Álvarez, in a filmed lesson",
     "the teacher Rina Orellana Flamenco, in a filmed lesson"
    ]
   },
@@ -482,6 +508,18 @@
    "state": "one witness",
    "value": [
     {
+     "call": "derecha",
+     "teachers": 1
+    },
+    {
+     "call": "golpe y palmas",
+     "teachers": 1
+    },
+    {
+     "call": "izquierda",
+     "teachers": 1
+    },
+    {
      "call": "Rounded arms",
      "teachers": 1
     },
@@ -503,9 +541,10 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
+   "state": "held",
    "value": [
-    "its tempo lies in the span the style holds"
+    "its tempo lies in the span the style holds",
+    "it is counted as teachers count the dance"
    ],
    "witnesses": [
     "what this card holds twice"
@@ -522,5 +561,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }

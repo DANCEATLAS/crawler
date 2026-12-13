@@ -1,13 +1,89 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy bamboo poles (use PVC or foam)",
+          "Spiked poles from legends",
+          "High-speed clashing"
+        ],
+        "counts": "4/4 rhythm (easier for modern music) or traditional 3/4.",
+        "duration_minutes": "5",
+        "game_version": "Use 'Jump Rope' style elastic bands tied to ankles of two students instead of heavy bamboo."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "Rapid acceleration",
+          "Barefoot dancing if balance is an issue"
+        ],
+        "counts": "Slow 1-2-3 count.",
+        "seated_version": "Participants sit in chairs and tap their feet in the 1-2-3 rhythm while clappers move poles slowly at floor level.",
+        "standing_version": "Use a walker or barre for balance while stepping over stationary poles on the floor.",
+        "tempo_and_range": "Maintain a slow, constant tempo; avoid the accelerando."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands at hips or clasped behind back; in the final fast section, dancers may hold hands with each other.",
+      "difficulty": "intermediate",
+      "footwork": "Hopping and jumping between and outside the poles; dancers must clear the poles before the third beat clash.",
+      "formation_and_space": "Linear path between two parallel poles; dancers move laterally and longitudinally.",
+      "hips_and_torso": "Stable torso with agile, light leg movements.",
+      "levels_and_jumps": "Low to medium height hops and jumps; no high aerials.",
+      "partnering": "Dancers work in pairs, often mirroring each other's steps across the poles.",
+      "posture": "Upright and graceful, mimicking a bird; hands often on hips or behind the back.",
+      "signature_moves": [
+        {
+          "description": "Imitating the bird's gait between grass stems and branches.",
+          "name": "The Tikling Walk"
+        }
+      ],
+      "tempo_feel": "Accelerando; the dance starts moderately and becomes 'frantic' and 'fast' toward the end.",
+      "what_to_avoid": "Avoid using rattan poles as they are solid and increase injury risk; avoid getting ankles caught between poles during the clash."
+    },
+    "music_profile": {
+      "instruments": [
+        "Bandurria",
+        "Guitar",
+        "Laúd",
+        "Octavina",
+        "Ukulele",
+        "Bamboo poles"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "joyful",
+        "energetic",
+        "percussive",
+        "festive"
+      ],
+      "musical_form": "Serenade / Rondalla",
+      "reference_recordings": [],
+      "rhythm_pattern": "Two ground taps followed by one pole clash (tap-tap-clack).",
+      "sound_description": "A bright, plucked string ensemble sound (rondalla) characterized by rapid tremolos on the bandurria, underpinned by the rhythmic, hollow 'clack' of bamboo poles striking each other.",
+      "tempo_bpm": "100",
+      "vocal_style": "Instrumental (traditionally)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Singles (Einfachschritte)",
+        "Doubles (Doppelschritte)",
+        "Hops (Hüpfschritte)"
+      ],
+      "formation": "Two clappers kneeling at ends of parallel poles; dancers moving between and outside the poles.",
+      "level_notes": "Beginners start with a slow 3/4 count, focusing on the 'out-in-in' or 'in-in-out' footwork patterns before the tempo increases.",
+      "rhythm": "Triple meter (3/4 time)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f613fc1268656d82d0db9248281534c44ec98171e4459b3a763d339e970e1698",
+  "fingerprint": "524923fe25880e7a7ef8c5f2de5786b1a59aa2ecf24af01a0d886302c3433a19",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +91,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific names and mechanics of the five traditional step sequences mentioned in the German source? Evidence needed: https://de.wikipedia.org/wiki/Tinikling"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +108,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific hand gestures (mudras or folk gestures) used during the 'Rural Suite' version of Tinikling? Evidence needed: https://en.wikipedia.org/wiki/Tinikling"
     ]
   },
   "id": "atlas:tinikling",
@@ -45,8 +120,27 @@
   ],
   "music_options": [],
   "name": "Tinikling",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "59cbe06bb5fd9fc5",
+      "next_evidence": "https://de.wikipedia.org/wiki/Tinikling",
+      "question": "What are the specific names and mechanics of the five traditional step sequences mentioned in the German source?",
+      "source": "https://de.wikipedia.org/wiki/Tinikling",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions five fixed sequences but only names the three basic steps (singles, doubles, hops)."
+    },
+    {
+      "domain": "video",
+      "id": "48c057f343227d57",
+      "next_evidence": "https://en.wikipedia.org/wiki/Tinikling",
+      "question": "Are there specific hand gestures (mudras or folk gestures) used during the 'Rural Suite' version of Tinikling?",
+      "source": "https://en.wikipedia.org/wiki/Tinikling",
+      "status": "candidate_unreviewed",
+      "why_needed": "Sources mention hands on hips or behind the back, but professional troupes often use more expressive arm movements."
+    }
+  ],
+  "research_file": "research_results/tinikling.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +152,10 @@
   "slug": "tinikling",
   "sources": [
     "https://en.wikipedia.org/wiki/Tinikling",
-    "Source: Tinikling on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Tinikling"
+    "https://www.wikidata.org/wiki/Q1552228",
+    "https://es.wikipedia.org/wiki/Tinikling",
+    "https://pt.wikipedia.org/wiki/Tinikling",
+    "https://de.wikipedia.org/wiki/Tinikling"
   ],
   "state": "researching",
   "video_evidence": [

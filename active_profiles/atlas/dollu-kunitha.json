@@ -1,13 +1,64 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Beating the dollu drum using hands or fingers depending on drum size",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Semi-circle weaving varied group patterns around a central leader",
+      "hips_and_torso": "Supple torso movement during swift group weaves",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group semi-circle directed by central leader with cymbals",
+      "posture": "Bare upper body, strong upright stance capable of supporting heavy drum movement",
+      "signature_moves": [],
+      "tempo_feel": "Alternating between slow and fast tempos",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Dollu",
+        "Tala",
+        "Tappadi",
+        "Trumpets",
+        "Gong",
+        "Flute"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "vigorous",
+        "devotional",
+        "intense",
+        "percussive"
+      ],
+      "musical_form": "Lead singer with cymbals conducting percussive dynamic changes",
+      "reference_recordings": [],
+      "rhythm_pattern": "Alternating slow and fast percussive rhythms",
+      "sound_description": "A high-pitched vocal line and metallic cymbals set against heavy, resonant drum vibrations, reinforced by trumpets, gongs, and flutes.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "High-pitched tenor singing with distinct Kuruba Gowda intonation"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Position in a semi-circle surrounding the central cymbal leader",
+        "Maintain a steady rhythmic strike on the slung drum while responding to cymbal tempo changes",
+        "Execute swift, supple spatial weaves in coordination with the surrounding group"
+      ],
+      "formation": "Semi-circle around a central leader",
+      "level_notes": "Requires significant physical stamina and muscle power.",
+      "rhythm": "Alternating slow and fast rhythms driven by cymbals and drum strikes"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "9c8bae274f5453a6d1219b05fc427c92873e1a809ae4f7ea4dc920b8c6958d88",
+  "fingerprint": "594367fbd76998707cbc6ae187606548be820847e927e430869cb76530acc41d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +66,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, what_to_avoid",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +96,7 @@
   "music_options": [],
   "name": "Dollu Kunitha",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/dollu-kunitha.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +108,8 @@
   "slug": "dollu-kunitha",
   "sources": [
     "https://en.wikipedia.org/wiki/Dollu_Kunitha",
-    "https://karnatakatourism.org/destinations/dollu-kunitha-drum-dance/"
+    "https://www.wikidata.org/wiki/Q4357997"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

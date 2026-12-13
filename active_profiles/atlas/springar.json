@@ -1,13 +1,93 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Adapting couple walking steps to asymmetrical triple meter with underarm turn transitions.",
+          "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to move continuously in triple time and listen for non-uniform beat lengths.",
+          "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Partner couple dance with lead initiating spontaneous holds and underarm turns.",
+          "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Various holds, escort positions, and intricate underarm turns",
+      "difficulty": "intermediate",
+      "footwork": "Adapted steps accommodating asymmetrical beats (e.g., short first beat and longer second beat)",
+      "formation_and_space": "Couples dancing near a single spot (Telemark) or traveling counterclockwise around the room (Valdres, Hallingdal)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Couple dance led by the male partner through spontaneous sequencing of standard holds and underarm turns",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Lead-guided turn for the follower under raised hands, similar in appearance to swing or salsa figures.",
+          "name": "Underarm turn"
+        }
+      ],
+      "tempo_feel": "Slower, deliberate pacing compared to faster turning dances, featuring smooth continuous motion",
+      "what_to_avoid": "Avoid stepping to an even, rigid 3/4 tempo; footwork must match the fiddler's unique asymmetrical beat timing."
+    },
+    "music_profile": {
+      "instruments": [
+        "Hardanger fiddle (hardingfele)"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "droning",
+        "rhythmic",
+        "asymmetrical",
+        "expressive"
+      ],
+      "musical_form": "Built through continuous repetition and elaboration of short two- or four-measure motifs",
+      "reference_recordings": [],
+      "rhythm_pattern": "Asymmetrical triple meter with uneven beat durations (e.g., short first beat, longer second beat)",
+      "sound_description": "A resonant, rich fiddle sound defined by the sympathetic buzzing drone of the Hardanger fiddle under-strings playing repetitive two- to four-bar motifs in asymmetric triple meter.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step on beat one, adjusting step duration to match local asymmetrical beat timing",
+        "Execute secondary step or weight shift on beat two",
+        "Step or transition weight on beat three",
+        "Perform spontaneous underarm turns while maintaining hand-hold connection",
+        "Transition between close couple hold and open escort positioning"
+      ],
+      "formation": "Couples (lead and follow) either dancing on a single spot or moving counterclockwise around the periphery of the room",
+      "level_notes": "Requires strong listening skills to adjust footwork timing to asymmetrical fiddle motifs and non-uniform beat lengths.",
+      "rhythm": "Asymmetrical triple time (3/4 with uneven beat durations, such as a short first beat and longer second beat)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2eb45a066cb730e712433a7e2a385d7cefb34c9a0a0f18aa60c019a51041efaa",
+  "fingerprint": "e37b2667b2d9c9b962ae28b65069503579cf7dd8172b5c86dcef2148c275b94f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +95,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: posture",
+      "interaction: feedback_rules"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +112,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact footwork patterns and weight shifts used by dancers to step to the asymmetrical beat in Telespringar versus Valdresspringar? Evidence needed: Motion capture or video analysis of traditional Telespringar and Valdresspringar practitioners."
     ]
   },
   "id": "atlas:springar",
@@ -45,8 +124,18 @@
   ],
   "music_options": [],
   "name": "Springar",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "0aa7a62cf0a06932",
+      "next_evidence": "Motion capture or video analysis of traditional Telespringar and Valdresspringar practitioners.",
+      "question": "What are the exact footwork patterns and weight shifts used by dancers to step to the asymmetrical beat in Telespringar versus Valdresspringar?",
+      "source": "https://en.wikipedia.org/wiki/Polska_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to detail movement_profile.footwork and construct accurate instruction ladders for interactive modules."
+    }
+  ],
+  "research_file": "research_results/springar.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +145,11 @@
     "session_modes": []
   },
   "slug": "springar",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Polska_(dance)",
+    "https://www.wikidata.org/wiki/Q1766836",
+    "https://fr.wikipedia.org/wiki/Polska_(danse)"
+  ],
   "state": "researching",
   "video_evidence": []
 }

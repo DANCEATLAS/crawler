@@ -1,6 +1,6 @@
 # Pizzica — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed reference footage
 
@@ -145,6 +145,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact with the partner unless there is high familiarity; avoid overly 'balletic' or 'flamenco' postures in traditional contexts.
 NARRATION: Teachers of this dance warn against: confusing the arm movements and looking away during courtship
+NARRATION: Teachers of this dance warn against: falcate grosse
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe.
 MUSIC: silence
@@ -218,6 +219,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact with the partner unless there is high familiarity; avoid overly 'balletic' or 'flamenco' postures in traditional contexts.
 NARRATION: Teachers of this dance warn against: confusing the arm movements and looking away during courtship
+NARRATION: Teachers of this dance warn against: falcate grosse
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe.
 MUSIC: silence
@@ -292,6 +294,7 @@ MUSIC: lesson_slow then lesson_full
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid physical contact with the partner unless there is high familiarity; avoid overly 'balletic' or 'flamenco' postures in traditional contexts.
 NARRATION: Teachers of this dance warn against: confusing the arm movements and looking away during courtship
+NARRATION: Teachers of this dance warn against: falcate grosse
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the triplet rhythm using palms on knees; use the handkerchief for upper-body range of motion. · For children: The 'Spider Tag': one child is the spider, others must dance the 'cure' to stay safe.
 MUSIC: silence
@@ -337,10 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 3 tutorial(s) of this dance studied · videos studied: 3
+Source: 4 tutorial(s) of this dance studied · videos studied: 4
 Counting: 2-3
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full
-Cues: vieni con il tamburello; concentrati; lo sguardo deve essere intenso
-Common mistakes the studied teachers name: confusing the arm movements and looking away during courtship
+Cues: vieni con il tamburello; concentrati; lo sguardo deve essere intenso; sposta il peso; proviamo insieme
+Common mistakes the studied teachers name: confusing the arm movements and looking away during courtship; falcate grosse
 
 Sources (5): https://en.wikipedia.org/wiki/Pizzica; https://www.wikidata.org/wiki/Q2036172; https://it.wikipedia.org/wiki/Pizzica; https://fr.wikipedia.org/wiki/Pizzica; https://de.wikipedia.org/wiki/Pizzica

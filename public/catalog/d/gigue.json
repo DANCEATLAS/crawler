@@ -286,6 +286,18 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "La Naissance de Vénus",
+    "url": "https://archive.org/details/Naissance_de_Venus",
+    "year": 2008,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "La Naissance de Vénus Zinzendorfhaus 12te April 18h Barbara Leitherer, Tanz François Joubert-Caillet, Orchester Ballet Royal de la Naissance de Vénus (1665) Jean-Baptiste Lully (1632-1687) Ouverture Premier Entrée Madame representans Vénus sortant de la mer 3e Entrée Æole & les 4 Vents Bourée pour l",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-12T03:24:01Z",
   "qc_score": 9.35
  },
@@ -304,9 +316,106 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "D6N_-I0YTZY",
+   "url": "https://www.youtube.com/watch?v=D6N_-I0YTZY",
+   "title": "5 pas de base pour apprendre à giguer",
+   "channel": "Centre Marius-Barbeau",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "French",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "breakdown",
+     "note": "Demonstration of Pas #1"
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "Demonstration of Pas #2"
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "breakdown",
+     "note": "Demonstration of Pas #3"
+    },
+    {
+     "t": "2:00",
+     "seconds": 120,
+     "segment": "breakdown",
+     "note": "Demonstration of Pas #4"
+    },
+    {
+     "t": "2:53",
+     "seconds": 173,
+     "segment": "breakdown",
+     "note": "Demonstration of Pas #5"
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "music_practice",
+     "note": "Enchaînement #1 with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pas #1",
+     "description": "First basic step demonstrated from the back view."
+    },
+    {
+     "name": "Pas #2",
+     "description": "Second basic step demonstrated from the back view."
+    },
+    {
+     "name": "Pas #3",
+     "description": "Third basic step demonstrated from the back view."
+    },
+    {
+     "name": "Pas #4",
+     "description": "Fourth basic step demonstrated from the back view."
+    },
+    {
+     "name": "Pas #5",
+     "description": "Fifth basic step demonstrated from the back view."
+    }
+   ],
+   "teacher_style": "The instructor demonstrates basic steps sequentially without speaking, letting visual demonstration carry the instruction. A musician accompanies the dancer while seated next to the performance area.",
+   "distinctive_method": "Silent visual demonstration of numbered steps followed by a musical run-through without any spoken instruction.",
+   "what_works": [
+    "Clear numbering and titles for each step",
+    "Dedicated musician playing live accompaniment"
+   ],
+   "what_hinders": [
+    "No verbal instructions or counts given",
+    "Only one camera angle shown from behind"
+   ],
+   "evidence": [
+    {
+     "start_s": 14,
+     "end_s": 43,
+     "topic": "movement",
+     "observation": "Dancer demonstrates the first footwork pattern with percussive shoe sounds.",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "exact weight transfer between feet",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "n_iivGo83Ts",
@@ -367,6 +476,6 @@
   "polished": false,
   "file": "episodes/gigue.json"
  },
- "fingerprint": "aff3393d65f043fc",
- "updated": "2026-12-12"
+ "fingerprint": "7ccb0f4e1f16482f",
+ "updated": "2026-12-13"
 }

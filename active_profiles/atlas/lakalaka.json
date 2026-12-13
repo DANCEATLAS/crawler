@@ -1,13 +1,113 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex multi-part vocal arrangements",
+          "Strict social rank seating rules during light play"
+        ],
+        "counts": "Simple 2-count side steps and synchronized claps.",
+        "duration_minutes": "10",
+        "game_version": "'Follow the Punake': Children mirror the lead dancer's hand gestures and head nods while practicing row alignment."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Floor drops",
+          "Rapid turns",
+          "Sudden direction changes"
+        ],
+        "counts": "4-count side steps with gentle head nods on count 1.",
+        "seated_version": "Perform arm gestures (laufola) and head nods (teki) while seated in aligned rows.",
+        "standing_version": "Execute gentle side-to-side steps without rapid turns or floor drops.",
+        "tempo_and_range": "Maintain a moderate tempo; reduce arm extension width to comfortable shoulder range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Laufola arm extension and gestural framing",
+          "source": "https://en.wikipedia.org/wiki/Lakalaka"
+        },
+        {
+          "description": "Teki head nod synchronization on the beat",
+          "source": "https://en.wikipedia.org/wiki/Lakalaka"
+        },
+        {
+          "description": "Sipa stanza row crossing formation change",
+          "source": "https://en.wikipedia.org/wiki/Lakalaka"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Large gender-divided line formation with central vāhenga lead and chorus backing",
+          "source": "https://en.wikipedia.org/wiki/Lakalaka"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Outstretched arm movements (laufola) held farther from the body than in māʻuluʻulu, performing symbolic allusive gestures with rhythmic clapping",
+      "difficulty": "intermediate",
+      "footwork": "Women perform small, controlled side-steps to the left and right; men perform steps, direction changes, turns, and occasional knee bends or floor movements",
+      "formation_and_space": "Parallel horizontal lines facing front; men right, women left. Line switching occurs during the sipa stanza",
+      "hips_and_torso": "Torso remains stable while upper body and arms execute expressive hand gestures",
+      "levels_and_jumps": "Women stay at standing level; men utilize standing, turning, sitting, or lying positions",
+      "partnering": "None (group performance organized in gendered sections and rank hierarchy)",
+      "posture": "Upright, noble torso with relaxed shoulders; women maintain controlled elegance, men maintain broad posture",
+      "signature_moves": [
+        {
+          "description": "Rhythmic nod of the head on the musical beat to accentuate the feather headpiece",
+          "name": "Tekitekism / Teki"
+        },
+        {
+          "description": "Fluid, outstretched arm movements extending away from the torso to interpret poetic lyrics",
+          "name": "Laufola"
+        },
+        {
+          "description": "Cross-over movement during mid-performance stanzas where male and female groups pass through each other's lines",
+          "name": "Sipa"
+        }
+      ],
+      "tempo_feel": "Starts calm and subdued, accelerating gradually to a vibrant, energetic climax",
+      "what_to_avoid": "Avoid moving if higher in social rank than the guest of honor; avoid placing lower-ranked dancers in reserved spots (vāhenga, fakapotu, tāʻofi vāhenga)."
+    },
+    "music_profile": {
+      "instruments": [
+        "Vocal chorus",
+        "Hand clapping"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "regal",
+        "reverent",
+        "energetic",
+        "stately",
+        "festive"
+      ],
+      "musical_form": "Strophic stanzaic structure, opening with a deferential preamble and featuring a sipa section with rank crossover",
+      "reference_recordings": [],
+      "rhythm_pattern": "Vocal polyphonic cadence supported by rhythmic hand-clapping, accelerating in tempo in later stanzas",
+      "sound_description": "A rich tapestry of unaccompanied multi-part vocal polyphony where dancers and background chorus sing in unison and harmony, punctuated by rhythmic hand clapping and accelerating tempo.",
+      "tempo_bpm": "80",
+      "vocal_style": "Multi-part choral polyphony, sung speech, and call-and-response between dancers and chorus"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Side step left with feet together",
+        "Side step right with feet together",
+        "Fluid arm extension forward and outward (laufola)",
+        "Rhythmic single-stick feather head nod on beat (teki)",
+        "Synchronized hand clap (pasi) on vocal cues"
+      ],
+      "formation": "Long horizontal rows facing the audience, men on the right and women on the left, ordered strictly by social rank",
+      "level_notes": "Beginners focus on matching the basic side-stepping rhythm, hand claps, and basic arm extension while maintaining strict alignment in row formation.",
+      "rhythm": "Polyphonic vocal meter accelerating from moderate tempo to fast energetic finale"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8389d048aa5b0c589bc093d4ebe90f8a05c4695311a310262b5cb5c523b3ef36",
+  "fingerprint": "e06c5126b176ff678bc876159a6e4cd1d07bbcafa5c2c12b34fd6814b51e4541",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +115,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +131,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact spatial measurements and line-spacing standards used during high-level formal royal Lakalaka performances? Evidence needed: Video analysis of royal coronation Lakalaka performances in Nukuʻalofa."
     ]
   },
   "id": "atlas:lakalaka",
@@ -45,8 +143,18 @@
   ],
   "music_options": [],
   "name": "Lakalaka",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3e8856ce6faf1987",
+      "next_evidence": "Video analysis of royal coronation Lakalaka performances in Nukuʻalofa.",
+      "question": "What are the exact spatial measurements and line-spacing standards used during high-level formal royal Lakalaka performances?",
+      "source": "https://ich.unesco.org/en/RL/00072",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to calibrate motion-capture and interactive multi-dancer alignment spatial algorithms."
+    }
+  ],
+  "research_file": "research_results/lakalaka.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +164,15 @@
     "session_modes": []
   },
   "slug": "lakalaka",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lakalaka",
+    "https://www.wikidata.org/wiki/Q794338",
+    "https://es.wikipedia.org/wiki/Lakalaka",
+    "https://fr.wikipedia.org/wiki/Lakalaka",
+    "https://pt.wikipedia.org/wiki/Lakalaka",
+    "https://de.wikipedia.org/wiki/Lakalaka",
+    "https://ich.unesco.org/en/RL/00072"
+  ],
   "state": "researching",
   "video_evidence": []
 }

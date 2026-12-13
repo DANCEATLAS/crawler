@@ -1,13 +1,125 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly stiff partner frames"
+        ],
+        "counts": "1-2 (left step tap), 3-4 (right step tap)",
+        "duration_minutes": "15",
+        "game_version": "Mirror-tap game where children partner up and match shoulder rolls and side taps without letting go of hand holds."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid weight shifts",
+          "Sudden direction changes"
+        ],
+        "counts": "1 (step left), 2 (tap right), 3 (step right), 4 (tap left)",
+        "seated_version": "Perform shoulder undulations and upper torso lateral swings while executing side taps with the toes from a seated position.",
+        "standing_version": "Execute side steps with gentle taps holding onto a chair back for support, reducing lateral displacement.",
+        "tempo_and_range": "Slower tempo (slow coladeira / andante), keeping steps small and movements within comfortable range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Basic side-tap step pattern with weight transfer on the step and no weight transfer on the tap.",
+          "source": "https://en.wikipedia.org/wiki/Coladeira"
+        },
+        {
+          "description": "Upper body sway with shoulder undulation matching binary bar meter.",
+          "source": "https://en.wikipedia.org/wiki/Coladeira"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Couples ballroom hold in embrace holding hands.",
+          "source": "https://en.wikipedia.org/wiki/Coladeira"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Partner embrace with one arm around partner's back and opposite hands clasped together.",
+      "difficulty": "beginner",
+      "footwork": "Basic side-tap step pattern: side step left with weight transfer, tap right foot beside left; side step right with weight transfer, tap left foot beside right.",
+      "formation_and_space": "Couples social ballroom dance moving around the floor.",
+      "hips_and_torso": "Two side body swings paired with subtle rhythmic shoulder undulations per musical bar.",
+      "levels_and_jumps": "Grounded, smooth movements with no jumps or high level variations.",
+      "partnering": "Close partner hold with coordinated lateral weight transfers.",
+      "posture": "Upright ballroom frame with relaxed torso engagement, permitting lateral body swaying.",
+      "signature_moves": [
+        {
+          "description": "Step to the side with full weight transfer followed by a touch-tap with the trailing foot.",
+          "name": "Side-Tap Basic"
+        },
+        {
+          "description": "Rhythmic upper body oscillation and shoulder roll matching the two-beat bar.",
+          "name": "Shoulder Undulation Swing"
+        }
+      ],
+      "tempo_feel": "Buoyant, smooth binary pulse swinging laterally with light rebound on the tap.",
+      "what_to_avoid": "Avoid putting weight on the tapping foot or turning upper body movement into rigid lateral steps."
+    },
+    "music_profile": {
+      "instruments": [
+        "Guitar (violão)",
+        "Cavaquinho",
+        "Violin (rabeca)",
+        "Clarinet",
+        "Trumpet",
+        "Percussion (shaker, güiro/reco-reco, cowbell, congas)",
+        "Electric bass",
+        "Synthesizer"
+      ],
+      "meter": "2-beat bar (2/4)",
+      "mood_keywords": [
+        "Joyful",
+        "Playful",
+        "Satirical",
+        "Upbeat",
+        "Rhythmic"
+      ],
+      "musical_form": "Instrumental soloist introduction leading into alternating strophes and chorus, featuring middle instrumental soloist improvisation",
+      "reference_recordings": [
+        {
+          "artist": "Cesária Évora",
+          "title": "Sodade"
+        },
+        {
+          "artist": "Nancy Vieira",
+          "title": "Saud'"
+        },
+        {
+          "artist": "Simentera",
+          "title": "Tchapeu di padja"
+        },
+        {
+          "artist": "Ildo Lobo",
+          "title": "Paródia familiar"
+        }
+      ],
+      "rhythm_pattern": "Mãozada guitar strumming pairing thumb bass notes on main beats with rhythmic finger chord strikes, syncopated melodies over binary meter",
+      "sound_description": "Bright, buoyant Cape Verdean string ensemble music defined by rhythmic cavaquinho strumming, rolling guitar thumb-bass lines, crisp percussive accents, and lyrical vocal refrain melodies.",
+      "tempo_bpm": "60-120 BPM",
+      "vocal_style": "Joyful, lyrical lead vocal executing verse-refrain structures with satirical or romantic expression"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step left foot to the left side with weight shift",
+        "Tap right foot beside left foot without weight shift",
+        "Step right foot back to the right side with weight shift",
+        "Tap left foot beside right foot without weight shift"
+      ],
+      "formation": "Couples in ballroom embrace holding hands",
+      "level_notes": "Beginners focus on maintaining continuous upper body shoulder undulations while stepping side-tap without shifting weight onto the tapping foot.",
+      "rhythm": "2-beat bar (binary meter), variable tempo from allegro to andante (approx. 60-120 BPM depending on variant)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "58a70d00a08cec2eb544b33cede8c571afe257ce56f7cfd3bf176cba15c55583",
+  "fingerprint": "2917e2d46d924c10e1417ffa40d7a058f9dbf88c545e9698eb0e11cd369f7b4d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +127,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +143,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are lead-and-follow hand connections and waist holds specifically positioned during partner turns in traditional coladeira? Evidence needed: Instructional video analysis of Cape Verdean social dance instructors in Mindelo or Praia."
     ]
   },
   "id": "atlas:coladeira",
@@ -45,8 +155,18 @@
   ],
   "music_options": [],
   "name": "Coladeira",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "1b1e11506ee5dc2f",
+      "next_evidence": "Instructional video analysis of Cape Verdean social dance instructors in Mindelo or Praia.",
+      "question": "How are lead-and-follow hand connections and waist holds specifically positioned during partner turns in traditional coladeira?",
+      "source": "https://en.wikipedia.org/wiki/Coladeira",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise partner interaction models for automated computer-vision feedback."
+    }
+  ],
+  "research_file": "research_results/coladeira.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +178,9 @@
   "slug": "coladeira",
   "sources": [
     "https://en.wikipedia.org/wiki/Coladeira",
-    "Source: Coladeira on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Coladeira"
+    "https://www.wikidata.org/wiki/Q2982341",
+    "https://pt.wikipedia.org/wiki/Coladeira",
+    "https://fr.wikipedia.org/wiki/Coladeira"
   ],
   "state": "researching",
   "video_evidence": []

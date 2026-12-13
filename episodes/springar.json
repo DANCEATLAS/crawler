@@ -1,0 +1,806 @@
+{
+ "slug": "springar",
+ "name": "Springar",
+ "pack_version": "e2",
+ "built_at": "2026-12-13T02:48:16Z",
+ "researched_at": "2026-12-13T01:49:39Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A grounded, attentive folk dancer with deep familiarity with Norwegian bygdedans traditions and hardingfele music rhythm.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Springar",
+   "Springdans",
+   "Telespringar",
+   "Valdresspringar",
+   "Vossaspringar"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Springar",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Rhythms of the Hardanger Fiddle",
+     "This is Springar. 17th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (icx5amSPBnQ)",
+     "Title card: Springar · Norway · 17th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The springar (or springdans) belongs to the broader Scandinavian polska family, whose roots trace back to Polish court influences of the early 17th century filtering into Nordic rural communities.",
+     "Unlike dance traditions in some neighboring regions that faded during 20th-century industrialization, Norway maintained an unbroken living tradition of springar in its western and west-central fjord areas."
+    ],
+    "on_screen": [
+     "Map: Norway · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "As a cornerstone of Norwegian bygdedans (village dance), the springar represents continuous regional heritage, community identity, and the interactive musical dialogue between the solo fiddler and the dancing couple.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Danced by couples, the springar is led by the male dancer through a spontaneous sequencing of standard movements, structural holds, and underarm turns similar in appearance to swing or salsa.",
+     "Dancers continuously adapt their footwork to uneven, asymmetrical beat lengths in triple meter.",
+     "In regions like Telemark, much of the dance stays near a single spot, whereas in Valdres and Hallingdal, couples travel counterclockwise around the room.",
+     "Watch for Underarm turn."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (icx5amSPBnQ)",
+     "Captions name each signature move as it appears",
+     "Formation: Couples dancing near a single spot (Telemark) or traveling counterclockwise around the room (Valdres, Hallingdal)"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music is predominantly played on the hardingfele (Hardanger fiddle), which uses four fingered strings and four or five sympathetic resonating strings to produce a distinctive droning sound.",
+     "Melodies are constructed by repeating and elaborating short two- or four-measure motifs in a triple meter characterized by asymmetrical beat lengths.",
+     "Listen for the Hardanger fiddle (hardingfele).",
+     "The pulse is 3/4.",
+     "A resonant, rich fiddle sound defined by the sympathetic buzzing drone of the Hardanger fiddle under-strings playing repetitive two- to four-bar motifs in asymmetric triple meter."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Asymmetrical triple meter with uneven beat durations (e.g., short first beat, longer second beat)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Springar is performed in local social settings, traditional gatherings, and regional music celebrations across western Norway, with dancers appearing in standard social attire or traditional regional folk dress."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Regional variants include Telespringar (Telemark), Valdresspringar (Valdres), Vossaspringar (Voss), and Hallingspringar (Hallingdal).",
+     "Part of the traditional Nordic polska family of triple-meter dances; historical influences include 17th-century Polish court dances like the polonaise, as well as native Nordic vocal and instrumental music traditions."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Springar is sibling of Pols: Related Norwegian triple-meter couple dance typically played on standard violins.",
+     "Springar is sibling of Slängpolska: Swedish counterpart featuring spot turning and intricate underarm turns.",
+     "Springar is variant of Springleik: Eastern Norwegian variant of triple-meter bygdedans found in Gudbrandsdalen."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step on beat one, adjusting step duration to match local asymmetrical beat timing",
+     "Execute secondary step or weight shift on beat two",
+     "Count it: 1-2-3, 2-2-3 (three counts a bar).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how Norwegian couples dance to the unique asymmetric triple meters of the Hardanger fiddle in the western fjords.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master asymmetrical beat recognition",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master asymmetrical beat recognition.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A grounded, attentive folk dancer with deep familiarity with Norwegian bygdedans traditions and hardingfele music rhythm."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Various holds, escort positions, and intricate underarm turns"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Asymmetrical triple meter with uneven beat durations (e.g., short first beat, longer second beat).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step on beat one, adjusting step duration to match local asymmetrical beat timing",
+      "Step 2: Execute secondary step or weight shift on beat two",
+      "Footwork from the sources: Adapted steps accommodating asymmetrical beats (e.g., short first beat and longer second beat)",
+      "Drill: Listen and foot-tap along to the uneven 1-2-3 pulse of the fiddle"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step or transition weight on beat three",
+      "Step 4: Perform spontaneous underarm turns while maintaining hand-hold connection",
+      "Drill: Practice walking step-patterns matching short-first and long-second beat durations"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stepping to an even, rigid 3/4 tempo; footwork must match the fiddler's unique asymmetrical beat timing."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master asymmetrical beat recognition.",
+      "As a cornerstone of Norwegian bygdedans (village dance), the springar represents continuous regional heritage, community identity, and the interactive musical dialogue between the solo fiddler and the dancing couple.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Partner connection and underarm turns",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Partner connection and underarm turns.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A grounded, attentive folk dancer with deep familiarity with Norwegian bygdedans traditions and hardingfele music rhythm."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Various holds, escort positions, and intricate underarm turns"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Asymmetrical triple meter with uneven beat durations (e.g., short first beat, longer second beat).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Transition between close couple hold and open escort positioning",
+      "Drill: Practice changing holds smoothly in couple position while maintaining rhythmic walk"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Underarm turn: Lead-guided turn for the follower under raised hands, similar in appearance to swing or salsa figures.",
+      "Drill: Execute basic underarm turns without disrupting partner timing"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stepping to an even, rigid 3/4 tempo; footwork must match the fiddler's unique asymmetrical beat timing."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Couples dancing near a single spot (Telemark) or traveling counterclockwise around the room (Valdres, Hallingdal)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Partner connection and underarm turns.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Spontaneous sequencing and spatial adaptation",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Spontaneous sequencing and spatial adaptation.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: A grounded, attentive folk dancer with deep familiarity with Norwegian bygdedans traditions and hardingfele music rhythm."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Various holds, escort positions, and intricate underarm turns"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4.",
+      "Rhythm pattern: Asymmetrical triple meter with uneven beat durations (e.g., short first beat, longer second beat).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Perform spontaneous underarm turns while maintaining hand-hold connection",
+      "Step 2: Transition between close couple hold and open escort positioning",
+      "Drill: Improvise dynamic figure sequences as lead while adhering to music phrasing"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Underarm turn: Lead-guided turn for the follower under raised hands, similar in appearance to swing or salsa figures.",
+      "Drill: Adapt floor path between stationary spot-dancing and counterclockwise room progression"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3, 2-2-3 (three counts a bar)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stepping to an even, rigid 3/4 tempo; footwork must match the fiddler's unique asymmetrical beat timing."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3, 2-2-3 (three counts a bar).",
+      "Full tempo, the whole sequence, twice. Formation: Couples dancing near a single spot (Telemark) or traveling counterclockwise around the room (Valdres, Hallingdal)"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Spontaneous sequencing and spatial adaptation.",
+      "Part of the traditional Nordic polska family of triple-meter dances; historical influences include 17th-century Polish court dances like the polonaise, as well as native Nordic vocal and instrumental music traditions.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "3/4",
+  "rhythm_pattern": "Asymmetrical triple meter with uneven beat durations (e.g., short first beat, longer second beat)",
+  "instruments": [
+   "Hardanger fiddle (hardingfele)"
+  ],
+  "vocal_style": null,
+  "musical_form": "Built through continuous repetition and elaboration of short two- or four-measure motifs",
+  "mood": [
+   "droning",
+   "rhythmic",
+   "asymmetrical",
+   "expressive"
+  ],
+  "sound_description": "A resonant, rich fiddle sound defined by the sympathetic buzzing drone of the Hardanger fiddle under-strings playing repetitive two- to four-bar motifs in asymmetric triple meter.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Springar (Norway). Meter 3/4. Rhythm pattern: Asymmetrical triple meter with uneven beat durations (e.g., short first beat, longer second beat). Instruments: Hardanger fiddle (hardingfele). Form: Built through continuous repetition and elaboration of short two- or four-measure motifs. Mood: droning, rhythmic, asymmetrical, expressive. It should sound like this: A resonant, rich fiddle sound defined by the sympathetic buzzing drone of the Hardanger fiddle under-strings playing repetitive two- to four-bar motifs in asymmetric triple meter. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "icx5amSPBnQ",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Springar is performed in local social settings, traditional gatherings, and regional music celebrations across western Norway, with dancers appearing in standard social attire or traditional regional folk dress.",
+   "reference_images": [
+    "https://www.flickr.com/photos/75331273@N00/29802853852"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://live.staticflickr.com/5571/29802853852_e878d42bf1_b.jpg",
+    "thumb": "https://live.staticflickr.com/5571/29802853852_e878d42bf1_b.jpg",
+    "attribution": "\"Springar 💃 The springar is a Norwegian couple's folk dance with an uneven 3/4 rhythm, N is for #Norway For my #adcAtoZ stamp challenge #adcstamps #philately #philategram #Hordaland #Norge #Posten #NorwegianPost #NorwegianStamps #FolkDance #Dance #\" by altadc is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/. Source: https://www.flickr.com/photos/75331273@N00/29802853852",
+    "license": "CC BY 2.0",
+    "source_page": "https://www.flickr.com/photos/75331273@N00/29802853852",
+    "description": ""
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Intricate wood carving and sympathetic strings of the hardingfele",
+   "Couples swirling smoothly under raised hand holds",
+   "Counterclockwise circular path along the room perimeter"
+  ],
+  "costume_notes": "Springar is performed in local social settings, traditional gatherings, and regional music celebrations across western Norway, with dancers appearing in standard social attire or traditional regional folk dress.",
+  "setting_notes": "As a cornerstone of Norwegian bygdedans (village dance), the springar represents continuous regional heritage, community identity, and the interactive musical dialogue between the solo fiddler and the dancing couple.",
+  "map": {
+   "country": "Norway",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "294 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 294,
+  "counting": "1-2-3, 2-2-3 (three counts a bar)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "1 2 3 4 5 6",
+   "let's go",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Polska_(dance)",
+  "https://www.wikidata.org/wiki/Q1766836",
+  "https://fr.wikipedia.org/wiki/Polska_(danse)"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "690ad0c96a5dc8fd16bcc0abb7a10e64432bf7158438f4af94c9c1aef48cfe13",
+ "hero_checked": "pass"
+}

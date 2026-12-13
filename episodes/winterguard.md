@@ -1,8 +1,8 @@
 # Winterguard — episode pack
 
-*Status: draft · built 2026-12-12 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, highly disciplined veteran color guard director who balances rigorous technical precision in equipment handling with expressive modern dance artistry.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Spinning Under the Gymnasium Lights
 NARRATION: This is Winterguard. 20th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (G94t1PFl8Ws)
 ON SCREEN: Title card: Winterguard · United States · 20th century to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Performers navigate a designated indoor boundary area, usually marked
 NARRATION: Dancers integrate technical footwork and body posture from modern, contemporary, lyrical, jazz, and ballet seamlessly alongside equipment work.
 NARRATION: Equipment manipulation—referred to as spinning—includes right-handed drop-spins using the rifle neck as an axis, high-velocity air tosses, catches by the hilt or blade of a sabre, and complex flag flourishes.
 NARRATION: Watch for Drop-spin, Rifle Toss, Sabre Blade Catch.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (G94t1PFl8Ws)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Indoor gym floor staging delimited by boundary lines; dynamic drill patterns move performers fluidly across vinyl floor tarps.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -81,7 +81,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Standard spin posture set in parallel or turned-out position
 NARRATION: Right-handed drop-spin using the equipment neck or pole axis
-NARRATION: Count it: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -110,7 +110,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
+NARRATION: Count: 1-2-3-4. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
 NARRATION: Rhythm pattern: Determined by competitive soundtrack selection; transitions seamlessly between rhythmic accentuation for tosses and fluid phrasing for dance movement..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -123,10 +123,10 @@ NARRATION: Step 1: Standard spin posture set in parallel or turned-out position
 NARRATION: Step 2: Right-handed drop-spin using the equipment neck or pole axis
 NARRATION: Footwork from the sources: Ballet tendus, degagés, chasse steps, jazz runs, and contemporary floor transitions executed while tracking and controlling equipment in flight.
 NARRATION: Drill: Stand in parallel position and practise flag grip at tape marker.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Prep dip and release toss into single or multiple aerial rotations
@@ -134,7 +134,7 @@ NARRATION: Step 4: Catch in drop-spin or split-hand position catching equipment 
 NARRATION: Drill: Execute 16 consecutive right-handed drop-spins on steady 4/4 counts.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -153,7 +153,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -184,7 +184,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
+NARRATION: Count: 1-2-3-4. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
 NARRATION: Rhythm pattern: Determined by competitive soundtrack selection; transitions seamlessly between rhythmic accentuation for tosses and fluid phrasing for dance movement..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,10 +195,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Contemporary dance floor-work transition incorporating lyrical or jazz extensions
 NARRATION: Drill: Hold rifle at neck and swivel in solid prep stance.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drop-spin: Continuous vertical equipment rotation initiated by hand toggling at the axis of the flag pole or rifle neck.
@@ -207,7 +207,7 @@ NARRATION: Drill: Execute a dip-and-release single toss, catching cleanly at nec
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -226,7 +226,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Indoor gym floor staging delimited by boundary lines; dynamic drill patterns move performers fluidly across vinyl floor tarps.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -257,7 +257,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
+NARRATION: Count: 1-2-3-4. The meter is Flexible (4/4, 3/4, or mixed meters depending on soundtrack).
 NARRATION: Rhythm pattern: Determined by competitive soundtrack selection; transitions seamlessly between rhythmic accentuation for tosses and fluid phrasing for dance movement..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -269,10 +269,10 @@ NEEDS: tempo
 NARRATION: Step 1: Catch in drop-spin or split-hand position catching equipment by key spotter tape
 NARRATION: Step 2: Contemporary dance floor-work transition incorporating lyrical or jazz extensions
 NARRATION: Drill: Spin sabre by the hilt into a double loft toss.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Sabre Blade Catch: Snatching a rotating metal or plastic sabre from mid-air directly by its taped blade.
@@ -280,7 +280,7 @@ NARRATION: Drill: Execute a floor roll during the apex of the sabre flight.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -299,7 +299,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Performers execute seated flag flourishes, hand drop-spins, and rhythmic arm sweeps using lightweight short-pole flags while remaining comfortably seated in a sturdy chair. · For children: Spin & Catch Freeze Game: Children form a safe circle with soft lightweight mini-flags, performing synchronized drop-spins to music and freezing in a dance pose when the music stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Indoor gym floor staging delimited by boundary lines; dynamic drill patterns move performers fluidly across vinyl floor tarps.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -326,7 +326,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Winterguard takes place strictly indoors inside gymnasiums or indoor athletic arenas. Teams bring custom vinyl floor tarps, themed props, and staging that must be set up and dismantled within a strict timing window (typically two minutes for setup and tear-down). Costumes are tailored to the artistic theme of each season's show, designed to permit full range of motion for dance extensions and equipment tosses while complementing the visual palette of the flag silks and floor design.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'G94t1PFl8Ws', 'checked_by_vision_model': True, 'title': 'University of Georgia Winterguard 2015 "Chandelier"'}
 Images: 2 licensed — Center Grove Trojan Band / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Center Grove Trojan Band / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0)
 Footage: BNEWS Sports Feature: Burlington High School Winter Guard — https://archive.org/details/bcatvma-BNEWS_Sports_Feature_-_Burlington_High_School_Winter_Guard; LCHS Winter Guard performance. 2/13/23 — https://archive.org/details/lcpsva-LCHS_Winter_Guard_performance._2_13_23
 Motifs: Custom painted floor tarps unfolding over hardwood gym floors, Brightly coloured flag silks fanning in unison overhead, Spinning white prop rifles catching the overhead gym lighting, Performer feet executing clean ballet turn-outs on vinyl boundaries
@@ -336,9 +336,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 154 tutorial(s) of the street-urban family studied · videos studied: 154
-Counting: count the Flexible (4/4, 3/4, or mixed meters depending on soundtrack) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; let's go; step touch; drop; bend your knees; one and two; here we go; anchor in place; lock your arms; dab
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front, back, side; tempo progression: full
+Cues: pencil turn on my right foot; hold the coup; starfish jump; throw down
 
 Sources (2): https://en.wikipedia.org/wiki/Winter_guard; https://www.wikidata.org/wiki/Q8026379

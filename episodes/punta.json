@@ -2,7 +2,7 @@
  "slug": "punta",
  "name": "Punta",
  "pack_version": "e2",
- "built_at": "2026-12-03T14:33:23Z",
+ "built_at": "2026-12-13T02:48:16Z",
  "researched_at": "2026-12-02T07:52:45Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -324,7 +324,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: dancing on tiptoes instead of flat-footed"
+      "Teachers of this dance warn against: dancing on tiptoes instead of flat-footed",
+      "Teachers of this dance warn against: doing circular hip movements instead of side-to-side",
+      "Teachers of this dance warn against: keeping hands stiff instead of moving naturally"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -474,7 +476,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: dancing on tiptoes instead of flat-footed"
+      "Teachers of this dance warn against: dancing on tiptoes instead of flat-footed",
+      "Teachers of this dance warn against: doing circular hip movements instead of side-to-side",
+      "Teachers of this dance warn against: keeping hands stiff instead of moving naturally"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -620,7 +624,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
-      "Teachers of this dance warn against: dancing on tiptoes instead of flat-footed"
+      "Teachers of this dance warn against: dancing on tiptoes instead of flat-footed",
+      "Teachers of this dance warn against: doing circular hip movements instead of side-to-side",
+      "Teachers of this dance warn against: keeping hands stiff instead of moving naturally"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -776,36 +782,53 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4 / beat-step",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back",
-   "tempo progression: slow"
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full"
   ],
   "cues": [
    "flat-footed",
    "beat-step",
    "even it out",
    "move forward",
-   "move back"
+   "move back",
+   "se baila con la punta del pie",
+   "sacudir",
+   "el quiebre"
   ],
   "common_mistakes": [
-   "dancing on tiptoes instead of flat-footed"
+   "dancing on tiptoes instead of flat-footed",
+   "doing circular hip movements instead of side-to-side",
+   "keeping hands stiff instead of moving naturally"
   ],
   "segment_order": [
    "intro",
-   "breakdown",
    "context",
+   "breakdown",
    "layering",
-   "full_demo"
+   "music_practice",
+   "full_demo",
+   "recap"
   ],
   "steps_as_taught": [
    {
     "name": "Basic Punta Step",
     "counts": "1-2-3-4",
     "description": "A flat-footed step with hip movement."
+   },
+   {
+    "name": "Paso de punta",
+    "counts": "",
+    "description": "Moving feet and hips rapidly side to side"
+   },
+   {
+    "name": "El quiebre",
+    "counts": "",
+    "description": "Sharper hip break and attitude movement"
    }
   ]
  },
@@ -824,6 +847,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0eb3a86681f6d2e1a9438a70d420fffc756852a98e7e80f33c15ce717b215aa1",
+ "input_fingerprint": "18097d9202eb9ffc460329b38d861d25879ce7921736d2c9ed1ab21ffa4e9389",
  "hero_checked": "pass"
 }

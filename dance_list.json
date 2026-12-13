@@ -121,13 +121,14 @@
  },
  {
   "slug": "adumu",
-  "name": "Adumu (Maasai jumping dance)",
+  "name": "Adumu",
   "aliases": [
    "Adumu jumping dance",
    "Maasai jumping dance",
    "Adamu",
    "Aigus",
-   "antigravity dance"
+   "antigravity dance",
+   "Enkipaata"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Adumu",
   "country": "Kenya",
@@ -195,7 +196,11 @@
   "aliases": [
    "Agbeko",
    "Atamga",
-   "Atsia"
+   "Atsia",
+   "Atamuga",
+   "Atsiagbekor",
+   "Atsiagbekɔ",
+   "Agbekɔ"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Agbekor",
   "country": "Ghana",
@@ -1754,7 +1759,9 @@
  {
   "slug": "barynya",
   "name": "Barynya",
-  "aliases": [],
+  "aliases": [
+   "Sudarynya-barynya"
+  ],
   "wikipedia": "https://en.wikipedia.org/wiki/Barynya",
   "country": "Russia",
   "publish": true,
@@ -2092,7 +2099,7 @@
   "country": "India",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "bhairab-naach",
@@ -3104,7 +3111,7 @@
   "country": "India",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "butoh",
@@ -3387,6 +3394,19 @@
   "is_sacred": false
  },
  {
+  "slug": "cajun-waltz",
+  "name": "Cajun Waltz",
+  "aliases": [
+   "Valse cadienne",
+   "Cajun French Waltz"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Cajun_music",
+  "country": "United States",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "cakalele",
   "name": "Cakalele",
   "aliases": [
@@ -3497,11 +3517,11 @@
  },
  {
   "slug": "calypso-dance",
-  "name": "Limbo",
+  "name": "Calypso (dance)",
   "aliases": [
-   "kaiso dance",
-   "calypso road march",
-   "calypso Carnival dance"
+   "limbo",
+   "limbo dance",
+   "limbo game"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Limbo_(dance)",
   "country": "Trinidad and Tobago",
@@ -4611,10 +4631,11 @@
   "slug": "coladeira",
   "name": "Coladeira",
   "aliases": [
-   "Koladera"
+   "Koladera",
+   "Colinha"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Coladeira",
-  "country": "Portugal",
+  "country": "Cape Verde",
   "publish": true,
   "has_hero": true,
   "is_sacred": false
@@ -5857,7 +5878,7 @@
   "country": "India",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "domba",
@@ -7845,7 +7866,9 @@
    "Gumboot (danse)",
    "gumboots",
    "kilby.sac.on.ca",
-   "gumboot dance"
+   "gumboot dance",
+   "Isicathulo",
+   "Gumboot dancing"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Gumboot_dance",
   "country": "South Africa",
@@ -8030,8 +8053,12 @@
  {
   "slug": "halling",
   "name": "Halling",
-  "aliases": [],
-  "wikipedia": "",
+  "aliases": [
+   "Hallingdans",
+   "Laus",
+   "Lausdans"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Halling_(dance)",
   "country": "Norway",
   "publish": true,
   "has_hero": true,
@@ -10152,6 +10179,19 @@
   "is_sacred": false
  },
  {
+  "slug": "kazbeguri",
+  "name": "Kazbeguri",
+  "aliases": [
+   "Kazbegouri",
+   "ყაზბეგური"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Georgian_dance",
+  "country": "Georgia",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "kazukuta",
   "name": "Kazukuta",
   "aliases": [
@@ -11123,9 +11163,12 @@
   "slug": "lakalaka",
   "name": "Lakalaka",
   "aliases": [
-   "Lakalaka"
+   "Lakalaka",
+   "Lakalaka dances and sung speeches of Tonga",
+   "Me'elaufola (precursor form)",
+   "Tongan national dance"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lakalaka",
   "country": "Tonga",
   "publish": true,
   "has_hero": true,
@@ -12191,6 +12234,18 @@
   "is_sacred": false
  },
  {
+  "slug": "manang-biday",
+  "name": "Manang Biday",
+  "aliases": [
+   "Lady Biday"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Manang_Biday",
+  "country": "Philippines",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "manau",
   "name": "Manau",
   "aliases": [
@@ -12260,13 +12315,14 @@
   "aliases": [
    "Manipuri Raas Leela",
    "Jagoi",
-   "Manipuri Nartanam"
+   "Manipuri Nartanam",
+   "Jagoi Raas"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Manipuri_dance",
   "country": "India",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "mapale",
@@ -13303,9 +13359,12 @@
   "slug": "morenada",
   "name": "Morenada",
   "aliases": [
-   "Morenada"
+   "Morenada",
+   "Danza de los Morenos",
+   "Morenada Puneña",
+   "Danza del Peixe"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Morenada",
   "country": "Bolivia",
   "publish": true,
   "has_hero": true,
@@ -15969,6 +16028,22 @@
   "is_sacred": false
  },
  {
+  "slug": "reel-of-the-51st-highlanders",
+  "name": "Reel of the 51st Highlanders",
+  "aliases": [
+   "Laufen Reel",
+   "51st Country Dance",
+   "Reel of the 51st Highland Division",
+   "St Valery's Reel",
+   "Reel of the 51st Division"
+  ],
+  "wikipedia": "https://en.wikipedia.org/wiki/Reel_of_the_51st_Highlanders",
+  "country": "Scotland",
+  "publish": true,
+  "has_hero": false,
+  "is_sacred": false
+ },
+ {
   "slug": "regency-dance",
   "name": "Regency dance",
   "aliases": [],
@@ -16151,13 +16226,15 @@
    "The Music of Black Americans: A History",
    "Musical Traditions, Issues 2–4",
    "Black Music Research Journal",
-   "Ohio State University Graduate School"
+   "Ohio State University Graduate School",
+   "shout",
+   "ring"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Ring_shout",
   "country": "United States",
   "publish": true,
   "has_hero": true,
-  "is_sacred": false
+  "is_sacred": true
  },
  {
   "slug": "robam-moni-mekhala",
@@ -17984,9 +18061,15 @@
   "slug": "springar",
   "name": "Springar",
   "aliases": [
-   "Springar"
+   "Springar",
+   "Springdans",
+   "Telespringar",
+   "Valdresspringar",
+   "Vossaspringar",
+   "Hallingspringar",
+   "Springleik"
   ],
-  "wikipedia": "",
+  "wikipedia": "https://en.wikipedia.org/wiki/Polska_(dance)",
   "country": "Norway",
   "publish": true,
   "has_hero": true,
@@ -18237,7 +18320,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Sundanese_dances",
   "country": "Indonesia",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -19098,7 +19181,8 @@
    "טיניקלינג",
    "バンブーダンス",
    "Тиниклинг",
-   "ரினிக்லிங்"
+   "ரினிக்லிங்",
+   "tiniclín"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Tinikling",
   "country": "Philippines",
@@ -19307,7 +19391,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Dance_in_Vietnam",
   "country": "Vietnam",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -19666,7 +19750,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Popping",
   "country": "United States",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -19717,7 +19801,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Twoubadou",
   "country": "Haiti",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -20070,7 +20154,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Vesnianky",
   "country": "Ukraine",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -20461,7 +20545,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Winter_guard",
   "country": "United States",
   "publish": true,
-  "has_hero": false,
+  "has_hero": true,
   "is_sacred": false
  },
  {
@@ -20681,7 +20765,9 @@
    "Yangge",
    "秧歌",
    "Rice Sprout Song",
-   "Yang Ge"
+   "Yang Ge",
+   "Village Music",
+   "Cuntian Yue"
   ],
   "wikipedia": "https://en.wikipedia.org/wiki/Yangge",
   "country": "China",

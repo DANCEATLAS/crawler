@@ -44,6 +44,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Popping",
   "wikidata_qid": "Q937440",
   "unesco": false,
+  "hero_video_youtube_id": "yJwPydpJHyA",
+  "video_stack": [
+   {
+    "youtube_id": "yJwPydpJHyA",
+    "role": "hero",
+    "title": "\"DUBSTEP FINGERS\" | Finger Tutting Hand Dance | PNUT | Skrillex Kill everybody",
+    "channel": "StatusSilver",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -113,6 +123,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-13T02:06:56Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "popping",
    "boogaloo",
@@ -400,12 +416,74 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "TUTTING - AVICII LEVEL (SCRILLEX MIX) BY NIMISH!",
+    "url": "https://archive.org/details/tutting-avicii-level-scrillex-mix-by-nimish",
+    "year": 2012,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Tutting Dance performed by Nimish a.k.a TNT (tut-nicotine) From Zorks Crew, Delhi Music - Avicii - Levels (Skrillex Remix)",
+    "source": "archive"
+   },
+   {
+    "title": "King Tut | Best Tutting Combination!",
+    "url": "https://archive.org/details/king-tut-best-tutting-combination",
+    "year": 2016,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "One of best Tutting combination performed. How to do a basic Tutting combo, basic Tutting combo, hip hop dance moves, dance tutorial, how to, how to tut, tutting combo, basic,tutting, tut, finger-tutting, finger, combo, dance moves, tutorial, tutting dance tutorial, hip-hop dance, hip-hop tutorial, ",
+    "source": "archive"
+   },
+   {
+    "title": "Tutting-Dance-by-Himan-Gautam-on-Skrillex-First-of-year-Equinox.",
+    "url": "https://archive.org/details/tutting-dance-by-himan-gautam-on-skrillex-first-of-year-equinox",
+    "year": 2019,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "",
+    "source": "archive"
+   },
+   {
+    "title": "Tutting + Finger Tutting routine. Song: 'Kraddy - Android Porn'.",
+    "url": "https://archive.org/details/tutting-finger-tutting-routine-song-kraddy-android-porn",
+    "year": 2011,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Tutting dance.",
+    "source": "archive"
+   },
+   {
+    "title": "TUTTING DANCE!",
+    "url": "https://archive.org/details/tutting",
+    "year": 2020,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "",
+    "source": "archive"
+   },
+   {
+    "title": "Micheal Jackson | Beat It | Tutting Dance | Satyajit Chavan.",
+    "url": "https://archive.org/details/micheal-jackson-beat-it-tutting-dubstep-satyajit-chavan",
+    "year": 2018,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-12T02:50:14Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -417,10 +495,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -430,11 +504,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 3,
+  "gaps": 2,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tutting-dance.json"
  },
- "fingerprint": "4fb5f43cc7d3ff33",
- "updated": "2026-12-12"
+ "fingerprint": "d51853966a4195f1",
+ "updated": "2026-12-13"
 }

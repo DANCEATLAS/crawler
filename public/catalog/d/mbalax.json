@@ -98,6 +98,19 @@
     "not_talking_head"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "HJK_3982XsY",
+    "title": "Mbalax Documentaire class",
+    "channel": "Babacar Top",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "sabar"
   ]
@@ -373,6 +386,47 @@
  },
  "lessons": [
   {
+   "youtube_id": "FhDRelBkQEs",
+   "url": "https://www.youtube.com/watch?v=FhDRelBkQEs",
+   "title": "Sylvia Chant   Mbalax dance class at Amy's, The Gambia, July 2009",
+   "channel": "Ralph Kinnear",
+   "analysed_on": "2026-12-13",
+   "level": "mixed",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "follow_along",
+     "note": "Group dances together to live drumming"
+    }
+   ],
+   "teacher_style": "The teacher leads the group through continuous dance practice without verbal instruction or pauses. She dances alongside the participants to live drumming accompaniment.",
+   "distinctive_method": "Pure follow-along format with live percussion and no spoken instruction.",
+   "what_works": [
+    "Live percussion accompaniment provides clear rhythmic cues"
+   ],
+   "what_hinders": [
+    "Lack of verbal breakdown or instruction makes it difficult to follow specific steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Several participants practicing dance movements in a room to drumming",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact footwork details due to framing",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "HJK_3982XsY",
    "url": "https://www.youtube.com/watch?v=HJK_3982XsY",
    "title": "Mbalax Documentaire class",
@@ -476,6 +530,6 @@
   "polished": false,
   "file": "episodes/mbalax.json"
  },
- "fingerprint": "f61e025ebd355b1a",
- "updated": "2026-12-12"
+ "fingerprint": "731d35247c1cb2bc",
+ "updated": "2026-12-13"
 }

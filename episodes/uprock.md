@@ -1,6 +1,6 @@
 # Uprock — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; the hero video's vision check; licensed images (3 needed)
 
@@ -140,6 +140,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: physical contact; touching the opponent is penalized and indicates inexperience or dysfunctional behavior
+NARRATION: Teachers of this dance warn against: blowing out your knees
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated foot shuffles and upper-body burn gestures. · For children: A rhythm-based mirroring game mimicking harmless hand gestures across a line.
 MUSIC: silence
@@ -215,6 +216,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: physical contact; touching the opponent is penalized and indicates inexperience or dysfunctional behavior
+NARRATION: Teachers of this dance warn against: blowing out your knees
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated foot shuffles and upper-body burn gestures. · For children: A rhythm-based mirroring game mimicking harmless hand gestures across a line.
 MUSIC: silence
@@ -288,6 +290,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: physical contact; touching the opponent is penalized and indicates inexperience or dysfunctional behavior
+NARRATION: Teachers of this dance warn against: blowing out your knees
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated foot shuffles and upper-body burn gestures. · For children: A rhythm-based mirroring game mimicking harmless hand gestures across a line.
 MUSIC: silence
@@ -333,9 +336,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
-Demonstration: views used by most teachers: front; tempo progression: full
-Cues: jump land feet together; cross punch down; drop
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: jump land feet together; cross punch down; drop; always follow the 8 count; everything is through numbers; take your time with that first; then we pick up speed
+Common mistakes the studied teachers name: blowing out your knees
 
 Sources (4): https://en.wikipedia.org/wiki/Uprock; https://www.wikidata.org/wiki/Q3743400; https://pt.wikipedia.org/wiki/Uprockin; https://it.wikipedia.org/wiki/Uprock

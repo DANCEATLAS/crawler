@@ -1,0 +1,128 @@
+{
+ "slug": "dances-of-georgia",
+ "qc_at": "2026-12-13T02:02:21Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.15,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Dances of Georgia"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "67"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "187"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In the warlike Khorumi, an odd company of up to 40 men march in a 5-beat rhythm "
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "651"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "5832"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/8 rate=0.75"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Georgia"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": "codified"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "8 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"georgian-dance\", \"score\": 1.0, \"via_alias\": \"Georgian dance\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'deities'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 9,
+  "is_a_dance": true,
+  "factual_doubt": [
+   "Archaeological excavations at Trialeti revealed ritual dance depictions dating to the second millennium BCE.",
+   "The French Ministry of Culture inscribed Georgian dances on its intangible cultural heritage inventory in 2019."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "Comprehensive, highly specific, and beautifully structured profile on Georgian traditional dance with minor French translation citation mismatches."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "georgian-dance",
+  "score": 1.0,
+  "via_alias": "Georgian dance"
+ },
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "not_duplicate",
+  "judge_score=9.15",
+  "doubts=2"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 6,
+  "rate": 0.75
+ },
+ "researched_at": "2026-12-13T01:22:31Z"
+}

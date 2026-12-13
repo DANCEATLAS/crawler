@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy props",
+          "Long performances (4-5 hours)"
+        ],
+        "counts": "Step-step-step-back",
+        "duration_minutes": "10",
+        "game_version": "Follow-the-leader 'Dragon' line where the leader chooses the direction."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Stilts",
+          "Rapid turns",
+          "High jumps"
+        ],
+        "counts": "1-2-3-back-pause",
+        "seated_version": "Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm.",
+        "standing_version": "Standard ground Yangko is already popular with seniors; use a slower tempo.",
+        "tempo_and_range": "Reduce the distance of the backstep to maintain balance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Swinging in coordination with the steps; often holding fans or silk ribbons.",
+      "difficulty": "beginner",
+      "footwork": "Three quick steps forward followed by one step backward.",
+      "formation_and_space": "Processional line or a large circle; can involve complex patterns like 'Dragon Waves Its Tail'.",
+      "hips_and_torso": "Natural swaying or 'swinging' movement (basculant) to the music.",
+      "levels_and_jumps": "Primarily ground-level; Stilt Yangko adds verticality and poses.",
+      "partnering": "Generally group-based, though some regional styles feature duets.",
+      "posture": "Upright but relaxed, allowing for a rhythmic swing of the torso.",
+      "signature_moves": [
+        {
+          "description": "A spiraling group movement pattern.",
+          "name": "Double Cabbage Heart"
+        },
+        {
+          "description": "A snakelike movement of the dance line.",
+          "name": "Dragon Waves Its Tail"
+        }
+      ],
+      "tempo_feel": "Brisk and steady.",
+      "what_to_avoid": "Excessive makeup or erotic movements (in the 'Reform' style); ensure balance when using props."
+    },
+    "music_profile": {
+      "instruments": [
+        "Drum",
+        "Gong",
+        "Trumpet (Suona)",
+        "Cymbals",
+        "Harmonica (historical variant)"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "Exuberant",
+        "Loud",
+        "Happy",
+        "Communal"
+      ],
+      "musical_form": "Repetitive rhythmic cycles with melodic interludes",
+      "reference_recordings": [
+        {
+          "artist": "China National Opera (1942)",
+          "title": "Brothers and Sisters Opening up the Wasteland"
+        }
+      ],
+      "rhythm_pattern": "Strong downbeats on drums and gongs",
+      "sound_description": "A loud, percussive soundscape dominated by the sharp blast of the suona trumpet and the steady, driving beat of gongs and drums.",
+      "tempo_bpm": "110",
+      "vocal_style": "Call and response; improvised quatrains"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step forward with the right foot",
+        "Step forward with the left foot",
+        "Step forward with the right foot",
+        "Step backward with the left foot",
+        "Pause and swing the body"
+      ],
+      "formation": "Line or circle",
+      "level_notes": "Beginners focus on the 3-forward-1-back rhythm; advanced dancers add props like fans or stilts.",
+      "rhythm": "Four-beat cycle (three steps forward, one back)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b664410f616e29fab23cacb308a6f9b564a470fa76627808515e8a429c71adde",
+  "fingerprint": "551c10e10e466d29f0f7dbf7f0cadabbfd13f31921e4717928fb0c114315b939",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific heights and attachment methods for the stilts used in Liaoning Stilt Yangko? Evidence needed: https://en.wikipedia.org/wiki/Yangge"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +117,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific hand-fan positions for the 'Flower' role in Shandong Yangko? Evidence needed: https://en.wikipedia.org/wiki/Yangge"
     ]
   },
   "id": "atlas:yangko",
@@ -45,8 +129,27 @@
   ],
   "music_options": [],
   "name": "Yangko",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "eee51132d5c6a36e",
+      "next_evidence": "https://en.wikipedia.org/wiki/Yangge",
+      "question": "What are the specific hand-fan positions for the 'Flower' role in Shandong Yangko?",
+      "source": "https://en.wikipedia.org/wiki/Yangge",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources mention the role but not the specific technical gestures required for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "383749e997b42e6f",
+      "next_evidence": "https://en.wikipedia.org/wiki/Yangge",
+      "question": "What are the specific heights and attachment methods for the stilts used in Liaoning Stilt Yangko?",
+      "source": "https://en.wikipedia.org/wiki/Yangge",
+      "status": "candidate_unreviewed",
+      "why_needed": "Safety and technical instruction for the stilt variant require physical specifications not in the text."
+    }
+  ],
+  "research_file": "research_results/yangko.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +161,10 @@
   "slug": "yangko",
   "sources": [
     "https://en.wikipedia.org/wiki/Yangge",
-    "https://www.visitaroundchina.com/Arts/3436.html"
+    "https://www.wikidata.org/wiki/Q3268872",
+    "https://fr.wikipedia.org/wiki/Yangge",
+    "https://archive.org/details/NPCM19500104"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

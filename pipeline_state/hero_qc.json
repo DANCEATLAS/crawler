@@ -737,11 +737,10 @@
   "history": []
  },
  "guapacha": {
-  "checked_at": "2026-12-12T03:35:49Z",
-  "hero": "PKqt1P_L5BM",
+  "checked_at": "2026-12-13T02:07:26Z",
+  "hero": "q-lLqXhF-uk",
   "verdict": "fail",
   "hard_fail": [
-   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -756,26 +755,26 @@
    "named": true,
    "dance_visible": true,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 7
+   "vision_quality": 6
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 1,
+   "people_count": 30,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 7,
-   "reason": "Thumbnail is a promotional poster for a flamenco-style dance video, not authentic Cuban Guapacha."
+   "quality": 6,
+   "reason": "Group line dance performance to a pop song, not authentic Guapacha."
   },
   "history": [
    {
@@ -7229,11 +7228,10 @@
   "replaced_from": "XJ_1N9vaYx8"
  },
  "boston": {
-  "checked_at": "2026-12-12T03:34:54Z",
-  "hero": "9BsTgqctDxs",
+  "checked_at": "2026-12-13T02:06:27Z",
+  "hero": "AGZIYOMkAHM",
   "verdict": "fail",
   "hard_fail": [
-   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -7246,7 +7244,7 @@
    "not_movie": true,
    "not_live": true,
    "named": true,
-   "dance_visible": false,
+   "dance_visible": true,
    "not_talking_head": true,
    "not_poster": true,
    "not_vertical": true,
@@ -7256,18 +7254,18 @@
    "vision_quality": 8
   },
   "vision": {
-   "dance_visible": false,
-   "people_count": 8,
+   "dance_visible": true,
+   "people_count": 12,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
-   "traditional_or_authentic_context": true,
+   "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "Shows a dragon and lion drum competition, not the Boston waltz dance."
+   "reason": "Thumbnail shows a Bollywood group performance, not the American Boston waltz."
   },
   "history": [],
   "remove_from_db": false
@@ -10650,15 +10648,30 @@
   "replaced_from": "3bHLZde0s5k"
  },
  "bondar": {
-  "checked_at": "2026-12-08T23:09:16Z",
-  "hero": "w-h0FiKyv_E",
+  "checked_at": "2026-12-13T02:07:39Z",
+  "hero": "CqF18HmWC4c",
   "verdict": "fail",
   "hard_fail": [
-   "another_dance"
+   "looks_like_dance"
   ],
   "soft_fail": [],
   "checks": {
-   "another_dance": "a classical ballet solo performance; A classical ballet solo performance at a competition"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 8
   },
   "vision": {
    "dance_visible": true,
@@ -10670,9 +10683,9 @@
    "camera_quality": "professional",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "yes",
+   "looks_like_named_dance": "no",
    "quality": 8,
-   "reason": "Professional ballet performance showing a dancer in a classical pose."
+   "reason": "Name collision with the person's surname; shows free-form nature dancing, not the Ukrainian folk dance Bondar."
   },
   "history": [
    {
@@ -10685,8 +10698,7 @@
     ]
    }
   ],
-  "remove_from_db": true,
-  "namesake": true
+  "remove_from_db": false
  },
  "assyrian-folk-dance": {
   "checked_at": "2026-11-01T17:59:49Z",
@@ -57772,11 +57784,12 @@
   "history": []
  },
  "harlem-shake": {
-  "checked_at": "2026-12-12T03:34:58Z",
-  "hero": "hGgr8ZbeNgQ",
+  "checked_at": "2026-12-13T02:06:44Z",
+  "hero": "jokzbskf7GM",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
+   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -57791,26 +57804,26 @@
    "named": true,
    "dance_visible": false,
    "not_talking_head": true,
-   "not_poster": true,
+   "not_poster": false,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 5
+   "vision_quality": 4
   },
   "vision": {
    "dance_visible": false,
-   "people_count": 3,
+   "people_count": 1,
    "talking_head": false,
-   "text_poster_or_graphic": false,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 5,
-   "reason": "People in a living room, no dancing depicted."
+   "quality": 4,
+   "reason": "Thumbnail shows a person in a Darth Vader costume with text overlay, representing the 2013 internet meme flash mob."
   },
   "history": [
    {
@@ -59814,8 +59827,8 @@
   "history": []
  },
  "pony": {
-  "checked_at": "2026-12-12T03:35:15Z",
-  "hero": "5XejUsIN0O8",
+  "checked_at": "2026-12-13T02:06:48Z",
+  "hero": "l3LFMClw_Hw",
   "verdict": "fail",
   "hard_fail": [
    "looks_like_dance"
@@ -59837,21 +59850,21 @@
    "camera_ok": true,
    "safe": true,
    "looks_like_dance": false,
-   "vision_quality": 8
+   "vision_quality": 5
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 4,
+   "people_count": 1,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
+   "camera_quality": "steady_amateur",
    "traditional_or_authentic_context": false,
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "Modern choreography to a pop song, not the 1960s Pony dance."
+   "quality": 5,
+   "reason": "Thumbnail shows a My Little Pony cosplay dance performance, not the 1960s Pony dance."
   },
   "history": [],
   "remove_from_db": false
@@ -68776,5 +68789,302 @@
    }
   ],
   "replaced_from": "UK7yzgVpnDA"
+ },
+ "traditional-vietnamese-dance": {
+  "checked_at": "2026-12-13T02:06:52Z",
+  "hero": "tSjqx_0RarU",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 7,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Dancers in traditional Vietnamese ao dai and non la performing a traditional dance."
+  },
+  "history": []
+ },
+ "tutting-dance": {
+  "checked_at": "2026-12-13T02:06:56Z",
+  "hero": "yJwPydpJHyA",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 1,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Dancer demonstrates finger tutting shapes with hands."
+  },
+  "history": []
+ },
+ "twoubadou": {
+  "checked_at": "2026-12-13T02:07:01Z",
+  "hero": "GWNVCDGs63A",
+  "verdict": "pass",
+  "hard_fail": [
+   "dance_visible"
+  ],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 6
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 5,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": true,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 6,
+   "reason": "A couple dances twoubadou in front of a live band."
+  },
+  "history": [
+   {
+    "replaced": "HZZGYYVwc6A",
+    "with": "GWNVCDGs63A",
+    "at": "2026-12-13T02:07:05Z",
+    "reason": [
+     "dance_visible"
+    ]
+   }
+  ],
+  "replaced_from": "HZZGYYVwc6A"
+ },
+ "vesnianky": {
+  "checked_at": "2026-12-13T02:07:10Z",
+  "hero": "4uwBvpkB_JM",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 6
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 3,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 6,
+   "reason": "Dancers in traditional Ukrainian attire performing a folk dance."
+  },
+  "history": []
+ },
+ "winterguard": {
+  "checked_at": "2026-12-13T02:07:14Z",
+  "hero": "G94t1PFl8Ws",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 13,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "University of Georgia Winterguard performance showing dancers with equipment."
+  },
+  "history": []
+ },
+ "er-ren-zhuan": {
+  "checked_at": "2026-12-13T02:07:18Z",
+  "hero": "MQSWGYDXxKo",
+  "verdict": "fail",
+  "hard_fail": [
+   "looks_like_dance"
+  ],
+  "soft_fail": [
+   "named"
+  ],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": false,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": false,
+   "vision_quality": 5
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 3,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "no",
+   "quality": 5,
+   "reason": "Shows modern square dance choreography, not traditional Er ren zhuan."
+  },
+  "history": [],
+  "remove_from_db": false
+ },
+ "sundanese-dance": {
+  "checked_at": "2026-12-13T02:07:22Z",
+  "hero": "WPF1D8Hy8rU",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 1,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Dancer practicing Sundanese Bajidor Kahot dance with large title text overlay."
+  },
+  "history": []
  }
 }

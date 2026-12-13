@@ -1,0 +1,248 @@
+{
+ "youtube_id": "BIt5izcLtSI",
+ "slug": "lion-dance",
+ "dance": "Lion Dance",
+ "title": "Traditional Lion Dance Drumming Lesson #1",
+ "channel": "Hawaii Lion Dance Association (HLDA)",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-13T02:15:35Z",
+ "url": "https://www.youtube.com/watch?v=BIt5izcLtSI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates drumming patterns clearly on a large drum while explaining the breakdown of each section. He uses verbal repetition of rhythms and breaks down complex sections into smaller parts for students to follow.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:01",
+    "segment": "intro",
+    "note": "Teacher introduces playing three bowls"
+   },
+   {
+    "t": "0:21",
+    "segment": "full_demo",
+    "note": "Demonstration of the drumming pattern"
+   },
+   {
+    "t": "1:18",
+    "segment": "breakdown",
+    "note": "Explanation of the purpose of the video and breaking down sections"
+   },
+   {
+    "t": "2:10",
+    "segment": "slow_practice",
+    "note": "Slow practice of the three bowls pattern"
+   },
+   {
+    "t": "3:03",
+    "segment": "breakdown",
+    "note": "Explaining Hec (raising the lion) section"
+   },
+   {
+    "t": "5:16",
+    "segment": "breakdown",
+    "note": "Explaining Sam Sing (three star) beat"
+   },
+   {
+    "t": "5:57",
+    "segment": "breakdown",
+    "note": "Explaining five star beat"
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5 / dun-da-da-dun",
+  "cues": [
+   "three bowls",
+   "Hec",
+   "Sam Sing",
+   "five star",
+   "triplets"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Three Bowls",
+    "counts": "3",
+    "description": "Playing three sections with rim taps before each bowl"
+   },
+   {
+    "name": "Hec",
+    "counts": "varies",
+    "description": "Raising the lion section involving single beats and triplets"
+   },
+   {
+    "name": "Sam Sing",
+    "counts": "3",
+    "description": "Three star basic beat with variations"
+   },
+   {
+    "name": "Five Star",
+    "counts": "1-2-3-4-5",
+    "description": "Five star beat combined with triplets"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "breaking down complex rhythms into sections",
+    "auditory demonstration on the drum"
+   ],
+   "what_hinders": [
+    "lack of visual sheet music or written notation"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:31",
+    "text": "First thing we should do is break it down what sections, what parts."
+   },
+   {
+    "t": "3:07",
+    "text": "Hec means raising the lion."
+   },
+   {
+    "t": "5:17",
+    "text": "This is a basic three star beat."
+   },
+   {
+    "t": "7:29",
+    "text": "The most important thing to practice is the triplets."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 21,
+    "end_s": 40,
+    "topic": "movement",
+    "observation": "Teacher strikes the drum face with two drumsticks while an assistant plays a gong next to him.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact wrist technique due to angle",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 210,
+    "end_s": 220,
+    "topic": "teaching",
+    "observation": "Teacher demonstrates slow rhythm for the three bowls pattern, hitting the rim and drum head alternately.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "student comprehension",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 318,
+    "end_s": 328,
+    "topic": "movement",
+    "observation": "Demonstrating the Hec drumming rhythm with steady alternating strikes.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "precise finger grip on sticks",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 403,
+    "end_s": 410,
+    "topic": "movement",
+    "observation": "Playing triplet rhythms on the drum edge and center.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "foot positioning",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking down traditional lion dance percussion into named sections (Three Bowls, Hec, Sam Sing, Five Star) and isolating triplets for intensive practice."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-13T02:22:01Z",
+  "window": {
+   "start_s": 58,
+   "end_s": 538,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "Drumming patterns are taught individually and combined into sequences.",
+    "cannot_tell": "Feet out of frame",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3 / 1-2-3-4-5",
+    "steps": [
+     {
+      "t": "0:58",
+      "name": "Three Bells",
+      "counts": "1-2-3",
+      "feet": "not applicable",
+      "body": "The teacher hits the drum with two sticks, alternating hands, then hits the rim of the drum with both sticks simultaneously."
+     },
+     {
+      "t": "2:44",
+      "name": "Beginning Part",
+      "counts": "",
+      "feet": "not applicable",
+      "body": "The teacher hits the center of the drum with both sticks simultaneously."
+     },
+     {
+      "t": "2:48",
+      "name": "Second Part",
+      "counts": "",
+      "feet": "not applicable",
+      "body": "The teacher hits the drum with alternating hands, then hits the rim with both sticks simultaneously."
+     },
+     {
+      "t": "2:53",
+      "name": "Ending",
+      "counts": "",
+      "feet": "not applicable",
+      "body": "The teacher hits the center of the drum with both sticks simultaneously."
+     },
+     {
+      "t": "3:18",
+      "name": "Hei See",
+      "counts": "",
+      "feet": "not applicable",
+      "body": "The teacher hits the drum with alternating hands, then hits the rim with both sticks simultaneously."
+     },
+     {
+      "t": "6:03",
+      "name": "Five Star Beat",
+      "counts": "1-2-3-4-5",
+      "feet": "not applicable",
+      "body": "The teacher hits the drum with alternating hands, then hits the rim with both sticks simultaneously."
+     }
+    ],
+    "pattern": "The dance is a sequence of drum beats that repeat in a specific pattern.",
+    "cannot_tell": "The feet are not visible in the video, and the speed of the drumming is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

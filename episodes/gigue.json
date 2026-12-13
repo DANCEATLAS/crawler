@@ -2,7 +2,7 @@
  "slug": "gigue",
  "name": "Gigue",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:09Z",
+ "built_at": "2026-12-13T02:48:15Z",
  "researched_at": "2026-12-12T03:24:01Z",
  "qc_score": 9.35,
  "status": "draft",
@@ -279,7 +279,7 @@
       "Drill: Marching in place to a 6/8 beat with accents on 1 and 4."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -425,7 +425,7 @@
       "Drill: The 'striking' step: hitting the floor with the ball of the foot."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -573,7 +573,7 @@
       "Drill: Performing the Level 2 steps while maintaining a perfectly still, upright torso."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -770,41 +770,51 @@
   ]
  },
  "teaching_formula": {
-  "source": "49 tutorial(s) of the classical-court family studied",
-  "videos_studied": 49,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, side, back",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: back",
+   "tempo progression: slow → full"
   ],
   "cues": [
-   "one two",
-   "sindhet",
-   "shoulders down",
-   "1",
-   "2",
-   "3",
-   "4",
-   "5",
-   "6",
-   "add the legs",
-   "use your back",
-   "reach to the wall"
+   "say the count before the move",
+   "name the body part, then the direction",
+   "one correction at a time"
   ],
   "common_mistakes": [],
   "segment_order": [
-   "intro",
-   "context",
-   "warmup",
    "breakdown",
-   "full_demo",
-   "follow_along",
-   "slow_practice",
    "music_practice"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Pas #1",
+    "counts": "",
+    "description": "First basic step demonstrated from the back view."
+   },
+   {
+    "name": "Pas #2",
+    "counts": "",
+    "description": "Second basic step demonstrated from the back view."
+   },
+   {
+    "name": "Pas #3",
+    "counts": "",
+    "description": "Third basic step demonstrated from the back view."
+   },
+   {
+    "name": "Pas #4",
+    "counts": "",
+    "description": "Fourth basic step demonstrated from the back view."
+   },
+   {
+    "name": "Pas #5",
+    "counts": "",
+    "description": "Fifth basic step demonstrated from the back view."
+   }
+  ]
  },
  "gaps": [
   "a verified recording to listen to",
@@ -822,6 +832,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e201e35ca100963d38425bb3e8df4f37e00f6e2498386c99719b46d7edda4d3a",
+ "input_fingerprint": "78c803329ad30c52b3a1cd987e68dbfca46edf3f08d1a77515f1725a4b234bc6",
  "hero_checked": "pass"
 }

@@ -1,0 +1,125 @@
+{
+ "slug": "karahod",
+ "qc_at": "2026-12-13T02:02:54Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 8.95,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Karahod"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "70"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "169"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Known across Belarus as the local equivalent of the Russian khorovod, the Karaho"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "740"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2224"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "5/6 rate=0.833"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "7"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Belarus"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Europe"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": false,
+   "detail": "foundational,crystallized"
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"freilekhs\", \"score\": 1.0, \"via_alias\": \"Freylekhs\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ritual', 'ceremon', 'prayer', 'spirit', 'religious'] read=open"
+  }
+ ],
+ "judge": {
+  "accuracy": 9,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 7,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": "Freylekhs / Khorovod",
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "Profile accurately contextualises Karahod as the Belarusian Yiddish term for the regional circle dance genre within klezmer. Well-grounded and respectful."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "freilekhs",
+  "score": 1.0,
+  "via_alias": "Freylekhs"
+ },
+ "is_sacred": false,
+ "restriction": "open",
+ "reasons": [
+  "not_duplicate",
+  "banned_phrasing",
+  "judge_score=8.95"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 5,
+  "rate": 0.833
+ },
+ "researched_at": "2026-12-13T01:28:59Z"
+}

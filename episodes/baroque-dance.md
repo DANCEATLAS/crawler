@@ -1,6 +1,6 @@
 # Baroque dance — episode pack
 
-*Status: draft · built 2026-12-12 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); two or more connections; what to avoid / common mistakes
 
@@ -75,7 +75,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Upright posture maintenance
 NARRATION: Footwork based on the five positions
-NARRATION: Count it: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4 / contretemps / temps de courante.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars. The meter is Varies by dance type (e.g., minuet, bourrée)..
+NARRATION: Count: 1-2-3-4 / contretemps / temps de courante. The meter is Varies by dance type (e.g., minuet, bourrée)..
 NARRATION: Rhythm pattern: Coded by dance type and musical bar structure..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -117,10 +117,10 @@ NARRATION: Step 1: Upright posture maintenance
 NARRATION: Step 2: Footwork based on the five positions
 NARRATION: Footwork from the sources: Complex steps based on five positions, recorded in Beauchamp-Feuillet notation.
 NARRATION: Drill: Standing in first position
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Fluid arm movements
@@ -128,7 +128,7 @@ NARRATION: Step 4: Step-sequences corresponding to musical bars
 NARRATION: Drill: Graceful arm carriage
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ OPTIONS: Seated or supported option: Focus on arm movements and upper body carri
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4 / contretemps / temps de courante.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -177,7 +177,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars. The meter is Varies by dance type (e.g., minuet, bourrée)..
+NARRATION: Count: 1-2-3-4 / contretemps / temps de courante. The meter is Varies by dance type (e.g., minuet, bourrée)..
 NARRATION: Rhythm pattern: Coded by dance type and musical bar structure..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,10 +188,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Upright posture maintenance
 NARRATION: Step 2: Footwork based on the five positions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Fluid arm movements
@@ -200,7 +200,7 @@ NARRATION: Five positions: The foundational foot positions codified in the 17th 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,7 +218,7 @@ OPTIONS: Seated or supported option: Focus on arm movements and upper body carri
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4 / contretemps / temps de courante.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Social ballroom patterns or theatrical stage paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -249,7 +249,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars. The meter is Varies by dance type (e.g., minuet, bourrée)..
+NARRATION: Count: 1-2-3-4 / contretemps / temps de courante. The meter is Varies by dance type (e.g., minuet, bourrée)..
 NARRATION: Rhythm pattern: Coded by dance type and musical bar structure..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -260,17 +260,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Fluid arm movements
 NARRATION: Step 2: Step-sequences corresponding to musical bars
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Five positions: The foundational foot positions codified in the 17th century.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4 / contretemps / temps de courante · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -288,7 +288,7 @@ OPTIONS: Seated or supported option: Focus on arm movements and upper body carri
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4 / contretemps / temps de courante.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Social ballroom patterns or theatrical stage paths.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 49 tutorial(s) of the classical-court family studied · videos studied: 49
-Counting: count the Varies by dance type (e.g., minuet, bourrée). bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; add the legs; use your back; reach to the wall
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4 / contretemps / temps de courante
+Demonstration: views used by most teachers: back; tempo progression: full
+Cues: one boure; contretemps; temps de courante; pas coupe; sissonne
 
 Sources (5): https://en.wikipedia.org/wiki/Baroque_dance; https://www.wikidata.org/wiki/Q3015601; https://es.wikipedia.org/wiki/Danza_barroca; https://fr.wikipedia.org/wiki/Danse_baroque; https://pt.wikipedia.org/wiki/Belle_danse

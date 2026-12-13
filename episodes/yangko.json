@@ -1,0 +1,826 @@
+{
+ "slug": "yangko",
+ "name": "Yangko",
+ "pack_version": "e2",
+ "built_at": "2026-12-13T02:48:16Z",
+ "researched_at": "2026-12-13T01:53:31Z",
+ "qc_score": 9.15,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected community elder who emphasizes joy and communal synchronization over technical perfection.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Yangko",
+   "Yangge",
+   "秧歌",
+   "Rice Sprout Song",
+   "Village Music"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Yangko",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of the Rice Sprouts",
+     "This is Yangko. Song dynasty to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (D0GJ2IgYmXg)",
+     "Title card: Yangko · China · Song dynasty to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Originating in the Song dynasty as 'Village Music,' Yangko was initially a rural folk rite in Northern China.",
+     "By the 1930s and 40s, it was documented by sociologists and later adopted by the CCP in Yan'an to rally village support.",
+     "The 'New Yangge Movement' (1942–1946) transformed it from a folk ritual into a political instrument, standardizing its steps for mass participation and socialist storytelling."
+    ],
+    "on_screen": [
+     "Map: China · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Historically a harvest and New Year rite, Yangko expresses happiness and abundance.",
+     "In the mid-20th century, it became a symbol of revolution and national construction.",
+     "Today, it serves as a form of communal exercise and social bonding, particularly among the elderly in Northern China.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers typically move in a line or circle formation, swinging their bodies to the beat.",
+     "The core footwork of the reformed style consists of three quick steps forward followed by one step backward and a pause.",
+     "In traditional processions, a leader (Santou) carries an umbrella to direct the group through intricate spatial patterns.",
+     "Watch for Double Cabbage Heart, Dragon Waves Its Tail."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (D0GJ2IgYmXg)",
+     "Captions name each signature move as it appears",
+     "Formation: Processional line or a large circle; can involve complex patterns like 'Dragon Waves Its Tail'."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is accompanied by loud, rhythmic music played on traditional instruments including drums, gongs, trumpets (suona), and cymbals.",
+     "In some historical urban adaptations, such as the 1950 Hong Kong tram workers' performance, harmonica bands were used.",
+     "Listen for the Drum, Gong, Trumpet (Suona), Cymbals.",
+     "The pulse is 4/4 at about 110 beats a minute.",
+     "A loud, percussive soundscape dominated by the sharp blast of the suona trumpet and the steady, driving beat of gongs and drums."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Brothers and Sisters Opening up the Wasteland — China National Opera (1942)",
+     "Waveform or rhythm-pattern graphic: Strong downbeats on drums and gongs"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performers wear bright, colorful costumes, often in red and green, with red silk ribbons or streamers tied around the waist.",
+     "Headpieces are common.",
+     "Settings range from rural village squares during the New Year to modern urban streets and parks where 'square dancing' occurs in the evenings."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The 'Santou' (Umbrella Head) is the traditional leader who improvises songs.",
+     "Li Jinghan and Sidney D. Gamble are noted for documenting village versions in the 1930s.",
+     "Shandong Yangko includes the 'Guzi' (drum) style with five specific roles.",
+     "Derived from Song dynasty Village Music (Cuntian Yue)."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Yangko is sibling of Pungmul: Shared by ethnic Koreans in China, also involving drums and folk dance.",
+     "Yangko is variant of Square Dancing: Modern urban Yangko is a primary component of Chinese square dancing (Guangchangwu)."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Step forward with the right foot",
+     "Step forward with the left foot",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From ancient harvest prayers to the streets of modern Beijing, Yangko is the rhythmic heartbeat of Northern China.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 4-beat rhythm",
+   "level": "The Pulse",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 4-beat rhythm.",
+      "Level: The Pulse. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respected community elder who emphasizes joy and communal synchronization over technical perfection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed, allowing for a rhythmic swing of the torso.",
+      "Swinging in coordination with the steps; often holding fans or silk ribbons.",
+      "Natural swaying or 'swinging' movement (basculant) to the music."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Strong downbeats on drums and gongs.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step forward with the right foot",
+      "Step 2: Step forward with the left foot",
+      "Footwork from the sources: Three quick steps forward followed by one step backward.",
+      "Drill: Clap on beats 1, 2, 3 and pause on 4"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step forward with the right foot",
+      "Step 4: Step backward with the left foot",
+      "Drill: March in place to the drum beat"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Excessive makeup or erotic movements (in the 'Reform' style); ensure balance when using props."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm. · For children: Follow-the-leader 'Dragon' line where the leader chooses the direction."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm.",
+      "For children: Follow-the-leader 'Dragon' line where the leader chooses the direction."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 4-beat rhythm.",
+      "Historically a harvest and New Year rite, Yangko expresses happiness and abundance.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the 3-forward-1-back pattern",
+   "level": "The Yangko Step",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the 3-forward-1-back pattern.",
+      "Level: The Yangko Step. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respected community elder who emphasizes joy and communal synchronization over technical perfection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed, allowing for a rhythmic swing of the torso.",
+      "Swinging in coordination with the steps; often holding fans or silk ribbons.",
+      "Natural swaying or 'swinging' movement (basculant) to the music."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Strong downbeats on drums and gongs.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Pause and swing the body",
+      "Drill: Three steps forward, one step back (slow)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Double Cabbage Heart: A spiraling group movement pattern.",
+      "Dragon Waves Its Tail: A snakelike movement of the dance line.",
+      "Drill: Add the torso swing on the backstep"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Repeat in a continuous line"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Excessive makeup or erotic movements (in the 'Reform' style); ensure balance when using props."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm. · For children: Follow-the-leader 'Dragon' line where the leader chooses the direction."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm.",
+      "For children: Follow-the-leader 'Dragon' line where the leader chooses the direction."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Processional line or a large circle; can involve complex patterns like 'Dragon Waves Its Tail'."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the 3-forward-1-back pattern.",
+      "The 'Santou' (Umbrella Head) is the traditional leader who improvises songs.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Integrate the silk fan",
+   "level": "The Prop",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Integrate the silk fan.",
+      "Level: The Prop. Difficulty of the dance overall: beginner.",
+      "Your instructor: A respected community elder who emphasizes joy and communal synchronization over technical perfection."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright but relaxed, allowing for a rhythmic swing of the torso.",
+      "Swinging in coordination with the steps; often holding fans or silk ribbons.",
+      "Natural swaying or 'swinging' movement (basculant) to the music."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Strong downbeats on drums and gongs.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 77 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Step backward with the left foot",
+      "Step 2: Pause and swing the body",
+      "Drill: Wrist snaps to open the fan on the first step"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Double Cabbage Heart: A spiraling group movement pattern.",
+      "Dragon Waves Its Tail: A snakelike movement of the dance line.",
+      "Drill: Figure-eight arm movements while walking"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Excessive makeup or erotic movements (in the 'Reform' style); ensure balance when using props."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm. · For children: Follow-the-leader 'Dragon' line where the leader chooses the direction."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the torso swing and arm movements with fans while seated; tap feet in the 3-1 rhythm.",
+      "For children: Follow-the-leader 'Dragon' line where the leader chooses the direction."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Processional line or a large circle; can involve complex patterns like 'Dragon Waves Its Tail'."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 110 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate the silk fan.",
+      "Derived from Song dynasty Village Music (Cuntian Yue).",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 110,
+  "meter": "4/4",
+  "rhythm_pattern": "Strong downbeats on drums and gongs",
+  "instruments": [
+   "Drum",
+   "Gong",
+   "Trumpet (Suona)",
+   "Cymbals",
+   "Harmonica (historical variant)"
+  ],
+  "vocal_style": "Call and response; improvised quatrains",
+  "musical_form": "Repetitive rhythmic cycles with melodic interludes",
+  "mood": [
+   "Exuberant",
+   "Loud",
+   "Happy",
+   "Communal"
+  ],
+  "sound_description": "A loud, percussive soundscape dominated by the sharp blast of the suona trumpet and the steady, driving beat of gongs and drums.",
+  "listen_before_composing": [
+   "Brothers and Sisters Opening up the Wasteland — China National Opera (1942)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Yangko (China). Meter 4/4. Tempo about 110 bpm. Rhythm pattern: Strong downbeats on drums and gongs. Instruments: Drum, Gong, Trumpet (Suona), Cymbals, Harmonica (historical variant). Vocal style: Call and response; improvised quatrains. Form: Repetitive rhythmic cycles with melodic interludes. Mood: Exuberant, Loud, Happy, Communal. It should sound like this: A loud, percussive soundscape dominated by the sharp blast of the suona trumpet and the steady, driving beat of gongs and drums. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 77
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 110
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "D0GJ2IgYmXg",
+   "checked_by_vision_model": false,
+   "title": "China Traditional Culture - Shanbei Yangko(陕北秧歌)"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Performers wear bright, colorful costumes, often in red and green, with red silk ribbons or streamers tied around the waist. Headpieces are common. Settings range from rural village squares during the New Year to modern urban streets and parks where 'square dancing' occurs in the evenings.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABinus_Operet_24-10-2009_Yangge.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Binus_Operet_24-10-2009_Yangge.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Binus_Operet_24-10-2009_Yangge.JPG/1280px-Binus_Operet_24-10-2009_Yangge.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "01Raina / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABinus_Operet_24-10-2009_Yangge.JPG",
+    "description": "Traditional Yangge Dance by Dream Butterfly Dance Group 蝶梦舞团. Performed at Binus University's Mandarin's Day 2009: Legend of The Moon Goddess. Photo by: Gaby Andriany Ongso"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Red silk ribbons snapping in the air",
+   "The 'Umbrella' held high above the crowd",
+   "Close-up of the 3-forward-1-back footwork in dust or on pavement",
+   "Vibrant green and red costumes against a grey city backdrop"
+  ],
+  "costume_notes": "Performers wear bright, colorful costumes, often in red and green, with red silk ribbons or streamers tied around the waist. Headpieces are common. Settings range from rural village squares during the New Year to modern urban streets and parks where 'square dancing' occurs in the evenings.",
+  "setting_notes": "Historically a harvest and New Year rite, Yangko expresses happiness and abundance. In the mid-20th century, it became a symbol of revolution and national construction. Today, it serves as a form of communal exercise and social bonding, particularly among the elderly in Northern China.",
+  "map": {
+   "country": "China",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "294 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 294,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "1 2 3 4 5 6",
+   "let's go",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Yangge",
+  "https://www.wikidata.org/wiki/Q3268872",
+  "https://fr.wikipedia.org/wiki/Yangge",
+  "https://archive.org/details/NPCM19500104"
+ ],
+ "claims_verified": 5,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "543e9203cb3ac1f2b5c821929c9f8c6c503d84e81d5b0a8fe5fbd6d0dab16a0a",
+ "hero_checked": null
+}

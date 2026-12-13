@@ -1,0 +1,230 @@
+{
+ "youtube_id": "fAwqJtkIb0Q",
+ "slug": "saltarello",
+ "dance": "Saltarello",
+ "title": "Tutorial - Saltarello Caballeros - Danza Medieval - Michelle Gallardo",
+ "channel": "Academia Michelle Gallardo",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-13T02:12:45Z",
+ "url": "https://www.youtube.com/watch?v=fAwqJtkIb0Q",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher methodically breaks down the steps one by one while facing the camera and demonstrating from the front. She provides clear counts and explanations tailored specifically for boys.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Introduction and welcome to the tutorial for boys."
+   },
+   {
+    "t": "0:36",
+    "segment": "breakdown",
+    "note": "Step-by-step breakdown starting with the left foot forward."
+   },
+   {
+    "t": "3:26",
+    "segment": "breakdown",
+    "note": "Explaining the second part with turns."
+   },
+   {
+    "t": "4:36",
+    "segment": "breakdown",
+    "note": "Explaining the third part with turns for men."
+   },
+   {
+    "t": "5:59",
+    "segment": "music_practice",
+    "note": "Practicing the complete dance routine with music."
+   }
+  ],
+  "counting_scheme": "5-6-7-8",
+  "cues": [
+   "pie izquierdo adelante",
+   "step, kick, step, kick",
+   "skip",
+   "patadita"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Step Kick",
+    "counts": "5-6-7-8",
+    "description": "Stepping and kicking with the left foot forward."
+   },
+   {
+    "name": "Skip",
+    "counts": "1-2",
+    "description": "Skipping movement bridging steps."
+   },
+   {
+    "name": "Pateo",
+    "counts": "1-2",
+    "description": "Kicking leg across to one side and the other."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear step-by-step numbering",
+    "Demonstrating without music first"
+   ],
+   "what_hinders": [
+    "Only showing from a single front-facing angle"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:06",
+    "text": "En este tutorial les voy a explicar paso a paso cómo hacer la danza medieval saltarello."
+   },
+   {
+    "t": "0:51",
+    "text": "Ustedes lo van a hacer como espejo conmigo."
+   },
+   {
+    "t": "3:35",
+    "text": "En la segunda parte, los chicos empiezan dando una vuelta en dos tiempos."
+   },
+   {
+    "t": "5:17",
+    "text": "Y en la cuarta parte, hacemos una vuelta todos juntos."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 15,
+    "topic": "teaching",
+    "observation": "Teacher speaks directly to the camera introducing the tutorial.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 37,
+    "end_s": 50,
+    "topic": "movement",
+    "observation": "Teacher demonstrates foot positioning standing on tiled floor.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "weight transfer clarity",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 101,
+    "end_s": 109,
+    "topic": "movement",
+    "observation": "Demonstrating step and kick sequence.",
+    "viewpoint": "front, unmirrored",
+    "cannot_infer": "precise foot articulation",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Structuring the tutorial specifically for boys ('tutorial para los chicos') with gender-specific variations in the choreography."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-13T02:20:19Z",
+  "window": {
+   "start_s": 16,
+   "end_s": 496,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / step-kick-step-kick-skip-step-kick",
+    "steps": [
+     {
+      "t": "1:01",
+      "name": "step-kick",
+      "counts": "",
+      "feet": "step on left, kick right",
+      "body": ""
+     },
+     {
+      "t": "1:29",
+      "name": "skip",
+      "counts": "",
+      "feet": "step forward left, step forward right",
+      "body": ""
+     },
+     {
+      "t": "2:08",
+      "name": "patadeo",
+      "counts": "",
+      "feet": "left leg crosses to the right, then right leg crosses to the left, then back, patadeo with right",
+      "body": "hands on hips"
+     }
+    ],
+    "pattern": "a sequence of step, kick, skip, cross, and patadeo, repeated in sections with turns",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8",
+    "steps": [
+     {
+      "t": "1:01",
+      "name": "step-kick",
+      "counts": "1-2",
+      "feet": "step on left, kick right",
+      "body": "none"
+     },
+     {
+      "t": "1:28",
+      "name": "skip",
+      "counts": "1-2",
+      "feet": "step on left, bring right foot forward",
+      "body": "none"
+     },
+     {
+      "t": "2:07",
+      "name": "pateo",
+      "counts": "1-2",
+      "feet": "kick left foot to the right, then right foot to the left",
+      "body": "none"
+     },
+     {
+      "t": "2:26",
+      "name": "patadita",
+      "counts": "1-2",
+      "feet": "tap right foot, then step back",
+      "body": "none"
+     }
+    ],
+    "pattern": "The steps are combined into a sequence that repeats.",
+    "cannot_tell": "The speed of the dance and the exact rhythm of the music.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

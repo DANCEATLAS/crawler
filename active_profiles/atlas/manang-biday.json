@@ -1,0 +1,144 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Courtship dance format involving a suitor serenading a young woman.",
+          "source": "https://en.wikipedia.org/wiki/Manang_Biday"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Danced in partnership or dialogue representing a suitor outside a window and a maiden in a garden",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Courtship dialogue between a male suitor and female partner",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dropping and retrieving an embroidered handkerchief as a romantic test, reflected in the song lyrics",
+          "name": "Handkerchief drop"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "romantic",
+        "playful",
+        "pleading",
+        "witty"
+      ],
+      "musical_form": "Strophic verse courtship dialogue",
+      "reference_recordings": [
+        {
+          "artist": "Gloria Romero",
+          "title": "Manang Biday (theme in Dalagang Ilokana)"
+        }
+      ],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A melodic Ilocano vocal serenade characterised by lyrical, pleading male verses requesting attention at a window, met by rhythmic, teasing female responses describing impossible garden tasks and an embroidered handkerchief.",
+      "tempo_bpm": "",
+      "vocal_style": "Melodic serenade dialogue between male suitor and female maiden"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "Courtship couple (suitor and maiden)",
+      "level_notes": "Specific instructional steps are not described in sources.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "9e5607b698bf8d4c48c8450428d24ee8a8660a59b1302312d3ed2545f65f438f",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What specific choreography, step patterns, and staging conventions define the folk dance version of Manang Biday as performed in Ilocos? Evidence needed: Regional Ilocano folk dance documentation or Philippine Folk Dance Society manuals detailing Manang Biday choreographies."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:manang-biday",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Manang Biday",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "dc00e1bf9e98c2e6",
+      "next_evidence": "Regional Ilocano folk dance documentation or Philippine Folk Dance Society manuals detailing Manang Biday choreographies.",
+      "question": "What specific choreography, step patterns, and staging conventions define the folk dance version of Manang Biday as performed in Ilocos?",
+      "source": "https://en.wikipedia.org/wiki/Manang_Biday",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided source notes that Manang Biday is a courtship dance but details no steps, footwork, or spatial configurations."
+    }
+  ],
+  "research_file": "research_results/manang-biday.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "manang-biday",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Manang_Biday",
+    "https://www.wikidata.org/wiki/Q6746898"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

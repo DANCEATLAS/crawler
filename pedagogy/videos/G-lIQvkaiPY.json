@@ -1,0 +1,172 @@
+{
+ "youtube_id": "G-lIQvkaiPY",
+ "slug": "adowa",
+ "dance": "Adowa",
+ "title": "Adowa dance classes",
+ "channel": "Prince Agyenim Boateng ",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-13T02:16:27Z",
+ "url": "https://www.youtube.com/watch?v=G-lIQvkaiPY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor leads the group through structured dance movements, frequently counting aloud and demonstrating the steps in front of the participants. He gives explicit performance notes regarding facial expression and posture during the dance practice.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher stands in front of students ready to begin"
+   },
+   {
+    "t": "0:03",
+    "segment": "breakdown",
+    "note": "Teacher counts and demonstrates steps with students following"
+   },
+   {
+    "t": "1:00",
+    "segment": "slow_practice",
+    "note": "Practicing steps at a measured tempo"
+   },
+   {
+    "t": "2:30",
+    "segment": "other",
+    "note": "Teacher gives advice on smiling and dancing"
+   }
+  ],
+  "counting_scheme": "1-2-3",
+  "cues": [
+   "1-2-3",
+   "turn to your right side",
+   "you have to smile"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "not smiling",
+   "just doing movements without dancing"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "basic adowa step",
+    "counts": "1-2-3",
+    "description": "Foot and body movement while turning to the side"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "clear counting and repetition",
+    "teacher demonstrating alongside students"
+   ],
+   "what_hinders": [
+    "ambient noise from drums and room acoustics"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:39",
+    "text": "turn to your right side"
+   },
+   {
+    "t": "2:34",
+    "text": "You have to smile"
+   },
+   {
+    "t": "2:39",
+    "text": "And dance. Don't just do the movements."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 5,
+    "topic": "teaching",
+    "observation": "Instructor stands facing students while counting out loud",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "exact foot placement details due to distance",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Emphasizing facial expression and character performance alongside technical footwork steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-13T02:22:38Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "the teacher only demonstrates the full dance sequence with students and counts 1-2-3, without breaking it down into individual steps.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "0:03",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step with one foot, then the other, keeping knees bent and feet close to the ground",
+      "body": "Arms are bent at the elbows, hands held at chest level, moving slightly with the rhythm"
+     },
+     {
+      "t": "0:38",
+      "name": "Side step",
+      "counts": "1-2-3",
+      "feet": "Step to the side with one foot, then bring the other foot to meet it",
+      "body": "Arms continue the same movement, body turns slightly to the side"
+     },
+     {
+      "t": "1:33",
+      "name": "Deep bend step",
+      "counts": "1-2-3",
+      "feet": "Step forward and bend knees deeply",
+      "body": "Arms are held slightly lower, body leans forward"
+     },
+     {
+      "t": "2:00",
+      "name": "Side step variation",
+      "counts": "1-2-3",
+      "feet": "Step to the side, then bring the other foot to meet it",
+      "body": "Arms are held at chest level, body turns to the side"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence, repeating the basic step, side step, and deep bend step in a continuous flow.",
+    "cannot_tell": "The exact speed of the music and the specific names of the steps in the local language.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

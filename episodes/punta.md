@@ -1,6 +1,6 @@
 # Punta — episode pack
 
-*Status: draft · built 2026-12-03 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage
 
@@ -144,6 +144,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: dancing on tiptoes instead of flat-footed
+NARRATION: Teachers of this dance warn against: doing circular hip movements instead of side-to-side
+NARRATION: Teachers of this dance warn against: keeping hands stiff instead of moving naturally
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight shifts and upper-body stationary posture practice. · For children: Circle game of call-and-response and gentle stepping without intense courtship themes.
 MUSIC: silence
@@ -217,6 +219,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: dancing on tiptoes instead of flat-footed
+NARRATION: Teachers of this dance warn against: doing circular hip movements instead of side-to-side
+NARRATION: Teachers of this dance warn against: keeping hands stiff instead of moving naturally
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight shifts and upper-body stationary posture practice. · For children: Circle game of call-and-response and gentle stepping without intense courtship themes.
 MUSIC: silence
@@ -286,6 +290,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: dancing on tiptoes instead of flat-footed
+NARRATION: Teachers of this dance warn against: doing circular hip movements instead of side-to-side
+NARRATION: Teachers of this dance warn against: keeping hands stiff instead of moving naturally
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic weight shifts and upper-body stationary posture practice. · For children: Circle game of call-and-response and gentle stepping without intense courtship themes.
 MUSIC: silence
@@ -331,10 +337,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / beat-step
-Demonstration: views used by most teachers: front, back; tempo progression: slow
-Cues: flat-footed; beat-step; even it out; move forward; move back
-Common mistakes the studied teachers name: dancing on tiptoes instead of flat-footed
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
+Cues: flat-footed; beat-step; even it out; move forward; move back; se baila con la punta del pie; sacudir; el quiebre
+Common mistakes the studied teachers name: dancing on tiptoes instead of flat-footed; doing circular hip movements instead of side-to-side; keeping hands stiff instead of moving naturally
 
 Sources (5): https://en.wikipedia.org/wiki/Punta; https://www.wikidata.org/wiki/Q283405; https://es.wikipedia.org/wiki/Punta_(música); https://fr.wikipedia.org/wiki/Punta_(musique); https://de.wikipedia.org/wiki/Punta

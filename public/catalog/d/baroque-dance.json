@@ -405,28 +405,153 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "4pTo1WZucZQ",
+   "url": "https://www.youtube.com/watch?v=4pTo1WZucZQ",
+   "title": "The Bourée Achille part 1 - Baroque dance class",
+   "channel": "Les Jardins Chorégraphiques",
+   "analysed_on": "2026-12-13",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / contretemps / temps de courante",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title screen for Baroque dance course showing Bourée d'Achille"
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "context",
+     "note": "Showing historical notation page 1"
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Breaking down page 1 steps: bourée and contretemps"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "context",
+     "note": "Showing historical notation page 2"
+    },
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "breakdown",
+     "note": "Breaking down page 2 steps: bourée and sissonne"
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "context",
+     "note": "Showing historical notation page 3"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "breakdown",
+     "note": "Breaking down page 3 steps"
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "music_practice",
+     "note": "Practicing the complete routine to music with partner"
+    }
+   ],
+   "steps": [
+    {
+     "name": "bourée steps forward",
+     "counts": "1-2",
+     "description": "two bourée steps moving forward; holding hands with partner, facing forward",
+     "t": "0:29",
+     "seconds": 29
+    },
+    {
+     "name": "four bourées",
+     "counts": "1-2-3-4",
+     "description": "four bourée steps turning left; turning to left",
+     "t": "1:19",
+     "seconds": 79
+    }
+   ],
+   "cues": [
+    "One bourée",
+    "Contretemps",
+    "Temps de courante",
+    "Pas coupée",
+    "Sissonne"
+   ],
+   "teacher_style": "The instructor demonstrates choreography step by step while facing away from the camera, using historical notation diagrams as visual aids. She breaks down the sequence page by page and later practices the routine with live musical accompaniment.",
+   "distinctive_method": "Integrating direct page-by-page references to original 18th-century choreographic notation throughout the physical breakdown of the dance.",
+   "what_works": [
+    "Use of historical notation diagrams inset on screen",
+    "Clear verbal announcements of each step and transition"
+   ],
+   "what_hinders": [
+    "Demonstrations are shown only from the back view"
+   ],
+   "evidence": [
+    {
+     "start_s": 21,
+     "end_s": 41,
+     "topic": "teaching",
+     "observation": "Two instructors stand facing away from the camera holding hands while demonstrating footwork alongside an inset notation sheet.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact weight distribution between feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 118,
+     "end_s": 136,
+     "topic": "movement",
+     "observation": "Instructor demonstrates turning and stepping movements matching notation diagrams while partner holds position.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "subtle knee flexion mechanics",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.5,
+    "from_s": 1,
+    "to_s": 481,
+    "asked_on": "2026-12-13",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "3uoHr22VmFQ",
@@ -477,6 +602,6 @@
   "polished": false,
   "file": "episodes/baroque-dance.json"
  },
- "fingerprint": "d05dbcfcedc508f2",
- "updated": "2026-12-10"
+ "fingerprint": "7533d7bfeb0c1fd7",
+ "updated": "2026-12-13"
 }

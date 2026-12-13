@@ -1,0 +1,433 @@
+{
+ "slug": "buta-kola",
+ "name": "Buta Kola",
+ "pack_version": "e2",
+ "built_at": "2026-12-13T02:48:15Z",
+ "researched_at": "2026-12-13T01:47:32Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "Documentary narrator detailing sacred Tuluva traditions and Dravidian cosmology.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Buta Kola",
+   "Bhuta Kola",
+   "Daiva Nema",
+   "Bhootaradhane",
+   "Daiva Kola"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Buta Kola",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "When Gods Walk the Earth: The Spirit Courts of Tulu Nadu",
+     "This is Buta Kola. Ancient (earliest worship 700 BCE–800 BCE)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (fWfE8hE8cmU)",
+     "Title card: Buta Kola · India · Ancient (earliest worship 700 BCE–800 BCE)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Būta Kōlā is deeply rooted in the Dravidian cosmology of Tulu Nadu.",
+     "According to ethnographical documentation, the Tulu pāḍdanas depict a universe split into three realms: grāmya (cultivated lands), jāṅgala/āraṇya (wastelands and forests), and būta-loka (the spirit world).",
+     "Early records trace spirit worship in the region—such as that of Panjurli and Bermer Daiva—as far back as 700 BCE–800 BCE."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Būta Kōlā is conducted as an annual congregational ritual festival, distinguished from daily temple worship.",
+     "A kōla honours a single deity, a nēma invokes multiple spirits in hierarchical order, a bandi incorporates a drawn chariot, and an agelu-tambila serves family ancestors with offerings on plantain leaves.",
+     "The ritual establishes balance between the human realm and the spirit realm, securing agricultural prosperity, health, and protection against disaster.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Fire Torch Dance."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (fWfE8hE8cmU)",
+     "Captions name each signature move as it appears",
+     "Formation: Central ritual arena, circle on the ground before an altar or swinging cot"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Listen for the bell, drums.",
+     "Extended oral chanting of Old Tulu pāḍdana epics accompanied by rhythmic drumming and the ringing of hand bells, building in intensity to usher in divine possession."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "music_and_instruments",
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The performer wears elaborate face paint, specialized traditional garments, and sacred ornaments brought from the shrine's hoard.",
+     "A central feature of the attire is the ani, a giant circular halo frame attached to the dancer's back, along with the mudi (sacred headgear) placed at the moment of possession.",
+     "The performance takes place at a village shrine (sthana), on an open-air ritual ground, or within a private family estate, centered around an altar or swinging cot."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures documented in the ritual's mythology and practice include ritual specialists from the Nalike, Parawa, Ajala, and Pambada communities.",
+     "Systemic deities invoked include Panjurli (the boar god), Guliga (the stone-born goblin spirit), Jumadi (the androgynous slayer of Dhumasura), Bobbarya (god of the seas), Koragajja, and the twin warrior heroes Koti and Chennayya.",
+     "Variants of spirit worship across South Canara include Kōla (dancing at the village sthana), Bandi (worship involving a chariot drag), Nēma (private or estate-sponsored multi-spirit ceremonies held every 1 to 20 years), and Agelu-tambila (ancestral family offerings).",
+     "Būta Kōlā forms an ancestral foundation for South Indian folk arts, directly influencing Yakshagana folk theatre."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Buta Kola is variant of Theyyam: Theyyam of North Malabar is an evolved form of Būta Kōlā.",
+     "Buta Kola is variant of Thirayattam: Shares performance and cosmological similarities with Theyyam and Būta Kōlā.",
+     "Buta Kola is influence of Yakshagana: Būta Kōlā has directly influenced Yakshagana folk theatre."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Būta Kōlā is a sacred possession ritual involving spirit invocation, ancestral deities, and sacred trial court functions. Sacred headgear (mudi) and ritual paraphernalia are restricted to hereditary specialist communities (Nalike, Parawa, Pambada). Outsiders should observe decorum and not interfere with the ritual space or sacred objects."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the sacred groves of Karnataka, ritual mediums enter deep trances to embody ancient spirits and deliver justice for their village.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "bell",
+   "drums"
+  ],
+  "vocal_style": "Extended chanting and recital of Old Tulu oral epics (pāḍdanas)",
+  "musical_form": "Sequential ritual chant spanning 8 to 10 hours accompanied by percussion",
+  "mood": [
+   "sacred",
+   "intense",
+   "trance",
+   "invocatory"
+  ],
+  "sound_description": "Extended oral chanting of Old Tulu pāḍdana epics accompanied by rhythmic drumming and the ringing of hand bells, building in intensity to usher in divine possession.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Buta Kola (India). Instruments: bell, drums. Vocal style: Extended chanting and recital of Old Tulu oral epics (pāḍdanas). Form: Sequential ritual chant spanning 8 to 10 hours accompanied by percussion. Mood: sacred, intense, trance, invocatory. It should sound like this: Extended oral chanting of Old Tulu pāḍdana epics accompanied by rhythmic drumming and the ringing of hand bells, building in intensity to usher in divine possession. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "fWfE8hE8cmU",
+   "checked_by_vision_model": true,
+   "title": "Kidiyoor Buta Kola"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The performer wears elaborate face paint, specialized traditional garments, and sacred ornaments brought from the shrine's hoard. A central feature of the attire is the ani, a giant circular halo frame attached to the dancer's back, along with the mudi (sacred headgear) placed at the moment of possession. The performance takes place at a village shrine (sthana), on an open-air ritual ground, or within a private family estate, centered around an altar or swinging cot.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ADaiva.JPG",
+    "https://commons.wikimedia.org/wiki/File%3ADaivasaana.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADancer%27s_Headpiece_in_the_Form_of_a_Panjurli_Bhuta_%28boar_spirit_deity%29_LACMA_M.2005.49a-b_%282_of_3%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Daiva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Daiva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Princeofdark07 at English Wikipedia / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADaiva.JPG",
+    "description": "face makeup of bhuta kola belle badagumane moodubelle.the file was entirely created by me the uploader."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Daivasaana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/59/Daivasaana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Princeofdark07 at English Wikipedia / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADaivasaana.jpg",
+    "description": "The file was entirely created by me the uploader"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Dancer%27s_Headpiece_in_the_Form_of_a_Panjurli_Bhuta_%28boar_spirit_deity%29_LACMA_M.2005.49a-b_%282_of_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Dancer%27s_Headpiece_in_the_Form_of_a_Panjurli_Bhuta_%28boar_spirit_deity%29_LACMA_M.2005.49a-b_%282_of_3%29.jpg/1280px-Dancer%27s_Headpiece_in_the_Form_of_a_Panjurli_Bhuta_%28boar_spirit_deity%29_LACMA_M.2005.49a-b_%282_of_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancer%27s_Headpiece_in_the_Form_of_a_Panjurli_Bhuta_%28boar_spirit_deity%29_LACMA_M.2005.49a-b_%282_of_3%29.jpg",
+    "description": "India, Kerala, 18th century\nSculpture\nCopper alloy\nSouth and Southeast Asian Acquisition Fund (M.2005.49a-b)\nSouth and Southeast Asian Art"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Ani_-_this_is_the_tulunadu_%28karnataka%2C_India%29_Bhutaradhane_-_Bhuta_ware_the_ani..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ani_-_this_is_the_tulunadu_%28karnataka%2C_India%29_Bhutaradhane_-_Bhuta_ware_the_ani..JPG/1280px-Ani_-_this_is_the_tulunadu_%28karnataka%2C_India%29_Bhutaradhane_-_Bhuta_ware_the_ani..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vishwanatha Badikana / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AAni_-_this_is_the_tulunadu_%28karnataka%2C_India%29_Bhutaradhane_-_Bhuta_ware_the_ani..JPG",
+    "description": "Ani Bhootaradhane"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Giliga_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Giliga_2.JPG/1280px-Giliga_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vishwanatha Badikana / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGiliga_2.JPG",
+    "description": "ಗುಳಿಗ ಭೂತ ವೇಷ ಕಟ್ಟಿನ ಸಂದರ್ಭ"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Bobbarya_Swami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bobbarya_Swami.jpg/1280px-Bobbarya_Swami.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Bhutawalas / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABobbarya_Swami.jpg",
+    "description": "The impersonator acting Bobbaraya Swami Buta"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Koti_%26_Channaya_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Koti_%26_Channaya_1.JPG/1280px-Koti_%26_Channaya_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Michael Dusche / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKoti_%26_Channaya_1.JPG",
+    "description": "Koti&amp;Chennāya"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kallurti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Kallurti.JPG/1280px-Kallurti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Michael Dusche / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKallurti.JPG",
+    "description": "Kallurti"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Elaborate face paint and massive circular ani back-halo frame",
+   "Placement of the sacred mudi headgear",
+   "Flames of burning torches held close to the medium's body",
+   "Sacred sword and bell held in possession trance"
+  ],
+  "costume_notes": "The performer wears elaborate face paint, specialized traditional garments, and sacred ornaments brought from the shrine's hoard. A central feature of the attire is the ani, a giant circular halo frame attached to the dancer's back, along with the mudi (sacred headgear) placed at the moment of possession. The performance takes place at a village shrine (sthana), on an open-air ritual ground, or within a private family estate, centered around an altar or swinging cot.",
+  "setting_notes": "Būta Kōlā is conducted as an annual congregational ritual festival, distinguished from daily temple worship. A kōla honours a single deity, a nēma invokes multiple spirits in hierarchical order, a bandi incorporates a drawn chariot, and an agelu-tambila serves family ancestors with offerings on plantain leaves. The ritual establishes balance between the human realm and the spirit realm, securing agricultural prosperity, health, and protection against disaster.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "61 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 61,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed reference footage",
+  "the how-it-is-danced section",
+  "the music & instruments section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Buta_Kola",
+  "https://www.wikidata.org/wiki/Q4902233"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "0b666969d5c3e702a6ae4926feb98783ca2a285f7dea8987cee5957b39a7b667",
+ "hero_checked": "pass"
+}

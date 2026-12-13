@@ -2,7 +2,7 @@
  "slug": "sevillanas",
  "name": "Sevillanas",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:09Z",
+ "built_at": "2026-12-13T02:48:16Z",
  "researched_at": "2026-12-05T19:19:30Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -831,12 +831,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "3 tutorial(s) of this dance studied",
-  "videos_studied": 3,
+  "source": "4 tutorial(s) of this dance studied",
+  "videos_studied": 4,
   "counting": "1-2-3-4-5-6",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side, mirror",
+   "views used by most teachers: front, mirror, side",
    "tempo progression: slow → full",
    "repetitions per step: about 5"
   ],
@@ -845,20 +845,23 @@
    "un dos tres cuatro cinco seis",
    "cruce izquierdo derecho arriba",
    "ol",
+   "punta",
+   "detrs",
+   "abro",
+   "vuelta",
    "sale junto separo punta detrs",
    "pie derecho",
    "arriba puntita abajo",
-   "golpe",
-   "cambio"
+   "golpe"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "breakdown",
    "follow_along",
+   "music_practice",
    "full_demo",
-   "layering",
-   "music_practice"
+   "layering"
   ],
   "steps_as_taught": [
    {
@@ -870,6 +873,16 @@
     "name": "Cruce",
     "counts": "1, 2, 3",
     "description": "Crossing step with left and right foot ending in a pose."
+   },
+   {
+    "name": "La Primera",
+    "counts": "1-2-3-4-5-6",
+    "description": "First sevillana movement sequence."
+   },
+   {
+    "name": "La Segunda",
+    "counts": "1-2-3-4-5-6",
+    "description": "Second sevillana movement sequence."
    },
    {
     "name": "Primer paso de la primera",
@@ -923,6 +936,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "32e3c6d8de4ffbbbcc124d964db07cb2a215473679e8678db0f28e44fba56bb8",
+ "input_fingerprint": "d4090430e6fb58f7e869ee1292ea0c2877a76e236aa31af0328cf783d3910d31",
  "hero_checked": "pass"
 }

@@ -271,31 +271,146 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "ZapIC367dvs",
+   "url": "https://www.youtube.com/watch?v=ZapIC367dvs",
+   "title": "LEARN HOW TO BANG LIKE TOMMY THE CLOWN #bang #howtodance",
+   "channel": "David Wek",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "in-out",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "The teacher introduces himself and asks for likes and subscriptions."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the 'bang' move."
+    },
+    {
+     "t": "1:37",
+     "seconds": 97,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the 'bang' move step-by-step."
+    },
+    {
+     "t": "4:40",
+     "seconds": 280,
+     "segment": "breakdown",
+     "note": "The teacher introduces the 'pop' move and how to incorporate it."
+    },
+    {
+     "t": "7:52",
+     "seconds": 472,
+     "segment": "recap",
+     "note": "The teacher recaps the moves taught in the video."
+    }
+   ],
+   "steps": [
+    {
+     "name": "bang",
+     "counts": "in-out",
+     "description": "A rhythmic arm movement involving circular motions."
+    },
+    {
+     "name": "pop",
+     "counts": "in-out",
+     "description": "A chest movement that adds emphasis to the dance."
+    }
+   ],
+   "cues": [
+    "hit",
+    "out",
+    "in",
+    "relax"
+   ],
+   "images": [
+    "circular motion",
+    "pop your chest"
+   ],
+   "common_mistakes": [
+    "not relaxing muscles"
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, frequently asking for likes and subscriptions to support his channel. He breaks down steps into simple, repetitive segments, focusing on basic movements and variations.",
+   "distinctive_method": "The teacher uses a 'pop' move to add emphasis to the 'bang' move, which is a unique way to teach this dance style.",
+   "what_works": [
+    "The teacher breaks down the moves into simple, repetitive segments.",
+    "The teacher demonstrates the moves slowly and clearly."
+   ],
+   "what_hinders": [
+    "The teacher frequently interrupts the lesson to ask for likes and subscriptions."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of a curtain and speaks directly to the camera.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 54,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The teacher performs the 'bang' move, moving his arms in a circular motion.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'bang' move slowly, emphasizing the arm movement.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 440,
+     "end_s": 445,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'pop' move, popping his chest.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "2AWVn12tJPw",
@@ -352,11 +467,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tommy-the-clown.json"
  },
- "fingerprint": "9434150c75cab3a0",
- "updated": "2026-12-05"
+ "fingerprint": "2131e8df851fb5d1",
+ "updated": "2026-12-13"
 }

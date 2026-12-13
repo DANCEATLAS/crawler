@@ -1,0 +1,120 @@
+{
+ "slug": "raboday",
+ "qc_at": "2026-12-13T02:03:36Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 8.7,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Rabòday"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "88"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "160"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Emerging in mid-2000s Haiti, Rabòday fused tanbou drum patterns with synthesizer"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "416"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1643"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,music_and_instruments,occasions_and_meaning,notable_figures,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "9/9 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Haiti"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Caribbean"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "3 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['ceremon'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 3,
+  "is_a_dance": false,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 8,
+  "verdict": "reject",
+  "notes": "Although well-researched and accurate to the evidence claims, Rabòday is fundamentally a musical genre and rhythm/electronic movement rather than a distinct dance tradition with defined movement vocabulary, failing the is_a_dance criteria."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "judge_score=8.7",
+  "not_a_dance"
+ ],
+ "citation": {
+  "claims": 9,
+  "supported": 9,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-13T01:37:56Z"
+}

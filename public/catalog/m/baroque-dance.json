@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
-  "one_witness": 7,
-  "missing": 21
+  "one_witness": 10,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -49,7 +49,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Les Jardins Chorégraphiques, in a filmed lesson"
+   ],
+   "count": 4,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -62,7 +68,24 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "bourée steps forward",
+     "counts": "1-2",
+     "teacher": "Les Jardins Chorégraphiques",
+     "lesson": "4pTo1WZucZQ"
+    },
+    {
+     "step": "four bourées",
+     "counts": "1-2-3-4",
+     "teacher": "Les Jardins Chorégraphiques",
+     "lesson": "4pTo1WZucZQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher Les Jardins Chorégraphiques, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -138,7 +161,32 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Contretemps",
+     "teachers": 1
+    },
+    {
+     "call": "One bourée",
+     "teachers": 1
+    },
+    {
+     "call": "Pas coupée",
+     "teachers": 1
+    },
+    {
+     "call": "Sissonne",
+     "teachers": 1
+    },
+    {
+     "call": "Temps de courante",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -162,5 +210,5 @@
   "the_tradition_is_named": "France, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-13"
 }

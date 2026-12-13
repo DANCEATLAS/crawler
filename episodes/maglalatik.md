@@ -1,6 +1,6 @@
 # Maglalatik — episode pack
 
-*Status: draft · built 2026-11-24 · judge 8.6 · 9/11 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 8.6 · 9/11 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the occasions & meaning section; the how-it-is-danced section
 
@@ -75,7 +75,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand shirtless wearing red with coconut shells strapped to torso and hands
 NARRATION: Hold coconut shells in hands ready to strike
-NARRATION: Count it: count the not specified bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2 / count one / count two.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the not specified bar out loud, then in pairs of bars. The meter is not specified.
+NARRATION: Count: 1-2 / count one / count two. The meter is not specified.
 NARRATION: Rhythm pattern: Percussive clapping of coconut shells in time with fast drumbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,7 +119,7 @@ NARRATION: Drill: Practice holding shells correctly
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the not specified bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2 / count one / count two · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Strike hand shells against torso shells in rhythmic patterns
@@ -127,7 +127,7 @@ NARRATION: Step 4: Strike hand shells against shells worn by other dancers
 NARRATION: Drill: Strike shells on torso in time with slow drumbeat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the not specified bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2 / count one / count two · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +144,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the not specified bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2 / count one / count two.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the not specified bar out loud, then in pairs of bars. The meter is not specified.
+NARRATION: Count: 1-2 / count one / count two. The meter is not specified.
 NARRATION: Rhythm pattern: Percussive clapping of coconut shells in time with fast drumbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,7 +188,7 @@ NARRATION: Drill: Practice striking shells worn by partner
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the not specified bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2 / count one / count two · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shell Striking: Striking coconut shells on hands against shells on torso or other dancers
@@ -196,7 +196,7 @@ NARRATION: Drill: Increase tempo gradually
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the not specified bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2 / count one / count two · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,7 +213,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the not specified bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2 / count one / count two.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -244,7 +244,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the not specified bar out loud, then in pairs of bars. The meter is not specified.
+NARRATION: Count: 1-2 / count one / count two. The meter is not specified.
 NARRATION: Rhythm pattern: Percussive clapping of coconut shells in time with fast drumbeat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,7 +259,7 @@ NARRATION: Drill: Master fast tempo striking
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the not specified bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2 / count one / count two · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shell Striking: Striking coconut shells on hands against shells on torso or other dancers
@@ -267,7 +267,7 @@ NARRATION: Drill: Incorporate footwork (if known)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the not specified bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2 / count one / count two · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -284,7 +284,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the not specified bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2 / count one / count two.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -321,9 +321,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: count the not specified bar out loud, then in pairs of bars
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2 / count one / count two
 Demonstration: views used by most teachers: front; tempo progression: full
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Cues: count 1; count 2; count end
 
 Sources (2): https://en.wikipedia.org/wiki/Maglalatik; https://www.wikidata.org/wiki/Q17077770

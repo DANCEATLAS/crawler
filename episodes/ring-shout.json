@@ -1,0 +1,437 @@
+{
+ "slug": "ring-shout",
+ "name": "Ring shout",
+ "pack_version": "e2",
+ "built_at": "2026-12-13T02:48:16Z",
+ "researched_at": "2026-12-13T01:51:05Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respectful, authoritative cultural historian and Gullah Geechee community elder focused on oral tradition and sacred history.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ring shout",
+   "shout",
+   "ring",
+   "corro de grito",
+   "anillo de grito"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ring shout",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Sacred Circle: America's Plantation Praise Houses",
+     "This is Ring shout. 18th–19th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (GYRcEjMKGO4)",
+     "Title card: Ring shout · United States · 18th–19th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The ring shout developed among enslaved African practitioners in the southern United States during the eighteenth and nineteenth centuries.",
+     "Central and West African spiritual traditions fused with revivalistic Christian practices.",
+     "Musicologist Eileen Southern identified an 1819 report by Methodist minister John Fanning Watson in Philadelphia as the earliest written record of the sacred ceremony taking place in Black quarters following church services."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The ring shout serves as a physical, aesthetic, and spiritual expression of communion.",
+     "Enslaved practitioners sought spiritual comfort, relief from daily oppression, and invocation of the Holy Spirit for the conversion of sinners.",
+     "In Hoodoo traditions, the ritual invokes and honors ancestors through veneration.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Participants form a circle and move continuously in a counterclockwise direction.",
+     "Dancers perform with their knees bent, using subdued stepping, hopping, foot-patting, and a sliding shuffle step.",
+     "A strict cultural rule dictates that dancers must never cross their feet or legs.",
+     "Watch for Counterclockwise Shuffle, Heel Pounding, Stick Beating."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (GYRcEjMKGO4)",
+     "Captions name each signature move as it appears",
+     "Formation: Counterclockwise circular formation, moving continuously around a room, praise house floor, or central group."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music for the ring shout is generated primarily by the participants themselves through vocal shouting, hand-clapping, foot-stomping, and stick-beating.",
+     "The performance relies on a call-and-response structure led by a lead singer known as the songster, who calls out lines referencing plantation hardships and escape to freedom.",
+     "Listen for the wooden stick, hand claps, foot stomps, vocal chant.",
+     "The pulse is 4/4.",
+     "Percussive floor-beating from a wooden stick accompanied by thudding right heels, layered syncopated hand clapping, and repetitive call-and-response vocal chants that build from a slow pulse to ecstatic intensity."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Run Old Jeremiah — Austin Coleman and Joe Washington",
+     "Waveform or rhythm-pattern graphic: Fundamental beat stamped by the right heel, syncopated handclaps, and steady stick-beating on a wooden floor"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically, the ring shout took place indoors on wooden church or praise house floors—which amplified the percussion of stamping feet and wooden sticks—or outdoors in small circles.",
+     "Antebellum praise houses were small wooden structures constructed on plantations specifically for Black gathering and worship.",
+     "Early accounts describe circles ranging from small indoor rings of up to three meters in diameter to outdoor rings surrounding church buildings."
+    ],
+    "on_screen": [
+     "Image gallery: 8 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Abolitionists Nat Turner, Denmark Vesey, and Gullah Jack utilized ring shout gatherings to plot rebellions.",
+     "Nineteenth-century observers and writers included Black abolitionist teacher Charlotte Forten, Penn School founder Laura Towne, Union officer Thomas Wentworth Higginson, Methodist minister John Fanning Watson, and activist James Weldon Johnson.",
+     "Ring shout traditions and parallels have been documented across coastal Georgia and South Carolina (Gullah Geechee Sea Islands), Philadelphia, Louisiana, Texas, Maryland, Tennessee, the Bahamas, Jamaica, Trinidad, Mexico (Black Seminole communities in Brackettville), and Haiti.",
+     "Rooted in West Central African ring ceremonies (such as Bakongo, Akan, Igbo, Bambara, and Temne/Mende spiritual practices), the ring shout evolved into antebellum plantation praise house worship, influencing modern Black church worship practices, Pentecostal praise breaks, and early African American vernacular dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ring shout is child of Pentecostal Praise Break: Modern Black Pentecostal praise dancing evolved directly from ring shout spiritual traditions.",
+     "Ring shout is sibling of Hoodoo Ancestor Veneration: Shares African-derived sacred practices and ancestral invocation rituals."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The ring shout is a sacred holy dance and spiritual expression of communion. Participants do not cross their feet while dancing, as crossing legs or feet was historically considered impious."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step inside coastal Georgia praise houses to explore how enslaved Africans preserved sacred counterclockwise circle dancing through the ring shout.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "4/4",
+  "rhythm_pattern": "Fundamental beat stamped by the right heel, syncopated handclaps, and steady stick-beating on a wooden floor",
+  "instruments": [
+   "wooden stick",
+   "hand claps",
+   "foot stomps",
+   "vocal chant"
+  ],
+  "vocal_style": "Call-and-response vocal shouting led by a songster",
+  "musical_form": "Iterative call-and-response chant with continuous rhythmic acceleration",
+  "mood": [
+   "ecstatic",
+   "sacred",
+   "repercussive",
+   "communal",
+   "intense"
+  ],
+  "sound_description": "Percussive floor-beating from a wooden stick accompanied by thudding right heels, layered syncopated hand clapping, and repetitive call-and-response vocal chants that build from a slow pulse to ecstatic intensity.",
+  "listen_before_composing": [
+   "Run Old Jeremiah — Austin Coleman and Joe Washington"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Ring shout (United States). Meter 4/4. Rhythm pattern: Fundamental beat stamped by the right heel, syncopated handclaps, and steady stick-beating on a wooden floor. Instruments: wooden stick, hand claps, foot stomps, vocal chant. Vocal style: Call-and-response vocal shouting led by a songster. Form: Iterative call-and-response chant with continuous rhythmic acceleration. Mood: ecstatic, sacred, repercussive, communal, intense. It should sound like this: Percussive floor-beating from a wooden stick accompanied by thudding right heels, layered syncopated hand clapping, and repetitive call-and-response vocal chants that build from a slow pulse to ecstatic intensity. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "GYRcEjMKGO4",
+   "checked_by_vision_model": false,
+   "title": "Ring Shouters"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historically, the ring shout took place indoors on wooden church or praise house floors—which amplified the percussion of stamping feet and wooden sticks—or outdoors in small circles. Antebellum praise houses were small wooden structures constructed on plantations specifically for Black gathering and worship. Early accounts describe circles ranging from small indoor rings of up to three meters in diameter to outdoor rings surrounding church buildings.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASlaveDanceand_Music.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMary_Jenkins_Community_Praise_House.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AGullah_basket.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/SlaveDanceand_Music.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/31/SlaveDanceand_Music.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Attributed to John Rose / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASlaveDanceand_Music.jpg",
+    "description": "The Old Plantation (Slaves Dancing on a South Carolina Plantation), ca. 1785-1795. watercolor on paper, attributed to John Rose, Beaufort County, South Carolina. Abby Aldrich Rockefeller Folk Art Museum, Williamsburg, Virginia, USA."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Mary_Jenkins_Community_Praise_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Mary_Jenkins_Community_Praise_House.jpg/1280px-Mary_Jenkins_Community_Praise_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Bill Fitzpatrick / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMary_Jenkins_Community_Praise_House.jpg",
+    "description": "Mary Jenkins Community Praise House"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Gullah_basket.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Gullah_basket.JPG/1280px-Gullah_basket.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Bubba73 (Jud McCranie) / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGullah_basket.JPG",
+    "description": "Straw basket made by the Gullah culture of coastal Georgia &amp; South Carolina, USA"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Dancing_in_Congo_Square_-_Edward_Winsor_Kemble%2C_1886.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Dancing_in_Congo_Square_-_Edward_Winsor_Kemble%2C_1886.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Edward Winsor Kemble / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADancing_in_Congo_Square_-_Edward_Winsor_Kemble%2C_1886.jpg",
+    "description": "Dancing in Congo Square. \n\n1886 illustration depicting slave dances in New Orleans 40 some years earlier."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Coffin_Point_Praise_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Coffin_Point_Praise_House.jpg/1280px-Coffin_Point_Praise_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Richard N Horne / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACoffin_Point_Praise_House.jpg",
+    "description": "Coffin Point Praise House, 57 Coffin Point Rd, St. Helena Island, South Carolina"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Freedmen%27s_school%2C_Edisto_Island%2C_S.C.%29_-_Samuel_A._Cooley%2C_photographer%2C_Savannah%2C_Ga.%2C_Hilton_Head%2C_S.C.%2C_Beaufort%2C_S.C_LCCN2010647918_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Freedmen%27s_school%2C_Edisto_Island%2C_S.C.%29_-_Samuel_A._Cooley%2C_photographer%2C_Savannah%2C_Ga.%2C_Hilton_Head%2C_S.C.%2C_Beaufort%2C_S.C_LCCN2010647918_%28cropped%29.jpg/1280px-Freedmen%27s_school%2C_Edisto_Island%2C_S.C.%29_-_Samuel_A._Cooley%2C_photographer%2C_Savannah%2C_Ga.%2C_Hilton_Head%2C_S.C.%2C_Beaufort%2C_S.C_LCCN2010647918_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Cooley, Sam A. (Samuel A.), photographer / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AFreedmen%27s_school%2C_Edisto_Island%2C_S.C.%29_-_Samuel_A._Cooley%2C_photographer%2C_Savannah%2C_Ga.%2C_Hilton_Head%2C_S.C.%2C_Beaufort%2C_S.C_LCCN2010647918_%28cropped%29.jpg",
+    "description": "Title: Freedmen's school, Edisto Island, S.C.] / Samuel A. Cooley, photographer, Savannah, Ga., Hilton Head, S.C., Beaufort, S.C\nAbstract/medium: 1 photographic print on carte de visite mount : albumen ; 6 x 10 cm."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Congo_Square_New_Orleans%2C_November_2019_pavers_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Congo_Square_New_Orleans%2C_November_2019_pavers_-_02.jpg/1280px-Congo_Square_New_Orleans%2C_November_2019_pavers_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jeff Hitchcock / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACongo_Square_New_Orleans%2C_November_2019_pavers_-_02.jpg",
+    "description": "Congo Square New Orleans, November 2019 pavers"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Kongo_Cosmogram_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/43/Kongo_Cosmogram_3.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "MiddleOfAfrica / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKongo_Cosmogram_3.png",
+    "description": "The Yowa, or Dikenga Cross, is a symbol in Bakongo spirituality that depicts the physical world, the spiritual (ancestral) world, the Kalûnga river (line) that runs between the two worlds, the four moments of the sun, and the mbûngi circle."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Bare feet and shoes shuffling on unvarnished wooden floorboards",
+   "A wooden stick rhythmically striking the center of a circle",
+   "Shadows circling counterclockwise against praise house walls",
+   "Hands clapping in close-up rhythm against folded dark garments"
+  ],
+  "costume_notes": "Historically, the ring shout took place indoors on wooden church or praise house floors—which amplified the percussion of stamping feet and wooden sticks—or outdoors in small circles. Antebellum praise houses were small wooden structures constructed on plantations specifically for Black gathering and worship. Early accounts describe circles ranging from small indoor rings of up to three meters in diameter to outdoor rings surrounding church buildings.",
+  "setting_notes": "The ring shout serves as a physical, aesthetic, and spiritual expression of communion. Enslaved practitioners sought spiritual comfort, relief from daily oppression, and invocation of the Holy Spirit for the conversion of sinners. In Hoodoo traditions, the ritual invokes and honors ancestors through veneration. Within Methodist, Baptist, and Pentecostal Christian settings, the shout occurs when congregants experience spiritual sanctification or the New Birth.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "61 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 61,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ring_shout",
+  "https://www.wikidata.org/wiki/Q7334818",
+  "https://es.wikipedia.org/wiki/Ring_shout"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "1148456f75773f7ea3a4a60ec56e3dd9261ccfbcf33f6fb0fd7bf1d4e2cadee3",
+ "hero_checked": null
+}

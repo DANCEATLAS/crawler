@@ -1,13 +1,84 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy masks",
+          "Long parade routes"
+        ],
+        "counts": "1, 2, march, march",
+        "duration_minutes": "15",
+        "game_version": "Follow-the-leader processional march where children spin lightweight toy ratchets in beat."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Carrying heavy costumes",
+          "Abrupt turns"
+        ],
+        "counts": "1, 2, step, step",
+        "seated_version": "Perform arm movements and handheld matraca spinning while seated in a rhythmic 2/4 tempo.",
+        "standing_version": "Perform gentle slow march steps without heavy costume weight.",
+        "tempo_and_range": "Slower march tempo with small steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "One or both hands holding and rhythmically spinning a wooden matraca.",
+      "difficulty": "intermediate",
+      "footwork": "Slow, heavy cadenced stepping, shuffling forward in marching cadence.",
+      "formation_and_space": "Massive parallel lines moving along designated urban parade routes.",
+      "hips_and_torso": "Swaying from side to side under heavy barrel-shaped skirts.",
+      "levels_and_jumps": "Strictly grounded level without jumps due to costume weight.",
+      "partnering": "Non-partnered processional group formation.",
+      "posture": "Upright, rigid torso carrying heavy shoulder and chest costumes.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic mechanical rotation of a wooden hand-held ratchet synchronized with the brass bass drum beat.",
+          "name": "Matraca spin"
+        }
+      ],
+      "tempo_feel": "Deliberate, heavy, grounded march feel.",
+      "what_to_avoid": "Avoid rapid turnarounds or sudden stops that could cause loss of balance under heavy costume weight."
+    },
+    "music_profile": {
+      "instruments": [
+        "Brass band (trumpets, trombones, tubas)",
+        "Bass drum",
+        "Matraca (wooden ratchet)"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "Devotional",
+        "Solemn",
+        "Majestic",
+        "Heavy"
+      ],
+      "musical_form": "Strophic repeating processional march sections",
+      "reference_recordings": [],
+      "rhythm_pattern": "Heavy processional march beat accentuated by bass drum and matraca hand ratchets",
+      "sound_description": "A booming Andean brass band playing a slow 2/4 march rhythm under continuous, sharp clacking from hundreds of wooden matracas spun by dancers.",
+      "tempo_bpm": "80-100 BPM",
+      "vocal_style": "Group festive chanting or brass fanfares with devotional lyrics"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Processional heavy step forward",
+        "Synchronized turn of the wooden matraca ratchet",
+        "Rhythmic swaying of barrel skirt costume"
+      ],
+      "formation": "Linear rows in large processional fraternities (comparsas)",
+      "level_notes": "Requires physical endurance to carry heavy decorative costumes while maintaining rhythmic march tempo.",
+      "rhythm": "Heavy, slow duple processional march rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cd42b816ac0072e650a5b452a83ec6a4fb24ca682a8affe2dac59756674bb9b2",
+  "fingerprint": "ecffa0e5580f90f5b902c92a9425357f4e4d7d531d01f3b494f89189973bb080",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +86,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +102,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step counts and hand motion coordination details for the central Morenos step? Evidence needed: Video recording and motion capture analysis of standard Morenada processional step."
     ]
   },
   "id": "atlas:morenada",
@@ -45,8 +114,18 @@
   ],
   "music_options": [],
   "name": "Morenada",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "1998f30ce634b61c",
+      "next_evidence": "Video recording and motion capture analysis of standard Morenada processional step.",
+      "question": "What are the exact step counts and hand motion coordination details for the central Morenos step?",
+      "source": "https://en.wikipedia.org/wiki/Morenada",
+      "status": "candidate_unreviewed",
+      "why_needed": "Detailed step-by-step biomechanical breakdowns are missing from the text sources to create an interactive learning model."
+    }
+  ],
+  "research_file": "research_results/morenada.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +135,14 @@
     "session_modes": []
   },
   "slug": "morenada",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Morenada",
+    "https://www.wikidata.org/wiki/Q1640587",
+    "https://es.wikipedia.org/wiki/Morenada",
+    "https://fr.wikipedia.org/wiki/Morenada",
+    "https://pt.wikipedia.org/wiki/Morenada",
+    "https://it.wikipedia.org/wiki/Morenada"
+  ],
   "state": "researching",
   "video_evidence": []
 }

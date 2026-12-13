@@ -178,6 +178,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "ISCQCoykpRg",
+    "title": "Video 1. Tutorial aprender a bailar sevillanas.1ª SEVILLANA. Curso Online. Academia La Chana Écija",
+    "channel": "Academia de baile flamenco La Chana Écija",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "zzgF-D0CO6g",
     "title": "Curso: Aprende a Bailar Sevillanas con Pilar Astola: Introducción y 1º pasos.",
     "channel": "Pilar Astola",
@@ -694,6 +705,109 @@
    }
   },
   {
+   "youtube_id": "xwTG9CbUifw",
+   "url": "https://www.youtube.com/watch?v=xwTG9CbUifw",
+   "title": "Tutorial para bailar sevillanas: la primera y la segunda",
+   "channel": "Sevilla.net, la red social de los sevillanos",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3-4-5-6 / 1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the video tutorial."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "breakdown",
+     "note": "Breakdown of la primera (first sevillana)."
+    },
+    {
+     "t": "1:33",
+     "seconds": 93,
+     "segment": "breakdown",
+     "note": "Breakdown of la segunda (second sevillana)."
+    },
+    {
+     "t": "2:44",
+     "seconds": 164,
+     "segment": "music_practice",
+     "note": "Dancing la primera with music."
+    },
+    {
+     "t": "3:36",
+     "seconds": 216,
+     "segment": "music_practice",
+     "note": "Dancing la segunda with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "La Primera",
+     "counts": "1-2-3-4-5-6",
+     "description": "First sevillana movement sequence."
+    },
+    {
+     "name": "La Segunda",
+     "counts": "1-2-3-4-5-6",
+     "description": "Second sevillana movement sequence."
+    }
+   ],
+   "cues": [
+    "punta",
+    "detrás",
+    "abro",
+    "vuelta"
+   ],
+   "teacher_style": "The instructor demonstrates choreography clearly from the front while facing a mirror, breaking down steps at a steady pace. She uses spoken counts and vocalized rhythm syllables while dancing to guide the viewer.",
+   "distinctive_method": "Vocalizing rhythmic syllables ('tararí torito') to match the musical phrasing while demonstrating steps.",
+   "what_works": [
+    "Clear demonstration facing the mirror allowing the viewer to follow easily",
+    "Consistent vocal counting and rhythm guidance"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation of footwork details, relying purely on demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 16,
+     "end_s": 35,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates footwork and arm positions facing forward with a mirror behind her.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution on the feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "Turning and stepping with arms raised in classical sevillana style.",
+     "viewpoint": "front",
+     "cannot_infer": "precise foot articulation under the skirt",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 248,
+     "end_s": 270,
+     "topic": "teaching",
+     "observation": "Teacher stands back as music starts, preparing to demonstrate with accompaniment.",
+     "viewpoint": "front",
+     "cannot_infer": "whether students are present off-camera",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "zzgF-D0CO6g",
    "url": "https://www.youtube.com/watch?v=zzgF-D0CO6g",
    "title": "Curso: Aprende a Bailar Sevillanas con Pilar Astola: Introducción y 1º pasos.",
@@ -862,6 +976,6 @@
   "polished": false,
   "file": "episodes/sevillanas.json"
  },
- "fingerprint": "ac5c00f05baf4e33",
- "updated": "2026-12-12"
+ "fingerprint": "f39ef391971bab81",
+ "updated": "2026-12-13"
 }

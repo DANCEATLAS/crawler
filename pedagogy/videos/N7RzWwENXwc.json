@@ -75,6 +75,12 @@
   ],
   "steps_taught": [
    {
+    "name": "Texas Tommy",
+    "counts": "1-2-3&4-5-6-7-8",
+    "description": "The leader and follower step back on 1, 2, then do a triple step on 3&4, then step on 5, 6, 7, 8.; The leader leads the follower into an outside turn, placing his right hand behind her back on count 4",
+    "t": "0:29"
+   },
+   {
     "name": "Texas Tommy Turn",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "An outside turn where the leader places the follower's hand behind her back and unwinds her."
@@ -123,12 +129,19 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Using close-up inserts of hand connections while explaining tactile cues like thumb direction and wrist positioning."
+  "distinctive_method": "Using close-up inserts of hand connections while explaining tactile cues like thumb direction and wrist positioning.",
+  "steps_first_study": [
+   {
+    "name": "Texas Tommy Turn",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "An outside turn where the leader places the follower's hand behind her back and unwinds her."
+   }
+  ]
  },
  "attempts": 1,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-12-12T03:55:54Z",
+  "asked_at": "2026-12-13T02:21:23Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -139,21 +152,47 @@
    {
     "teaches_steps": true,
     "counts_aloud": true,
+    "counting": "1-2-3-and-4-5-6-7-and-8",
+    "steps": [
+     {
+      "t": "0:29",
+      "name": "Texas Tommy",
+      "counts": "1-2-3 and 4-5-6-7 and 8",
+      "feet": "Leader and follower step through the 8-count basic footwork",
+      "body": "Leader leads the follower in an outside turn, placing follower's hand behind her back"
+     }
+    ],
+    "pattern": "8-count basic pattern with an outside turn placing the follower's hand behind her back",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
     "counting": "1-2-3&4-5-6-7-8",
     "steps": [
      {
       "t": "0:29",
       "name": "Texas Tommy",
       "counts": "1-2-3&4-5-6-7-8",
-      "feet": "The leader and follower perform a basic swing step, with the leader stepping back on 1, forward on 2, and a triple step on 3&4, then a step on 5, 6, 7, 8.",
-      "body": "The leader places their right hand on the follower's back, then leads the follower into an outside turn, with the leader's hand on the follower's back, then rel"
+      "feet": "The leader and follower step back on 1, 2, then do a triple step on 3&4, then step on 5, 6, 7, 8.",
+      "body": "The leader leads the follower into an outside turn, placing his right hand behind her back on count 4, then releasing it on count 6."
+     },
+     {
+      "t": "1:53",
+      "name": "Texas Tommy",
+      "counts": "1-2-3&4-5-6-7-8",
+      "feet": "The leader and follower step back on 1, 2, then do a triple step on 3&4, then step on 5, 6, 7, 8.",
+      "body": "The leader leads the follower into an outside turn, placing his right hand behind her back on count 4, then releasing it on count 6."
      }
     ],
     "pattern": "The Texas Tommy is an outside turn that repeats as part of the swing dance pattern.",
-    "cannot_tell": "The exact footwork for the 5-6-7-8 counts is not clearly visible as the camera angle changes.",
+    "cannot_tell": "The video is in black and white for the first few seconds, then in color. The feet are sometimes out of frame.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
-  "status": "one_reading"
+  "status": "ok",
+  "likeness": 1.0,
+  "agree": "one_step"
  }
 }

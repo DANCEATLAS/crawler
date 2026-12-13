@@ -412,7 +412,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -422,21 +422,97 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "posture": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "G-lIQvkaiPY",
+   "url": "https://www.youtube.com/watch?v=G-lIQvkaiPY",
+   "title": "Adowa dance classes",
+   "channel": "Prince Agyenim Boateng ",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher stands in front of students ready to begin"
+    },
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "breakdown",
+     "note": "Teacher counts and demonstrates steps with students following"
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "slow_practice",
+     "note": "Practicing steps at a measured tempo"
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "other",
+     "note": "Teacher gives advice on smiling and dancing"
+    }
+   ],
+   "steps": [
+    {
+     "name": "basic adowa step",
+     "counts": "1-2-3",
+     "description": "Foot and body movement while turning to the side"
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "turn to your right side",
+    "you have to smile"
+   ],
+   "common_mistakes": [
+    "not smiling",
+    "just doing movements without dancing"
+   ],
+   "teacher_style": "The instructor leads the group through structured dance movements, frequently counting aloud and demonstrating the steps in front of the participants. He gives explicit performance notes regarding facial expression and posture during the dance practice.",
+   "distinctive_method": "Emphasizing facial expression and character performance alongside technical footwork steps.",
+   "what_works": [
+    "clear counting and repetition",
+    "teacher demonstrating alongside students"
+   ],
+   "what_hinders": [
+    "ambient noise from drums and room acoustics"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "teaching",
+     "observation": "Instructor stands facing students while counting out loud",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact foot placement details due to distance",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "sBPomwXuK7c",
@@ -492,11 +568,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": true,
   "file": "episodes/adowa.json"
  },
- "fingerprint": "16666fed4ce236de",
- "updated": "2026-12-04"
+ "fingerprint": "335a70fb1f777dc2",
+ "updated": "2026-12-13"
 }

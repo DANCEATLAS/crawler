@@ -1,13 +1,101 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Flag any instance where feet or legs cross during footwork, as crossing feet violates sacred convention.",
+          "source": "https://en.wikipedia.org/wiki/Ring_shout"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Counterclockwise parallel shuffle maintaining bent knees without crossing feet.",
+          "source": "https://en.wikipedia.org/wiki/Ring_shout"
+        },
+        {
+          "description": "Right heel fundamental beat stomp coordinated with stick-beating timekeeper.",
+          "source": "https://en.wikipedia.org/wiki/Ring_shout"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group counterclockwise circle with a lead songster calling lines and a central sticker pounding the rhythm.",
+          "source": "https://en.wikipedia.org/wiki/Ring_shout"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Rhythmic hand-clapping to accent the chant; arms held extended for balance or kept pressed close to the body.",
+      "difficulty": "intermediate",
+      "footwork": "Subdued stepping, hopping, foot-patting, and a continuous sliding shuffle on the floor where right heels pound the fundamental beat. Feet and legs must never cross.",
+      "formation_and_space": "Counterclockwise circular formation, moving continuously around a room, praise house floor, or central group.",
+      "hips_and_torso": "Subtle jerking movements in the torso that anchor the rhythm, accompanied by occasional shoulder movements.",
+      "levels_and_jumps": "Low grounded level with bent knees; occasional ecstatic leaps into the air when spirit possession occurs.",
+      "partnering": "None; individual participation within a collective circular group.",
+      "posture": "Knees bent, torso slightly inclined, arms held out for balance or pressed against the sides, with subtle jerking motions in the body.",
+      "signature_moves": [
+        {
+          "description": "Continuous sliding footwork moving to the left without lifting feet high or crossing legs.",
+          "name": "Counterclockwise Shuffle"
+        },
+        {
+          "description": "Striking the right heel hard against the wooden floor to mark the primary rhythmic beat.",
+          "name": "Heel Pounding"
+        },
+        {
+          "description": "Rhythmic pounding of a wooden stick onto the floor by a central timekeeper.",
+          "name": "Stick Beating"
+        }
+      ],
+      "tempo_feel": "Gradual buildup from a steady, deliberate shuffle to an accelerating, high-intensity rhythmic frenzy.",
+      "what_to_avoid": "Never cross your feet or legs during the shuffle; avoid dancing clockwise; do not treat the ritual as secular entertainment."
+    },
+    "music_profile": {
+      "instruments": [
+        "wooden stick",
+        "hand claps",
+        "foot stomps",
+        "vocal chant"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "ecstatic",
+        "sacred",
+        "repercussive",
+        "communal",
+        "intense"
+      ],
+      "musical_form": "Iterative call-and-response chant with continuous rhythmic acceleration",
+      "reference_recordings": [
+        {
+          "artist": "Austin Coleman and Joe Washington",
+          "title": "Run Old Jeremiah"
+        }
+      ],
+      "rhythm_pattern": "Fundamental beat stamped by the right heel, syncopated handclaps, and steady stick-beating on a wooden floor",
+      "sound_description": "Percussive floor-beating from a wooden stick accompanied by thudding right heels, layered syncopated hand clapping, and repetitive call-and-response vocal chants that build from a slow pulse to ecstatic intensity.",
+      "tempo_bpm": "Starts slow and gradually accelerates in intensity over extended periods",
+      "vocal_style": "Call-and-response vocal shouting led by a songster"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Assume a stance with knees bent and arms extended for balance or held near sides.",
+        "Begin shuffling feet smoothly without lifting soles high or crossing one foot over the other.",
+        "Step side-to-side or step-shuffle continuously in a counterclockwise circle path.",
+        "Pound the right heel against the wooden floor to mark the fundamental rhythm while clapping hands on accented beats."
+      ],
+      "formation": "Counterclockwise circle moving around a central space or central participants.",
+      "level_notes": "Beginners must maintain a continuous counterclockwise shuffle with bent knees while strictly keeping feet parallel without crossing legs.",
+      "rhythm": "Polyrhythms created by foot shuffling, right heel stomps on the fundamental beat, hand claps on syncopated accents, and a wooden stick beating the floor."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d7a452fc6871eebd7c47ecb3846151a0f2138411d8af8d7fcbf98181379f3feb",
+  "fingerprint": "e8f7ebd41f46e731266e53092cc7a4fa4b82b49037118ca83060e4491ca3e51f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +103,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +119,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What archival or contemporary video footage exists showing authentic McIntosh County Shouters footwork to calibrate computer vision tracking models? Evidence needed: Smithsonian Folkways documentary video archives of McIntosh County Ring Shouters."
     ]
   },
   "id": "atlas:ring-shout",
@@ -45,8 +131,18 @@
   ],
   "music_options": [],
   "name": "Ring shout",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "b38562bb776e8e4d",
+      "next_evidence": "Smithsonian Folkways documentary video archives of McIntosh County Ring Shouters.",
+      "question": "What archival or contemporary video footage exists showing authentic McIntosh County Shouters footwork to calibrate computer vision tracking models?",
+      "source": "https://en.wikipedia.org/wiki/Ring_shout",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure motion analysis correctly identifies non-crossing shuffle footwork."
+    }
+  ],
+  "research_file": "research_results/ring-shout.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +154,9 @@
   "slug": "ring-shout",
   "sources": [
     "https://en.wikipedia.org/wiki/Ring_shout",
-    "Source: Ring shout on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Ring_shout"
+    "https://www.wikidata.org/wiki/Q7334818",
+    "https://es.wikipedia.org/wiki/Ring_shout"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -119,5 +119,45 @@
   ],
   "distinctive_method": "Using imaginary physical states like ash pillars and unblinking glass ball eyes to constrain movement quality."
  },
- "attempts": 1
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-13T02:22:19Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "the teacher only explains concepts and demonstrates movement without breaking it down into counted steps",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:12",
+      "name": "Ash Walk",
+      "counts": "",
+      "feet": "The feet are placed on the ground softly, heels do not lift up, as if walking on grass or rice plants.",
+      "body": "The body is kept in a neutral alignment, with the arms held in a specific, static position, and the movement is slow and deliberate."
+     }
+    ],
+    "pattern": "The Ash Walk is a slow, continuous movement forward, maintaining a neutral alignment and a specific, static arm position.",
+    "cannot_tell": "The video does not provide specific counts for the steps, and the teacher does not count aloud.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
 }

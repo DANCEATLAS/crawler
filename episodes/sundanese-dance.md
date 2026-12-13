@@ -1,8 +1,8 @@
 # Sundanese dance — episode pack
 
-*Status: draft · built 2026-12-12 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-13 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Sundanese cultural guide and dance practitioner
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Drum Beat That Breaks All Rules
 NARRATION: This is Sundanese dance. Late 16th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (WPF1D8Hy8rU)
 ON SCREEN: Title card: Sundanese dance · Indonesia · Late 16th century to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: Referred to as ngibing, Sundanese dance is typically performed between male and female couples with cheerful, dynamic, and expressive flowing movements that sync with the kendang beat.
 NARRATION: Popular styles include Jaipongan (solo, group, or couple formats), Merak (peafowl mimicry), and dances incorporating Pencak Silat martial arts movements or comical Reog routines.
 NARRATION: Watch for Merak peafowl mimicry, Ngibing social dance.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (WPF1D8Hy8rU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: performed solo, in groups of female dancers, or between male and female couples
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -296,7 +296,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'WPF1D8Hy8rU', 'checked_by_vision_model': True, 'title': 'Learning Sundanese Dance – Bajidor Kahot Practice (Full Mirror View)'}
 Images: 7 licensed — Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Gunawan Kartapranata / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Haridi123 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Gamelan degung instruments, Peafowl-inspired Merak costumes, A vibrant village wedding celebration
@@ -306,9 +306,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 59 tutorial(s) of the ritual-sacred family studied · videos studied: 59
+Source: 61 tutorial(s) of the ritual-sacred family studied · videos studied: 61
 Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
 Cues: uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
 
 Sources (2): https://en.wikipedia.org/wiki/Sundanese_dances; https://www.wikidata.org/wiki/Q7639201

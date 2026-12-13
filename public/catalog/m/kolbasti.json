@@ -5,15 +5,15 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 1,
   "one_witness": 7,
-  "missing": 22
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -60,7 +60,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Temel Figür 1",
@@ -79,9 +79,22 @@
      "counts": "1-2",
      "teacher": "Folklor Kültür ve Sanat",
      "lesson": "0uMNHXTAgCA"
+    },
+    {
+     "step": "Basic Step",
+     "counts": "1-2-3-4",
+     "teacher": "Coach Jan Green",
+     "lesson": "ZUudSbf69gQ"
+    },
+    {
+     "step": "Hop Step",
+     "counts": "1-2-3-4",
+     "teacher": "Coach Jan Green",
+     "lesson": "ZUudSbf69gQ"
     }
    ],
    "witnesses": [
+    "the teacher Coach Jan Green, in a filmed lesson",
     "the teacher Folklor Kültür ve Sanat, in a filmed lesson"
    ]
   },
@@ -141,6 +154,10 @@
    "state": "one witness",
    "value": [
     {
+     "call": "Keep it moving",
+     "teachers": 1
+    },
+    {
      "call": "Çift",
      "teachers": 1
     }
@@ -153,7 +170,16 @@
    "state": "missing"
   },
   "what_goes_wrong_with_the_music": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "says": "Not maintaining a consistent rhythm",
+     "teacher": "Coach Jan Green"
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   }
  },
  "judgement": {
@@ -171,5 +197,5 @@
   "the_tradition_is_named": "Turkey, Trabzon",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }

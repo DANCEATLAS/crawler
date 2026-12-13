@@ -1,13 +1,94 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex acrobatic rotations",
+          "Bawdy lyrics"
+        ],
+        "counts": "Simple 1-2-3-4 counts",
+        "duration_minutes": "2",
+        "game_version": "A 'call and response' game where children sing the refrain and then try to copy a 'leader' dancer's jump."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep squats",
+          "Rapid spins",
+          "Jumps"
+        ],
+        "counts": "1, 2, 3, 4 for stomping",
+        "seated_version": "Perform the rhythmic stomping and arm movements while seated to avoid knee strain from squats.",
+        "standing_version": "Focus on the vocal chastushkas and light stepping without the deep squat-kicks.",
+        "tempo_and_range": "Reduce tempo by 50% and limit rotations to half-turns."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "Stomping and squat-kicks (prisyadka)",
+      "formation_and_space": "Improvised solo or group space; scenic versions use stage formations",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Frequent jumps and low-level squatting",
+      "partnering": "not described in sources",
+      "posture": "Upright but dynamic, ready for rapid level changes",
+      "signature_moves": [
+        {
+          "description": "Traditional Russian squatting and kicking movements",
+          "name": "Prisyadka"
+        },
+        {
+          "description": "Rapid spins performed during instrumental breaks",
+          "name": "Rotations"
+        }
+      ],
+      "tempo_feel": "Frenetic and high-energy",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Balalaika",
+        "Garmon"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "frenetic",
+        "humorous",
+        "spirited",
+        "energetic"
+      ],
+      "musical_form": "Alternation of vocal verses and instrumental dance breaks",
+      "reference_recordings": [
+        {
+          "artist": "P. Chesnokov",
+          "title": "Barynya"
+        }
+      ],
+      "rhythm_pattern": "Driving, percussive folk beat",
+      "sound_description": "A fast-paced folk sound dominated by the bright, percussive strumming of the balalaika and the bellows-driven melody of the garmon, punctuated by rhythmic vocal shouting.",
+      "tempo_bpm": "Fast",
+      "vocal_style": "Chastushkas (humorous, often lewd verses)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stomping in rhythm with the balalaika",
+        "Alternating between singing chastushka verses and dancing",
+        "Executing the prisyadka (squat-kick)",
+        "Rapid rotations and jumps during the instrumental breaks"
+      ],
+      "formation": "Originally improvised; scenic versions use ensemble formations",
+      "level_notes": "Requires significant leg strength for squatting and high cardiovascular endurance.",
+      "rhythm": "Fast, driving tempo"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ced5f7fb3167aa448bbebfb9cb354aa5b1fad14c56522bc7bc582cd2a533d9e3",
+  "fingerprint": "bc2dbb84a9a8b8580a4beb0fa1138d3df1bebed0d83ab04c68ac2a7c56dd670f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +96,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: what_to_avoid",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific rhythmic variations between the Russian and Belarusian versions of the dance? Evidence needed: https://www.wikidata.org/wiki/Q4866032"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +114,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific arm positions used by male vs. female dancers during the prisyadka? Evidence needed: https://en.wikipedia.org/wiki/Barynya"
     ]
   },
   "id": "atlas:barynya",
@@ -45,8 +126,27 @@
   ],
   "music_options": [],
   "name": "Barynya",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3b7e5942b39da4f5",
+      "next_evidence": "https://en.wikipedia.org/wiki/Barynya",
+      "question": "What are the specific arm positions used by male vs. female dancers during the prisyadka?",
+      "source": "https://en.wikipedia.org/wiki/Barynya",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe leg movements but omit the upper body, which is essential for balance and style in teaching."
+    },
+    {
+      "domain": "research",
+      "id": "bbf82293e1c2259b",
+      "next_evidence": "https://www.wikidata.org/wiki/Q4866032",
+      "question": "Are there specific rhythmic variations between the Russian and Belarusian versions of the dance?",
+      "source": "https://www.wikidata.org/wiki/Q4866032",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish regional styles for a more accurate global encyclopedia entry."
+    }
+  ],
+  "research_file": "research_results/barynya.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +158,7 @@
   "slug": "barynya",
   "sources": [
     "https://en.wikipedia.org/wiki/Barynya",
-    "Source: Barynya on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Barynya"
+    "https://www.wikidata.org/wiki/Q4866032"
   ],
   "state": "researching",
   "video_evidence": []

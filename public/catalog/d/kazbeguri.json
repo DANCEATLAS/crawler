@@ -1,0 +1,506 @@
+{
+ "contract": "da_dance_v1",
+ "slug": "kazbeguri",
+ "name": "Kazbeguri",
+ "state": "building",
+ "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "countries": [
+  "GE"
+ ],
+ "card": {
+  "slug": "kazbeguri",
+  "name": "Kazbeguri",
+  "country": "Georgia",
+  "country_code": "GE",
+  "region": "Europe",
+  "family": "folk-circle",
+  "flag_emoji": "🇬🇪",
+  "era": "Pre-Christian roots, preserved into the modern era",
+  "tagline": "Vigorous male mountain footwork depicting the harsh Caucasus climate.",
+  "profile": "Kazbeguri is a traditional mountain dance from the Kazbegi Municipality in the Caucasus range of northern Georgia. Performed predominantly by men dressed entirely in black shirts, trousers, headgear, and boots, the dance expresses the austere and freezing climate of the high peaks. The choreography relies on physical vigor, strict discipline of form, and heavy foot stomping. Music accompanying the dance traditionally features indigenous instruments including bagpipes, the panduri lute, the changi harp, and drums.",
+  "insight": "Originating in the Caucasus Mountains of Kazbegi, male dancers clad entirely in black portray the freezing alpine climate through strict posture, forceful movements, and percussive foot stomping.",
+  "aliases": [
+   "Kazbegouri",
+   "ყაზბეგური"
+  ],
+  "related": [
+   "Khorumi",
+   "Kartuli",
+   "Mtiuluri",
+   "Khevsuruli",
+   "Acharuli"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Georgian_dance",
+   "https://www.wikidata.org/wiki/Q3647082",
+   "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Georgian_dance",
+  "wikidata_qid": "Q3647082",
+  "unesco": false,
+  "tier": "content_ready",
+  "publish_gate": "publish",
+  "_is_sacred": false,
+  "is_sacred": false,
+  "updated_at": "2026-12-13",
+  "origin": "pipeline",
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-13T01:30:50Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Kazbeguri originated in the rugged territory of the Kazbegi Municipality, nestled high within the Caucasus Mountains of northern Georgia. Shaped directly by the mountainous landscape, the dance was created as an artistic physical portrayal of the cold, uncompromising mountain climate. Dancers embody this harsh reality through intense discipline, strict bodily posture, and energetic execution.\n\nThe dance is performed mainly by male dancers who project both physical power and austere restraint. Rather than portraying light social flirtation or courtly romance, Kazbeguri channels the endurance demanded of mountain communities. Footwork is defined by decisive, rhythmic foot stomping, driving the energy of the ensemble across the floor while maintaining precise control.\n\nTraditional male attire reinforces the severe mountain atmosphere. The performers wear long black-coloured shirts, matching black trousers, black leather boots, and black headgear. In the broader tradition of Georgian male dance wear, boots are tailored to permit precise foot strikes and demanding toe positions, complementing the dark, uniform silhouettes that mirror the rocky mountain peaks.\n\nThe dance is sustained by traditional Georgian instrumentation. Accompaniment centers on a dynamic balance of winds, strings, and percussion: the regional bagpipes provide an unrelenting harmonic drone and driving melodic line, while the panduri (a three-stringed fretted lute), the changi harp, and drums (such as the double-headed doli played by hand) punctuate the stomping footfalls with resonant, driving rhythms.\n\nCarried onto stages across five continents by historic companies such as the Sukhishvili Georgian National Ballet—established in 1945 by Iliko Sukhishvili and Nino Ramishvili—and the Erisioni Ensemble, Kazbeguri remains a vital representative of highland Georgian expressive culture. In the modern era, Georgian choreographers and diaspora communities continue to teach and preserve its strict aesthetic.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Georgian_dance_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Georgian_dance_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 952,
+    "height": 432,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "George Kvizhinadze from Tbilisi, Georgia / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorgian_dance_7.jpg",
+    "description": "Georgian folk dance"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Georgian_Folk_Dance_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Georgian_Folk_Dance_1.JPG/1280px-Georgian_Folk_Dance_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3153,
+    "height": 2102,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Alsandro / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorgian_Folk_Dance_1.JPG",
+    "description": "Georgian national folk dance, performed by Sukhihsvili Ensemble in New York during their US tour, Fall 2007."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Georgian_folk_dance_Simdi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Georgian_folk_dance_Simdi.JPG/1280px-Georgian_folk_dance_Simdi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3296,
+    "height": 2102,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "Alsandro / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorgian_folk_dance_Simdi.JPG",
+    "description": "Georgian Folk dance \"Simdi\" (Ossetian Folk dance \"Simd\"), performed by Sukhishvili Ensemble"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mtiuluri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mtiuluri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 877,
+    "height": 873,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "GeorgianFolk / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMtiuluri.jpg",
+    "description": "Georgian Folk Dance, mtiuluri, mountain dance of Georgia."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Qartuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/13/Qartuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 877,
+    "height": 767,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution": "GeorgianFolk / Wikimedia Commons / CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AQartuli.jpg",
+    "description": "Georgian Folk Dance, Qartuli or kartuli"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sukhishvili_dancers_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sukhishvili_dancers_1.jpg/1280px-Sukhishvili_dancers_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3945,
+    "height": 2634,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Rob Hurson / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASukhishvili_dancers_1.jpg",
+    "description": "Unfortunately I couldn't really stop to watch these guys. We were accompanied by a 1½ year old, so I could only fire off a couple of shots as we walked past."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Batumi_-_Georgian_Folklore_Dance_-_Adjaruli_%285024683805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Batumi_-_Georgian_Folklore_Dance_-_Adjaruli_%285024683805%29.jpg/1280px-Batumi_-_Georgian_Folklore_Dance_-_Adjaruli_%285024683805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1745,
+    "height": 1313,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "tomislav medak / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABatumi_-_Georgian_Folklore_Dance_-_Adjaruli_%285024683805%29.jpg",
+    "description": "Batumi - Georgian Folklore Dance - Adjaruli"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Georgian_Dancers_%2814632845282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Georgian_Dancers_%2814632845282%29.jpg/1280px-Georgian_Dancers_%2814632845282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4080,
+    "height": 3264,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "attribution": "Jesse Gudí / Wikimedia Commons / CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorgian_Dancers_%2814632845282%29.jpg",
+    "description": "Georgian Dancers"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
+  "related_slugs": [
+   "khorumi",
+   "kartuli",
+   "mtiuluri",
+   "khevsuruli",
+   "acharuli"
+  ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Kazbeguri originated in the Kazbegi Municipality situated in the Caucasus Mountains of northern Georgia. As with many Georgian folk traditions, its movements draw from the environmental realities of alpine life, created specifically to portray the cold and rough climate of the mountain ranges through controlled, rigorous movement.",
+   "how_it_is_danced": "The dance is performed primarily by men. Movement is defined by vigor, physical strictness, and powerful rhythmic foot stomping that echoes the rugged terrain. Dancers maintain firm, disciplined upper-body carriage while executing energetic sequences on their feet.",
+   "music_and_instruments": "Accompaniment for Kazbeguri relies on a traditional Georgian ensemble. Core instruments documented for the dance include the bagpipes, panduri (three-stringed fretted lute), changi (traditional Georgian harp), and drums (such as the doli).",
+   "costume_and_setting": "Performers wear an all-black ensemble consisting of long black-coloured shirts, black trousers, black headgear, and pairs of black boots. The austere, dark visual presentation emphasizes the severe alpine character of the dance.",
+   "occasions_and_meaning": "Kazbeguri carries the symbolic and aesthetic meaning of endurance against a rough mountain environment. It portrays the biting cold, isolation, and ruggedness of the Caucasus highlands through communal male solidarity and rigorous discipline.",
+   "notable_figures": "The broad staging and international projection of Georgian folk dances, including the mountain repertoire, were popularized by Iliko Sukhishvili and Nino Ramishvili, founders of the Sukhishvili Georgian National Ballet in 1945.",
+   "regional_variants": "Kazbeguri specifically represents the traditions of Kazbegi in the northern Caucasus region of Georgia, standing distinct from neighbouring highland dances like Khevsuruli and Mtiuluri or western lowland war dances like Khorumi.",
+   "lineage": "Part of the ancient lineage of Georgian folk dancing, which traces to pre-Christian ritual practices documented in archaeological finds like those of Trialeti and Armatsikhe, later refined through medieval court patronage and 20th-century national stage choreographies."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Upright, strict postural setup with shoulders set and core braced",
+    "Rhythmic, percussive downward foot stomps onto the flat or ball of the foot",
+    "Dynamic directional changes driven by vigorous, synchronized pacing"
+   ],
+   "rhythm": "not described in sources",
+   "formation": "not described in sources",
+   "level_notes": "Demands strong cardiovascular endurance, leg strength for heavy stomping, and firm postural discipline."
+  },
+  "claims": [
+   {
+    "text": "Kazbeguri originated in the Kazbegi Municipality located in the Caucasus Mountains of Georgia.",
+    "source": "https://en.wikipedia.org/wiki/Georgian_dance"
+   },
+   {
+    "text": "The dance was created to portray the rough and cold climate of the mountains through strictness, vigor, and stomping.",
+    "source": "https://en.wikipedia.org/wiki/Georgian_dance"
+   },
+   {
+    "text": "Kazbeguri is primarily performed by male dancers.",
+    "source": "https://en.wikipedia.org/wiki/Georgian_dance"
+   },
+   {
+    "text": "The costumes worn in Kazbeguri consist of long black shirts, black trousers, black boots, and black headgear.",
+    "source": "https://en.wikipedia.org/wiki/Georgian_dance"
+   },
+   {
+    "text": "Instruments accompanying Kazbeguri include bagpipes, panduri, a changi, and drums.",
+    "source": "https://en.wikipedia.org/wiki/Georgian_dance"
+   },
+   {
+    "text": "In the French tradition documentation, Kazbeguri is recorded as a dance of the Kazbegi mountain region performed by men with vigorous and rigorous gestures in a cold atmosphere.",
+    "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne"
+   },
+   {
+    "text": "The Georgian National Ballet was founded in 1945 by Iliko Sukhishvili and Nino Ramishvili, popularizing Georgian dance internationally.",
+    "source": "https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Georgian dance 7.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Georgian_dance_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Georgian_dance_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 952,
+    "height": 432,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "George Kvizhinadze from Tbilisi, Georgia",
+    "description": "Georgian folk dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorgian_dance_7.jpg",
+    "attribution": "George Kvizhinadze from Tbilisi, Georgia / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Georgian Folk Dance 1.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Georgian_Folk_Dance_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Georgian_Folk_Dance_1.JPG/1280px-Georgian_Folk_Dance_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3153,
+    "height": 2102,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Alsandro",
+    "description": "Georgian national folk dance, performed by Sukhihsvili Ensemble in New York during their US tour, Fall 2007.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorgian_Folk_Dance_1.JPG",
+    "attribution": "Alsandro / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Georgian folk dance Simdi.JPG",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Georgian_folk_dance_Simdi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Georgian_folk_dance_Simdi.JPG/1280px-Georgian_folk_dance_Simdi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3296,
+    "height": 2102,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Alsandro",
+    "description": "Georgian Folk dance \"Simdi\" (Ossetian Folk dance \"Simd\"), performed by Sukhishvili Ensemble",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorgian_folk_dance_Simdi.JPG",
+    "attribution": "Alsandro / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Mtiuluri.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mtiuluri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mtiuluri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 877,
+    "height": 873,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "GeorgianFolk",
+    "description": "Georgian Folk Dance, mtiuluri, mountain dance of Georgia.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMtiuluri.jpg",
+    "attribution": "GeorgianFolk / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Qartuli.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Qartuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/13/Qartuli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 877,
+    "height": 767,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "GeorgianFolk",
+    "description": "Georgian Folk Dance, Qartuli or kartuli",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AQartuli.jpg",
+    "attribution": "GeorgianFolk / Wikimedia Commons / CC BY-SA 3.0"
+   },
+   {
+    "title": "File:Sukhishvili dancers 1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sukhishvili_dancers_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Sukhishvili_dancers_1.jpg/1280px-Sukhishvili_dancers_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 3945,
+    "height": 2634,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Rob Hurson",
+    "description": "Unfortunately I couldn't really stop to watch these guys. We were accompanied by a 1½ year old, so I could only fire off a couple of shots as we walked past.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASukhishvili_dancers_1.jpg",
+    "attribution": "Rob Hurson / Wikimedia Commons / CC BY-SA 2.0"
+   },
+   {
+    "title": "File:Batumi - Georgian Folklore Dance - Adjaruli (5024683805).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Batumi_-_Georgian_Folklore_Dance_-_Adjaruli_%285024683805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Batumi_-_Georgian_Folklore_Dance_-_Adjaruli_%285024683805%29.jpg/1280px-Batumi_-_Georgian_Folklore_Dance_-_Adjaruli_%285024683805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1745,
+    "height": 1313,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "tomislav medak",
+    "description": "Batumi - Georgian Folklore Dance - Adjaruli",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABatumi_-_Georgian_Folklore_Dance_-_Adjaruli_%285024683805%29.jpg",
+    "attribution": "tomislav medak / Wikimedia Commons / CC BY 2.0"
+   },
+   {
+    "title": "File:Georgian Dancers (14632845282).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Georgian_Dancers_%2814632845282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Georgian_Dancers_%2814632845282%29.jpg/1280px-Georgian_Dancers_%2814632845282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4080,
+    "height": 3264,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Jesse Gudí",
+    "description": "Georgian Dancers",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGeorgian_Dancers_%2814632845282%29.jpg",
+    "attribution": "Jesse Gudí / Wikimedia Commons / CC BY-SA 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific meter and tempo (BPM) for Kazbeguri are not detailed in the sources.",
+   "Precise count-by-count choreographic formations and step terminology are not recorded in the sources."
+  ],
+  "confidence": 0.85,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "bagpipes",
+    "panduri",
+    "changi",
+    "drums"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "austere",
+    "vigorous",
+    "severe",
+    "rhythmic",
+    "cold"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A driving, acoustic mountain texture anchored by the percussive pulse of drums and the rhythmic strumming of the panduri lute and changi harp, underneath the piercing, continuous melodic drive of traditional bagpipes."
+  },
+  "movement_profile": {
+   "posture": "Strict, disciplined upper body with firm alignment, communicating physical strength and severity.",
+   "footwork": "Vigorous, percussive foot stomping executed in black boots.",
+   "arms_and_hands": "not described in sources",
+   "hips_and_torso": "Controlled, upright, and held with strict discipline.",
+   "formation_and_space": "not described in sources",
+   "partnering": "Performed predominantly by groups of men; non-partnered communal male movement.",
+   "tempo_feel": "Vigorous, strict, and relentless.",
+   "signature_moves": [
+    {
+     "name": "Foot Stomping",
+     "description": "Forceful, percussive strikes into the floor imitating the rugged, cold alpine terrain."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline."
+  },
+  "episode_brief": {
+   "title_hook": "Rhythms of the Caucasus Peak",
+   "logline": "Step into the frozen heights of Kazbegi where Georgian male dancers translate the harsh Caucasus winter into strict, percussive footwork clad entirely in black.",
+   "beats": [
+    "The snowy peaks of Kazbegi Municipality rise over ancient stone watchtowers.",
+    "A drummer strikes the doli while bagpipes open with a high, sustained drone.",
+    "A line of male dancers in full black chokha-style attire steps into the space.",
+    "Close-up on boots striking the ground in synchronized, rigorous stomps.",
+    "Demonstration of how mountain climate shaped the unyielding, strict carriage of the upper body.",
+    "Ensemble crescendos into rapid rhythmic combinations.",
+    "A closing line freeze reflecting mountain stoicism."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Foundations",
+     "goal": "Master the strict, upright mountain posture and basic downward stomp.",
+     "drills": [
+      "Stand in neutral mountain stance with rigid spine and level eye line",
+      "Single-count heavy downward foot stomps alternating right and left",
+      "Sustained 8-count marching drill maintaining strict upper-body stillness"
+     ]
+    },
+    {
+     "level": "Rhythm and Impact",
+     "goal": "Synchronize vigorous stomping sequences with drum cadences.",
+     "drills": [
+      "Double stomp cadence on alternating feet",
+      "Forward traveling stomp sequence across four counts",
+      "Abrupt halt and freeze drill on the eighth count"
+     ]
+    },
+    {
+     "level": "Ensemble Drive",
+     "goal": "Execute continuous high-vigor stepping while preserving strict physical uniformity.",
+     "drills": [
+      "Continuous rhythmic stomping combinations across 16 counts",
+      "Synchronized line transitions maintaining strict spacing",
+      "Full-speed rehearsal with live percussion and bagpipe drone simulation"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Black leather boots impacting the wooden floor",
+    "Austere monochrome silhouette of all-black headgear and shirts",
+    "Snow-covered Caucasus mountain backgrounds",
+    "Rhythmic resonance of the skin of the doli drum"
+   ],
+   "instructor_persona": "An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains.",
+   "music_cue": "An energetic, driving piece led by highland bagpipes and crisp percussive doli rhythms, accompanied by panduri strumming."
+  },
+  "connections": [
+   {
+    "name": "Khorumi",
+    "relation": "sibling",
+    "note": "A traditional Georgian military dance also defined by male ensemble discipline and percussive power."
+   },
+   {
+    "name": "Kartuli",
+    "relation": "sibling",
+    "note": "The canonical Georgian partner dance contrasting male courtly restraint with female gliding footwork."
+   },
+   {
+    "name": "Khevsuruli",
+    "relation": "same_region",
+    "note": "A neighboring northern mountain dance featuring vigorous athletic competition and sword battles."
+   },
+   {
+    "name": "Mtiuluri",
+    "relation": "same_region",
+    "note": "A Caucasus mountain competition dance featuring knee and toe tricks performed by groups of young men."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture.",
+    "standing_version": "Hold onto a barre or chair back with one hand while executing controlled, low-impact foot stomps on alternate counts.",
+    "tempo_and_range": "Reduce tempo by 30 percent and avoid stamping with jarring force on the joints.",
+    "counts": "Simple 4-count or 8-count regular pulses.",
+    "avoid": [
+     "Jumping or leaping",
+     "Rapid unassisted balance shifts",
+     "Heavy percussive shock on the heel"
+    ]
+   },
+   "children": {
+    "game_version": "Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.",
+    "duration_minutes": "20",
+    "counts": "4-count phrases with an accented stomp on count 1.",
+    "avoid": [
+     "Excessive repetition causing knee fatigue",
+     "Overly complex toe or demi-pointe mechanics"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-13T01:30:50Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 8,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "arms",
+    "label": "arms and hands"
+   },
+   {
+    "key": "formation",
+    "label": "formation and use of space"
+   },
+   {
+    "key": "signature_moves",
+    "label": "two or more signature moves"
+   },
+   {
+    "key": "rhythm",
+    "label": "tempo, meter or the teacher's count"
+   },
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "study_video",
+    "label": "a lesson or performance the machine studied, with timestamps"
+   }
+  ]
+ },
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 4,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/kazbeguri.json"
+ },
+ "fingerprint": "1370c2aa122f268c",
+ "updated": "2026-12-13"
+}

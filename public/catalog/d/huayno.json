@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "huayno",
  "name": "Huayno",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -311,24 +311,192 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:Churi Pakari (16) - Huayno Amanecer.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Churi_Pakari_%2816%29_-_Huayno_Amanecer.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Churi Pakari / Wikimedia Commons / CC BY 3.0",
+    "description": "Danza Tradicional de Origen Peruano, Interpretación Musical del Grupo de Música Andina y Latinoamericana Tierra Mestiza de la ciudad de San Juan de Pasto.  Grupo de Danza Andina Churi Pakari. Lugar: El Sendero - Popayán - Cauca. Abril 6 de 2012.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AChuri_Pakari_%2816%29_-_Huayno_Amanecer.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-12T03:16:38Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "wf_u2LSZBoY",
+   "url": "https://www.youtube.com/watch?v=wf_u2LSZBoY",
+   "title": "Huayno Pasos Básicos",
+   "channel": "FOLCLORE Y TRADICIÓN",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2 / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "Welcomes viewers and introduces the Huayno dance activity"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Teaches the first step: en el sitio (march and side taps)"
+    },
+    {
+     "t": "1:15",
+     "seconds": 75,
+     "segment": "breakdown",
+     "note": "Teaches the second step: right foot forward and back"
+    },
+    {
+     "t": "2:12",
+     "seconds": 132,
+     "segment": "breakdown",
+     "note": "Teaches the third step: advancing and retreating four steps"
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "breakdown",
+     "note": "Teaches the fourth step: cojito using the right foot"
+    },
+    {
+     "t": "3:34",
+     "seconds": 214,
+     "segment": "context",
+     "note": "Explains the song choice about a dog named Leal"
+    },
+    {
+     "t": "3:55",
+     "seconds": 235,
+     "segment": "music_practice",
+     "note": "Practices all four steps to music"
+    },
+    {
+     "t": "5:38",
+     "seconds": 338,
+     "segment": "recap",
+     "note": "Final encouragement and sign-off"
+    }
+   ],
+   "steps": [
+    {
+     "name": "En el sitio",
+     "counts": "1-2",
+     "description": "Marching in place, lifting feet and knees, then kicking feet sideways to alternate sides; Arms swing naturally by the sides",
+     "t": "0:36",
+     "seconds": 36
+    },
+    {
+     "name": "Paso de avance",
+     "counts": "1-2",
+     "description": "Stepping forward and backward with the right foot while the left foot stays in place; Arms holding imaginary partner's hands, moving forward and back",
+     "t": "1:54",
+     "seconds": 114
+    },
+    {
+     "name": "Avance y retroceso",
+     "counts": "1-2-3-4",
+     "description": "Stepping forward 4 steps with right foot starting, then 4 steps backward; Arms relaxed by the sides",
+     "t": "2:38",
+     "seconds": 158
+    },
+    {
+     "name": "Paso de cojito",
+     "counts": "1-2",
+     "description": "Hop-stepping or limping on the right foot in place; Arms relaxed by the sides",
+     "t": "3:19",
+     "seconds": 199
+    }
+   ],
+   "cues": [
+    "marchas marchas marchas",
+    "un dos un dos",
+    "adelante atrás"
+   ],
+   "teacher_style": "The teacher breaks down basic Huayno steps methodically, demonstrating each movement before combining them with music. He maintains an encouraging, instructional tone throughout the lesson.",
+   "distinctive_method": "Uses a narrative preamble about a dog named Leal to introduce the musical accompaniment for the practice routine.",
+   "what_works": [
+    "Clear step-by-step numbering",
+    "Repetition of each exercise before moving on"
+   ],
+   "what_hinders": [
+    "Only demonstrates from a single front angle"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "Instructor marches in place lifting knees and keeping arms close",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 154,
+     "end_s": 165,
+     "topic": "movement",
+     "observation": "Instructor steps side to side mimicking partner hold with arms",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "partner connection dynamics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 238,
+     "end_s": 246,
+     "topic": "movement",
+     "observation": "Instructor steps forward and back counting to four",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "stride length",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 319,
+     "end_s": 328,
+     "topic": "movement",
+     "observation": "Instructor performs single-leg hopping movement in place",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "impact absorption",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 5,
+    "to_s": 485,
+    "asked_on": "2026-12-13",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "cfreGMNQsdk",
@@ -391,6 +559,6 @@
   "polished": false,
   "file": "episodes/huayno.json"
  },
- "fingerprint": "655c0530c36455a7",
- "updated": "2026-12-12"
+ "fingerprint": "68ec26e117a8cd10",
+ "updated": "2026-12-13"
 }

@@ -1,0 +1,446 @@
+{
+ "slug": "dollu-kunitha",
+ "name": "Dollu Kunitha",
+ "pack_version": "e2",
+ "built_at": "2026-12-13T02:48:15Z",
+ "researched_at": "2026-12-13T01:48:57Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative cultural custodian demonstrating authentic Kuruba drumming and rhythm control.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Dollu Kunitha",
+   "Dollina Kunitha",
+   "Drum Dance of Karnataka",
+   "Halu Kuruba drum dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Dollu Kunitha",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Thunder of the Halu Kurubas",
+     "This is Dollu Kunitha. Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (W2ci_cStID8)",
+     "Title card: Dollu Kunitha · India · Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The origin of Dollu Kunitha is rooted in the oral tradition of the Halumatha Purana, also known as the Kuruba Purana.",
+     "According to this sacred narrative, the demon Dolla-asura worshipped Shiva and sought to swallow the deity.",
+     "When Shiva grew inside the demon's body, Dolla-asura pleaded for mercy; Shiva tore through the demon's skin, ending his life."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Dollu Kunitha forms the central activity of village festivals and ritualistic ceremonies across North Karnataka.",
+     "It serves as both a devotional offering to Beereshwara and an expressive oral chronicle of Kuruba genealogical evolution.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Dollu Kunitha - Karnataka Folk Art.webm (https://upload.wikimedia.org/wikipedia/commons/7/7c/Dollu_Kunitha_-_Karnataka_Folk_Art.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers assemble in a troupe of about twelve dancers arranged in a semi-circle around a central leader playing cymbals.",
+     "Guided by the leader's cymbal cues, the group alternates between slow and fast rhythms, performing extremely swift and supple movements while weaving dynamic circular and spatial patterns.",
+     "The performance demands high physical strength, endurance, and muscle power."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (W2ci_cStID8)",
+     "Signature moves — MISSING",
+     "Formation: Semi-circle weaving varied group patterns around a central leader"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The central instrument is the dollu drum, supplemented in song renditions by a miniature hand-held version played with the fingers.",
+     "Accompanying ensemble instruments include the tala, tappadi, trumpets, gong, and flute, which raise the music to a high-pitched tenor while Kuruba Gowda singers perform distinct genealogical songs.",
+     "Listen for the Dollu, Tala, Tappadi, Trumpets.",
+     "A high-pitched vocal line and metallic cymbals set against heavy, resonant drum vibrations, reinforced by trumpets, gongs, and flutes."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Alternating slow and fast percussive rhythms"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers leave the upper body bare and tie a black sheet-rug over a dhooti or sarong around the lower waist.",
+     "In Beereshwara temples, a permanent drum hangs from ceiling hooks by thick cord and is struck during all ritual worship."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Passed down uninterrupted through generations within the Halu Kuruba lineage in Karnataka, particularly in Shimoga and North Karnataka."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Dollu Kunitha is same region of Veeragase: Shared ritual performance landscape in Karnataka folk tradition."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Dollu Kunitha is deeply bound to the worship of Beereshwara and the sacred oral tradition of the Halumatha Purana. Outsiders should respect its ritual temple context and sacred drum tradition."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how the devotees of Beereshwara channel ancient sacred myths through intense drum rhythms and dynamic group movement.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Alternating slow and fast percussive rhythms",
+  "instruments": [
+   "Dollu",
+   "Tala",
+   "Tappadi",
+   "Trumpets",
+   "Gong",
+   "Flute"
+  ],
+  "vocal_style": "High-pitched tenor singing with distinct Kuruba Gowda intonation",
+  "musical_form": "Lead singer with cymbals conducting percussive dynamic changes",
+  "mood": [
+   "vigorous",
+   "devotional",
+   "intense",
+   "percussive"
+  ],
+  "sound_description": "A high-pitched vocal line and metallic cymbals set against heavy, resonant drum vibrations, reinforced by trumpets, gongs, and flutes.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Dollu Kunitha (India). Rhythm pattern: Alternating slow and fast percussive rhythms. Instruments: Dollu, Tala, Tappadi, Trumpets, Gong, Flute. Vocal style: High-pitched tenor singing with distinct Kuruba Gowda intonation. Form: Lead singer with cymbals conducting percussive dynamic changes. Mood: vigorous, devotional, intense, percussive. It should sound like this: A high-pitched vocal line and metallic cymbals set against heavy, resonant drum vibrations, reinforced by trumpets, gongs, and flutes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "W2ci_cStID8",
+   "checked_by_vision_model": true,
+   "title": "dollu kunitha in bangalore  9884436365  #trending"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers leave the upper body bare and tie a black sheet-rug over a dhooti or sarong around the lower waist. In Beereshwara temples, a permanent drum hangs from ceiling hooks by thick cord and is struck during all ritual worship.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMahila_Dollu_Kunita.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADollu-kunitha.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADollu_Kunitha_05.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Mahila_Dollu_Kunita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/74/Mahila_Dollu_Kunita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMahila_Dollu_Kunita.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Dollu-kunitha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Dollu-kunitha.jpg/1280px-Dollu-kunitha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Jackerhack at en.wikipedia / Wikimedia Commons / CC BY-SA 2.5",
+    "license": "CC BY-SA 2.5",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADollu-kunitha.jpg",
+    "description": "Dollu Kunitha performance at the Fireflies Festival of Sacred Music, April 8, 2006. Photograph by Kiran Jonnalagadda (that's me)."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Dollu_Kunitha_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Dollu_Kunitha_05.jpg/1280px-Dollu_Kunitha_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Navaneeth Krishnan S / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADollu_Kunitha_05.jpg",
+    "description": "Dollu Kunitha - drum dance of Karnataka.\nat National folk festival, Thiruvananthapuram, Feb 26, 2017"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Dollu Kunitha - Karnataka Folk Art.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Dollu_Kunitha_-_Karnataka_Folk_Art.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "Santhosh Notagar99 / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "File:Dollu Kunitha - Karnataka Folk Art1.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dollu_Kunitha_-_Karnataka_Folk_Art1.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "Santhosh Notagar99 / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "File:Dollu Kunitha - Karnataka Folk Art3.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Dollu_Kunitha_-_Karnataka_Folk_Art3.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "Santhosh Notagar99 / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "File:Dollu Kunitha - Karnataka Folk Art4.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Dollu_Kunitha_-_Karnataka_Folk_Art4.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "Santhosh Notagar99 / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "File:Dollu Kunitha 5.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dollu_Kunitha_5.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "Santhosh Notagar99 / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "File:Dollu Kunitha 6.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dollu_Kunitha_6.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC0",
+    "attribution": "Santhosh Notagar99 / Wikimedia Commons / CC0"
+   },
+   {
+    "title": "Dollu Kunitha: Drum Dance",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-2280-VHS",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Suspended drum hanging in temple ceiling",
+   "Black sheet-rug bound over dhooti",
+   "Cymbal player in the centre of a semi-circle of drummers"
+  ],
+  "costume_notes": "Dancers leave the upper body bare and tie a black sheet-rug over a dhooti or sarong around the lower waist. In Beereshwara temples, a permanent drum hangs from ceiling hooks by thick cord and is struck during all ritual worship.",
+  "setting_notes": "Dollu Kunitha forms the central activity of village festivals and ritualistic ceremonies across North Karnataka. It serves as both a devotional offering to Beereshwara and an expressive oral chronicle of Kuruba genealogical evolution.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "61 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 61,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "signature moves",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dollu_Kunitha",
+  "https://www.wikidata.org/wiki/Q4357997"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a0f8866f6b0a1bb7948a5cda65a4f7c6e9a260bbe8214ff70f9216d3603e766c",
+ "hero_checked": "pass"
+}

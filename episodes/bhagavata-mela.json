@@ -1,0 +1,378 @@
+{
+ "slug": "bhagavata-mela",
+ "name": "Bhagavata Mela",
+ "pack_version": "e2",
+ "built_at": "2026-12-13T02:48:15Z",
+ "researched_at": "2026-12-13T01:48:30Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative traditional practitioner steeped in Carnatic rhythm and Natya Shastra drama.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bhagavata Mela",
+   "Bhagavata Mela Natakam",
+   "Bhagavatha Mela",
+   "Melattur Bhagavata Mela"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bhagavata Mela",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The All-Night Temple Drama of Melattur",
+     "This is Bhagavata Mela. 16th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (jKBz3qN9xtw)",
+     "Title card: Bhagavata Mela · India · 16th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The origins of Bhagavata Mela are rooted in Kuchipudi, a classical dance-drama art form native to Andhra Pradesh.",
+     "Following the fall of the Vijayanagara Empire after the Battle of Talikota in 1565 and the subsequent destruction of temples across the Deccan, artist families migrated south into the Kaveri delta.",
+     "Tanjore court records document that approximately 500 Kuchipudi artist families arrived in Tamil Nadu, where they were welcomed by the Telugu Hindu king Achuthappa Nayak."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance-drama is produced as an annual religious festival and ritual offering (bhakti) dedicated to Lord Vishnu, particularly celebrating his avatar Narasimha.",
+     "Staged primarily during annual temple festivals in May, the performances act out moral and devotional stories from Hindu epics and the Bhagavata Purana, with 'Prahlada Charitram' serving as the centerpiece of the traditional repertoire.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Bhagavata Mela is performed on Hindu temple grounds or adjacent stages, beginning after dusk and continuing throughout the night.",
+     "The performance structure aligns with the classical treatise Natya Shastra, integrating three distinct components: Nritta (abstract, fast, and rhythmic pure dance), Nritya (slower, expressive dance conveying emotional and spiritual themes), and Natya (a full dramatic play executed by an ensemble).",
+     "Watch for Mudra / Hasta Abhinaya."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (jKBz3qN9xtw)",
+     "Captions name each signature move as it appears",
+     "Formation: Temple yard or stage ensemble arrangement facing the deity and audience."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The music accompanying Bhagavata Mela is grounded in the Carnatic classical tradition, sung in the Telugu language to maintain the underlying narrative text.",
+     "A dedicated musical ensemble provides rhythmic and melodic support from the side of the stage.",
+     "Listen for the mridangam, cymbals, flute, string instruments.",
+     "The pulse is Carnatic tala metric cycles.",
+     "Carnatic vocal recitation in Telugu set against a rhythmic backbone of mridangam and cymbals, enriched by melodic lines from flute, stringed instruments, and harmonium sustain."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Carnatic rhythmic patterns played on mridangam and cymbals"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Bhagavata Mela is traditionally staged outdoors within temple precincts or on open-air platforms directly adjacent to temples.",
+     "The performance area is illuminated for night-long stagings.",
+     "Traditionally, male Brahmin performers donned elaborated costumery, makeup, and jewelry to enact both male deities and female characters (Aharya abhinaya)."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Historical figures critical to the tradition include King Achuthappa Nayak (reigned 1580–1614), who granted land to 500 artist families in Melattur, and composer Narayana Tirtha (c. 1675–1745), who visited Melattur and composed Kuchipudi-style works referencing the village.",
+     "In political history, Abul Hasan Qutb Shah of Golkonda supported Kuchipudi artists in 1678 prior to Mughal Emperor Aurangzeb's 1687 ban on public dance and music.",
+     "Historically, Bhagavata Mela was cultivated across six dedicated Brahmin agrarian villages (agraharams) in Tamil Nadu: Melattur, Saliyamangalam, Tepperumanallur, Uttukadu, Sulamangalam, and Nallur.",
+     "Bhagavata Mela derives its core technique from medieval Kuchipudi traditions of Andhra Pradesh."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bhagavata Mela is parent of Kuchipudi: Bhagavata Mela originated from Kuchipudi artists migrating south from Andhra Pradesh in the 16th century.",
+     "Bhagavata Mela is influence of Bharatanatyam: Modern Bhagavata Mela incorporates dance steps and movement influences from Bharatanatyam."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Traditionally performed as a sacred temple ritual offering to Lord Vishnu. Outsiders and spectators should maintain respect for sacred grounds during all-night temple performances."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how 16th-century Kuchipudi refugees forged a sacred dance-drama tradition in Tamil Nadu that survives in temple courtyards today.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "Carnatic tala metric cycles",
+  "rhythm_pattern": "Carnatic rhythmic patterns played on mridangam and cymbals",
+  "instruments": [
+   "mridangam",
+   "cymbals",
+   "flute",
+   "string instruments",
+   "harmonium"
+  ],
+  "vocal_style": "Carnatic vocal music in Telugu language",
+  "musical_form": "Devotional dance-drama dramatic scoring based on Bhagavata Purana texts",
+  "mood": [
+   "devotional",
+   "sacred",
+   "dramatic",
+   "expressive"
+  ],
+  "sound_description": "Carnatic vocal recitation in Telugu set against a rhythmic backbone of mridangam and cymbals, enriched by melodic lines from flute, stringed instruments, and harmonium sustain.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Bhagavata Mela (India). Meter Carnatic tala metric cycles. Rhythm pattern: Carnatic rhythmic patterns played on mridangam and cymbals. Instruments: mridangam, cymbals, flute, string instruments, harmonium. Vocal style: Carnatic vocal music in Telugu language. Form: Devotional dance-drama dramatic scoring based on Bhagavata Purana texts. Mood: devotional, sacred, dramatic, expressive. It should sound like this: Carnatic vocal recitation in Telugu set against a rhythmic backbone of mridangam and cymbals, enriched by melodic lines from flute, stringed instruments, and harmonium sustain. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "jKBz3qN9xtw",
+   "checked_by_vision_model": true,
+   "title": "Melattur Bhagavata Mela (S.Kumar's Troupe) Prahladan Pravesam & ''Sthamba Stuthi'' by Prahladan."
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Bhagavata Mela is traditionally staged outdoors within temple precincts or on open-air platforms directly adjacent to temples. The performance area is illuminated for night-long stagings. Traditionally, male Brahmin performers donned elaborated costumery, makeup, and jewelry to enact both male deities and female characters (Aharya abhinaya). In modern productions, stage settings, traditional attire, and classical ornaments continue to delineate divine, mortal, and demonic roles.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMelattur_Bhagavata_Mela_2025.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Melattur_Bhagavata_Mela_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Melattur_Bhagavata_Mela_2025.jpg/1280px-Melattur_Bhagavata_Mela_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Nanjil Bala / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMelattur_Bhagavata_Mela_2025.jpg",
+    "description": "Artistes performing at the Bhagavata Mela Natakam on 'Prahalada Charitam' at Melattur, Tanjore."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Gleaming brass cymbals and mridangam drum heads",
+   "Intricate facial makeup and traditional stage costuming",
+   "Temple courtyard illuminated after dusk"
+  ],
+  "costume_notes": "Bhagavata Mela is traditionally staged outdoors within temple precincts or on open-air platforms directly adjacent to temples. The performance area is illuminated for night-long stagings. Traditionally, male Brahmin performers donned elaborated costumery, makeup, and jewelry to enact both male deities and female characters (Aharya abhinaya). In modern productions, stage settings, traditional attire, and classical ornaments continue to delineate divine, mortal, and demonic roles.",
+  "setting_notes": "The dance-drama is produced as an annual religious festival and ritual offering (bhakti) dedicated to Lord Vishnu, particularly celebrating his avatar Narasimha. Staged primarily during annual temple festivals in May, the performances act out moral and devotional stories from Hindu epics and the Bhagavata Purana, with 'Prahlada Charitram' serving as the centerpiece of the traditional repertoire. The performance is viewed not merely as theatrical entertainment but as a sacred communal ritual performed for the well-being of the village.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "61 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 61,
+  "counting": "count the Carnatic tala metric cycles bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop",
+   "1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bhagavata_Mela",
+  "https://www.wikidata.org/wiki/Q15788442",
+  "https://es.wikipedia.org/wiki/Bhagavata_Mela",
+  "https://de.wikipedia.org/wiki/Bhagavata_Mela",
+  "https://it.wikipedia.org/wiki/Bhagavata_Mela"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "b1564d646b17fa31c5b4b7aba44cbb334b981e92662abf23f8286451613f4692",
+ "hero_checked": "pass"
+}

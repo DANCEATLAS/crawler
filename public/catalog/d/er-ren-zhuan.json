@@ -37,6 +37,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Errenzhuan",
   "wikidata_qid": "Q5384765",
   "unesco": false,
+  "hero_video_youtube_id": "MQSWGYDXxKo",
+  "video_stack": [
+   {
+    "youtube_id": "MQSWGYDXxKo",
+    "role": "hero",
+    "title": "《磕儿》｜广场舞音乐｜经典中文歌曲｜Cheers & Chats｜纪伟版｜帅哥跳舞｜韩老弟 子鱼 孟涛｜梦想舞团｜Chinese Dance 特效混剪",
+    "channel": "AlluringAsiaMen",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -96,6 +106,14 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-13T02:07:18Z",
+   "soft_fail": [
+    "named"
+   ]
+  },
   "related_slugs": [
    "yangko"
   ]
@@ -365,6 +383,6 @@
   "polished": false,
   "file": "episodes/er-ren-zhuan.json"
  },
- "fingerprint": "20155a0d3d7c14de",
- "updated": "2026-12-08"
+ "fingerprint": "1cc523d47fd22fe9",
+ "updated": "2026-12-13"
 }

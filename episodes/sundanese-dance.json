@@ -2,7 +2,7 @@
  "slug": "sundanese-dance",
  "name": "Sundanese dance",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:09Z",
+ "built_at": "2026-12-13T02:48:16Z",
  "researched_at": "2026-11-21T18:18:06Z",
  "qc_score": 9.3,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Sundanese dance. Late 16th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (WPF1D8Hy8rU)",
      "Title card: Sundanese dance · Indonesia · Late 16th century to present"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Merak peafowl mimicry, Ngibing social dance."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (WPF1D8Hy8rU)",
      "Captions name each signature move as it appears",
      "Formation: performed solo, in groups of female dancers, or between male and female couples"
     ],
@@ -706,7 +706,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "WPF1D8Hy8rU",
+   "checked_by_vision_model": true,
+   "title": "Learning Sundanese Dance – Bajidor Kahot Practice (Full Mirror View)"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -802,12 +806,12 @@
   ]
  },
  "teaching_formula": {
-  "source": "59 tutorial(s) of the ritual-sacred family studied",
-  "videos_studied": 59,
+  "source": "61 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 61,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
-   "views used by most teachers: front, back, side",
+   "views used by most teachers: front, side, back",
    "tempo progression: slow → half → full",
    "repetitions per step: about 4"
   ],
@@ -829,8 +833,8 @@
   "segment_order": [
    "intro",
    "context",
-   "breakdown",
    "full_demo",
+   "breakdown",
    "slow_practice",
    "follow_along",
    "music_practice",
@@ -842,7 +846,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "posture, arms and hands",
   "two or more connections",
@@ -856,6 +859,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "34615308fbd8aa3c2a5f216702134e5ab84c5d12cbb13a5155de0414976f01ff",
- "hero_checked": null
+ "input_fingerprint": "3170738bedd5a450baa028800b73da5e9a001a8f50007e382cbbf34854f985f8",
+ "hero_checked": "pass"
 }

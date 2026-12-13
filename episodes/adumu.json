@@ -1,0 +1,848 @@
+{
+ "slug": "adumu",
+ "name": "Adumu",
+ "pack_version": "e2",
+ "built_at": "2026-12-13T02:48:05Z",
+ "researched_at": "2026-12-13T01:58:46Z",
+ "qc_score": 9.6,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Adumu",
+   "Enkipaata",
+   "Maasai jumping dance",
+   "Adamu",
+   "Aigus"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Adumu",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The warriors who touch the sky.",
+     "This is Adumu. Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (SzTyn3qxi8s)",
+     "Title card: Adumu · Kenya and Tanzania · Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance is thought to have developed as a training method for Maasai warriors to prepare for combat and hunting.",
+     "Originally used to hone leaping abilities and display stamina, it evolved from a practical exercise into an organized, ritualized dance performed at major cultural events like weddings and religious ceremonies."
+    ],
+    "on_screen": [
+     "Map: Kenya and Tanzania · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Adumu is performed during significant ceremonies such as weddings and the Eunoto rite of passage.",
+     "It represents the strength, agility, and bravery of the warriors, serving as a symbol of Maasai cultural identity and a reminder of ancestral traditions.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Dancers stand in a circle and take turns jumping in the air.",
+     "The primary objective is to jump as high as possible while keeping the body straight and upright.",
+     "It is a competitive performance where warriors are judged on the height of their jumps and the dexterity of their movements.",
+     "Watch for the vertical leap."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (SzTyn3qxi8s)",
+     "Captions name each signature move as it appears",
+     "Formation: Dancers stand in a circle; individuals or small groups move to the center to perform their jumps."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is accompanied by traditional Maasai songs and chants.",
+     "Instruments used include drums, rattles, and horns, which provide the rhythmic and melodic foundation.",
+     "Listen for the drums, rattles, horns.",
+     "The sound is defined by deep, rhythmic vocal chanting from the circle of warriors, punctuated by the sounds of drums and rattles. The pitch and intensity often rise to match the height of the jumps."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic accompaniment provided by drums, rattles, and vocal chanting"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Participants wear traditional shukas, colorful cloths often red, wrapped in a specific way.",
+     "They are adorned with beaded jewelry, including necklaces and earrings made of beads and cowrie shells.",
+     "Warriors also carry spears and shields during the performance."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The dance is practiced by Maasai communities across both Kenya and Tanzania, though specific regional stylistic differences are not detailed in the sources.",
+     "Adumu is closely linked to the Enkipaata and Eunoto ceremonies."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Adumu is parent of Eunoto: The Adumu is a central performance within the larger Eunoto coming-of-age ceremony.",
+     "Adumu is variant of Enkipaata: Sometimes used as an alternative name or related ceremonial context for the jumping dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form a circle with other participants.",
+     "Stand with feet close together, weight on the balls of the feet.",
+     "Count it.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the heart of the savannah, Maasai warriors compete in a gravity-defying display of strength where the highest jump defines a man's status.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the rigid posture",
+   "level": "1",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1. First steps. Today: Master the rigid posture.",
+      "Level: 1. Difficulty of the dance overall: advanced.",
+      "Your instructor: A respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Straight and upright; the body must remain as rigid as possible during the jump.",
+      "Often held at the sides or used to grip spears and shields.",
+      "Torso is kept tense and vertical; no bending at the waist during the leap."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic accompaniment provided by drums, rattles, and vocal chanting.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a circle with other participants.",
+      "Step 2: Stand with feet close together, weight on the balls of the feet.",
+      "Footwork from the sources: Vertical jumping from the balls of the feet; heels should not touch the ground.",
+      "Drill: Practice standing on the balls of the feet with a straight spine."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Keep the torso and legs rigid and upright.",
+      "Step 4: Spring vertically into the air using the calves.",
+      "Drill: Tensing the core and legs while maintaining steady breathing."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid bending the knees excessively or leaning forward; avoid letting the heels strike the ground hard."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant. · For children: A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant.",
+      "For children: A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now master the rigid posture.",
+      "Adumu is performed during significant ceremonies such as weddings and the Eunoto rite of passage.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Develop calf power",
+   "level": "2",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Develop calf power.",
+      "Level: 2. Difficulty of the dance overall: advanced.",
+      "Your instructor: A respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Straight and upright; the body must remain as rigid as possible during the jump.",
+      "Often held at the sides or used to grip spears and shields.",
+      "Torso is kept tense and vertical; no bending at the waist during the leap."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic accompaniment provided by drums, rattles, and vocal chanting.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Land softly on the balls of the feet without letting heels touch the ground.",
+      "Step 2: Maintain a straight posture throughout the flight and landing.",
+      "Drill: Small, repetitive vertical hops without letting heels touch the floor."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The vertical leap: A high, straight-bodied jump performed from a standing start.",
+      "Drill: Maintaining a straight line from head to toe during the hop."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid bending the knees excessively or leaning forward; avoid letting the heels strike the ground hard."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant. · For children: A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant.",
+      "For children: A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Dancers stand in a circle; individuals or small groups move to the center to perform their jumps."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now develop calf power.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "The Full Adumu Leap",
+   "level": "3",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: The Full Adumu Leap.",
+      "Level: 3. Difficulty of the dance overall: advanced.",
+      "Your instructor: A respected Maasai elder or senior warrior who emphasizes discipline, strength, and the connection to ancestral training."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Straight and upright; the body must remain as rigid as possible during the jump.",
+      "Often held at the sides or used to grip spears and shields.",
+      "Torso is kept tense and vertical; no bending at the waist during the leap."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Rhythmic accompaniment provided by drums, rattles, and vocal chanting.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Land softly on the balls of the feet without letting heels touch the ground.",
+      "Step 2: Maintain a straight posture throughout the flight and landing.",
+      "Drill: Explosive vertical jumps from a standing start."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "The vertical leap: A high, straight-bodied jump performed from a standing start.",
+      "Drill: Landing silently and immediately preparing for the next leap."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid bending the knees excessively or leaning forward; avoid letting the heels strike the ground hard."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant. · For children: A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Focus on rhythmic upper body swaying and arm movements while seated, mimicking the pulse of the chant.",
+      "For children: A 'highest jump' contest where children try to touch a suspended ribbon while keeping their bodies straight."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Dancers stand in a circle; individuals or small groups move to the center to perform their jumps."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now perform the full Adumu leap.",
+      "Adumu is closely linked to the Enkipaata and Eunoto ceremonies.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmic accompaniment provided by drums, rattles, and vocal chanting",
+  "instruments": [
+   "Drums",
+   "Rattles",
+   "Horns"
+  ],
+  "vocal_style": "Traditional Maasai songs and chants",
+  "musical_form": "Call and response or communal chanting accompanying the jumping cycles",
+  "mood": [
+   "Energetic",
+   "Competitive",
+   "Rhythmic",
+   "Ceremonial"
+  ],
+  "sound_description": "The sound is defined by deep, rhythmic vocal chanting from the circle of warriors, punctuated by the sounds of drums and rattles. The pitch and intensity often rise to match the height of the jumps.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Adumu (Kenya and Tanzania). Rhythm pattern: Rhythmic accompaniment provided by drums, rattles, and vocal chanting. Instruments: Drums, Rattles, Horns. Vocal style: Traditional Maasai songs and chants. Form: Call and response or communal chanting accompanying the jumping cycles. Mood: Energetic, Competitive, Rhythmic, Ceremonial. It should sound like this: The sound is defined by deep, rhythmic vocal chanting from the circle of warriors, punctuated by the sounds of drums and rattles. The pitch and intensity often rise to match the height of the jumps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "SzTyn3qxi8s",
+   "checked_by_vision_model": false,
+   "title": "Incredible Maasai jumping dance"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Participants wear traditional shukas (colorful cloths, often red) wrapped in a specific way. They are adorned with beaded jewelry, including necklaces and earrings made of beads and cowrie shells. Warriors also carry spears and shields during the performance.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMaasai-Adumu.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AMaasai_2012_05_31_2782_%287522645058%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Maasai-Adumu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Maasai-Adumu.jpg/1280px-Maasai-Adumu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Brutere / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaasai-Adumu.jpg",
+    "description": "Maasai men performing traditional jumping dance (Adumu)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Maasai_2012_05_31_2782_%287522645058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Maasai_2012_05_31_2782_%287522645058%29.jpg/1280px-Maasai_2012_05_31_2782_%287522645058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Harvey Barrison from Massapequa, NY, USA / Wikimedia Commons / CC BY-SA 2.0",
+    "license": "CC BY-SA 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMaasai_2012_05_31_2782_%287522645058%29.jpg",
+    "description": "The warriors perform the traditional adumu dance   /  adumu is a Maa verb meaning \"to jump\""
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Red shuka fabric snapping in the wind",
+   "Intricate white and blue beadwork against dark skin",
+   "Dust rising from the ground upon landing",
+   "The silhouette of a straight-bodied jumper against the horizon"
+  ],
+  "costume_notes": "Participants wear traditional shukas (colorful cloths, often red) wrapped in a specific way. They are adorned with beaded jewelry, including necklaces and earrings made of beads and cowrie shells. Warriors also carry spears and shields during the performance.",
+  "setting_notes": "Adumu is performed during significant ceremonies such as weddings and the Eunoto rite of passage. It represents the strength, agility, and bravery of the warriors, serving as a symbol of Maasai cultural identity and a reminder of ancestral traditions.",
+  "map": {
+   "country": "Kenya and Tanzania",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "294 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 294,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1-2-3-4",
+   "1 2 3 4",
+   "hop back",
+   "1 2 3 4 5 6",
+   "let's go",
+   "putar",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Adumu",
+  "https://www.wikidata.org/wiki/Q64144927",
+  "https://es.wikipedia.org/wiki/Adumu",
+  "https://fr.wikipedia.org/wiki/Adumu",
+  "https://de.wikipedia.org/wiki/Adumu",
+  "https://it.wikipedia.org/wiki/Adumu"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": true,
+ "input_fingerprint": "5affe287d191021fbe4e27317e89baafc5f0b12249cd34bcff1bd00f26ea0782",
+ "hero_checked": null,
+ "polish_kept_scenes": 29
+}

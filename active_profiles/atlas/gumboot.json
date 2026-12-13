@@ -1,13 +1,112 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Excessive force when slapping boots",
+          "Complex fast polyrhythms"
+        ],
+        "counts": "Basic 4-count patterns.",
+        "duration_minutes": "15",
+        "game_version": "Call-and-response rhythm game where children copy pattern slaps made by the leader on their boots."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "High leg lifts",
+          "Heavy impact stomping"
+        ],
+        "counts": "Simple 1-2-3-4 steady pulse.",
+        "seated_version": "Perform hand slaps against thighs and calves while seated in a supportive chair, executing light heel taps on the floor.",
+        "standing_version": "Gentle standing heel taps and thigh slaps while holding onto a balance barre or chair back.",
+        "tempo_and_range": "Reduced tempo (80-90 BPM) with smaller hand motion range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Basic Boot Slap and Heel Stamp sequence.",
+          "source": "https://en.wikipedia.org/wiki/Gumboot_dance"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group line formation with call-and-response dynamic.",
+          "source": "https://de.wikipedia.org/wiki/Gummistiefel-Tanz"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Active hand slaps targeted at the outer calf, inner ankle, thighs, and boots, alternating rapidly between left and right.",
+      "difficulty": "intermediate",
+      "footwork": "Stomping, heel strikes, and weight shifts executing precise syncopated patterns in rubber boots.",
+      "formation_and_space": "Synchronized rows or semicircles with dancers executing spatial turns and line maneuvers.",
+      "hips_and_torso": "Dynamic torso articulation supporting rapid directional hand reach to lower legs.",
+      "levels_and_jumps": "Low to medium grounded levels with occasional explosive low hops to double-slap both boots in mid-air.",
+      "partnering": "Non-contact rhythmic call-and-response between solo leaders and the ensemble line.",
+      "posture": "Upright to slightly forward-bent athletic stance with knees bent to absorb impact and bring the legs within easy reach of hand slaps.",
+      "signature_moves": [
+        {
+          "description": "Striking the outer or inner side of the rubber boot with an open palm to produce a loud popping sound.",
+          "name": "Boot Slap"
+        },
+        {
+          "description": "Heavy grounded heel strike designed to vibrate ankle-attached bells or bottle caps.",
+          "name": "Chain Stamp"
+        }
+      ],
+      "tempo_feel": "Driving, grounded, and percussive.",
+      "what_to_avoid": "Avoid striking knees directly or performing without proper footwear/padding to prevent impact injuries."
+    },
+    "music_profile": {
+      "instruments": [
+        "Idiophones (rubber boots, body slaps)",
+        "Ankle bells / bottle caps",
+        "Acoustic guitar",
+        "Accordion",
+        "Violin"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "percussive",
+        "energetic",
+        "defiant",
+        "rhythmic",
+        "joyful"
+      ],
+      "musical_form": "Sectional call-and-response led by a lead caller, interspersed with percussive break routines.",
+      "reference_recordings": [
+        {
+          "artist": "Janet Topp Fargion and Albert Nene",
+          "title": "Gumboot Guitar: Zulu Street Guitar Music from South Africa"
+        },
+        {
+          "artist": "Paul Simon featuring Boyoyo Boys",
+          "title": "Gumboots"
+        }
+      ],
+      "rhythm_pattern": "Syncopated polyrhythmic stamping combined with off-beat hand slaps and ankle bell accents.",
+      "sound_description": "A sharp, heavy metallic and rubberized acoustic texture created by syncopated open-palm boot slaps, ringing ankle bells, and grounded heel thuds, frequently underlaid by acoustic guitar or vocal harmonies.",
+      "tempo_bpm": "110-130",
+      "vocal_style": "Group call-and-response chants sung in isiZulu, Sesotho, or isiXhosa."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stomp right heel firmly onto the floor to sound the heavy boot rubber.",
+        "Slap the outer right boot calf with the open palm of the right hand.",
+        "Slap the inner left boot ankle with the left hand while standing on the right leg.",
+        "Execute a synchronized double stomp (right-left) to establish a baseline meter."
+      ],
+      "formation": "Linear rows, semicircles, or opposing group lines.",
+      "level_notes": "Beginners focus on clear open-hand slaps against rubber boots and steady foot-stamping rhythm before combining multi-surface body taps.",
+      "rhythm": "Polyrhythmic ground meter, accentuated by synced body slapping and boot stamps."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b8c9af7912a3a7cae56a572c3799ffcc778415c509123274b0e12b169783fcd1",
+  "fingerprint": "344dd74efd290d9d0954eb5180a6a51ebb44a4f509c2364e05de1f9519432fab",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +114,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +130,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific body mechanics differentiate regional variations of Isicathulo boot slapping speed? Evidence needed: High-frame-rate field video of traditional street performance groups."
     ]
   },
   "id": "atlas:gumboot",
@@ -45,8 +142,18 @@
   ],
   "music_options": [],
   "name": "Gumboot",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "17b06aef69040201",
+      "next_evidence": "High-frame-rate field video of traditional street performance groups.",
+      "question": "What specific body mechanics differentiate regional variations of Isicathulo boot slapping speed?",
+      "source": "https://en.wikipedia.org/wiki/Gumboot_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To configure accurate motion tracking parameters for digital teaching tools."
+    }
+  ],
+  "research_file": "research_results/gumboot.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +165,10 @@
   "slug": "gumboot",
   "sources": [
     "https://en.wikipedia.org/wiki/Gumboot_dance",
-    "Source: Gumboot dance on Wikipedia, CC BY-SA 4.0. Read full article: https://en.wikipedia.org/wiki/Gumboot_dance"
+    "https://www.wikidata.org/wiki/Q1434111",
+    "https://es.wikipedia.org/wiki/Gumboot",
+    "https://fr.wikipedia.org/wiki/Gumboot_(danse)",
+    "https://de.wikipedia.org/wiki/Gummistiefel-Tanz"
   ],
   "state": "researching",
   "video_evidence": []

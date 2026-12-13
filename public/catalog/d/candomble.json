@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "candomble",
  "name": "Candomble",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -113,6 +113,13 @@
   ],
   "_is_sacred": true,
   "publish_gate": "publish",
+  "research_gate": "reject",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-13T01:55:38Z",
+  "pipeline_version": "v3.3",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Candomblé is a religion, not a performance. Trance and possession are sacred states; filming or participating without permission from the terreiro's leadership is often restricted.",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -126,7 +133,18 @@
    "maracatu"
   ]
  },
- "teaching_withheld": "Sacred or restricted: the story is told, the dance is not taught.",
- "fingerprint": "ab460affe896745e",
- "updated": "2026-11-21"
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   }
+  ]
+ },
+ "teaching_withheld": "Candomblé is a religion, not a performance. Trance and possession are sacred states; filming or participating without permission from the terreiro's leadership is often restricted.",
+ "fingerprint": "77d453c394c02254",
+ "updated": "2026-12-13"
 }

@@ -357,7 +357,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -367,13 +367,10 @@
    {
     "key": "arms",
     "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    }
   ],
   "via": {
+   "signature_moves": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   },
@@ -509,6 +506,99 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "i4K0gK3DYFM",
+   "url": "https://www.youtube.com/watch?v=i4K0gK3DYFM",
+   "title": "Como Bailar Punta Catracha Paso a Paso 🦄 Bessy Dressy",
+   "channel": "Bessy Dressy",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "no counts used",
+   "parts": [
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "intro",
+     "note": "Introduction of the host and guest"
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "context",
+     "note": "Explanation of punta dance background and removing shoes"
+    },
+    {
+     "t": "2:41",
+     "seconds": 161,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of footwork and hip movements"
+    },
+    {
+     "t": "5:29",
+     "seconds": 329,
+     "segment": "music_practice",
+     "note": "Practicing punta with music and partner"
+    },
+    {
+     "t": "7:13",
+     "seconds": 433,
+     "segment": "recap",
+     "note": "Concluding thoughts and sign-off"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso de punta",
+     "description": "Moving feet and hips rapidly side to side"
+    },
+    {
+     "name": "El quiebre",
+     "description": "Sharper hip break and attitude movement"
+    }
+   ],
+   "cues": [
+    "se baila con la punta del pie",
+    "sacudir",
+    "el quiebre"
+   ],
+   "images": [
+    "ponerse en puntitas",
+    "el esqueleto completo"
+   ],
+   "common_mistakes": [
+    "doing circular hip movements instead of side-to-side",
+    "keeping hands stiff instead of moving naturally"
+   ],
+   "safety": [
+    "removing shoes to dance barefoot"
+   ],
+   "teacher_style": "The teachers explain the steps in an informal and conversational manner with a co-host. They combine verbal explanation with demonstrations and lighthearted humor.",
+   "distinctive_method": "Using casual conversational banter and humorous anecdotes between two instructors to explain cultural context and basic steps.",
+   "what_works": [
+    "clear visual demonstrations with two instructors",
+    "humorous and approachable tone"
+   ],
+   "what_hinders": [
+    "chatty explanations can delay the physical demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 242,
+     "end_s": 320,
+     "topic": "teaching",
+     "observation": "instructors explaining foot positioning and hip movement while standing side by side",
+     "viewpoint": "front, mirror",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -520,6 +610,6 @@
   "polished": false,
   "file": "episodes/punta.json"
  },
- "fingerprint": "512c884c594181d3",
- "updated": "2026-12-03"
+ "fingerprint": "0c4cab4340b0cadb",
+ "updated": "2026-12-13"
 }

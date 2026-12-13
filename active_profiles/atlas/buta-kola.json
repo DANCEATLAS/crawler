@@ -1,13 +1,68 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Congregational village assembly where a single possessed medium acts as divine judge while villagers observe, offer sēva, and receive decisions.",
+          "source": "https://en.wikipedia.org/wiki/Buta_Kola"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Holding a sword in one hand, a bell in the other, and gripping burning torches alongside attendants",
+      "difficulty": "advanced",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Central ritual arena, circle on the ground before an altar or swinging cot",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo possessed medium flanked by two attendants holding fire torches",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Dancer moves forcefully while holding burning torches in close proximity to his body during intense possession.",
+          "name": "Fire Torch Dance"
+        }
+      ],
+      "tempo_feel": "Gains intense force and speed as possession deepens",
+      "what_to_avoid": "Do not attempt; restricted sacred ritual restricted to hereditary specialists."
+    },
+    "music_profile": {
+      "instruments": [
+        "bell",
+        "drums"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "intense",
+        "trance",
+        "invocatory"
+      ],
+      "musical_form": "Sequential ritual chant spanning 8 to 10 hours accompanied by percussion",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Extended oral chanting of Old Tulu pāḍdana epics accompanied by rhythmic drumming and the ringing of hand bells, building in intensity to usher in divine possession.",
+      "tempo_bpm": "",
+      "vocal_style": "Extended chanting and recital of Old Tulu oral epics (pāḍdanas)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "Solo medium in a central ritual circle surrounded by patrons and villagers",
+      "level_notes": "Ritual performance restricted to hereditary specialist communities (Nalike, Parawa, Pambada); not taught as an open dance.",
+      "rhythm": "Accompanying rhythms for extended Old Tulu pāḍdana recitals"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "82c2c7dd054fce006e0559082a2680c494a49753ad760847ca024e1df3cfe4f1",
+  "fingerprint": "e2b0de5285387258b266a6ba48ce84582935badc564ed9e2f6bda085566869c5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +70,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +88,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific kinetic footwork patterns and step sequences are executed by Nalike or Parawa performers during possession in Buta Kola? Evidence needed: High-resolution documentary footage or ethnochoreological analysis of live Buta Kola ceremonies."
     ]
   },
   "id": "atlas:buta-kola",
@@ -45,8 +100,18 @@
   ],
   "music_options": [],
   "name": "Buta Kola",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d73223bf6b24e6bc",
+      "next_evidence": "High-resolution documentary footage or ethnochoreological analysis of live Buta Kola ceremonies.",
+      "question": "What specific kinetic footwork patterns and step sequences are executed by Nalike or Parawa performers during possession in Buta Kola?",
+      "source": "https://en.wikipedia.org/wiki/Buta_Kola",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile footwork is currently missing in literature sources."
+    }
+  ],
+  "research_file": "research_results/buta-kola.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +123,8 @@
   "slug": "buta-kola",
   "sources": [
     "https://en.wikipedia.org/wiki/Buta_Kola",
-    "https://thesouthfirst.com/karnataka/all-you-want-to-know-about-bhoota-kola-the-sacred-art-form-of-worshipping-spirits-seen-in-kantara/"
+    "https://www.wikidata.org/wiki/Q4902233"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

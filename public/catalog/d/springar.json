@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "springar",
  "name": "Springar",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "NO"
@@ -11,12 +11,21 @@
   "slug": "springar",
   "name": "Springar",
   "country": "Norway",
+  "country_code": "NO",
+  "flag_emoji": "🇳🇴",
   "region": "national",
+  "family": "folk-circle",
   "era": "one of oldest bygdedans",
   "tagline": "Asymmetric 3/4 Hardanger-fiddle couple dance",
   "profile": "Asymmetric 3/4 Hardanger-fiddle couple dance — Springar (Norway, national). Full sourced 9-field profile in research artifact; concise schema stub pending text expansion.",
   "aliases": [
-   "Springar"
+   "Springar",
+   "Springdans",
+   "Telespringar",
+   "Valdresspringar",
+   "Vossaspringar",
+   "Hallingspringar",
+   "Springleik"
   ],
   "related": [
    "reinlender",
@@ -24,11 +33,25 @@
    "waltz",
    "sevillanas"
   ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Polska_(dance)",
+   "https://www.wikidata.org/wiki/Q1766836",
+   "https://fr.wikipedia.org/wiki/Polska_(danse)"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Polska_(dance)",
+  "wikidata_qid": "Q1766836",
   "unesco": false,
   "hero_video_youtube_id": "icx5amSPBnQ",
   "image_significance": "Asymmetric 3/4 Hardanger-fiddle couple dance. A representative image shows folk dress and patterned partner or group figures — national, Norway.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 9.85,
+  "last_researched_at": "2026-12-13T01:49:39Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "### Origins and History\nThe springar—historically referred to as springdans (running dance)—belongs to the family of Nordic triple-meter dances known across Scandinavia as polska. Rooted in traditional Norwegian regional culture (bygdedans), its broader origins are traced to the influence of Polish court dances, such as the early 17th-century polonaise, which filtered into rural Nordic communities and merged with local melodic traditions. Unlike many neighboring regional styles that faded during early 20th-century industrialization, Norway maintained an unbroken living tradition of springar performance, preserving distinct localized variations across its western fjord communities.\n\n### How It Is Danced\nThe dance is primarily performed by couples, led by the male dancer through a spontaneous, non-fixed sequencing of standard movements. Dancers alter their steps to match the specific asymmetrical beat durations of their local regional music (such as a short first beat and an extended second beat). The movement language features a large variety of hand holds, escort positions, and underarm turns that bear structural similarities to modern swing or salsa, performed at a measured pace. Depending on the local tradition, execution varies spatially: couples dancing Telemark styles remain close to a single spot, whereas dancers in Valdres and Hallingdal continuously travel counterclockwise around the perimeter of the room.\n\n### Music and Instruments\nMusic for the springar is heavily associated with the hardingfele (Hardanger fiddle), a traditional Norwegian instrument fitted with four standard fingered strings and four or five under-fingerboard sympathetic resonating strings that produce a characteristic droning acoustic background. Springar tunes are built dynamically through the repetition and elaboration of short two- or four-measure musical motifs. Though written in triple meter, the measures frequently consist of asymmetrical beat lengths, giving the dance its signature non-uniform rhythmic feel.\n\n### Costume and Setting\nSpringar is traditionally performed at local social gatherings, village celebrations, and community events throughout western and west-central Norway. Dancers traditionally perform in regional folk attire (bunad) or standard local dress appropriate for community social dancing.\n\n### Occasions and Meaning\nAs a foundational component of Norwegian bygdedans, the springar functions as a living expression of regional identity and social connection. It showcases both structural unity within the couple and individual improvisation, allowing the lead dancer flexibility while maintaining absolute dynamic alignment with the fiddler's unique rhythmic cadence.\n\n### Regional Variants\nSpringar traditions exhibit strong localized characteristics across Norway's western districts. Key regional forms include Telespringar (from Telemark, characterized by near-stationary spatial orientation), Valdresspringar (from Valdres, featuring counterclockwise progression around the dance floor), Vossaspringar (from Voss), and Hallingspringar (from Hallingdal). Related triple-meter styles in eastern Norway include the springleik of Gudbrandsdalen and the fast-paced pols of Røros.\n\n### Lineage and Legacy\nSpringar belongs to the historical family of Nordic polska dances, sharing structural roots with the Swedish slängpolska and Norwegian pols. Its unbroken lineage makes it one of the few traditional couple dances in Western Europe continuously handed down through uninterrupted social practice.",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -43,6 +66,198 @@
    "waltz",
    "sevillanas"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The springar (or springdans) belongs to the broader Scandinavian polska family, whose roots trace back to Polish court influences of the early 17th century filtering into Nordic rural communities. Unlike dance traditions in some neighboring regions that faded during 20th-century industrialization, Norway maintained an unbroken living tradition of springar in its western and west-central fjord areas.",
+   "how_it_is_danced": "Danced by couples, the springar is led by the male dancer through a spontaneous sequencing of standard movements, structural holds, and underarm turns similar in appearance to swing or salsa. Dancers continuously adapt their footwork to uneven, asymmetrical beat lengths in triple meter. In regions like Telemark, much of the dance stays near a single spot, whereas in Valdres and Hallingdal, couples travel counterclockwise around the room.",
+   "music_and_instruments": "The music is predominantly played on the hardingfele (Hardanger fiddle), which uses four fingered strings and four or five sympathetic resonating strings to produce a distinctive droning sound. Melodies are constructed by repeating and elaborating short two- or four-measure motifs in a triple meter characterized by asymmetrical beat lengths.",
+   "costume_and_setting": "Springar is performed in local social settings, traditional gatherings, and regional music celebrations across western Norway, with dancers appearing in standard social attire or traditional regional folk dress.",
+   "occasions_and_meaning": "As a cornerstone of Norwegian bygdedans (village dance), the springar represents continuous regional heritage, community identity, and the interactive musical dialogue between the solo fiddler and the dancing couple.",
+   "notable_figures": "not described in sources",
+   "regional_variants": "Regional variants include Telespringar (Telemark), Valdresspringar (Valdres), Vossaspringar (Voss), and Hallingspringar (Hallingdal). Related Norwegian triple-meter forms include springleik in Gudbrandsdalen and pols in Røros and Østerdal.",
+   "lineage": "Part of the traditional Nordic polska family of triple-meter dances; historical influences include 17th-century Polish court dances like the polonaise, as well as native Nordic vocal and instrumental music traditions."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Step on beat one, adjusting step duration to match local asymmetrical beat timing",
+    "Execute secondary step or weight shift on beat two",
+    "Step or transition weight on beat three",
+    "Perform spontaneous underarm turns while maintaining hand-hold connection",
+    "Transition between close couple hold and open escort positioning"
+   ],
+   "rhythm": "Asymmetrical triple time (3/4 with uneven beat durations, such as a short first beat and longer second beat)",
+   "formation": "Couples (lead and follow) either dancing on a single spot or moving counterclockwise around the periphery of the room",
+   "level_notes": "Requires strong listening skills to adjust footwork timing to asymmetrical fiddle motifs and non-uniform beat lengths."
+  },
+  "claims": [
+   {
+    "text": "Springar is a Norwegian variant of the broader Nordic polska dance family.",
+    "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+   },
+   {
+    "text": "The springdans or springar is primarily danced in communities in western Norway and the fjord areas.",
+    "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+   },
+   {
+    "text": "The music for springar is played largely on the hardingfele, which features resonating strings.",
+    "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+   },
+   {
+    "text": "Springar music is built through the repetition and elaboration of short two- or four-measure motifs.",
+    "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+   },
+   {
+    "text": "The dance is led by the male through a spontaneous sequencing of standard movements.",
+    "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+   },
+   {
+    "text": "Springar music features measures with asymmetrical beats to which dancers adapt their steps.",
+    "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+   },
+   {
+    "text": "Norway's dances show a consistent living tradition performed socially today.",
+    "source": "https://en.wikipedia.org/wiki/Polska_(dance)"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific numerical tempo in BPM is not given in sources.",
+   "Detailed breakdown of posture, torso mechanics, and specific step names is not fully described in sources."
+  ],
+  "confidence": 0.85,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "3/4",
+   "rhythm_pattern": "Asymmetrical triple meter with uneven beat durations (e.g., short first beat, longer second beat)",
+   "instruments": [
+    "Hardanger fiddle (hardingfele)"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Built through continuous repetition and elaboration of short two- or four-measure motifs",
+   "mood_keywords": [
+    "droning",
+    "rhythmic",
+    "asymmetrical",
+    "expressive"
+   ],
+   "reference_recordings": [],
+   "sound_description": "A resonant, rich fiddle sound defined by the sympathetic buzzing drone of the Hardanger fiddle under-strings playing repetitive two- to four-bar motifs in asymmetric triple meter."
+  },
+  "movement_profile": {
+   "posture": "not described in sources",
+   "footwork": "Adapted steps accommodating asymmetrical beats (e.g., short first beat and longer second beat)",
+   "arms_and_hands": "Various holds, escort positions, and intricate underarm turns",
+   "hips_and_torso": "not described in sources",
+   "formation_and_space": "Couples dancing near a single spot (Telemark) or traveling counterclockwise around the room (Valdres, Hallingdal)",
+   "partnering": "Couple dance led by the male partner through spontaneous sequencing of standard holds and underarm turns",
+   "tempo_feel": "Slower, deliberate pacing compared to faster turning dances, featuring smooth continuous motion",
+   "signature_moves": [
+    {
+     "name": "Underarm turn",
+     "description": "Lead-guided turn for the follower under raised hands, similar in appearance to swing or salsa figures."
+    }
+   ],
+   "levels_and_jumps": "not described in sources",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid stepping to an even, rigid 3/4 tempo; footwork must match the fiddler's unique asymmetrical beat timing."
+  },
+  "episode_brief": {
+   "title_hook": "Rhythms of the Hardanger Fiddle",
+   "logline": "Explore how Norwegian couples dance to the unique asymmetric triple meters of the Hardanger fiddle in the western fjords.",
+   "beats": [
+    "Close-up of the Hardanger fiddle showing the sympathetic resonating strings and unique drone.",
+    "Demonstration of the asymmetric triple beat structure by a local fiddler.",
+    "Introduction of basic couple steps adjusting to uneven beat timing.",
+    "Execution of classic underarm turns and spatial progression around the room.",
+    "Comparison between stationary Telemark springar and traveling Valdres springar."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master asymmetrical beat recognition",
+     "drills": [
+      "Listen and foot-tap along to the uneven 1-2-3 pulse of the fiddle",
+      "Practice walking step-patterns matching short-first and long-second beat durations"
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Partner connection and underarm turns",
+     "drills": [
+      "Practice changing holds smoothly in couple position while maintaining rhythmic walk",
+      "Execute basic underarm turns without disrupting partner timing"
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Spontaneous sequencing and spatial adaptation",
+     "drills": [
+      "Improvise dynamic figure sequences as lead while adhering to music phrasing",
+      "Adapt floor path between stationary spot-dancing and counterclockwise room progression"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Intricate wood carving and sympathetic strings of the hardingfele",
+    "Couples swirling smoothly under raised hand holds",
+    "Counterclockwise circular path along the room perimeter"
+   ],
+   "instructor_persona": "A grounded, attentive folk dancer with deep familiarity with Norwegian bygdedans traditions and hardingfele music rhythm.",
+   "music_cue": "Traditional Hardanger fiddle tune featuring continuous droning resonance and an asymmetric triple meter."
+  },
+  "connections": [
+   {
+    "name": "Pols",
+    "relation": "sibling",
+    "note": "Related Norwegian triple-meter couple dance typically played on standard violins."
+   },
+   {
+    "name": "Slängpolska",
+    "relation": "sibling",
+    "note": "Swedish counterpart featuring spot turning and intricate underarm turns."
+   },
+   {
+    "name": "Springleik",
+    "relation": "variant",
+    "note": "Eastern Norwegian variant of triple-meter bygdedans found in Gudbrandsdalen."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "not derivable yet",
+    "standing_version": "not derivable yet",
+    "tempo_and_range": "not derivable yet",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "children": {
+    "game_version": "not derivable yet",
+    "duration_minutes": "0",
+    "counts": "not derivable yet",
+    "avoid": []
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-13T01:49:39Z",
+  "qc_score": 9.85
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "posture": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -95,6 +310,15 @@
    }
   }
  ],
- "fingerprint": "bb69f6128e2e5d31",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 5,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/springar.json"
+ },
+ "fingerprint": "c5353354074d1700",
+ "updated": "2026-12-13"
 }

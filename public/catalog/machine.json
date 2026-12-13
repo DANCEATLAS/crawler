@@ -1,33 +1,23 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-12T04:22:13Z",
+ "generated_at": "2026-12-13T02:49:10Z",
  "last_night": {
-  "date": "2026-12-12",
-  "started": "2026-12-12T02:34:36Z",
-  "finished": "2026-12-12T04:22:12Z",
-  "minutes": 108,
-  "questions": 416,
-  "unanswered": 1,
+  "date": "2026-12-13",
+  "started": "2026-12-13T01:16:03Z",
+  "finished": "2026-12-13T02:49:09Z",
+  "minutes": 93,
+  "questions": 338,
+  "unanswered": 0,
   "stages": 17,
   "errors": [],
   "trouble": [
-   "research: model trouble: overloaded 5, day_quota_used_up 5, unusable_answer 1, model_gone 1",
-   "qc: model trouble: overloaded 1",
-   "teaching: model trouble: waited_seconds 66, model_gone 2, overloaded 1, rate_limited 1, timeout_or_network 1",
-   "pedagogy: model trouble: waited_seconds 141, overloaded 4, unusable_answer 2, model_gone 1",
-   "footage: model trouble: overloaded 2",
-   "pictures: model trouble: overloaded 2, unusable_answer 1",
-   "translate: model trouble: overloaded 1"
+   "research: model trouble: day_quota_used_up 4",
+   "qc: model trouble: waited_seconds 150, overloaded 2, model_gone 1",
+   "teaching: model trouble: waited_seconds 38, rate_limited 2",
+   "pedagogy: model trouble: overloaded 2, unusable_answer 2"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-24",
-   "minutes": 162,
-   "questions": 335,
-   "unanswered": 4,
-   "errors": 0
-  },
   {
    "date": "2026-11-25",
    "minutes": 145,
@@ -149,23 +139,30 @@
   },
   {
    "date": "2026-12-12",
-   "minutes": 108,
+   "minutes": 109,
    "questions": 416,
    "unanswered": 1,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-13",
+   "minutes": 93,
+   "questions": 338,
+   "unanswered": 0,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1607,
-  "researched": 1231,
-  "published": 1080,
-  "active_ready": 163,
-  "one_short": 162,
-  "two_short": 100,
-  "three_to_five_short": 215,
-  "story_ready_teaching_withheld": 123,
-  "lessons_studied": 727,
-  "performances_observed": 824
+  "listed": 1611,
+  "researched": 1255,
+  "published": 1103,
+  "active_ready": 170,
+  "one_short": 173,
+  "two_short": 102,
+  "three_to_five_short": 211,
+  "story_ready_teaching_withheld": 127,
+  "lessons_studied": 756,
+  "performances_observed": 829
  },
  "line": [
   {
@@ -383,21 +380,30 @@
    "active_ready": 163,
    "lessons_studied": 727,
    "performances_observed": 824
+  },
+  {
+   "date": "2026-12-13",
+   "listed": 1611,
+   "researched": 1255,
+   "published": 1103,
+   "active_ready": 170,
+   "lessons_studied": 756,
+   "performances_observed": 829
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 12.0,
-   "published": 24.7,
-   "active_ready": 8.4
+   "listed": 11.4,
+   "published": 24.9,
+   "active_ready": 8.7
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 541
+   "profiles": 544
   },
   {
    "key": "mistakes",
@@ -407,57 +413,57 @@
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 318
+   "profiles": 321
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 276
+   "profiles": 278
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 243
+   "profiles": 246
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 196
+   "profiles": 198
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 161
+   "profiles": 162
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 153
+   "profiles": 152
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 148
+   "profiles": 147
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 135
+   "profiles": 137
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 114
+   "profiles": 115
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 110
+   "profiles": 113
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 61
+   "profiles": 62
   },
   {
    "key": "status",
@@ -579,6 +585,16 @@
   {
    "slug": "barn-dance",
    "name": "Barn dance",
+   "needs": [
+    "what to avoid: common mistakes or safety"
+   ],
+   "need_keys": [
+    "mistakes"
+   ]
+  },
+  {
+   "slug": "baroque-dance",
+   "name": "Baroque dance",
    "needs": [
     "what to avoid: common mistakes or safety"
    ],
@@ -718,7 +734,7 @@
   },
   {
    "slug": "calypso-dance",
-   "name": "Limbo",
+   "name": "Calypso (dance)",
    "needs": [
     "the steps with their counts"
    ],
@@ -847,18 +863,8 @@
    ]
   },
   {
-   "slug": "conga-line",
-   "name": "Conga line",
-   "needs": [
-    "a lesson or performance the machine studied, with timestamps"
-   ],
-   "need_keys": [
-    "study_video"
-   ]
-  },
-  {
-   "slug": "contact-improvisation",
-   "name": "Contact Improvisation",
+   "slug": "coladeira",
+   "name": "Coladeira",
    "needs": [
     "the steps with their counts"
    ],
@@ -879,26 +885,26 @@
    "topics": 32,
    "read": 25
   },
-  "papers_read": 47,
-  "lessons_studied": 281,
-  "teachers_studied": 262,
-  "findings_checked": 382,
+  "papers_read": 49,
+  "lessons_studied": 290,
+  "teachers_studied": 271,
+  "findings_checked": 388,
   "practices": 43,
   "practices_in_dna": 37
  },
  "last_crawl": {
-  "at": "2026-12-12T01:30:41Z",
+  "at": "2026-12-13T00:04:07Z",
   "hero": {
-   "to_try": 29,
-   "tried": 29,
-   "found": 7
+   "to_try": 32,
+   "tried": 32,
+   "found": 12
   },
   "lessons": {
-   "due": 18,
-   "looked_at": 18,
-   "found": 10,
-   "second_looks": 0,
-   "one_more_lesson": 13,
+   "due": 21,
+   "looked_at": 21,
+   "found": 13,
+   "second_looks": 2,
+   "one_more_lesson": 4,
    "without_a_wider_articles_names": 0
   },
   "viral": {

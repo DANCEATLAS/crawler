@@ -1,13 +1,79 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Gaze Direction (Anakpa, Mayāi, Arāppa)",
+          "source": "https://en.wikipedia.org/wiki/Pung_Cholom"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hand-striking the worn pung drum continuously during acrobatics",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Gaze-directed spatial orientation using close (2.6m), middle (4.3m), and distant (6m) visual focal points",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "Acrobatic leaps and high-energy movements integrated while playing the drum",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Directing actions through eye movements set at close (2.6m), middle (4.3m), or distant (6m) visual ranges.",
+          "name": "Eye Gaze Focus (Anakpa, Mayāi, Arāppa)"
+        }
+      ],
+      "tempo_feel": "Gentle and restrained initial tempo building to a fast, powerful climax",
+      "what_to_avoid": "Breaking the flow of music or drum rhythm while performing acrobatic movements"
+    },
+    "music_profile": {
+      "instruments": [
+        "pung"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "acrobatic",
+        "dynamic",
+        "rhythmic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Gradual accelerando from gentle to thunderous climax",
+      "sound_description": "A self-accompanied percussive performance centered on the hand-beaten pung drum, progressing from quiet, measured rhythmic patterns to an intense, high-velocity auditory crescendo.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "Combines acrobatic movements with precise drum play and specific eye-gaze ranges (anakpa at 2.6m, mayāi at 4.3m, arāppa at 6m).",
+      "rhythm": "Gentle initial rhythm gradually accelerating to a thunderous climax"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b82175e20aa2c4e8164b481962c2bf8bbd1cfbdc3080e408d619f334d287c61e",
+  "fingerprint": "e4a646e8264dfe80d74b9db399c2ddfa00208073e89a247850059a96b6b714de",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +81,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +99,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact footwork counts and torso postures accompany the pung drum play during the gradual rhythmic acceleration? Evidence needed: Video documentation of Pung Cholom performances with detailed visual footwork analysis."
     ]
   },
   "id": "atlas:pung-cholom",
@@ -45,8 +111,18 @@
   ],
   "music_options": [],
   "name": "Pung Cholom",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d04e3edd0515f9a5",
+      "next_evidence": "Video documentation of Pung Cholom performances with detailed visual footwork analysis.",
+      "question": "What exact footwork counts and torso postures accompany the pung drum play during the gradual rhythmic acceleration?",
+      "source": "https://en.wikipedia.org/wiki/Pung_Cholom",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile footwork and posture are currently missing in the available sources, preventing accurate motor instruction."
+    }
+  ],
+  "research_file": "research_results/pung-cholom.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +134,8 @@
   "slug": "pung-cholom",
   "sources": [
     "https://en.wikipedia.org/wiki/Pung_Cholom",
-    "https://www.ezcc-india.org/manipur.php"
+    "https://www.wikidata.org/wiki/Q7260134"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

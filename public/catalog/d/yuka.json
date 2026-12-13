@@ -246,29 +246,153 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "chny7VhSZ5o",
+   "url": "https://www.youtube.com/watch?v=chny7VhSZ5o",
+   "title": "How to dance Yuka.",
+   "channel": "AFROCUBANONLINE",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher performs the Yuka dance to music."
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the AfroCubanOnline platform."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "context",
+     "note": "The teacher explains the cultural and historical context of Yuka and its relationship to other Afro-Cuban dances."
+    },
+    {
+     "t": "3:39",
+     "seconds": 219,
+     "segment": "context",
+     "note": "The teacher explains the meaning and symbolism of the Yuka dance."
+    },
+    {
+     "t": "4:32",
+     "seconds": 272,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic steps of the Yuka dance."
+    },
+    {
+     "t": "6:35",
+     "seconds": 395,
+     "segment": "layering",
+     "note": "The teacher adds the 'mueyeo' movement to the basic steps."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Yuka step",
+     "counts": "1-2-3",
+     "description": "A three-step sequence with a hip movement on each step."
+    },
+    {
+     "name": "Mueyeo",
+     "counts": "1-2-3",
+     "description": "A circular hip movement that is added to the basic Yuka step."
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "1-2-3-1-2-3",
+    "1-2-3-1-2-3-1-2-3"
+   ],
+   "images": [
+    "The dance is a courtship contest between a rooster and a hen.",
+    "The dance is a game of pursuit and avoidance.",
+    "The dance is a conversation between two people."
+   ],
+   "common_mistakes": [
+    "Starting with the wrong foot.",
+    "Not using the correct hip movement.",
+    "Not having the correct rhythm."
+   ],
+   "safety": [
+    "The teacher emphasizes the importance of proper posture and body alignment."
+   ],
+   "teacher_style": "The teacher uses a storytelling approach to explain the cultural context and emotional intent of the dance. He demonstrates steps clearly, emphasizing the importance of body mechanics and rhythm.",
+   "distinctive_method": "The teacher uses a storytelling approach to explain the cultural context and emotional intent of the dance, which helps students understand the meaning behind the movements.",
+   "what_works": [
+    "The teacher's clear and concise explanations.",
+    "The use of storytelling to explain the cultural context.",
+    "The demonstration of the steps from different angles."
+   ],
+   "what_hinders": [
+    "The lack of a slow-motion breakdown of the steps.",
+    "The lack of a clear and consistent counting scheme."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher performs the Yuka dance, showing the basic steps and hip movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 44,
+     "end_s": 55,
+     "topic": "teaching",
+     "observation": "The teacher introduces himself and the AfroCubanOnline platform.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 110,
+     "topic": "teaching",
+     "observation": "The teacher explains the cultural and historical context of Yuka.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 432,
+     "end_s": 445,
+     "topic": "teaching",
+     "observation": "The teacher begins to break down the basic steps of the Yuka dance.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "chny7VhSZ5o",
@@ -314,11 +438,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/yuka.json"
  },
- "fingerprint": "4f1f653bc5fc27b9",
- "updated": "2026-12-05"
+ "fingerprint": "dc01967e01614e50",
+ "updated": "2026-12-13"
 }

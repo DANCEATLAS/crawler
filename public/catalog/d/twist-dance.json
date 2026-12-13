@@ -87,6 +87,22 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "tutorials": [
+   {
+    "youtube_id": "XGGm3QK0OWQ",
+    "title": "Twist Dance | 60s Style | Beginner Dance Steps | Step By Step Tutorial | Twists | Learn Simple Moves",
+    "channel": "Begin Dance Now ",
+    "level": "beginner",
+    "pos": 2,
+    "neg": 0,
+    "ratio": 2.0,
+    "evidence": [
+     "Thank you so much for this wonderful tutorial! I am a gen z teen with an old soul. I love 60s and 70s music and dances ! I never thought I could dance... I alwa",
+     "Perfect compilation, thank you so much! ❤"
+    ],
+    "lesson_status": "in_review"
+   }
+  ],
   "related_slugs": [
    "jerkin",
    "pony",
@@ -358,12 +374,24 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Brian Henderson's Bandstand - 2 December 1961",
+    "url": "https://archive.org/details/brian-hendersons-bandstand-2-december-1961",
+    "year": 1961,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "An incomplete episode of an Australian pop music television series. Guests include Bryan Davies, Wayne Cornell, Red Hewitt, Judy Stone, Lana Cantrell. There's an interview with Diana Trask and an interview with Frank Sinatra, plus a segment featuring a demonstration of how to do the twist dance. A k",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-12T02:51:45Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -373,13 +401,62 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "R9j2Bifbg2g",
+   "url": "https://www.youtube.com/watch?v=R9j2Bifbg2g",
+   "title": "Twist, Twist line dance(Beginner) 트위스트 트위스트 라인댄스",
+   "channel": "김기주라인댄스Linedancekijukim",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "intro",
+     "note": "Title slide showing dance details"
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "full_demo",
+     "note": "Full demonstration of the dance to music"
+    }
+   ],
+   "teacher_style": "The instructor performs the routine facing front alongside a group of dancers to music without speaking or breaking down steps. The video serves as a full demonstration performance of the line dance choreography rather than an instructional breakdown tutorial.",
+   "distinctive_method": "Pure demonstration format with no spoken instruction or verbal breakdown of counts.",
+   "what_works": [
+    "Clear music and steady group demonstration"
+   ],
+   "what_hinders": [
+    "No verbal instruction or step breakdown provided"
+   ],
+   "evidence": [
+    {
+     "start_s": 15,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "Four dancers performing coordinated twisting and arm movements facing front in a studio setting",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact footwork details due to wide shot",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -389,6 +466,6 @@
   "polished": false,
   "file": "episodes/twist-dance.json"
  },
- "fingerprint": "e807f307b770ba9a",
- "updated": "2026-12-12"
+ "fingerprint": "f2cbe8cf250cd9a1",
+ "updated": "2026-12-13"
 }

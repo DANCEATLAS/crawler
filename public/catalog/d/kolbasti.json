@@ -79,6 +79,19 @@
     "hd"
    ]
   },
+  "tutorials": [
+   {
+    "youtube_id": "0uMNHXTAgCA",
+    "title": "KOLBASTI NASIL OYNANIR - 5 Dakikada İzle Öğren",
+    "channel": "Folklor Kültür ve Sanat",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "raqs-sharqi",
    "hora",
@@ -410,6 +423,121 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "ZUudSbf69gQ",
+   "url": "https://www.youtube.com/watch?v=ZUudSbf69gQ",
+   "title": "Dance Fitness SIMPLE KOLBASTI TUTORIAL Turkey",
+   "channel": "Coach Jan Green",
+   "analysed_on": "2026-12-13",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "the teacher does not use a formal counting scheme, but inste",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance routine to music."
+    },
+    {
+     "t": "2:13",
+     "seconds": 133,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps into smaller, manageable parts."
+    },
+    {
+     "t": "3:20",
+     "seconds": 200,
+     "segment": "slow_practice",
+     "note": "The teacher practices the steps at a slower tempo."
+    },
+    {
+     "t": "4:51",
+     "seconds": 291,
+     "segment": "follow_along",
+     "note": "The teacher leads the viewer through the routine in real-time."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Step",
+     "counts": "1-2-3-4",
+     "description": "A simple step-touch movement with arm swings."
+    },
+    {
+     "name": "Hop Step",
+     "counts": "1-2-3-4",
+     "description": "A hop followed by a step, with arm movements."
+    }
+   ],
+   "cues": [
+    "Step, step, step, hop",
+    "Arms out, arms in",
+    "Keep it moving"
+   ],
+   "images": [
+    "Imagine you are pushing something away with your hands"
+   ],
+   "common_mistakes": [
+    "Not keeping the arms engaged",
+    "Not maintaining a consistent rhythm"
+   ],
+   "safety": [
+    "Keep your knees soft to avoid injury"
+   ],
+   "teacher_style": "The teacher demonstrates the steps clearly and repeats them to ensure the viewer can follow along. She maintains a consistent, encouraging tone throughout the tutorial.",
+   "distinctive_method": "The teacher uses a combination of demonstration and verbal cues to guide the viewer through the dance, focusing on the rhythm and coordination of the movements.",
+   "what_works": [
+    "The teacher's clear demonstrations and repetition make the steps easy to follow.",
+    "The breakdown of the dance into smaller parts helps the viewer learn the routine."
+   ],
+   "what_hinders": [
+    "The lack of a formal counting scheme might make it difficult for some viewers to keep track of the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher performs a series of steps with arm movements, demonstrating the basic rhythm of the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 213,
+     "end_s": 223,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the basic step, showing the footwork and arm movements separately.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "The teacher practices the steps at a slower tempo, emphasizing the rhythm and coordination.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 451,
+     "end_s": 461,
+     "topic": "teaching",
+     "observation": "The teacher leads the viewer through the routine in real-time, encouraging them to keep moving.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -482,6 +610,6 @@
   "polished": false,
   "file": "episodes/kolbasti.json"
  },
- "fingerprint": "36a4b5cf4c96e873",
- "updated": "2026-12-12"
+ "fingerprint": "9533d40cdf59aa57",
+ "updated": "2026-12-13"
 }

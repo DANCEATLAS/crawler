@@ -38,6 +38,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Twoubadou",
   "wikidata_qid": "Q2406900",
   "unesco": false,
+  "hero_video_youtube_id": "GWNVCDGs63A",
+  "video_stack": [
+   {
+    "youtube_id": "GWNVCDGs63A",
+    "role": "hero",
+    "title": "Twoubadou Dancing At Blayi Kiltirel Night",
+    "channel": "PRIDESOFHAITI",
+    "hd": true
+   },
+   {
+    "youtube_id": "DRWO8bPa0Yw",
+    "role": "rendition",
+    "title": "Twoubadou Kreyol Dance Contest",
+    "channel": "Twoubadou",
+    "hd": false
+   },
+   {
+    "youtube_id": "8sFkZ3ooabM",
+    "role": "rendition",
+    "title": "Haitian Meringue & Konpa Twoubadou - Choreography by Cliford & Gaelle Jasmin",
+    "channel": "Konpa Artistic dance",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -59,6 +83,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-13T02:07:01Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "tumba-francesa",
    "kompa"
@@ -269,28 +299,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -301,28 +315,79 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "GWNVCDGs63A",
+   "url": "https://www.youtube.com/watch?v=GWNVCDGs63A",
+   "analysed_on": "2026-12-13",
+   "observation": {
+    "setting": "Indoors in a venue with yellow walls, a stage with a band, and a wooden floor.",
+    "dancers": "Couples, mixed men and women dancing in pairs.",
+    "formation_and_space": "Couples dancing on the floor in front of the band stage.",
+    "posture": "Upright torso, relaxed knees, weight shifted on steps.",
+    "footwork": "Stepping side to side or forward and back on the beat in close contact with the partner.",
+    "arms_and_hands": "Partner hold with one hand joined and the other hand resting on the partner's shoulder or back.",
+    "hips_and_torso": "Subtle hip movement and shifting weight between feet.",
+    "partnering": "Closed dance hold, close embrace with lead and follow.",
+    "levels_jumps_turns": "Standing level, minimal turns visible in the clips.",
+    "costume_and_props": "Men in white shirts and dark trousers; women in casual shirts and trousers or skirts.",
+    "cannot_infer": "Exact footwork details and weight transfers are obscured by camera angles and low resolution.",
+    "music_heard": {
+     "instruments": [
+      "acoustic guitar",
+      "conga drums",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 6,
+      "end_s": 15,
+      "what": "A couple in close embrace stepping side-to-side on the beat."
+     },
+     {
+      "start_s": 110,
+      "end_s": 120,
+      "what": "Close dance hold with slight hip movement and weight shifts."
+     },
+     {
+      "start_s": 210,
+      "end_s": 222,
+      "what": "Another couple dancing in close embrace, swaying slightly to the rhythm."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/twoubadou.json"
  },
- "fingerprint": "c30a42557d2f434a",
- "updated": "2026-12-12"
+ "fingerprint": "acef5cb252339eff",
+ "updated": "2026-12-13"
 }

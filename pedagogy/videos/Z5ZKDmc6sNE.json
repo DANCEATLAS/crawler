@@ -178,5 +178,60 @@
   ],
   "distinctive_method": "The teacher breaks down the movement into smaller, distinct 'pictures' to help the student understand the path of the arm."
  },
- "attempts": 2
+ "attempts": 2,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-13T02:21:05Z",
+  "window": {
+   "start_s": 67,
+   "end_s": 547,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "01:46",
+      "name": "single arm roll",
+      "counts": "1-2-3-4",
+      "feet": "feet together in place",
+      "body": "roll right arm up, touch shoulder, shoot out, hit back of shoulder, and roll down"
+     }
+    ],
+    "pattern": "arm rolls repeat on right and left arms at various speeds",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "1:28",
+      "name": "Single Arm Roll",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet are planted, shoulder-width apart, weight is evenly distributed.",
+      "body": "The arm rolls up, touches the shoulder, extends up, and rolls back down."
+     },
+     {
+      "t": "5:35",
+      "name": "Left Arm Roll",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Feet are planted, shoulder-width apart, weight is evenly distributed.",
+      "body": "The left arm rolls up, touches the shoulder, extends up, and rolls back down."
+     }
+    ],
+    "pattern": "The arm roll is a continuous movement that repeats on the right and left sides, with the speed increasing throughout the tutorial.",
+    "cannot_tell": "The video does not show the feet clearly, and the speed of the music is not audible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
 }
