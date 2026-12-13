@@ -1,6 +1,15 @@
 # Instructions for any AI working on Dance Atlas
 
-**Read `LEDGER.md` first. It is short and current (21 November 2026). Then `STATUS.md` and `ACTIVE_READY.md`.** Open `PRODUCT_VISION.md`, `AI_BRIEF.md` and `IMPLEMENTATION_LEDGER.md` only for the section a task needs: the owner pays for every page an AI reads.
+**Read `CHECKLIST.md` first, all of it, and then `LEDGER.md` (its rules 9 to 14 are of December 2026).** Then `STATUS.md` and `ACTIVE_READY.md`. Open `PRODUCT_VISION.md`, `AI_BRIEF.md` and `IMPLEMENTATION_LEDGER.md` only for the section a task needs: the owner pays for every page an AI reads.
+
+## The owner, December 2026 (what this file did not say until 13 December)
+
+- **The product:** the best teacher, with the widest knowledge, fitted to each person, in a product people want to keep using. **The launch:** not an app; at the stage of the technology at which the experience itself makes people stay (glasses of augmented reality common among children; a bored person turning to BDF and not to short videos). All work is toward that (`LEDGER.md`, "The product and its launch").
+- **The checklist** (`CHECKLIST.md`; source `pipeline_state/checklist.json`) holds every element BDF and Dance Atlas depend on. It is read first, it grows at every update, and nothing enters the machine or the records without a line in it (rule 14).
+- **How he is answered:** in Hebrew, in the chat, short and large. The picture from the checklist: what does not work, what does not work together, what is not understood, where to look and why. Never a show of what was done; no apology; no prototype; no documents to open.
+- **Nothing is put before a person on one witness** (rule 12). **What nobody has named is hunted every night** (rule 13, `REDTEAM.md`). **The holes are in `VULNERABILITIES.md`** (rule 11).
+- **Only instruments that cost no money; automation only.** Nobody is approached about rights or permissions and no people who know dances are asked for (2 December). Nothing is asked of a maker of music without his written go (7 December).
+- The body of this file below is of 30 November and has not been gone over line by line since.
 
 ## Current direction — owner, 16 November 2026
 

@@ -55,6 +55,10 @@ Done by the session with searches, before the first chair sat. Entered in `VULNE
 | I14 | One page, two dances, again | reading by eye |
 | H5 | A witness must be able to say no | reading by eye |
 
+## The hunt feeds the checklist (13 December, afternoon)
+
+What the hunt finds is entered as lines of the checklist (`CHECKLIST.md`; rule 14 of the ledger): a candidate that is judged, a gap of the register, a need that finds no dance, a tool that could not have said no. The six hunters and the 27 chairs are themselves lines of it (X8), with their state. The checklist asks of the hunt what the hunt asks of everything else: five candidates have waited for a judgement since the first night, and two wordings of one thing are still counted as two.
+
 ## Next for the hunt itself
 
 - The watch every night: one question with a web search from the free engine on one of seven subjects in turn (glasses, voice agents, motion makers, music makers, children and the law, rights, funders), each answer kept with its sources; tried by hand from the workflow first (H4).
