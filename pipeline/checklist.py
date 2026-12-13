@@ -41,7 +41,29 @@ FOLD_AFTER = 9                                           # in CHECKLIST.md a lon
 STALE_AFTER = 30                                         # days after which a line gone over is to be gone over again
 LEVEL = {0: "nothing", 1: "paper", 2: "partial", 3: "nightly", 4: "proven", 5: "proven"}
 THE_PRODUCT, THE_GATE = "L0", "L1"
-CLOSED_BY_SESSIONS = ("board", "hole", "drill", "card", "need", "stage", "topic", "ledger", "chair", "workflow")      # a session adds to these, so a session adds the line
+MACHINE = ("pipeline_state", "checklist_machine.json")    # what the list's own nightly work proposed (checklist_work.py); never written here
+RANK = {"unknown": 0, "nothing": 0, "gap": 0, "paper": 1, "partial": 2, "nightly": 3, "kept": 3, "proven": 4}
+MOVES_KEPT = 600
+
+
+def moves(before, lines, day):
+    """What moved since the last count: a line whose state rose or fell, a line that is new, a line that is gone.
+    This is how the list knows, with no session, what was solved and what fell back."""
+    out = []
+    if not isinstance(before, dict) or not before:
+        return out                                          # the first count has nothing to compare with
+    for id_, line in lines.items():
+        was = before.get(id_)
+        if was is None:
+            out.append({"day": day, "id": id_, "how": "new", "to": line["state"], "by": "the machine's proposal" if "machine" in line else "what the machine counts" if "bound" in line else "a session"})
+        elif was != line["state"]:
+            a, b = RANK.get(was, 0), RANK.get(line["state"], 0)
+            out.append({"day": day, "id": id_, "how": "better" if b > a else "worse" if b < a else "changed", "from": was, "to": line["state"]})
+    for id_ in before:
+        if id_ not in lines:
+            out.append({"day": day, "id": id_, "how": "gone", "from": before[id_]})
+    return out
+CLOSED_BY_SESSIONS = ("board", "hole", "drill", "card", "need", "stage", "topic", "ledger", "chair", "workflow", "watch")      # a session adds to these, so a session adds the line
 
 
 def plain(key):
@@ -126,6 +148,7 @@ class World:
             except Exception:
                 crons = []
             self.workflow[os.path.basename(f)[:-4]] = crons
+        self.watch = (jread(os.path.join(cat, "watch.json"), {}) or {}).get("subjects") or {}
         self.documents = sorted(os.path.basename(f) for f in glob.glob(os.path.join(root, "*.md")) if os.path.basename(f) != "CHECKLIST.md")      # the list's own readable copy is not a document to cover
 
     def everything(self, kind):
@@ -148,6 +171,12 @@ class World:
                 return [c[0] for c in CHAIRS]
             except Exception:
                 return sorted(self.sat)
+        if kind == "watch":
+            try:
+                from .watch import SUBJECTS
+                return list(SUBJECTS)
+            except Exception:
+                return sorted(self.watch)
         if kind == "drill" and not self.drill:
             try:
                 from .experience import LINES
@@ -230,6 +259,14 @@ class World:
             named = sum(1 for c in self.candidates if any((n.get("chair") if isinstance(n, dict) else n) == ref for n in c.get("named_by") or []))
             sat = int(self.sat.get(ref) or 0)
             return "The red team's chair: " + plain(ref), "partial" if sat else "nothing", "sat %d times; named %d candidates" % (sat, named)
+        if kind == "watch":
+            if ref not in self.everything("watch"):
+                return None
+            w = self.watch.get(ref) or {}
+            if not w.get("last_answered"):
+                return "The watch: " + plain(ref), "nothing", "no free model has answered it with a search yet"
+            return ("The watch: " + plain(ref), "partial" if w.get("current") else "paper",
+                    "last answered on %s by %s, with %d addresses; one model's reading, read by no session%s" % (w["last_answered"], w.get("by"), len(w.get("found_at") or []), "" if w.get("current") else "; it is old"))
         if kind == "workflow":
             if ref not in self.workflow:
                 return None
@@ -238,8 +275,12 @@ class World:
         return None
 
 
-def read_lines(doc, world):
-    """Every line of the source with its text, state and figure filled; the faults of the source itself."""
+def read_lines(doc, world, machine=None):
+    """Every line of the source with its text, state and figure filled; the faults of the source itself.
+
+    `machine` is what the list's own nightly work proposed (pipeline_state/checklist_machine.json): lines, ties and questions
+    that one model proposed and a different model confirmed. They are taken in after the lines written by hand, each marked
+    with the two models, in the state "unknown"; a line a session threw out (`machine_lines_thrown_out` in the source) is not."""
     faults, lines = [], OrderedDict()
     domains = [d["id"] for d in doc.get("domains") or []]
     for item in doc.get("items") or []:
@@ -266,6 +307,21 @@ def read_lines(doc, world):
         if item.get("forecast"):
             line["forecast"] = dict(item["forecast"])
         lines[id_] = line
+    thrown = set(doc.get("machine_lines_thrown_out") or [])
+    for m in (machine or {}).get("lines") or []:
+        id_ = m.get("id")
+        if not id_ or id_ in lines or id_ in domains or id_ in thrown or m.get("parent") not in lines or not m.get("text"):
+            continue                                        # the parent went, or a session threw the line out: the machine's line goes with it
+        lines[id_] = {"id": id_, "parent": m["parent"], "text": m["text"], "state": "unknown", "added": m.get("added"), "examined": None, "not_understood": [], "with": [],
+                      "machine": dict(m.get("by") or {}), "why": m.get("why"), **({"from": m["from"]} if m.get("from") else {})}
+    for q in (machine or {}).get("questions") or []:
+        if q.get("line") in lines and q.get("asks"):
+            lines[q["line"]].setdefault("asked_by_the_machine", []).append(q["asks"])
+    for t in (machine or {}).get("ties") or []:
+        a, b = (list(t.get("between") or []) + [None, None])[:2]
+        if t.get("kind") == "needs" and a in lines and b in lines and a != b and b not in lines[a]["with"]:
+            lines[a]["with"].append(b)
+            lines[a].setdefault("with_by_the_machine", []).append(b)
     for id_, line in lines.items():
         if line["parent"] not in lines and line["parent"] not in domains:
             faults.append("%s hangs under %r, which is not on the list" % (id_, line["parent"]))
@@ -333,7 +389,7 @@ def not_on_the_list(doc, world, lines):
     return out
 
 
-def ties(doc, lines):
+def ties(doc, lines, machine=None):
     declared = OrderedDict()
     for id_, line in lines.items():
         for w in line["with"]:
@@ -341,6 +397,10 @@ def ties(doc, lines):
                 declared.setdefault(frozenset((id_, w)), (id_, w))
     hold = OrderedDict((frozenset(t["between"]), t) for t in doc.get("ties_that_hold") or [] if len(t.get("between") or []) == 2)
     unfit = OrderedDict((frozenset(t["between"]), t) for t in doc.get("ties_that_do_not_fit") or [] if len(t.get("between") or []) == 2)
+    for t in (machine or {}).get("ties") or []:              # a pull the machine proposed and a second model confirmed: shown as the machine's, beside the sessions'
+        pair = list(t.get("between") or [])
+        if t.get("kind") == "does_not_fit" and len(pair) == 2 and pair[0] in lines and pair[1] in lines and frozenset(pair) not in unfit and frozenset(pair) not in hold:
+            unfit[frozenset(pair)] = {"between": pair, "why": t.get("why"), "found": t.get("added"), "machine": dict(t.get("by") or {})}
     open_ = [pair for key, pair in declared.items() if key not in hold and key not in unfit]
     tied = set(i for key in list(declared) + list(hold) + list(unfit) for i in key)
     ahead = []
@@ -348,7 +408,9 @@ def ties(doc, lines):
         for x, y in ((a, b), (b, a)):
             if lines[x]["state"] in WORKS + PARTLY and lines[y]["state"] in NOT:
                 ahead.append({"line": x, "state": lines[x]["state"], "waits_for": y, "whose_state_is": lines[y]["state"]})
-    return {"declared": len(set(declared) | set(hold) | set(unfit)), "hold": list(hold.values()), "do_not_fit": list(unfit.values()), "open": open_, "ahead_of_their_partner": ahead, "tied": tied}
+    both = [list(pair) for pair in open_ if lines[pair[0]]["state"] not in NOT and lines[pair[1]]["state"] not in NOT]      # nobody wrote what makes it hold: a session, or the list's own work, is to look
+    return {"declared": len(set(declared) | set(hold) | set(unfit)), "hold": list(hold.values()), "do_not_fit": list(unfit.values()), "open": open_, "ahead_of_their_partner": ahead, "tied": tied,
+            "both_ends_work_at_least_in_part": both}
 
 
 def rests_on(id_, lines, kids):
@@ -362,13 +424,15 @@ def rests_on(id_, lines, kids):
     return out
 
 
-def picture(doc, lines, world, day, history):
+def picture(doc, lines, world, day, history, machine=None, moved=None):
     kids = children_of(lines)
-    t = ties(doc, lines)
-    hand = [l for l in lines.values() if "bound" not in l]
+    t = ties(doc, lines, machine)
+    hand = [l for l in lines.values() if "bound" not in l and "machine" not in l]
+    by_machine = [l for l in lines.values() if "machine" in l]
     states = Counter(l["state"] for l in lines.values())
     never = [i for i, l in lines.items() if not l.get("examined")]
     stale = [i for i, l in lines.items() if l.get("examined") and (days_between(l["examined"], day) or 0) > STALE_AFTER]
+    never = [i for i in never if "machine" not in lines[i]]
     one_line = [l["id"] for l in hand if not kids.get(l["id"]) and l["state"] not in WORKS and "forecast" not in l]
     silent = [l["id"] for l in hand if not kids.get(l["id"]) and l["state"] not in WORKS and not l["not_understood"] and "forecast" not in l]
     alone = [l["id"] for l in hand if l["id"] not in t["tied"]]
@@ -404,7 +468,8 @@ def picture(doc, lines, world, day, history):
     missing = not_on_the_list(doc, world, lines)
     docs = doc.get("documents") or []
     waiting = [c.get("id") for c in world.candidates if c.get("id") not in world.judged]
-    now = {"lines": len(lines), "by_hand": len(hand), "questions": sum(len(l["not_understood"]) for l in lines.values()), "ties": t["declared"], "hold": len(t["hold"]), "do_not_fit": len(t["do_not_fit"]),
+    now = {"lines": len(lines), "by_hand": len(hand), "by_the_machine": len(by_machine), "questions": sum(len(l["not_understood"]) for l in lines.values()),
+           "questions_by_the_machine": sum(len(l.get("asked_by_the_machine") or []) for l in lines.values()), "ties": t["declared"], "hold": len(t["hold"]), "do_not_fit": len(t["do_not_fit"]),
            "the_owner_said": len(doc.get("the_owner_said") or [])}
     past = [h for h in history if h.get("day") != day]
     before = past[-1] if past else None
@@ -417,16 +482,19 @@ def picture(doc, lines, world, day, history):
     out = OrderedDict()
     out["lines"] = len(lines)
     out["written_by_hand"] = len(hand)
-    out["counted_by_the_machine"] = len(lines) - len(hand)
+    out["counted_by_the_machine"] = len(lines) - len(hand) - len(by_machine)
+    out["proposed_by_the_machine_and_confirmed_by_a_second_model"] = len(by_machine)
     out["by_state"] = OrderedDict((s, states.get(s, 0)) for s in STATES)
     out["work"], out["partly"], out["do_not_work"] = sum(states[s] for s in WORKS), sum(states[s] for s in PARTLY), sum(states[s] for s in NOT)
     out["questions_nobody_has_answered"] = now["questions"]
+    out["questions_asked_by_the_machine"] = now["questions_by_the_machine"]
     out["never_gone_over_by_a_session"] = len(never)
     out["gone_over_more_than_%d_days_ago" % STALE_AFTER] = len(stale)
     out["still_one_line"] = len(one_line)
     out["say_nothing_of_what_is_not_understood"] = len(silent)
     out["ties"] = OrderedDict((("declared", t["declared"]), ("hold_with_what_made_them_hold", len(t["hold"])), ("do_not_fit", len(t["do_not_fit"])), ("open", len(t["open"])),
-                               ("a_line_ahead_of_the_line_it_needs", len(t["ahead_of_their_partner"])), ("lines_by_hand_tied_to_nothing", len(alone))))
+                               ("a_line_ahead_of_the_line_it_needs", len(t["ahead_of_their_partner"])), ("both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them", len(t["both_ends_work_at_least_in_part"])),
+                               ("lines_by_hand_tied_to_nothing", len(alone)), ("do_not_fit_proposed_by_the_machine", sum(1 for x in t["do_not_fit"] if x.get("machine")))))
     out["not_reached_from_the_launch"] = len(unreached)
     out["forecasts"] = OrderedDict((("made", len(forecasts)), ("due", sum(1 for f in forecasts if f["due"])), ("next_due", next((f["by"] for f in forecasts if f["came_true"] is None and not f["due"]), None))))
     out["what_the_owner_said"] = now["the_owner_said"]
@@ -436,11 +504,18 @@ def picture(doc, lines, world, day, history):
     out["not_on_the_list"] = OrderedDict((k, len(v)) for k, v in missing.items())
     out["bound_to_something_that_is_gone"] = sum(1 for l in lines.values() if l.get("broken"))
     out["red_team_candidates_waiting_for_a_judgement"] = len(waiting)
+    work = (machine or {}).get("nights") or []
+    out["the_list_works_on_itself"] = OrderedDict((("nights_it_worked", len(work)), ("last_worked_on", work[-1].get("day") if work else None),
+                                                   ("lines_it_has_gone_over", len((machine or {}).get("visited") or {})), ("documents_it_has_read", len((machine or {}).get("documents") or {})),
+                                                   ("red_team_candidates_it_judged", len((machine or {}).get("candidates_judged") or {})),
+                                                   ("times_its_checker_failed_the_control", sum(int(n.get("control_failed") or 0) for n in work))))
+    recent = [m for m in (moved or []) if (days_between(m.get("day") or day, day) or 0) <= 7]
+    out["moved_in_the_last_7_days"] = OrderedDict((k, sum(1 for m in recent if m.get("how") == k)) for k in ("better", "worse", "new", "gone"))
     out["grew_by"] = (now["lines"] - before["lines"]) if before else None
     out["since"] = before["day"] if before else None
     out["last_grew_on"] = grew_on
     out["days_since_it_grew"] = days_between(grew_on, day) if grew_on else None
-    detail = {"parts": parts, "gate": gate, "domains": domains, "forecasts": forecasts, "missing": missing, "ties": t, "never": never, "stale": stale, "one_line": one_line, "silent": silent, "alone": alone, "unreached": unreached,
+    detail = {"parts": parts, "gate": gate, "by_machine": [l["id"] for l in by_machine], "moved": list(moved or []), "domains": domains, "forecasts": forecasts, "missing": missing, "ties": t, "never": never, "stale": stale, "one_line": one_line, "silent": silent, "alone": alone, "unreached": unreached,
               "waiting": waiting, "now": now}
     return out, detail
 
@@ -464,6 +539,12 @@ def markdown(doc, lines, pic, detail, faults, day):
     for n, step in enumerate(doc.get("how_to_use") or [], 1):
         add("%d. %s" % (n, step))
     add("")
+    if doc.get("how_it_grows_by_itself"):
+        add("## How the list works on itself, with no session")
+        add("")
+        for n, step in enumerate(doc["how_it_grows_by_itself"], 1):
+            add("%d. %s" % (n, step))
+        add("")
     add("## The product, as the owner defined it")
     add("")
     if THE_PRODUCT in lines:
@@ -477,10 +558,16 @@ def markdown(doc, lines, pic, detail, faults, day):
             add("")
     add("## The picture on %s" % day)
     add("")
-    add("- **%d lines**: %d written by hand, %d counted by the machine. %s" % (pic["lines"], pic["written_by_hand"], pic["counted_by_the_machine"],
+    add("- **%d lines**: %d written by hand, %d counted by the machine, %d proposed by the machine and confirmed by a second model. %s" % (pic["lines"], pic["written_by_hand"], pic["counted_by_the_machine"],
+        pic["proposed_by_the_machine_and_confirmed_by_a_second_model"],
         ("The list grew by %d since %s." % (pic["grew_by"], pic["since"])) if pic["grew_by"] else "The list has not grown since %s." % pic["since"] if pic["since"] else "This is its first count."))
     add("- **%d do not work, %d work in part, %d work.** By state: %s." % (pic["do_not_work"], pic["partly"], pic["work"], ", ".join("%s %d" % (s, n) for s, n in pic["by_state"].items() if n)))
-    add("- **%d questions nobody has answered** are written on the lines." % pic["questions_nobody_has_answered"])
+    add("- **%d questions nobody has answered** are written on the lines by sessions; %d more were asked by the machine." % (pic["questions_nobody_has_answered"], pic["questions_asked_by_the_machine"]))
+    wk, mv = pic["the_list_works_on_itself"], pic["moved_in_the_last_7_days"]
+    add("- **The list works on itself:** %s In the last seven days %d lines moved up, %d fell back, %d are new, %d are gone." % (
+        ("%d nights so far, the last on %s; %d lines gone over, %d documents read, %d of the red team's candidates judged; its checker failed the control %d times." % (
+            wk["nights_it_worked"], wk["last_worked_on"], wk["lines_it_has_gone_over"], wk["documents_it_has_read"], wk["red_team_candidates_it_judged"], wk["times_its_checker_failed_the_control"]))
+        if wk["nights_it_worked"] else "it has not worked a night yet.", mv["better"], mv["worse"], mv["new"], mv["gone"]))
     t = pic["ties"]
     add("- **Ties: %d declared. %d hold, with what made them hold. %d do not fit. %d are open.** In %d of the open ones a line is ahead of the line it needs. %d lines written by hand are tied to nothing." %
         (t["declared"], t["hold_with_what_made_them_hold"], t["do_not_fit"], t["open"], t["a_line_ahead_of_the_line_it_needs"], t["lines_by_hand_tied_to_nothing"]))
@@ -519,7 +606,8 @@ def markdown(doc, lines, pic, detail, faults, day):
     add("")
     for tie in detail["ties"]["do_not_fit"]:
         a, b = tie["between"]
-        add("- **%s ↔ %s.** %s *(%s: %s. %s: %s. Found %s.)*" % (a, b, tie.get("why") or "", a, lines[a]["text"], b, lines[b]["text"], tie.get("found") or ""))
+        add("- **%s ↔ %s.** %s *(%s: %s. %s: %s. Found %s%s.)*" % (a, b, tie.get("why") or "", a, lines[a]["text"], b, lines[b]["text"], tie.get("found") or "",
+                                                                    ("; proposed by %s and confirmed by %s, no session has looked at it" % (tie["machine"].get("proposed"), tie["machine"].get("confirmed"))) if tie.get("machine") else ""))
     add("")
     add("## Ties that hold, and what made them hold (%d)" % len(detail["ties"]["hold"]))
     add("")
@@ -534,6 +622,14 @@ def markdown(doc, lines, pic, detail, faults, day):
         add("")
         for x in detail["ties"]["ahead_of_their_partner"]:
             add("- **%s** (%s) needs **%s** (%s): %s ← %s" % (x["line"], x["state"], x["waits_for"], x["whose_state_is"], lines[x["line"]]["text"], lines[x["waits_for"]]["text"]))
+        add("")
+    if detail["moved"]:
+        add("## What moved (the newest first)")
+        add("")
+        for m in list(reversed(detail["moved"]))[:60]:
+            what = lines[m["id"]]["text"] if m["id"] in lines else ""
+            add("- %s · **%s** %s%s%s" % (m["day"], m["id"], {"better": "moved up", "worse": "fell back", "changed": "changed", "new": "is new", "gone": "is gone"}[m["how"]],
+                                          (": %s → %s" % (m.get("from"), m.get("to"))) if m.get("from") and m.get("to") else (" (by %s)" % m["by"]) if m.get("by") else "", (". " + what) if what else ""))
         add("")
     add("## Forecasts")
     add("")
@@ -568,9 +664,15 @@ def markdown(doc, lines, pic, detail, faults, day):
         tail = " — *%s*" % line["state"] + ("; %s" % line["figure"] if line.get("figure") else "") + (" **(what it was bound to is gone)**" if line.get("broken") else "")
         if line.get("forecast"):
             tail += "; forecast for %s at %d%%" % (line["forecast"].get("by"), round(100 * (line["forecast"].get("probability") or 0)))
+        if "machine" in line:
+            tail += "; proposed by %s, confirmed by %s, %s; no session has looked at it" % (line["machine"].get("proposed") or "a model", line["machine"].get("confirmed") or "a second model", line.get("added") or "")
+            if line.get("from"):
+                tail += "; from the red team's %s" % line["from"]
         add("%s- %s **%s** %s%s" % (pad, box(line), id_, line["text"], tail))
         for q in line["not_understood"]:
             add("%s  - ? %s" % (pad, q))
+        for q in line.get("asked_by_the_machine") or []:
+            add("%s  - ? (the machine asks) %s" % (pad, q))
         if line["with"]:
             add("%s  - with: %s" % (pad, ", ".join(line["with"])))
         fold(kids.get(id_) or [], depth + 1)
@@ -612,22 +714,26 @@ def run(root="."):
         rep.note("no checklist is kept yet (pipeline_state/checklist.json): nothing written")
         return rep.finish()
     world = World(root)
-    lines, faults = read_lines(doc, world)
+    machine = jread(os.path.join(root, *MACHINE), {}) or {}
+    lines, faults = read_lines(doc, world, machine)
     state_path = os.path.join(root, "pipeline_state", "checklist_state.json")
     state = jread(state_path, {}) or {}
     history = list(state.get("history") or [])
-    _, first = picture(doc, lines, world, day, history)
+    now_states = OrderedDict((i, l["state"]) for i, l in lines.items())
+    moved = (list(state.get("moved") or []) + moves(state.get("states"), lines, day))[-MOVES_KEPT:]
+    _, first = picture(doc, lines, world, day, history, machine, moved)
     entry = dict(first["now"], day=day)
     if history and history[-1].get("day") == day:
         history[-1] = entry
     elif not history or {k: v for k, v in history[-1].items() if k != "day"} != first["now"]:
         history.append(entry)
     history = history[-400:]
-    pic, detail = picture(doc, lines, world, day, history)
-    if history != (state.get("history") or []):
+    pic, detail = picture(doc, lines, world, day, history, machine, moved)
+    kept = {"history": history, "states": now_states, "moved": moved}
+    if kept != {"history": state.get("history") or [], "states": state.get("states"), "moved": state.get("moved") or []}:
         os.makedirs(os.path.dirname(state_path), exist_ok=True)
         with open(state_path, "w", encoding="utf-8") as fh:
-            json.dump({"history": history}, fh, ensure_ascii=False, indent=1)
+            json.dump(kept, fh, ensure_ascii=False, indent=1)
     t = detail["ties"]
     out = OrderedDict()
     out["contract"] = CONTRACT
@@ -638,7 +744,9 @@ def run(root="."):
     out["the_launch_gate"] = {"says": lines[THE_GATE]["text"] if THE_GATE in lines else None, "conditions": detail["gate"]}
     out["picture"] = pic
     out["domains"] = sorted(detail["domains"], key=lambda x: (-(x["share_that_does_not_work"] or 0), x["id"]))
-    out["ties"] = {"that_do_not_fit": t["do_not_fit"], "that_hold": t["hold"], "open": [list(p) for p in t["open"]], "a_line_ahead_of_the_line_it_needs": t["ahead_of_their_partner"]}
+    out["ties"] = {"that_do_not_fit": t["do_not_fit"], "that_hold": t["hold"], "open": [list(p) for p in t["open"]], "a_line_ahead_of_the_line_it_needs": t["ahead_of_their_partner"],
+                   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": t["both_ends_work_at_least_in_part"]}
+    out["what_moved"] = list(reversed(moved))[:200]
     out["forecasts"] = detail["forecasts"]
     out["not_on_the_list"] = detail["missing"]
     out["faults_of_the_source"] = faults
@@ -646,7 +754,7 @@ def run(root="."):
                          "red_team_candidates_waiting": detail["waiting"]}
     out["documents"] = {"in_the_repository": doc.get("documents"), "outside": doc.get("outside_the_repository")}
     out["the_owner_said"] = doc.get("the_owner_said")
-    out["lines"] = [OrderedDict((k, l[k]) for k in ("id", "parent", "domain", "text", "state", "figure", "not_understood", "with", "added", "examined", "forecast", "bound", "broken") if l.get(k) not in (None, [], ""))
+    out["lines"] = [OrderedDict((k, l[k]) for k in ("id", "parent", "domain", "text", "state", "figure", "not_understood", "asked_by_the_machine", "with", "with_by_the_machine", "added", "examined", "forecast", "bound", "broken", "machine", "why", "from") if l.get(k) not in (None, [], ""))
                     for l in lines.values()]
     save_if_changed(os.path.join(cat, "checklist.json"), out, day)
     text = markdown(doc, lines, pic, detail, faults, day)
@@ -662,6 +770,9 @@ def run(root="."):
             fh.write(text)
     rep.inc("lines", pic["lines"])
     rep.inc("written_by_hand", pic["written_by_hand"])
+    rep.inc("proposed_by_the_machine", pic["proposed_by_the_machine_and_confirmed_by_a_second_model"])
+    for how, n in pic["moved_in_the_last_7_days"].items():
+        rep.inc("moved_in_7_days_" + how, n)
     rep.inc("do_not_work", pic["do_not_work"])
     rep.inc("work_in_part", pic["partly"])
     rep.inc("work", pic["work"])
