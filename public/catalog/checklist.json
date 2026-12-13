@@ -211,18 +211,21 @@
     "id": "L1.5",
     "says": "BDF's body dances any dance well enough that a person enjoys watching it",
     "state": "nothing",
-    "rests_on": 15,
+    "rests_on": 18,
     "work": 0,
     "partly": 1,
-    "do_not": 14,
-    "by_hand": 10,
-    "by_hand_that_do_not_work": 10,
+    "do_not": 17,
+    "by_hand": 13,
+    "by_hand_that_do_not_work": 13,
     "questions": 5,
     "weakest": [
      "B1",
      "B10",
      "B2",
      "B3",
+     "B3.m3",
+     "B3.m2",
+     "B3.m1",
      "B4",
      "B5",
      "B7",
@@ -396,35 +399,35 @@
   ]
  },
  "picture": {
-  "lines": 958,
-  "written_by_hand": 362,
-  "counted_by_the_machine": 596,
-  "proposed_by_the_machine_and_confirmed_by_a_second_model": 0,
+  "lines": 966,
+  "written_by_hand": 363,
+  "counted_by_the_machine": 598,
+  "proposed_by_the_machine_and_confirmed_by_a_second_model": 5,
   "by_state": {
    "nightly": 76,
    "proven": 0,
    "kept": 31,
    "partial": 312,
-   "unknown": 84,
-   "nothing": 266,
-   "paper": 72,
-   "gap": 117
+   "unknown": 89,
+   "nothing": 268,
+   "paper": 71,
+   "gap": 119
   },
   "work": 107,
   "partly": 312,
-  "do_not_work": 539,
-  "questions_nobody_has_answered": 191,
+  "do_not_work": 547,
+  "questions_nobody_has_answered": 192,
   "questions_asked_by_the_machine": 0,
-  "never_gone_over_by_a_session": 668,
+  "never_gone_over_by_a_session": 670,
   "gone_over_more_than_30_days_ago": 0,
   "still_one_line": 201,
   "say_nothing_of_what_is_not_understood": 94,
   "ties": {
-   "declared": 450,
+   "declared": 454,
    "hold_with_what_made_them_hold": 7,
-   "do_not_fit": 21,
-   "open": 422,
-   "a_line_ahead_of_the_line_it_needs": 132,
+   "do_not_fit": 22,
+   "open": 425,
+   "a_line_ahead_of_the_line_it_needs": 134,
    "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 73,
    "lines_by_hand_tied_to_nothing": 99,
    "do_not_fit_proposed_by_the_machine": 0
@@ -447,17 +450,17 @@
   "bound_to_something_that_is_gone": 0,
   "red_team_candidates_waiting_for_a_judgement": 5,
   "the_list_works_on_itself": {
-   "nights_it_worked": 1,
+   "nights_it_worked": 2,
    "last_worked_on": "2026-12-13",
    "lines_it_has_gone_over": 4,
    "documents_it_has_read": 1,
-   "red_team_candidates_it_judged": 2,
+   "red_team_candidates_it_judged": 4,
    "times_its_checker_failed_the_control": 0
   },
   "moved_in_the_last_7_days": {
    "better": 0,
-   "worse": 0,
-   "new": 0,
+   "worse": 1,
+   "new": 8,
    "gone": 0
   },
   "grew_by": null,
@@ -471,12 +474,26 @@
    "name": "The mentor's body",
    "he": "הגוף של ה-BDF",
    "why": "The figure that shows every move.",
-   "lines": 15,
-   "by_hand": 10,
+   "lines": 18,
+   "by_hand": 13,
    "work": 0,
    "partly": 1,
-   "do_not": 14,
+   "do_not": 17,
    "questions": 5,
+   "share_that_does_not_work": 0.94,
+   "not_reached_from_the_launch": 0
+  },
+  {
+   "id": "F",
+   "name": "Foresight",
+   "he": "ראיית הנולד",
+   "why": "Where the technology, the market, the science and the law are going; forecasts that are scored.",
+   "lines": 41,
+   "by_hand": 27,
+   "work": 0,
+   "partly": 3,
+   "do_not": 38,
+   "questions": 10,
    "share_that_does_not_work": 0.93,
    "not_reached_from_the_launch": 0
   },
@@ -491,20 +508,6 @@
    "partly": 1,
    "do_not": 12,
    "questions": 4,
-   "share_that_does_not_work": 0.92,
-   "not_reached_from_the_launch": 0
-  },
-  {
-   "id": "F",
-   "name": "Foresight",
-   "he": "ראיית הנולד",
-   "why": "Where the technology, the market, the science and the law are going; forecasts that are scored.",
-   "lines": 39,
-   "by_hand": 26,
-   "work": 0,
-   "partly": 3,
-   "do_not": 36,
-   "questions": 9,
    "share_that_does_not_work": 0.92,
    "not_reached_from_the_launch": 0
   },
@@ -527,13 +530,13 @@
    "name": "The launch: the stage at which we go to market",
    "he": "ההשקה: באיזה שלב יוצאים לשוק",
    "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it.",
-   "lines": 56,
-   "by_hand": 45,
+   "lines": 58,
+   "by_hand": 47,
    "work": 1,
    "partly": 5,
-   "do_not": 50,
+   "do_not": 52,
    "questions": 45,
-   "share_that_does_not_work": 0.89,
+   "share_that_does_not_work": 0.9,
    "not_reached_from_the_launch": 0
   },
   {
@@ -555,13 +558,13 @@
    "name": "Truth",
    "he": "אמת",
    "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
-   "lines": 76,
+   "lines": 77,
    "by_hand": 29,
    "work": 4,
    "partly": 17,
-   "do_not": 55,
+   "do_not": 56,
    "questions": 19,
-   "share_that_does_not_work": 0.72,
+   "share_that_does_not_work": 0.73,
    "not_reached_from_the_launch": 0
   },
   {
@@ -874,6 +877,14 @@
     ],
     "found": "2026-12-13",
     "why": "The machine is to go on for half a year with no session. Any correction to the machine itself reaches the repository only through the owner's browser, with a session."
+   },
+   {
+    "between": [
+     "F8",
+     "O11"
+    ],
+    "found": "2026-12-13",
+    "why": "The list is to foresee the technology and the market by itself. The only door to the web the provider gives a machine costs money, and nothing may cost money."
    }
   ],
   "that_hold": [
@@ -1594,6 +1605,18 @@
    [
     "F6",
     "F1.1"
+   ],
+   [
+    "F8.1",
+    "F1"
+   ],
+   [
+    "F8.1",
+    "F3"
+   ],
+   [
+    "F8.1",
+    "X1"
    ],
    [
     "L0",
@@ -2836,6 +2859,18 @@
     "whose_state_is": "nothing"
    },
    {
+    "line": "F3",
+    "state": "partial",
+    "waits_for": "F8.1",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "X1",
+    "state": "partial",
+    "waits_for": "F8.1",
+    "whose_state_is": "nothing"
+   },
+   {
     "line": "L0.1",
     "state": "partial",
     "waits_for": "L0",
@@ -3163,7 +3198,7 @@
     "line": "L6",
     "state": "partial",
     "waits_for": "F8",
-    "whose_state_is": "paper"
+    "whose_state_is": "nothing"
    },
    {
     "line": "L6",
@@ -3373,7 +3408,7 @@
     "line": "F9",
     "state": "partial",
     "waits_for": "F8",
-    "whose_state_is": "paper"
+    "whose_state_is": "nothing"
    },
    {
     "line": "O7.2",
@@ -3713,7 +3748,71 @@
    ]
   ]
  },
- "what_moved": [],
+ "what_moved": [
+  {
+   "day": "2026-12-13",
+   "id": "B3.m3",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "B3.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "B3.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L9.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L9.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "N.hole.J9",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "F8.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "F8",
+   "how": "worse",
+   "from": "paper",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "N.hole.J10",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  }
+ ],
  "forecasts": [
   {
    "id": "F5.8",
@@ -3819,7 +3918,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 668,
+  "never_gone_over_by_a_session": 670,
   "still_one_line": [
    "L1.1",
    "L1.2",
@@ -3923,6 +4022,7 @@
    "F4",
    "F6",
    "F7",
+   "F8.1",
    "L0.1",
    "L0.2",
    "L0.3",
@@ -3985,7 +4085,6 @@
    "A.line.15",
    "L1.13",
    "L2.5",
-   "L9",
    "T3.1",
    "T3.2",
    "T3.3",
@@ -7322,7 +7421,7 @@
    "not_understood": [
     "The two models are small and of one family. The second confirms the form of what the first proposed; it is not a second mind (X6).",
     "After half a year of this, is the list better understood or only longer? Nobody will have read the machine's lines. The one measure kept is how many of them a session later throws out.",
-    "Built and tested on 13 December. No scheduled night has run it yet."
+    "First real night (13 December, atlas_daily 109): four lines and one document came back with nothing to offer, and the night kept no trace of what the model said (the register, J10). The question was changed the same day to two steps. Whether the lines it now enters are worth having is read from the next nights."
    ],
    "with": [
     "X6",
@@ -7412,6 +7511,19 @@
    "bound": {
     "kind": "board",
     "ref": "list_works_on_itself"
+   }
+  },
+  {
+   "id": "N.hole.J10",
+   "parent": "X10.2",
+   "domain": "X",
+   "text": "The list's first night of its own work entered nothing, and could not be read.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J10)",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "hole",
+    "ref": "J10"
    }
   },
   {
@@ -7916,13 +8028,43 @@
    "parent": "F",
    "domain": "F",
    "text": "The watch every night, by a question with a search",
-   "state": "paper",
+   "state": "nothing",
    "not_understood": [
-    "Built on 13 December (the stage watch): nine subjects in a round. Whether any free model may search was not known when it was built: the provider's price page gives the free search to one older lite model only. The stage finds out by asking.",
-    "A reading is one model's, read by no session. In half a year with no session nobody will have checked one of them."
+    "Tried on the real service on 13 December: no free model answers with a search (the register, J9). The stage is in the night, asks nothing, and tries again every 30 days.",
+    "With no search, nothing outside the library reaches the list by itself: not a new device, not a new law, not a rival. In half a year with no session the lines of foresight stay as they were on 13 December."
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "F8.1",
+   "parent": "F8",
+   "domain": "F",
+   "text": "A watch from the free sources the machine already reads: what changed in a fixed set of encyclopedia articles, and the new papers on a fixed set of questions",
+   "state": "nothing",
+   "not_understood": [
+    "Which articles and which questions? An article on a device changes when the device does, but late and unevenly. Not designed."
+   ],
+   "with": [
+    "F1",
+    "F3",
+    "X1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "N.hole.J9",
+   "parent": "F8",
+   "domain": "F",
+   "text": "The free tier gives the machine no web search.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J9)",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "hole",
+    "ref": "J9"
+   }
   },
   {
    "id": "F.board.watch_by_search",
@@ -17861,6 +18003,71 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "L9.m1",
+   "parent": "L9",
+   "domain": "L",
+   "text": "A formal record of human review for each piece of content.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "The standard explicitly requires review by people before anything can be activated on the platform."
+  },
+  {
+   "id": "L9.m2",
+   "parent": "L9",
+   "domain": "L",
+   "text": "Verified rights clearances for every dance in the library.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "Rights clearance is a core component of the activation standard and cannot be bypassed."
+  },
+  {
+   "id": "B3.m1",
+   "parent": "B3",
+   "domain": "B",
+   "text": "The verified identity of the person or organization holding the rights to each specific motion file.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "Without knowing who holds the motion, rights cannot be cleared for launch."
+  },
+  {
+   "id": "B3.m2",
+   "parent": "B3",
+   "domain": "B",
+   "text": "A complete inventory of every dance style whose motion data is currently stored and usable.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "The system cannot teach dances if their available motion coverage remains unmapped."
+  },
+  {
+   "id": "B3.m3",
+   "parent": "B3",
+   "domain": "B",
+   "text": "The precise legal terms and permissions attached to each motion asset for educational distribution.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "Motion cannot be deployed without knowing the exact rights governing its public use."
   }
  ],
  "updated": "2026-12-13"

@@ -1,8 +1,225 @@
 {
- "lines": [],
+ "lines": [
+  {
+   "id": "L9.m1",
+   "parent": "L9",
+   "text": "A formal record of human review for each piece of content.",
+   "why": "The standard explicitly requires review by people before anything can be activated on the platform.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "L9.m2",
+   "parent": "L9",
+   "text": "Verified rights clearances for every dance in the library.",
+   "why": "Rights clearance is a core component of the activation standard and cannot be bypassed.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "B3.m1",
+   "parent": "B3",
+   "text": "The verified identity of the person or organization holding the rights to each specific motion file.",
+   "why": "Without knowing who holds the motion, rights cannot be cleared for launch.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "B3.m2",
+   "parent": "B3",
+   "text": "A complete inventory of every dance style whose motion data is currently stored and usable.",
+   "why": "The system cannot teach dances if their available motion coverage remains unmapped.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "B3.m3",
+   "parent": "B3",
+   "text": "The precise legal terms and permissions attached to each motion asset for educational distribution.",
+   "why": "Motion cannot be deployed without knowing the exact rights governing its public use.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  }
+ ],
  "ties": [],
  "questions": [],
- "refused": [],
+ "refused": [
+  {
+   "line": "L11",
+   "what": "A standard notation for the state of every file so an agent reads them without doubt.",
+   "said": "already on the list as X11. This is a task/solution for implementing the language, not an element of it.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L11",
+   "what": "A defined syntax for ties between lines so an agent can follow them.",
+   "said": "already on the list as X12. This is a task/solution for implementing the language, not an element of it.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L11",
+   "what": "How does an AI distinguish a descriptive statement from a normative rule in this language?",
+   "said": "already on the list as X11. The question is answered by the definition of the language's structure.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L11",
+   "what": "What mechanism halts evaluation when a circular dependency appears in the ties?",
+   "said": "already on the list as X12. This is a task/solution for the system, not an element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L8",
+   "what": "How are disagreements between different gate reviewers resolved before launch?",
+   "said": "already on the list as L1.12. Dispute resolution is a process task, not a product element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L8",
+   "what": "What triggers a re-evaluation of a gate once it has been marked as passed?",
+   "said": "already on the list as L1.12. This is a process task, not a product element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L9",
+   "what": "Which specific individuals are authorized to perform the reviews required by the standard?",
+   "said": "This is a question that is not an element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L9",
+   "what": "How are rights disputes handled when testing content on the platform?",
+   "said": "This is a question about process/policy, not an element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "B3",
+   "what": "A tie: B3 (Motion that exists: who holds it, for which dances, under which rights) cannot work without C5 (The rights in a choreography)",
+   "said": "already on the list as C5. Ties are not allowed; lines must be independent or hierarchical.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "B3",
+   "what": "A tie: B3 (Motion that exists: who holds it, for which dances, under which rights) cannot work without A11 (The intelligence picture: every kind of evidence about a dance (the plan of 30 N)",
+   "said": "already on the list as A11. Ties are not allowed; lines must be independent or hierarchical.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "B3",
+   "what": "A tie: B3 (Motion that exists: who holds it, for which dances, under which rights) cannot work without X11 (One meaning for each word of state across all files: held, ready, published, may)",
+   "said": "already on the list as X11. Ties are not allowed; lines must be independent or hierarchical.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "B3",
+   "what": "Which specific legal agreements govern motion captured from public internet sources without explicit licensing?",
+   "said": "This is a question, not an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "B3",
+   "what": "How is ownership established when a traditional dance has no single documented author or holder?",
+   "said": "This is a question, not an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L8.1",
+   "what": "A standard for active profiles defining versioned dance knowledge bodies to power interactive readiness.",
+   "said": "This is a solution or task, not an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L9",
+   "what": "An automated daily readiness pipeline evaluating profiles against fifteen criteria without human intervention.",
+   "said": "This is a solution or task, not an element that must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L8.7",
+   "what": "Human BDF matching mechanisms connecting people through consented tastes, interests, language, and availability.",
+   "said": "already on the list as K9. This is already covered by K9 in the index.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  }
+ ],
  "nights": [
   {
    "day": "2026-12-13",
@@ -51,6 +268,122 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-13",
+   "visited": [
+    {
+     "line": "L11",
+     "how": "gone over",
+     "needed": [
+      "Definitions of the states of all files",
+      "Grammar for ties between lines",
+      "Rules for truth of sentences in the list",
+      "Parser for AI reading",
+      "Registry of valid word forms",
+      "Consistent terminology across all files"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "L8",
+     "how": "gone over",
+     "needed": [
+      "A standard for evidence across all nine gates",
+      "A rule for resolving conflicting gate reviews",
+      "A defined maturity level for each gate",
+      "A person responsible for signing off each gate",
+      "A record of prior gate evaluations",
+      "A timeline for checking gate readiness"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "L9",
+     "how": "gone over",
+     "needed": [
+      "Clear criteria for human review of content",
+      "Rights verification records for all dances",
+      "Platform test results for readiness",
+      "Designated reviewers for platform standards",
+      "Documentation of reviewed standards",
+      "Approval process for launch state"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "B3",
+     "how": "gone over",
+     "needed": [
+      "Holder of the motion",
+      "Scope of the dances",
+      "Legal clearance for use",
+      "Format of motion data",
+      "Source attribution record",
+      "Verification of terms"
+     ],
+     "returned": {
+      "children": 3,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 8
+    }
+   ],
+   "documents": [
+    {
+     "document": "ACTIVE_PROFILE_STANDARD.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Active Profile standards defining versioned dance knowledge preparation",
+      "Automated daily readiness pipeline measuring items against criteria",
+      "Human reviews for practitioner, teaching, language, rights and social accessibility",
+      "Music rights verification and two cleared recording options per tradition",
+      "Pilot testing for delivery platforms and synchronization validation",
+      "Human BDF matching based on voluntary musical and dance preferences",
+      "Optional augmented reality placement for teachers, friends, or formations",
+      "Queues separating research, video, rights, human review, and platform tasks"
+     ],
+     "returned": 3,
+     "offered": 3
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R3",
+     "how": "known"
+    },
+    {
+     "candidate": "R4",
+     "how": "known"
+    }
+   ],
+   "proposed": 21,
+   "confirmed": 5,
+   "refused": 16,
+   "control_failed": 0,
+   "new_lines": 5,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -82,8 +415,32 @@
    "on": "2026-12-13",
    "why": "The index already includes attention span duration as a requirement for age-specific design under P4.",
    "as": "P4"
+  },
+  "R3": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-13",
+   "why": "E8 already covers room furniture and safety sensing.",
+   "as": "E8"
+  },
+  "R4": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-13",
+   "why": "E5 explicitly covers reading the person's state including being tired or bored.",
+   "as": "E5"
   }
  },
- "score": {},
- "contract": "da_checklist_machine_v1"
+ "score": {
+  "gemini-3.5-flash-lite": {
+   "proposed": 21,
+   "refused": 16,
+   "confirmed": 5
+  },
+  "gemini-3.1-flash-lite": {
+   "checked": 21
+  }
+ },
+ "contract": "da_checklist_machine_v1",
+ "asked_as": 2
 }

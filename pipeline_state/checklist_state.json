@@ -1,14 +1,14 @@
 {
  "history": [
   {
-   "lines": 958,
-   "by_hand": 362,
-   "by_the_machine": 0,
-   "questions": 191,
+   "lines": 966,
+   "by_hand": 363,
+   "by_the_machine": 5,
+   "questions": 192,
    "questions_by_the_machine": 0,
-   "ties": 450,
+   "ties": 454,
    "hold": 7,
-   "do_not_fit": 21,
+   "do_not_fit": 22,
    "the_owner_said": 102,
    "day": "2026-12-13"
   }
@@ -159,6 +159,7 @@
   "X10.4.3": "kept",
   "X10.4.4": "kept",
   "O.board.list_works_on_itself": "partial",
+  "N.hole.J10": "gap",
   "X11": "nothing",
   "C1": "nothing",
   "C2": "nothing",
@@ -202,7 +203,9 @@
   "F5": "paper",
   "F6": "nothing",
   "F7": "nothing",
-  "F8": "paper",
+  "F8": "nothing",
+  "F8.1": "nothing",
+  "N.hole.J9": "gap",
   "F.board.watch_by_search": "paper",
   "F.watch.glasses": "nothing",
   "F.watch.assistants": "nothing",
@@ -971,7 +974,76 @@
   "N.workflow.weekly_report": "unknown",
   "L1.14": "nothing",
   "L10": "kept",
-  "L11": "unknown"
+  "L11": "unknown",
+  "L9.m1": "unknown",
+  "L9.m2": "unknown",
+  "B3.m1": "unknown",
+  "B3.m2": "unknown",
+  "B3.m3": "unknown"
  },
- "moved": []
+ "moved": [
+  {
+   "day": "2026-12-13",
+   "id": "N.hole.J10",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "F8",
+   "how": "worse",
+   "from": "paper",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "F8.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "N.hole.J9",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L9.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L9.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "B3.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "B3.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "B3.m3",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  }
+ ]
 }
