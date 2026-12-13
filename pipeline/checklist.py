@@ -148,7 +148,9 @@ class World:
             except Exception:
                 crons = []
             self.workflow[os.path.basename(f)[:-4]] = crons
-        self.watch = (jread(os.path.join(cat, "watch.json"), {}) or {}).get("subjects") or {}
+        watch = jread(os.path.join(cat, "watch.json"), {}) or {}
+        self.watch = watch.get("subjects") or {}
+        self.read_outside = [r for r in watch.get("read_outside") or [] if isinstance(r, dict)]      # what the watch read in studies, the newest first
         self.documents = sorted(os.path.basename(f) for f in glob.glob(os.path.join(root, "*.md")) if os.path.basename(f) != "CHECKLIST.md")      # the list's own readable copy is not a document to cover
 
     def everything(self, kind):
@@ -263,10 +265,22 @@ class World:
             if ref not in self.everything("watch"):
                 return None
             w = self.watch.get(ref) or {}
+            st = w.get("studies") or {}
+            studies = ""
+            if st.get("last_read"):
+                studies = "%d new studies read from an open index of papers and %d readings kept, the last on %s%s; studies only, each reading made by one model and checked against the abstract by a second, read by no session" % (
+                    int(st.get("read") or 0), int(st.get("kept") or 0), st["last_read"], "" if st.get("current") else " (it is old)")
+            elif st.get("index"):
+                studies = "its open index of papers has not been read yet"
+            elif "studies" in w:
+                studies = "no open index of studies answers what it asks"
             if not w.get("last_answered"):
-                return "The watch: " + plain(ref), "nothing", "no free model has answered it with a search yet"
+                if st.get("last_read"):
+                    return "The watch: " + plain(ref), "partial" if st.get("current") else "paper", "no free model searches the web; " + studies
+                return "The watch: " + plain(ref), "nothing", "no free model has answered it with a search yet" + ("; " + studies if studies else "")
             return ("The watch: " + plain(ref), "partial" if w.get("current") else "paper",
-                    "last answered on %s by %s, with %d addresses; one model's reading, read by no session%s" % (w["last_answered"], w.get("by"), len(w.get("found_at") or []), "" if w.get("current") else "; it is old"))
+                    "last answered on %s by %s, with %d addresses; one model's reading, read by no session%s%s" % (w["last_answered"], w.get("by"), len(w.get("found_at") or []), "" if w.get("current") else "; it is old",
+                                                                                                                   "; " + studies if st.get("last_read") else ""))
         if kind == "workflow":
             if ref not in self.workflow:
                 return None
@@ -509,6 +523,12 @@ def picture(doc, lines, world, day, history, machine=None, moved=None):
                                                    ("lines_it_has_gone_over", len((machine or {}).get("visited") or {})), ("documents_it_has_read", len((machine or {}).get("documents") or {})),
                                                    ("red_team_candidates_it_judged", len((machine or {}).get("candidates_judged") or {})),
                                                    ("times_its_checker_failed_the_control", sum(int(n.get("control_failed") or 0) for n in work))))
+    outside = [r for r in world.read_outside if r.get("touches") in lines]
+    out["read_outside"] = OrderedDict((("subjects_of_the_watch", len(world.everything("watch"))), ("answered_by_a_search", sum(1 for w in world.watch.values() if w.get("last_answered"))),
+                                       ("read_in_studies", sum(1 for w in world.watch.values() if (w.get("studies") or {}).get("last_read"))),
+                                       ("no_open_index_answers", sum(1 for w in world.watch.values() if "studies" in w and not (w.get("studies") or {}).get("index"))),
+                                       ("readings_kept", len(outside)), ("against_a_line", sum(1 for r in outside if r.get("how") == "against")), ("about_something_the_list_lacks", sum(1 for r in outside if r.get("how") == "new")),
+                                       ("lines_a_reading_bears_on", len({r["touches"] for r in outside}))))
     recent = [m for m in (moved or []) if (days_between(m.get("day") or day, day) or 0) <= 7]
     out["moved_in_the_last_7_days"] = OrderedDict((k, sum(1 for m in recent if m.get("how") == k)) for k in ("better", "worse", "new", "gone"))
     out["grew_by"] = (now["lines"] - before["lines"]) if before else None
@@ -516,7 +536,7 @@ def picture(doc, lines, world, day, history, machine=None, moved=None):
     out["last_grew_on"] = grew_on
     out["days_since_it_grew"] = days_between(grew_on, day) if grew_on else None
     detail = {"parts": parts, "gate": gate, "by_machine": [l["id"] for l in by_machine], "moved": list(moved or []), "domains": domains, "forecasts": forecasts, "missing": missing, "ties": t, "never": never, "stale": stale, "one_line": one_line, "silent": silent, "alone": alone, "unreached": unreached,
-              "waiting": waiting, "now": now}
+              "waiting": waiting, "now": now, "read_outside": outside}
     return out, detail
 
 
@@ -581,6 +601,9 @@ def markdown(doc, lines, pic, detail, faults, day):
     d = pic["documents"]
     add("- **Documents: %d in the repository; %d read for this list, %d never read for it, %d made by the machine.** Outside the repository %d were never read for it." %
         (d["in_the_repository"], d["read_for_this_list"], d["never_read_for_this_list"], d["made_by_the_machine"], d["outside_the_repository_never_read"]))
+    ro = pic["read_outside"]
+    add("- **From outside: of the watch's %d subjects, %d were answered by a search of the web, %d are read in studies, and no open index answers %d.** %d readings of studies are kept, bearing on %d lines: %d speak against a line, %d are about something the list lacks." %
+        (ro["subjects_of_the_watch"], ro["answered_by_a_search"], ro["read_in_studies"], ro["no_open_index_answers"], ro["readings_kept"], ro["lines_a_reading_bears_on"], ro["against_a_line"], ro["about_something_the_list_lacks"]))
     f = pic["forecasts"]
     add("- **Forecasts: %d made, %d due.**%s" % (f["made"], f["due"], " The next comes due on %s." % f["next_due"] if f["next_due"] else ""))
     add("- **The red team: %d candidates wait for a judgement.**" % pic["red_team_candidates_waiting_for_a_judgement"])
@@ -630,6 +653,16 @@ def markdown(doc, lines, pic, detail, faults, day):
             what = lines[m["id"]]["text"] if m["id"] in lines else ""
             add("- %s · **%s** %s%s%s" % (m["day"], m["id"], {"better": "moved up", "worse": "fell back", "changed": "changed", "new": "is new", "gone": "is gone"}[m["how"]],
                                           (": %s → %s" % (m.get("from"), m.get("to"))) if m.get("from") and m.get("to") else (" (by %s)" % m["by"]) if m.get("by") else "", (". " + what) if what else ""))
+        add("")
+    if detail.get("read_outside"):
+        add("## What the watch read outside (%d readings of studies; the newest first)" % len(detail["read_outside"]))
+        add("")
+        add("Each is one model's reading of one abstract, checked against it by a second model, read by no session. A lead, never a fact. Those that speak against a line and those about something the list lacks come first.")
+        add("")
+        order = {"against": 0, "new": 1, "supports": 2}
+        for r in sorted(detail["read_outside"], key=lambda r: order.get(r.get("how"), 3))[:40]:
+            add("- %s · %s · **%s %s** · %s *(%s, %s; %s)*" % (r.get("on"), plain(r.get("subject") or ""), {"against": "against", "new": "new under", "supports": "supports"}.get(r.get("how"), "bears on"), r["touches"], r.get("says"),
+                                                         r.get("title"), r.get("published"), r.get("address")))
         add("")
     add("## Forecasts")
     add("")
