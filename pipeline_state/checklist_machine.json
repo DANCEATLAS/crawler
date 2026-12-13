@@ -64,7 +64,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "thrown_out": "2026-12-13"
   },
   {
    "id": "L9.m4",
@@ -75,7 +76,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "thrown_out": "2026-12-13"
   },
   {
    "id": "B3.m4",
@@ -86,7 +88,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "thrown_out": "2026-12-13"
   },
   {
    "id": "L9.m5",
@@ -110,7 +113,41 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-13",
-   "from": "ACTIVE_PROFILE_STANDARD.md"
+   "from": "ACTIVE_PROFILE_STANDARD.md",
+   "thrown_out": "2026-12-13"
+  },
+  {
+   "id": "R10.m1",
+   "parent": "R10",
+   "text": "Common points in a lesson where learners decide to quit",
+   "why": "Identifying drop-off moments helps fix the teaching flow.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "V11.m1",
+   "parent": "V11",
+   "text": "The threshold of physical accuracy that qualifies a single step as successfully learned.",
+   "why": "Without a definition of a finished step, counting them becomes arbitrary and untestable.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "V5.m1",
+   "parent": "V5",
+   "text": "The physical markers that distinguish one regional style from another within the same dance family",
+   "why": "The mentor cannot adjust its body without knowing what specific visual traits define each style.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
   }
  ],
  "ties": [
@@ -121,6 +158,110 @@
    ],
    "kind": "needs",
    "why": "The system must respect the underlying legal rights in a choreography before utilizing its motion data.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "between": [
+    "K8",
+    "K5"
+   ],
+   "kind": "needs",
+   "why": "Safety between people is essential to ensure that community interactions remain supportive rather than comparative or harmful.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "between": [
+    "K8",
+    "P3"
+   ],
+   "kind": "needs",
+   "why": "Minds differ in their vulnerability to social pressure, so belonging must adapt to different sensitivities and fears.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "between": [
+    "K8",
+    "T4"
+   ],
+   "kind": "does_not_fit",
+   "why": "While T4 focuses on warmth without dependency, K8 specifically targets peer comparison and healthy group belonging.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "between": [
+    "R10",
+    "R6"
+   ],
+   "kind": "needs",
+   "why": "Counting who stays gives the numbers needed to study why people stop.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "between": [
+    "V11",
+    "P10"
+   ],
+   "kind": "needs",
+   "why": "Level and progress define how beginner states transition into proficiency across steps.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "between": [
+    "V11",
+    "V3"
+   ],
+   "kind": "needs",
+   "why": "The universal map provides the fundamental breakdown of body actions needed to count steps.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "between": [
+    "V5",
+    "V3"
+   ],
+   "kind": "needs",
+   "why": "Every style must be mapped to universal action, timing, and effort parameters to guide the mentor's body.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "between": [
+    "V5",
+    "V10"
+   ],
+   "kind": "needs",
+   "why": "Different styles change how steps are joined and partners are led socially.",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -186,6 +327,24 @@
   {
    "line": "B3",
    "asks": "How are disputed ownership claims on imported motion files resolved before inclusion in the library?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "line": "V11",
+   "asks": "Does the required step count vary significantly between different age groups and physical backgrounds?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "line": "V5",
+   "asks": "Can an automated system reliably distinguish between two closely related regional styles without human experts?",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -398,6 +557,116 @@
    "line": "A0",
    "what": "Active profiles require separate versioned bodies of knowledge for atlas and viral categories.",
    "said": "already on the list as A0. The proposal restates the scope of A0 by adding specific implementation details.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "K8",
+   "what": "Specific indicators that distinguish healthy shared joy from discouraging social pressure during group dance sessions.",
+   "said": "already on the list as T8. This is a task for the mentor's correction logic, not a structural element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "K8",
+   "what": "Language patterns for the mentor that avoid any explicit or implicit ranking between learners.",
+   "said": "already on the list as T9. This is a task for the mentor's language and instruction design.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "R10",
+   "what": "Known reasons why learners leave dance classes or applications",
+   "said": "already on the list as R10. Restates the line R10 itself.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "R10",
+   "what": "What is the single most common moment for a learner to abandon a dance lesson?",
+   "said": "This is a research question, not a structural element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "R10",
+   "what": "How can an app distinguish between a user taking a break and a user who has stopped for good?",
+   "said": "This asks how to solve a technical task, not what must exist.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "V11",
+   "what": "The exact count of distinct motor chunks a beginner must master to execute the full dance.",
+   "said": "already on the list as V11. Restates the line V11 itself.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "V11",
+   "what": "How many intermediate milestones should a beginner pass before executing the full dance correctly?",
+   "said": "This is a task/advice on how to design the curriculum.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "V5",
+   "what": "The rule separating a regional dance style from a minor variation of the same dance",
+   "said": "already on the list as V5. This is a definition or rule, not a part of the dance style.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "V5",
+   "what": "How does a learner discover the subtle transition between two regional styles of the same dance?",
+   "said": "This asks how to teach, which is a task, not a structural element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "X4",
+   "what": "Continual investigation into what else must be known, designed, tested or obtained for each profile to support excellent interaction.",
+   "said": "already on the list as X4. This is a task/process description, not a structural element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "X12",
+   "what": "A findings register and research agenda that validate and route questions without relying on web-research engine generation.",
+   "said": "already on the list as X12. This is a task/process description, not a structural element of the product.",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -681,17 +950,132 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-13",
+   "visited": [
+    {
+     "line": "K8",
+     "how": "gone over",
+     "needed": [
+      "Measures for when encouragement turns into harmful pressure",
+      "Signals that show a learner is comparing themselves to others",
+      "Ways to share community progress without leaderboards or ranks",
+      "Knowing how peers interact safely during shared practice",
+      "Rules for how BDF speaks about achievement and personal milestones",
+      "Boundaries between friendly motivation and toxic performance metrics"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "R10",
+     "how": "gone over",
+     "needed": [
+      "Records of when learners left past dance classes",
+      "Surveys or feedback from users who abandoned apps",
+      "Common points in lessons where frustration peaks",
+      "Signals indicating a learner is about to quit",
+      "Differences between losing interest and lacking time",
+      "Patterns in how beginner retention drops off"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "V11",
+     "how": "gone over",
+     "needed": [
+      "The minimum number of progressive segments to reach proficiency",
+      "Clear criteria for what constitutes a completed mastery step",
+      "Validation data from real beginners attempting the sequence",
+      "Mapping of cognitive and physical load per incremental movement block",
+      "Consensus from movement experts on the modular breakdown of the style",
+      "Testing whether fewer or more subdivisions improve retention rates"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 6
+    },
+    {
+     "line": "V5",
+     "how": "gone over",
+     "needed": [
+      "Defining how distinct a style must be to get its own entry",
+      "Distinguishing rhythm variations from regional choreography differences",
+      "Listing the core stylistic markers for each regional variant",
+      "Determining how the AI shifts its output between styles",
+      "Mapping footwork divergence across regional variations of a single dance",
+      "Setting criteria for when a style branches into a new dance"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 6
+    }
+   ],
+   "documents": [
+    {
+     "document": "CONTINUOUS_RESEARCH.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Continuous research into what active profiles need across seven rotating areas",
+      "Validating and routing questions into readiness findings and research agenda",
+      "Weekly external research passes to ensure accurate learning and music requirements",
+      "Integration of findings into GitHub ledger and authorized mirrors with readback",
+      "Managing token caps and spending policies during model generation calls"
+     ],
+     "returned": 2,
+     "offered": 2
+    }
+   ],
+   "candidates": [],
+   "proposed": 24,
+   "confirmed": 13,
+   "refused": 11,
+   "control_failed": 0,
+   "new_lines": 3,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
   "L11": "2026-12-13",
   "L8": "2026-12-13",
   "L9": "2026-12-13",
-  "B3": "2026-12-13"
+  "B3": "2026-12-13",
+  "K8": "2026-12-13",
+  "R10": "2026-12-13",
+  "V11": "2026-12-13",
+  "V5": "2026-12-13"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
    "mark": "b6efa6e29edb",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-13",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "CONTINUOUS_RESEARCH.md": {
+   "mark": "5aac6300d605",
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-13",
@@ -737,12 +1121,13 @@
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 39,
-   "refused": 21,
-   "confirmed": 18
+   "proposed": 63,
+   "refused": 32,
+   "confirmed": 31,
+   "thrown_out_by_a_session": 4
   },
   "gemini-3.1-flash-lite": {
-   "checked": 39
+   "checked": 63
   }
  },
  "contract": "da_checklist_machine_v1",

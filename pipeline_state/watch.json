@@ -15,5 +15,76 @@
    "said": "429 { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, hea",
    "on": "2026-12-13"
   }
+ },
+ "studies": {
+  "seen": {
+   "makers_of_motion": [
+    "https://europepmc.org/article/MED/40924514",
+    "https://europepmc.org/article/MED/43082686",
+    "https://europepmc.org/article/MED/43118836",
+    "https://europepmc.org/article/MED/42065978",
+    "https://europepmc.org/article/MED/42775941"
+   ]
+  },
+  "last_read": {
+   "makers_of_motion": "2026-12-13"
+  },
+  "read": {
+   "makers_of_motion": 5
+  },
+  "kept": {
+   "makers_of_motion": 2
+  },
+  "found": [
+   {
+    "on": "2026-12-13",
+    "subject": "makers_of_motion",
+    "title": "Combo: Co-Speech Holistic 3D Human Motion Generation and Efficient Customizable Adaptation in Harmony",
+    "published": "2026-12-01",
+    "journal": "IEEE transactions on pattern analysis and machine intelligence",
+    "address": "https://europepmc.org/article/MED/40924514",
+    "says": "Combo uses parameter-efficient fine-tuning via X-Adapter and a transformer design, DU-Trans, to coordinate facial expressions and body movements in holistic 3D human motion generation.",
+    "touches": "B1",
+    "how": "supports",
+    "why": "Advances holistic 3D motion generation coordinating face and body for BDF's figure.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-13",
+    "subject": "makers_of_motion",
+    "title": "MoFTSS: Motion Generation With Frequency and Text State Space Models",
+    "published": "2026-10-01",
+    "journal": "IEEE transactions on neural networks and learning systems",
+    "address": "https://europepmc.org/article/MED/42065978",
+    "says": "MoFTSS achieves a low FID of 0.181 on HumanML3D using frequency and text state space models to improve fine-grained motion and text consistency.",
+    "touches": "B1",
+    "how": "supports",
+    "why": "Improves text-driven motion generation quality and fine-grained pose accuracy for BDF.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   }
+  ],
+  "nights": [
+   {
+    "day": "2026-12-13",
+    "subject": "makers_of_motion",
+    "in_the_index": 25,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 2,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 2
+   }
+  ],
+  "turn": 1
  }
 }

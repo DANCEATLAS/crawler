@@ -1,6 +1,6 @@
 {
  "contract": "da_watch_v1",
- "what_this_is": "The watch: one question a night about the world outside the library, asked of a free model that searches the web. Each reading is ONE MODEL'S READING of what it found, with the addresses it found it at: one witness, read by no session. It is a lead, never a fact, and it changes the state of no line.",
+ "what_this_is": "The watch: one question a night about the world outside the library, asked of a free model that searches the web. Each reading is ONE MODEL'S READING of what it found, with the addresses it found it at: one witness, read by no session. It is a lead, never a fact, and it changes the state of no line. The studies: for the subjects studies can answer, the newest studies of an open index of papers, each read by one model in its own words and checked against its abstract by a second. A reading says what one abstract reports and which line of the checklist it bears on. It is a lead for a session, never a fact.",
  "subjects": {
   "glasses": {
    "asks": "Augmented-reality glasses and headsets sold to the public: which devices show a figure standing in the room, at what price and with what field of view, how many are sold, and from what age a child may use them.",
@@ -8,7 +8,14 @@
    "current": false,
    "by": null,
    "reading": null,
-   "found_at": []
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
   },
   "assistants": {
    "asks": "Voice assistants on glasses, phones and headsets: which makers let another company's agent speak, see through the camera and remember a person.",
@@ -16,7 +23,14 @@
    "current": false,
    "by": null,
    "reading": null,
-   "found_at": []
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
   },
   "makers_of_motion": {
    "asks": "AI models that make a human figure dance from words or from music: which dances they can dance, what they were trained on, and what they still get wrong.",
@@ -24,7 +38,14 @@
    "current": false,
    "by": null,
    "reading": null,
-   "found_at": []
+   "found_at": [],
+   "studies": {
+    "index": "Europe PMC",
+    "last_read": "2026-12-13",
+    "current": true,
+    "read": 5,
+    "kept": 2
+   }
   },
   "makers_of_music": {
    "asks": "AI makers of music and the rights in what they make: licences with the record labels, whether a made piece may be used outside the maker's own platform, and open models anyone may run.",
@@ -32,7 +53,14 @@
    "current": false,
    "by": null,
    "reading": null,
-   "found_at": []
+   "found_at": [],
+   "studies": {
+    "index": "Europe PMC",
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
   },
   "children_and_the_law": {
    "asks": "Laws on AI companions and chatbots for children and teenagers: what is in force, what was passed and where, and what duties they set.",
@@ -40,7 +68,14 @@
    "current": false,
    "by": null,
    "reading": null,
-   "found_at": []
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
   },
   "rights_in_a_dance": {
    "asks": "Rights in choreography and in dances that spread online: court decisions and registrations about who owns a dance.",
@@ -48,7 +83,14 @@
    "current": false,
    "by": null,
    "reading": null,
-   "found_at": []
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
   },
   "funders": {
    "asks": "Grants for projects that teach dance or keep dance heritage with technology: which funders give them and what proof they ask for.",
@@ -56,7 +98,14 @@
    "current": false,
    "by": null,
    "reading": null,
-   "found_at": []
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
   },
   "the_market": {
    "asks": "Products that teach dance with AI, on phones, headsets, glasses or screens: who launched what, at what price, and what is known about how many people stay.",
@@ -64,7 +113,14 @@
    "current": false,
    "by": null,
    "reading": null,
-   "found_at": []
+   "found_at": [],
+   "studies": {
+    "index": null,
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
   },
   "why_people_stay": {
    "asks": "What is measured about why people keep using, or stop using, apps that teach movement (dance, fitness): how many are still there after months, and why.",
@@ -72,9 +128,90 @@
    "current": false,
    "by": null,
    "reading": null,
-   "found_at": []
+   "found_at": [],
+   "studies": {
+    "index": "Europe PMC",
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
+  },
+  "teaching_with_devices": {
+   "asks": "What studies measure about teaching dance or other movement with augmented or virtual reality, with a figure on a screen, or with an app: what helped people learn, what did not, and how it was measured.",
+   "last_answered": null,
+   "current": false,
+   "by": null,
+   "reading": null,
+   "found_at": [],
+   "studies": {
+    "index": "Europe PMC",
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
+  },
+  "children_and_devices": {
+   "asks": "What studies measure about children and teenagers who use headsets, glasses, chatbots or AI companions: the harm, the good, and from what age.",
+   "last_answered": null,
+   "current": false,
+   "by": null,
+   "reading": null,
+   "found_at": [],
+   "studies": {
+    "index": "Europe PMC",
+    "last_read": null,
+    "current": false,
+    "read": 0,
+    "kept": 0
+   }
   }
  },
+ "read_outside": [
+  {
+   "on": "2026-12-13",
+   "subject": "makers_of_motion",
+   "title": "MoFTSS: Motion Generation With Frequency and Text State Space Models",
+   "published": "2026-10-01",
+   "journal": "IEEE transactions on neural networks and learning systems",
+   "address": "https://europepmc.org/article/MED/42065978",
+   "says": "MoFTSS achieves a low FID of 0.181 on HumanML3D using frequency and text state space models to improve fine-grained motion and text consistency.",
+   "touches": "B1",
+   "how": "supports",
+   "why": "Improves text-driven motion generation quality and fine-grained pose accuracy for BDF.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-13",
+   "subject": "makers_of_motion",
+   "title": "Combo: Co-Speech Holistic 3D Human Motion Generation and Efficient Customizable Adaptation in Harmony",
+   "published": "2026-12-01",
+   "journal": "IEEE transactions on pattern analysis and machine intelligence",
+   "address": "https://europepmc.org/article/MED/40924514",
+   "says": "Combo uses parameter-efficient fine-tuning via X-Adapter and a transformer design, DU-Trans, to coordinate facial expressions and body movements in holistic 3D human motion generation.",
+   "touches": "B1",
+   "how": "supports",
+   "why": "Advances holistic 3D motion generation coordinating face and body for BDF's figure.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  }
+ ],
+ "studies_read": 5,
+ "readings_kept": 2,
+ "subjects_no_open_index_answers": [
+  "glasses",
+  "assistants",
+  "children_and_the_law",
+  "rights_in_a_dance",
+  "funders",
+  "the_market"
+ ],
  "forecasts_it_scored": {},
  "models": {
   "gemini-2.5-flash-lite": {
