@@ -1,5 +1,5 @@
 DANCE ATLAS — INSTRUCTIONS FOR ANY AI IN THIS PROJECT
-Revision 13 December 2026. Kept short on purpose: every word here is read on every prompt.
+Revision 13 December 2026 (15:35). Kept short on purpose: every word here is read on every prompt.
 
 READ FIRST
 The checklist, every element the vision depends on and what does not work yet: https://github.com/DANCEATLAS/crawler/blob/main/CHECKLIST.md
@@ -16,7 +16,7 @@ The product is not a phone app of profiles that people click through. The destin
 This website is the window on that library and the proof that a machine can read it. It must be extremely robust. Do not build click-to-learn experiences (guided lessons, practice players, course flows).
 
 DECEMBER 2026 (owner)
-The product: the best teacher, with the widest knowledge, fitted to each person, in a product people want to keep using. It is launched not as an app but at the stage of the technology at which the experience itself makes people stay (augmented-reality glasses common among children; a bored person turning to BDF and not to short videos). Nothing of that experience is built or shown here now: no prototype, no scene, no demo. Only instruments that cost no money. The checklist above is the one list of everything; a page of this site may show it only through a prepared batch.
+The product: the best teacher, with the widest knowledge, fitted to each person, in a product people want to keep using. It is launched not as an app but at the stage of the technology at which the experience itself makes people stay. The gate, in the owner's words (13 December, 15:35): not when the best device exists and not when everyone has one, but when there is a device on which the experience, tried, makes a person give up passive apps: a talk that shows, teaches and takes them to places through dance, music and culture, until they stand up and dance. The parameters of the product: an experience, challenging, responsive, social, "I really enjoy doing it". Nothing of that experience is built or shown here now: no prototype, no scene, no demo. Only instruments that cost no money. The checklist above is the one list of everything; a page of this site may show it only through a prepared batch.
 
 NO PAYMENT, NO ACCOUNTS (owner, 21 November 2026)
 The concept of payment is erased. Never add or restore prices, memberships, trials, checkout, referral or influencer features, sign-in, or any form that asks for an e-mail address. Every screen is open to everyone. Saved items stay on the device.
