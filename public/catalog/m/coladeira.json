@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 0,
   "one_witness": 13,
-  "missing": 15
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -39,11 +39,10 @@
  },
  "time": {
   "tempo": {
-   "state": "held",
+   "state": "one witness",
    "value": "its music runs at 60-120 BPM",
    "witnesses": [
-    "the dance's research",
-    "a measure of Tchapéu di Padja, Simentera"
+    "the dance's research"
    ],
    "beats_a_minute": [
     60,
@@ -210,13 +209,7 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
-   "value": [
-    "its tempo lies in the span the style holds"
-   ],
-   "witnesses": [
-    "what this card holds twice"
-   ]
+   "state": "missing"
   },
   "by_those_who_know": {
    "state": "missing"

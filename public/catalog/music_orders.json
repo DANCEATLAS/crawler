@@ -10,19 +10,15 @@
  ],
  "meter": {
   "dances": 843,
-  "ready": 6,
-  "ready_on_the_starting_line": 2,
+  "ready": 5,
+  "ready_on_the_starting_line": 1,
   "complete": 0,
   "ready_with_a_label_that_names_its_tradition": 0,
-  "pieces_wanted": 14,
+  "pieces_wanted": 11,
   "one_fact_away": {
    "danced_to": [
     {
      "dance": "carolina-shag",
-     "has": "missing"
-    },
-    {
-     "dance": "peabody",
      "has": "missing"
     }
    ],
@@ -49,6 +45,10 @@
     },
     {
      "dance": "dancehall-jamaica",
+     "has": "one witness"
+    },
+    {
+     "dance": "flamenco",
      "has": "one witness"
     },
     {
@@ -85,17 +85,17 @@
   },
   "lacking": {
    "danced_to": 793,
-   "tempo": 821,
+   "tempo": 827,
    "counted": 759
   },
   "lacking_together": {
-   "danced_to + tempo + counted": 714,
-   "danced_to + tempo": 66,
+   "danced_to + tempo + counted": 718,
+   "danced_to + tempo": 67,
    "tempo + counted": 31,
-   "danced_to + counted": 11,
-   "tempo": 10,
+   "tempo": 11,
+   "danced_to + counted": 7,
    "counted": 3,
-   "danced_to": 2
+   "danced_to": 1
   },
   "the_sound": {
    "instruments": {
@@ -125,95 +125,6 @@
   }
  },
  "queue": [
-  {
-   "slug": "flamenco",
-   "name": "Flamenco",
-   "on_the_starting_line": true,
-   "ready": true,
-   "complete": false,
-   "authenticated": {
-    "danced_to": {
-     "value": "Flamenco",
-     "witnesses": [
-      "works that Wikidata files under this name",
-      "performers whom MusicBrainz users tag with it"
-     ]
-    },
-    "tempo": {
-     "value": "its music runs at 60-200",
-     "witnesses": [
-      "the dance's research",
-      "a measure of DI MI NOMBRE (Cap.8: Éxtasis), ROSALÍA",
-      "a measure of Juro que, ROSALÍA"
-     ],
-     "beats_a_minute": [
-      60,
-      200
-     ],
-     "measured": [
-      92.0,
-      163.7
-     ],
-     "say_otherwise": 0
-    },
-    "counted": {
-     "value": "teachers count it aloud to two, four or eight",
-     "witnesses": [
-      "the teacher Jose Manuel Álvarez, in a filmed lesson",
-      "the teacher Rina Orellana Flamenco, in a filmed lesson"
-     ],
-     "count": 4,
-     "say_otherwise": 0
-    }
-   },
-   "waits_for": {
-    "instruments": {
-     "has": "one witness",
-     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
-    },
-    "rhythm_as_a_grid": {
-     "has": "missing",
-     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
-    },
-    "feel": {
-     "has": "missing",
-     "lacks": "straight or swung, and by how much: it can only be measured on sound"
-    },
-    "key_and_mode": {
-     "has": "one witness",
-     "lacks": "a second witness that does not depend on the first"
-    },
-    "harmony": {
-     "has": "missing",
-     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
-    },
-    "form": {
-     "has": "one witness",
-     "lacks": "a second witness that does not depend on the first"
-    },
-    "belongs_to": {
-     "has": "one witness",
-     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
-    }
-   },
-   "levels": [
-    {
-     "level": "slow",
-     "beats_a_minute": 60
-    },
-    {
-     "level": "faster",
-     "beats_a_minute": 94
-    },
-    {
-     "level": "full",
-     "beats_a_minute": 128
-    }
-   ],
-   "asked_of_the_maker": "Teaching music for the dance Flamenco. The music: Flamenco. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
-   "label": "Made music, for teaching.",
-   "the_label_names_its_tradition": false
-  },
   {
    "slug": "salsa",
    "name": "Salsa",
@@ -309,15 +220,18 @@
    "levels": [
     {
      "level": "slow",
-     "beats_a_minute": 160
+     "beats_a_minute": 160,
+     "a_measure_reads_about": 80
     },
     {
      "level": "faster",
-     "beats_a_minute": 184
+     "beats_a_minute": 184,
+     "a_measure_reads_about": 92
     },
     {
      "level": "full",
-     "beats_a_minute": 207
+     "beats_a_minute": 207,
+     "a_measure_reads_about": 104
     }
    ],
    "asked_of_the_maker": "Teaching music for the dance Salsa. The music: Salsa. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
@@ -530,7 +444,8 @@
    "levels": [
     {
      "level": "full",
-     "beats_a_minute": 60
+     "beats_a_minute": 60,
+     "a_measure_reads_about": 120
     }
    ],
    "asked_of_the_maker": "Teaching music for the dance Bossa Nova. The music: Bossa Nova. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",

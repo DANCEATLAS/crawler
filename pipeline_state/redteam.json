@@ -1,0 +1,99 @@
+{
+ "candidates": [
+  {
+   "id": "R1",
+   "what": "A database of living-room obstacle tolerances, tracking coffee table corners, low pendant lights, and rug slips per square meter.",
+   "why": "A four-year-old and parent dancing in a cramped apartment will crash into furniture within the first three minutes without spatial safety margins.",
+   "fill": "Measure clearance requirements from 500 home-video test sessions of parents and toddlers dancing.",
+   "count": "500 living rooms measured for safe dance zones.",
+   "named_by": [
+    {
+     "chair": "parent_of_a_small_child",
+     "part": "mentor",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "R2",
+   "what": "Attention-span decay curves for four-year-olds mapped against instructional complexity per second.",
+   "why": "The mentor will lose the child's interest instantly if a step takes longer than ten seconds to explain or fails to include a game element.",
+   "fill": "Analyze reaction logs from 200 toddler play sessions with interactive media.",
+   "count": "200 attention curves recorded.",
+   "named_by": [
+    {
+     "chair": "parent_of_a_small_child",
+     "part": "mentor",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "R3",
+   "what": "Spatial calibration data for home environments including sofa, table, and wall boundaries relative to the dancer.",
+   "why": "A four-year-old and parent need to dance in a living room without colliding with furniture or walls, which glasses currently cannot map.",
+   "fill": "Standardized room-scale coordinate sets for common residential layouts with safety buffer zones.",
+   "count": "Number of floor-plans mapped to dance-space requirements.",
+   "named_by": [
+    {
+     "chair": "parent_of_a_small_child",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "R4",
+   "what": "A 'boredom threshold' trigger based on child's attention span and physical exertion levels.",
+   "why": "A mentor that keeps teaching when a four-year-old has lost interest or is exhausted will fail to be a positive experience.",
+   "fill": "Age-appropriate physiological markers and behavioral cues for dance fatigue or disengagement.",
+   "count": "Number of engagement-monitoring heuristic sets for children.",
+   "named_by": [
+    {
+     "chair": "parent_of_a_small_child",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "R5",
+   "what": "Micro-lesson segmentation for ten-minute bursts.",
+   "why": "Existing lessons are often full-length; a parent only has ten minutes, so the mentor must offer a complete, rewarding cycle in that limit.",
+   "fill": "A rule-set for condensing dance structure into 600-second modular units.",
+   "count": "Number of dances with an 'under-ten-minute' pedagogical path.",
+   "named_by": [
+    {
+     "chair": "parent_of_a_small_child",
+     "part": "mentor",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-13"
+    }
+   ]
+  }
+ ],
+ "last_id": 5,
+ "chairs_named_as_missing": [
+  {
+   "by": "parent_of_a_small_child",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-13",
+   "who": "A pediatric physical therapist specializing in early childhood motor development."
+  },
+  {
+   "by": "parent_of_a_small_child",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-13",
+   "who": "A child development psychologist specializing in early childhood movement and attention spans."
+  }
+ ],
+ "said_to_be_wrong": [],
+ "turn": 1,
+ "sat": {
+  "parent_of_a_small_child": 1
+ }
+}

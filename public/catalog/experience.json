@@ -98,11 +98,11 @@
    "id": "tempo_with_a_second_witness",
    "part": "music",
    "the_mentor": "knows how fast the dance's music is from two witnesses: its research and a measure of a real recording",
-   "have": 6,
+   "have": 4,
    "of": 170,
    "state": "counted",
    "in_the_library": {
-    "have": 25,
+    "have": 19,
     "of": 849
    }
   },
@@ -148,11 +148,11 @@
    "id": "teaching_music_could_be_asked_for",
    "part": "music",
    "the_mentor": "hands a maker of teaching music the style as data: which music it is, how fast and how it is counted, each held by two witnesses",
-   "have": 2,
+   "have": 1,
    "of": 170,
    "state": "counted",
    "in_the_library": {
-    "have": 7,
+    "have": 6,
     "of": 849
    }
   },
@@ -433,12 +433,13 @@
   {
    "id": "a_seated_version",
    "part": "people",
-   "the_mentor": "offers a way to dance it seated",
-   "have": 164,
+   "the_mentor": "offers a way to dance it seated that a teacher or a published source stands behind",
+   "have": 0,
    "of": 170,
-   "state": "counted",
+   "state": "not made yet",
+   "waits_for": "lessons that teachers made for seated dancers (the lesson search never asked for one: none is held) or published guidance; what the profiles carry today is their writer's own proposal, checked against nothing",
    "in_the_library": {
-    "have": 824,
+    "have": 0,
     "of": 849
    }
   },
@@ -943,8 +944,7 @@
    "a_lesson_map",
    "shares_words_of_movement",
    "on_the_map",
-   "three_pictures",
-   "a_seated_version"
+   "three_pictures"
   ],
   "cuban-rumba": [
    "names_a_song",
@@ -1127,6 +1127,8 @@
   "flamenco": [
    "ten_songs_to_discover",
    "may_play_it_itself",
+   "tempo_with_a_second_witness",
+   "teaching_music_could_be_asked_for",
    "a_lesson_map",
    "shares_words_of_movement",
    "on_the_map"
@@ -1516,8 +1518,7 @@
    "shares_words_of_movement",
    "what_learners_say",
    "on_the_map",
-   "three_pictures",
-   "a_seated_version"
+   "three_pictures"
   ],
   "jumpstyle": [
    "five_songs_for_a_playlist",
@@ -1716,7 +1717,6 @@
    "shares_words_of_movement",
    "on_the_map",
    "three_pictures",
-   "a_seated_version",
    "ten_things_to_offer"
   ],
   "madison": [
@@ -1898,6 +1898,7 @@
    "ten_songs_to_discover",
    "the_performers_of_the_style",
    "may_play_it_itself",
+   "tempo_with_a_second_witness",
    "teaching_music_could_be_asked_for",
    "a_lesson_map",
    "counts_as_two_teachers_count",
@@ -2030,7 +2031,6 @@
    "what_goes_wrong",
    "on_the_map",
    "three_pictures",
-   "a_seated_version",
    "a_next_dance"
   ],
   "pantsula": [
@@ -2538,8 +2538,7 @@
    "counts_as_two_teachers_count",
    "shares_words_of_movement",
    "on_the_map",
-   "three_pictures",
-   "a_seated_version"
+   "three_pictures"
   ],
   "son-cubano": [
    "five_songs_for_a_playlist",
@@ -2884,7 +2883,6 @@
    "shares_words_of_movement",
    "on_the_map",
    "three_pictures",
-   "a_seated_version",
    "ten_things_to_offer"
   ],
   "yablochko": [

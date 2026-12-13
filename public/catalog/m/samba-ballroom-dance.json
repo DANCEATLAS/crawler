@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 2,
+  "held": 1,
   "one_witness": 15,
-  "missing": 12
+  "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -39,11 +39,10 @@
  },
  "time": {
   "tempo": {
-   "state": "held",
+   "state": "one witness",
    "value": "its music runs at 48-52 bars per minute (96-104 BPM in 2/4 time)",
    "witnesses": [
-    "the dance's research",
-    "a measure of Love Is in the Air, John Paul Young"
+    "the dance's research"
    ],
    "beats_a_minute": [
     48,
@@ -248,13 +247,7 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "one witness",
-   "value": [
-    "its tempo lies in the span the style holds"
-   ],
-   "witnesses": [
-    "what this card holds twice"
-   ]
+   "state": "missing"
   },
   "by_those_who_know": {
    "state": "missing"
@@ -267,5 +260,5 @@
   "the_tradition_is_named": "Brazil, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-13"
 }
