@@ -173,6 +173,14 @@
    ],
    "since": "2026-12-13",
    "what_made_it": "Each practice of the teachers carries what learners said about it under the lessons (the mentor's system, learner_voice)."
+  },
+  {
+   "between": [
+    "N1.1",
+    "X2"
+   ],
+   "since": "2026-12-13",
+   "what_made_it": "A stage's line says 'no error' from the record of runs, and the suite now puts that record back as it was after the tests, so the last record of a stage is a real run (selftest.kept, 13 December). Before that day it could be a test's."
   }
  ],
  "ties_that_do_not_fit": [
@@ -3500,6 +3508,31 @@
    "state": "partial",
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "N1.1",
+   "parent": "N1",
+   "text": "The record of runs holds real runs and nothing else",
+   "state": "partial",
+   "not_understood": [
+    "Until 13 December the tests wrote their own runs into it: 48 of 400 records that day, 8 with errors. The suite now puts the record back as it was. To be confirmed by the first run after the merge and by the first scheduled night.",
+    "Which other record can a test write into? Only this one was looked at."
+   ],
+   "with": [
+    "X2",
+    "X10.1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "N.hole.J8",
+   "parent": "N1.1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J8"
+   },
+   "added": "2026-12-13"
   },
   {
    "id": "N4",

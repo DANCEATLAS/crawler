@@ -8,7 +8,44 @@ from .sync import build_payload
 from .hero_qc import check_video
 from .taxonomy import country_lookup, sacred_hint
 
+class kept:
+    """A file left as it was: `with kept(path): ...` puts back what the file held before, or removes it if it was not there.
+
+    The tests run stages on folders of their own, and every such run still leaves its record in the real record of runs
+    (Report.finish writes it where the pipeline keeps its state). Found on 13 December 2026 by reading the checklist's first real
+    run by eye: 48 of the 400 records in pipeline_state/runs.json had been written by tests that day, 8 of them with errors, and
+    the last record of the stages redteam, person and music_orders was a test's. Whoever reads the record (the machine room, the
+    weekly e-mail, the health check, the checklist) must find real runs in it and nothing else."""
+
+    def __init__(self, path):
+        self.path = path
+
+    def __enter__(self):
+        try:
+            with open(self.path, "rb") as fh:
+                self.before = fh.read()
+        except OSError:
+            self.before = None
+        return self
+
+    def __exit__(self, *exc):
+        import os
+        if self.before is None:
+            if os.path.exists(self.path):
+                os.remove(self.path)
+        else:
+            with open(self.path, "wb") as fh:
+                fh.write(self.before)
+        return False
+
+
 def run():
+    from .common import state_path
+    with kept(state_path("runs.json")):
+        return _run()
+
+
+def _run():
     fails = []
     def check(name, cond, detail=""):
         print(("ok   " if cond else "FAIL ") + name + ("" if cond else "  " + str(detail)))
