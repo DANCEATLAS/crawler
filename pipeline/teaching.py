@@ -345,11 +345,36 @@ SCIENCE = [
     ("music_made_for_exercise", "", 'ABSTRACT:music AND ABSTRACT:tempo AND ABSTRACT:exercise AND (ABSTRACT:synchronous OR ABSTRACT:synchronization)', ["music_early", "fun_and_energy"]),
     ("familiar_music_and_movement", "", 'ABSTRACT:familiar AND ABSTRACT:music AND (ABSTRACT:"motor learning" OR ABSTRACT:movement OR ABSTRACT:exercise)', ["music_early", "feel_and_groove"]),
     ("dance_and_its_music_together", "", 'ABSTRACT:dance AND ABSTRACT:music AND (ABSTRACT:teaching OR ABSTRACT:pedagogy OR ABSTRACT:instruction)', ["music_early", "counts_and_rhythm"]),
+    # The same direction, the same evening: the two properties the first searches left without a source (room for a voice; the
+    # learner's own language). Their sources are of another kind: the crafts that have always put a voice over dance music, and
+    # what is known of a voice heard over sound and of words fitted to a beat. Each article was asked of Wikipedia that day as
+    # this stage asks it (its length in characters follows the line); each search was asked of the paper database and its first
+    # answers read (papers). A search that did not answer in a minute, or whose most cited answers were on something else, was
+    # left out and its article stands alone: learning in the first language and singing together (no answer), the rhythm of a
+    # language (25 papers, the most cited on dyslexia), spoken rhythm syllables (13, on breathing and animals), a word called
+    # ahead of the move (4, on exercise for patients).
+    ("the_caller", "Caller (dancing)", "", ["counts_and_rhythm", "music_early"]),                                                     # 10,789
+    ("hearing_a_voice_over_music", "Auditory masking", 'ABSTRACT:"background music" AND (ABSTRACT:lyrics OR ABSTRACT:instrumental OR ABSTRACT:vocal) AND (ABSTRACT:comprehension OR ABSTRACT:learning OR ABSTRACT:memory)',
+     ["music_early", "counts_and_rhythm"]),                                                                                              # 14,736; 19 papers
+    ("words_set_to_a_tune", "Prosody (music)", '(ABSTRACT:"text setting" OR ABSTRACT:textsetting OR (ABSTRACT:lyrics AND ABSTRACT:stress AND ABSTRACT:meter)) AND ABSTRACT:music', ["counts_and_rhythm"]),   # 4,738; 3 papers
+    ("spoken_rhythm_syllables", "Konnakol", "", ["counts_and_rhythm", "culture_and_meaning"]),                                         # 4,884
+    ("counting_aloud", "Counting (music)", "", ["counts_and_rhythm", "chunking"]),                                                     # 11,359
+    ("rhythm_of_a_language", "Isochrony", "", ["counts_and_rhythm", "culture_and_meaning"]),                                           # 9,775
+    ("learning_in_the_first_language", "Medium of instruction", "", ["from_what_you_already_do", "dance_is_for_everyone"]),            # 18,318
+    ("mouth_music_for_dancing", "Puirt à beul", "", ["counts_and_rhythm", "culture_and_meaning"]),                                     # 4,087
+    ("songs_that_time_the_work", "Work song", "", ["counts_and_rhythm", "social_connection"]),                                         # 17,401
+    ("call_and_response", "Call and response (music)", "", ["counts_and_rhythm", "social_connection", "play_and_variation"]),          # 11,011
+    ("music_with_a_part_left_out", "Backing track", "", ["music_early", "layering"]),                                                  # 6,940
+    ("music_taught_through_movement", "Dalcroze eurhythmics", 'ABSTRACT:Dalcroze OR ABSTRACT:eurhythmics', ["counts_and_rhythm", "music_early", "feel_and_groove"]),   # 10,888; 14 papers
+    ("saying_the_cue_oneself", "", 'ABSTRACT:"self-talk" AND (ABSTRACT:"motor" OR ABSTRACT:sport) AND (ABSTRACT:instructional OR ABSTRACT:performance)', ["counts_and_rhythm", "self_check"]),   # 53 papers
+    ("the_musical_phrase", "Phrase (music)", "", ["counts_and_rhythm", "chunking"]),                                                   # 4,858
 ]
 MOVEMENT_TOPICS = ("movement_direction", "laban_movement_analysis", "embodying_a_character", "imitation_of_a_person", "recognising_a_mover", "kinesthetic_empathy",
                    "emotion_in_the_body", "somatic_practice", "non_dancers_learning_to_move", "conditions_shape_movement")
 MUSIC_TOPICS = ("auditory_cueing_of_movement", "finding_the_beat", "movement_sonification", "singing_while_moving", "slowed_music_for_learning", "music_made_for_exercise",
                 "familiar_music_and_movement", "dance_and_its_music_together")
+VOICE_TOPICS = ("the_caller", "hearing_a_voice_over_music", "words_set_to_a_tune", "spoken_rhythm_syllables", "counting_aloud", "rhythm_of_a_language", "learning_in_the_first_language",
+                "mouth_music_for_dancing", "songs_that_time_the_work", "call_and_response", "music_with_a_part_left_out", "music_taught_through_movement", "saying_the_cue_oneself", "the_musical_phrase")
 # The open search: one of these a night, in turn; the most cited papers not yet read get a note each. It never ends.
 PAPER_QUERIES = [
     'ABSTRACT:dance AND ABSTRACT:teaching AND ABSTRACT:learning', 'ABSTRACT:dance AND ABSTRACT:"motor learning"', 'ABSTRACT:dance AND ABSTRACT:motivation AND ABSTRACT:enjoyment',
@@ -386,7 +411,7 @@ FIRST_QUERIES += [
 PAPER_QUERIES += FIRST_QUERIES
 FIRST_TOPICS = ("psychological_safety", "learning_by_teaching", "awe_and_transcendence", "learning_climate", "peer_teaching", "spirituality_and_dance",
                 "mindful_movement", "peer_mentoring", "meaning_and_staying", "embodied_learning", "life_skills_that_transfer", "ritual_and_belonging",
-                "peer_tutoring_of_movement", "how_teachers_learn_to_teach") + MOVEMENT_TOPICS + MUSIC_TOPICS
+                "peer_tutoring_of_movement", "how_teachers_learn_to_teach") + MOVEMENT_TOPICS + MUSIC_TOPICS + VOICE_TOPICS
 FIRST_FOUNDATIONS = ("arriving", "teaching-others")
 # The same topics by the three strands of his words (PRODUCT_VISION.md, point 8), for the reading list shown to him.
 STRANDS = [("ease", "Ease and openness", ("psychological_safety", "learning_climate", "mindful_movement")),
@@ -395,7 +420,9 @@ STRANDS = [("ease", "Ease and openness", ("psychological_safety", "learning_clim
            # his words of 30 November 2026: to take the spirit of a dance into oneself, as movement directors bring actors into a mover
            ("embody", "Becoming the dance, not copying it", MOVEMENT_TOPICS),
            # his words of 7 December 2026: "we need an absolute teaching instrument of music"
-           ("music", "Music as a teaching instrument", MUSIC_TOPICS)]
+           ("music", "Music as a teaching instrument", MUSIC_TOPICS),
+           # the same evening: the mentor speaks and sings the steps over the music, in the learner's own language. Who has always done that, and what is known of it
+           ("voice", "The voice of the lesson, in the learner's language", VOICE_TOPICS)]
 # A second, wider search for a topic whose own search finds fewer than two papers. The searches of the owner's topics were
 # asked of the paper database on 21 November: two found nothing at all and four found fewer than five papers; those were
 # rewritten (hits now: 3 to 1,856), and the narrower ones keep this net. A topic left without sources waits for its next turn.
