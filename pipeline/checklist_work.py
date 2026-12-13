@@ -50,28 +50,36 @@ FAR = {"N": ("V", "W"), "O": ("V", "W"), "F": ("V", "W"), "X": ("V", "W")}      
 FAR_DEFAULT = ("N", "O")
 FIRST = "LBEKRPTVMWXCDFONA"                 # among lines equally weak: the launch first, then the product from its weakest part (the body, the eyes, community, returning) to the machine and the library
 
+ASKED_AS = 2                                # the way the models are asked. When it changes, the round starts again: what was gone over with an older question is gone over anew.
+                                            # 1 (13 December): "what is missing around this line?"; four lines and a document on the real service all came back empty.
+                                            # 2 (13 December): two steps: first what the line needs, then which of that the list does not have.
+
 PROPOSE = """You are going over ONE LINE of a checklist. The checklist holds every element a product depends on, as a tree of lines.
 
 THE PRODUCT: %s
 
-Say what is still missing from the list around this line. Three things, each may be empty:
-1. "children": up to 4 PARTS of this line that are not on the list yet. A part is an element that can be examined or counted on its own and that the line cannot work without. Not a restatement of the line. Not a solution, not advice, not a task to do. One plain sentence of at most 22 words, naming what must exist or be known. Give "why": why the line cannot work without it, at most 20 words.
-2. "ties": up to 3 lines of the INDEX (by their id) that this line cannot work without ("needs"), or that pull against it ("does_not_fit"), and that are not among its ties yet. Give "why" in at most 25 words.
-3. "questions": up to 2 things nobody could answer today about this line that are not asked yet. A question, not a statement.
+Work in two steps.
+STEP 1. In "needed", list the 6 most important things that would have to exist, or be known, for THIS LINE to work on the day the product is launched. Short phrases of at most 14 words. Think of what a person who had to make this line work tomorrow would ask for first.
+STEP 2. For each of them decide whether the list already has it: under the line, among its ties, or in the INDEX.
+- A needed thing that is a PART of this line and is not on the list goes to "children": "text", one plain sentence of at most 22 words naming what must exist or be known; and "why", why the line cannot work without it, at most 20 words. At most 4.
+- A needed thing that IS a line of the INDEX and is not among this line's ties goes to "ties": its "id"; "kind", which is "needs" when this line cannot work without it and "does_not_fit" when the two pull against each other; and "why" in at most 25 words. At most 3.
+- In "questions": up to 2 things nobody could answer today about this line that are not asked yet. Each ends with a question mark.
 
-Rules. Do not state facts about the world, about a company, a device, a law or a number: name what must be known, do not say what is true. Do not repeat anything already under the line or in the INDEX. Plain words, no jargon. If nothing is missing, return empty lists: that is a good answer.
+Rules. Name what must exist or be known. Do not state facts about the world, a company, a device, a law or a number. Not a solution, not advice, not a task to do. Do not repeat what is already under the line or in the INDEX. Plain words, no jargon.
 
-Return only JSON: {"children": [{"text": "...", "why": "..."}], "ties": [{"id": "...", "kind": "needs", "why": "..."}], "questions": ["..."]}"""
+Return only JSON: {"needed": ["..."], "children": [{"text": "...", "why": "..."}], "ties": [{"id": "...", "kind": "needs", "why": "..."}], "questions": ["...?"]}"""
 
 READ = """You read one document of a project, or one part of it, against the project's checklist. The checklist holds every element the product depends on, as a tree of lines; its main lines are in the INDEX.
 
 THE PRODUCT: %s
 
-Name up to 4 elements the document says the product or the work depends on that have NO line in the INDEX. For each give "under": the id of the INDEX line it belongs under; "text": the element in one plain sentence of at most 22 words, naming what must exist or be known; "why": what in the document shows it, in your own words, at most 25 words.
+Work in two steps.
+STEP 1. In "depends_on", list up to 8 things this document says the product or the work depends on. Short phrases of at most 14 words, in your own words.
+STEP 2. For each of them decide whether the INDEX has a line for it. Those with NO line go to "missing", at most 4: "under", the id of the INDEX line it belongs under; "text", the element in one plain sentence of at most 22 words naming what must exist or be known; "why", what in the document shows it, in your own words, at most 25 words.
 
-Rules. The document may be old: do not copy its claims about what exists or what is true; name the element. Do not copy the document's sentences. Not a solution, not advice, not a task. If everything the document depends on is already in the INDEX, return an empty list: that is a good answer.
+Rules. The document may be old: do not copy its claims about what exists or what is true; name the element. Do not copy the document's sentences. Not a solution, not advice, not a task.
 
-Return only JSON: {"missing": [{"under": "id", "text": "...", "why": "..."}]}"""
+Return only JSON: {"depends_on": ["..."], "missing": [{"under": "id", "text": "...", "why": "..."}]}"""
 
 CHECK = """You check proposals made for a checklist that holds every element a product depends on, as a tree of lines. Its main lines are in the INDEX.
 
@@ -98,6 +106,13 @@ Answer one of three:
 - "new": the list has no line for it. Give "id": the INDEX line it belongs under, and "line": the element in one plain sentence of at most 22 words, naming what must exist or be known, with no numbers and no claims about what is true.
 
 Return only JSON: {"verdict": "known", "id": "...", "line": "", "why": "at most 20 words"}"""
+
+
+KINDS = {"needs": "needs", "need": "needs", "cannot work without": "needs", "does_not_fit": "does_not_fit", "does not fit": "does_not_fit", "pulls against": "does_not_fit", "conflicts": "does_not_fit"}
+
+
+def phrases(value, most=6):
+    return [short(v, 110) for v in (value if isinstance(value, list) else []) if isinstance(v, str) and v.strip()][:most]
 
 
 def short(text, most=220):
@@ -271,13 +286,15 @@ def enter_line(machine, lines, kids, parent, text, why, by, day, night, source=N
     return True
 
 
-def go_over(llm, id_, doc, lines, kids, idx, machine, day, night):
-    """One line: proposed by one model, checked by another with the control. What happened, in one word."""
+def go_over(llm, id_, doc, lines, kids, idx, machine, day, night, seen):
+    """One line: proposed by one model, checked by another with the control. What happened, in a word; `seen` is filled with what the first model
+    said the line needs and how much of what it returned was left to offer, so that a session can read the night by eye."""
     context = sheet(id_, lines, kids)
     first, answer = ask(llm, PROPOSE % product(lines), "%s\n\nTHE INDEX:\n%s" % (context, idx), temperature=0.7)
     if not first:
         return "nobody answered"
     known_ids, proposals = set(lines), []
+    seen.update(needed=phrases(answer.get("needed")), returned={k: len(answer.get(k) or []) if isinstance(answer.get(k), list) else 0 for k in ("children", "ties", "questions")})
     for c in (answer.get("children") or [])[:4]:
         if isinstance(c, dict) and is_a_line(c.get("text")) and not like_one_of(c["text"], under_it(id_, lines, kids, machine)):
             proposals.append({"kind": "child", "text": short(c["text"], 260), "why": c.get("why"), "say": "A part of %s (%s): %s" % (id_, short(lines[id_]["text"], 90), short(c["text"], 260))})
@@ -287,13 +304,15 @@ def go_over(llm, id_, doc, lines, kids, idx, machine, day, night):
         family.add(at)
         at = lines[at]["parent"]
     for t in (answer.get("ties") or [])[:3]:
-        if isinstance(t, dict) and t.get("id") in known_ids and t["id"] not in family and t["id"] not in tied and t.get("kind") in ("needs", "does_not_fit"):
-            verb = "cannot work without" if t["kind"] == "needs" else "pulls against"
-            proposals.append({"kind": "tie", "id": t["id"], "tie": t["kind"], "why": t.get("why"), "say": "A tie: %s (%s) %s %s (%s)" % (id_, short(lines[id_]["text"], 80), verb, t["id"], short(lines[t["id"]]["text"], 80))})
+        kind = KINDS.get(str((t or {}).get("kind") if isinstance(t, dict) else "").strip().lower().replace("-", "_"))
+        if isinstance(t, dict) and kind and t.get("id") in known_ids and t["id"] not in family and t["id"] not in tied:
+            verb = "cannot work without" if kind == "needs" else "pulls against"
+            proposals.append({"kind": "tie", "id": t["id"], "tie": kind, "why": t.get("why"), "say": "A tie: %s (%s) %s %s (%s)" % (id_, short(lines[id_]["text"], 80), verb, t["id"], short(lines[t["id"]]["text"], 80))})
     asked = list(lines[id_]["not_understood"]) + list(lines[id_].get("asked_by_the_machine") or [])
     for q in (answer.get("questions") or [])[:2]:
         if isinstance(q, str) and is_a_line(q) and "?" in q and not like_one_of(q, asked) and len(lines[id_].get("asked_by_the_machine") or []) < MOST_QUESTIONS_A_LINE:
             proposals.append({"kind": "question", "text": short(q, 260), "say": "A question about %s (%s): %s" % (id_, short(lines[id_]["text"], 80), short(q, 260))})
+    seen["offered"] = len(proposals)
     score(machine, first, "proposed", len(proposals))
     night["proposed"] += len(proposals)
     if first not in night["models"]:
@@ -358,12 +377,13 @@ def documents_to_read(doc, machine, root):
     return out
 
 
-def read_a_document(llm, name, text, mark, done, parts, doc, lines, kids, idx, machine, day, night):
+def read_a_document(llm, name, text, mark, done, parts, doc, lines, kids, idx, machine, day, night, seen):
     """One part of one document against the list: proposed by one model, checked by another with the control."""
     first, answer = ask(llm, READ % product(lines), "THE DOCUMENT %s, part %d of %d:\n%s\n\nTHE INDEX:\n%s" % (name, done + 1, parts, text, idx), temperature=0.4)
     if not first:
         return "nobody answered"
     placed, proposals = in_the_index(doc, lines, kids), []
+    seen.update(depends_on=phrases(answer.get("depends_on"), 8), returned=len(answer.get("missing") or []) if isinstance(answer.get("missing"), list) else 0)
     for m in (answer.get("missing") or [])[:4]:
         if isinstance(m, dict) and m.get("under") in placed and is_a_line(m.get("text")) and not like_one_of(m["text"], under_it(m["under"], lines, kids, machine)):
             proposals.append({"under": m["under"], "text": short(m["text"], 260), "why": m.get("why"), "say": "A part of %s (%s): %s" % (m["under"], short(lines[m["under"]]["text"], 90), short(m["text"], 260))})
@@ -372,6 +392,7 @@ def read_a_document(llm, name, text, mark, done, parts, doc, lines, kids, idx, m
     if first not in night["models"]:
         night["models"].append(first)
     read = {"mark": mark, "parts_read": done + 1, "of": parts, "on": day, "by": first}
+    seen["offered"] = len(proposals)
     if not proposals:
         machine["documents"][name] = read
         return "read: nothing to add"
@@ -450,6 +471,8 @@ def run(root=".", llm=None):
     if not getattr(llm, "enabled", False):
         rep.note("no model can be asked: the list did not work on itself tonight")
         return rep.finish()
+    if machine.get("asked_as") != ASKED_AS:                   # the way of asking changed: what was gone over with the older question is gone over anew
+        machine["visited"], machine["documents"], machine["asked_as"] = {}, {}, ASKED_AS
     world = C.World(root)
     night = {"day": day, "visited": [], "documents": [], "candidates": [], "proposed": 0, "confirmed": 0, "refused": 0, "control_failed": 0, "new_lines": 0, "models": []}
     before = int(getattr(llm, "requests", 0) or 0)
@@ -461,19 +484,21 @@ def run(root=".", llm=None):
 
     lines, kids, idx = fresh()
     for id_ in to_visit(lines, machine, day, env("CHECKLIST_LINES", LINES_A_NIGHT)):
-        how = go_over(llm, id_, doc, lines, kids, idx, machine, day, night)
+        seen = {}
+        how = go_over(llm, id_, doc, lines, kids, idx, machine, day, night, seen)
         rep.inc("lines_" + how.replace(" ", "_"))
         if how in ("nobody answered", "no second model"):
             break                                               # nobody is left to ask tonight: the same lines come first tomorrow
         machine["visited"][id_] = day
-        night["visited"].append({"line": id_, "how": how})
+        night["visited"].append(dict({"line": id_, "how": how}, **seen))
         lines, kids, idx = fresh()
     for name, text, mark, done, parts in documents_to_read(doc, machine, root)[:env("CHECKLIST_DOCUMENTS", DOCUMENTS_A_NIGHT)]:
-        how = read_a_document(llm, name, text, mark, done, parts, doc, lines, kids, idx, machine, day, night)
+        seen = {}
+        how = read_a_document(llm, name, text, mark, done, parts, doc, lines, kids, idx, machine, day, night, seen)
         rep.inc("documents_" + how.replace(" ", "_").replace(":", ""))
         if how in ("nobody answered", "no second model"):
             break
-        night["documents"].append({"document": name, "part": done + 1, "of": parts, "how": how})
+        night["documents"].append(dict({"document": name, "part": done + 1, "of": parts, "how": how}, **seen))
         lines, kids, idx = fresh()
     red = C.jread(os.path.join(root, "pipeline_state", "redteam.json"), {}) or {}
     by_hand = C.jread(os.path.join(root, "pipeline_state", "redteam_judged.json"), {}) or {}

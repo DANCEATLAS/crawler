@@ -77,10 +77,11 @@ class Models:
         return answer
 
 
-GOOD = {"children": [{"text": "The length of a silence after which the mentor speaks again", "why": "without it the mentor talks over a learner who is thinking"},
+GOOD = {"needed": ["a rule for silence", "hearing the learner over the music", "a way to know the learner is still there"],
+        "children": [{"text": "The length of a silence after which the mentor speaks again", "why": "without it the mentor talks over a learner who is thinking"},
                      {"text": "A way to tell a learner who thinks from a learner who left the room", "why": "the two silences need opposite answers"}],
         "ties": [{"id": "E1", "kind": "needs", "why": "speaking at the right moment depends on hearing the person over the music"}, {"id": "Z9", "kind": "needs", "why": "no such line"},
-                 {"id": "O1", "kind": "does_not_fit", "why": "an open microphone in a home pulls against keeping nothing about a person"}],
+                 {"id": "O1", "kind": "Pulls against", "why": "an open microphone in a home pulls against keeping nothing about a person"}],
         "questions": ["How long does a beginner stay silent before the silence means they are lost?", "Speaking matters."]}
 
 
@@ -126,6 +127,8 @@ class Lines(Base):
         self.assertNotIn("without it the mentor talks over", llm.asked[1][1])                           # and it is not shown the proposer's reasons
         with open(os.path.join(root, "pipeline_state", "checklist.json"), "rb") as fh:
             self.assertEqual(fh.read(), before)                                                         # the source kept by hand is never touched
+        seen = m["nights"][-1]["visited"][0]                                                             # what a session reads by eye: what the first model said the line needs, and how much was left to offer
+        self.assertEqual((seen["line"], seen["how"], seen["needed"][0], seen["returned"], seen["offered"]), ("T1", "gone over", "a rule for silence", {"children": 2, "ties": 3, "questions": 2}, 5))
 
     def test_the_stage_checklist_shows_the_machines_lines_as_the_machines(self):
         self.one_line()
@@ -179,6 +182,17 @@ class Lines(Base):
         root = self.folder(about_T1(), **{"pipeline_state/checklist_machine.json": {"lines": five}})
         rec = W.run(root, Models({"children": GOOD["children"][:1], "ties": [], "questions": []}, yes_to("length of a silence")))
         self.assertEqual((len(self.machine(root)["lines"]), rec["counters"]["confirmed"], rec["counters"]["new_lines"]), (5, 0, 0))
+
+
+class Round(Base):
+    def test_a_new_way_of_asking_starts_the_round_again(self):
+        self.one_line()
+        old = {"asked_as": W.ASKED_AS - 1, "visited": {"T1": "2026-12-13"}, "documents": {"OLD.md": {"mark": "x", "parts_read": 1}}, "lines": [{"id": "T2.m1", "parent": "T2", "text": "an earlier line that stays", "by": {}, "added": "2026-12-13"}]}
+        root = self.folder(about_T1(), **{"pipeline_state/checklist_machine.json": old})
+        W.run(root, Models({"needed": [], "children": [], "ties": [], "questions": []}))
+        m = self.machine(root)
+        self.assertEqual((m["asked_as"], list(m["visited"]), m["documents"], [l["id"] for l in m["lines"]]), (W.ASKED_AS, ["T1"], {}, ["T2.m1"]))       # T1 was gone over again; what the machine entered stays
+        self.assertEqual(m["nights"][-1]["visited"][0]["returned"], {"children": 0, "ties": 0, "questions": 0})
 
 
 class Order(Base):

@@ -351,6 +351,14 @@
    ],
    "found": "2026-12-13",
    "why": "The machine is to go on for half a year with no session. Any correction to the machine itself reaches the repository only through the owner's browser, with a session."
+  },
+  {
+   "between": [
+    "F8",
+    "O11"
+   ],
+   "found": "2026-12-13",
+   "why": "The list is to foresee the technology and the market by itself. The only door to the web the provider gives a machine costs money, and nothing may cost money."
   }
  ],
  "documents": [
@@ -3307,7 +3315,7 @@
    "not_understood": [
     "The two models are small and of one family. The second confirms the form of what the first proposed; it is not a second mind (X6).",
     "After half a year of this, is the list better understood or only longer? Nobody will have read the machine's lines. The one measure kept is how many of them a session later throws out.",
-    "Built and tested on 13 December. No scheduled night has run it yet."
+    "First real night (13 December, atlas_daily 109): four lines and one document came back with nothing to offer, and the night kept no trace of what the model said (the register, J10). The question was changed the same day to two steps. Whether the lines it now enters are worth having is read from the next nights."
    ],
    "with": [
     "X6",
@@ -3386,6 +3394,15 @@
    "bound": {
     "kind": "board",
     "ref": "list_works_on_itself"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "N.hole.J10",
+   "parent": "X10.2",
+   "bound": {
+    "kind": "hole",
+    "ref": "J10"
    },
    "added": "2026-12-13"
   },
@@ -3844,13 +3861,38 @@
    "id": "F8",
    "parent": "F",
    "text": "The watch every night, by a question with a search",
-   "state": "paper",
+   "state": "nothing",
    "added": "2026-12-13",
    "examined": "2026-12-13",
    "not_understood": [
-    "Built on 13 December (the stage watch): nine subjects in a round. Whether any free model may search was not known when it was built: the provider's price page gives the free search to one older lite model only. The stage finds out by asking.",
-    "A reading is one model's, read by no session. In half a year with no session nobody will have checked one of them."
+    "Tried on the real service on 13 December: no free model answers with a search (the register, J9). The stage is in the night, asks nothing, and tries again every 30 days.",
+    "With no search, nothing outside the library reaches the list by itself: not a new device, not a new law, not a rival. In half a year with no session the lines of foresight stay as they were on 13 December."
    ]
+  },
+  {
+   "id": "F8.1",
+   "parent": "F8",
+   "text": "A watch from the free sources the machine already reads: what changed in a fixed set of encyclopedia articles, and the new papers on a fixed set of questions",
+   "state": "nothing",
+   "not_understood": [
+    "Which articles and which questions? An article on a device changes when the device does, but late and unevenly. Not designed."
+   ],
+   "with": [
+    "F1",
+    "F3",
+    "X1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "N.hole.J9",
+   "parent": "F8",
+   "bound": {
+    "kind": "hole",
+    "ref": "J9"
+   },
+   "added": "2026-12-13"
   },
   {
    "id": "F.board.watch_by_search",
