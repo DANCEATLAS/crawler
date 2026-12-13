@@ -135,3 +135,151 @@ class OnTheList(Base):
         self.assertEqual(world.resolve("watch", "glasses")[1:], ("partial", "last answered on 2026-12-13 by gemini-2.5-flash-lite, with 2 addresses; one model's reading, read by no session"))
         self.assertEqual((world.resolve("watch", "funders")[1], world.resolve("watch", "the_market")[1], world.resolve("watch", "no_such_subject")), ("nothing", "paper", None))
         self.assertEqual(world.everything("watch"), list(W.SUBJECTS))
+
+
+# ------------------------------------------------------------------ the studies (13 December 2026): what reaches the list from outside with no search
+import re
+from unittest import mock
+
+from .test_checklist_work import Models, source
+
+ABSTRACT = ("Background: adults who begin a dance class often stop within weeks, and little is known about what keeps them. Methods: two hundred and forty beginners were followed for six months "
+            "in weekly classes that either kept one partner for the whole course or changed partners every week. Results: by the sixth week about half of all the beginners had stopped coming; "
+            "those who kept one partner stayed for longer than those who changed. Conclusions: who a beginner dances with matters to whether the beginner stays. Study number %d.")
+
+
+def study(n, published=None, text=None):
+    return {"address": "https://europepmc.org/article/MED/%d" % n, "title": "A study of beginners, number %d" % n, "published": published or "2026-11-%02d" % (20 - n), "journal": "A journal", "text": text or ABSTRACT % n}
+
+
+def index_of(*papers):
+    def index(query, day):
+        index.asked.append(query)
+        return list(papers), True
+    index.asked = []
+    return index
+
+
+def claims(user):
+    return re.findall(r"^ITEM (\d+)\nABSTRACT: .*\nCLAIM: (.+)$", user, re.M)
+
+
+def a_checker(*fragments, bears=True):
+    """A second model that says the abstract said a claim only when the claim holds one of these words. The false claim holds none of them."""
+    def answer(system, user):
+        return {"verdicts": [{"n": int(n), "said": any(f in c for f in fragments), "bears": bears, "why": "read"} for n, c in claims(user)]}
+    return answer
+
+
+def yes_to_every_claim(system, user):
+    return {"verdicts": [{"n": int(n), "said": True, "bears": True, "why": "fine"} for n, _ in claims(user)]}
+
+
+READING = {"studies": [{"n": 1, "says": "Roughly one beginner in two had left by week six, and beginners with a fixed partner lasted longer.", "touches": "T2", "how": "against", "why": "leaving is early and tied to the partner"},
+                       {"n": 2, "nothing": True},
+                       {"n": 3, "says": "Beginners with one partner lasted longer.", "touches": "Z9", "how": "supports", "why": "no such line"},
+                       {"n": 4, "says": "By the sixth week about half of all the beginners had stopped coming.", "touches": "T1", "how": "supports", "why": "the abstract's own sentence"}]}
+
+
+class Studies(Base):
+    def root(self, **files):
+        return self.folder(**dict({"pipeline_state/checklist.json": source()}, **files))
+
+    def test_a_night_reads_one_subjects_newest_studies_and_keeps_what_a_second_model_confirms(self):
+        llm, index, root = Models(READING, a_checker("one beginner in two")), index_of(study(1), study(2), study(3), study(4)), self.root()
+        rec = W.run(root, llm, index)
+        st = self.read(root, "pipeline_state", "watch.json")["studies"]
+        subject = list(W.STUDIES)[0]
+        self.assertEqual((index.asked, st["turn"], len(st["seen"][subject]), st["read"][subject], st["kept"][subject]), ([W.STUDIES[subject]], 1, 4, 4, 1))
+        kept = st["found"][0]
+        self.assertEqual((kept["subject"], kept["touches"], kept["how"], kept["by"], kept["address"]), (subject, "T2", "against", {"read": "lite-a", "confirmed": "lite-b"}, "https://europepmc.org/article/MED/1"))
+        c = rec["counters"]
+        self.assertEqual((rec["errors"], c["studies_new"], c["studies_read"], c["readings_made"], c["readings_kept"], c["readings_dropped_as_copied"], c["readings_dropped_as_unplaced"], c["questions_about_studies"]),
+                         ([], 4, 4, 1, 1, 1, 1, 2))                                                               # the reading that names no line of the index and the one that repeats the abstract never reach the checker
+        shown = claims(llm.asked[1][1])
+        self.assertEqual((llm.asked[1][2], len(shown)), (("lite-a",), 2))                                          # a different model checks; it is shown the reading and one false claim
+        self.assertIn(W.false_claim(C.read_lines(source(), C.World(root))[0], subject, kept["on"])[0], [c for _, c in shown])
+        out = self.read(root, "public", "catalog", "watch.json")
+        self.assertEqual((out["subjects"][subject]["studies"], out["readings_kept"], out["read_outside"][0]["says"], len(out["subjects_no_open_index_answers"])),
+                         ({"index": "Europe PMC", "last_read": kept["on"], "current": True, "read": 4, "kept": 1}, 1, kept["says"], len(W.SUBJECTS) - len(W.STUDIES)))
+        world = C.World(root)
+        self.assertEqual((world.resolve("watch", subject)[1], world.resolve("watch", "glasses")[1]), ("partial", "nothing"))
+        self.assertIn("no open index of studies answers what it asks", world.resolve("watch", "glasses")[2])
+        self.assertIn("4 new studies read", world.resolve("watch", subject)[2])
+
+    def test_a_checker_that_says_a_study_reported_the_false_claim_keeps_nothing(self):
+        llm, root = Models(READING, yes_to_every_claim), self.root()
+        rec = W.run(root, llm, index_of(study(1), study(2), study(3), study(4)))
+        st = self.read(root, "pipeline_state", "watch.json")["studies"]
+        self.assertEqual((st["found"], st["seen"], st["turn"], rec["counters"]["studies_control_failed"], rec["counters"].get("readings_kept")), ([], {}, 1, 1, None))   # not marked as read: they come again in the subject's next turn
+        self.assertIn("nothing was kept", rec["notes"][-1])
+
+    def test_one_model_alone_keeps_nothing_and_the_round_waits(self):
+        llm, root = Models(READING, names=("lite-a",)), self.root()
+        rec = W.run(root, llm, index_of(study(1)))
+        st = self.read(root, "pipeline_state", "watch.json")["studies"]
+        self.assertEqual((st["found"], st["seen"], st.get("turn"), rec["counters"]["studies_no_second_model"], rec["errors"]), ([], {}, None, 1, []))
+
+    def test_an_index_that_does_not_answer_fails_no_night_and_its_address_reaches_no_record(self):
+        def index(query, day):
+            raise RuntimeError("could not reach https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=" + query)
+        llm, root = Models(), self.root()
+        rec = W.run(root, llm, index)
+        self.assertEqual((rec["errors"], rec["counters"]["the_index_of_studies_did_not_answer"], llm.asked), ([], 1, []))
+        self.assertNotIn("ebi.ac.uk", json.dumps(rec))
+        self.assertEqual(self.read(root, "pipeline_state", "watch.json")["studies"].get("turn"), None)
+
+    def test_a_study_is_read_once_and_the_round_goes_to_the_next_subject(self):
+        index, root = index_of(study(1), study(2)), self.root()
+        W.run(root, Models({"studies": [{"n": 1, "nothing": True}, {"n": 2, "nothing": True}]}), index)
+        llm = Models({"studies": [{"n": 1, "nothing": True}, {"n": 2, "nothing": True}]})
+        W.run(root, llm, index)
+        st = self.read(root, "pipeline_state", "watch.json")["studies"]
+        first, second = list(W.STUDIES)[:2]
+        self.assertEqual((index.asked, st["turn"], sorted(st["last_read"]), [n["how"] for n in st["nights"]]), ([W.STUDIES[first], W.STUDIES[second]], 2, sorted([first, second]), ["nothing for the list", "nothing for the list"]))
+        for _ in range(len(W.STUDIES) - 1):                       # the round comes back to the first subject: nothing there is new, and no model is asked
+            llm = Models({"studies": []})
+            W.run(root, llm, index)
+        st = self.read(root, "pipeline_state", "watch.json")["studies"]
+        self.assertEqual((st["nights"][-1]["subject"], st["nights"][-1]["how"], llm.asked, st["read"][first]), (first, "nothing new", [], 2))
+
+    def test_the_index_is_asked_for_the_newest_and_what_is_old_or_has_no_abstract_is_left(self):
+        def result(id_, day, text):
+            return {"id": id_, "source": "MED", "title": "Title %s." % id_, "firstPublicationDate": day, "abstractText": text, "journalInfo": {"journal": {"title": "J"}}}
+        long = "<h4>Background</h4> " + "word " * 120
+        answer = {"resultList": {"result": [result("1", "2026-10-01", long), result("2", "2026-12-01", long), result("3", "2026-11-01", "too short"), result("4", "2019-01-01", long),
+                                            {"id": "5", "source": "PPR", "title": "A preprint", "firstPublicationDate": "2026-12-05", "abstractText": long}]}}
+        asked = []
+
+        def get_json(url, **kw):
+            asked.append(url)
+            return answer
+        with mock.patch("pipeline.common.get_json", get_json):
+            papers, newest_first = W.newest_studies('ABSTRACT:dance', "2026-12-13")
+        self.assertEqual(([p["address"].rsplit("/", 2)[1:] for p in papers], newest_first, papers[0]["journal"], "<" in papers[0]["text"]), ([["PPR", "5"], ["MED", "2"], ["MED", "1"]], False, "a preprint", False))
+        self.assertTrue("P_PDATE_D" in asked[0] and "FIRST_PDATE" in asked[0] and "2024-12-13" in asked[0] and "key" not in asked[0])
+        calls = []
+
+        def refuses_the_order(url, **kw):
+            calls.append(url)
+            if "sort=" in url:
+                raise HttpError(400, "bad sort", url)
+            return answer
+        with mock.patch("pipeline.common.get_json", refuses_the_order):
+            papers, _ = W.newest_studies('ABSTRACT:dance', "2026-12-13")
+        self.assertEqual((len(calls), "sort=" in calls[1], len(papers)), (2, False, 3))                             # asked again without the order, and ordered here
+
+    def test_a_reading_that_repeats_the_abstracts_words_is_not_in_its_own_words(self):
+        self.assertFalse(W.in_its_own_words("By the sixth week about half of all the beginners had stopped coming.", ABSTRACT % 1))
+        self.assertTrue(W.in_its_own_words("Roughly one beginner in two had left by week six.", ABSTRACT % 1))
+
+    def test_the_list_shows_what_was_read_outside_and_counts_what_speaks_against_a_line(self):
+        root = self.root()
+        W.run(root, Models(READING, a_checker("one beginner in two")), index_of(study(1), study(2), study(3), study(4)))
+        C.run(root)
+        pic = self.read(root, "public", "catalog", "checklist.json")["picture"]["read_outside"]
+        self.assertEqual((pic["readings_kept"], pic["against_a_line"], pic["lines_a_reading_bears_on"], pic["read_in_studies"], pic["answered_by_a_search"]), (1, 1, 1, 1, 0))
+        with open(os.path.join(root, "CHECKLIST.md"), encoding="utf-8") as fh:
+            text = fh.read()
+        self.assertIn("## What the watch read outside (1 readings of studies", text)
+        self.assertIn("**against T2** · Roughly one beginner in two had left by week six", text)

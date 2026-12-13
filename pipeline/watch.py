@@ -16,7 +16,18 @@ law, rights in a dance, funders, the market, why people stay), and any forecast 
 What is kept is ONE MODEL'S READING OF WHAT IT FOUND, with the addresses it found it at: one witness, read by no session.
 It is shown as that (public/catalog/watch.json; the checklist's lines of foresight) and it changes no line's state.
 The stage fails no night: when no free model searches, it says which were tried and what each said.
+
+THE STUDIES (added the same day, because on the real service no free model searched: the register, J9). Five of the subjects
+ask what studies can answer: makers of motion, makers of music, why people stay, teaching with devices, children and devices.
+For one of them a night, the newest studies are taken from the open index of papers the machine already reads (Europe PMC:
+no key, no cost, abstracts open to read). One model says in its own words what each abstract found and which main line of
+the checklist it bears on; a DIFFERENT model checks each reading against the abstract, and among the readings there is
+always one claim that is false by construction: a checker that says the abstract said it keeps nothing that night.
+A reading that repeats a run of the abstract's own words is dropped: a source's text is not copied.
+The other subjects ask about products, prices, laws, rights, grants and the market. No open index of studies answers
+those; they stay unanswered until a model searches, and the list says so.
 """
+import hashlib
 import json
 import os
 import re
@@ -36,14 +47,51 @@ SUBJECTS = OrderedDict((
     ("funders", "Grants for projects that teach dance or keep dance heritage with technology: which funders give them and what proof they ask for."),
     ("the_market", "Products that teach dance with AI, on phones, headsets, glasses or screens: who launched what, at what price, and what is known about how many people stay."),
     ("why_people_stay", "What is measured about why people keep using, or stop using, apps that teach movement (dance, fitness): how many are still there after months, and why."),
+    ("teaching_with_devices", "What studies measure about teaching dance or other movement with augmented or virtual reality, with a figure on a screen, or with an app: what helped people learn, what did not, and how it was measured."),
+    ("children_and_devices", "What studies measure about children and teenagers who use headsets, glasses, chatbots or AI companions: the harm, the good, and from what age."),
 ))
+STUDIES = OrderedDict((                                 # the subjects studies can answer, each with what is asked of the open index of papers (its ABSTRACT field)
+    ("makers_of_motion", '(ABSTRACT:"dance generation" OR ABSTRACT:"motion generation" OR ABSTRACT:"motion synthesis" OR ABSTRACT:"music-to-dance" OR ABSTRACT:"text-to-motion") AND (ABSTRACT:dance OR ABSTRACT:"human motion")'),
+    ("why_people_stay", '(ABSTRACT:dance OR ABSTRACT:exergame OR ABSTRACT:"fitness app" OR ABSTRACT:"exercise app") AND (ABSTRACT:adherence OR ABSTRACT:dropout OR ABSTRACT:attrition OR ABSTRACT:retention OR ABSTRACT:"long-term engagement")'),
+    ("teaching_with_devices", '(ABSTRACT:dance OR ABSTRACT:"motor learning" OR ABSTRACT:"movement training") AND (ABSTRACT:"augmented reality" OR ABSTRACT:"virtual reality" OR ABSTRACT:"mixed reality" OR ABSTRACT:avatar OR ABSTRACT:"virtual instructor") AND (ABSTRACT:learning OR ABSTRACT:teaching OR ABSTRACT:feedback)'),
+    ("makers_of_music", '(ABSTRACT:"music generation" OR ABSTRACT:"generative music" OR ABSTRACT:"text-to-music" OR ABSTRACT:"AI-generated music")'),
+    ("children_and_devices", '(ABSTRACT:"virtual reality" OR ABSTRACT:"augmented reality" OR ABSTRACT:chatbot OR ABSTRACT:"AI companion" OR ABSTRACT:"conversational agent" OR ABSTRACT:"smart glasses") AND (ABSTRACT:children OR ABSTRACT:adolescents) AND (ABSTRACT:safety OR ABSTRACT:harm OR ABSTRACT:wellbeing OR ABSTRACT:"screen time" OR ABSTRACT:privacy)'),
+))
+THE_INDEX_OF_STUDIES = "Europe PMC"
+STUDIES_A_NIGHT, STUDIES_FETCHED, STUDIES_NO_OLDER_THAN, STUDY_TEXT = 5, 25, 730, 1800      # read a night; asked of the index; days; characters of an abstract shown to a model
+STUDIES_FRESH_FOR = 30                                  # days a subject's studies count as current: the round of five takes five nights
+STUDIES_KEPT = {"found": 400, "nights": 200, "seen": 500}
+READ_STUDIES = """You read new studies for a project and say what each one means for the project's checklist. The checklist holds every element the product depends on, as a tree of lines; its main lines are in the INDEX.
+
+THE PRODUCT: %s
+
+THE SUBJECT WATCHED: %s
+
+For each numbered study read the abstract and answer:
+- "says": the one finding that matters most to the product, in your own words, at most 35 words, with its number or size when the abstract gives one. Do not copy the abstract's sentences. Say only what the abstract reports: nothing from memory, no conclusion of your own.
+- "touches": the id of the ONE line of the INDEX the finding bears on most.
+- "how": "supports" when the finding agrees with what that line needs or assumes; "against" when it shows that what the line needs or assumes may be wrong, or harder than it reads; "new" when the finding is about something the INDEX has no line for (then "touches" is the line it would belong under).
+- "why": at most 20 words on how the finding bears on that line.
+When a study has nothing for this product, answer {"n": its number, "nothing": true}. Most lists of studies hold some of these.
+
+Return only JSON: {"studies": [{"n": 1, "says": "...", "touches": "...", "how": "supports", "why": "..."}]}"""
+CHECK_STUDIES = """You check readings of studies. Each numbered item gives the abstract of a study, a CLAIM about what that study found, and a LINE of a project's checklist the claim is said to bear on.
+
+THE PRODUCT: %s
+
+For each item answer two things, from the abstract only:
+- "said": true when the abstract itself reports what the CLAIM says. False when the abstract does not report it, reports something else, or the claim adds a number or a conclusion the abstract does not give.
+- "bears": true when the finding matters to the LINE: knowing it would change how that line is built or judged. False when all they share is a word.
+Be strict: a list like this usually holds claims that are wrong.
+
+Return only JSON: {"verdicts": [{"n": 1, "said": true, "bears": true, "why": "at most 15 words"}]}"""
 SYSTEM = ("You answer only from what a web search finds today, not from memory. Name nothing you did not find. Use your own words and do not copy sentences. "
           "Plain sentences, no advice, no headings, no lists.")
 ASK = "Today is %s. %s Say what is known as of today and what changed in the last six months, with dates. At most 150 words. Where you are not sure, say so."
 SCORE = ("Today is %s. On %s this forecast was written: \"%s\" It was to happen by %s. Did it happen by that day? Begin with one word: yes, no or unclear. "
          "Then at most 80 words on what you found, with dates.")
 TRIES_A_NIGHT, ASK_A_REFUSER_AGAIN_AFTER, KEPT = 3, 30, 300
-FRESH_FOR = 45                                          # days a subject's reading counts as current: the round of nine takes nine nights
+FRESH_FOR = 45                                          # days a subject's reading counts as current: the round of the subjects takes eleven nights
 
 
 def days_between(a, b):
@@ -136,6 +184,168 @@ def ask(llm, state, question, day, rep):
     return None
 
 
+def newest_studies(query, day, n=STUDIES_FETCHED):
+    """The newest studies whose abstract matches, from the open index of papers: (the studies, whether the index gave them newest first).
+    Each: its address, title, day of publication, journal and abstract. Nothing older than two years, nothing without an abstract to read."""
+    from datetime import date, timedelta
+    from .common import get_json
+    since = (date.fromisoformat(day[:10]) - timedelta(days=STUDIES_NO_OLDER_THAN)).isoformat()
+    base = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?"
+    args = {"query": "(%s) AND HAS_ABSTRACT:y AND FIRST_PDATE:[%s TO %s]" % (query, since, day[:10]), "format": "json", "resultType": "core", "pageSize": str(n), "sort": "P_PDATE_D desc"}
+    try:
+        got = get_json(base + urllib.parse.urlencode(args), timeout=60, retries=2)
+    except Exception as e:
+        if getattr(e, "code", None) not in (400, 404):
+            raise
+        args.pop("sort")                                       # the index did not take the order asked for: ask without it, and order what comes back
+        got = get_json(base + urllib.parse.urlencode(args), timeout=60, retries=2)
+    out = []
+    for r in ((got or {}).get("resultList") or {}).get("result") or []:
+        text = " ".join(re.sub(r"<[^>]+>", " ", str(r.get("abstractText") or "")).split())
+        published = str(r.get("firstPublicationDate") or r.get("pubYear") or "")[:10]
+        if len(text) < 400 or not r.get("id") or not published or published < since[:len(published)]:
+            continue
+        journal = (((r.get("journalInfo") or {}).get("journal") or {}).get("title") or ("a preprint" if r.get("source") == "PPR" else ""))
+        out.append({"address": "https://europepmc.org/article/%s/%s" % (r.get("source") or "MED", r["id"]), "title": " ".join(str(r.get("title") or "").split()).rstrip(".")[:240],
+                    "published": published, "journal": str(journal)[:90], "text": text[:STUDY_TEXT]})
+    as_given = [p["published"] for p in out]
+    out.sort(key=lambda p: p["published"], reverse=True)
+    return out, as_given == [p["published"] for p in out]
+
+
+def in_its_own_words(says, abstract, run=8):
+    """False when the reading repeats a run of the abstract's own words. A source's text is not copied."""
+    a = " " + " ".join(re.findall(r"\w+", abstract.lower())) + " "
+    w = re.findall(r"\w+", says.lower())
+    return not any((" " + " ".join(w[i:i + run]) + " ") in a for i in range(0, max(0, len(w) - run + 1)))
+
+
+def false_claim(lines, subject, day):
+    """A claim no abstract makes: the words of a line of the list about the machine or the money. The same subject and day give the same one."""
+    pool = sorted(l["text"] for l in lines.values() if "bound" not in l and "machine" not in l and "forecast" not in l and l.get("domain") in ("N", "O") and 30 <= len(l["text"]) <= 200)
+    h = int(hashlib.sha1(("%s|%s" % (day, subject)).encode("utf-8")).hexdigest(), 16)
+    return (pool[h % len(pool)] if pool else "The files kept by hand reach the repository only through one person's browser."), h
+
+
+def read_studies(llm, subject, papers, doc, lines, kids, idx, day):
+    """What tonight's studies mean for the list. One model reads; a different one checks each reading against its abstract, a false claim among them.
+    (the readings kept or None, how it went, what was counted)."""
+    from . import checklist_work as W
+    count = {"readings": 0, "dropped_as_copied": 0, "dropped_as_unplaced": 0, "models": []}
+    numbered = "\n\n".join("STUDY %d. %s (%s, %s)\n%s" % (n, p["title"], p["journal"] or "no journal named", p["published"], p["text"]) for n, p in enumerate(papers, 1))
+    first, answer = W.ask(llm, READ_STUDIES % (W.product(lines), SUBJECTS[subject]), "%s\n\nTHE INDEX:\n%s" % (numbered, idx))
+    if not first:
+        return None, "nobody answered", count
+    count["models"].append(first)
+    allowed, readings, taken = W.in_the_index(doc, lines, kids), [], set()
+    for s in answer.get("studies") or []:
+        if not isinstance(s, dict) or s.get("nothing"):
+            continue
+        try:
+            n = int(s.get("n"))
+        except (TypeError, ValueError):
+            continue
+        says, touches, how = " ".join(str(s.get("says") or "").split()), str(s.get("touches") or "").strip(), str(s.get("how") or "").strip().lower()
+        if not 1 <= n <= len(papers) or n in taken or not says:
+            continue
+        if len(says.split()) > 60 or touches not in allowed or how not in ("supports", "against", "new"):
+            count["dropped_as_unplaced"] += 1
+            continue
+        if not in_its_own_words(says, papers[n - 1]["text"]):
+            count["dropped_as_copied"] += 1
+            continue
+        taken.add(n)
+        readings.append({"n": n, "says": says, "touches": touches, "how": how, "why": W.short(s.get("why"), 160)})
+    count["readings"] = len(readings)
+    if not readings:
+        return [], "nothing for the list", count
+    if not llm.askable(avoid=[first]):
+        return None, "no second model", count
+    claim, h = false_claim(lines, subject, day)
+    at = h % (len(readings) + 1)
+    shown = readings[:at] + [None] + readings[at:]              # None stands for the false claim, put on the abstract of one of tonight's studies
+    items = []
+    for k, r in enumerate(shown, 1):
+        of = r or readings[h % len(readings)]
+        items.append("ITEM %d\nABSTRACT: %s\nCLAIM: %s\nLINE: %s %s" % (k, papers[of["n"] - 1]["text"], claim if r is None else r["says"], of["touches"], W.short(lines[of["touches"]]["text"], 160)))
+    second, verdicts = W.ask(llm, CHECK_STUDIES % W.product(lines), "\n\n".join(items), avoid=[first], temperature=0.1)
+    if not second:
+        return None, "no second model", count
+    count["models"].append(second)
+    said = {}
+    for v in verdicts.get("verdicts") or []:
+        if isinstance(v, dict):
+            try:
+                said[int(v.get("n"))] = v
+            except (TypeError, ValueError):
+                continue
+    if (said.get(at + 1) or {}).get("said") is True:
+        return None, "the control failed", count
+    kept = []
+    for k, r in enumerate(shown, 1):
+        v = said.get(k) or {}
+        if r is not None and v.get("said") is True and v.get("bears") is True:
+            p = papers[r["n"] - 1]
+            kept.append(OrderedDict((("on", day), ("subject", subject), ("title", p["title"]), ("published", p["published"]), ("journal", p["journal"]), ("address", p["address"]),
+                                     ("says", r["says"]), ("touches", r["touches"]), ("how", r["how"]), ("why", r["why"]), ("by", {"read": first, "confirmed": second}))))
+    return kept, "read", count
+
+
+def studies_tonight(root, llm, state, day, rep, index=None):
+    """One subject's newest studies, read against the list. The round moves on unless nobody could be asked or the index did not answer."""
+    from .common import jload
+    st = state.setdefault("studies", {})
+    for key, kind in (("seen", dict), ("last_read", dict), ("read", dict), ("kept", dict), ("found", list), ("nights", list)):
+        if not isinstance(st.get(key), kind):
+            st[key] = kind()
+    turn = int(st.get("turn") or 0)
+    subject = list(STUDIES)[turn % len(STUDIES)]
+    night = OrderedDict((("day", day), ("subject", subject)))
+    try:
+        papers, newest_first = (index or newest_studies)(STUDIES[subject], day)
+    except Exception as e:
+        rep.inc("the_index_of_studies_did_not_answer")
+        rep.note("the open index of papers did not answer tonight (%s): the same subject is read tomorrow" % what_it_said(e))
+        return
+    seen = list(st["seen"].get(subject) or [])
+    new = [p for p in papers if p["address"] not in seen][:STUDIES_A_NIGHT]
+    night.update(in_the_index=len(papers), given_newest_first=bool(newest_first), new=len(new))
+    rep.inc("studies_in_the_index", len(papers))
+    rep.inc("studies_new", len(new))
+    how, kept, count = "nothing new", [], {}
+    if new:
+        doc = jload(os.path.join(root, "pipeline_state", "checklist.json"), None)
+        if not isinstance(doc, dict) or not doc.get("items"):
+            rep.note("no checklist is kept: the studies have no list to be read against")
+            return
+        from . import checklist as C, checklist_work as W
+        lines, _ = C.read_lines(doc, C.World(root), W.load(root))
+        kids = C.children_of(lines)
+        kept, how, count = read_studies(llm, subject, new, doc, lines, kids, W.index(doc, lines, kids), day)
+        night.update(readings=count.get("readings", 0), models=count.get("models") or [])
+        if how in ("nobody answered", "no second model"):
+            rep.inc("studies_" + how.replace(" ", "_"))
+            rep.note("the studies were not read tonight (%s): the same subject is read tomorrow" % how)
+            return
+        if how == "the control failed":                          # nothing is kept and the studies are not marked as read: they come again in the subject's next turn
+            rep.inc("studies_control_failed")
+            rep.note("the checker said a study reported the false claim: nothing was kept of tonight's studies (%s)" % subject)
+        else:
+            st["seen"][subject] = (seen + [p["address"] for p in new])[-STUDIES_KEPT["seen"]:]
+            st["last_read"][subject] = day
+            st["read"][subject] = int(st["read"].get(subject) or 0) + len(new)
+            st["kept"][subject] = int(st["kept"].get(subject) or 0) + len(kept or [])
+            st["found"] = (st["found"] + list(kept or []))[-STUDIES_KEPT["found"]:]
+            rep.inc("studies_read", len(new))
+            rep.inc("readings_made", count.get("readings", 0))
+            rep.inc("readings_kept", len(kept or []))
+            rep.inc("readings_dropped_as_copied", count.get("dropped_as_copied", 0))
+            rep.inc("readings_dropped_as_unplaced", count.get("dropped_as_unplaced", 0))
+    night.update(how=how, kept=len(kept or []))
+    st["turn"] = turn + 1
+    st["nights"] = (st["nights"] + [night])[-STUDIES_KEPT["nights"]:]
+
+
 def due_forecasts(root, state, day):
     doc = None
     try:
@@ -152,21 +362,31 @@ def due_forecasts(root, state, day):
 
 
 def public(state, day):
-    subjects = OrderedDict()
+    subjects, st = OrderedDict(), state.get("studies") or {}
     for key, asks in SUBJECTS.items():
         last = next((a for a in reversed(state.get("answers") or []) if a.get("subject") == key), None)
+        read_on = (st.get("last_read") or {}).get(key)
         subjects[key] = OrderedDict((("asks", asks), ("last_answered", last.get("on") if last else None), ("current", bool(last and (days_between(last["on"], day) or 0) <= FRESH_FOR)),
-                                     ("by", last.get("model") if last else None), ("reading", last.get("says") if last else None), ("found_at", last.get("sources") if last else [])))
+                                     ("by", last.get("model") if last else None), ("reading", last.get("says") if last else None), ("found_at", last.get("sources") if last else []),
+                                     ("studies", OrderedDict((("index", THE_INDEX_OF_STUDIES if key in STUDIES else None), ("last_read", read_on),
+                                                              ("current", bool(read_on and (days_between(read_on, day) or 0) <= STUDIES_FRESH_FOR)),
+                                                              ("read", int((st.get("read") or {}).get(key) or 0)), ("kept", int((st.get("kept") or {}).get(key) or 0)))))))
+    found = list(st.get("found") or [])
     return OrderedDict((("contract", CONTRACT),
                         ("what_this_is", "The watch: one question a night about the world outside the library, asked of a free model that searches the web. Each reading is ONE MODEL'S READING of what it found, "
-                                         "with the addresses it found it at: one witness, read by no session. It is a lead, never a fact, and it changes the state of no line."),
+                                         "with the addresses it found it at: one witness, read by no session. It is a lead, never a fact, and it changes the state of no line. "
+                                         "The studies: for the subjects studies can answer, the newest studies of an open index of papers, each read by one model in its own words and checked against its abstract "
+                                         "by a second. A reading says what one abstract reports and which line of the checklist it bears on. It is a lead for a session, never a fact."),
                         ("subjects", subjects),
+                        ("read_outside", list(reversed(found))[:80]),
+                        ("studies_read", sum(int(v or 0) for v in (st.get("read") or {}).values())), ("readings_kept", len(found)),
+                        ("subjects_no_open_index_answers", [k for k in SUBJECTS if k not in STUDIES]),
                         ("forecasts_it_scored", state.get("forecasts") or {}),
                         ("models", state.get("models") or {}),
                         ("answered", sum(1 for s in subjects.values() if s["last_answered"])), ("current", sum(1 for s in subjects.values() if s["current"]))))
 
 
-def run(root=".", llm=None):
+def run(root=".", llm=None, index=None):
     from .common import Report, jload, jsave, today
     rep, day = Report("watch"), today()
     path = os.path.join(root, "pipeline_state", "watch.json")
@@ -175,8 +395,10 @@ def run(root=".", llm=None):
     if llm is None:
         from .common import LLM
         llm = LLM()
-    if not getattr(llm, "enabled", False) or not getattr(llm, "gemini_key", ""):
+    if not getattr(llm, "enabled", False):
         rep.note("no model can be asked: the watch asked nothing tonight")
+    elif not getattr(llm, "gemini_key", ""):
+        rep.note("no model that could search can be asked: the watch searched nothing tonight")
     else:
         turn = int(state.get("turn") or 0)
         key = list(SUBJECTS)[turn % len(SUBJECTS)]
@@ -196,6 +418,10 @@ def run(root=".", llm=None):
         else:
             said = "; ".join("%s: %s" % (m, (v.get("said") or "")[:90]) for m, v in (state.get("models") or {}).items() if not v.get("searches"))
             rep.note("no free model answered with a search tonight" + (" (" + said + ")" if said else ""))
+    if getattr(llm, "enabled", False) and callable(getattr(llm, "json", None)):
+        asked = int(getattr(llm, "requests", 0) or 0)
+        studies_tonight(root, llm, state, day, rep, index)
+        rep.inc("questions_about_studies", int(getattr(llm, "requests", 0) or 0) - asked)
     if json.dumps(state, sort_keys=True) != before:
         jsave(path, state)
     out = public(state, day)
@@ -204,4 +430,8 @@ def run(root=".", llm=None):
     rep.inc("subjects_answered_so_far", out["answered"])
     rep.inc("subjects_current", out["current"])
     rep.inc("models_that_search", sum(1 for v in (state.get("models") or {}).values() if v.get("searches")))
+    rep.inc("subjects_read_from_studies_so_far", sum(1 for s in out["subjects"].values() if s["studies"]["last_read"]))
+    rep.inc("readings_of_studies_kept_so_far", out["readings_kept"])
+    if hasattr(llm, "record") and int(getattr(llm, "requests", 0) or 0):
+        llm.record(rep)
     return rep.finish()
