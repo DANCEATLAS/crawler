@@ -327,6 +327,30 @@
    ],
    "found": "2026-12-13",
    "why": "This list must grow at every update. The records must stay short enough for the next AI to read."
+  },
+  {
+   "between": [
+    "X10.2",
+    "X6"
+   ],
+   "found": "2026-12-13",
+   "why": "The list is to develop by itself for half a year. What develops it is two small models of one family: the second checks the form of what the first said, and nobody reads what they enter."
+  },
+  {
+   "between": [
+    "X10.2",
+    "N10"
+   ],
+   "found": "2026-12-13",
+   "why": "The list's own work adds lines every night. The list is already longer than a session can read at one sitting."
+  },
+  {
+   "between": [
+    "X10.4",
+    "N9"
+   ],
+   "found": "2026-12-13",
+   "why": "The machine is to go on for half a year with no session. Any correction to the machine itself reaches the repository only through the owner's browser, with a session."
   }
  ],
  "documents": [
@@ -1557,6 +1581,19 @@
     "X12",
     "X10",
     "L0"
+   ]
+  },
+  {
+   "id": "W102",
+   "on": "2026-12-13",
+   "says": "It stays the assistant's responsibility to solve the map every time it is opened; every AI must be able to go on; the solving goes on while nobody works, for half a year if need be; the checklist develops by itself; 'the product is the language'",
+   "lines": [
+    "X10.2",
+    "X10.3",
+    "X10.4",
+    "F8",
+    "O7",
+    "L11"
    ]
   }
  ],
@@ -3263,6 +3300,96 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "X10.2",
+   "parent": "X10",
+   "text": "The list works on itself every night: lines gone over, a document read, the red team's candidates judged, by two different models with a control",
+   "state": "partial",
+   "not_understood": [
+    "The two models are small and of one family. The second confirms the form of what the first proposed; it is not a second mind (X6).",
+    "After half a year of this, is the list better understood or only longer? Nobody will have read the machine's lines. The one measure kept is how many of them a session later throws out.",
+    "Built and tested on 13 December. No scheduled night has run it yet."
+   ],
+   "with": [
+    "X6",
+    "N10",
+    "X8",
+    "X14"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.3",
+   "parent": "X10",
+   "text": "The list knows by itself what rose and what fell since the last count",
+   "state": "partial",
+   "not_understood": [
+    "It sees a state change. It does not see why. A line that rose because a figure was counted differently looks the same as a line that was solved."
+   ],
+   "with": [
+    "X2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4",
+   "parent": "X10",
+   "text": "What only a session can do, and what becomes of it in half a year with no session",
+   "state": "nothing",
+   "not_understood": [
+    "The library, the counts, the watch and the machine's own lines go on. The lines written by hand stay as they were on the last day a session worked. Is a stale line written by hand worse than a machine's guess? Not decided.",
+    "Code is published only through the owner's browser. With no session nothing in the machine itself can be corrected."
+   ],
+   "with": [
+    "N9",
+    "O7"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4.1",
+   "parent": "X10.4",
+   "text": "The state of a line written by hand is changed only by a session",
+   "state": "kept",
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4.2",
+   "parent": "X10.4",
+   "text": "What made a tie hold is written only by a session",
+   "state": "kept",
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4.3",
+   "parent": "X10.4",
+   "text": "The machine's lines are adopted or thrown out only by a session",
+   "state": "kept",
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "X10.4.4",
+   "parent": "X10.4",
+   "text": "A first real run is read by eye only by a session",
+   "state": "kept",
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "O.board.list_works_on_itself",
+   "parent": "X10.2",
+   "bound": {
+    "kind": "board",
+    "ref": "list_works_on_itself"
+   },
+   "added": "2026-12-13"
+  },
+  {
    "id": "X11",
    "parent": "X",
    "text": "One meaning for each word of state across all files: held, ready, published, may be taught",
@@ -3717,9 +3844,103 @@
    "id": "F8",
    "parent": "F",
    "text": "The watch every night, by a question with a search",
-   "state": "nothing",
+   "state": "paper",
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-13",
+   "not_understood": [
+    "Built on 13 December (the stage watch): nine subjects in a round. Whether any free model may search was not known when it was built: the provider's price page gives the free search to one older lite model only. The stage finds out by asking.",
+    "A reading is one model's, read by no session. In half a year with no session nobody will have checked one of them."
+   ]
+  },
+  {
+   "id": "F.board.watch_by_search",
+   "parent": "F8",
+   "bound": {
+    "kind": "board",
+    "ref": "watch_by_search"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.glasses",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "glasses"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.assistants",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "assistants"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.makers_of_motion",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "makers_of_motion"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.makers_of_music",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "makers_of_music"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.children_and_the_law",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "children_and_the_law"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.rights_in_a_dance",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "rights_in_a_dance"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.funders",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "funders"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.the_market",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "the_market"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "F.watch.why_people_stay",
+   "parent": "F8",
+   "bound": {
+    "kind": "watch",
+    "ref": "why_people_stay"
+   },
+   "added": "2026-12-13"
   },
   {
    "id": "A5",
@@ -7661,6 +7882,24 @@
    "added": "2026-12-13"
   },
   {
+   "id": "N.stage.watch",
+   "parent": "N1",
+   "bound": {
+    "kind": "stage",
+    "ref": "watch"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "N.stage.checklist_work",
+   "parent": "N1",
+   "bound": {
+    "kind": "stage",
+    "ref": "checklist_work"
+   },
+   "added": "2026-12-13"
+  },
+  {
    "id": "N.stage.sync",
    "parent": "N1",
    "bound": {
@@ -9200,6 +9439,15 @@
    "added": "2026-12-13"
   },
   {
+   "id": "N.rule.15",
+   "parent": "N14",
+   "bound": {
+    "kind": "ledger",
+    "ref": "rule 15"
+   },
+   "added": "2026-12-13"
+  },
+  {
    "id": "L.months.1",
    "parent": "L6",
    "bound": {
@@ -9601,6 +9849,15 @@
    "bound": {
     "kind": "ledger",
     "ref": "open 37"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "N.open.38",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 38"
    },
    "added": "2026-12-13"
   },
@@ -10962,6 +11219,34 @@
     "X4",
     "L2"
    ]
+  },
+  {
+   "id": "L11",
+   "parent": "L",
+   "text": "'The product is the language' (the owner, 13 December): in the end the list's own words and ties are what the product is made from",
+   "state": "unknown",
+   "not_understood": [
+    "His words. The session's reading: when every line has one meaning and every tie says what a line needs, the list is the description an AI reads in order to be BDF, and the files at the door are its first pages. He has not confirmed this reading.",
+    "What would make the list a language and not a pile: one meaning for each word (X11), a tie an agent can follow, and a way to say that a sentence in it is true. None of the three is defined."
+   ],
+   "with": [
+    "L0",
+    "X11",
+    "X12",
+    "D3",
+    "A10"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
   }
+ ],
+ "how_it_grows_by_itself": [
+  "Every night, with no session, the stage checklist_work goes over a few lines (the never visited and the weakest first), reads one part of one document no session read, and judges two of the red team's candidates.",
+  "One model proposes; a different model, not shown the reasons, says yes or no. Among the proposals there is always one that is false by construction; a checker that says yes to it enters nothing that night.",
+  "What the two agree on is entered in pipeline_state/checklist_machine.json, in the state 'unknown', with the names of both models. The source kept by hand is never touched. One model alone enters nothing.",
+  "The stage watch asks one question a night about the world outside of a free model that searches the web, and keeps the answer only with the addresses it was found at. It is one model's reading: a lead, never a fact.",
+  "The stage checklist writes what moved since the last count: the lines that rose, that fell, that are new, that are gone. This is how the list knows what was solved.",
+  "A session's first work, after reading the list, is the machine's lines since the last session: each is written into the source in the session's own words, or named in the source's machine_lines_thrown_out. What is thrown out is the machine's score.",
+  "No machine does these, and they wait for a session: the state of a line written by hand; what made a tie hold; the launch gate; reading a first real run by eye; publishing code."
  ]
 }
