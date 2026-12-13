@@ -396,32 +396,32 @@
   ]
  },
  "picture": {
-  "lines": 933,
-  "written_by_hand": 353,
-  "counted_by_the_machine": 580,
+  "lines": 935,
+  "written_by_hand": 354,
+  "counted_by_the_machine": 581,
   "by_state": {
-   "nightly": 73,
+   "nightly": 74,
    "proven": 0,
    "kept": 27,
    "partial": 309,
    "unknown": 82,
    "nothing": 257,
    "paper": 70,
-   "gap": 115
+   "gap": 116
   },
-  "work": 100,
+  "work": 101,
   "partly": 309,
-  "do_not_work": 524,
-  "questions_nobody_has_answered": 179,
-  "never_gone_over_by_a_session": 652,
+  "do_not_work": 525,
+  "questions_nobody_has_answered": 181,
+  "never_gone_over_by_a_session": 653,
   "gone_over_more_than_30_days_ago": 0,
   "still_one_line": 199,
   "say_nothing_of_what_is_not_understood": 94,
   "ties": {
-   "declared": 436,
-   "hold_with_what_made_them_hold": 6,
+   "declared": 438,
+   "hold_with_what_made_them_hold": 7,
    "do_not_fit": 18,
-   "open": 412,
+   "open": 413,
    "a_line_ahead_of_the_line_it_needs": 128,
    "lines_by_hand_tied_to_nothing": 95
   },
@@ -621,12 +621,12 @@
    "name": "The machine",
    "he": "המכונה",
    "why": "The nightly work, its engines, its window, its records.",
-   "lines": 124,
-   "by_hand": 12,
-   "work": 35,
+   "lines": 126,
+   "by_hand": 13,
+   "work": 36,
    "partly": 12,
-   "do_not": 77,
-   "questions": 11,
+   "do_not": 78,
+   "questions": 13,
    "share_that_does_not_work": 0.62,
    "not_reached_from_the_launch": 0
   },
@@ -882,6 +882,14 @@
     ],
     "since": "2026-12-13",
     "what_made_it": "Each practice of the teachers carries what learners said about it under the lessons (the mentor's system, learner_voice)."
+   },
+   {
+    "between": [
+     "N1.1",
+     "X2"
+    ],
+    "since": "2026-12-13",
+    "what_made_it": "A stage's line says 'no error' from the record of runs, and the suite now puts that record back as it was after the tests, so the last record of a stage is a real run (selftest.kept, 13 December). Before that day it could be a test's."
    }
   ],
   "open": [
@@ -1516,6 +1524,10 @@
    [
     "O7",
     "N10"
+   ],
+   [
+    "N1.1",
+    "X10.1"
    ],
    [
     "N11",
@@ -3410,7 +3422,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 652,
+  "never_gone_over_by_a_session": 653,
   "still_one_line": [
    "L1.1",
    "L1.2",
@@ -7154,6 +7166,36 @@
    "state": "partial",
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "N1.1",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The record of runs holds real runs and nothing else",
+   "state": "partial",
+   "not_understood": [
+    "Until 13 December the tests wrote their own runs into it: 48 of 400 records that day, 8 with errors. The suite now puts the record back as it was. To be confirmed by the first run after the merge and by the first scheduled night.",
+    "Which other record can a test write into? Only this one was looked at."
+   ],
+   "with": [
+    "X2",
+    "X10.1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "N.hole.J8",
+   "parent": "N1.1",
+   "domain": "N",
+   "text": "The record of real runs held the tests' own runs.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J8)",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "hole",
+    "ref": "J8"
+   }
   },
   {
    "id": "N4",
@@ -12600,8 +12642,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: music_orders",
-   "state": "partial",
-   "figure": "last ran 2026-12-13; 1 errors",
+   "state": "nightly",
+   "figure": "last ran 2026-12-13; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",

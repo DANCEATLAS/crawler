@@ -45,12 +45,12 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 ## The picture on 2026-12-13
 
-- **933 lines**: 353 written by hand, 580 counted by the machine. This is its first count.
-- **524 do not work, 309 work in part, 100 work.** By state: nightly 73, kept 27, partial 309, unknown 82, nothing 257, paper 70, gap 115.
-- **179 questions nobody has answered** are written on the lines.
-- **Ties: 436 declared. 6 hold, with what made them hold. 18 do not fit. 412 are open.** In 128 of the open ones a line is ahead of the line it needs. 95 lines written by hand are tied to nothing.
+- **935 lines**: 354 written by hand, 581 counted by the machine. This is its first count.
+- **525 do not work, 309 work in part, 101 work.** By state: nightly 74, kept 27, partial 309, unknown 82, nothing 257, paper 70, gap 116.
+- **181 questions nobody has answered** are written on the lines.
+- **Ties: 438 declared. 7 hold, with what made them hold. 18 do not fit. 413 are open.** In 128 of the open ones a line is ahead of the line it needs. 95 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
-- **652 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 199 are still one line; 94 say nothing of what is not understood.
+- **653 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 199 are still one line; 94 say nothing of what is not understood.
 - **Documents: 35 in the repository; 8 read for this list, 20 never read for it, 7 made by the machine.** Outside the repository 3 were never read for it.
 - **Forecasts: 10 made, 0 due.** The next comes due on 2027-07-01.
 - **The red team: 5 candidates wait for a judgement.**
@@ -72,7 +72,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **C** Care and law | 22 | 12 | 15 (68%) | 5 | 2 | 3 | 0 |
 | **D** Devices and platforms | 15 | 10 | 10 (67%) | 3 | 2 | 6 | 0 |
 | **P** The person | 76 | 18 | 51 (67%) | 22 | 3 | 12 | 0 |
-| **N** The machine | 124 | 12 | 77 (62%) | 12 | 35 | 11 | 0 |
+| **N** The machine | 126 | 13 | 78 (62%) | 12 | 36 | 13 | 0 |
 | **M** The music school | 90 | 25 | 51 (57%) | 37 | 2 | 6 | 0 |
 | **A** The library | 72 | 49 | 28 (39%) | 30 | 14 | 22 | 0 |
 | **O** Money and organisation | 46 | 42 | 12 (26%) | 7 | 27 | 13 | 0 |
@@ -99,7 +99,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 - **X6 ↔ X1.** Two witnesses must be independent. Every model that reads and writes here is of one family, on one provider's free tier. *(X6: Two readers that share one mistake: every model that reads and writes is of one family. X1: Nothing is put before a person on one witness (rule 12). Found 2026-12-13.)*
 - **N10 ↔ X10.** This list must grow at every update. The records must stay short enough for the next AI to read. *(N10: The records stay short enough to be read. X10: This list itself: that it grows, that every line is gone over, that it does not flatter. Found 2026-12-13.)*
 
-## Ties that hold, and what made them hold (6)
+## Ties that hold, and what made them hold (7)
 
 - **M2 ↔ X2.** A tempo is held only when a measure of real recordings agrees with the research, and only when the research's own span is narrow enough that a measure could have refused it (crossref.too_wide, 13 December). *(since 2026-12-13)*
 - **M6 ↔ X1.** An order for teaching music is ready only when which music, how fast and how it is counted are each held by two witnesses (music_orders.order, 7 December). *(since 2026-12-13)*
@@ -107,8 +107,9 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 - **P1 ↔ X1.** A need is held for a dance only by two kinds of witness, and a writer's proposal is not a witness (person.read, 13 December). *(since 2026-12-13)*
 - **A10 ↔ D3.** The door's list of files names the small ready file of every dance (door, bundle; 2 December). *(since 2026-12-13)*
 - **T1 ↔ R10.** Each practice of the teachers carries what learners said about it under the lessons (the mentor's system, learner_voice). *(since 2026-12-13)*
+- **N1.1 ↔ X2.** A stage's line says 'no error' from the record of runs, and the suite now puts that record back as it was after the tests, so the last record of a stage is a real run (selftest.kept, 13 December). Before that day it could be a test's. *(since 2026-12-13)*
 
-Every other tie is open: 412 of them. A tie is not taken to hold because both of its ends look well.
+Every other tie is open: 413 of them. A tie is not taken to hold because both of its ends look well.
 
 ### A line ahead of the line it needs (128)
 
@@ -1270,13 +1271,18 @@ Grants and no investors, costs, continuity, the handover from one AI to the next
 
 ### N. The machine
 
-The nightly work, its engines, its window, its records. *124 lines: 77 do not work, 12 in part, 35 work; 11 questions.*
+The nightly work, its engines, its window, its records. *126 lines: 78 do not work, 12 in part, 36 work; 13 questions.*
 
 - [~] **N1** The night runs by itself; a failure is seen and said — *partial*
+  - [~] **N1.1** The record of runs holds real runs and nothing else — *partial*
+    - ? Until 13 December the tests wrote their own runs into it: 48 of 400 records that day, 8 with errors. The suite now puts the record back as it was. To be confirmed by the first run after the merge and by the first scheduled night.
+    - ? Which other record can a test write into? Only this one was looked at.
+    - with: X2, X10.1
+    - [ ] **N.hole.J8** The record of real runs held the tests' own runs. — *gap*; a named gap of the register (VULNERABILITIES.md, J8)
   - [x] **F.board.watchdog** A watchdog for failed runs — *nightly*; the board: level 3; no fact written
   - [x] **O.board.nightly** Runs every night alone — *nightly*; the board: level 3; no fact written
   - [x] **O.board.tests** Tests before every run — *nightly*; the board: level 3; 243
-  - 35 lines counted by the machine (stage): 4 do not work, 1 in part, 30 work. Those that do not: activation; bootstrap; door; readiness.
+  - 35 lines counted by the machine (stage): 4 do not work, 0 in part, 31 work. Those that do not: activation; bootstrap; door; readiness.
 - [ ] **N10** The records stay short enough to be read — *nothing*
   - ? Nothing limits them; they only grow.
   - with: O7, X10
