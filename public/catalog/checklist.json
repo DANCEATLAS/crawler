@@ -109,12 +109,12 @@
     "id": "L0.4",
     "says": "People want to keep using it",
     "state": "nothing",
-    "rests_on": 45,
+    "rests_on": 46,
     "work": 2,
     "partly": 7,
-    "do_not": 36,
-    "by_hand": 25,
-    "by_hand_that_do_not_work": 23,
+    "do_not": 37,
+    "by_hand": 26,
+    "by_hand_that_do_not_work": 24,
     "questions": 8,
     "weakest": [
      "R1",
@@ -211,18 +211,19 @@
     "id": "L1.5",
     "says": "BDF's body dances any dance well enough that a person enjoys watching it",
     "state": "nothing",
-    "rests_on": 18,
+    "rests_on": 19,
     "work": 0,
     "partly": 1,
-    "do_not": 17,
-    "by_hand": 13,
-    "by_hand_that_do_not_work": 13,
+    "do_not": 18,
+    "by_hand": 14,
+    "by_hand_that_do_not_work": 14,
     "questions": 5,
     "weakest": [
      "B1",
      "B10",
      "B2",
      "B3",
+     "B3.m4",
      "B3.m3",
      "B3.m2",
      "B3.m1",
@@ -399,34 +400,34 @@
   ]
  },
  "picture": {
-  "lines": 966,
+  "lines": 971,
   "written_by_hand": 363,
   "counted_by_the_machine": 598,
-  "proposed_by_the_machine_and_confirmed_by_a_second_model": 5,
+  "proposed_by_the_machine_and_confirmed_by_a_second_model": 10,
   "by_state": {
    "nightly": 76,
    "proven": 0,
    "kept": 31,
    "partial": 312,
-   "unknown": 89,
+   "unknown": 94,
    "nothing": 268,
    "paper": 71,
    "gap": 119
   },
   "work": 107,
   "partly": 312,
-  "do_not_work": 547,
-  "questions_nobody_has_answered": 192,
-  "questions_asked_by_the_machine": 0,
+  "do_not_work": 552,
+  "questions_nobody_has_answered": 193,
+  "questions_asked_by_the_machine": 7,
   "never_gone_over_by_a_session": 670,
   "gone_over_more_than_30_days_ago": 0,
   "still_one_line": 201,
   "say_nothing_of_what_is_not_understood": 94,
   "ties": {
-   "declared": 454,
+   "declared": 455,
    "hold_with_what_made_them_hold": 7,
    "do_not_fit": 22,
-   "open": 425,
+   "open": 426,
    "a_line_ahead_of_the_line_it_needs": 134,
    "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 73,
    "lines_by_hand_tied_to_nothing": 99,
@@ -450,17 +451,17 @@
   "bound_to_something_that_is_gone": 0,
   "red_team_candidates_waiting_for_a_judgement": 5,
   "the_list_works_on_itself": {
-   "nights_it_worked": 2,
+   "nights_it_worked": 3,
    "last_worked_on": "2026-12-13",
    "lines_it_has_gone_over": 4,
    "documents_it_has_read": 1,
-   "red_team_candidates_it_judged": 4,
+   "red_team_candidates_it_judged": 5,
    "times_its_checker_failed_the_control": 0
   },
   "moved_in_the_last_7_days": {
    "better": 0,
    "worse": 1,
-   "new": 8,
+   "new": 13,
    "gone": 0
   },
   "grew_by": null,
@@ -474,13 +475,13 @@
    "name": "The mentor's body",
    "he": "הגוף של ה-BDF",
    "why": "The figure that shows every move.",
-   "lines": 18,
-   "by_hand": 13,
+   "lines": 19,
+   "by_hand": 14,
    "work": 0,
    "partly": 1,
-   "do_not": 17,
+   "do_not": 18,
    "questions": 5,
-   "share_that_does_not_work": 0.94,
+   "share_that_does_not_work": 0.95,
    "not_reached_from_the_launch": 0
   },
   {
@@ -516,11 +517,11 @@
    "name": "Community",
    "he": "קהילה",
    "why": "People who share a love of a dance, or learn together.",
-   "lines": 20,
-   "by_hand": 11,
+   "lines": 21,
+   "by_hand": 12,
    "work": 0,
    "partly": 2,
-   "do_not": 18,
+   "do_not": 19,
    "questions": 5,
    "share_that_does_not_work": 0.9,
    "not_reached_from_the_launch": 0
@@ -530,11 +531,11 @@
    "name": "The launch: the stage at which we go to market",
    "he": "ההשקה: באיזה שלב יוצאים לשוק",
    "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it.",
-   "lines": 58,
-   "by_hand": 47,
+   "lines": 61,
+   "by_hand": 50,
    "work": 1,
    "partly": 5,
-   "do_not": 52,
+   "do_not": 55,
    "questions": 45,
    "share_that_does_not_work": 0.9,
    "not_reached_from_the_launch": 0
@@ -563,7 +564,7 @@
    "work": 4,
    "partly": 17,
    "do_not": 56,
-   "questions": 19,
+   "questions": 20,
    "share_that_does_not_work": 0.73,
    "not_reached_from_the_launch": 0
   },
@@ -1449,6 +1450,10 @@
    [
     "B3",
     "C6"
+   ],
+   [
+    "B3",
+    "C5"
    ],
    [
     "B4",
@@ -3749,6 +3754,41 @@
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-13",
+   "id": "K9.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L9.m5",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "B3.m4",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L9.m4",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-13",
+   "id": "L9.m3",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
   {
    "day": "2026-12-13",
    "id": "B3.m3",
@@ -6805,8 +6845,15 @@
    "not_understood": [
     "Never listed. The public sets cover ten to twenty-two genres; newer ones are taken from films on the internet: whose films?"
    ],
+   "asked_by_the_machine": [
+    "How are disputed ownership claims on imported motion files resolved before inclusion in the library?"
+   ],
    "with": [
-    "C6"
+    "C6",
+    "C5"
+   ],
+   "with_by_the_machine": [
+    "C5"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -7421,7 +7468,8 @@
    "not_understood": [
     "The two models are small and of one family. The second confirms the form of what the first proposed; it is not a second mind (X6).",
     "After half a year of this, is the list better understood or only longer? Nobody will have read the machine's lines. The one measure kept is how many of them a session later throws out.",
-    "First real night (13 December, atlas_daily 109): four lines and one document came back with nothing to offer, and the night kept no trace of what the model said (the register, J10). The question was changed the same day to two steps. Whether the lines it now enters are worth having is read from the next nights."
+    "First real nights (13 December, atlas_daily 109 and 110): the first entered nothing and could not be read; after the question was changed to two steps the second entered five lines, refused sixteen proposals, and the checker refused the false proposal every time. It also refused every tie and every question by misreading its rule (the register, J10); changed the same day.",
+    "Read by eye, the model unpacks what a line and its questions already say. It brings nothing from outside the list. Without a search (F8) the list's own work rearranges what is known; it does not learn."
    ],
    "with": [
     "X6",
@@ -12422,6 +12470,10 @@
    "not_understood": [
     "They speak of the quality of what is released. None says at which stage of the technology and of the market we launch. They were never measured against the library."
    ],
+   "asked_by_the_machine": [
+    "How are conflicting evaluations between technical readiness and human review resolved across the nine gates?",
+    "What specific instrument measures when a gate has transitioned from unknown to satisfied?"
+   ],
    "with": [
     "L1"
    ],
@@ -16606,6 +16658,10 @@
    "not_understood": [
     "Since 2 December nobody is approached and no person reviews. Which of the standard's conditions still stand? Not decided."
    ],
+   "asked_by_the_machine": [
+    "Who currently holds the authority to sign off on content reviews?",
+    "How are conflicting rights claims resolved before activation?"
+   ],
    "with": [
     "X3",
     "L8",
@@ -17994,6 +18050,10 @@
     "His words. The session's reading: when every line has one meaning and every tie says what a line needs, the list is the description an AI reads in order to be BDF, and the files at the door are its first pages. He has not confirmed this reading.",
     "What would make the list a language and not a pile: one meaning for each word (X11), a tie an agent can follow, and a way to say that a sentence in it is true. None of the three is defined."
    ],
+   "asked_by_the_machine": [
+    "How does an AI distinguish a descriptive statement from an executable instruction within the list syntax?",
+    "What validation prevents ambiguous phrasing from breaking the agent's interpretation across different platform files?"
+   ],
    "with": [
     "L0",
     "X11",
@@ -18068,6 +18128,73 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "why": "Motion cannot be deployed without knowing the exact rights governing its public use."
+  },
+  {
+   "id": "L9.m3",
+   "parent": "L9",
+   "domain": "L",
+   "text": "Explicit rules defining what constitutes a passing review by human evaluators.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "Without clear criteria, reviewers cannot consistently evaluate content for the standard."
+  },
+  {
+   "id": "L9.m4",
+   "parent": "L9",
+   "domain": "L",
+   "text": "A designated mechanism to record and retrieve rights verification data.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "Rights clearances cannot be validated or audited without a reliable tracking method."
+  },
+  {
+   "id": "B3.m4",
+   "parent": "B3",
+   "domain": "B",
+   "text": "A standard protocol verifying the origin and lawful possession of every acquired motion asset.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "Without verifying the origin, the system cannot legally distribute or teach the stored dance movements."
+  },
+  {
+   "id": "L9.m5",
+   "parent": "L9",
+   "domain": "L",
+   "text": "Activation inputs require an explicit editorial registry specifying movement, music, interaction, and scope.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "The document establishes pipeline_state/activation_inputs.json as a public editorial registry for profiles, which is missing from the index.",
+   "from": "ACTIVE_PROFILE_STANDARD.md"
+  },
+  {
+   "id": "K9.m1",
+   "parent": "K9",
+   "domain": "K",
+   "text": "Human BDF matching is facilitated through consented musical tastes, dance interests, and availability.",
+   "state": "unknown",
+   "added": "2026-12-13",
+   "machine": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "why": "The document states human friendships are an objective achieved through consented preferences, which expands on current community matching.",
+   "from": "ACTIVE_PROFILE_STANDARD.md"
   }
  ],
  "updated": "2026-12-13"

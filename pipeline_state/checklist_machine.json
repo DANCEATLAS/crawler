@@ -54,10 +54,145 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-13"
+  },
+  {
+   "id": "L9.m3",
+   "parent": "L9",
+   "text": "Explicit rules defining what constitutes a passing review by human evaluators.",
+   "why": "Without clear criteria, reviewers cannot consistently evaluate content for the standard.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "L9.m4",
+   "parent": "L9",
+   "text": "A designated mechanism to record and retrieve rights verification data.",
+   "why": "Rights clearances cannot be validated or audited without a reliable tracking method.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "B3.m4",
+   "parent": "B3",
+   "text": "A standard protocol verifying the origin and lawful possession of every acquired motion asset.",
+   "why": "Without verifying the origin, the system cannot legally distribute or teach the stored dance movements.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "id": "L9.m5",
+   "parent": "L9",
+   "text": "Activation inputs require an explicit editorial registry specifying movement, music, interaction, and scope.",
+   "why": "The document establishes pipeline_state/activation_inputs.json as a public editorial registry for profiles, which is missing from the index.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13",
+   "from": "ACTIVE_PROFILE_STANDARD.md"
+  },
+  {
+   "id": "K9.m1",
+   "parent": "K9",
+   "text": "Human BDF matching is facilitated through consented musical tastes, dance interests, and availability.",
+   "why": "The document states human friendships are an objective achieved through consented preferences, which expands on current community matching.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13",
+   "from": "ACTIVE_PROFILE_STANDARD.md"
   }
  ],
- "ties": [],
- "questions": [],
+ "ties": [
+  {
+   "between": [
+    "B3",
+    "C5"
+   ],
+   "kind": "needs",
+   "why": "The system must respect the underlying legal rights in a choreography before utilizing its motion data.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  }
+ ],
+ "questions": [
+  {
+   "line": "L11",
+   "asks": "How does an AI distinguish a descriptive statement from an executable instruction within the list syntax?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "line": "L11",
+   "asks": "What validation prevents ambiguous phrasing from breaking the agent's interpretation across different platform files?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "line": "L8",
+   "asks": "How are conflicting evaluations between technical readiness and human review resolved across the nine gates?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "line": "L8",
+   "asks": "What specific instrument measures when a gate has transitioned from unknown to satisfied?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "line": "L9",
+   "asks": "Who currently holds the authority to sign off on content reviews?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "line": "L9",
+   "asks": "How are conflicting rights claims resolved before activation?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  },
+  {
+   "line": "B3",
+   "asks": "How are disputed ownership claims on imported motion files resolved before inclusion in the library?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-13"
+  }
+ ],
  "refused": [
   {
    "line": "L11",
@@ -213,6 +348,56 @@
    "line": "L8.7",
    "what": "Human BDF matching mechanisms connecting people through consented tastes, interests, language, and availability.",
    "said": "already on the list as K9. This is already covered by K9 in the index.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L11",
+   "what": "A formal mechanism translating list syntax into valid execution states for the agent.",
+   "said": "already on the list as L11. This is a task or solution, not an element of the product itself.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L11",
+   "what": "A standard test proving the list behaves as a complete language for the agent.",
+   "said": "already on the list as L12. This is a task or a test procedure, not a product element.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "L8",
+   "what": "A formal readiness threshold defining exactly when each of the nine release gates is fully satisfied.",
+   "said": "already on the list as L1.12. The written test in L1.12 already defines when the gate is open.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "B3",
+   "what": "A tie: B3 (Motion that exists: who holds it, for which dances, under which rights) cannot work without L9.m2 (Verified rights clearances for every dance in the library.)",
+   "said": "This is a restatement of L9.m2, which is already in the index.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-13"
+  },
+  {
+   "line": "A0",
+   "what": "Active profiles require separate versioned bodies of knowledge for atlas and viral categories.",
+   "said": "already on the list as A0. The proposal restates the scope of A0 by adding specific implementation details.",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -384,6 +569,118 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-13",
+   "visited": [
+    {
+     "line": "L11",
+     "how": "gone over",
+     "needed": [
+      "Precise rules mapping words to states",
+      "A formal grammar connecting lines",
+      "A parser reading list files directly",
+      "Verification that statements are true",
+      "State representation across all system files",
+      "A way to resolve conflicting word meanings"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "L8",
+     "how": "gone over",
+     "needed": [
+      "Criteria defining each gate",
+      "Review workflow for readiness",
+      "Evidence required per gate",
+      "Sign-off authority and record",
+      "Thresholds for market entry",
+      "Technical maturity checkpoints"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "L9",
+     "how": "gone over",
+     "needed": [
+      "Defined standard criteria for human review of content",
+      "Clear verification rules for copyright and permissions",
+      "Assigned reviewers with authority to approve or reject",
+      "Accessible records of all completed reviews",
+      "Agreed procedures for handling disputed rights",
+      "System checks to enforce the standard automatically"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "B3",
+     "how": "gone over",
+     "needed": [
+      "The identity of the legal entity holding the rights to motion data.",
+      "The explicit permissions for educational use attached to each motion file.",
+      "The scope of dance styles covered by existing motion assets.",
+      "The legal terms governing motion extraction from internet film sources.",
+      "The attribution standard required for third-party motion captures.",
+      "The verification record proving rights clearances for every loaded dance."
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 4
+    }
+   ],
+   "documents": [
+    {
+     "document": "ACTIVE_PROFILE_STANDARD.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Automated daily readiness pipeline measuring fifteen items without human intervention",
+      "Active Profile as a versioned body of dance knowledge for interaction",
+      "Human Best Dance Friends matching through consented tastes and interests",
+      "Work streams covering identity, movement, teaching, interaction, music, social, language, rights, and deployme",
+      "Pipeline state queues for activation gaps and review records",
+      "Editorial input registry specifying movement, music, interaction, and scope",
+      "Required human review roles including practitioner, teaching, outcomes, language, rights, and social accessibi",
+      "Pilot activation acceptance gates covering mechanics, music clearance, and safety"
+     ],
+     "returned": 4,
+     "offered": 3
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R5",
+     "how": "known"
+    }
+   ],
+   "proposed": 18,
+   "confirmed": 13,
+   "refused": 5,
+   "control_failed": 0,
+   "new_lines": 5,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -429,18 +726,25 @@
    "on": "2026-12-13",
    "why": "E5 explicitly covers reading the person's state including being tired or bored.",
    "as": "E5"
+  },
+  "R5": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-13",
+   "why": "Micro-lesson segmentation is covered under the shape of a lesson in T5.",
+   "as": "T5"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 21,
-   "refused": 16,
-   "confirmed": 5
+   "proposed": 39,
+   "refused": 21,
+   "confirmed": 18
   },
   "gemini-3.1-flash-lite": {
-   "checked": 21
+   "checked": 39
   }
  },
  "contract": "da_checklist_machine_v1",
- "asked_as": 2
+ "asked_as": 3
 }

@@ -34,7 +34,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **L0.1** The best teacher | 211 lines | 53 | 150 | 8 | 16 | T6, T12, T11, T14, T15, T16, T18, V9, V10, V11, V17 |
 | **L0.2** The widest knowledge | 203 lines | 108 | 75 | 20 | 36 | V3, A8, A11.19, A11.18, A11.17, A11.16, A11.15, A11.14, A11.13, A11.12, A11.11, A11.10, A11.9, A11.8 |
 | **L0.3** Its behaviour fitted to each person | 89 lines | 61 | 24 | 4 | 18 | P2, P4, P4.5, P4.3, P4.2, P4.1, P8, E5, P5, P6, P10, P11, P12, P13 |
-| **L0.4** People want to keep using it | 45 lines | 36 | 7 | 2 | 8 | R1, R5, R6, K1, R4, R7.1, R8, R9, R10, R11, R13, K2, K3, K4 |
+| **L0.4** People want to keep using it | 46 lines | 37 | 7 | 2 | 8 | R1, R5, R6, K1, R4, R7.1, R8, R9, R10, R11, R13, K2, K3, K4 |
 
 | Condition of the launch gate | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **L1.2** The picture is good enough that a person wants to stay in it: a figure standing in the room, seen with both eyes, wide and bright | 8 lines | 7 | 1 | 0 | 4 | B1, W11, B4, B9 |
 | **L1.3** A bored person turns to BDF where today they turn to short videos | 7 lines | 4 | 2 | 1 | 1 | R1, R4, R5 |
 | **L1.4** Around each dance there are other people: to share it with, to learn it with | 5 lines | 5 | 0 | 0 | 2 | K1, K5, K6 |
-| **L1.5** BDF's body dances any dance well enough that a person enjoys watching it | 18 lines | 17 | 1 | 0 | 5 | B1, B10, B2, B3, B3.m3, B3.m2, B3.m1, B4, B5, B7, B8, B9 |
+| **L1.5** BDF's body dances any dance well enough that a person enjoys watching it | 19 lines | 18 | 1 | 0 | 5 | B1, B10, B2, B3, B3.m4, B3.m3, B3.m2, B3.m1, B4, B5, B7, B8, B9 |
 | **L1.6** BDF sees and hears the person well enough to answer what they did | 11 lines | 11 | 0 | 0 | 2 | E3, E2, E4, E9, V13 |
 | **L1.7** Music plays with the lesson, lawfully and in time with the figure | 27 lines | 16 | 11 | 0 | 2 | M12, M6.2, M6.1, M.go.7, M.go.6, M.go.5, M.go.4, M.go.3, M.go.2, M.go.1, M13, M14, B5 |
 | **L1.8** A person's first five minutes succeed with no help | 3 lines | 2 | 1 | 0 | 0 | R4, R13 |
@@ -55,11 +55,11 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 ## The picture on 2026-12-13
 
-- **966 lines**: 363 written by hand, 598 counted by the machine, 5 proposed by the machine and confirmed by a second model. This is its first count.
-- **547 do not work, 312 work in part, 107 work.** By state: nightly 76, kept 31, partial 312, unknown 89, nothing 268, paper 71, gap 119.
-- **192 questions nobody has answered** are written on the lines by sessions; 0 more were asked by the machine.
-- **The list works on itself:** 2 nights so far, the last on 2026-12-13; 4 lines gone over, 1 documents read, 4 of the red team's candidates judged; its checker failed the control 0 times. In the last seven days 0 lines moved up, 1 fell back, 8 are new, 0 are gone.
-- **Ties: 454 declared. 7 hold, with what made them hold. 22 do not fit. 425 are open.** In 134 of the open ones a line is ahead of the line it needs. 99 lines written by hand are tied to nothing.
+- **971 lines**: 363 written by hand, 598 counted by the machine, 10 proposed by the machine and confirmed by a second model. This is its first count.
+- **552 do not work, 312 work in part, 107 work.** By state: nightly 76, kept 31, partial 312, unknown 94, nothing 268, paper 71, gap 119.
+- **193 questions nobody has answered** are written on the lines by sessions; 7 more were asked by the machine.
+- **The list works on itself:** 3 nights so far, the last on 2026-12-13; 4 lines gone over, 1 documents read, 5 of the red team's candidates judged; its checker failed the control 0 times. In the last seven days 0 lines moved up, 1 fell back, 13 are new, 0 are gone.
+- **Ties: 455 declared. 7 hold, with what made them hold. 22 do not fit. 426 are open.** In 134 of the open ones a line is ahead of the line it needs. 99 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
 - **670 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 201 are still one line; 94 say nothing of what is not understood.
 - **Documents: 35 in the repository; 8 read for this list, 20 never read for it, 7 made by the machine.** Outside the repository 3 were never read for it.
@@ -71,13 +71,13 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 | Domain | Lines | By hand | Do not work | Partly | Work | Questions | Not reached from the launch |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **B** The mentor's body | 18 | 13 | 17 (94%) | 1 | 0 | 5 | 0 |
+| **B** The mentor's body | 19 | 14 | 18 (95%) | 1 | 0 | 5 | 0 |
 | **F** Foresight | 41 | 27 | 38 (93%) | 3 | 0 | 10 | 0 |
 | **E** The mentor's eyes and ears | 13 | 8 | 12 (92%) | 1 | 0 | 4 | 0 |
-| **K** Community | 20 | 11 | 18 (90%) | 2 | 0 | 5 | 0 |
-| **L** The launch: the stage at which we go to market | 58 | 47 | 52 (90%) | 5 | 1 | 45 | 0 |
+| **K** Community | 21 | 12 | 19 (90%) | 2 | 0 | 5 | 0 |
+| **L** The launch: the stage at which we go to market | 61 | 50 | 55 (90%) | 5 | 1 | 45 | 0 |
 | **V** The movement: the dance itself | 27 | 15 | 20 (74%) | 6 | 1 | 5 | 0 |
-| **X** Truth | 77 | 29 | 56 (73%) | 17 | 4 | 19 | 0 |
+| **X** Truth | 77 | 29 | 56 (73%) | 17 | 4 | 20 | 0 |
 | **R** Returning: boredom, the feed, staying | 20 | 12 | 14 (70%) | 4 | 2 | 5 | 0 |
 | **W** The worlds | 35 | 14 | 24 (69%) | 8 | 3 | 5 | 0 |
 | **C** Care and law | 22 | 12 | 15 (68%) | 5 | 2 | 3 | 0 |
@@ -124,7 +124,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 - **T1 ↔ R10.** Each practice of the teachers carries what learners said about it under the lessons (the mentor's system, learner_voice). *(since 2026-12-13)*
 - **N1.1 ↔ X2.** A stage's line says 'no error' from the record of runs, and the suite now puts that record back as it was after the tests, so the last record of a stage is a real run (selftest.kept, 13 December). Before that day it could be a test's. *(since 2026-12-13)*
 
-Every other tie is open: 425 of them. A tie is not taken to hold because both of its ends look well.
+Every other tie is open: 426 of them. A tie is not taken to hold because both of its ends look well.
 
 ### A line ahead of the line it needs (134)
 
@@ -265,6 +265,11 @@ Every other tie is open: 425 of them. A tie is not taken to hold because both of
 
 ## What moved (the newest first)
 
+- 2026-12-13 · **K9.m1** is new (by the machine's proposal). Human BDF matching is facilitated through consented musical tastes, dance interests, and availability.
+- 2026-12-13 · **L9.m5** is new (by the machine's proposal). Activation inputs require an explicit editorial registry specifying movement, music, interaction, and scope.
+- 2026-12-13 · **B3.m4** is new (by the machine's proposal). A standard protocol verifying the origin and lawful possession of every acquired motion asset.
+- 2026-12-13 · **L9.m4** is new (by the machine's proposal). A designated mechanism to record and retrieve rights verification data.
+- 2026-12-13 · **L9.m3** is new (by the machine's proposal). Explicit rules defining what constitutes a passing review by human evaluators.
 - 2026-12-13 · **B3.m3** is new (by the machine's proposal). The precise legal terms and permissions attached to each motion asset for educational distribution.
 - 2026-12-13 · **B3.m2** is new (by the machine's proposal). A complete inventory of every dance style whose motion data is currently stored and usable.
 - 2026-12-13 · **B3.m1** is new (by the machine's proposal). The verified identity of the person or organization holding the rights to each specific motion file.
@@ -444,7 +449,7 @@ Every other tie is open: 425 of them. A tie is not taken to hold because both of
 
 ### L. The launch: the stage at which we go to market
 
-The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. *58 lines: 52 do not work, 5 in part, 1 work; 45 questions.*
+The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. *61 lines: 55 do not work, 5 in part, 1 work; 45 questions.*
 
 - [ ] **L0** The product, as the owner defined it on 13 December: the best teacher, with the widest knowledge, able to fit its behaviour to each person, in a product people want to keep using — *nothing*
   - ? Each of the four is a claim about people. Nothing held is evidence for any of them with a real person.
@@ -509,6 +514,8 @@ The owner, 13 December: the stage that matters is the one where the experience i
 - [ ] **L11** 'The product is the language' (the owner, 13 December): in the end the list's own words and ties are what the product is made from — *unknown*
   - ? His words. The session's reading: when every line has one meaning and every tie says what a line needs, the list is the description an AI reads in order to be BDF, and the files at the door are its first pages. He has not confirmed this reading.
   - ? What would make the list a language and not a pile: one meaning for each word (X11), a tie an agent can follow, and a way to say that a sentence in it is true. None of the three is defined.
+  - ? (the machine asks) How does an AI distinguish a descriptive statement from an executable instruction within the list syntax?
+  - ? (the machine asks) What validation prevents ambiguous phrasing from breaking the agent's interpretation across different platform files?
   - with: L0, X11, X12, D3, A10
 - [ ] **L2** The stages before the gate, and what each may be used for without being a launch — *nothing*
   - ? The owner said the present stage is not the launch. Whether anything is done in public before the gate is his decision, not written yet.
@@ -558,6 +565,8 @@ The owner, 13 December: the stage that matters is the one where the experience i
   - with: A10, D3, D2, D4, D8, N1, N4, N9, N10, N11, N13, N14, N15, N16, O4, O6, O7
 - [ ] **L8** The nine release gates of the vision (section 7 of PRODUCT_VISION.md, written 11 November) — *unknown*
   - ? They speak of the quality of what is released. None says at which stage of the technology and of the market we launch. They were never measured against the library.
+  - ? (the machine asks) How are conflicting evaluations between technical readiness and human review resolved across the nine gates?
+  - ? (the machine asks) What specific instrument measures when a gate has transitioned from unknown to satisfied?
   - with: L1
   - [ ] **L8.1** Evidence and culture: supported claims, contradictions resolved, the right identity and variants — *unknown*
     - ? Never measured against the library.
@@ -579,9 +588,14 @@ The owner, 13 December: the stage that matters is the one where the experience i
     - ? Never measured against the library.
 - [ ] **L9** The activation standard of 11 November: review by people, rights, tests on the platform — *unknown*
   - ? Since 2 December nobody is approached and no person reviews. Which of the standard's conditions still stand? Not decided.
+  - ? (the machine asks) Who currently holds the authority to sign off on content reviews?
+  - ? (the machine asks) How are conflicting rights claims resolved before activation?
   - with: X3, L8, O14.12
   - [ ] **L9.m1** A formal record of human review for each piece of content. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it
   - [ ] **L9.m2** Verified rights clearances for every dance in the library. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it
+  - [ ] **L9.m3** Explicit rules defining what constitutes a passing review by human evaluators. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it
+  - [ ] **L9.m4** A designated mechanism to record and retrieve rights verification data. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it
+  - [ ] **L9.m5** Activation inputs require an explicit editorial registry specifying movement, music, interaction, and scope. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it; from the red team's ACTIVE_PROFILE_STANDARD.md
 
 ### P. The person
 
@@ -953,7 +967,7 @@ The realities and environments BDF creates: the place, the dress, the people and
 
 ### B. The mentor's body
 
-The figure that shows every move. *18 lines: 17 do not work, 1 in part, 0 work; 5 questions.*
+The figure that shows every move. *19 lines: 18 do not work, 1 in part, 0 work; 5 questions.*
 
 - [ ] **B1** A figure that can dance any dance — *nothing*
   - ? The research says its makers are short of data and hold a genre only loosely. Which dances of ours could any of them dance today? Not tried.
@@ -969,10 +983,12 @@ The figure that shows every move. *18 lines: 17 do not work, 1 in part, 0 work; 
   - [ ] **B.hole.I7** The mentor's body will be driven by words and music. — *gap*; a named gap of the register (VULNERABILITIES.md, I7)
 - [ ] **B3** Motion that exists: who holds it, for which dances, under which rights — *unknown*
   - ? Never listed. The public sets cover ten to twenty-two genres; newer ones are taken from films on the internet: whose films?
-  - with: C6
+  - ? (the machine asks) How are disputed ownership claims on imported motion files resolved before inclusion in the library?
+  - with: C6, C5
   - [ ] **B3.m1** The verified identity of the person or organization holding the rights to each specific motion file. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it
   - [ ] **B3.m2** A complete inventory of every dance style whose motion data is currently stored and usable. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it
   - [ ] **B3.m3** The precise legal terms and permissions attached to each motion asset for educational distribution. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it
+  - [ ] **B3.m4** A standard protocol verifying the origin and lawful possession of every acquired motion asset. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it
   - [ ] **D.board.motion** Motion data of the dances — *paper*; the board: level 1; no fact written
 - [ ] **B4** What BDF looks like: one figure or many, its dress in each world, its form for a child — *nothing*
   - ? Never designed. The owner wants the graphic language to move with us between platforms: there is none yet.
@@ -1050,7 +1066,7 @@ Where BDF runs, and how the library stays free of any one platform. *15 lines: 1
 
 ### K. Community
 
-People who share a love of a dance, or learn together. *20 lines: 18 do not work, 2 in part, 0 work; 5 questions.*
+People who share a love of a dance, or learn together. *21 lines: 19 do not work, 2 in part, 0 work; 5 questions.*
 
 - [ ] **K1** People who love one dance find each other — *nothing*
   - [ ] **K.board.groups** Continuing groups — *paper*; the board: level 1; no fact written
@@ -1084,6 +1100,7 @@ People who share a love of a dance, or learn together. *20 lines: 18 do not work
 - [ ] **K9** Human BDFs: the first BDF leads a person to other people who agree to it, matched by what they love in music and in company (11 November) — *nothing*
   - ? Matching strangers, some of them children, is the heaviest duty of care on the list. Nothing is designed.
   - with: K5, C1, P11
+  - [ ] **K9.m1** Human BDF matching is facilitated through consented musical tastes, dance interests, and availability. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-13; no session has looked at it; from the red team's ACTIVE_PROFILE_STANDARD.md
   - [ ] **K.board.partners** Finding people to dance with — *paper*; the board: level 1; no fact written
 
 ### R. Returning: boredom, the feed, staying
@@ -1130,7 +1147,7 @@ Why a bored person turns to BDF and not to short videos, and comes back. *20 lin
 
 ### X. Truth
 
-How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *77 lines: 56 do not work, 17 in part, 4 work; 19 questions.*
+How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *77 lines: 56 do not work, 17 in part, 4 work; 20 questions.*
 
 - [~] **X1** Nothing is put before a person on one witness (rule 12) — *partial*
   - [~] **X.board.by_rule** Cross-reference by rule: how teachers count, and how fast the music is — *partial*; the board: level 2; built 7 December (rule 12): 70 dances counted the same by two teachers; 16 tempos held by the research and a measure; the dissent is named
@@ -1144,7 +1161,8 @@ How anything said to a person is made true: witnesses, identity, sources, and th
   - [~] **X10.2** The list works on itself every night: lines gone over, a document read, the red team's candidates judged, by two different models with a control — *partial*
     - ? The two models are small and of one family. The second confirms the form of what the first proposed; it is not a second mind (X6).
     - ? After half a year of this, is the list better understood or only longer? Nobody will have read the machine's lines. The one measure kept is how many of them a session later throws out.
-    - ? First real night (13 December, atlas_daily 109): four lines and one document came back with nothing to offer, and the night kept no trace of what the model said (the register, J10). The question was changed the same day to two steps. Whether the lines it now enters are worth having is read from the next nights.
+    - ? First real nights (13 December, atlas_daily 109 and 110): the first entered nothing and could not be read; after the question was changed to two steps the second entered five lines, refused sixteen proposals, and the checker refused the false proposal every time. It also refused every tie and every question by misreading its rule (the register, J10); changed the same day.
+    - ? Read by eye, the model unpacks what a line and its questions already say. It brings nothing from outside the list. Without a search (F8) the list's own work rearranges what is known; it does not learn.
     - with: X6, N10, X8, X14
     - [~] **O.board.list_works_on_itself** The list works on itself every night: two models, a control, the machine's hand always marked — *partial*; the board: level 2; built and tested on 13 December; no scheduled night has run it yet; its two models are of one family
     - [ ] **N.hole.J10** The list's first night of its own work entered nothing, and could not be read. — *gap*; a named gap of the register (VULNERABILITIES.md, J10)

@@ -8567,5 +8567,65 @@
   ],
   "errors": [],
   "version": "v3.3"
+ },
+ {
+  "stage": "checklist_work",
+  "started": "2026-12-13T08:05:00Z",
+  "finished": "2026-12-13T08:05:27Z",
+  "counters": {
+   "lines_gone_over": 4,
+   "documents_read": 1,
+   "candidates_known": 1,
+   "questions": 11,
+   "proposed": 18,
+   "confirmed": 13,
+   "refused": 5,
+   "control_failed": 0,
+   "new_lines": 5,
+   "lines_the_machine_has_entered_so_far": 10,
+   "lines_it_has_gone_over_so_far": 4,
+   "llm_calls": 12,
+   "llm_failures": 0,
+   "llm_requests": 11,
+   "llm_unanswered": 0
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-13T08:05:27Z",
+  "finished": "2026-12-13T08:05:27Z",
+  "counters": {
+   "lines": 971,
+   "written_by_hand": 363,
+   "proposed_by_the_machine": 10,
+   "moved_in_7_days_better": 0,
+   "moved_in_7_days_worse": 1,
+   "moved_in_7_days_new": 13,
+   "moved_in_7_days_gone": 0,
+   "do_not_work": 552,
+   "work_in_part": 312,
+   "work": 107,
+   "questions_nobody_has_answered": 193,
+   "ties_declared": 455,
+   "ties_that_hold": 7,
+   "ties_that_do_not_fit": 22,
+   "ties_open": 426,
+   "never_gone_over_by_a_session": 670,
+   "still_one_line": 201,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 20,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0
+  },
+  "notes": [
+   "weakest domains: B The mentor's body (18 of 19 lines do not work); F Foresight (38 of 41 lines do not work); E The mentor's eyes and ears (12 of 13 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
  }
 ]
