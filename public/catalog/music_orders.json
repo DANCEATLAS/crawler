@@ -1,0 +1,800 @@
+{
+ "contract": "da_music_orders_v1",
+ "what_this_is": "Orders for teaching music: what would be handed to a maker of music on the day the owner says go, and the gate a made piece must pass. An order holds only facts authenticated by two witnesses that do not depend on each other (the music cards, m/<slug>.json, name the witnesses). Nothing is made today and nothing is spent.",
+ "what_teaching_music_is": [
+  "slower first, then faster, then full speed",
+  "no singing and no words: the mentor's voice is added over it in the lesson, in the learner's own language",
+  "room is left for that voice",
+  "every beat of the made piece is known, so that a spoken or sung word can land on it",
+  "original: it leans on no one song and no one voice"
+ ],
+ "meter": {
+  "dances": 843,
+  "ready": 6,
+  "ready_on_the_starting_line": 2,
+  "complete": 0,
+  "ready_with_a_label_that_names_its_tradition": 0,
+  "pieces_wanted": 14,
+  "one_fact_away": {
+   "danced_to": [
+    {
+     "dance": "carolina-shag",
+     "has": "missing"
+    },
+    {
+     "dance": "peabody",
+     "has": "missing"
+    }
+   ],
+   "tempo": [
+    {
+     "dance": "ballet",
+     "has": "missing"
+    },
+    {
+     "dance": "bhangra",
+     "has": "recordings that agree with each other"
+    },
+    {
+     "dance": "cakewalk",
+     "has": "missing"
+    },
+    {
+     "dance": "cha-cha-cha-dance",
+     "has": "one witness"
+    },
+    {
+     "dance": "dancehall",
+     "has": "one witness"
+    },
+    {
+     "dance": "dancehall-jamaica",
+     "has": "one witness"
+    },
+    {
+     "dance": "hustle",
+     "has": "one witness"
+    },
+    {
+     "dance": "makossa",
+     "has": "one witness"
+    },
+    {
+     "dance": "mambo",
+     "has": "missing"
+    },
+    {
+     "dance": "samba",
+     "has": "one witness"
+    }
+   ],
+   "counted": [
+    {
+     "dance": "bachata",
+     "has": "one witness"
+    },
+    {
+     "dance": "jumpstyle",
+     "has": "one witness"
+    },
+    {
+     "dance": "kuduro",
+     "has": "missing"
+    }
+   ]
+  },
+  "lacking": {
+   "danced_to": 793,
+   "tempo": 821,
+   "counted": 759
+  },
+  "lacking_together": {
+   "danced_to + tempo + counted": 714,
+   "danced_to + tempo": 66,
+   "tempo + counted": 31,
+   "danced_to + counted": 11,
+   "tempo": 10,
+   "counted": 3,
+   "danced_to": 2
+  },
+  "the_sound": {
+   "instruments": {
+    "authenticated": 0,
+    "one_witness": 634
+   },
+   "rhythm_as_a_grid": {
+    "authenticated": 0,
+    "one_witness": 0
+   },
+   "feel": {
+    "authenticated": 0,
+    "one_witness": 0
+   },
+   "key_and_mode": {
+    "authenticated": 18,
+    "one_witness": 54
+   },
+   "harmony": {
+    "authenticated": 0,
+    "one_witness": 0
+   },
+   "form": {
+    "authenticated": 0,
+    "one_witness": 569
+   }
+  }
+ },
+ "queue": [
+  {
+   "slug": "flamenco",
+   "name": "Flamenco",
+   "on_the_starting_line": true,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Flamenco",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 60-200",
+     "witnesses": [
+      "the dance's research",
+      "a measure of DI MI NOMBRE (Cap.8: Éxtasis), ROSALÍA",
+      "a measure of Juro que, ROSALÍA"
+     ],
+     "beats_a_minute": [
+      60,
+      200
+     ],
+     "measured": [
+      92.0,
+      163.7
+     ],
+     "say_otherwise": 0
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Jose Manuel Álvarez, in a filmed lesson",
+      "the teacher Rina Orellana Flamenco, in a filmed lesson"
+     ],
+     "count": 4,
+     "say_otherwise": 0
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "key_and_mode": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "slow",
+     "beats_a_minute": 60
+    },
+    {
+     "level": "faster",
+     "beats_a_minute": 94
+    },
+    {
+     "level": "full",
+     "beats_a_minute": 128
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Flamenco. The music: Flamenco. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  },
+  {
+   "slug": "salsa",
+   "name": "Salsa",
+   "on_the_starting_line": true,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Salsa",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 160-220 bpm",
+     "witnesses": [
+      "the dance's research",
+      "a measure of Cambio de piel, Marc Anthony",
+      "a measure of Ella lo que quiere es salsa, Víctor Manuelle & Voltio & Jowell & Randy"
+     ],
+     "beats_a_minute": [
+      160,
+      220
+     ],
+     "measured": [
+      97.4,
+      109.6,
+      126.9
+     ],
+     "say_otherwise": 1
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Addicted2Salsa, in a filmed lesson",
+      "the teacher Bachata Dance Academy, in a filmed lesson"
+     ],
+     "count": 7,
+     "say_otherwise": 0
+    },
+    "key_and_mode": {
+     "value": {
+      "major": 2,
+      "minor": 1,
+      "keys": {
+       "D major": 1,
+       "C major": 1,
+       "C minor": 1
+      }
+     },
+     "witnesses": [
+      "a measure of the sound of 3 recordings (AcousticBrainz)"
+     ]
+    },
+    "length": {
+     "value": {
+      "shortest": 269,
+      "middle": 279,
+      "longest": 306
+     },
+     "witnesses": [
+      "the length of 3 real recordings"
+     ]
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "slow",
+     "beats_a_minute": 160
+    },
+    {
+     "level": "faster",
+     "beats_a_minute": 184
+    },
+    {
+     "level": "full",
+     "beats_a_minute": 207
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Salsa. The music: Salsa. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  },
+  {
+   "slug": "bachata-dance",
+   "name": "Bachata (dance)",
+   "on_the_starting_line": false,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Bachata",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 100-160 bpm",
+     "witnesses": [
+      "the dance's research",
+      "a measure of Cuando me enamoro, Enrique Iglesias & Juan Luis Guerra",
+      "a measure of Incondicional, Prince Royce",
+      "a measure of Burbujas de amor, Juan Luis Guerra 4.40"
+     ],
+     "beats_a_minute": [
+      100,
+      160
+     ],
+     "measured": [
+      125.0,
+      126.0,
+      129.0
+     ],
+     "say_otherwise": 0
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Alfonso Y Monica Oficial, in a filmed lesson",
+      "the teacher Howcast, in a filmed lesson",
+      "the teacher Lau Dance, in a filmed lesson"
+     ],
+     "count": 8,
+     "say_otherwise": 0
+    },
+    "key_and_mode": {
+     "value": {
+      "major": 3,
+      "minor": 0,
+      "keys": {
+       "C major": 2,
+       "C# major": 1
+      }
+     },
+     "witnesses": [
+      "a measure of the sound of 3 recordings (AcousticBrainz)"
+     ]
+    },
+    "length": {
+     "value": {
+      "shortest": 200,
+      "middle": 207,
+      "longest": 251
+     },
+     "witnesses": [
+      "the length of 3 real recordings"
+     ]
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "slow",
+     "beats_a_minute": 100
+    },
+    {
+     "level": "faster",
+     "beats_a_minute": 113
+    },
+    {
+     "level": "full",
+     "beats_a_minute": 126
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Bachata. The music: Bachata. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  },
+  {
+   "slug": "bossa-nova",
+   "name": "Bossa Nova",
+   "on_the_starting_line": false,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Bossa Nova",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 60",
+     "witnesses": [
+      "the dance's research",
+      "a measure of Garôta de Ipanema (The Girl from Ipanema), Stan Getz & João Gilberto",
+      "a measure of Garota de Ipanema, João Gilberto"
+     ],
+     "beats_a_minute": [
+      60,
+      60
+     ],
+     "measured": [
+      120.1,
+      126.0,
+      153.6
+     ],
+     "say_otherwise": 1
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Dancezing, in a filmed lesson",
+      "the teacher Linedancekelowna, in a filmed lesson"
+     ],
+     "count": 8,
+     "say_otherwise": 0
+    },
+    "key_and_mode": {
+     "value": {
+      "major": 2,
+      "minor": 1,
+      "keys": {
+       "C# major": 1,
+       "F# major": 1,
+       "C minor": 1
+      }
+     },
+     "witnesses": [
+      "a measure of the sound of 3 recordings (AcousticBrainz)"
+     ]
+    },
+    "length": {
+     "value": {
+      "shortest": 217,
+      "middle": 372,
+      "longest": 392
+     },
+     "witnesses": [
+      "the length of 3 real recordings"
+     ]
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "full",
+     "beats_a_minute": 60
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Bossa Nova. The music: Bossa Nova. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  },
+  {
+   "slug": "cumbia-colombia",
+   "name": "Cumbia (Colombia)",
+   "on_the_starting_line": false,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Cumbia",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 80-110",
+     "witnesses": [
+      "the dance's research",
+      "a measure of Pachuco, A.B. Quintanilla III & Kumbia Kings",
+      "a measure of Por ti baby, AB Quintanilla & Kumbia All Starz & Flex",
+      "a measure of Que levante la mano, Américo",
+      "a measure of Chiquilla, A.B. Quintanilla III & Kumbia All Starz"
+     ],
+     "beats_a_minute": [
+      80,
+      110
+     ],
+     "measured": [
+      92.0,
+      93.9,
+      110.0,
+      115.8
+     ],
+     "say_otherwise": 0
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Baila Facilito, in a filmed lesson",
+      "the teacher Yopi Quintero, in a filmed lesson"
+     ],
+     "count": 8,
+     "say_otherwise": 0
+    },
+    "key_and_mode": {
+     "value": {
+      "major": 2,
+      "minor": 2,
+      "keys": {
+       "D minor": 1,
+       "F minor": 1,
+       "A# major": 1,
+       "C major": 1
+      }
+     },
+     "witnesses": [
+      "a measure of the sound of 4 recordings (AcousticBrainz)"
+     ]
+    },
+    "length": {
+     "value": {
+      "shortest": 191,
+      "middle": 199,
+      "longest": 223
+     },
+     "witnesses": [
+      "the length of 4 real recordings"
+     ]
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "slow",
+     "beats_a_minute": 80
+    },
+    {
+     "level": "faster",
+     "beats_a_minute": 91
+    },
+    {
+     "level": "full",
+     "beats_a_minute": 102
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Cumbia. The music: Cumbia. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  },
+  {
+   "slug": "disco",
+   "name": "Disco",
+   "on_the_starting_line": false,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Disco",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 125",
+     "witnesses": [
+      "the dance's research",
+      "a measure of Off the Wall, Michael Jackson",
+      "a measure of Y.M.C.A., Village People",
+      "a measure of Gimme! Gimme! Gimme! (A Man After Midnight), Cher"
+     ],
+     "beats_a_minute": [
+      125,
+      125
+     ],
+     "measured": [
+      118.9,
+      119.1,
+      130.4
+     ],
+     "say_otherwise": 0
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Beginner Dance Tutorials, in a filmed lesson",
+      "the teacher Move with Colour, in a filmed lesson"
+     ],
+     "count": 8,
+     "say_otherwise": 0
+    },
+    "key_and_mode": {
+     "value": {
+      "major": 1,
+      "minor": 2,
+      "keys": {
+       "F# major": 1,
+       "F# minor": 1,
+       "D minor": 1
+      }
+     },
+     "witnesses": [
+      "a measure of the sound of 3 recordings (AcousticBrainz)"
+     ]
+    },
+    "length": {
+     "value": {
+      "shortest": 94,
+      "middle": 245,
+      "longest": 251
+     },
+     "witnesses": [
+      "the length of 3 real recordings"
+     ]
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "full",
+     "beats_a_minute": 125
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Disco. The music: Disco. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  }
+ ],
+ "the_gate": {
+  "what_it_is": "A made piece is kept only when a measure that is not its maker's own agrees with its order. The maker's word about its own piece is one witness; the measure is the second.",
+  "checked_by_measure": [
+   "its tempo is the tempo ordered, within 4 in a hundred",
+   "its tempo lies in the span the style holds",
+   "the maker's word and the measure agree, when the maker says a tempo",
+   "major or minor as all the style's measured recordings are, when 5 or more agree and none differs",
+   "it has no singing, when the measure can tell"
+  ],
+  "not_checked_yet": [
+   "its instruments",
+   "how it is counted: where the first count falls",
+   "its feel: straight or swung",
+   "what those who know the style say",
+   "what a listener says"
+  ],
+  "a_level_is_asked_at_most": 2
+ },
+ "at_go": [
+  "The owner's go, written in pipeline_state/spending_policy.json as music_making: enabled, his own words as the reference, and the most pieces that may ever be asked. Until it is written this line asks nothing.",
+  "A maker: a service, or an open model on rented hardware. Its terms are read that day and kept with every piece: who owns what it makes, whether a piece may be used outside the maker's own platform and sold, whether its machine origin must be said, what the maker learned from (VULNERABILITIES.md, A9 and the watch table).",
+  "The maker's adapter, one small file: pipeline/makers/<name>.py with make(order, level). It turns one level of one order into the maker's request and hands back the sound and what the maker says about it. The maker's name goes in MUSIC_MAKER.",
+  "A measure of our own: pipeline/sound.py with measure(sound) (tempo, every beat, major or minor; later singing or none, and the first count) by an open analysis library, and keep(slug, level, sound). It is tried on the free recordings first. Without it no maker is asked: a piece that nothing of ours measured is not kept.",
+  "A place for the sound that is not the public repository. Its address and its cost are the owner's decision.",
+  "The first pieces are heard by a person before any is offered to a learner, and the gate's tolerance is read against them.",
+  "A piece is offered only with its label: made, for teaching, and the tradition it learned from. The tradition is named only when two witnesses hold whose music it is; today one witness says it for every dance, so no label can name it yet."
+ ],
+ "never": [
+  "a remake of a named song",
+  "the voice of a real singer",
+  "the music of a sacred or restricted dance",
+  "a made piece passed off as a people's own recording: it is labelled as made, and as teaching music, and it names the tradition it learned from"
+ ],
+ "the_line": {
+  "go_is_written": false,
+  "pieces_that_may_still_be_asked": 0,
+  "maker": null,
+  "pieces_kept": 0,
+  "pieces_refused": 0,
+  "kept_and_not_heard_by_a_person": 0
+ },
+ "updated": "2026-12-13"
+}

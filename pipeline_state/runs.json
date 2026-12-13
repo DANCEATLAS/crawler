@@ -1,147 +1,5 @@
 [
  {
-  "stage": "pedagogy",
-  "started": "2026-11-25T21:15:56Z",
-  "finished": "2026-11-25T21:41:59Z",
-  "counters": {
-   "video_ok": 29,
-   "video_not_a_lesson": 10,
-   "video_failed": 1,
-   "performance_ok": 49,
-   "performance_not_the_dance": 1,
-   "llm_calls": 106,
-   "llm_failures": 16,
-   "llm_requests": 90,
-   "llm_unanswered": 1,
-   "llm_unserved": 1
-  },
-  "notes": [
-   "lessons to study: 40 (budget 40)",
-   "performances to observe: 50",
-   "model trouble: waited_seconds 57, overloaded 11, model_gone 2, unusable_answer 2, timeout_or_network 1",
-   "playbook: 341 lessons across 239 dances"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "footage",
-  "started": "2026-11-25T21:41:59Z",
-  "finished": "2026-11-25T21:43:11Z",
-  "counters": {
-   "lists_read": 17,
-   "clips_kept": 4,
-   "clips_left_out": 60,
-   "lists_with_nothing_kept": 15,
-   "lists_waiting": 0,
-   "llm_calls": 20,
-   "llm_failures": 2,
-   "llm_requests": 17,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "footage lists: 431 read before, 17 to read, 17 this run",
-   "model trouble: overloaded 2"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "pictures",
-  "started": "2026-11-25T21:43:11Z",
-  "finished": "2026-11-25T21:46:45Z",
-  "counters": {
-   "searched": 60,
-   "pictures_kept": 33,
-   "pictures_left_out": 308,
-   "profiles_given_a_picture": 16,
-   "nothing_kept": 28,
-   "nothing_found": 16,
-   "waiting": 210,
-   "llm_calls": 48,
-   "llm_failures": 3,
-   "llm_requests": 44,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "profiles with a picture: 684; without one and due for a search: 270; this run: 60",
-   "model trouble: overloaded 3"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "episodes",
-  "started": "2026-11-25T21:46:45Z",
-  "finished": "2026-11-25T21:47:20Z",
-  "counters": {
-   "built": 505,
-   "polished": 4,
-   "status_draft": 476,
-   "unchanged": 134,
-   "status_withheld-chapters": 163,
-   "llm_calls": 5,
-   "llm_failures": 0,
-   "llm_requests": 4,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "episode packs: 639 (0 complete, 6 polished); gaps for 638 packs"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "translate",
-  "started": "2026-11-25T21:47:20Z",
-  "finished": "2026-11-25T21:48:06Z",
-  "counters": {
-   "translated": 6,
-   "scenes_translated": 162,
-   "scenes_master_kept": 6,
-   "llm_calls": 8,
-   "llm_failures": 1,
-   "llm_requests": 6,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "languages: es,fr,de,pt,it,ja,zh,ko,ar,hi,ru,id · translations to make: 6 (budget 6)",
-   "translations on file for the current masters: 6 across 12 languages",
-   "model trouble: overloaded 1"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "sync",
-  "started": "2026-11-25T21:48:08Z",
-  "finished": "2026-11-25T21:48:51Z",
-  "counters": {
-   "patch_nomatch": 4,
-   "patched": 5,
-   "skipped_reject_new": 13,
-   "inserted_review": 12,
-   "inserted_publish": 24
-  },
-  "notes": [
-   "dances columns known: 32; pipeline columns present: []",
-   "sync targets: 58"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "report",
-  "started": "2026-11-25T21:48:51Z",
-  "finished": "2026-11-25T21:48:53Z",
-  "counters": {
-   "review_items": 501
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "health",
   "started": "2026-11-26T19:07:25Z",
   "finished": "2026-11-26T19:07:25Z",
@@ -9209,6 +9067,182 @@
    "review_items": 927
   },
   "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music_orders",
+  "started": "2026-12-13T03:44:37Z",
+  "finished": "2026-12-13T03:44:37Z",
+  "counters": {
+   "orders_dances": 6,
+   "orders_ready": 2,
+   "orders_ready_on_the_starting_line": 1,
+   "orders_complete": 0,
+   "orders_ready_with_a_label_that_names_its_tradition": 0,
+   "pieces_wanted": 6,
+   "one_fact_away_danced_to": 0,
+   "lacking_danced_to": 1,
+   "one_fact_away_tempo": 2,
+   "lacking_tempo": 4,
+   "one_fact_away_counted": 0,
+   "lacking_counted": 2,
+   "pieces_kept": 0
+  },
+  "notes": [
+   "no go is written in the spending policy: nothing is asked of any maker"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music_orders",
+  "started": "2026-12-13T03:44:37Z",
+  "finished": "2026-12-13T03:44:37Z",
+  "counters": {
+   "orders_dances": 6,
+   "orders_ready": 2,
+   "orders_ready_on_the_starting_line": 1,
+   "orders_complete": 0,
+   "orders_ready_with_a_label_that_names_its_tradition": 0,
+   "pieces_wanted": 6,
+   "one_fact_away_danced_to": 0,
+   "lacking_danced_to": 1,
+   "one_fact_away_tempo": 2,
+   "lacking_tempo": 4,
+   "one_fact_away_counted": 0,
+   "lacking_counted": 2,
+   "pieces_kept": 0
+  },
+  "notes": [
+   "no go is written in the spending policy: nothing is asked of any maker"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music_orders",
+  "started": "2026-12-13T03:44:37Z",
+  "finished": "2026-12-13T03:44:37Z",
+  "counters": {
+   "pieces_asked": 4,
+   "orders_dances": 6,
+   "orders_ready": 2,
+   "orders_ready_on_the_starting_line": 1,
+   "orders_complete": 0,
+   "orders_ready_with_a_label_that_names_its_tradition": 0,
+   "pieces_wanted": 6,
+   "one_fact_away_danced_to": 0,
+   "lacking_danced_to": 1,
+   "one_fact_away_tempo": 2,
+   "lacking_tempo": 4,
+   "one_fact_away_counted": 0,
+   "lacking_counted": 2,
+   "pieces_kept": 4
+  },
+  "notes": [
+   "no go is written in the spending policy: nothing is asked of any maker"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music_orders",
+  "started": "2026-12-13T03:44:37Z",
+  "finished": "2026-12-13T03:44:37Z",
+  "counters": {
+   "orders_dances": 6,
+   "orders_ready": 2,
+   "orders_ready_on_the_starting_line": 1,
+   "orders_complete": 0,
+   "orders_ready_with_a_label_that_names_its_tradition": 0,
+   "pieces_wanted": 6,
+   "one_fact_away_danced_to": 0,
+   "lacking_danced_to": 1,
+   "one_fact_away_tempo": 2,
+   "lacking_tempo": 4,
+   "one_fact_away_counted": 0,
+   "lacking_counted": 2,
+   "pieces_kept": 4
+  },
+  "notes": [
+   "no go is written in the spending policy: nothing is asked of any maker"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music_orders",
+  "started": "2026-12-13T03:44:37Z",
+  "finished": "2026-12-13T03:44:37Z",
+  "counters": {
+   "orders_dances": 6,
+   "orders_ready": 2,
+   "orders_ready_on_the_starting_line": 1,
+   "orders_complete": 0,
+   "orders_ready_with_a_label_that_names_its_tradition": 0,
+   "pieces_wanted": 6,
+   "one_fact_away_danced_to": 0,
+   "lacking_danced_to": 1,
+   "one_fact_away_tempo": 2,
+   "lacking_tempo": 4,
+   "one_fact_away_counted": 0,
+   "lacking_counted": 2,
+   "pieces_kept": 0
+  },
+  "notes": [],
+  "errors": [
+   "the go is written and the line cannot run: ModuleNotFoundError (No module named 'pipeline.makers')"
+  ],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music_orders",
+  "started": "2026-12-13T03:44:37Z",
+  "finished": "2026-12-13T03:44:37Z",
+  "counters": {
+   "orders_dances": 6,
+   "orders_ready": 2,
+   "orders_ready_on_the_starting_line": 1,
+   "orders_complete": 0,
+   "orders_ready_with_a_label_that_names_its_tradition": 0,
+   "pieces_wanted": 6,
+   "one_fact_away_danced_to": 0,
+   "lacking_danced_to": 1,
+   "one_fact_away_tempo": 2,
+   "lacking_tempo": 4,
+   "one_fact_away_counted": 0,
+   "lacking_counted": 2,
+   "pieces_kept": 0
+  },
+  "notes": [],
+  "errors": [
+   "MUSIC_MAKER is not the plain name of an adapter"
+  ],
+  "version": "v3.3"
+ },
+ {
+  "stage": "music_orders",
+  "started": "2026-12-13T03:44:38Z",
+  "finished": "2026-12-13T03:44:38Z",
+  "counters": {
+   "orders_dances": 843,
+   "orders_ready": 6,
+   "orders_ready_on_the_starting_line": 2,
+   "orders_complete": 0,
+   "orders_ready_with_a_label_that_names_its_tradition": 0,
+   "pieces_wanted": 14,
+   "one_fact_away_danced_to": 2,
+   "lacking_danced_to": 793,
+   "one_fact_away_tempo": 10,
+   "lacking_tempo": 821,
+   "one_fact_away_counted": 3,
+   "lacking_counted": 759,
+   "pieces_kept": 0
+  },
+  "notes": [
+   "no go is written in the spending policy: nothing is asked of any maker"
+  ],
   "errors": [],
   "version": "v3.3"
  }
