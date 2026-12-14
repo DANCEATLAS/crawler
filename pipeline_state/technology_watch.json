@@ -24,10 +24,10 @@
     {
       "id": "live_interaction",
       "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/live-api/send-audio-video-streams",
-      "finding": "Bidirectional live audio/video is documented; documented 1 FPS video is not high-speed motion validation.",
+      "finding": "Read 13 December 2026: the live interface is generally available with native audio, 70 languages, interruption, and a preview of speaking first; a newer voice model is reported at 0.39 seconds to first sound and about 0.023 dollars a minute. Video in is still one picture a second: it can see that a person stood up, not a step.",
       "benchmark": "Commands over music, interruption, stop/pause, response latency and privacy; separate semantic interaction from motion scoring.",
-      "checked_on": "2026-11-11",
-      "recheck_on": "2026-11-25",
+      "checked_on": "2026-12-13",
+      "recheck_on": "2027-01-13",
       "status": "documented_not_product_validated",
       "cost_authorized": 0
     },
@@ -58,6 +58,36 @@
       "benchmark": "Written use-scope decision plus quality, originality, territories, exports and per-session economics.",
       "checked_on": "2026-11-11",
       "recheck_on": "2026-11-25",
+      "status": "documented_not_product_validated",
+      "cost_authorized": 0
+    },
+    {
+      "id": "figure_in_the_room",
+      "source": "https://www.xreal.com/fr/aura",
+      "finding": "Read 13 December 2026: see-through glasses with a display for each eye are on sale at 51 degrees (standalone, about an hour of augmented reality on a charge, 2,195 dollars) and at 70 degrees (on a cable to a puck, 1,279 dollars, four countries); a 70-degree pair that shows the room through cameras is set for spring 2027 at 1,300 dollars. By geometry a figure of 1.75 metres fits whole from about 2.1 to 2.6 metres at 51 degrees in a tall window and from about 2.4 metres at 70 degrees.",
+      "benchmark": "A figure of 1.75 metres seen whole from two to three metres with arms spread; worn while dancing for twenty minutes; sold where the owner lives.",
+      "checked_on": "2026-12-13",
+      "recheck_on": "2027-01-13",
+      "status": "documented_not_product_validated",
+      "cost_authorized": 0
+    },
+    {
+      "id": "agent_on_the_device",
+      "source": "https://superpowerdaily.com/posts/meta-opens-ai-glasses-app-submissions-giving-approved-apps-a-path-beyond-developer-mode",
+      "finding": "Read 13 December 2026, in reports and not in the maker's own pages: one maker opened submissions for others' apps on its glasses on 10 December 2026 and began giving web apps the camera and the microphone; a second system for glasses has a kit for developers; a third lets others build experiences with outside models.",
+      "benchmark": "Our own agent speaks first, keeps the microphone open, sees through the camera and remembers the person, with the person's leave, on a device sold to the public.",
+      "checked_on": "2026-12-13",
+      "recheck_on": "2027-01-13",
+      "status": "documented_not_product_validated",
+      "cost_authorized": 0
+    },
+    {
+      "id": "worlds_in_real_time",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
+      "finding": "Read 13 December 2026: worlds made frame by frame in real time (24 pictures a second, a few minutes of consistency) exist as an experiment for one company's paying subscribers in one country since January 2026. No door for another company's product was found.",
+      "benchmark": "A place of a dance's world made from the library's own description, shown around the person on a device, at a cost that is known.",
+      "checked_on": "2026-12-13",
+      "recheck_on": "2027-01-13",
       "status": "documented_not_product_validated",
       "cost_authorized": 0
     }
