@@ -8753,6 +8753,15 @@
    "added": "2026-12-14"
   },
   {
+   "id": "N.hole.J19",
+   "parent": "N1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J19"
+   },
+   "added": "2026-12-14"
+  },
+  {
    "id": "T.topic.external_focus",
    "parent": "T2",
    "bound": {
@@ -11506,11 +11515,13 @@
    "id": "A16.1",
    "parent": "A16",
    "text": "The writer is asked only about what is a dance and is not listed already: two cheap readers of the candidate's own article, before the writer",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
-    "Of 258 new candidates the writer researched from 6 to 13 December, 43 were published; 108 were rejected, nearly all as not a dance, and 107 held, 99 of them as second pages of listed dances. The discovery stage lets in whatever a dance list links to (Bhutan, Bengal, Couplet).",
-    "How often the two readers are wrong is not known: two known cases a night are kept in pipeline_state/screen.json, and none has been read yet.",
-    "316 profiles written for new candidates are held for review, 115 of them only as second pages of a listed dance. What they hold about that dance is read by nothing."
+    "Run on the real service on 14 December: 200 candidates read, 107 taken out, every one read by eye and none a dance; 20 read as dances; the queue went from 301 to 154. Whether the writer's new profiles are now published more often than 43 in 258 is read from the first nights after it.",
+    "Two faults in how the readers' copied words were checked were found only by reading the verdicts by eye. Nothing but a session reads them.",
+    "The two known cases of each night are kept in pipeline_state/screen.json: four so far, none wrong, the known dance read 'unclear' twice.",
+    "316 profiles written for new candidates are held for review, 115 of them only as second pages of a listed dance. What they hold about that dance is read by nothing.",
+    "The discovery stage is unchanged: it goes on letting in whatever a dance list links to."
    ],
    "with": [
     "A1",
@@ -11558,10 +11569,11 @@
    "id": "A16.4",
    "parent": "A16",
    "text": "A film for the dances that have none: looked for by the dance's own-language name; the small film whose own title names the dance; the reason each video is left out, written",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
-    "420 listed dances have no film. 410 stood at 'all filtered': asked every three weeks with the same English words, and by which filter their videos fell was written nowhere. The name in a language of the dance's country was on file for 275 of them, unused.",
-    "A small film is let through to the check that looks at its picture and to the study that watches it. Whether those two keep out a poor or a wrong film of a small dance has been read by eye for no film yet."
+    "The first crawl under the new search (14 December) found 92 films where a day found 7; 282 of the stuck dances still wait, 40 a day. Of 1,886 videos left out, 1,700 do not name the dance in their title or description.",
+    "Read by eye, about one film in eight was a namesake (a band, a harp lesson, a line dance to a song). The film's own words are now read against what the dance is; which of the 92 that reading fails has not been read.",
+    "A film is counted as passed after one look at one picture, and the films of dances that have a lesson are never watched (the register, J19)."
    ],
    "with": [
     "A9",

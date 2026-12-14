@@ -23,6 +23,7 @@ the readers call the published dance "not a dance", nothing is taken out of the 
 said of them are kept in `pipeline_state/screen.json`, so how often the reading is wrong is a number and not a belief.
 """
 import calendar
+import difflib
 import os
 import time
 
@@ -31,7 +32,12 @@ from .restriction import _flat
 from . import sources as S
 
 STATE = "screen.json"
-VERSION = 2             # 2 (14 December 2026, after the first hundred verdicts were read by eye): words of the text count from QUOTE letters on
+VERSION = 3             # 2 (14 December 2026, after the first hundred verdicts were read by eye): words of the text count from QUOTE letters on
+                        # 3 (the same day, after the second hundred): a run of RUN letters of the reader's words that stands in the text is enough
+RUN = 25                # "Goa is a state on the southwestern coast of India" is not in an article that opens "Goa (Konkani: ...) is a
+                        # state on the southwestern coast of India": the reader left the brackets out. Of 30 candidates still in doubt after
+                        # rule 2, 21 were two readers saying "not a dance" with one of them copying so. The longest run of the reader's
+                        # words that stands in the text is what counts; all 107 taken out in the two runs were read by eye, none a dance.
 QUOTE = 15              # letters a reader's copied words must have, and stand in the text as given. The first run asked for 25, the
                         # measure of the profile readings: "is a state in India" has 19, and of 34 candidates left in doubt 30 were
                         # two readers saying "not a dance" of Goa, Kerala, Durga or Holi, one of them in fewer than 25 letters.
@@ -76,8 +82,11 @@ def text_for(c):
 
 def in_text(quote, text):
     """The reader's words when they stand in the text as given (letter case, spacing and the shape of quote marks aside), else ''."""
-    core = _flat(quote).strip(" .;,:\"'") if isinstance(quote, str) else ""
-    return str(quote).strip()[:400] if len(core) >= QUOTE and core in _flat(text) else ""
+    core, flat = (_flat(quote).strip(" .;,:\"'") if isinstance(quote, str) else ""), _flat(text)
+    if len(core) >= QUOTE and core in flat:
+        return str(quote).strip()[:400]
+    m = difflib.SequenceMatcher(None, core[:400], flat, autojunk=False).find_longest_match(0, len(core[:400]), 0, len(flat)) if core else None
+    return core[m.a:m.a + m.size].strip() if m and m.size >= RUN else ""
 
 
 def _reading(jd, text):
@@ -141,7 +150,9 @@ def _recent(entry, hours=6):
 def settled(c):
     """Read already, with an answer that stands: the candidate is not read again."""
     e = c.get("screen") or {}
-    return e.get("version") == VERSION and e.get("verdict") in ("dance", "unclear", "researched_unread")
+    if e.get("verdict") == "dance":
+        return True          # two readers, each with words of the text, under any rule so far: every later rule asks for less
+    return e.get("version") == VERSION and e.get("verdict") in ("unclear", "researched_unread")
 
 
 def controls(cands, qc, day=None):

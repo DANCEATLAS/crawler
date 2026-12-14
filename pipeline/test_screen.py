@@ -66,6 +66,12 @@ class ReadingTests(unittest.TestCase):
         # two readers agreed on Goa, Kerala and Holi and the candidates stayed in doubt. Fifteen letters of the text are enough; fewer are not
         short = lambda q: said("not_a_dance", q, what="a country")
         self.assertEqual((self.read(short("is a landlocked country"), short("a landlocked country in South Asia"))[0]["verdict"], self.read(short("Bhutan"), NOT)[0]["verdict"]), ("not_a_dance", "unclear"))
+        # the second real run: a reader copies the sentence and leaves out what stands between ("officially the Kingdom of Bhutan"):
+        # its words are not in the text as a whole, and a run of 25 letters of them is; ten letters here and ten there are not
+        skipped = short("Bhutan is a landlocked country in South Asia situated in the Eastern Himalayas")
+        entry = self.read(NOT, skipped)[0]
+        self.assertEqual((entry["verdict"], entry["readings"][1]["quote"]), ("not_a_dance", "is a landlocked country in south asia situated in the eastern himalayas"))
+        self.assertEqual(self.read(NOT, short("Bhutan is a country, landlocked, in Asia's south, in the Himalayas of the east"))[0]["verdict"], "unclear")
 
     def test_a_dance_is_listed_already_only_when_both_readers_names_lead_to_the_same_dance_of_the_atlas(self):
         idx = NameIndex(CATALOG)
@@ -90,6 +96,7 @@ class StageTests(TemporaryProject):
     def test_a_reading_made_under_an_older_rule_is_made_again(self):
         cands = {"alkap": dict(cand("alkap"), screen={"version": 1, "verdict": "unclear", "asked_at": "2026-12-14T02:45:00Z"})}
         self.assertEqual((screen.settled(cands["alkap"]), screen.waits(cands["alkap"])), (False, True))
+        self.assertTrue(screen.settled(dict(cand("shumka"), screen={"version": 1, "verdict": "dance"})))       # a dance two readers read with words of the text is not read again: later rules ask for less
         llm, rep = self.block(cands, [DANCE, DANCE])                      # asked again the same day: the hours of waiting are for a reading that found no reader
         self.assertEqual((len(llm.asked), cands["alkap"]["screen"]["version"]), (1, screen.VERSION))
 
