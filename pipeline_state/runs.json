@@ -9559,5 +9559,32 @@
   "notes": [],
   "errors": [],
   "version": "v3.3"
+ },
+ {
+  "stage": "research",
+  "started": "2026-12-14T02:45:18Z",
+  "finished": "2026-12-14T02:54:29Z",
+  "counters": {
+   "control_unclear": 1,
+   "control_right": 1,
+   "screen_not_a_dance": 55,
+   "screen_failed": 1,
+   "screen_unclear": 34,
+   "screen_dance": 8,
+   "screen_one_reading": 2,
+   "llm_calls": 195,
+   "llm_failures": 3,
+   "llm_requests": 193,
+   "llm_unanswered": 2,
+   "llm_unserved": 1
+  },
+  "notes": [
+   "candidates to read before the writer (is it a dance, is it listed already): 100 of 261 unread",
+   "not researched, two readers say it is not a dance: Couplet (a pair of successive lines); Dance forms of Tamil Nadu (overview of Tamil Nadu dance forms); Dayachand Mayna (poet and folklore artist); Dhol (double-headed drum); Dholki (two-headed hand drum percussion instrument); Doi (identifier) (a persistent digital object identifier); Folk dances of Punjab (overview of Punjabi folk dances); Ghungroo (musical anklet of metallic bells); Gogaji (folk Hindu deity); Gokulapati Koormanathakavi (a person); Gopal (caste) (Indian caste from Odisha State); Government Museum, Chennai (museum of human history); Gugga (folk Hindu deity); Guinness World Records (British reference book of records); Haryana (a state in northwestern India); Hindi cinema (India's Hindi-language film industry); Hindi dance music (a music genre); ISBN (identifier) (numeric commercial book identifier); ISSN (identifier) (eight-digit code for periodical publications); Kamar language (an Indic language); Kartika (month) (eighth month of Hindu calendar); Khol (a terracotta two-sided drum); Kokna (Indian Adivasi tribal community); Kongu Nadu (geographical region in Tamil Nadu); Konkan (a stretch of land); and 30 more",
+   "targets: 0 (llm enabled=True)",
+   "model trouble: unusable_answer 1, model_gone 1, timeout_or_network 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
  }
 ]
