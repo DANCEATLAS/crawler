@@ -143,6 +143,14 @@ def measure(root=".", today=None):
         put("moves", "of %d steps teachers named, %d carry a name no other lesson uses; %d words are shared by five dances" % (n, d, w), n >= 100 and d * 10 > n * 8,
             steps_named=n, different_names=d, words_shared_by_five_dances=w)
 
+    # the craft of teaching movement (14 December 2026): how much of what the movement directors say has been read, and what was kept of it
+    c = _c(last, "craft")
+    if c:
+        found, ended, mins, of, kept, hers, hers_read = (int(c.get(k) or 0) for k in ("talks_found", "talks_read_to_the_end", "minutes_read", "minutes_found", "moves_kept", "talks_of_the_named_person", "of_them_read_to_the_end"))
+        put("craft", "of %d talks of movement directors found, %d are read to the end (%d of %d minutes); %d things said about how movement is taught are kept; of the %d talks of the person the owner named, %d are read to the end; "
+                     "her interviews in writing and her podcasts outside the video platform are read by nothing" % (found, ended, mins, of, kept, hers, hers_read),
+            ended * 2 < found or not kept, talks_found=found, talks_read_to_the_end=ended, minutes_read=mins, minutes_found=of, moves_kept=kept, talks_of_the_named_person=hers, of_them_read_to_the_end=hers_read)
+
     # the line: what the dances on the way lack
     line = (_j(root, "pipeline_state", "active_ready.json", default={}) or {}).get("profiles") or {}
     way = [p for p in line.values() if isinstance(p, dict) and p.get("state") == "building"]

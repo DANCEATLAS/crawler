@@ -65,6 +65,12 @@ jobs:
           # does the atlas list it already. Of 258 new candidates researched from 6 to 13 December, 43 were published. Two questions
           # a candidate; the places the new candidates leave free go to listed dances that were never researched. 0 = no reading.
           SCREEN_BUDGET: "100"
+          # the craft of teaching movement (14 December 2026, pipeline/craft.py): questions a night to the two cheap models that watch
+          # video. Two questions read and check one stretch of ten minutes of a movement director's talk. Measured that day: 20 talks
+          # stored by the mentor's research, 15 of them read with a lesson's questions; their length was not known to the machine.
+          # The first night's record gives the minutes found: set this again from it. 0 = no reading. Searches: for more talks, a night.
+          CRAFT_BUDGET: "8"
+          CRAFT_SEARCHES: "2"
           HERO_QC_BUDGET: ${{ github.event.inputs.hero_qc_budget || '120' }}
           DISCOVER_MAX_NEW: ${{ github.event.inputs.discover_max_new || '60' }}
           AUDIT_LLM_BUDGET: "150"

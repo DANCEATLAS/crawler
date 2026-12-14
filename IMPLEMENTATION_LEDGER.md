@@ -776,3 +776,13 @@ The owner, 14:36: the whole chat itemized in the checklist and compared with it;
 
 **Not done.** Nothing turns the night's budgets toward the scene. Six leanings have no measure. The assistant's own answers are not indexed. The shield reads the ties as sessions wrote them: a line everything needs and nobody tied is not found by it.
 
+## 14 December 2026, evening: the craft of teaching movement
+
+The owner, 16:15, in answer to the question whether a dance with no fixed steps can stand ready: he is not the one to answer it, being no expert in teaching dance; the movement director he named on 30 November is where it is to be learned: "all her podcasts, all the dance lessons, all the people connected to her branch", how movement is taught "without it being mechanical, but on the other hand without it being formless", "methodically, over years".
+
+**Read from the records.** `pedagogy/foundation_lessons.json` held 20 talks under `movement-directors` (twelve fixed searches, one talk search a night shared with the teachers' talks, a ceiling of 40, a title that must name the craft); 15 were studied, 5 of them hers. Each was studied by `teaching.py` with the schema of a lesson; the record of the panel of three movement directors holds sentences such as "explaining how to get actors to embody movement".
+
+**Built.** `pipeline/craft.py`, stage `craft` after `teaching`. `read_stretch`: one cheap model that watches video reads ten minutes with `READ` (eleven kinds; a statement in the reader's own words, a cue of at most twelve words, the minute, the speaker); a different one answers `CHECK` on the same stretch, with one statement that is false by construction set among them at a place it cannot guess; yes to the false one, or statements left unanswered, keeps nothing; three such nights leave the stretch behind, and say so. The writer's models are not asked. `order`: the named person's talks first, a talk begun before a new one. `find`: her own searches and the names of the roster take turns; a talk is kept on its title, length and being playable. `build`: `public/catalog/craft.json` (`da_craft_v1`), with the owner's question marked unanswered. `returns.py` gives the stage its sentence; the door lists the file; the workflow gives it eight questions and two searches a night, with the measurement. 412 tests.
+
+**The list.** T3.4 to T3.8, X15.16 (a question for the research put to the owner), W119, W120, message 139 in `the_chat`; Q2 of `asked_of_the_owner` answered in his words; long-lead item 12, open item 42, hole J25.
+
