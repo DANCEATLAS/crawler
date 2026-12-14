@@ -62,6 +62,10 @@ class ReadingTests(unittest.TestCase):
         self.assertEqual((self.read(NOT, models=("lite-a",))[0]["verdict"], self.read(NOT, None)[0]["verdict"], self.read(None)[0]["verdict"], self.read({"subject": "country"})[0]["verdict"]),
                          ("one_reading", "one_reading", "failed", "failed"))
         self.assertEqual(self.read(DANCE, DANCE, slug="shumka")[0]["verdict"], "dance")
+        # the first real run (14 December 2026): "is a landlocked country" is 23 letters, and words that short were refused;
+        # two readers agreed on Goa, Kerala and Holi and the candidates stayed in doubt. Fifteen letters of the text are enough; fewer are not
+        short = lambda q: said("not_a_dance", q, what="a country")
+        self.assertEqual((self.read(short("is a landlocked country"), short("a landlocked country in South Asia"))[0]["verdict"], self.read(short("Bhutan"), NOT)[0]["verdict"]), ("not_a_dance", "unclear"))
 
     def test_a_dance_is_listed_already_only_when_both_readers_names_lead_to_the_same_dance_of_the_atlas(self):
         idx = NameIndex(CATALOG)
@@ -82,6 +86,12 @@ class StageTests(TemporaryProject):
         with patch.object(screen.S, "wiki_page", side_effect=page), patch("builtins.print"):
             screen.run_block(llm, rep, cands, NameIndex(CATALOG), queued, budget, day=day)
         return llm, rep
+
+    def test_a_reading_made_under_an_older_rule_is_made_again(self):
+        cands = {"alkap": dict(cand("alkap"), screen={"version": 1, "verdict": "unclear", "asked_at": "2026-12-14T02:45:00Z"})}
+        self.assertEqual((screen.settled(cands["alkap"]), screen.waits(cands["alkap"])), (False, True))
+        llm, rep = self.block(cands, [DANCE, DANCE])                      # asked again the same day: the hours of waiting are for a reading that found no reader
+        self.assertEqual((len(llm.asked), cands["alkap"]["screen"]["version"]), (1, screen.VERSION))
 
     def test_what_two_readers_agree_on_leaves_the_queue_and_a_doubt_stays_for_the_writer(self):
         cands = {s: cand(s) for s in ("bhutan", "kolo", "shumka", "alkap", "cuba")}
