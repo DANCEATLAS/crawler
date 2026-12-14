@@ -1825,8 +1825,8 @@ Every dance of the world: listed, researched, published, ready. *81 lines: 33 do
     - ? 299 of the 1,057 videos watched as lessons were not lessons: more than one in four of the crawl's finds.
     - with: A7, A8, A5
   - [~] **A16.4** A film for the dances that have none: looked for by the dance's own-language name; the small film whose own title names the dance; the reason each video is left out, written — *partial*
-    - ? The first crawl under the new search (14 December) found 92 films where a day found 7; 282 of the stuck dances still wait, 40 a day. Of 1,886 videos left out, 1,700 do not name the dance in their title or description.
-    - ? Read by eye, about one film in eight was a namesake (a band, a harp lesson, a line dance to a song). The film's own words are now read against what the dance is; which of the 92 that reading fails has not been read.
+    - ? The first crawl under the new search (14 December) found 92 films where a day found 7; after their check 337 listed dances have no film (420 that morning) and 182 dances are ready (170 the day before). Of 1,886 videos left out, 1,700 do not name the dance in their title or description.
+    - ? Read by eye, about one film in eight was a namesake (a band, a harp lesson, a line dance to a song). The look at the picture failed those by itself (89 films checked on 14 December: 69 passed, 20 dances sent back to the search). The reading of a film's own words by two models failed none, in a run where for part of the time only one model could be asked: it is not proven.
     - ? A film is counted as passed after one look at one picture, and the films of dances that have a lesson are never watched (the register, J19).
     - with: A9, A6
   - [ ] **A16.5** A dance with no fixed steps can never be ready: the line asks every dance for steps with their counts — *nothing*

@@ -1,50 +1,5 @@
 [
  {
-  "stage": "pictures",
-  "started": "2026-11-29T20:09:47Z",
-  "finished": "2026-11-29T20:12:16Z",
-  "counters": {
-   "put_back": 1,
-   "searched": 60,
-   "pictures_kept": 33,
-   "pictures_left_out": 202,
-   "profiles_given_a_picture": 13,
-   "nothing_kept": 20,
-   "nothing_found": 27,
-   "waiting": 71,
-   "llm_calls": 34,
-   "llm_failures": 0,
-   "llm_requests": 33,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "profiles with a picture: 835; without one and due for a search: 131; this run: 60"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "episodes",
-  "started": "2026-11-29T20:12:16Z",
-  "finished": "2026-11-29T20:12:42Z",
-  "counters": {
-   "built": 365,
-   "polished": 4,
-   "status_draft": 559,
-   "unchanged": 397,
-   "status_withheld-chapters": 203,
-   "llm_calls": 5,
-   "llm_failures": 0,
-   "llm_requests": 4,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "episode packs: 762 (0 complete, 9 polished); gaps for 761 packs"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "translate",
   "started": "2026-11-29T20:12:42Z",
   "finished": "2026-11-29T20:13:45Z",
@@ -9663,6 +9618,64 @@
   "stage": "checklist",
   "started": "2026-12-14T03:40:21Z",
   "finished": "2026-12-14T03:40:21Z",
+  "counters": {
+   "lines": 1035,
+   "written_by_hand": 421,
+   "proposed_by_the_machine": 0,
+   "moved_in_7_days_better": 16,
+   "moved_in_7_days_worse": 10,
+   "moved_in_7_days_new": 84,
+   "moved_in_7_days_gone": 7,
+   "do_not_work": 591,
+   "work_in_part": 345,
+   "work": 99,
+   "questions_nobody_has_answered": 279,
+   "ties_declared": 600,
+   "ties_that_hold": 7,
+   "ties_that_do_not_fit": 27,
+   "ties_open": 566,
+   "never_gone_over_by_a_session": 686,
+   "still_one_line": 246,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "grew_by": 43
+  },
+  "notes": [
+   "weakest domains: B The mentor's body (17 of 18 lines do not work); E The mentor's eyes and ears (12 of 13 lines do not work); K Community (18 of 20 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "returns",
+  "started": "2026-12-14T03:45:19Z",
+  "finished": "2026-12-14T03:45:19Z",
+  "counters": {
+   "stages_read": 11,
+   "stages_that_gave_little": 9
+  },
+  "notes": [
+   "canon: a song is held for 45 of 580 dances asked; for 449 the music has another name or none in the catalogue",
+   "crossref: the count is held by two teachers for 91 dances; for 242 one teacher counts and no second was found",
+   "episodes: 6 of 1133 episode packs are complete",
+   "free_music: 538 free recordings gathered for 151 dances; 0 read; 0 offered to a learner",
+   "hero_qc: 337 listed dances have no film; 55 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 1660, a music video, a song or a film 117, few likes or no comments, and its title does not name the dance 28, fewer than 5 likes 24",
+   "moves: of 2119 steps teachers named, 1818 carry a name no other lesson uses; 81 words are shared by five dances",
+   "pedagogy: 422 lessons found wait to be watched; last night 40 were watched and 11 of them were not lessons; the steps question gave counted steps for 9 of 23 dances asked (4 teachers do not count aloud, 10 times the two readers differed)",
+   "research: of 259 new candidates the writer researched in 7 days, 49 were published; 109 were not dances and 93 were second pages of listed dances; last night two readers took 52 out of the queue before the writer and 0 wait to be read; 154 candidates are queued; 234 listed dances were never researched",
+   "tempo: a tempo is measured for 131 of 608 recordings found"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-14T03:45:19Z",
+  "finished": "2026-12-14T03:45:19Z",
   "counters": {
    "lines": 1035,
    "written_by_hand": 421,
