@@ -1,54 +1,5 @@
 [
  {
-  "stage": "translate",
-  "started": "2026-11-29T20:12:42Z",
-  "finished": "2026-11-29T20:13:45Z",
-  "counters": {
-   "translated": 6,
-   "scenes_translated": 160,
-   "scenes_master_kept": 8,
-   "llm_calls": 7,
-   "llm_failures": 0,
-   "llm_requests": 6,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "languages: es,fr,de,pt,it,ja,zh,ko,ar,hi,ru,id · translations to make: 6 (budget 6)",
-   "translations on file for the current masters: 9 across 12 languages"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "sync",
-  "started": "2026-11-29T20:13:48Z",
-  "finished": "2026-11-29T20:14:56Z",
-  "counters": {
-   "patch_nomatch": 5,
-   "patched": 9,
-   "inserted_review": 15,
-   "inserted_publish": 15,
-   "skipped_reject_new": 6
-  },
-  "notes": [
-   "dances columns known: 32; pipeline columns present: []",
-   "sync targets: 50"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "report",
-  "started": "2026-11-29T20:14:57Z",
-  "finished": "2026-11-29T20:14:59Z",
-  "counters": {
-   "review_items": 581
-  },
-  "notes": [],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "pedagogy",
   "started": "2026-11-30T03:04:12Z",
   "finished": "2026-11-30T03:09:09Z",
@@ -9703,6 +9654,105 @@
    "grew_by": 43
   },
   "notes": [
+   "weakest domains: B The mentor's body (17 of 18 lines do not work); E The mentor's eyes and ears (12 of 13 lines do not work); K Community (18 of 20 lines do not work)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist_work",
+  "started": "2026-12-14T08:13:55Z",
+  "finished": "2026-12-14T08:14:27Z",
+  "counters": {
+   "weakest_links": 159,
+   "lines_gone_over": 4,
+   "documents_read": 1,
+   "candidates_known": 2,
+   "questions": 12,
+   "proposed": 22,
+   "confirmed": 17,
+   "refused": 5,
+   "control_failed": 0,
+   "new_lines": 6,
+   "lines_the_machine_has_entered_so_far": 25,
+   "lines_it_has_gone_over_so_far": 16,
+   "llm_calls": 13,
+   "llm_failures": 0,
+   "llm_requests": 12,
+   "llm_unanswered": 0
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "returns",
+  "started": "2026-12-14T08:14:27Z",
+  "finished": "2026-12-14T08:14:27Z",
+  "counters": {
+   "stages_read": 11,
+   "stages_that_gave_little": 9
+  },
+  "notes": [
+   "canon: a song is held for 45 of 580 dances asked; for 449 the music has another name or none in the catalogue",
+   "crossref: the count is held by two teachers for 91 dances; for 242 one teacher counts and no second was found",
+   "episodes: 6 of 1133 episode packs are complete",
+   "free_music: 538 free recordings gathered for 151 dances; 0 read; 0 offered to a learner",
+   "hero_qc: 337 listed dances have no film; 55 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 1660, a music video, a song or a film 117, few likes or no comments, and its title does not name the dance 28, fewer than 5 likes 24",
+   "moves: of 2119 steps teachers named, 1818 carry a name no other lesson uses; 81 words are shared by five dances",
+   "pedagogy: 422 lessons found wait to be watched; last night 40 were watched and 11 of them were not lessons; the steps question gave counted steps for 9 of 23 dances asked (4 teachers do not count aloud, 10 times the two readers differed)",
+   "research: of 259 new candidates the writer researched in 7 days, 49 were published; 109 were not dances and 93 were second pages of listed dances; last night two readers took 52 out of the queue before the writer and 0 wait to be read; 154 candidates are queued; 234 listed dances were never researched",
+   "tempo: a tempo is measured for 131 of 608 recordings found"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-14T08:14:27Z",
+  "finished": "2026-12-14T08:14:27Z",
+  "counters": {
+   "lines": 1085,
+   "written_by_hand": 455,
+   "proposed_by_the_machine": 6,
+   "moved_in_7_days_better": 17,
+   "moved_in_7_days_worse": 10,
+   "moved_in_7_days_new": 134,
+   "moved_in_7_days_gone": 7,
+   "do_not_work": 626,
+   "work_in_part": 360,
+   "work": 99,
+   "questions_nobody_has_answered": 332,
+   "ties_declared": 706,
+   "ties_that_hold": 12,
+   "ties_that_do_not_fit": 35,
+   "ties_open": 659,
+   "never_gone_over_by_a_session": 696,
+   "still_one_line": 276,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "shield_weakest_links": 159,
+   "shield_said_and_every_line_at_nothing": 38,
+   "shield_oldest_said_at_nothing_days": 33,
+   "shield_messages_of_the_chat": 59,
+   "shield_messages_carried_by_no_entry": 0,
+   "shield_messages_compared_long_ago": 0,
+   "shield_asked_of_the_owner_and_open": 6,
+   "shield_decisions_of_his_never_put_to_him": 4,
+   "shield_weak_domains_the_night_feeds_nothing_in": 2,
+   "shield_states_on_the_word_of_a_session": 98,
+   "shield_launch_lines_with_no_measure_of_good_enough": 16,
+   "shield_dances_that_answer_the_whole_scene": 0,
+   "shield_long_lead_items_not_begun": 6,
+   "shield_ties_that_can_be_judged_today": 103,
+   "grew_by": 93
+  },
+  "notes": [
+   "weakest links: C1 (7 parts of the launch rest on it); E3 (6 parts of the launch rest on it); C5 (6 parts of the launch rest on it)",
    "weakest domains: B The mentor's body (17 of 18 lines do not work); E The mentor's eyes and ears (12 of 13 lines do not work); K Community (18 of 20 lines do not work)"
   ],
   "errors": [],

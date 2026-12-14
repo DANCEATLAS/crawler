@@ -16,6 +16,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 8. The assumption to work from: what the assistant does not understand is what will bring the project down.
 9. Before answering, run the watch of platforms by search (rule 16 of the ledger): write each reading against the lines L1.1.1 to L1.1.11 with where it comes from and its day, score any forecast whose event is found, and say whether it is time to call the owner to try.
 10. Asked how the research or the library is doing: read pipeline_state/returns.json first (rule 17 of the ledger). A stage that ran is not a stage that gave something; the answer is made of what each automation gave back for what it spent, the weakest first.
+11. Before answering, read the shield at the top of CHECKLIST.md (rule 18 of the ledger): the weakest links, what he said that stands on lines where nothing exists (the oldest first), what only he can decide and waits, where the night goes. The answer names the weakest link that work can begin on now. Every new message of his is entered in the_chat on the day it is said, before any work, with the entries that carry it. A state written by hand is raised only with shown_by.
 
 ## How the list works on itself, with no session
 
@@ -27,6 +28,7 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 6. A session's first work, after reading the list, is the machine's lines since the last session: each is written into the source in the session's own words, or named in the source's machine_lines_thrown_out. What is thrown out is the machine's score.
 7. No machine does these, and they wait for a session: the state of a line written by hand; what made a tie hold; the launch gate; reading a first real run by eye; publishing code.
 8. GitHub switches a public repository's schedules off after 60 days with no activity. The night commits every day, and every six hours the watchdog asks GitHub to keep each schedule on (line N1.2). Neither is proven before February 2027.
+9. Every night, with no model, the stage checklist reads where the work leans (pipeline/shield.py) and writes it at the top of this page. The list's own nightly work goes first to the weakest links: the lines where nothing exists that the most of the launch rests on.
 
 ## The product, as the owner defined it
 
@@ -34,14 +36,14 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 
 | Part of the product | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
-| **L0.1** The best teacher | 211 lines | 47 | 156 | 8 | 17 | T6, T12, T11, T14, T15, T16, T18, V9, V10, V11, V17 |
-| **L0.2** The widest knowledge | 214 lines | 115 | 79 | 20 | 62 | V3, A8, A11.19, A11.18, A11.17, A11.16, A11.15, A11.14, A11.13, A11.12, A11.11, A11.10, A11.9, A11.8 |
+| **L0.1** The best teacher | 212 lines | 48 | 156 | 8 | 19 | T6, T12, T11, T14, T15, T16, T18, V9, V10, V11, V17, T21 |
+| **L0.2** The widest knowledge | 223 lines | 124 | 79 | 20 | 72 | V3, A8, A11.19, A11.18, A11.17, A11.16, A11.15, A11.14, A11.13, A11.12, A11.11, A11.10, A11.9, A11.8 |
 | **L0.3** Its behaviour fitted to each person | 89 lines | 61 | 24 | 4 | 19 | P2, P4, P4.5, P4.3, P4.2, P4.1, P8, E5, P5, P6, P10, P11, P12, P13 |
 | **L0.4** People want to keep using it | 51 lines | 42 | 7 | 2 | 17 | R1, R5, R5.1, R6, K1, R4, R7.1, R8, R9, R10, R10.m1, R11, R13, K2 |
 
 | Condition of the launch gate | Rests on | Do not work | In part | Work | Questions | Lines by hand under it that nobody examined or where nothing exists |
 | --- | --- | --- | --- | --- | --- | --- |
-| **L1.1** A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping | 9 lines | 8 | 1 | 0 | 3 | C1, P4.1, F6 |
+| **L1.1** A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping | 12 lines | 11 | 1 | 0 | 3 | C1, C1.m3, C1.m2, C1.m1, P4.1, F6 |
 | **L1.2** The picture is good enough that a person wants to stay in it: a figure standing in the room, seen with both eyes, wide and bright | 9 lines | 7 | 2 | 0 | 5 | B1, W11, W11.m1, B4, B9 |
 | **L1.3** A bored person turns to BDF where today they turn to short videos | 8 lines | 5 | 2 | 1 | 3 | R1, R4, R5, R5.1 |
 | **L1.4** Around each dance there are other people: to share it with, to learn it with | 5 lines | 5 | 0 | 0 | 2 | K1, K5, K6 |
@@ -50,21 +52,158 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **L1.7** Music plays with the lesson, lawfully and in time with the figure | 27 lines | 16 | 11 | 0 | 2 | M12, M6.2, M6.1, M.go.7, M.go.6, M.go.5, M.go.4, M.go.3, M.go.2, M.go.1, M13, M14, B5 |
 | **L1.8** A person's first five minutes succeed with no help | 3 lines | 2 | 1 | 0 | 0 | R4, R13 |
 | **L1.9** The cost of one hour of BDF for one person is known and can be paid from grants | 7 lines | 5 | 0 | 2 | 2 | O3, O1, O2, B9 |
-| **L1.10** The law of the first countries allows it: children, machines that befriend, privacy, music | 21 lines | 14 | 5 | 2 | 3 | C1, C3, C5, C8, C10, C12, D6 |
-| **L1.11** The library is locked in: enough dances stand ready on every line | 27 lines | 3 | 20 | 4 | 2 | none |
+| **L1.10** The law of the first countries allows it: children, machines that befriend, privacy, music | 24 lines | 17 | 5 | 2 | 3 | C1, C1.m3, C1.m2, C1.m1, C3, C5, C8, C10, C12, D6 |
+| **L1.11** The library is locked in: enough dances stand ready on every line | 29 lines | 3 | 22 | 4 | 6 | X14.2 |
 | **L1.12** A written test says when the gate is open, and who decides | 16 lines | 16 | 0 | 0 | 3 | T12 |
 | **L1.13** Reachable by as many people as possible around the world (the owner, 7 December) | 8 lines | 4 | 2 | 2 | 1 | D7, O1 |
 | **L1.14** The body that launches exists: a legal form, names free to use, the few people a launch cannot do without | 5 lines | 5 | 0 | 0 | 3 | O8, O9, O10, K5 |
 
+## The shield: where the work leans
+
+*Read from the list's own records every night, with no model (`pipeline/shield.py`). Each number is a question to the session that reads it, never a verdict. The leanings themselves are the lines under X15.*
+
+### The weakest links (159 lines where nothing exists and a part of the launch rests on them; the first 15)
+
+| Line | State | Parts of the product and conditions of the gate that rest on it, directly or through one line between | Lines that need it | Lines under it |
+| --- | --- | --- | --- | --- |
+| **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured | nothing | 7: L0.1, L0.3, L0.4, L1.1, L1.3, L1.10, L1.13 | 10 | 6 |
+| **E3** From the sensors to 'you were late on three': the reader of movement, and where it runs | nothing | 6: L0.1, L0.2, L0.3, L1.6, L1.10, L1.13 | 8 | 1 |
+| **C5** The rights in a choreography | nothing | 6: L0.2, L0.3, L0.4, L1.5, L1.10, L1.12 | 7 | 2 |
+| **K5** Safety between people: adults and minors, harassment, who watches over it | nothing | 6: L0.4, L1.1, L1.4, L1.10, L1.12, L1.14 | 7 | 0 |
+| **V3** The universal map: each step written as part of the body, action, direction, timing, effort | nothing | 5: L0.1, L0.2, L0.3, L1.2, L1.5 | 8 | 10 |
+| **B1** A figure that can dance any dance | nothing | 5: L0.1, L0.2, L1.2, L1.5, L1.13 | 7 | 3 |
+| **R1** The feed: BDF shows and offers without being asked; moving between styles costs no effort | nothing | 4: L0.2, L0.3, L0.4, L1.3 | 8 | 4 |
+| **P2** The conversation that finds what fits without questioning the person: showing, not asking | nothing | 4: L0.2, L0.3, L0.4, L1.3 | 6 | 1 |
+| **C3** Privacy of a body, a voice, a home: what leaves the device | nothing | 4: L0.3, L0.4, L1.6, L1.10 | 5 | 0 |
+| **P10** Level and progress: what a beginner is in each dance, how progress is seen | nothing | 4: L0.1, L0.2, L0.3, L0.4 | 5 | 0 |
+| **T12** The examination: a bank of conversations that any future BDF must pass before it meets a person | nothing | 4: L0.1, L0.2, L1.1, L1.12 | 5 | 3 |
+| **W2** The place as a scene a maker of worlds can build: setting, light, buildings, ground | nothing | 4: L0.2, L0.4, L1.2, L1.13 | 5 | 0 |
+| **C10** A person in distress: what BDF does, and what it never does | nothing | 4: L0.1, L0.3, L0.4, L1.10 | 4 | 0 |
+| **M12** Sound and figure in time on the device: the delay of wireless sound, of the picture | nothing | 4: L0.3, L1.5, L1.7, L1.13 | 4 | 0 |
+| **P4** Ages: for each age what the body can do, how long attention lasts, what is safe, what the law says | nothing | 4: L0.3, L1.1, L1.10, L1.13 | 4 | 7 |
+
+### What he said, by what has become of it
+
+Of 118 things the owner said, **38 stand on lines where nothing exists**, 77 on lines of which something exists in part, 3 on lines that all work. The oldest that stands at nothing is 33 days old.
+
+- 2026-11-11 · **W2** V01 Welcoming, conversational discovery *(lines: P2)*
+- 2026-11-11 · **W6** V05 Lifelong, age-appropriate participation *(lines: P4)*
+- 2026-11-11 · **W7** V06 Global classes and dance friendships *(lines: K2, K1)*
+- 2026-11-11 · **W8** V07 AR, stages and large formations *(lines: V7, W11)*
+- 2026-11-11 · **W11** V10 BDF as a creative partner *(lines: K10)*
+- 2026-11-11 · **W20** The release gates (nine, and the owner's decision) *(lines: L8, L1.12)*
+- 2026-11-11 · **W77** The first BDF leads a person to consenting human BDFs matched by musical and social wishes; split screen, live camera, optional AR *(lines: K9, K2)*
+- 2026-11-16 · **W106** The most advanced platform for teaching music in the world; the search engine for dance; the social tool that matches dancers around the world and shares screens; a robust augmented-reality product for dancing *(lines: M8, A17, K9, K2, W11)*
+- 2026-11-17 · **W81** Dancing is taught as a universal language *(lines: T20)*
+- 2026-11-21 · **W24** What the product will be: an agent in conversation, in virtual and augmented reality *(lines: L0, L1)*
+- 2026-11-21 · **W82** The AI may run with no connection; the library must serve it there *(lines: D10)*
+- 2026-11-21 · **W84** Later: a beta where a community of dance and music checks with him; glasses, the other BDFs who learn the same dance, practising together *(lines: L2.6, K2)*
+- 2026-11-21 · **W110** The best feeling of ease and openness to learning; learning joined with movement; an activity with a side of study and a side of company *(lines: T21, T4, K11)*
+- 2026-11-30 · **W34** Which other abilities does a mentor have that no single teacher has? *(lines: T15)*
+- 2026-11-30 · **W36** The intelligence picture *(lines: A11)*
+- and 23 more, newer.
+
+### The chat, message by message
+
+59 messages of the owner are indexed (the last on 2026-12-14): 39 with words, 17 that are a step of the work only, 3 documents he passed on. **0 are carried by no entry of what he said.** 0 were last compared with the list more than 30 days ago; the last comparison was on 2026-12-14.
+Entries of what he said that no message is named for: W38.
+
+### What only the owner can decide, and waits (6: 2 put to him, 4 never put)
+
+He is asked only when the work cannot go on without him (O5). What waits is kept here so that a session's reading does not stand in its place unseen. At a status update at most one is put to him: the oldest that the most rests on.
+
+- 2026-12-13 (1 days) · **Q1** May a check of the platforms run by itself once a month? *(put to him on 2026-12-13; lines: F8, O14.17, L1.12.8.1)*
+- 2026-12-13 (1 days) · **Q3** How many dances must stand ready at the launch: all that may be taught, or a first set that is whole? *(never put to him; lines: L1.11, A5)*
+- 2026-12-13 (1 days) · **Q4** In which countries first? *(never put to him; lines: L1.10, L1.13)*
+- 2026-12-13 (1 days) · **Q5** Is anything done in public before the gate opens? *(never put to him; lines: L2, L2.6)*
+- 2026-12-13 (1 days) · **Q6** When the learner is a child of five, who wears the device: is the learner then the adult who leads the children? *(never put to him; lines: P4.1, L1.1)*
+- 2026-12-14 (0 days) · **Q2** May a dance with no fixed steps stand 'ready', taught by its movement, its posture and its music? *(put to him on 2026-12-14; lines: A.line.4, V10)*
+
+### Where the night goes
+
+The night feeds 302 lines (counted by the machine and standing at least in part). **26 of them are in the weakest domains** (B, E, K, F, L, R, V, C, W: those where seven lines in ten do not work). In E, L the night feeds nothing.
+
+| Domain | Lines | Do not work | Fed by the night | Rose in 30 days |
+| --- | --- | --- | --- | --- |
+| **B** The mentor's body | 18 | 94% | 1 | 0 |
+| **E** The mentor's eyes and ears | 13 | 92% | 0 | 0 |
+| **K** Community | 20 | 90% | 1 | 0 |
+| **F** Foresight | 49 | 86% | 3 | 5 |
+| **L** The launch: the stage at which we go to market | 90 | 86% | 0 | 2 |
+| **R** Returning: boredom, the feed, staying | 26 | 77% | 5 | 0 |
+| **V** The movement: the dance itself | 29 | 76% | 5 | 0 |
+| **C** Care and law | 25 | 72% | 3 | 0 |
+| **W** The worlds | 37 | 70% | 8 | 0 |
+| **P** The person | 76 | 67% | 20 | 0 |
+| **D** Devices and platforms | 17 | 65% | 2 | 1 |
+| **N** The machine | 148 | 65% | 42 | 1 |
+| **X** Truth | 103 | 64% | 8 | 2 |
+| **M** The music school | 90 | 57% | 33 | 0 |
+| **A** The library | 89 | 46% | 17 | 0 |
+| **O** Money and organisation | 48 | 29% | 2 | 0 |
+| **T** The mentor: how dancing is taught | 207 | 21% | 152 | 6 |
+
+### The oldest definition beside the newest
+
+182 dances stand on the starting line; that line is the definition of 17 November. The drill of 13 December asks what BDF needs in the scene: of the 174 dances it read, **0 answer every line it counts**; the best lacks 2 of 23, the one in the middle lacks 13; 17 more lines of the scene are made by nothing yet.
+
+### Where the library leans
+
+Of the dances of each part of the world that may be taught, how many stand on the starting line. A dance is listed under the first country written for it.
+
+| Part of the world | Dances listed | Teaching withheld | May be taught | On the starting line | Share |
+| --- | --- | --- | --- | --- | --- |
+| no country written | 31 | 0 | 31 | 0 | 0% |
+| Africa | 177 | 24 | 153 | 11 | 7% |
+| Asia | 531 | 165 | 366 | 34 | 9% |
+| Oceania | 48 | 8 | 40 | 4 | 10% |
+| Europe | 393 | 12 | 381 | 50 | 13% |
+| North America (the United States and Canada) | 199 | 21 | 178 | 37 | 21% |
+| Latin America and the Caribbean | 240 | 31 | 209 | 46 | 22% |
+
+### The level desired
+
+Of the 18 parts of the product and conditions of the gate, 2 carry a written measure of what is good enough. **16 carry none**: L0.1, L0.2, L0.3, L0.4, L1.1, L1.2, L1.3, L1.4, L1.5, L1.6, L1.7, L1.8, L1.9, L1.10, L1.13, L1.14.
+
+### States on the word of a session (98)
+
+Lines written by hand that are said to work, or to work in part, where nothing is named that shows it (`shown_by`) and the machine counts nothing under them: L1.1.1, L1.1.2, L1.1.8, L1.1.9, L1.1.11, L1.11, L1.12.8.1, L1.12.8.4, L2.2, P3, P4.4, P7, T5, T13, V8, V15, E7, D1, D4, R7, X2, X10.1, X10.3, X10.4.1, X10.4.2, X10.4.3, X10.4.4, C11, O6, N1.1, N1.2, N9, N11, F3, F8.1, F8.1.1, A13, L0.1, L0.2, L6, A3, O5, O12, O13, N14, A.line.1, A.line.2, A.line.3, A.line.4, A.line.5, A.line.6, A.line.7, A.line.8, A.line.9, A.line.10, A.line.11, A.line.12, A.line.13, A.line.14, A.line.15 and 38 more.
+
+### What takes months and has not begun (6 of 11)
+
+- **L.months.2** What takes months: Teaching for a dance nobody filmed a lesson of: the ceiling. Not started. The next thing to build
+- **L.months.5** What takes months: Movement as data. Not known
+- **L.months.8** What takes months: Clocks found on 7 December and not yet served
+- **L.months.9** What takes months: Grants: a funder's cycle is months, and it asks for a body and for proof. Not started
+- **L.months.10** What takes months: The names and the body: whether "Dance Atlas" and "BDF" are free to use, and the legal form. Not started
+- **L.months.11** What takes months: People: a first circle that tries it and a community take months to gather, and by rule nothing gathers them now
+
+### Ties that can be judged today (103; the first 12)
+
+Both ends exist at least in part and nobody wrote what makes the tie hold or why it does not fit. A session, not the machine, writes that.
+
+- **L1.1.2 ↔ D1.** A figure at full height standing in the room, seen with both eyes. By geometry a figure of 1.75 metres needs about 45 degrees of height from two metres. Read 13 December 2026: see-through glasses of 51 and of 70 degrees are on sale, and a pair of 70 degrees that shows the room through cameras is set for spring 2027 ↔ The list of devices and what each can do today, kept current
+- **L1.12.8.1 ↔ D1.** The watch that says 'now': by search, at every session, against the list of what a platform must be able to do (L1.1.1 to L1.1.11) ↔ The list of devices and what each can do today, kept current
+- **F8.1.1 ↔ X1.** The newest studies on the five subjects studies can answer, each read by one model in its own words and checked against its abstract by a second, with a false claim among them ↔ Nothing is put before a person on one witness (rule 12)
+- **M6 ↔ C4.** Teaching music of our own: orders, levels, the gate, the line, what the go day needs ↔ The rights in music: recordings, compositions, what a maker's terms allow
+- **L0.2 ↔ X1.** The widest knowledge ↔ Nothing is put before a person on one witness (rule 12)
+- **L6 ↔ X1.** What takes months is started now: nothing of that kind is found on the day of launch ↔ Nothing is put before a person on one witness (rule 12)
+- **P3 ↔ T2.** Minds differ: attention, memory, pace, fear of being watched, how one learns ↔ The science of learning movement: topics read of topics listed
+- **M11 ↔ M1.** The canon: the songs, performers, albums and recordings of a style ↔ The music a dance is danced to, by its own name, with two witnesses
+- **A2 ↔ A1.** Dances researched ↔ The list of the world's dances keeps growing
+- **A3 ↔ A2.** Dances that may be taught ↔ Dances researched
+- **A16 ↔ A5.** Content is added where the library is weakest: what each automation gives back for what it spends, read every night (the owner asked, 14 December) ↔ Dances on the starting line
+- **A16.3 ↔ A5.** Counted steps, the item most dances lack: 544 of the 679 dances on the way, and the only item 79 of them lack ↔ Dances on the starting line
+
 ## The picture on 2026-12-14
 
-- **1035 lines**: 421 written by hand, 614 counted by the machine, 0 proposed by the machine and confirmed by a second model. The list grew by 43 since 2026-12-13.
-- **591 do not work, 345 work in part, 99 work.** By state: nightly 68, kept 31, partial 345, unknown 90, nothing 295, paper 76, gap 130.
-- **279 questions nobody has answered** are written on the lines by sessions; 17 more were asked by the machine.
-- **The list works on itself:** 5 nights so far, the last on 2026-12-14; 12 lines gone over, 2 documents read, 7 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 16 lines moved up, 10 fell back, 84 are new, 7 are gone.
-- **Ties: 600 declared. 7 hold, with what made them hold. 27 do not fit. 566 are open.** In 181 of the open ones a line is ahead of the line it needs. 103 lines written by hand are tied to nothing.
+- **1085 lines**: 455 written by hand, 624 counted by the machine, 6 proposed by the machine and confirmed by a second model. The list grew by 93 since 2026-12-13.
+- **626 do not work, 360 work in part, 99 work.** By state: nightly 68, kept 31, partial 360, unknown 101, nothing 306, paper 80, gap 139.
+- **332 questions nobody has answered** are written on the lines by sessions; 23 more were asked by the machine.
+- **The list works on itself:** 6 nights so far, the last on 2026-12-14; 16 lines gone over, 3 documents read, 9 of the red team's candidates judged; its checker failed the control 1 times. In the last seven days 17 lines moved up, 10 fell back, 134 are new, 7 are gone.
+- **Ties: 706 declared. 12 hold, with what made them hold. 35 do not fit. 659 are open.** In 232 of the open ones a line is ahead of the line it needs. 99 lines written by hand are tied to nothing.
 - **Every line is reached from a line of the launch.** That says which part of the product or which condition of the gate a line serves. It does not say that the tie holds.
-- **686 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 246 are still one line; 100 say nothing of what is not understood.
+- **696 lines were never gone over by a session**; 0 were gone over more than 30 days ago; 276 are still one line; 100 say nothing of what is not understood.
 - **Documents: 35 in the repository; 9 read for this list, 19 never read for it, 7 made by the machine.** Outside the repository 3 were never read for it.
 - **From outside: of the watch's 11 subjects, 0 were answered by a search of the web, 2 are read in studies, and no open index answers 6.** 6 readings of studies are kept, bearing on 5 lines: 0 speak against a line, 0 are about something the list lacks.
 - **Forecasts: 11 made, 0 due.** The next comes due on 2027-02-20.
@@ -79,21 +218,21 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 | **E** The mentor's eyes and ears | 13 | 8 | 12 (92%) | 1 | 0 | 4 | 0 |
 | **K** Community | 20 | 11 | 18 (90%) | 2 | 0 | 5 | 0 |
 | **F** Foresight | 49 | 33 | 42 (86%) | 7 | 0 | 21 | 0 |
-| **L** The launch: the stage at which we go to market | 85 | 73 | 72 (85%) | 12 | 1 | 70 | 0 |
+| **L** The launch: the stage at which we go to market | 90 | 75 | 77 (86%) | 12 | 1 | 74 | 0 |
 | **R** Returning: boredom, the feed, staying | 26 | 18 | 20 (77%) | 4 | 2 | 14 | 0 |
-| **V** The movement: the dance itself | 28 | 16 | 21 (75%) | 6 | 1 | 6 | 0 |
-| **X** Truth | 77 | 29 | 55 (71%) | 18 | 4 | 23 | 0 |
+| **V** The movement: the dance itself | 29 | 17 | 22 (76%) | 6 | 1 | 7 | 0 |
+| **C** Care and law | 25 | 15 | 18 (72%) | 5 | 2 | 3 | 0 |
 | **W** The worlds | 37 | 16 | 26 (70%) | 8 | 3 | 7 | 0 |
-| **C** Care and law | 22 | 12 | 15 (68%) | 5 | 2 | 3 | 0 |
 | **P** The person | 76 | 18 | 51 (67%) | 22 | 3 | 12 | 0 |
 | **D** Devices and platforms | 17 | 12 | 11 (65%) | 4 | 2 | 8 | 0 |
-| **N** The machine | 144 | 14 | 92 (64%) | 22 | 30 | 18 | 0 |
+| **N** The machine | 148 | 16 | 96 (65%) | 22 | 30 | 18 | 0 |
+| **X** Truth | 103 | 50 | 66 (64%) | 33 | 4 | 59 | 0 |
 | **M** The music school | 90 | 25 | 51 (57%) | 37 | 2 | 6 | 0 |
-| **A** The library | 81 | 58 | 33 (41%) | 34 | 14 | 46 | 0 |
-| **O** Money and organisation | 46 | 42 | 12 (26%) | 7 | 27 | 13 | 0 |
-| **T** The mentor: how dancing is taught | 206 | 23 | 43 (21%) | 155 | 8 | 15 | 0 |
+| **A** The library | 89 | 66 | 41 (46%) | 34 | 14 | 55 | 0 |
+| **O** Money and organisation | 48 | 44 | 14 (29%) | 7 | 27 | 14 | 0 |
+| **T** The mentor: how dancing is taught | 207 | 24 | 44 (21%) | 155 | 8 | 17 | 0 |
 
-## Where the ties do not fit (27)
+## Where the ties do not fit (35)
 
 - **L1.1 ↔ P4.1.** The gate asks for glasses with every child. Makers allow headsets from ten with a parent's account and most devices from thirteen, and a child of five cannot wear one. A kindergarten is on the owner's own list of needs. *(L1.1: A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping. P4.1: A child of three to six (kindergarten). Found 2026-12-13.)*
 - **L1.13 ↔ L1.2.** The aim is as many people as possible around the world. The picture that makes a person want to stay exists today on one device at about 2,200 dollars. *(L1.13: Reachable by as many people as possible around the world (the owner, 7 December). L1.2: The picture is good enough that a person wants to stay in it: a figure standing in the room, seen with both eyes, wide and bright. Found 2026-12-13.)*
@@ -121,9 +260,17 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 - **N1.2 ↔ X10.4.** The machine is to go on for half a year with nobody. GitHub switches a public repository's schedules off after 60 days with no activity and does not say what activity is; what is meant to keep them on is not proven before February 2027. *(N1.2: GitHub switches a public repository's schedules off after 60 days with no activity: the night's own commits, and a keeper in the watchdog that asks GitHub to keep every schedule on. X10.4: What only a session can do, and what becomes of it in half a year with no session. Found 2026-12-13.)*
 - **L9.m1 ↔ X10.2.** The activation standard asks for a named person in each of six roles and forbids a model to certify itself. What works on this list every night is two models confirming each other. *(L9.m1: Review by people in six roles (a practitioner, teaching, what learners achieved, language, rights, social and access), with a record of each review. X10.2: The list works on itself every night: lines gone over, a document read, the red team's candidates judged, by two different models with a control. Found 2026-12-13.)*
 - **L1.12.8 ↔ X3.** The gate opens when a trial shows that people give up passive apps for it. The trial is one person, the owner (16:08, 13 December). Whether what holds him holds a child, a beginner or a person with no interest in dance, nothing before the launch can say. *(L1.12.8: The trial: the assistant keeps watch; when a platform makes the experience possible it says so; the owner goes in, tries BDF there himself and says whether it is there (the owner, 13 December, 16:08: 'I am going to be the first tester'). X3: Proof by people: no person who dances has confirmed anything, and no learner has learned from it. Found 2026-12-13.)*
+- **L1.11 ↔ A1.** He named the level on 16 November: thousands, many thousands of active profiles, within a few months. The list of the world's dances holds 1,619, of which 1,358 may be taught; 182 stand on the line after four weeks, and the line grows by about six a night. *(L1.11: The library is locked in: enough dances stand ready on every line. A1: The list of the world's dances keeps growing. Found 2026-12-14.)*
+- **A5 ↔ L0.2.** 182 dances stand 'ready' by the line of 17 November. By the drill of 13 December, which asks what BDF needs in the scene, none of the 174 dances it read answers every line it counts, and seventeen lines of the scene are made by nothing. *(A5: Dances on the starting line. L0.2: The widest knowledge. Found 2026-12-14.)*
+- **A5 ↔ L1.13.** The product is to reach as many people as possible around the world. Of the dances that may be taught, 7 in 100 of Africa's and 9 in 100 of Asia's stand on the line, against 21 and 22 in 100 of the Americas'. *(A5: Dances on the starting line. L1.13: Reachable by as many people as possible around the world (the owner, 7 December). Found 2026-12-14.)*
+- **A.line.4 ↔ V10.** The starting line asks every dance for steps with their counts. A dance that is improvised has none to count: by the line it can never stand ready (J17). Put to the owner on 14 December. *(A.line.4: On the starting line a dance has: the steps with their counts. V10: Improvising and dancing socially: how steps are joined, how a partner is led. Found 2026-12-14.)*
+- **R7 ↔ A14.** Something new every day is to bring a person back. The list of what spreads was last changed on 2 December, and no stage of the night looks for what spreads. *(R7: Something new every day: new dances, what spreads this week, the season. A14: The list of what spreads. Found 2026-12-14.)*
+- **W7 ↔ C6.** Every important picture is to be kept, shown or not. A picture with no right to be shown can be kept only where it is not seen, and the repository is public: such pictures are not kept at all (W7.1). *(W7: Pictures: three for each dance; every important picture kept with its rights, shown or not. C6: The rights in films and pictures: a film only through its platform's player. Found 2026-12-14.)*
+- **A16.4 ↔ A9.** A film found by the wider search stands on the dance's page the same night. The check that looks at it runs later and on a budget: of 89 it looked at on 14 December, 20 were wrong (J19). *(A16.4: A film for the dances that have none: looked for by the dance's own-language name; the small film whose own title names the dance; the reason each video is left out, written. A9: The films each dance rests on: still there, how old, the moments to show. Found 2026-12-14.)*
+- **O5 ↔ X10.6.** He is asked only when the work cannot go on without him. Six decisions that are his wait on 14 December, four of them never put to him, and the work goes on around them on a session's reading. *(O5: The owner's part: told in the chat, in Hebrew, large and short; one step at a time; no documents; asked only when the work cannot go on without him. X10.6: What only the owner can decide is kept as a list of its own, by age: put to him or never put. Found 2026-12-14.)*
 - **K8 ↔ T4.** While T4 focuses on warmth without dependency, K8 specifically targets peer comparison and healthy group belonging. *(K8: Belonging that helps, without comparison that hurts. T4: The person BDF is: friend, mentor, 'even spiritual'; warm without making a person depend on it. Found 2026-12-13; proposed by gemini-3.5-flash-lite and confirmed by gemini-3.1-flash-lite, no session has looked at it.)*
 
-## Ties that hold, and what made them hold (7)
+## Ties that hold, and what made them hold (12)
 
 - **M2 ↔ X2.** A tempo is held only when a measure of real recordings agrees with the research, and only when the research's own span is narrow enough that a measure could have refused it (crossref.too_wide, 13 December). *(since 2026-12-13)*
 - **M6 ↔ X1.** An order for teaching music is ready only when which music, how fast and how it is counted are each held by two witnesses (music_orders.order, 7 December). *(since 2026-12-13)*
@@ -132,10 +279,15 @@ The checklist: every element that BDF and Dance Atlas depend on, as one tree. Ke
 - **A10 ↔ D3.** The door's list of files names the small ready file of every dance (door, bundle; 2 December). *(since 2026-12-13)*
 - **T1 ↔ R10.** Each practice of the teachers carries what learners said about it under the lessons (the mentor's system, learner_voice). *(since 2026-12-13)*
 - **N1.1 ↔ X2.** A stage's line says 'no error' from the record of runs, and the suite now puts that record back as it was after the tests, so the last record of a stage is a real run (selftest.kept, 13 December). Before that day it could be a test's. *(since 2026-12-13)*
+- **A3 ↔ C7.** A dance whose research marks it sacred or restricted is given the state 'teaching withheld' (activation.py), and the door tells every agent to tell its story and never teach it or rebuild its steps (door.py). 261 dances stand so on 14 December. *(since 2026-12-14)*
+- **F8.1 ↔ X1.** A reading of a study is one model's reading, checked against the abstract by a second, and is kept as a lead: it changes no line's state and enters no profile (watch.py; CHECKLIST.md, 'What the watch read outside'). *(since 2026-12-14)*
+- **X10.3 ↔ X2.** The count of what moved says what fell as well as what rose: 10 lines fell back in the seven days to 14 December (checklist.moves). It is a measure that can say no. *(since 2026-12-14)*
+- **A16.4 ↔ A6.** The search for a film asks under the dance's names in its own language (crawler.pick_hero, 14 December). In its first run 92 dances got a film where a day had given 7; the film check then sent 20 of the 89 it looked at back to the search. *(since 2026-12-14)*
+- **A16.1 ↔ A1.** A new name is read by two cheap readers from its own article before the writer is asked (screen.py, 14 December). Of 200 read in two runs 107 were taken out; all 107 were read by eye and none was a dance. *(since 2026-12-14)*
 
-Every other tie is open: 566 of them. A tie is not taken to hold because both of its ends look well.
+Every other tie is open: 659 of them. A tie is not taken to hold because both of its ends look well.
 
-### A line ahead of the line it needs (181)
+### A line ahead of the line it needs (232)
 
 - **D1** (partial) needs **L1.1** (nothing): The list of devices and what each can do today, kept current ← A device exists on which the experience can be given whole: talk answered at the speed of talk, places and people shown, music played, a person seen standing up and stepping
 - **L1.1.1** (partial) needs **L1.12.5** (nothing): Talk answered at the speed of talk, in the person's language, that can be interrupted and can speak first. Read 13 December 2026: a platform open to any developer answers in about four tenths of a second, in 70 languages, and can be interrupted; speaking first is a preview ← It answers: so responsive that the person feels they are travelling the world through it
@@ -159,7 +311,6 @@ Every other tie is open: 566 of them. A tie is not taken to hold because both of
 - **C6** (partial) needs **L1.10** (nothing): The rights in films and pictures: a film only through its platform's player ← The law of the first countries allows it: children, machines that befriend, privacy, music
 - **C7** (partial) needs **L1.10** (nothing): The peoples: what is sacred is never taught; dances protected by a law of their own; who must be asked ← The law of the first countries allows it: children, machines that befriend, privacy, music
 - **C11** (partial) needs **L1.10** (nothing): The rules of every service the library touches: the video service, the catalogues, the listening services ← The law of the first countries allows it: children, machines that befriend, privacy, music
-- **L1.11** (partial) needs **X14** (paper): The library is locked in: enough dances stand ready on every line ← Everything said in the chat and every document is on this list
 - **T5** (partial) needs **L1.12.4** (nothing): The shape of a lesson: the first five minutes, a win at once, small pieces, a recap, the next visit ← It challenges the person
 - **L1.12.8.1** (partial) needs **F8** (nothing): The watch that says 'now': by search, at every session, against the list of what a platform must be able to do (L1.1.1 to L1.1.11) ← The watch every night, by a question with a search
 - **D3** (partial) needs **L1.12.8.2** (nothing): The door: plain files with a list of what they hold; a face an agent can plug into ← What he is handed on the day: BDF set up on that platform with the library behind it, and a short list of what to try
@@ -200,8 +351,8 @@ Every other tie is open: 566 of them. A tie is not taken to hold because both of
 - **W1** (partial) needs **R7.1** (nothing): Where and when the dance belongs, by two witnesses ← The calendar of dance: which dance belongs to which day, festival, season
 - **T2** (partial) needs **R10** (unknown): The science of learning movement: topics read of topics listed ← Why people stop: what is known of why learners leave a dance class or an app
 - **X10.1** (partial) needs **X11** (nothing): The list's own first run was read by eye (13 December, atlas_daily 106): what it calls 'works' is 73 lines the machine makes every night and 27 rules kept on trust; no line is 'proven' ← One meaning for each word of state across all files: held, ready, published, may be taught
-- **X10.2** (partial) needs **X14** (paper): The list works on itself every night: lines gone over, a document read, the red team's candidates judged, by two different models with a control ← Everything said in the chat and every document is on this list
 - **O7** (partial) needs **X10.4** (nothing): The handover from one AI to the next: the ledger, the note that says where to start, this list ← What only a session can do, and what becomes of it in half a year with no session
+- **C7** (partial) needs **C5** (nothing): The peoples: what is sacred is never taught; dances protected by a law of their own; who must be asked ← The rights in a choreography
 - **C11** (partial) needs **F4** (paper): The rules of every service the library touches: the video service, the catalogues, the listening services ← The law as it changes
 - **O7** (partial) needs **N10** (nothing): The handover from one AI to the next: the ledger, the note that says where to start, this list ← The records stay short enough to be read
 - **F8.1** (partial) needs **F1** (paper): A watch with no search, from open sources a machine may read for nothing ← The technology: what exists, what is announced, what it will take from us
@@ -225,6 +376,7 @@ Every other tie is open: 566 of them. A tie is not taken to hold because both of
 - **L0.1** (partial) needs **V10** (nothing): The best teacher ← Improvising and dancing socially: how steps are joined, how a partner is led
 - **L0.1** (partial) needs **V11** (unknown): The best teacher ← How many steps make a person able to dance it
 - **L0.1** (partial) needs **V17** (nothing): The best teacher ← How long the first steps take a beginner
+- **L0.1** (partial) needs **T21** (unknown): The best teacher ← Ease and openness to learning: what puts a person at ease before the first step; learning joined with movement; a side of study and a side of company (the owner, 21 November)
 - **L0.2** (partial) needs **V3** (nothing): The widest knowledge ← The universal map: each step written as part of the body, action, direction, timing, effort
 - **L0.2** (partial) needs **A0** (paper): The widest knowledge ← What developing a dance means: the road it travels and the seven fronts that never close
 - **L0.2** (partial) needs **A8** (nothing): The widest knowledge ← Teaching for the dances nobody filmed a lesson of: from written descriptions
@@ -250,6 +402,7 @@ Every other tie is open: 566 of them. A tie is not taken to hold because both of
 - **L0.2** (partial) needs **X6** (nothing): The widest knowledge ← Two readers that share one mistake: every model that reads and writes is of one family
 - **L0.2** (partial) needs **X7** (paper): The widest knowledge ← Every statement a learner acts on carries a grade from the sources that hold it (the package)
 - **L0.2** (partial) needs **X11** (nothing): The widest knowledge ← One meaning for each word of state across all files: held, ready, published, may be taught
+- **L0.2** (partial) needs **A17** (nothing): The widest knowledge ← The search engine for dance (the owner, 16 November): any dance found from what a person has: a name in any language, a piece of music, a place, a need, a movement seen
 - **P1** (partial) needs **L0.3** (nothing): The map of needs: what a person may ask for, and the dances that answer ← Its behaviour fitted to each person
 - **P3** (partial) needs **L0.3** (nothing): Minds differ: attention, memory, pace, fear of being watched, how one learns ← Its behaviour fitted to each person
 - **P7** (partial) needs **L0.3** (nothing): Reasons and occasions: a wedding, a journey, one's roots, fitness, company, a child's activity, a stage, a competition ← Its behaviour fitted to each person
@@ -300,6 +453,7 @@ Every other tie is open: 566 of them. A tie is not taken to hold because both of
 - **C4** (partial) needs **M6.2** (unknown): The rights in music: recordings, compositions, what a maker's terms allow ← What a maker of music may be given to listen to, and the rights in that
 - **D4** (partial) needs **D8** (unknown): Independence: moving to another platform with the data, the look, the interactions and the history of conversations ← Platforms combined: one's voice, another's figure, another's world
 - **X8** (partial) needs **X13** (paper): The red team: candidates, judgement, its own score ← The owner's own vision is questioned too: where it is incomplete, and where it will change
+- **X14** (partial) needs **X10** (paper): Everything said in the chat and every document is on this list ← This list itself: that it grows, that every line is gone over, that it does not flatter
 - **A7** (partial) needs **A8** (nothing): Lessons found in every language a dance is taught in, and by who the lesson is for ← Teaching for the dances nobody filmed a lesson of: from written descriptions
 - **A15** (partial) needs **V5** (unknown): Every living dance, with the variants that matter (11 November) ← The styles inside one dance (a salsa of Los Angeles, of Cuba, of Cali)
 - **A16** (partial) needs **X3** (nothing): Content is added where the library is weakest: what each automation gives back for what it spends, read every night (the owner asked, 14 December) ← Proof by people: no person who dances has confirmed anything, and no learner has learned from it
@@ -318,9 +472,109 @@ Every other tie is open: 566 of them. A tie is not taken to hold because both of
 - **L10** (kept) needs **L2** (nothing): The way of working until the launch: the owner's limits, his part, the window ← The stages before the gate, and what each may be used for without being a launch
 - **D3** (partial) needs **L11** (unknown): The door: plain files with a list of what they hold; a face an agent can plug into ← 'The product is the language' (the owner, 13 December): in the end the list's own words and ties are what the product is made from
 - **A10** (partial) needs **L11** (unknown): The small ready file of each dance, for an agent to answer from at once ← 'The product is the language' (the owner, 13 December): in the end the list's own words and ties are what the product is made from
+- **A6** (partial) needs **A17** (nothing): The names of each dance in every language ← The search engine for dance (the owner, 16 November): any dance found from what a person has: a name in any language, a piece of music, a place, a need, a movement seen
+- **P1** (partial) needs **A17** (nothing): The map of needs: what a person may ask for, and the dances that answer ← The search engine for dance (the owner, 16 November): any dance found from what a person has: a name in any language, a piece of music, a place, a need, a movement seen
+- **W1** (partial) needs **A17** (nothing): Where and when the dance belongs, by two witnesses ← The search engine for dance (the owner, 16 November): any dance found from what a person has: a name in any language, a piece of music, a place, a need, a movement seen
+- **M1** (partial) needs **A17** (nothing): The music a dance is danced to, by its own name, with two witnesses ← The search engine for dance (the owner, 16 November): any dance found from what a person has: a name in any language, a piece of music, a place, a need, a movement seen
+- **D3** (partial) needs **A17** (nothing): The door: plain files with a list of what they hold; a face an agent can plug into ← The search engine for dance (the owner, 16 November): any dance found from what a person has: a name in any language, a piece of music, a place, a need, a movement seen
+- **A6** (partial) needs **A17.1** (unknown): The names of each dance in every language ← Found by a name in any language, or a name written wrongly
+- **M1** (partial) needs **A17.2** (nothing): The music a dance is danced to, by its own name, with two witnesses ← Found by music: a person hears a song and asks what is danced to it
+- **M11** (partial) needs **A17.2** (nothing): The canon: the songs, performers, albums and recordings of a style ← Found by music: a person hears a song and asks what is danced to it
+- **W1** (partial) needs **A17.4** (unknown): Where and when the dance belongs, by two witnesses ← Found by a place or a people
+- **P1** (partial) needs **A17.5** (unknown): The map of needs: what a person may ask for, and the dances that answer ← Found by a need: an occasion, a mood, a body, an age
+- **D3** (partial) needs **A17.6** (nothing): The door: plain files with a list of what they hold; a face an agent can plug into ← Asked in talk: BDF answers 'what is that dance where...' from the library
+- **A10** (partial) needs **A17.6** (nothing): The small ready file of each dance, for an agent to answer from at once ← Asked in talk: BDF answers 'what is that dance where...' from the library
+- **X1** (partial) needs **A16.9** (nothing): Nothing is put before a person on one witness (rule 12) ← What is written is gone back to, not only added to: evaluation and editing (the owner, 16 November)
+- **A2** (partial) needs **A16.9** (nothing): Dances researched ← What is written is gone back to, not only added to: evaluation and editing (the owner, 16 November)
+- **A10** (partial) needs **A16.9** (nothing): The small ready file of each dance, for an agent to answer from at once ← What is written is gone back to, not only added to: evaluation and editing (the owner, 16 November)
+- **T5** (partial) needs **T21** (unknown): The shape of a lesson: the first five minutes, a win at once, small pieces, a recap, the next visit ← Ease and openness to learning: what puts a person at ease before the first step; learning joined with movement; a side of study and a side of company (the owner, 21 November)
+- **P3** (partial) needs **T21** (unknown): Minds differ: attention, memory, pace, fear of being watched, how one learns ← Ease and openness to learning: what puts a person at ease before the first step; learning joined with movement; a side of study and a side of company (the owner, 21 November)
+- **X14.1** (partial) needs **X13** (paper): The chat is kept as an index: every message of the owner, the day, what carries it, the day it was last compared with the list ← The owner's own vision is questioned too: where it is incomplete, and where it will change
+- **O5** (kept) needs **X14.2** (nothing): The owner's part: told in the chat, in Hebrew, large and short; one step at a time; no documents; asked only when the work cannot go on without him ← What the assistant told him is not indexed: its answers, what it said it would do, the questions it put to him
+- **X10.6** (partial) needs **X14.2** (nothing): What only the owner can decide is kept as a list of its own, by age: put to him or never put ← What the assistant told him is not indexed: its answers, what it said it would do, the questions it put to him
+- **X10.5** (partial) needs **X12** (paper): The weakest links are read every night: the lines where nothing exists that the most of the launch rests on; the list's own nightly work goes to them first ← The ties between the lines: every line leads to the launch through the lines it needs
+- **X10.6** (partial) needs **L1.12** (paper): What only the owner can decide is kept as a list of its own, by age: put to him or never put ← A written test says when the gate is open, and who decides
+- **X10.5** (partial) needs **L6.1** (nothing): The weakest links are read every night: the lines where nothing exists that the most of the launch rests on; the list's own nightly work goes to them first ← The free questions are a clock: every reading over the whole library takes nights, and the readings not yet begun are not counted in nights
+- **X10.5** (partial) needs **L7.1** (nothing): The weakest links are read every night: the lines where nothing exists that the most of the launch rests on; the list's own nightly work goes to them first ← The order of the day of activation: which element is given to the agent first, and what each waits for
+- **L6** (partial) needs **L7.1** (nothing): What takes months is started now: nothing of that kind is found on the day of launch ← The order of the day of activation: which element is given to the agent first, and what each waits for
+- **X15** (partial) needs **X10** (paper): The shield: the leanings of the work, each named, with what measures it and what guards against it (the owner, 14 December) ← This list itself: that it grows, that every line is gone over, that it does not flatter
+- **X15** (partial) needs **X13** (paper): The shield: the leanings of the work, each named, with what measures it and what guards against it (the owner, 14 December) ← The owner's own vision is questioned too: where it is incomplete, and where it will change
+- **X15** (partial) needs **X6** (nothing): The shield: the leanings of the work, each named, with what measures it and what guards against it (the owner, 14 December) ← Two readers that share one mistake: every model that reads and writes is of one family
+- **X15.1** (partial) needs **B1** (nothing): The work goes where something can be counted: the night feeds the domains that already stand, and the weakest almost not at all ← A figure that can dance any dance
+- **X15.1** (partial) needs **E3** (nothing): The work goes where something can be counted: the night feeds the domains that already stand, and the weakest almost not at all ← From the sensors to 'you were late on three': the reader of movement, and where it runs
+- **X15.1** (partial) needs **K1** (nothing): The work goes where something can be counted: the night feeds the domains that already stand, and the weakest almost not at all ← People who love one dance find each other
+- **X15.1** (partial) needs **R1** (nothing): The work goes where something can be counted: the night feeds the domains that already stand, and the weakest almost not at all ← The feed: BDF shows and offers without being asked; moving between styles costs no effort
+- **X15.4** (partial) needs **X13** (paper): A title in place of what was said: the list kept a short heading for each message, and what the heading left out stood on no line ← The owner's own vision is questioned too: where it is incomplete, and where it will change
+- **X15.5** (partial) needs **L0** (nothing): The oldest definition steers: 'ready' is the line of 17 November, and the night's budgets follow what that line lacks; the product was defined on 13 December ← The product, as the owner defined it on 13 December: the best teacher, with the widest knowledge, able to fit its behaviour to each person, in a product people want to keep using
+- **X15.5** (partial) needs **A16.2** (paper): The oldest definition steers: 'ready' is the line of 17 November, and the night's budgets follow what that line lacks; the product was defined on 13 December ← The free questions of a day are spent on what waits: 100 lessons watched a night and 60 dances asked for their steps, not 40 and 24
+- **X15.6** (partial) needs **L1.13** (nothing): The library leans to where lessons are filmed and written in English ← Reachable by as many people as possible around the world (the owner, 7 December)
+- **X15.6** (partial) needs **A8** (nothing): The library leans to where lessons are filmed and written in English ← Teaching for the dances nobody filmed a lesson of: from written descriptions
+- **X15.7** (partial) needs **X10.7** (nothing): No finish line: where no level is written, the work is measured by what was built ← The level desired is written: a measure of 'good enough' on every part of the product and every condition of the gate
+- **X15.7** (partial) needs **L1.12** (paper): No finish line: where no level is written, the work is measured by what was built ← A written test says when the gate is open, and who decides
+- **X15.8** (partial) needs **X13** (paper): Not asking: he is asked only when the work cannot go on, so a decision that is his is taken by a session's reading and stands as if it were his ← The owner's own vision is questioned too: where it is incomplete, and where it will change
+- **X1** (partial) needs **X15.10** (paper): Nothing is put before a person on one witness (rule 12) ← Two readers of one family agree with each other: their agreement is counted as two witnesses
+- **X10.2** (partial) needs **X15.10** (paper): The list works on itself every night: lines gone over, a document read, the red team's candidates judged, by two different models with a control ← Two readers of one family agree with each other: their agreement is counted as two witnesses
+- **T1** (partial) needs **X15.11** (nothing): The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found ← Popularity stands in for worth: lessons and films are found by what the platform ranks and by likes
+- **A9** (partial) needs **X15.11** (nothing): The films each dance rests on: still there, how old, the moments to show ← Popularity stands in for worth: lessons and films are found by what the platform ranks and by likes
+- **K7** (partial) needs **X15.11** (nothing): The teachers we learned from: named and linked ← Popularity stands in for worth: lessons and films are found by what the platform ranks and by likes
+- **F8.1** (partial) needs **X15.12** (paper): A watch with no search, from open sources a machine may read for nothing ← What is free to read is read: the watch reads studies because they cost nothing, not because they answer its question
+- **X15.13** (partial) needs **X10** (paper): The list rewards its own growth: an update must add lines, and lines added are counted beside lines that began to work as if they were one kind of progress ← This list itself: that it grows, that every line is gone over, that it does not flatter
+- **X15.13** (partial) needs **N10** (nothing): The list rewards its own growth: an update must add lines, and lines added are counted beside lines that began to work as if they were one kind of progress ← The records stay short enough to be read
+- **O5** (kept) needs **X15.14** (paper): The owner's part: told in the chat, in Hebrew, large and short; one step at a time; no documents; asked only when the work cannot go on without him ← The answer that reassures: a report of work done reads as the whole being in hand
 
 ## What moved (the newest first)
 
+- 2026-12-14 · **N10.m1** is new (by the machine's proposal). Database growth suppression ensuring unchanged producer updates are measured and suppressed.
+- 2026-12-14 · **N1.m1** is new (by the machine's proposal). Failure visibility rules ensuring daily stage exceptions return nonzero and are not falsely reported as success.
+- 2026-12-14 · **O14.m1** is new (by the machine's proposal). A strict policy blocking spending unless explicit credentials and model allowances are granted.
+- 2026-12-14 · **C1.m3** is new (by the machine's proposal). Clear guidelines on what data concerning a child may leave the device.
+- 2026-12-14 · **C1.m2** is new (by the machine's proposal). Tools for parents to grant, monitor, and revoke permission for the child.
+- 2026-12-14 · **C1.m1** is new (by the machine's proposal). A reliable way to verify the user's age before access is granted.
+- 2026-12-14 · **N.open.41** is new (by what the machine counts). Open work 41: The shield's first reading
+- 2026-12-14 · **N.rule.18** is new (by what the machine counts). The ledger's rule 18: The shield is read before the answer, and a state is raised only with what shows it
+- 2026-12-14 · **X.hole.J24** is new (by what the machine counts). Nothing says what is good enough.
+- 2026-12-14 · **X.hole.J23** is new (by what the machine counts). States on the word of a session.
+- 2026-12-14 · **X.hole.J22** is new (by what the machine counts). The library leans to where lessons are filmed and written in English.
+- 2026-12-14 · **X.hole.J21** is new (by what the machine counts). 'Ready' is the oldest definition.
+- 2026-12-14 · **X.hole.J20** is new (by what the machine counts). A title in place of what was said.
+- 2026-12-14 · **L.months.11** is new (by what the machine counts). What takes months: People: a first circle that tries it and a community take months to gather, and by rule nothing gathers them now
+- 2026-12-14 · **L.months.10** is new (by what the machine counts). What takes months: The names and the body: whether "Dance Atlas" and "BDF" are free to use, and the legal form. Not started
+- 2026-12-14 · **L.months.9** is new (by what the machine counts). What takes months: Grants: a funder's cycle is months, and it asks for a body and for proof. Not started
+- 2026-12-14 · **X15.15** is new (by a session). One reader of his words: everything he said was read by one model in one chat, and he asked not to be taken at his word only
+- 2026-12-14 · **X15.14** is new (by a session). The answer that reassures: a report of work done reads as the whole being in hand
+- 2026-12-14 · **X15.13** is new (by a session). The list rewards its own growth: an update must add lines, and lines added are counted beside lines that began to work as if they were one kind of progress
+- 2026-12-14 · **X15.12** is new (by a session). What is free to read is read: the watch reads studies because they cost nothing, not because they answer its question
+- 2026-12-14 · **X15.11** is new (by a session). Popularity stands in for worth: lessons and films are found by what the platform ranks and by likes
+- 2026-12-14 · **X15.10** is new (by a session). Two readers of one family agree with each other: their agreement is counted as two witnesses
+- 2026-12-14 · **X15.9** is new (by a session). A new instrument for every question: each message was answered by building a stage, and what the stage gave back was read only when a browser was open
+- 2026-12-14 · **X15.8** is new (by a session). Not asking: he is asked only when the work cannot go on, so a decision that is his is taken by a session's reading and stands as if it were his
+- 2026-12-14 · **X15.7** is new (by a session). No finish line: where no level is written, the work is measured by what was built
+- 2026-12-14 · **X15.6** is new (by a session). The library leans to where lessons are filmed and written in English
+- 2026-12-14 · **X15.5** is new (by a session). The oldest definition steers: 'ready' is the line of 17 November, and the night's budgets follow what that line lacks; the product was defined on 13 December
+- 2026-12-14 · **X15.4** is new (by a session). A title in place of what was said: the list kept a short heading for each message, and what the heading left out stood on no line
+- 2026-12-14 · **X15.3** is new (by a session). The builder grades its own work: a state above 'paper' written by a session, with nothing named that shows it
+- 2026-12-14 · **X15.2** is new (by a session). The newest message gets the work: what he said earlier stands still
+- 2026-12-14 · **X15.1** is new (by a session). The work goes where something can be counted: the night feeds the domains that already stand, and the weakest almost not at all
+- 2026-12-14 · **X15** is new (by a session). The shield: the leanings of the work, each named, with what measures it and what guards against it (the owner, 14 December)
+- 2026-12-14 · **L7.1** is new (by a session). The order of the day of activation: which element is given to the agent first, and what each waits for
+- 2026-12-14 · **L6.1** is new (by a session). The free questions are a clock: every reading over the whole library takes nights, and the readings not yet begun are not counted in nights
+- 2026-12-14 · **X10.7** is new (by a session). The level desired is written: a measure of 'good enough' on every part of the product and every condition of the gate
+- 2026-12-14 · **X10.6** is new (by a session). What only the owner can decide is kept as a list of its own, by age: put to him or never put
+- 2026-12-14 · **X10.5** is new (by a session). The weakest links are read every night: the lines where nothing exists that the most of the launch rests on; the list's own nightly work goes to them first
+- 2026-12-14 · **X14.2** is new (by a session). What the assistant told him is not indexed: its answers, what it said it would do, the questions it put to him
+- 2026-12-14 · **X14.1** is new (by a session). The chat is kept as an index: every message of the owner, the day, what carries it, the day it was last compared with the list
+- 2026-12-14 · **V4.1** is new (by a session). The axis from simple moves to competition, by which parts of the body a dance sets working (the owner, 13 December)
+- 2026-12-14 · **T21** is new (by a session). Ease and openness to learning: what puts a person at ease before the first step; learning joined with movement; a side of study and a side of company (the owner, 21 November)
+- 2026-12-14 · **O14.23** is new (by a session). Before an action that cannot be undone, it is certain that nothing breaks as a result (the owner, 17 November)
+- 2026-12-14 · **A16.9** is new (by a session). What is written is gone back to, not only added to: evaluation and editing (the owner, 16 November)
+- 2026-12-14 · **A17.6** is new (by a session). Asked in talk: BDF answers 'what is that dance where...' from the library
+- 2026-12-14 · **A17.5** is new (by a session). Found by a need: an occasion, a mood, a body, an age
+- 2026-12-14 · **A17.4** is new (by a session). Found by a place or a people
+- 2026-12-14 · **A17.3** is new (by a session). Found by a movement seen: a short film, or a step shown to BDF
+- 2026-12-14 · **A17.2** is new (by a session). Found by music: a person hears a song and asks what is danced to it
+- 2026-12-14 · **A17.1** is new (by a session). Found by a name in any language, or a name written wrongly
+- 2026-12-14 · **A17** is new (by a session). The search engine for dance (the owner, 16 November): any dance found from what a person has: a name in any language, a piece of music, a place, a need, a movement seen
+- 2026-12-14 · **X14** moved up: paper → partial. Everything said in the chat and every document is on this list
 - 2026-12-14 · **W11.m2** is gone
 - 2026-12-14 · **W10.m2** is gone
 - 2026-12-14 · **A16.8** is new (by a session). The music of a dance has another name than the dance: a song is held for 41 of the 520 dances asked
@@ -330,57 +584,6 @@ Every other tie is open: 566 of them. A tie is not taken to hold because both of
 - 2026-12-14 · **A16.4** is new (by a session). A film for the dances that have none: looked for by the dance's own-language name; the small film whose own title names the dance; the reason each video is left out, written
 - 2026-12-14 · **A16.3** is new (by a session). Counted steps, the item most dances lack: 544 of the 679 dances on the way, and the only item 79 of them lack
 - 2026-12-14 · **A16.2** is new (by a session). The free questions of a day are spent on what waits: 100 lessons watched a night and 60 dances asked for their steps, not 40 and 24
-- 2026-12-14 · **A16.1** is new (by a session). The writer is asked only about what is a dance and is not listed already: two cheap readers of the candidate's own article, before the writer
-- 2026-12-14 · **A16** is new (by a session). Content is added where the library is weakest: what each automation gives back for what it spends, read every night (the owner asked, 14 December)
-- 2026-12-14 · **D8.m2** changed: unknown → nothing. One clock for all: when the voice, the figure and the music come from different services, which one the others follow
-- 2026-12-14 · **D8.m1** changed: unknown → nothing. A common way for a voice, a figure and a world made by different companies to pass data to each other as it happens
-- 2026-12-14 · **N.open.40** is new (by what the machine counts). Open work 40: Content goes where the library is weakest
-- 2026-12-14 · **N.open.39** is new (by what the machine counts). Open work 39: The watch that calls the owner
-- 2026-12-14 · **N.rule.17** is new (by what the machine counts). The ledger's rule 17: A stage that ran is not a stage that gave something
-- 2026-12-14 · **N.rule.16** is new (by what the machine counts). The ledger's rule 16: The assistant keeps the watch and calls the owner to try; he is the first tester
-- 2026-12-14 · **N.hole.J19** is new (by what the machine counts). A film is shown and counted before anything has watched it.
-- 2026-12-14 · **N.hole.J18** is new (by what the machine counts). What is gathered and read by nothing.
-- 2026-12-14 · **N.hole.J17** is new (by what the machine counts). A dance with no fixed steps can never be ready.
-- 2026-12-14 · **N.hole.J16** is new (by what the machine counts). A search that failed was repeated unchanged, and why it failed was written nowhere.
-- 2026-12-14 · **N.hole.J15** is new (by what the machine counts). The writer was asked about what is not a dance.
-- 2026-12-14 · **N.hole.J14** is new (by what the machine counts). A stage that ran was counted as a stage that works.
-- 2026-12-14 · **N.stage.returns** is new (by what the machine counts). The night's stage: returns
-- 2026-12-14 · **N.stage.crossref** fell back: nightly → partial. The night's stage: crossref
-- 2026-12-14 · **N.stage.moves** fell back: nightly → partial. The night's stage: moves
-- 2026-12-14 · **N.stage.episodes** fell back: nightly → partial. The night's stage: episodes
-- 2026-12-14 · **N.stage.tempo** fell back: nightly → partial. The night's stage: tempo
-- 2026-12-14 · **N.stage.free_music** fell back: nightly → partial. The night's stage: free_music
-- 2026-12-14 · **N.stage.canon** fell back: nightly → partial. The night's stage: canon
-- 2026-12-14 · **N.stage.pedagogy** fell back: nightly → partial. The night's stage: pedagogy
-- 2026-12-14 · **N.stage.hero_qc** fell back: nightly → partial. The night's stage: hero_qc
-- 2026-12-14 · **N.stage.research** fell back: nightly → partial. The night's stage: research
-- 2026-12-14 · **N.hole.J13** is new (by what the machine counts). A run started by hand resets the watchdog's clock.
-- 2026-12-14 · **R5.1** is new (by a session). The healthiest interactive experience there has been (the owner, 13 December): the illusion of a friend beside you, used for the person's good and not to harvest their time
-- 2026-12-14 · **D1** moved up: paper → partial. The list of devices and what each can do today, kept current
-- 2026-12-14 · **W11.m1** changed: unknown → nothing. The walls and the furniture of the person's room known to the world, so that a person dancing does not meet them
-- 2026-12-14 · **W10.m1** changed: unknown → nothing. The size of the place a scene is built in, against the room a person has to dance in
-- 2026-12-14 · **L1.12.8.5** is new (by a session). The assistant says by itself whether the glasses work, from the list (L1.1); the owner is not asked to judge a device
-- 2026-12-14 · **L1.12.8.4** is new (by a session). Before he is called: what others who use the platform say of the experience, read and set against ours
-- 2026-12-14 · **L1.12.8.3** is new (by a session). What he says after trying is kept in his own words, against the parameters of the product and the steps of the visit
-- 2026-12-14 · **L1.12.8.2** is new (by a session). What he is handed on the day: BDF set up on that platform with the library behind it, and a short list of what to try
-- 2026-12-14 · **N.hole.J12** is new (by what the machine counts). Nobody says "now" when no session is open.
-- 2026-12-14 · **L1.12.8.1** is new (by a session). The watch that says 'now': by search, at every session, against the list of what a platform must be able to do (L1.1.1 to L1.1.11)
-- 2026-12-14 · **L1.12.8** moved up: nothing → paper. The trial: the assistant keeps watch; when a platform makes the experience possible it says so; the owner goes in, tries BDF there himself and says whether it is there (the owner, 13 December, 16:08: 'I am going to be the first tester')
-- 2026-12-14 · **L1.1.11** is new (by a session). From what age it may be worn. Read 13 December 2026: headsets from 10 with a parent's account, most devices from 13; no display glasses were found that allow a child
-- 2026-12-14 · **L1.1.10** is new (by a session). Two people in two places in one visit
-- 2026-12-14 · **L1.1.9** is new (by a session). Sold where the person lives, at a price a person pays. Read 13 December 2026: 1,099 to 2,195 dollars; the 70-degree pair in four countries, the 51-degree pair in three
-- 2026-12-14 · **L1.1.8** is new (by a session). Another company's agent may run on it, with the microphone and the camera. Read 13 December 2026: one maker opened its glasses to others' apps on 10 December and began giving web apps the camera and the microphone; a second system for glasses has a kit for developers; a third lets others build with outside models
-- 2026-12-14 · **L1.1.7** is new (by a session). It can be worn while dancing: its weight, its hold, its heat, how long a charge lasts. Read 13 December 2026: 95 to 138 grams; reviewers of the 51-degree pair say it is not worn all day
-- 2026-12-14 · **L1.1.6** is new (by a session). The person is seen standing up and stepping, by this device or by a second one. Read 13 December 2026: the platform that talks takes one picture a second from a camera, and the cameras of glasses look outward
-- 2026-12-14 · **L1.1.5** is new (by a session). Music heard in time with the figure
-- 2026-12-14 · **L1.1.4** is new (by a session). Places and scenes shown around the person as the talk goes. Read 13 December 2026: worlds made in real time exist as one company's experiment for its own subscribers in one country; no door for another company's product was found
-- 2026-12-14 · **L1.1.3** is new (by a session). The figure dances the dance that was asked for, in time
-- 2026-12-14 · **L1.1.2** is new (by a session). A figure at full height standing in the room, seen with both eyes. By geometry a figure of 1.75 metres needs about 45 degrees of height from two metres. Read 13 December 2026: see-through glasses of 51 and of 70 degrees are on sale, and a pair of 70 degrees that shows the room through cameras is set for spring 2027
-- 2026-12-14 · **L1.1.1** is new (by a session). Talk answered at the speed of talk, in the person's language, that can be interrupted and can speak first. Read 13 December 2026: a platform open to any developer answers in about four tenths of a second, in 70 languages, and can be interrupted; speaking first is a preview
-- 2026-12-14 · **D8.m2** is new (by the machine's proposal). One clock for all: when the voice, the figure and the music come from different services, which one the others follow
-- 2026-12-14 · **D8.m1** is new (by the machine's proposal). A common way for a voice, a figure and a world made by different companies to pass data to each other as it happens
-- 2026-12-14 · **W11.m2** is new (by the machine's proposal)
-- 2026-12-14 · **W11.m1** is new (by the machine's proposal). The walls and the furniture of the person's room known to the world, so that a person dancing does not meet them
 
 ## What the watch read outside (6 readings of studies; the newest first)
 
@@ -452,7 +655,7 @@ Each is one model's reading of one abstract, checked against it by a second mode
 - the window's platform, the project instructions saved there: read for this list; carried by N11.1. read on 13 December: it held the revision of 21 November; replaced the same day by the revision of 13 December
 - this chat, everything the owner wrote before 7 December: **never read for this list**; carried by X14. known through PRODUCT_VISION.md and the session's own summaries, not from the chat itself
 
-## What the owner said, and the lines that carry it (105)
+## What the owner said, and the lines that carry it (118)
 
 - 2026-11-11 · Active Profiles and human BDFs (the vision of 11 November) → A5, K9
 - 2026-11-11 · V01 Welcoming, conversational discovery → P2
@@ -559,6 +762,19 @@ Each is one model's reading of one abstract, checked against it by a second mode
 - 2026-12-13 · The launch is not when the best device exists nor when everyone has one. It is when there is a device on which the experience, tried, shows an interaction so satisfying that a person gives up passive apps: a dialogue that shows, teaches and takes them to places in the world through dance, music and culture, so responsive that it feels like travelling; it moves the person to say 'I want to dance', stand up, take a first step and a second, laugh, let go, and come to calm, pleasure and harmony. Less than that and it stays a niche. The parameters of the product: an experience, challenging, responsive, social, 'I really enjoy doing it'; better for me than computer games or passive watching → L1.12, L1.12.1, L1.12.2, L1.12.3, L1.12.4, L1.12.5, L1.12.6, L1.12.7, L1.12.8, L1.1, R14, R15, R16, R17
 - 2026-12-13 · He is the first tester. The assistant stays alert to which platforms make the experience possible and says 'now, let us go in and try'; he tries BDF there and says whether it is there. The assistant judges the glasses by itself and reads what others say of the experience before he is called. First things probably in 2027; enter when it is an experience he uses. The technology will make the illusion of a friend beside you; some will use it to harvest people's time; ours is to be the healthiest experience that ever existed in technology → L1.12.8, L1.12.8.1, L1.12.8.2, L1.12.8.3, L1.12.8.4, L1.12.8.5, L1.1, R5.1, T4, F9
 - 2026-12-14 · We have many research automations, but do they work well? Is content being added in the optimal way? What content is not being developed right? What content do we need to find so that the checklist works amazingly into a language? We are a content-based product. Find how to improve this process → A16, A16.1, A16.2, A16.3, A16.4, A16.5, A16.6, A16.7, A16.8
+- 2026-11-16 · The most advanced platform for teaching music in the world; the search engine for dance; the social tool that matches dancers around the world and shares screens; a robust augmented-reality product for dancing → M8, A17, K9, K2, W11
+- 2026-11-16 · The updates come in strong, and so do the monitoring and the filtering of them; the most extreme research, monitoring, evaluation and editing → A16, A16.9, N1, X1
+- 2026-11-17 · The depth of the mentor is in the ledgers and is built to be of actual use → T19, T12, O7.2
+- 2026-11-17 · Before an action that cannot be undone: certain that nothing breaks as a result → O14.23, O14.9
+- 2026-11-21 · The best feeling of ease and openness to learning; learning joined with movement; an activity with a side of study and a side of company → T21, T4, K11
+- 2026-11-21 · No shortcuts; every task named in the chat is worked; everything is saved where it is needed, since he opens no document; at the end it is said whether the whole is the best the present means allow; his other project on the window's platform is not to cost → X14, O5, O14.22, X10
+- 2026-11-21 · A failed run reaches him by mail: he is to be assured, in depth, that the tools work → N1, O14.16, A16
+- 2026-12-13 · The axis from simple moves to competition, by which parts of the body a dance sets working → V4.1, V4, P10
+- 2026-12-14 · The whole chat is read again, itemized in the checklist and compared with it → X14, X14.1, X14.2
+- 2026-12-14 · The connections are evaluated and developed; the weakest links are learned → X12, X10.5
+- 2026-12-14 · The tools that improve the list are grown; what is missing is found; no issue is discovered when it is too late → X10, L6, L6.1, X10.6
+- 2026-12-14 · The checklist is a shield from biased work: the biases are found and the list is fixed → X15, X15.1, X15.2, X15.3, X15.4, X15.5, X15.6, X15.7, X15.8, X15.9, X15.10, X15.11, X15.12, X15.13, X15.14, X15.15
+- 2026-12-14 · All elements, at the right time, are turned into BDF, fully functioning at the level desired → L7, L7.1, X10.7, L1.12
 
 ## The lines
 
@@ -566,16 +782,16 @@ Each is one model's reading of one abstract, checked against it by a second mode
 
 ### L. The launch: the stage at which we go to market
 
-The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps. *85 lines: 72 do not work, 12 in part, 1 work; 70 questions.*
+The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps. *90 lines: 77 do not work, 12 in part, 1 work; 74 questions.*
 
 - [ ] **L0** The product, as the owner defined it on 13 December: the best teacher, with the widest knowledge, able to fit its behaviour to each person, in a product people want to keep using — *nothing*
   - ? Each of the four is a claim about people. Nothing held is evidence for any of them with a real person.
   - with: L0.1, L0.2, L0.3, L0.4
   - [~] **L0.1** The best teacher — *partial*
     - ? Best by whose judgement? The mentor's system is drawn from teachers nobody has ranked by what their learners learned.
-    - with: T1, T2, T3, T4, T5, T6, T7, T8, T12, T9, T10, T11, T13, T14, T15, T16, T17, T18, T19, T20, V9, V10, V11, V17, E7
+    - with: T1, T2, T3, T4, T5, T6, T7, T8, T12, T9, T10, T11, T13, T14, T15, T16, T17, T18, T19, T20, V9, V10, V11, V17, E7, T21
   - [~] **L0.2** The widest knowledge — *partial*
-    - with: A1, A5, V3, M1, W1, X1, A0, A2, A3, A6, A7, A8, A9, A10, A11, A12, A13, A15, V4, V5, V6, V7, V8, V15, V16, V19, M2, M3, M4, M5, M8, M10, M11, W2, W3, W4, W5, W6, W7, W8, W10, W12, X2, X3, X5, X6, X7, X11, K7, A16
+    - with: A1, A5, V3, M1, W1, X1, A0, A2, A3, A6, A7, A8, A9, A10, A11, A12, A13, A15, V4, V5, V6, V7, V8, V15, V16, V19, M2, M3, M4, M5, M8, M10, M11, W2, W3, W4, W5, W6, W7, W8, W10, W12, X2, X3, X5, X6, X7, X11, K7, A16, A17
   - [ ] **L0.3** Its behaviour fitted to each person — *nothing*
     - with: P1, P2, P3, P4, P8, E5, P5, P6, P7, P9, P10, P11, P12, P13, E8, M9, V14, C2, T4, T8, R12, D9
   - [ ] **L0.4** People want to keep using it — *nothing*
@@ -694,7 +910,7 @@ The owner, 13 December: the stage that matters is the one where the experience i
     - with: O8, O9, O10, O16, K5
 - [x] **L10** The way of working until the launch: the owner's limits, his part, the window — *kept*
   - ? The limits are kept by being read. His part is not solved: on 13 December he said the answers still read as a show of work done.
-  - with: O5, O11, O12, O13, O14, O15, D5, X4, L2
+  - with: O5, O11, O12, O13, O14, O15, D5, X4, L2, X15
 - [ ] **L11** 'The product is the language' (the owner, 13 December): in the end the list's own words and ties are what the product is made from — *unknown*
   - ? His words. The session's reading: when every line has one meaning and every tie says what a line needs, the list is the description an AI reads in order to be BDF, and the files at the door are its first pages. He has not confirmed this reading.
   - ? What would make the list a language and not a pile: one meaning for each word (X11), a tie an agent can follow, and a way to say that a sentence in it is true. None of the three is defined.
@@ -738,17 +954,18 @@ The owner, 13 December: the stage that matters is the one where the experience i
 - [~] **L6** What takes months is started now: nothing of that kind is found on the day of launch — *partial*
   - ? The long-lead list was written on 2 December; it has not been re-read against this list.
   - with: F1, X1, F2, F3, F4, F7, F8, F9, F10, X8, X10, X12, X13, N12
-  - [ ] **L.months.1** What takes months: The knowledge of every dance. Running — *gap*; LEDGER.md, what takes months
-  - [ ] **L.months.2** What takes months: Teaching for a dance nobody filmed a lesson of: the ceiling. Not started. The next thing to build — *gap*; LEDGER.md, what takes months
-  - [ ] **L.months.3** What takes months: Proof: by cross-reference now, by the feedback of people who use it later — *gap*; LEDGER.md, what takes months
-  - [ ] **L.months.4** What takes months: Rights and permissions: nobody is approached — *gap*; LEDGER.md, what takes months
-  - [ ] **L.months.5** What takes months: Movement as data. Not known — *gap*; LEDGER.md, what takes months
-  - [ ] **L.months.6** What takes months: Clocks that cannot be turned back — *gap*; LEDGER.md, what takes months
-  - [ ] **L.months.7** What takes months: Music rights: worked on every night — *gap*; LEDGER.md, what takes months
-  - [ ] **L.months.8** What takes months: Clocks found on 7 December and not yet served — *gap*; LEDGER.md, what takes months
+  - [ ] **L6.1** The free questions are a clock: every reading over the whole library takes nights, and the readings not yet begun are not counted in nights — *nothing*
+    - ? The night asks about 950 of the 1,000 free questions of the cheap readers. Seventeen lines of the scene are made by nothing yet; each is a reading over some 1,300 dances.
+    - ? Which reading goes first is decided by which stage a session happened to build first, not by what the launch rests on.
+    - with: O4, A16.2, X10.5
+  - 11 lines counted by the machine (ledger): 11 do not work, 0 in part, 0 work. Those that do not: months 1; months 2; months 3; months 4; months 5; months 6; months 7; months 8; months 9; months 10; months 11.
 - [ ] **L7** The day of activation: every ready profile is given to the agent at once — *nothing*
   - ? Nothing says how a profile is given to an agent that does not exist yet. The small file per dance is a guess at it.
   - with: A10, D3, D2, D4, D8, N1, N4, N9, N10, N11, N13, N14, N15, N16, O4, O6, O7
+  - [ ] **L7.1** The order of the day of activation: which element is given to the agent first, and what each waits for — *nothing*
+    - ? The ties say what needs what. Nobody has laid them out as an order in time.
+    - ? A lesson can be given before a world can be shown, and a song named before a figure can dance. Whether a first stage with fewer elements is a launch is his decision (L2).
+    - with: L2, X10.5, L6
 - [ ] **L8** The nine release gates of the vision (section 7 of PRODUCT_VISION.md, written 11 November) — *unknown*
   - ? They speak of the quality of what is released. None says at which stage of the technology and of the market we launch. They were never measured against the library.
   - ? (the machine asks) How are conflicting evaluations between technical readiness and human review resolved across the nine gates?
@@ -859,7 +1076,7 @@ Every person is different: who is dancing, what for, in which body, mind and moo
 
 ### T. The mentor: how dancing is taught
 
-The DNA of BDF: the research into how the best teachers teach, and the conversation it holds. *206 lines: 43 do not work, 155 in part, 8 work; 15 questions.*
+The DNA of BDF: the research into how the best teachers teach, and the conversation it holds. *207 lines: 44 do not work, 155 in part, 8 work; 17 questions.*
 
 - [~] **T1** The crowd wisdom of the best teachers: lessons studied, practices drawn, the mavericks found — *partial*
   - with: R10
@@ -904,6 +1121,10 @@ The DNA of BDF: the research into how the best teachers teach, and the conversat
   - 112 lines counted by the machine (topic): 19 do not work, 93 in part, 0 work. Those that do not: adaptive tutors; call and response; human tutoring; learning in the first language; life skills that transfer; mentoring; mouth music for dancing; movement direction; music taught through movement; music with a part left out; non dancers learning to move; online dance learning; peer tutoring of movement; saying the cue oneself; self compassion; songs that time the work; teacher enthusiasm; the musical phrase; virtual coaches.
 - [ ] **T20** Dancing taught as a universal language (17 November) — *paper*
   - with: V3
+- [ ] **T21** Ease and openness to learning: what puts a person at ease before the first step; learning joined with movement; a side of study and a side of company (the owner, 21 November) — *unknown*
+  - ? The mentor's system holds what teachers answer to a learner's fear and what they believe about who can dance. Nobody has read it for what puts a person at ease.
+  - ? 'A side of study and a side of company': the list has the lesson and the community as two domains. Nothing says how one session holds both.
+  - with: T4, T5, R13, K11, P3
 - [~] **T3** The way of movement directors: why a body moves, not which step — *partial*
   - [~] **T3.1** The reason for a movement: why the body does it — *partial*
     - ? Looked for in every lesson since 30 November. How often it is found: not gone over.
@@ -948,7 +1169,7 @@ The DNA of BDF: the research into how the best teachers teach, and the conversat
 
 ### V. The movement: the dance itself
 
-What is danced: steps, counts, the map of movement, levels, roles, what goes wrong. *28 lines: 21 do not work, 6 in part, 1 work; 6 questions.*
+What is danced: steps, counts, the map of movement, levels, roles, what goes wrong. *29 lines: 22 do not work, 6 in part, 1 work; 7 questions.*
 
 - [ ] **V10** Improvising and dancing socially: how steps are joined, how a partner is led — *nothing*
   - with: V6
@@ -970,6 +1191,8 @@ What is danced: steps, counts, the map of movement, levels, roles, what goes wro
   - with: C5
 - [ ] **V3** The universal map: each step written as part of the body, action, direction, timing, effort — *nothing*
   - ? Which syntax do the makers of motion take? One paper names its own; not read in full.
+  - ? (the machine asks) How are effort and dynamic states measured consistently across very different cultural dances?
+  - ? (the machine asks) Which existing notation systems for movement are combined to form this universal map?
   - with: B2
   - [x] **E.board.units** Lesson units: steps with counts — *nightly*; the board: level 3; 465 lessons studied
   - [ ] **T.board.universal_map** A universal map for teaching movement: every step written in one vocabulary — *paper*; the board: level 1; asked by the owner on 7 December; on paper (the register, B0 and B1); waits for the cross-reference machine
@@ -982,6 +1205,9 @@ What is danced: steps, counts, the map of movement, levels, roles, what goes wro
   - [ ] **V.hole.B0** There is no universal map of movement. — *gap*; a named gap of the register (VULNERABILITIES.md, B0)
   - [ ] **V.hole.B1** There is no score of a step. — *gap*; a named gap of the register (VULNERABILITIES.md, B1)
 - [ ] **V4** The levels of a dance, from the first step to mastery — *nothing*
+  - [ ] **V4.1** The axis from simple moves to competition, by which parts of the body a dance sets working (the owner, 13 December) — *nothing*
+    - ? He gave it as one axis of what a person may ask for. The profiles hold no field for which parts of the body a dance works, and the levels of a dance are not written (V4).
+    - with: A11.9, P10, V14
 - [ ] **V5** The styles inside one dance (a salsa of Los Angeles, of Cuba, of Cali) — *unknown*
   - ? Never examined: is a style a dance of its own in the list, or a branch?
   - ? (the machine asks) Can an automated system reliably distinguish between two closely related regional styles without human experts?
@@ -1232,7 +1458,9 @@ How BDF perceives the person: movement, voice, state. *13 lines: 12 do not work,
   - [ ] **E.hole.I6** The glasses cannot see the dancer. — *gap*; a named gap of the register (VULNERABILITIES.md, I6)
 - [ ] **E3** From the sensors to 'you were late on three': the reader of movement, and where it runs — *nothing*
   - ? Which reader, on the device or elsewhere, at what delay? Nothing known.
-  - with: C3
+  - ? (the machine asks) How does the system distinguish between a slow movement and a late movement?
+  - ? (the machine asks) Where is the state stored so that it is readable within the required talk delay?
+  - with: C3, E1, E2
   - [ ] **E.board.feedback** Feedback on the learner's movement — *paper*; the board: level 1; no fact written
 - [ ] **E4** Hearing a person in a room where music plays: echo, interruption, a child's speech, every accent — *nothing*
   - with: T6
@@ -1388,7 +1616,7 @@ Why a bored person turns to BDF and not to short videos, and comes back. *26 lin
 
 ### X. Truth
 
-How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *77 lines: 55 do not work, 18 in part, 4 work; 23 questions.*
+How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing. *103 lines: 66 do not work, 33 in part, 4 work; 59 questions.*
 
 - [~] **X1** Nothing is put before a person on one witness (rule 12) — *partial*
   - [~] **X.board.by_rule** Cross-reference by rule: how teachers count, and how fast the music is — *partial*; the board: level 2; built 7 December (rule 12): 70 dances counted the same by two teachers; 16 tempos held by the research and a measure; the dissent is named
@@ -1421,6 +1649,17 @@ How anything said to a person is made true: witnesses, identity, sources, and th
     - [x] **X10.4.2** What made a tie hold is written only by a session — *kept*
     - [x] **X10.4.3** The machine's lines are adopted or thrown out only by a session — *kept*
     - [x] **X10.4.4** A first real run is read by eye only by a session — *kept*
+  - [~] **X10.5** The weakest links are read every night: the lines where nothing exists that the most of the launch rests on; the list's own nightly work goes to them first — *partial*
+    - ? The count follows the ties as sessions wrote them. A tie nobody wrote carries nothing: a line that everything needs and nobody tied is not found.
+    - ? It says where the most rests. It does not say what can be begun now with instruments that cost no money: a session says that.
+    - with: X12, L6
+  - [~] **X10.6** What only the owner can decide is kept as a list of its own, by age: put to him or never put — *partial*
+    - ? Six decisions are on it on 14 December; two were put to him. How many more sit inside the 279 questions on the lines, nobody has sorted.
+    - with: O5, L1.12
+  - [ ] **X10.7** The level desired is written: a measure of 'good enough' on every part of the product and every condition of the gate — *nothing*
+    - ? On 14 December two of eighteen carry one, both in his own words: the test of the gate (13 December) and 'many thousands of active profiles' (16 November). For the other sixteen nothing says when the work is good enough.
+    - ? Without a written level, work goes to what can be counted (X15.1), and nobody can say that an element functions 'at the level desired'.
+    - with: L1.12, L4, T12
   - [~] **O.board.checklist** The checklist: every element as one growing list, read first at every status update — *partial*; the board: level 2; written in one sitting by one model on 13 December; the machine refills its bound lines every night; most lines were never gone over one by one and 20 documents were not read for it
 - [ ] **X11** One meaning for each word of state across all files: held, ready, published, may be taught — *nothing*
   - ? The words are used in six files; nobody has compared their meanings.
@@ -1429,11 +1668,83 @@ How anything said to a person is made true: witnesses, identity, sources, and th
   - with: X10
 - [ ] **X13** The owner's own vision is questioned too: where it is incomplete, and where it will change — *paper*
   - with: X8
-- [ ] **X14** Everything said in the chat and every document is on this list — *paper*
-  - ? The early part of the chat is no longer in front of the session. The list rests on the record of his words written at the time (PRODUCT_VISION.md). A thing he said that was never written there is not here.
-  - ? The documents the machine can read are checked against the list every night. The documents it cannot (the project's notes, the window's own instructions) are not.
+- [~] **X14** Everything said in the chat and every document is on this list — *partial*
+  - ? On 14 December the chat itself was read again, every message of the owner: 59 messages, 3 of them documents he passed on. Eight things he said stood on no line; the oldest, 'the search engine for dance', for four weeks. They are W106 to W113.
+  - ? One entry of what he said is named by no message: W38 (teaching rules are never written by hand). Whether those are his words or a session's reading of them is not known.
+  - ? The documents the machine can read are checked against the list every night. What he pasted into the chat is held only as a session wrote it down at the time.
   - with: X10
+  - [~] **X14.1** The chat is kept as an index: every message of the owner, the day, what carries it, the day it was last compared with the list — *partial*
+    - ? The index is written by the session that reads the message. A message that is read wrongly is carried wrongly: a second reading after thirty days is the only guard.
+    - with: X13, O7
+  - [ ] **X14.2** What the assistant told him is not indexed: its answers, what it said it would do, the questions it put to him — *nothing*
+    - ? Only his side of the chat is on the list. A thing the assistant said it would do and did not do is found by nothing.
+    - ? The questions put to him are kept from 14 December (X10.6). The earlier ones were not gathered.
+    - with: O5, X10.6
   - [ ] **N.hole.J2** Most documents were never read against one list. — *gap*; a named gap of the register (VULNERABILITIES.md, J2)
+- [~] **X15** The shield: the leanings of the work, each named, with what measures it and what guards against it (the owner, 14 December) — *partial*
+  - ? Fifteen are named on 14 December. Nine are read every night from the records; six are a session's word, and a lean with no measure is one nobody will see return.
+  - ? All fifteen were found by the same model that leans. What it cannot see in itself is not here: the red team's answers from outside are the only other eye (X8.4).
+  - with: X10, X13, X8, X6
+  - [~] **X15.1** The work goes where something can be counted: the night feeds the domains that already stand, and the weakest almost not at all — *partial*
+    - ? On 14 December the night feeds 302 lines; 152 are in the mentor's domain, 23 in the eight domains where seven lines in ten do not work; in the launch and in the mentor's eyes and ears it feeds none.
+    - ? Much of the body, the eyes and the community waits for a technology. What can be gathered for them now, for nothing, was never listed.
+    - with: B1, E3, K1, R1, L6
+  - [~] **X15.2** The newest message gets the work: what he said earlier stands still — *partial*
+    - ? Of 118 things he said, 38 stand on lines where nothing exists on 14 December; among them the universal map of movement (7 December), the scene in which BDF offers a song (7 December), the intelligence picture (30 November).
+    - ? The guard is in the answer: a status update names the oldest that stands at nothing. Nothing makes a session do so.
+    - with: X14, O5
+  - [~] **X15.3** The builder grades its own work: a state above 'paper' written by a session, with nothing named that shows it — *partial*
+    - ? 98 lines stand so on 14 December, the owner's limits among them: 'kept' says a session read the limit, not that a record shows it kept.
+    - ? From 14 December a line added by hand that is said to work carries what shows it, and the suite refuses one that does not. The 98 older ones wait for a session.
+    - ? On 14 December a search of the files found the name of his other project in six older files, where the sessions' own rule says it is never written. Nothing had looked. The name is taken out of the files; the history of a public repository keeps it.
+    - with: X2, X10.4.1, O14
+  - [~] **X15.4** A title in place of what was said: the list kept a short heading for each message, and what the heading left out stood on no line — *partial*
+    - ? Found on 14 December by reading the chat again: eight things, the oldest four weeks old.
+    - ? A session writes the index. A second session reading the same message may read it otherwise: the comparison after thirty days is that second reading.
+    - with: X14, X13
+  - [~] **X15.5** The oldest definition steers: 'ready' is the line of 17 November, and the night's budgets follow what that line lacks; the product was defined on 13 December — *partial*
+    - ? On 14 December 182 dances stand on the line. By the drill of 13 December, which asks what BDF needs in the scene, none of the 174 it read answers every line it counts; the one in the middle lacks 13 of 23, and 17 more lines are made by nothing.
+    - ? Nothing turns the night toward the scene: the budgets in the workflow are set by hand from the old line.
+    - with: A5, L0, A16.2
+  - [~] **X15.6** The library leans to where lessons are filmed and written in English — *partial*
+    - ? Of the dances that may be taught, 7 in 100 of Africa's and 9 in 100 of Asia's stand on the line, against 21 in 100 of North America's and 22 in 100 of Latin America's (14 December).
+    - ? The film search asks in the dance's own language since 14 December. The search for lessons, the encyclopedia read and the judges' own knowledge were never measured for the same lean.
+    - ? A dance of a people with no filmed lesson can stand on the line only through written descriptions (A8), which nothing reads.
+    - with: A5, L1.13, A7, A8, C7
+  - [~] **X15.7** No finish line: where no level is written, the work is measured by what was built — *partial*
+    - ? Two of the eighteen parts and conditions carry a written measure on 14 December (X10.7).
+    - with: X10.7, L1.12
+  - [~] **X15.8** Not asking: he is asked only when the work cannot go on, so a decision that is his is taken by a session's reading and stands as if it were his — *partial*
+    - ? The conditions of the launch gate were first written as 'the session's reading of the owner's words, not his'. Six decisions of his wait on 14 December; four were never put to him.
+    - with: O5, X10.6, X13
+  - [~] **X15.9** A new instrument for every question: each message was answered by building a stage, and what the stage gave back was read only when a browser was open — *partial*
+    - ? 38 stages run every night. On 14 December nine of the eleven automations measured gave little for what they spent, and each had reported no error for weeks (rule 17).
+    - with: A16, X8.5, N1
+  - [ ] **X15.10** Two readers of one family agree with each other: their agreement is counted as two witnesses — *paper*
+    - ? The screen of new names, the reading of a film's words and the list's own nightly work each rest on two small models of one provider. A control that is false by construction guards the form of the answer, not a mistake both share (X6).
+    - ? No measure: nothing counts how often the two agree on something a session then found wrong.
+    - with: X6, X1, X10.2
+  - [ ] **X15.11** Popularity stands in for worth: lessons and films are found by what the platform ranks and by likes — *nothing*
+    - ? He asked for the maverick teachers. A teacher few people watch is found by nothing here.
+    - ? No measure.
+    - with: T1, A9, K7
+  - [ ] **X15.12** What is free to read is read: the watch reads studies because they cost nothing, not because they answer its question — *paper*
+    - ? Of the watch's eleven subjects none is answered by a search of the web; a session with a search is the only reader of the market and the devices (rule 16).
+    - with: F8, F8.1, F6
+  - [~] **X15.13** The list rewards its own growth: an update must add lines, and lines added are counted beside lines that began to work as if they were one kind of progress — *partial*
+    - ? In the seven days to 14 December 84 lines were added and 16 rose. The records must also stay short enough to read (N10): nothing settles the two.
+    - with: X10, N10
+  - [ ] **X15.14** The answer that reassures: a report of work done reads as the whole being in hand — *paper*
+    - ? Rule 14 fixes the form of an answer. Nothing reads the answers afterwards against the form: the owner is the only check, and he said so three times.
+    - with: O5, X14.2
+  - [ ] **X15.15** One reader of his words: everything he said was read by one model in one chat, and he asked not to be taken at his word only — *paper*
+    - ? What he passes on from another model is taken as a candidate (X8.4). Nothing brings a second reader to his own messages.
+    - with: X13, X8.4
+  - [ ] **X.hole.J20** A title in place of what was said. — *gap*; a named gap of the register (VULNERABILITIES.md, J20)
+  - [ ] **X.hole.J21** 'Ready' is the oldest definition. — *gap*; a named gap of the register (VULNERABILITIES.md, J21)
+  - [ ] **X.hole.J22** The library leans to where lessons are filmed and written in English. — *gap*; a named gap of the register (VULNERABILITIES.md, J22)
+  - [ ] **X.hole.J23** States on the word of a session. — *gap*; a named gap of the register (VULNERABILITIES.md, J23)
+  - [ ] **X.hole.J24** Nothing says what is good enough. — *gap*; a named gap of the register (VULNERABILITIES.md, J24)
 - [~] **X2** A witness must be able to say no (H5) — *partial*
   - ? Only the tempo was checked so. Which other 'held' in the library could not have been refused?
   - [ ] **X.hole.H4** A tool that asks a catalogue is tried on the live catalogue before its first run, and its answers are read — *gap*; a named gap of the register (VULNERABILITIES.md, H4)
@@ -1482,10 +1793,15 @@ How anything said to a person is made true: witnesses, identity, sources, and th
 
 ### C. Care and law
 
-Children, health, privacy, rights, the peoples the dances belong to. *22 lines: 15 do not work, 5 in part, 2 work; 3 questions.*
+Children, health, privacy, rights, the peoples the dances belong to. *25 lines: 18 do not work, 5 in part, 2 work; 3 questions.*
 
 - [ ] **C1** Children and machines that befriend: the law of each place, a parent's tools, the age assured — *nothing*
-  - with: P4
+  - ? (the machine asks) How does the system ensure a parent's approval cannot be easily bypassed by a child?
+  - ? (the machine asks) What specific local laws dictate machine friendship restrictions in the first launch countries?
+  - with: P4, K5
+  - [ ] **C1.m1** A reliable way to verify the user's age before access is granted. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-14; no session has looked at it
+  - [ ] **C1.m2** Tools for parents to grant, monitor, and revoke permission for the child. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-14; no session has looked at it
+  - [ ] **C1.m3** Clear guidelines on what data concerning a child may leave the device. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-14; no session has looked at it
   - [ ] **P.board.protection** Protections for children — *paper*; the board: level 1; no fact written
   - [ ] **C.hole.E4** Children and the camera — *gap*; a named gap of the register (VULNERABILITIES.md, E4)
   - [ ] **C.hole.I4** A friend for a child is a regulated thing. — *gap*; a named gap of the register (VULNERABILITIES.md, I4)
@@ -1507,7 +1823,7 @@ Children, health, privacy, rights, the peoples the dances belong to. *22 lines: 
 - [~] **C4** The rights in music: recordings, compositions, what a maker's terms allow — *partial*
   - [~] **W.board.music_rights** Music rights: the rules — *partial*; the board: level 2; three doors, each measured: a place to hear the real recording (152 dances); free recordings looked for every night from 2 December, candidates until read; our own practice music not now
 - [ ] **C5** The rights in a choreography — *nothing*
-  - with: V19
+  - with: V19, C7, K6
   - [ ] **K.board.credits** Credits and permissions — *paper*; the board: level 1; no fact written
   - [ ] **C.hole.I5** A viral dance or a film routine may be owned. — *gap*; a named gap of the register (VULNERABILITIES.md, I5)
 - [~] **C6** The rights in films and pictures: a film only through its platform's player — *partial*
@@ -1521,7 +1837,7 @@ Children, health, privacy, rights, the peoples the dances belong to. *22 lines: 
 
 ### O. Money and organisation
 
-Grants and no investors, costs, continuity, the handover from one AI to the next. *46 lines: 12 do not work, 7 in part, 27 work; 13 questions.*
+Grants and no investors, costs, continuity, the handover from one AI to the next. *48 lines: 14 do not work, 7 in part, 27 work; 14 questions.*
 
 - [ ] **O1** Grants: which funders, and the proof each asks for — *nothing*
   - [ ] **O.hole.I12** Grants need proof, and nobody has asked which. — *gap*; a named gap of the register (VULNERABILITIES.md, I12)
@@ -1558,6 +1874,9 @@ Grants and no investors, costs, continuity, the handover from one AI to the next
   - [x] **O14.20** Teaching rules are never written by hand — *kept*
   - [x] **O14.21** No prototype is shown to him — *kept*
   - [x] **O14.22** The owner's other project on the window's platform costs nothing: its jobs stay paused — *kept*
+  - [ ] **O14.23** Before an action that cannot be undone, it is certain that nothing breaks as a result (the owner, 17 November) — *paper*
+    - ? Nothing shows a limit of this kind kept: the limits beside it stand at 'kept' on a session's word (X15.3).
+  - [ ] **O14.m1** A strict policy blocking spending unless explicit credentials and model allowances are granted. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-14; no session has looked at it; from the red team's COST_AND_CONTINUITY.md
 - [ ] **O15** So complete that nobody thinks it is easy to copy (30 November) — *paper*
   - ? The whole library is in a public repository: anyone may copy the files today. What is hard to copy is then the machine that keeps it true. Is that enough? Not thought through.
   - with: W7.1, D3
@@ -1596,7 +1915,7 @@ Grants and no investors, costs, continuity, the handover from one AI to the next
 
 ### N. The machine
 
-The nightly work, its engines, its window, its records. *144 lines: 92 do not work, 22 in part, 30 work; 18 questions.*
+The nightly work, its engines, its window, its records. *148 lines: 96 do not work, 22 in part, 30 work; 18 questions.*
 
 - [~] **N1** The night runs by itself; a failure is seen and said — *partial*
   - [~] **N1.1** The record of runs holds real runs and nothing else — *partial*
@@ -1612,6 +1931,7 @@ The nightly work, its engines, its window, its records. *144 lines: 92 do not wo
     - ? The first proof either way comes about 11 February 2027, sixty days after the last change made by a person. If the schedules stop, the night, the crawl, the weekly e-mail and the watchdog itself all stop together, and nothing is left running to say so. GitHub writes to the owner before it switches a schedule off.
     - with: X10.4, O7
     - [ ] **N.hole.J11** GitHub switches a public repository's schedules off after 60 days with no activity. — *gap*; a named gap of the register (VULNERABILITIES.md, J11)
+  - [ ] **N1.m1** Failure visibility rules ensuring daily stage exceptions return nonzero and are not falsely reported as success. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-14; no session has looked at it; from the red team's COST_AND_CONTINUITY.md
   - [x] **F.board.watchdog** A watchdog for failed runs — *nightly*; the board: level 3; no fact written
   - [x] **O.board.nightly** Runs every night alone — *nightly*; the board: level 3; no fact written
   - [x] **O.board.tests** Tests before every run — *nightly*; the board: level 3; 243
@@ -1626,6 +1946,7 @@ The nightly work, its engines, its window, its records. *144 lines: 92 do not wo
 - [ ] **N10** The records stay short enough to be read — *nothing*
   - ? Nothing limits them; they only grow.
   - with: O7, X10
+  - [ ] **N10.m1** Database growth suppression ensuring unchanged producer updates are measured and suppressed. — *unknown*; proposed by gemini-3.5-flash-lite, confirmed by gemini-3.1-flash-lite, 2026-12-14; no session has looked at it; from the red team's COST_AND_CONTINUITY.md
   - [ ] **N.hole.J7** Nothing limits what a new session has to read before it can think. — *gap*; a named gap of the register (VULNERABILITIES.md, J7)
 - [~] **N11** This list is seen on every platform: the repository, the project's notes, the site — *partial*
   - ? It is in the repository, in the project's notes on the assistant's platform (a short copy), and named in the window's saved instructions since 13 December. The site does not show it: that needs a prepared batch and credits.
@@ -1641,7 +1962,7 @@ The nightly work, its engines, its window, its records. *144 lines: 92 do not wo
   - [ ] **N.board.board_on_site** This board on the site — *nothing*; the board: level 0; no fact written
 - [ ] **N12** The open work written in the ledger (36 items) is tied to the lines of this list — *nothing*
   - ? Not tied yet: the ledger's items and this list are two lists.
-  - 40 lines counted by the machine (ledger): 40 do not work, 0 in part, 0 work. Those that do not: open 1; open 2; open 3; open 4; open 5; open 6; open 7; open 8; open 9; open 10; open 11; open 12; open 13; open 14; open 15; open 16; open 17; open 18; open 19; open 20; open 21; open 22; open 23; open 24; open 25; open 26; open 27; open 28; open 29; open 30; open 31; open 32; open 33; open 34; open 35; open 36; open 37; open 38; open 39; open 40.
+  - 41 lines counted by the machine (ledger): 41 do not work, 0 in part, 0 work. Those that do not: open 1; open 2; open 3; open 4; open 5; open 6; open 7; open 8; open 9; open 10; open 11; open 12; open 13; open 14; open 15; open 16; open 17; open 18; open 19; open 20; open 21; open 22; open 23; open 24; open 25; open 26; open 27; open 28; open 29; open 30; open 31; open 32; open 33; open 34; open 35; open 36; open 37; open 38; open 39; open 40; open 41.
 - [~] **N13** The board of every pillar and element is gone over in every session — *partial*
   - ? The board and this list hold the same elements twice.
   - with: X10
@@ -1652,7 +1973,7 @@ The nightly work, its engines, its window, its records. *144 lines: 92 do not wo
   - [ ] **N.hole.J6** The board's own dated notes had lapsed. — *gap*; a named gap of the register (VULNERABILITIES.md, J6)
 - [~] **N14** Each standing rule of the ledger is kept — *partial*
   - ? Nobody checks the rules one by one.
-  - 17 lines counted by the machine (ledger): 17 do not work, 0 in part, 0 work. Those that do not: rule 1; rule 2; rule 3; rule 4; rule 5; rule 6; rule 7; rule 8; rule 9; rule 10; rule 11; rule 12; rule 13; rule 14; rule 15; rule 16; rule 17.
+  - 18 lines counted by the machine (ledger): 18 do not work, 0 in part, 0 work. Those that do not: rule 1; rule 2; rule 3; rule 4; rule 5; rule 6; rule 7; rule 8; rule 9; rule 10; rule 11; rule 12; rule 13; rule 14; rule 15; rule 16; rule 17; rule 18.
 - [~] **N15** The workflows that run by themselves — *partial*
   - with: N1
   - [ ] **N.hole.J5** The record knew five workflows; there are thirteen. — *gap*; a named gap of the register (VULNERABILITIES.md, J5)
@@ -1738,7 +2059,7 @@ Where the technology, the market, the science and the law are going; forecasts t
 
 ### A. The library
 
-Every dance of the world: listed, researched, published, ready. *81 lines: 33 do not work, 34 in part, 14 work; 46 questions.*
+Every dance of the world: listed, researched, published, ready. *89 lines: 41 do not work, 34 in part, 14 work; 55 questions.*
 
 - [ ] **A0** What developing a dance means: the road it travels and the seven fronts that never close — *paper*
   - [~] **F.board.never_ends** What never ends: seven fronts, each with a meter — *partial*; the board: level 2; written 7 December at the head of the register; five of the seven meters run every night, two are not built
@@ -1845,6 +2166,31 @@ Every dance of the world: listed, researched, published, ready. *81 lines: 33 do
     - ? For 400 of the 520 the catalogue has no tag by the dance's name. The name of the music stands in some dances' own profiles; nothing reads it out and asks the catalogue by it.
     - ? A tempo is measured for 128 of 593 recordings found; 6 of 1,111 episode packs are complete, and the gaps named most are a recording to listen to (938) and a tempo (898).
     - with: M11
+  - [ ] **A16.9** What is written is gone back to, not only added to: evaluation and editing (the owner, 16 November) — *nothing*
+    - ? A measure that disagrees with a profile's text (a tempo, a country, a step) is held beside the text in another file. The text is not corrected. Which of the two does BDF read on the day?
+    - ? The research goes again over listed dances with older profiles. Nothing chooses them by what a witness found wrong in them.
+    - with: X1, A2, X11, A10
+- [ ] **A17** The search engine for dance (the owner, 16 November): any dance found from what a person has: a name in any language, a piece of music, a place, a need, a movement seen — *nothing*
+  - ? He named it in the first message of the chat, beside the teaching platform and the social tool. It stood on no line for four weeks: the list kept a title of that message, not the message (X15.4).
+  - ? The parts exist apart: names and aliases in the door's index, needs in person.json, places in near.json. Nothing joins them into one answer to one question, and nothing was built to be asked.
+  - with: A6, P1, W1, M1, D3, R1
+  - [ ] **A17.1** Found by a name in any language, or a name written wrongly — *unknown*
+    - ? The index holds aliases. Whether a name typed in another script or misspelt finds its dance was never tried.
+    - with: A6
+  - [ ] **A17.2** Found by music: a person hears a song and asks what is danced to it — *nothing*
+    - ? A song is held for 45 of 580 dances asked, under the dance's name and not the music's own (A16.8).
+    - with: M1, M11, P11
+  - [ ] **A17.3** Found by a movement seen: a short film, or a step shown to BDF — *nothing*
+    - ? This is the map of movement again (V3): without one word for one movement, a movement cannot be looked up.
+    - with: V3, E3, A11.3
+  - [ ] **A17.4** Found by a place or a people — *unknown*
+    - ? The country of every dance has one witness (W1); 31 dances have no country written.
+    - with: W1
+  - [ ] **A17.5** Found by a need: an occasion, a mood, a body, an age — *unknown*
+    - ? The map of needs is counted every night (P1); nobody has asked it a question as a person would.
+    - with: P1, P2
+  - [ ] **A17.6** Asked in talk: BDF answers 'what is that dance where...' from the library — *nothing*
+    - with: P2, D3, A10
 - [~] **A2** Dances researched — *partial*
   - with: A1
   - [x] **A.board.published** Full profiles published — *nightly*; the board: level 3; 961

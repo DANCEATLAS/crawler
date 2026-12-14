@@ -13,15 +13,15 @@
    "day": "2026-12-13"
   },
   {
-   "lines": 1035,
-   "by_hand": 421,
-   "by_the_machine": 0,
-   "questions": 279,
-   "questions_by_the_machine": 17,
-   "ties": 600,
-   "hold": 7,
-   "do_not_fit": 27,
-   "the_owner_said": 105,
+   "lines": 1085,
+   "by_hand": 455,
+   "by_the_machine": 6,
+   "questions": 332,
+   "questions_by_the_machine": 23,
+   "ties": 706,
+   "hold": 12,
+   "do_not_fit": 35,
+   "the_owner_said": 118,
    "day": "2026-12-14"
   }
  ],
@@ -963,7 +963,7 @@
   "X3": "nothing",
   "X4": "nothing",
   "X13": "paper",
-  "X14": "paper",
+  "X14": "partial",
   "O14": "kept",
   "O15": "paper",
   "O16": "paper",
@@ -1060,7 +1060,57 @@
   "N.workflow.weekly_report": "unknown",
   "L1.14": "nothing",
   "L10": "kept",
-  "L11": "unknown"
+  "L11": "unknown",
+  "A17": "nothing",
+  "A17.1": "unknown",
+  "A17.2": "nothing",
+  "A17.3": "nothing",
+  "A17.4": "unknown",
+  "A17.5": "unknown",
+  "A17.6": "nothing",
+  "A16.9": "nothing",
+  "O14.23": "paper",
+  "T21": "unknown",
+  "V4.1": "nothing",
+  "X14.1": "partial",
+  "X14.2": "nothing",
+  "X10.5": "partial",
+  "X10.6": "partial",
+  "X10.7": "nothing",
+  "L6.1": "nothing",
+  "L7.1": "nothing",
+  "X15": "partial",
+  "X15.1": "partial",
+  "X15.2": "partial",
+  "X15.3": "partial",
+  "X15.4": "partial",
+  "X15.5": "partial",
+  "X15.6": "partial",
+  "X15.7": "partial",
+  "X15.8": "partial",
+  "X15.9": "partial",
+  "X15.10": "paper",
+  "X15.11": "nothing",
+  "X15.12": "paper",
+  "X15.13": "partial",
+  "X15.14": "paper",
+  "X15.15": "paper",
+  "L.months.9": "gap",
+  "L.months.10": "gap",
+  "L.months.11": "gap",
+  "X.hole.J20": "gap",
+  "X.hole.J21": "gap",
+  "X.hole.J22": "gap",
+  "X.hole.J23": "gap",
+  "X.hole.J24": "gap",
+  "N.rule.18": "unknown",
+  "N.open.41": "gap",
+  "C1.m1": "unknown",
+  "C1.m2": "unknown",
+  "C1.m3": "unknown",
+  "O14.m1": "unknown",
+  "N1.m1": "unknown",
+  "N10.m1": "unknown"
  },
  "moved": [
   {
@@ -1958,6 +2008,363 @@
    "id": "W11.m2",
    "how": "gone",
    "from": "unknown"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X14",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A17",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A17.1",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A17.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A17.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A17.4",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A17.5",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A17.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.9",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "O14.23",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "T21",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "V4.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X14.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X14.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X10.5",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X10.6",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X10.7",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L6.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L7.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.2",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.3",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.4",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.5",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.6",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.7",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.8",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.9",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.10",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.11",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.12",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.13",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.14",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X15.15",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L.months.9",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L.months.10",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L.months.11",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X.hole.J20",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X.hole.J21",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X.hole.J22",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X.hole.J23",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X.hole.J24",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.rule.18",
+   "how": "new",
+   "to": "unknown",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.open.41",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "C1.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "C1.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "C1.m3",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "O14.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N1.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N10.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

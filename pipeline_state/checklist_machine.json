@@ -170,7 +170,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "thrown_out": "2026-12-14"
   },
   {
    "id": "W11.m1",
@@ -192,7 +193,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "thrown_out": "2026-12-14"
   },
   {
    "id": "D8.m1",
@@ -215,6 +217,75 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-14"
+  },
+  {
+   "id": "C1.m1",
+   "parent": "C1",
+   "text": "A reliable way to verify the user's age before access is granted.",
+   "why": "The law and safety rules require knowing a child's age before any interaction begins.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "C1.m2",
+   "parent": "C1",
+   "text": "Tools for parents to grant, monitor, and revoke permission for the child.",
+   "why": "Children cannot legally or safely use machine companions without explicit parental oversight.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "C1.m3",
+   "parent": "C1",
+   "text": "Clear guidelines on what data concerning a child may leave the device.",
+   "why": "Privacy laws for minors are strict and demand absolute protection of their voice and image.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "O14.m1",
+   "parent": "O14",
+   "text": "A strict policy blocking spending unless explicit credentials and model allowances are granted.",
+   "why": "The document specifies that credentials alone never permit spending and outlines strict automated blocking of calls when disabled.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14",
+   "from": "COST_AND_CONTINUITY.md"
+  },
+  {
+   "id": "N1.m1",
+   "parent": "N1",
+   "text": "Failure visibility rules ensuring daily stage exceptions return nonzero and are not falsely reported as success.",
+   "why": "The text requires daily stage exceptions and failures to be visible rather than reported as success.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14",
+   "from": "COST_AND_CONTINUITY.md"
+  },
+  {
+   "id": "N10.m1",
+   "parent": "N10",
+   "text": "Database growth suppression ensuring unchanged producer updates are measured and suppressed.",
+   "why": "The document details fixing audit history bloat by suppressing unchanged producer updates without purging history.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14",
+   "from": "COST_AND_CONTINUITY.md"
   }
  ],
  "ties": [
@@ -342,6 +413,71 @@
    ],
    "kind": "needs",
    "why": "The world requires a defined place as a scene before it joins the room.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "between": [
+    "C1",
+    "K5"
+   ],
+   "kind": "needs",
+   "why": "Safety between people and protection of minors require established community moderation standards.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "between": [
+    "E3",
+    "E1"
+   ],
+   "kind": "needs",
+   "why": "The movement reader depends entirely on what the cameras and device sensors actually capture.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "between": [
+    "E3",
+    "E2"
+   ],
+   "kind": "needs",
+   "why": "Knowing what must be checked for a step to count as done is required to generate timing feedback.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "between": [
+    "C5",
+    "C7"
+   ],
+   "kind": "needs",
+   "why": "Certain dances are protected by community or cultural law that supersedes standard copyright.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "between": [
+    "C5",
+    "K6"
+   ],
+   "kind": "needs",
+   "why": "The community to whom the dance belongs must be identified and consulted regarding its rights.",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -497,6 +633,60 @@
   {
    "line": "D8",
    "asks": "Who takes responsibility when one of the combined platform services goes down during a lesson?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "C1",
+   "asks": "How does the system ensure a parent's approval cannot be easily bypassed by a child?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "C1",
+   "asks": "What specific local laws dictate machine friendship restrictions in the first launch countries?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "E3",
+   "asks": "How does the system distinguish between a slow movement and a late movement?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "E3",
+   "asks": "Where is the state stored so that it is readable within the required talk delay?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "V3",
+   "asks": "How are effort and dynamic states measured consistently across very different cultural dances?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "V3",
+   "asks": "Which existing notation systems for movement are combined to form this universal map?",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -849,6 +1039,56 @@
    "line": "C12",
    "what": "A tie: C12 (What the library owes its sources: the encyclopedia's licence asks for credit an) cannot work without X7 (Every statement a learner acts on carries a grade from the sources that hold it )",
    "said": "C12 and X7 do not have a hard dependency for launch.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-14"
+  },
+  {
+   "line": "C1",
+   "what": "A tie: C1 (Children and machines that befriend: the law of each place, a parent's tools, th) cannot work without C5 (The rights in a choreography)",
+   "said": "C1 and C5 do not have a direct functional dependency for the launch.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-14"
+  },
+  {
+   "line": "E3",
+   "what": "A live coordinate stream from camera or device sensors into the state.",
+   "said": "already on the list as E3. This is a technical implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-14"
+  },
+  {
+   "line": "E3",
+   "what": "A rule for matching incoming joint positions against the timing of the music beat.",
+   "said": "already on the list as E2. This is a rule for matching, which is a task or logic, not a part.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-14"
+  },
+  {
+   "line": "V3",
+   "what": "The five dimensions of the universal map defined for every dance in the library.",
+   "said": "already on the list as T.board.universal_map. This restates the purpose of the universal map already defined in the index.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-14"
+  },
+  {
+   "line": "D4",
+   "what": "Independent backup restoration and external research service dependency verifications.",
+   "said": "already on the list as D4. This is a restatement of D4.",
    "by": {
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
@@ -1352,6 +1592,122 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-14",
+   "visited": [
+    {
+     "line": "C1",
+     "how": "gone over",
+     "needed": [
+      "Age verification mechanism",
+      "Parental consent and control tools",
+      "Legal compliance rules per jurisdiction",
+      "Data privacy safeguards for minors",
+      "Safe interaction boundaries with machine companions",
+      "Guardian oversight and moderation tools"
+     ],
+     "returned": {
+      "children": 3,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 7
+    },
+    {
+     "line": "E3",
+     "how": "gone over",
+     "needed": [
+      "A running state that receives joint coordinates from the device sensors",
+      "A threshold for error in time and distance that defines a late move",
+      "A known delay between the physical movement and the feedback word spoken",
+      "A way to handle missing sensor data when a limb is hidden",
+      "A record of the expected timing for each step in the active dance",
+      "A test that proves the movement reader works with real human bodies"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 6
+    },
+    {
+     "line": "C5",
+     "how": "gone over",
+     "needed": [
+      "Written permission or licence from the copyright holder",
+      "Proof of authorship or public domain status for the dance",
+      "A record of who holds the exclusive or non-exclusive rights",
+      "Terms of use governing performance, teaching, and digital adaptation",
+      "Verification that no conflicting regional claims restrict teaching",
+      "A clear register linking each choreography to its legal status"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 2
+    },
+    {
+     "line": "V3",
+     "how": "gone over",
+     "needed": [
+      "A standard way to write any movement so all dances use it",
+      "Body parts, actions, and directions named in one shared vocabulary",
+      "Timing and effort recorded for every single step of every dance",
+      "How steps connect across different styles without losing their meaning",
+      "A description of movement that computers and teachers read the same way",
+      "Every dance translated into the same universal map format"
+     ],
+     "returned": {
+      "children": 1,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 3
+    }
+   ],
+   "documents": [
+    {
+     "document": "COST_AND_CONTINUITY.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Free tier usage limits for AI model requests",
+      "Pipeline spending policies that block automatic charges",
+      "Retention of existing research profiles during failed refreshes",
+      "Audit log size management for unchanged database rows",
+      "Viral trend truthfulness with an explicit insufficient-data state",
+      "Durable provider acceptance and fallback receipts for delivery",
+      "Independent continuity via portable Git history and public evidence",
+      "Owner communication standards with clear categorization and action levels"
+     ],
+     "returned": 4,
+     "offered": 4
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R8",
+     "how": "known"
+    },
+    {
+     "candidate": "R9",
+     "how": "known"
+    }
+   ],
+   "proposed": 22,
+   "confirmed": 17,
+   "refused": 5,
+   "control_failed": 0,
+   "new_lines": 6,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -1366,7 +1722,11 @@
   "W10": "2026-12-14",
   "W11": "2026-12-14",
   "C12": "2026-12-14",
-  "D8": "2026-12-14"
+  "D8": "2026-12-14",
+  "C1": "2026-12-14",
+  "E3": "2026-12-14",
+  "C5": "2026-12-14",
+  "V3": "2026-12-14"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -1381,6 +1741,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-13",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "COST_AND_CONTINUITY.md": {
+   "mark": "eac0a0db3097",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-14",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -1433,17 +1800,31 @@
    "on": "2026-12-14",
    "why": "",
    "as": "L1.10"
+  },
+  "R8": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-14",
+   "why": "E7 covers when to speak during a move, which includes timing for pauses or starts.",
+   "as": "E7"
+  },
+  "R9": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-14",
+   "why": "P4 already covers ages, what the body can do, and what is safe for each age group.",
+   "as": "P4"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 83,
-   "refused": 35,
-   "confirmed": 46,
-   "thrown_out_by_a_session": 5
+   "proposed": 105,
+   "refused": 40,
+   "confirmed": 63,
+   "thrown_out_by_a_session": 7
   },
   "gemini-3.1-flash-lite": {
-   "checked": 81,
+   "checked": 103,
    "failed_the_control": 1
   }
  },
