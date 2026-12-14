@@ -1,4 +1,4 @@
-# Next work — 2026-12-07
+# Next work — 2026-12-14
 
 Read LEDGER.md first: it is short and current. Open the long documents only for the section a task needs. Continue independently within existing limits.
 
@@ -6,15 +6,15 @@ Read LEDGER.md first: it is short and current. Open the long documents only for 
 
 - Find and study more lessons: steps with counts are what most profiles still lack.
 - Find out why the viral search brings nothing, and repair it.
-- Read the first run on the real catalogue. Then take the recordings that matter from each dance's sources.
+- Keep the rest of what was measured on real recordings (chords); the instruments credited on recordings; the dance's own calls; what those who know say. Then the first nights of the style's songs and beats, read.
 
 ## Specific research gaps
 
-- a verified recording to listen to: 821 pages — a recording title the composer can verify in MusicBrainz (an album or single named in a source).
-- tempo (bpm): 798 pages — a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json.
-- licensed reference footage: 646 pages — a Commons video or an Internet Archive film naming the dance in its title.
-- licensed images (3 needed): 640 pages — a Wikimedia Commons category or file link in an editor note.
-- meter: 584 pages — a source that states the time signature.
+- a verified recording to listen to: 957 pages — a recording title the composer can verify in MusicBrainz (an album or single named in a source).
+- tempo (bpm): 912 pages — a source that states the tempo — a teacher's page or a music reference, added via pipeline_state/sources_extra.json.
+- licensed reference footage: 750 pages — a Commons video or an Internet Archive film naming the dance in its title.
+- licensed images (3 needed): 744 pages — a Wikimedia Commons category or file link in an editor note.
+- meter: 648 pages — a source that states the time signature.
 
 ## Owner-only action
 
