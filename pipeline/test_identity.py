@@ -213,6 +213,34 @@ class HeroTests(TemporaryProject):
         asked = hero_qc.VISION_PROMPT.format(name="Again", country="Peru", title="t", what=" What it is: A harvest dance of the valley.")
         self.assertIn('Dance: "Again" (Peru). What it is: A harvest dance of the valley. Video title: "t".', asked)
 
+    def test_a_film_whose_own_words_show_another_thing_of_the_name_is_failed_only_by_two_readers(self):
+        # 14 December 2026: the wider film search found, for the dance Apu Inka, a band of that name; the picture shows people on a stage
+        dance = {"slug": "apu-inka", "name": "Apu Inka", "country": "Peru", "tagline": "A dance drama of the Andes that plays out the capture of the Inca"}
+        film = {"title": "Apu Inka band introduces Peruvian traditional music to Vietnam", "channel": "Vietnam Today", "desc": "The band Apu Inka plays in Hanoi.", "tags": ["music"]}
+        another, this = {"verdict": "another", "shows": "a band called Apu Inka", "why": "the title says band"}, {"verdict": "this_dance", "shows": "the dance", "why": "fits"}
+        read = lambda answers, d=dance, models=("lite-a", "lite-b"): (lambda llm: (hero_qc.reads_as_another(d, film, llm), llm))(TwoModels(list(answers), models=models))
+        got, llm = read([another, another])
+        self.assertEqual((got, [q["avoid"] for q in llm.asked]), ((True, "a band called Apu Inka"), [{"flash-the-writers"}, {"flash-the-writers", "lite-a"}]))
+        self.assertIn("WHAT IT IS: A dance drama of the Andes", llm.asked[0]["user"])
+        self.assertIn("title: Apu Inka band introduces Peruvian traditional music to Vietnam\nchannel: Vietnam Today", llm.asked[0]["user"])
+        got, llm = read([this, another])
+        self.assertEqual((got, len(llm.asked)), ((False, ""), 1))                                   # the first reader sees the dance: nobody else is asked
+        self.assertEqual([read(a)[0][0] for a in ([another, this], [another, {"verdict": "unsure"}], [another, None], [None])], [False, False, False, False])
+        self.assertEqual(read([another], models=("lite-a",))[0], (False, ""))                       # one voice takes no film out
+        got, llm = read([another, another], d={"slug": "x", "name": "X"})
+        self.assertEqual((got, len(llm.asked)), ((False, ""), 0))                                   # the library does not say what the dance is: nothing to read the film against
+        # in the check itself: the film fails as a namesake, by the word the crawl's next search looks for ("another_dance": it then names the country first)
+        llm = TwoModels([another, another])
+        llm.enabled = True
+        meta = {"v": dict(film, category="22", live="none", duration=200, hd=True, embeddable=True, privacy="public", views=900, likes=12)}
+        with patch.object(hero_qc, "thumbnail_b64", return_value=(None, None)):
+            res = hero_qc.check_video("v", dance, meta, llm)
+        self.assertEqual((res["verdict"], res["hard_fail"], res["checks"]["another_thing_of_the_name"], "another_dance" in ",".join(res["hard_fail"])), ("fail", ["not_another_dance"], "a band called Apu Inka", True))
+        llm = TwoModels([this])
+        llm.enabled = True
+        with patch.object(hero_qc, "thumbnail_b64", return_value=(None, None)):
+            self.assertEqual(hero_qc.check_video("v", dance, meta, llm)["hard_fail"], [])
+
 
 if __name__ == "__main__":
     unittest.main()
