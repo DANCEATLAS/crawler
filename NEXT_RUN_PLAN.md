@@ -13,7 +13,7 @@ Start with `PRODUCT_VISION.md`, `AI_BRIEF.md` and `IMPLEMENTATION_LEDGER.md`. Th
 | GitHub | https://github.com/DANCEATLAS/crawler | Source of truth, content, scripts, capped workflows and weekly email. |
 | Demonstration | https://dancingatlas.lovable.app | Existing demonstration, not launch authorization. |
 
-Sunfeld is a separate project and is on hold. Do not create a replacement Dance Atlas project, reconnect the UI, enable billing, alter Sunfeld, or repeat the resolved sign-in request. Match project IDs rather than assuming display names are authoritative. Do not publish account email addresses or credentials in this repository.
+The owner's other project is a separate project and is on hold. Do not create a replacement Dance Atlas project, reconnect the UI, enable billing, alter the owner's other project, or repeat the resolved sign-in request. Match project IDs rather than assuming display names are authoritative. Do not publish account email addresses or credentials in this repository.
 
 ## What the database inspection established
 

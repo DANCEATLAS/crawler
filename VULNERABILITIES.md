@@ -179,6 +179,16 @@ Each item: what the day needs, what the library has (7 December), the hole, whet
 
 - **J19. A film is shown and counted before anything has watched it.** Seen on 14 December, when the wider film search found 92 films in a day and about one in eight was a namesake. A new film is looked at as one picture (`hero_qc`), and that look is what the starting line counts as "a film that passed". Only the films of dances without a lesson are watched afterwards (`pedagogy`, the performance study), and that stage runs after the night's build: a wrong film can stand in the catalogue for a night, and the film of a dance that has a lesson is never watched at all. *Closed in part:* the film's own words are read against what the dance is by two cheap models, inside the check (`reads_as_another`). *Open:* words are not the film; the order of the night; the films of dances with a lesson.
 
+- **J20. A title in place of what was said.** The list kept a short heading for each of the owner's messages. On 14 December the chat was read again: eight things he said stood on no line, the oldest ("the search engine for dance") for four weeks. Since then every message is indexed with what carries it (`the_chat`), and compared again after thirty days. One reader made the index.
+
+- **J21. 'Ready' is the oldest definition.** The line of 17 November counts 182 dances; the night's budgets follow what that line lacks. The product was defined on 13 December, and by the drill of its scene no dance answers every line (the one in the middle lacks 13 of 23; seventeen lines are made by nothing). Nothing turns the night toward the scene.
+
+- **J22. The library leans to where lessons are filmed and written in English.** Of the dances that may be taught, 7 in 100 of Africa's and 9 in 100 of Asia's stand on the line, against 21 and 22 in 100 of the Americas' (14 December). The lesson search, the encyclopedia and the judges were never measured for it.
+
+- **J23. States on the word of a session.** 98 lines written by hand are said to work, or to work in part, and name nothing that shows it; the owner's limits are among them. From 14 December a new line must name what shows it (`shown_by`).
+
+- **J24. Nothing says what is good enough.** Of the eighteen parts of the product and conditions of the gate, two carry a written level, both in the owner's words. Where no level is written the work is measured by what was built.
+
 ## The order (clocks first)
 
 1. A4: the tempo data. **Built 7 December**; read its nights.

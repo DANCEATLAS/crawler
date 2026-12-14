@@ -13,6 +13,7 @@
 - **If GitHub's Actions page shows a schedule as disabled:** GitHub does that to a public repository after 60 days with no activity. Enable it there first, then read `VULNERABILITIES.md` J11. The watchdog asks GitHub every six hours to keep every schedule on; that this is enough is not proven before February 2027.
 - **The owner is the first tester, and the assistant calls him** (rule 16): at every session, before answering, run the watch of platforms by search and write each reading against `CHECKLIST.md` lines L1.1.1 to L1.1.11 and in `TECHNOLOGY_READINESS.md`. Call him to try only when a platform he can reach passes that list on paper. Never write a forecast before searching whether it already happened.
 - **A stage that ran is not a stage that gave something** (rule 17): asked how the research or the library is doing, read `pipeline_state/returns.json` first and answer from what each automation gave back for what it spent, the weakest first. When you change an automation, write its sentence and its rule in `pipeline/returns.py`. When you set a budget in a workflow, write the day and the measurement beside it.
+- **The shield is read before the answer** (rule 18): the top of `CHECKLIST.md` says where the work leans: the weakest links, what the owner said that stands on lines where nothing exists, what only he can decide and waits, where the night goes. Name the weakest link that work can begin on now. Enter every new message of his in `the_chat` of `pipeline_state/checklist.json` on the day it is said, before any work. Raise a state by hand only with `shown_by`. A lean you find in the work is a line under X15.
 - The body of this file below is of 30 November and has not been gone over line by line since.
 
 ## Current direction — owner, 16 November 2026
@@ -31,6 +32,6 @@ The mission is the starting line: many thousands of **active-ready** profiles, r
 - For code changes run Python 3.11 compilation and `python -m pipeline.run selftest`. Tests are offline; they do not prove deployment. Never expose credentials.
 - Publish through supported authenticated tools or the normal signed-in browser UI, on a branch, then merge. Do not execute scripts that send network calls from inside browser pages.
 - After substantive work: update the numbers and the open list in `LEDGER.md`, add a dated entry to `IMPLEMENTATION_LEDGER.md`, keep `pipeline_state/vision_status.json` true for the weekly e-mail, and refresh the Lovable instructions mirror (`LOVABLE_KNOWLEDGE.md`). Do not add new ledger files. Private learner or BDF memory never belongs in this public repository.
-- Do not force-send an e-mail to test a layout. The existing Dance Atlas Supabase project is `maojpsywvbksrwkrxmjx`; Sunfeld is a separate project and out of scope.
+- Do not force-send an e-mail to test a layout. The existing Dance Atlas Supabase project is `maojpsywvbksrwkrxmjx`; the owner's other project there is separate and out of scope.
 
 Continuous research into what profiles still need is a standing requirement (`CONTINUOUS_RESEARCH.md`). A queue or a scheduled task is not completed research; record dated evidence.

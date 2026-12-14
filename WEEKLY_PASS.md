@@ -86,7 +86,7 @@ do not repeat them. If nothing needs him, say so in four words.
 
 ## Resume checkpoint — 11 November 2026
 
-Read `NEXT_RUN_PLAN.md` before the next substantive pass. The existing Dance Atlas Supabase project is accessible; do not repeat account creation or sign-in requests. Keep Sunfeld outside this work. Preserve all V01–V18 requirements and update measured state rather than treating the vision as implemented.
+Read `NEXT_RUN_PLAN.md` before the next substantive pass. The existing Dance Atlas Supabase project is accessible; do not repeat account creation or sign-in requests. Keep the owner's other project outside this work. Preserve all V01–V18 requirements and update measured state rather than treating the vision as implemented.
 
 ## Active Profile continuation — 11 November 2026
 

@@ -36,6 +36,7 @@ import re
 from collections import OrderedDict
 
 from . import checklist as C
+from . import shield
 from .redteam import same, words
 
 CONTRACT = "da_checklist_machine_v1"
@@ -175,16 +176,19 @@ def sheet(id_, lines, kids):
             % (id_, short(line["text"], 400), line["state"], " < ".join(chain) or "the domain " + str(line.get("domain")), "\n".join(under) or "- nothing", "\n".join(tied[:30]) or "- nothing", "\n".join(asked) or "- nothing"))
 
 
-def to_visit(lines, machine, day, n):
-    """The lines to go over tonight: those never visited first, the weakest of them first, the shallow before the deep, the launch before the rest; then the longest unvisited."""
+def to_visit(lines, machine, day, n, first=()):
+    """The lines to go over tonight: those never visited first; among them the weakest links first (`first`: the lines where nothing
+    exists that the most of the launch rests on, shield.weakest_links, 14 December 2026), then the weakest, the shallow before the deep,
+    the launch before the rest; then the longest unvisited."""
     visited, pool = machine.get("visited") or {}, []
+    link = {id_: n_ for n_, id_ in enumerate(first)}
     for id_, line in lines.items():
         if "bound" in line or "forecast" in line or line["state"] in C.WORKS or line.get("depth", 1) > MOST_DEEP:
             continue
         if "machine" in line and (C.days_between(line.get("added") or day, day) or 0) < ITS_OWN_LINES_AFTER:
             continue
         pool.append(id_)
-    pool.sort(key=lambda i: (visited.get(i) or "", WEAK.get(lines[i]["state"], 9), lines[i].get("depth", 1), FIRST.find(lines[i].get("domain") or "?") % 99, C.natural(i)))
+    pool.sort(key=lambda i: (visited.get(i) or "", link.get(i, len(link)), WEAK.get(lines[i]["state"], 9), lines[i].get("depth", 1), FIRST.find(lines[i].get("domain") or "?") % 99, C.natural(i)))
     return pool[:max(0, n)]
 
 
@@ -487,7 +491,10 @@ def run(root=".", llm=None):
         return lines, kids, index(doc, lines, kids)
 
     lines, kids, idx = fresh()
-    for id_ in to_visit(lines, machine, day, env("CHECKLIST_LINES", LINES_A_NIGHT)):
+    launch = list(kids.get(C.THE_PRODUCT) or []) + list(kids.get(C.THE_GATE) or [])
+    links = [x["id"] for x in shield.weakest_links(lines, kids, shield.what_rests(lines, kids, launch), most=10 ** 6)[0]]
+    rep.inc("weakest_links", len(links))
+    for id_ in to_visit(lines, machine, day, env("CHECKLIST_LINES", LINES_A_NIGHT), links):
         seen = {}
         how = go_over(llm, id_, doc, lines, kids, idx, machine, day, night, seen)
         rep.inc("lines_" + how.replace(" ", "_"))
