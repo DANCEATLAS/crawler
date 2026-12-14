@@ -188,6 +188,7 @@ Each item: what the day needs, what the library has (7 December), the hole, whet
 - **J23. States on the word of a session.** 98 lines written by hand are said to work, or to work in part, and name nothing that shows it; the owner's limits are among them. From 14 December a new line must name what shows it (`shown_by`).
 
 - **J24. Nothing says what is good enough.** Of the eighteen parts of the product and conditions of the gate, two carry a written level, both in the owner's words. Where no level is written the work is measured by what was built.
+- **J25. A talk read with a lesson's questions.** The owner named a movement director on 30 November as the source for how movement is taught. For two weeks her talks, and those of her craft, were read with the questions of a dance lesson: which views are on the screen, how many seconds before the first movement, which of the teachers' practices it shows. Fifteen talks were read so and what came out was general. Since 14 December the stage `craft` reads them with questions of their own. Her interviews in writing and podcasts in sound only are still read by nothing.
 
 ## The order (clocks first)
 
