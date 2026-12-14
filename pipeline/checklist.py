@@ -32,6 +32,8 @@ from collections import Counter, OrderedDict
 
 from .near import save_if_changed
 
+from . import shield
+
 CONTRACT = "da_checklist_v1"
 SOURCE = ("pipeline_state", "checklist.json")
 WORKS, PARTLY, NOT = ("nightly", "proven", "kept"), ("partial",), ("unknown", "nothing", "paper", "gap")
@@ -326,6 +328,9 @@ def read_lines(doc, world, machine=None):
                 faults.append("%s says nothing" % id_)
         if item.get("forecast"):
             line["forecast"] = dict(item["forecast"])
+        for key in ("shown_by", "good_enough"):              # 14 December 2026: what shows a state written by hand; the written measure of 'good enough' (shield.py)
+            if item.get(key):
+                line[key] = item[key]
         lines[id_] = line
     thrown = set(doc.get("machine_lines_thrown_out") or [])
     for m in (machine or {}).get("lines") or []:
@@ -471,6 +476,8 @@ def picture(doc, lines, world, day, history, machine=None, moved=None):
 
     parts = [stands(part) for part in kids.get(THE_PRODUCT) or []]
     gate = [stands(part) for part in kids.get(THE_GATE) or []]
+    launch = list(kids.get(THE_PRODUCT) or []) + list(kids.get(THE_GATE) or [])
+    the_shield = shield.measure(doc, lines, kids, t, moved or [], getattr(world, "root", "."), day, WORKS, PARTLY, launch)       # 14 December 2026: where the work leans (shield.py)
     domains = []
     for d in doc.get("domains") or []:
         mine = [l for l in lines.values() if l["domain"] == d["id"]]
@@ -537,12 +544,13 @@ def picture(doc, lines, world, day, history, machine=None, moved=None):
                                        ("lines_a_reading_bears_on", len({r["touches"] for r in outside}))))
     recent = [m for m in (moved or []) if (days_between(m.get("day") or day, day) or 0) <= 7]
     out["moved_in_the_last_7_days"] = OrderedDict((k, sum(1 for m in recent if m.get("how") == k)) for k in ("better", "worse", "new", "gone"))
+    out["shield"] = shield.numbers(the_shield)
     out["grew_by"] = (now["lines"] - before["lines"]) if before else None
     out["since"] = before["day"] if before else None
     out["last_grew_on"] = grew_on
     out["days_since_it_grew"] = days_between(grew_on, day) if grew_on else None
     detail = {"parts": parts, "gate": gate, "by_machine": [l["id"] for l in by_machine], "moved": list(moved or []), "domains": domains, "forecasts": forecasts, "missing": missing, "ties": t, "never": never, "stale": stale, "one_line": one_line, "silent": silent, "alone": alone, "unreached": unreached,
-              "waiting": waiting, "now": now, "read_outside": outside}
+              "waiting": waiting, "now": now, "read_outside": outside, "shield": the_shield}
     return out, detail
 
 
@@ -582,6 +590,7 @@ def markdown(doc, lines, pic, detail, faults, day):
             for p in rows:
                 add("| **%s** %s | %d lines | %d | %d | %d | %d | %s |" % (p["id"], p["says"], p["rests_on"], p["do_not"], p["partly"], p["work"], p["questions"], ", ".join(p["weakest"]) or ("nothing is tied to it" if not p["rests_on"] else "none")))
             add("")
+    w.extend(shield.page(detail["shield"], lines))
     add("## The picture on %s" % day)
     add("")
     add("- **%d lines**: %d written by hand, %d counted by the machine, %d proposed by the machine and confirmed by a second model. %s" % (pic["lines"], pic["written_by_hand"], pic["counted_by_the_machine"],
@@ -782,6 +791,7 @@ def run(root="."):
     out["the_product"] = {"says": lines[THE_PRODUCT]["text"] if THE_PRODUCT in lines else None, "parts": detail["parts"]}
     out["the_launch_gate"] = {"says": lines[THE_GATE]["text"] if THE_GATE in lines else None, "conditions": detail["gate"]}
     out["picture"] = pic
+    out["shield"] = detail["shield"]
     out["domains"] = sorted(detail["domains"], key=lambda x: (-(x["share_that_does_not_work"] or 0), x["id"]))
     out["ties"] = {"that_do_not_fit": t["do_not_fit"], "that_hold": t["hold"], "open": [list(p) for p in t["open"]], "a_line_ahead_of_the_line_it_needs": t["ahead_of_their_partner"],
                    "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": t["both_ends_work_at_least_in_part"]}
@@ -828,6 +838,12 @@ def run(root="."):
     rep.inc("bound_to_something_that_is_gone", pic["bound_to_something_that_is_gone"])
     rep.inc("forecasts_due", pic["forecasts"]["due"])
     rep.inc("faults_of_the_source", len(faults))
+    for key, n in pic["shield"].items():
+        if isinstance(n, int) and not isinstance(n, bool):
+            rep.inc("shield_" + key, n)
+    links = detail["shield"]["weakest_links"]["first"][:3]
+    if links:
+        rep.note("weakest links: " + "; ".join("%s (%d parts of the launch rest on it)" % (x["id"], x["the_launch_rests_on_it_in"]) for x in links))
     if pic["grew_by"] is not None:
         rep.inc("grew_by", pic["grew_by"])
     if pic["not_on_the_list"]:
