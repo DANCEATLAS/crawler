@@ -34,6 +34,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trot_dance",
   "wikidata_qid": "Q31821998",
   "unesco": false,
+  "hero_video_youtube_id": "eaeeKtA0cBw",
+  "video_stack": [
+   {
+    "youtube_id": "eaeeKtA0cBw",
+    "role": "hero",
+    "title": "Robam Trot and Sacred Chants: Celebrating the Khmer New Year Amidst Ancient Ruins",
+    "channel": "Ancient Heritages",
+    "hd": false
+   },
+   {
+    "youtube_id": "y8D2UUHzdXs",
+    "role": "rendition",
+    "title": "Discover the Elegance of Robam Trot Dance - A Fusion of Tradition and Modernity",
+    "channel": "VANSHU EXPRESSIONS",
+    "hd": false
+   },
+   {
+    "youtube_id": "3Pr3WFSIve0",
+    "role": "rendition",
+    "title": "របាំ ត្រុតRobam Trot Cambodian Khmer folk dance performance in USA NY 2022 #khmerAmerican",
+    "channel": "Bam Khmer-American Archives",
+    "hd": true
+   },
+   {
+    "youtube_id": "IheaUnjz_e8",
+    "role": "rendition",
+    "title": "Khmer folk dances - Robam Trot in festival village - Visit Cambodia",
+    "channel": "Visit Cambodia",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "status": "pending"
   },
@@ -43,13 +74,21 @@
   "qc_score": 7.85,
   "last_researched_at": "2026-12-14T01:40:04Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:34:14Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "lam-vong"
   ]
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 4,
   "of": 15,
   "missing": [
    {
@@ -93,15 +132,11 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
- "fingerprint": "97d31fcca9788de6",
+ "fingerprint": "b6cd26b9663b1b04",
  "updated": "2026-12-14"
 }

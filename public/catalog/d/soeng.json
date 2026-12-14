@@ -25,6 +25,16 @@
    "rom-kbach"
   ],
   "unesco": false,
+  "hero_video_youtube_id": "uUCGrqf_0A0",
+  "video_stack": [
+   {
+    "youtube_id": "uUCGrqf_0A0",
+    "role": "hero",
+    "title": "เซิ้งกระติ๊บ Soeng kratip",
+    "channel": "Thai Music and Dance",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "status": "pending",
    "captions": []
@@ -35,6 +45,12 @@
   "qc_score": 7.15,
   "last_researched_at": "2026-11-26T20:10:19Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:39:20Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "khon",
    "anyeint",
@@ -44,7 +60,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 3,
   "of": 15,
   "missing": [
    {
@@ -92,15 +108,11 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
- "fingerprint": "5c95c0b30c14b66f",
- "updated": "2026-11-26"
+ "fingerprint": "93a91f75277f3c12",
+ "updated": "2026-12-14"
 }

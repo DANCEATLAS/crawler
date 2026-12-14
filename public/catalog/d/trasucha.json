@@ -41,6 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Polka",
   "wikidata_qid": "Q153071",
   "unesco": false,
+  "hero_video_youtube_id": "GRfShco64TA",
+  "video_stack": [
+   {
+    "youtube_id": "GRfShco64TA",
+    "role": "hero",
+    "title": "25 ДШИ - \"Белорусская полечка-трасуха\"",
+    "channel": "КДО городского округа Серпухов",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -122,6 +132,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:23:55Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "polka"
   ]
@@ -410,7 +426,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -424,10 +440,6 @@
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -444,6 +456,6 @@
   "polished": false,
   "file": "episodes/trasucha.json"
  },
- "fingerprint": "93eacc4b30fb4340",
+ "fingerprint": "08b90ece6fbf12bf",
  "updated": "2026-12-14"
 }

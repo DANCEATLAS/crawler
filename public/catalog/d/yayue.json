@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "yayue",
  "name": "Yayue",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CN"
@@ -41,6 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Yayue",
   "wikidata_qid": "Q15056301",
   "unesco": false,
+  "hero_video_youtube_id": "-jamHYmIcI0",
+  "video_stack": [
+   {
+    "youtube_id": "-jamHYmIcI0",
+    "role": "hero",
+    "title": "#Beautiful #Girls Performing on #Ancient #Traditional #Music #Yayue #chinese #Ancient #music #Dance",
+    "channel": "Awais Ahmad Awan",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -109,7 +119,13 @@
   "needs_eyes_on": true,
   "sacred_note": "Yayue is performed as a ritual of worship for ancestors, Heaven, and Earth, and is central to Confucian temple ceremonies.",
   "movie_ready": true,
-  "tradition_status": "revived"
+  "tradition_status": "revived",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:31:30Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -289,14 +305,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Yayue is performed as a ritual of worship for ancestors, Heaven, and Earth, and is central to Confucian temple ceremonies.",
  "episodes": {
@@ -308,6 +318,6 @@
   "polished": false,
   "file": "episodes/yayue.json"
  },
- "fingerprint": "c00a3af2ea8de9db",
- "updated": "2026-12-05"
+ "fingerprint": "50869b59d9e658fe",
+ "updated": "2026-12-14"
 }

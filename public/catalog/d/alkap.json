@@ -31,6 +31,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Alkap",
   "wikidata_qid": "Q4727672",
   "unesco": false,
+  "hero_video_youtube_id": "mP3mXs15AOM",
+  "video_stack": [
+   {
+    "youtube_id": "mP3mXs15AOM",
+    "role": "hero",
+    "title": "Folk Dance of Alkap Gaan | ALIM RAZI | EP 50",
+    "channel": "Alim Razi",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -78,7 +88,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:23:12Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -274,12 +290,44 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:The Alkap Story.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/The_Alkap_Story.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "Indian Diplomacy / Wikimedia Commons / CC BY 3.0",
+    "description": "A traditional form of mass communication from Murshidabad, Alkap was used to raise awareness about social injustices and taboos. Today, however, the lack of financial support and influences of popular culture is rendering the original Alkap almost extinct. Alkap is a folk song and a dance tradition ",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AThe_Alkap_Story.webm",
+    "source": "commons"
+   },
+   {
+    "title": "On Alkap, a Folk Form from Bengal (Vol. I)",
+    "url": "https://archive.org/details/dni.ncaa.NSS-ACC_12141_VC_241_NSS_DIGN_45-VHS",
+    "year": 1998,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Natya Shodh Sansthan, Kolkata ( NSS ) Identifier ACC/12141/VC/241/NSS/DIGN-45 Title On Alkap, a Folk Form from Bengal (Vol. I) Alternative NSS-ACC_12141_VC_241_NSS_DIGN_45-VHS Medium Video Home System ExtentOriginal 03:01:29 Spatial Bengali Academy, Kolkata Temporal Documentati",
+    "source": "archive"
+   },
+   {
+    "title": "On Alkap, a Folk Form from Bengal (Vol. II)",
+    "url": "https://archive.org/details/dni.ncaa.NSS-ACC_12142_VC_242_NSS_DIGN_46-VHS",
+    "year": 1998,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "license_url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Natya Shodh Sansthan, Kolkata ( NSS ) Identifier ACC/12142/VC/242/NSS/DIGN-46 Title On Alkap, a Folk Form from Bengal (Vol. II) Alternative NSS-ACC_12142_VC_242_NSS_DIGN_46-VHS Medium Video Home System ExtentOriginal 00:43:26 Spatial Bengali Academy, Kolkata Temporal Documentat",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-14T01:17:09Z",
   "qc_score": 9.15
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -319,10 +367,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -337,6 +381,6 @@
   "polished": false,
   "file": "episodes/alkap.json"
  },
- "fingerprint": "e9402b4a6b3b5852",
+ "fingerprint": "c709f8b4d029a808",
  "updated": "2026-12-14"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "sebiba",
  "name": "Sebiba",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DZ"
@@ -41,6 +41,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sebiba",
   "wikidata_qid": "Q2263473",
   "unesco": true,
+  "hero_video_youtube_id": "f7d4gnovKTU",
+  "video_stack": [
+   {
+    "youtube_id": "f7d4gnovKTU",
+    "role": "hero",
+    "title": "مهرجان السبيبة بجانت FESTIVAL SEBIBA 2022",
+    "channel": "Zoubir photography",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -145,7 +155,13 @@
   "needs_eyes_on": true,
   "sacred_note": "Sebiba is an annual ritualized tournament tied to the Islamic sacred month of Muharram, local cosmogony, and communal peace pacts. Dancers can enter trance (aghellal), and traditional roles are defined by gender, lineage, and neighborhood belonging. The ritual contains elements rejected by strict reformist sects, and ceremonial forms should not be trivialized or mimicked without community authority.",
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:30:56Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -383,14 +399,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Sebiba is an annual ritualized tournament tied to the Islamic sacred month of Muharram, local cosmogony, and communal peace pacts. Dancers can enter trance (aghellal), and traditional roles are defined by gender, lineage, and neighborhood belonging. The ritual contains elements rejected by strict reformist sects, and ceremonial forms should not be trivialized or mimicked without community authority.",
  "episodes": {
@@ -402,6 +412,6 @@
   "polished": false,
   "file": "episodes/sebiba.json"
  },
- "fingerprint": "7ac91e9bdf6b5409",
- "updated": "2026-12-02"
+ "fingerprint": "c3614156d9f7e810",
+ "updated": "2026-12-14"
 }

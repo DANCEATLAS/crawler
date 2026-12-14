@@ -13,21 +13,32 @@
    "day": "2026-12-13"
   },
   {
-   "lines": 998,
-   "by_hand": 391,
-   "by_the_machine": 6,
-   "questions": 234,
+   "lines": 1035,
+   "by_hand": 421,
+   "by_the_machine": 0,
+   "questions": 279,
    "questions_by_the_machine": 17,
-   "ties": 526,
+   "ties": 600,
    "hold": 7,
    "do_not_fit": 27,
-   "the_owner_said": 103,
+   "the_owner_said": 105,
    "day": "2026-12-14"
   }
  ],
  "states": {
   "L1": "nothing",
   "L1.1": "nothing",
+  "L1.1.1": "partial",
+  "L1.1.2": "partial",
+  "L1.1.3": "nothing",
+  "L1.1.4": "paper",
+  "L1.1.5": "unknown",
+  "L1.1.6": "nothing",
+  "L1.1.7": "unknown",
+  "L1.1.8": "partial",
+  "L1.1.9": "partial",
+  "L1.1.10": "unknown",
+  "L1.1.11": "partial",
   "L1.2": "nothing",
   "L1.3": "nothing",
   "L1.4": "nothing",
@@ -46,7 +57,13 @@
   "L1.12.5": "nothing",
   "L1.12.6": "nothing",
   "L1.12.7": "nothing",
-  "L1.12.8": "nothing",
+  "L1.12.8": "paper",
+  "L1.12.8.1": "partial",
+  "N.hole.J12": "gap",
+  "L1.12.8.2": "nothing",
+  "L1.12.8.3": "nothing",
+  "L1.12.8.4": "partial",
+  "L1.12.8.5": "paper",
   "L2": "nothing",
   "L2.1": "paper",
   "L2.2": "partial",
@@ -121,7 +138,9 @@
   "W8": "nothing",
   "W9": "nothing",
   "W10": "unknown",
+  "W10.m1": "nothing",
   "W11": "unknown",
+  "W11.m1": "nothing",
   "B1": "nothing",
   "B2": "nothing",
   "B3": "unknown",
@@ -143,7 +162,7 @@
   "E7": "partial",
   "E8": "nothing",
   "E9": "nothing",
-  "D1": "paper",
+  "D1": "partial",
   "D2": "paper",
   "D3": "partial",
   "D4": "partial",
@@ -161,6 +180,7 @@
   "R1": "nothing",
   "R4": "nothing",
   "R5": "nothing",
+  "R5.1": "nothing",
   "R6": "nothing",
   "R7": "partial",
   "R7.1": "nothing",
@@ -212,6 +232,7 @@
   "N.hole.J8": "gap",
   "N1.2": "partial",
   "N.hole.J11": "gap",
+  "N.hole.J13": "gap",
   "N4": "partial",
   "N9": "partial",
   "N10": "nothing",
@@ -623,19 +644,19 @@
   "N.stage.health": "nightly",
   "N.stage.audit": "nightly",
   "N.stage.discover": "nightly",
-  "N.stage.research": "nightly",
+  "N.stage.research": "partial",
   "N.stage.qc": "nightly",
-  "N.stage.hero_qc": "nightly",
+  "N.stage.hero_qc": "partial",
   "N.stage.build": "nightly",
   "N.stage.teaching": "nightly",
-  "N.stage.pedagogy": "nightly",
+  "N.stage.pedagogy": "partial",
   "N.stage.footage": "nightly",
   "N.stage.pictures": "nightly",
-  "N.stage.canon": "nightly",
+  "N.stage.canon": "partial",
   "N.stage.music": "nightly",
-  "N.stage.free_music": "nightly",
-  "N.stage.tempo": "nightly",
-  "N.stage.episodes": "nightly",
+  "N.stage.free_music": "partial",
+  "N.stage.tempo": "partial",
+  "N.stage.episodes": "partial",
   "N.stage.translate": "nightly",
   "N.stage.activation": "unknown",
   "N.stage.readiness": "unknown",
@@ -643,8 +664,8 @@
   "N.stage.near": "nightly",
   "N.stage.survival": "nightly",
   "N.stage.films": "nightly",
-  "N.stage.moves": "nightly",
-  "N.stage.crossref": "nightly",
+  "N.stage.moves": "partial",
+  "N.stage.crossref": "partial",
   "N.stage.teaching_music": "nightly",
   "N.stage.music_orders": "nightly",
   "N.stage.person": "nightly",
@@ -656,6 +677,13 @@
   "N.stage.checklist_work": "nightly",
   "N.stage.sync": "nightly",
   "N.stage.report": "nightly",
+  "N.stage.returns": "nightly",
+  "N.hole.J14": "gap",
+  "N.hole.J15": "gap",
+  "N.hole.J16": "gap",
+  "N.hole.J17": "gap",
+  "N.hole.J18": "gap",
+  "N.hole.J19": "gap",
   "T.topic.external_focus": "partial",
   "T.topic.expectancies_and_autonomy": "partial",
   "T.topic.autonomy_support": "partial",
@@ -826,6 +854,8 @@
   "N.rule.13": "unknown",
   "N.rule.14": "unknown",
   "N.rule.15": "unknown",
+  "N.rule.16": "unknown",
+  "N.rule.17": "unknown",
   "L.months.1": "gap",
   "L.months.2": "gap",
   "L.months.3": "gap",
@@ -872,6 +902,8 @@
   "N.open.36": "gap",
   "N.open.37": "gap",
   "N.open.38": "gap",
+  "N.open.39": "gap",
+  "N.open.40": "gap",
   "M.go.1": "nothing",
   "M.go.2": "nothing",
   "M.go.3": "nothing",
@@ -925,6 +957,8 @@
   "W13": "nothing",
   "K11": "nothing",
   "D8": "unknown",
+  "D8.m1": "nothing",
+  "D8.m2": "nothing",
   "D10": "paper",
   "X3": "nothing",
   "X4": "nothing",
@@ -935,6 +969,15 @@
   "O16": "paper",
   "A8": "nothing",
   "A15": "partial",
+  "A16": "partial",
+  "A16.1": "partial",
+  "A16.2": "paper",
+  "A16.3": "partial",
+  "A16.4": "partial",
+  "A16.5": "nothing",
+  "A16.6": "nothing",
+  "A16.7": "nothing",
+  "A16.8": "nothing",
   "F9": "partial",
   "N15": "partial",
   "X8.1": "partial",
@@ -1017,13 +1060,7 @@
   "N.workflow.weekly_report": "unknown",
   "L1.14": "nothing",
   "L10": "kept",
-  "L11": "unknown",
-  "W10.m1": "unknown",
-  "W10.m2": "unknown",
-  "W11.m1": "unknown",
-  "W11.m2": "unknown",
-  "D8.m1": "unknown",
-  "D8.m2": "unknown"
+  "L11": "unknown"
  },
  "moved": [
   {
@@ -1531,6 +1568,396 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.2",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.4",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.5",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.7",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.8",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.9",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.10",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.11",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8",
+   "how": "better",
+   "from": "nothing",
+   "to": "paper"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J12",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.4",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.5",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W10.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W11.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "D1",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "R5.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J13",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.research",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.hero_qc",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.pedagogy",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.canon",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.free_music",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.tempo",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.episodes",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.moves",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.crossref",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.returns",
+   "how": "new",
+   "to": "nightly",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J14",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J15",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J16",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J17",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J18",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J19",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.rule.16",
+   "how": "new",
+   "to": "unknown",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.rule.17",
+   "how": "new",
+   "to": "unknown",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.open.39",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.open.40",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "D8.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "D8.m2",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.2",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.3",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.4",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.5",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.7",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.8",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W10.m2",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W11.m2",
+   "how": "gone",
+   "from": "unknown"
   }
  ]
 }

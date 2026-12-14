@@ -39,6 +39,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ball_dels_Cossiers",
   "wikidata_qid": "Q108658210",
   "unesco": false,
+  "hero_video_youtube_id": "M3OIodUJw1U",
+  "video_stack": [
+   {
+    "youtube_id": "M3OIodUJw1U",
+    "role": "hero",
+    "title": "Ball dels Cossiers d'Algaida - Sant Jaume 2017 (2)",
+    "channel": "Noticiari Es saig",
+    "hd": true
+   },
+   {
+    "youtube_id": "QT4mxY4ai_s",
+    "role": "rendition",
+    "title": "Ball dels cossiers, algaida",
+    "channel": "José Juan Luna Mas",
+    "hd": true
+   },
+   {
+    "youtube_id": "GCh2udujqxc",
+    "role": "rendition",
+    "title": "Ball dels cossiers d'Algaida - Sant Jaume 2024 3/6",
+    "channel": "Antonia Oliver",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "_is_sacred": false,
   "research_gate": "publish",
@@ -62,6 +86,12 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "revived",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:24:37Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "flamenco",
    "sevillanas",
@@ -209,7 +239,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -249,10 +279,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -268,6 +294,6 @@
   "polished": false,
   "file": "episodes/ball-dels-cossiers.json"
  },
- "fingerprint": "99793d15d24bf430",
- "updated": "2026-12-04"
+ "fingerprint": "e3e171612b7057cc",
+ "updated": "2026-12-14"
 }

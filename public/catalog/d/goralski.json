@@ -35,6 +35,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Polish_folk_dances",
   "wikidata_qid": "Q3015675",
   "unesco": false,
+  "hero_video_youtube_id": "yJB6mSWFFEw",
+  "video_stack": [
+   {
+    "youtube_id": "yJB6mSWFFEw",
+    "role": "hero",
+    "title": "Stockton Goralski",
+    "channel": "Jim Gold International",
+    "hd": false
+   }
+  ],
   "image_significance": "The improvised highlander dance. A representative image shows folk dress and patterned partner or group figures — Podhale, Poland.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -124,6 +134,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:25:54Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "U4jnZ6CXIMI",
@@ -454,7 +470,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -476,10 +492,6 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -594,6 +606,6 @@
   "polished": false,
   "file": "episodes/goralski.json"
  },
- "fingerprint": "23a0cbca1d74f9f2",
- "updated": "2026-11-26"
+ "fingerprint": "95cf68939bf34862",
+ "updated": "2026-12-14"
 }

@@ -43,6 +43,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Fakanau",
   "wikidata_qid": "Q5431448",
   "unesco": false,
+  "hero_video_youtube_id": "ISZHTOyTzrg",
+  "video_stack": [
+   {
+    "youtube_id": "ISZHTOyTzrg",
+    "role": "hero",
+    "title": "Lasalo mo Avia mote la fakaseasea/ fakanau [Fonolasi i NTO]",
+    "channel": "Amioga Kalofia",
+    "hd": true
+   },
+   {
+    "youtube_id": "g3XcL8theFM",
+    "role": "rendition",
+    "title": "Fakanau Niutao - Hall Opening 2023",
+    "channel": "Niuelesolo Boland",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "status": "pending"
   },
@@ -66,6 +83,12 @@
   "sacred_note": "Historically performed in the faleaitu (house for gods) as an expression of gratitude to the gods and as fishing incantations.",
   "movie_ready": true,
   "tradition_status": "revived",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:25:48Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "fakaseasea",
    "fatele"
@@ -190,13 +213,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -213,6 +232,6 @@
   "polished": false,
   "file": "episodes/fakanau.json"
  },
- "fingerprint": "d70fc4944eba0cd8",
+ "fingerprint": "9870d28766b4ec65",
  "updated": "2026-12-14"
 }

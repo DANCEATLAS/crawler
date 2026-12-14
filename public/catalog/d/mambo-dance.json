@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mambo-dance",
  "name": "Mambo (dance)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "CU"
@@ -44,6 +44,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mambo_(dance)",
   "wikidata_qid": "Q333002",
   "unesco": false,
+  "hero_video_youtube_id": "xy9iIWvrMgk",
+  "video_stack": [
+   {
+    "youtube_id": "xy9iIWvrMgk",
+    "role": "hero",
+    "title": "Mambo Dancing in Bogotá - Colombia",
+    "channel": "Aden Films",
+    "hd": true
+   },
+   {
+    "youtube_id": "a_pSdxbepzU",
+    "role": "rendition",
+    "title": "Oleg Sokolov & Natasha Chumakova - Salsa social dancing | Mambo.love 2018",
+    "channel": "Social Dance TV",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -90,6 +107,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:30:02Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "IrCA8ogYDlo",
@@ -399,14 +422,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "study_video": "lesson"
   },
@@ -519,6 +536,6 @@
   "polished": false,
   "file": "episodes/mambo-dance.json"
  },
- "fingerprint": "e84a04913bcbcc9e",
- "updated": "2026-12-10"
+ "fingerprint": "acd2b7d9a61d8e16",
+ "updated": "2026-12-14"
 }

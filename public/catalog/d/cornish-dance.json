@@ -37,6 +37,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cornish_dance",
   "wikidata_qid": "Q5171846",
   "unesco": false,
+  "hero_video_youtube_id": "z-a5uEQTA6o",
+  "video_stack": [
+   {
+    "youtube_id": "z-a5uEQTA6o",
+    "role": "hero",
+    "title": "Seiners Dance - Cornwall Heritage Trust Cornish Dance in Schools Project",
+    "channel": "Cornwall Heritage Trust",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "_is_sacred": false,
   "research_gate": "publish",
@@ -71,6 +81,12 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:25:24Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "flamenco",
    "waltz",
@@ -248,7 +264,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -284,10 +300,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -302,6 +314,6 @@
   "polished": false,
   "file": "episodes/cornish-dance.json"
  },
- "fingerprint": "aab0364efa287f28",
- "updated": "2026-12-02"
+ "fingerprint": "97e56493b08ac6c2",
+ "updated": "2026-12-14"
 }

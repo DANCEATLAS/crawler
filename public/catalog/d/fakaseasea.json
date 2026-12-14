@@ -34,6 +34,30 @@
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Fakaseasea",
   "unesco": false,
+  "hero_video_youtube_id": "36BSCDa2Se4",
+  "video_stack": [
+   {
+    "youtube_id": "36BSCDa2Se4",
+    "role": "hero",
+    "title": "11.24 Taeia Penitusi Nui Fakaseasea at NDHU",
+    "channel": "Jessica Marinaccio",
+    "hd": true
+   },
+   {
+    "youtube_id": "ISZHTOyTzrg",
+    "role": "rendition",
+    "title": "Lasalo mo Avia mote la fakaseasea/ fakanau [Fonolasi i NTO]",
+    "channel": "Amioga Kalofia",
+    "hd": true
+   },
+   {
+    "youtube_id": "dQ61y9f4sQ4",
+    "role": "rendition",
+    "title": "Tuvalu Song 2015 - FAKASEASEA MIXDOWN",
+    "channel": "MrNukuAlofa",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "status": "pending"
   },
@@ -43,6 +67,14 @@
   "qc_score": 9.6,
   "last_researched_at": "2026-11-28T18:44:42Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:33:36Z",
+   "soft_fail": [
+    "not_talking_head"
+   ]
+  },
   "related_slugs": [
    "fakanau",
    "fatele"
@@ -50,7 +82,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -86,15 +118,11 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
- "fingerprint": "e0ca3ad409591e15",
- "updated": "2026-11-28"
+ "fingerprint": "6cb395afe48d579f",
+ "updated": "2026-12-14"
 }

@@ -43,6 +43,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bacchu-ber",
   "wikidata_qid": "Q1627601",
   "unesco": false,
+  "hero_video_youtube_id": "2g6vbd_t33E",
+  "video_stack": [
+   {
+    "youtube_id": "2g6vbd_t33E",
+    "role": "hero",
+    "title": "Bacchu-Ber",
+    "channel": "andrealfus05",
+    "hd": false
+   },
+   {
+    "youtube_id": "tbx-NEPeVSM",
+    "role": "rendition",
+    "title": "le Bacchu-Ber",
+    "channel": "jean-pierre jaussaud",
+    "hd": true
+   },
+   {
+    "youtube_id": "4f_nOfu0suQ",
+    "role": "rendition",
+    "title": "Bacchu-Ber - d'abord par des femmes de Pont-de-Cervières (Hautes-Alpes, 1939) puis par Mélusine 1974",
+    "channel": "Mélusine-Folk",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "_is_sacred": false,
   "country_before_research": "Italy",
@@ -117,6 +141,14 @@
   "sacred_note": "While performed on a saint's feast day, it is a traditional folk ritual rather than a restricted sacred rite.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:24:29Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "ballet",
    "tarantella",
@@ -277,16 +309,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -300,6 +328,6 @@
   "polished": false,
   "file": "episodes/bacchu-ber.json"
  },
- "fingerprint": "0250a38924a3cc21",
+ "fingerprint": "b68929ace576ba86",
  "updated": "2026-12-14"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "bachata-dance",
  "name": "Bachata (dance)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "DO"
@@ -41,6 +41,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bachata_(dance)",
   "wikidata_qid": "Q12414569",
   "unesco": true,
+  "hero_video_youtube_id": "85USoqN6WZ8",
+  "video_stack": [
+   {
+    "youtube_id": "85USoqN6WZ8",
+    "role": "hero",
+    "title": "ATACA & LA ALEMANA Bachata Dance Performance 40 MILLION VIEW PARTY At THE SALSA ROOM",
+    "channel": "TSR TYSONS",
+    "hd": true
+   },
+   {
+    "youtube_id": "dvTAvXU4EVE",
+    "role": "rendition",
+    "title": "Bailando Bachata - Chayanne | Marlon Alves Dance MAs",
+    "channel": "Marlon Alves",
+    "hd": true
+   },
+   {
+    "youtube_id": "VAMooF_U26A",
+    "role": "rendition",
+    "title": "Elena Khamsi & Derek ❤️  (La imitadora) Romeo Santos. {📍Valencia, Bachata} (BACHATA PASIÓN❤️‍🔥)",
+    "channel": "Elena Khamsi & Derek",
+    "hd": true
+   },
+   {
+    "youtube_id": "npA-foACPJ0",
+    "role": "rendition",
+    "title": "🕺💃 15 BACHATA BASIC MOVES TUTORIAL | You Need To Know To Start Dancing Right Now!",
+    "channel": "Bachata Mastery",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -100,6 +131,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:29:18Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "dhHGdBBF7Xk",
@@ -466,14 +503,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "study_video": "lesson"
   }
@@ -846,6 +877,6 @@
   "polished": false,
   "file": "episodes/bachata-dance.json"
  },
- "fingerprint": "84922ab937588c38",
- "updated": "2026-12-04"
+ "fingerprint": "5d990cc90000e12c",
+ "updated": "2026-12-14"
 }

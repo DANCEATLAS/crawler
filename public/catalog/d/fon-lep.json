@@ -25,6 +25,16 @@
    "rom-kbach"
   ],
   "unesco": false,
+  "hero_video_youtube_id": "DADuMHhQ4vc",
+  "video_stack": [
+   {
+    "youtube_id": "DADuMHhQ4vc",
+    "role": "hero",
+    "title": "Fon lep dancing for the thai king at wat phrathat doi suthep usa",
+    "channel": "Srisuda Popatas",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "status": "pending",
    "captions": []
@@ -35,6 +45,12 @@
   "qc_score": 6.4,
   "last_researched_at": "2026-11-24T21:28:20Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:35:01Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "khon",
    "anyeint",
@@ -44,7 +60,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 0,
+  "have": 1,
   "of": 15,
   "missing": [
    {
@@ -96,10 +112,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -109,6 +121,6 @@
    }
   ]
  },
- "fingerprint": "94024f40f83ec69b",
- "updated": "2026-11-24"
+ "fingerprint": "3066f34c3d66938e",
+ "updated": "2026-12-14"
 }

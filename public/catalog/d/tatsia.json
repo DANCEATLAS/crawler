@@ -26,6 +26,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tatsia",
   "wikidata_qid": "Q7688253",
   "unesco": false,
+  "hero_video_youtube_id": "xvUgmdTUkcc",
+  "video_stack": [
+   {
+    "youtube_id": "xvUgmdTUkcc",
+    "role": "hero",
+    "title": "George Dances the Tatsia",
+    "channel": "yorky11111",
+    "hd": false
+   },
+   {
+    "youtube_id": "X-J5E5AQJ6o",
+    "role": "rendition",
+    "title": "(TATSIA)-ANDRI GEORGIOU DANCING SCHOOL- ΤΑΤΣΙΑ-ΣΧΟΛΗ ΧΟΡΟΥ ΑΝΤΡΗ ΓΕΩΡΓΙΟΥ",
+    "channel": "andrigeorgiou_danceschool",
+    "hd": false
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -74,10 +91,13 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-04T20:42:10Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:22:47Z",
+   "soft_fail": [
+    "hd"
+   ]
   }
  },
  "profile": {
@@ -317,7 +337,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -327,10 +347,6 @@
    {
     "key": "rhythm",
     "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -347,6 +363,6 @@
   "polished": false,
   "file": "episodes/tatsia.json"
  },
- "fingerprint": "37aa2bf1988b9694",
- "updated": "2026-12-06"
+ "fingerprint": "611d7e600c9aa2ad",
+ "updated": "2026-12-14"
 }

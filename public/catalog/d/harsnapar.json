@@ -32,6 +32,37 @@
    "https://natakallam.com/blog/armenian-folk-dance/"
   ],
   "unesco": false,
+  "hero_video_youtube_id": "92ni_MegLME",
+  "video_stack": [
+   {
+    "youtube_id": "92ni_MegLME",
+    "role": "hero",
+    "title": "Traditional Armenian Bride Dance - Wedding Jan and Kristine - Harsnapar (Հարսնապար)",
+    "channel": "Jan Moeyaert",
+    "hd": true
+   },
+   {
+    "youtube_id": "Q5B324Ed5IE",
+    "role": "rendition",
+    "title": "Lia ev Gayanna harsnapar, harsi par +37455 89 87 99 Լիա հարսնապար, հարսի պար",
+    "channel": "Gayanna Armenia",
+    "hd": true
+   },
+   {
+    "youtube_id": "iTeadhXkoIo",
+    "role": "rendition",
+    "title": "Lena harsnapar",
+    "channel": "Erik Axajanyan",
+    "hd": false
+   },
+   {
+    "youtube_id": "0n57k2K5ksI",
+    "role": "rendition",
+    "title": "Harsnapar \"Bride's Dance\" (Հարսնապար)",
+    "channel": "VisitCard Armenia",
+    "hd": true
+   }
+  ],
   "image_significance": "The Armenian bride's solo dance. A representative image shows upright carriage, sweeping arm lines and embroidered dress — national, Armenia.",
   "lat": 40.17,
   "lng": 44.5,
@@ -43,13 +74,19 @@
   "qc_score": 8.3,
   "last_researched_at": "2026-11-19T20:15:57Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:36:02Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "armenian-dance"
   ]
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -89,16 +126,12 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
   "ritual_context": true
  },
- "fingerprint": "e857213b83f325a7",
- "updated": "2026-12-08"
+ "fingerprint": "092abce2e6bc22f8",
+ "updated": "2026-12-14"
 }

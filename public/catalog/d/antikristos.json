@@ -29,12 +29,49 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Antikristos",
   "wikidata_qid": "Q4774876",
   "unesco": false,
+  "hero_video_youtube_id": "CEe1gCZIh90",
+  "video_stack": [
+   {
+    "youtube_id": "CEe1gCZIh90",
+    "role": "hero",
+    "title": "Antikristos - Rochester Greek Festival - 2015",
+    "channel": "D Manou",
+    "hd": true
+   },
+   {
+    "youtube_id": "a5U-awdxIfk",
+    "role": "rendition",
+    "title": "Antikristos Karsilamas 9 10 17",
+    "channel": "Odyssey Dance Troupe",
+    "hd": true
+   },
+   {
+    "youtube_id": "EDPqvUhX8AM",
+    "role": "rendition",
+    "title": "Ισος -  Αντικρυστός γυναικείος χορός από τη Σινασό Καππαδοκίας",
+    "channel": "Μικρασιάτης",
+    "hd": true
+   },
+   {
+    "youtube_id": "IwKKTc6Fwhc",
+    "role": "rendition",
+    "title": "Δόμνα Σαμίου - Αντικρυστός Χορός",
+    "channel": "Greek_Culture",
+    "hd": false
+   }
+  ],
   "tier": "needs_curation",
   "_is_sacred": false,
   "research_gate": "review",
   "qc_score": 7.45,
   "last_researched_at": "2026-11-20T19:26:02Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:32:54Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "sirtaki",
    "syrtos",
@@ -44,7 +81,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 1,
+  "have": 2,
   "of": 15,
   "missing": [
    {
@@ -92,10 +129,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -105,6 +138,6 @@
    }
   ]
  },
- "fingerprint": "e18e04e43d815da1",
- "updated": "2026-11-21"
+ "fingerprint": "7b7b67d4afabc972",
+ "updated": "2026-12-14"
 }

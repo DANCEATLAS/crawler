@@ -17,6 +17,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Flitter_Dance",
   "wikidata_qid": "Q48803504",
   "unesco": false,
+  "hero_video_youtube_id": "MZhZUMJ_mVw",
+  "video_stack": [
+   {
+    "youtube_id": "MZhZUMJ_mVw",
+    "role": "hero",
+    "title": "Manx Dance Lesson: Flitter Dance",
+    "channel": "Culture Vannin",
+    "hd": true
+   },
+   {
+    "youtube_id": "TZdOfrlpaPs",
+    "role": "rendition",
+    "title": "Perree Bane Beg: Flitter Dance, Dance for Three, Girl's Jig, Daunse y Moain [Manx Folk Awards 2022]",
+    "channel": "Culture Vannin",
+    "hd": true
+   }
+  ],
   "tier": "needs_curation",
   "_is_sacred": false,
   "research_gate": "review",
@@ -25,11 +42,19 @@
   "pipeline_version": "v3.3",
   "is_sacred": true,
   "needs_eyes_on": true,
-  "sacred_note": "The dance and its associated food-throwing ritual are described as a survival of an ancient Gaelic ceremony of propitiation or sacrifice to the powers of the sea."
+  "sacred_note": "The dance and its associated food-throwing ritual are described as a survival of an ancient Gaelic ceremony of propitiation or sacrifice to the powers of the sea.",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:33:49Z",
+   "soft_fail": [
+    "not_talking_head"
+   ]
+  }
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 3,
   "of": 6,
   "missing": [
    {
@@ -41,16 +66,12 @@
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ]
  },
  "teaching_withheld": "The dance and its associated food-throwing ritual are described as a survival of an ancient Gaelic ceremony of propitiation or sacrifice to the powers of the sea.",
- "fingerprint": "5a2dba50c18d91fc",
- "updated": "2026-11-21"
+ "fingerprint": "008ca7463c44a4f1",
+ "updated": "2026-12-14"
 }

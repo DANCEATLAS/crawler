@@ -40,6 +40,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Scottish_sword_dances",
   "wikidata_qid": "Q117663",
   "unesco": false,
+  "hero_video_youtube_id": "m5TzrJuLZ8M",
+  "video_stack": [
+   {
+    "youtube_id": "m5TzrJuLZ8M",
+    "role": "hero",
+    "title": "Scottish Sword Dance competition at the world famous Braemar Gathering Highland Games in Scotland",
+    "channel": "Braemar Media",
+    "hd": true
+   },
+   {
+    "youtube_id": "VZ8De2ZtW_Q",
+    "role": "rendition",
+    "title": "Sword Dance competition with Scottish champions during the 2022 Drumtochty Highland Games",
+    "channel": "Braemar Media",
+    "hd": true
+   },
+   {
+    "youtube_id": "e0QmSAsheRc",
+    "role": "rendition",
+    "title": "Scottish Sword Dance display by young Highland Dancers during Pitlochry Highland Nights July 2022",
+    "channel": "Braemar Media",
+    "hd": true
+   },
+   {
+    "youtube_id": "aadE4sX6c_k",
+    "role": "rendition",
+    "title": "Scottish Sword Dance Royal Mile Edinburgh Scotland",
+    "channel": "tourscotland",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "_is_sacred": false,
   "country_before_research": "Spain",
@@ -116,6 +147,12 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_weak",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:28:11Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "flamenco",
    "sevillanas",
@@ -356,7 +393,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -366,10 +403,6 @@
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -386,6 +419,6 @@
   "polished": false,
   "file": "episodes/scottish-sword-dances.json"
  },
- "fingerprint": "e319761c458e4006",
- "updated": "2026-11-30"
+ "fingerprint": "af0f35a36d8fe795",
+ "updated": "2026-12-14"
 }

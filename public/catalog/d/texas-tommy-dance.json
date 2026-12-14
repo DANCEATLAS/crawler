@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "texas-tommy-dance",
  "name": "Texas Tommy (dance)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "US"
@@ -33,6 +33,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Texas_Tommy_(dance)",
   "wikidata_qid": "Q7708173",
   "unesco": false,
+  "hero_video_youtube_id": "N7RzWwENXwc",
+  "video_stack": [
+   {
+    "youtube_id": "N7RzWwENXwc",
+    "role": "hero",
+    "title": "Michael and Evita teach The Texas Tommy - Lindy Hop/Swing Dance Moves",
+    "channel": "Syncopated City",
+    "hd": true
+   },
+   {
+    "youtube_id": "0sZF_Uk990g",
+    "role": "rendition",
+    "title": "Lindy Hop Bases • Swing Outs with Switches (Swivels) & Texas Tommy",
+    "channel": "Swing Station",
+    "hd": true
+   },
+   {
+    "youtube_id": "PKfiW23JxtM",
+    "role": "rendition",
+    "title": "Texas Tommy variations",
+    "channel": "Samara Askew",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -67,6 +91,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "historical",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:31:01Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "N7RzWwENXwc",
@@ -88,6 +118,17 @@
     "channel": "swinginstyle",
     "level": "advanced",
     "pos": 1,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
+    "youtube_id": "nweiOsbRbM8",
+    "title": "2019-02-05 Rob & Emma Balboa Explorers Level 2+ Texas Tommy Hip Catch Class Recap",
+    "channel": "Brisbane Balboa Swing Dance",
+    "level": "intermediate",
+    "pos": 0,
     "neg": 0,
     "ratio": 0.5,
     "evidence": [],
@@ -308,14 +349,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
@@ -667,6 +702,6 @@
   "polished": false,
   "file": "episodes/texas-tommy-dance.json"
  },
- "fingerprint": "6d9883dc041d4eed",
+ "fingerprint": "48a7ce1db407da4d",
  "updated": "2026-12-14"
 }

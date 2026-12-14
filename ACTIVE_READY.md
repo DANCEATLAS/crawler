@@ -2,7 +2,7 @@
 
 _Measured 2026-12-14 by `pipeline/readiness.py` (standard AR-1); no model calls. The goal: many thousands._
 
-## 174 profiles are active-ready
+## 182 profiles are active-ready
 
 Active-ready means the machine has gathered and source-checked everything an AI teaching service needs to write the lesson for that dance. It is not human-reviewed, rights-cleared or platform-tested: that comes after this line (ACTIVE_PROFILE_STANDARD.md).
 
@@ -15,15 +15,15 @@ Since 30 November 2026 a studied video is read against what the dance is (`pipel
 | In the atlas | 1,619 |
 | Researched from sources (in the atlas) | 1,282 |
 | Published (passed every gate) | 1,125 |
-| **Active-ready** | **174** |
-| One item short | 184 |
-| Two items short | 104 |
-| Three to five short | 209 |
-| Story-ready, teaching withheld (sacred or restricted) | 129 |
+| **Active-ready** | **182** |
+| One item short | 178 |
+| Two items short | 102 |
+| Three to five short | 211 |
+| Story-ready, teaching withheld (sacred or restricted) | 138 |
 
 Video studied so far: 783 lessons, 834 performances.
 
-Pace over the last two weeks: +64 active-ready a week.
+Pace over the last two weeks: +68 active-ready a week.
 Pace over the last two weeks: +184 published a week.
 
 ## What holds profiles back most
@@ -32,7 +32,7 @@ Pace over the last two weeks: +184 published a week.
 |---|---:|
 | the steps with their counts | 546 |
 | what to avoid: common mistakes or safety | 329 |
-| a hero video that passed the vision check | 324 |
+| a hero video that passed the vision check | 295 |
 | a lesson or performance the machine studied, with timestamps | 274 |
 | a licensed picture or licensed footage | 247 |
 | two or more signature moves | 195 |
@@ -53,7 +53,6 @@ Pace over the last two weeks: +184 published a week.
 - **Allemande** — needs: a hero video that passed the vision check
 - **Apache** — needs: the steps with their counts
 - **Attan** — needs: a hero video that passed the vision check
-- **Bachata (dance)** — needs: a hero video that passed the vision check
 - **Baladi** — needs: a hero video that passed the vision check
 - **Balboa** — needs: a hero video that passed the vision check
 - **Ballet** — needs: a hero video that passed the vision check
@@ -64,6 +63,7 @@ Pace over the last two weeks: +184 published a week.
 - **Belly dance** — needs: a hero video that passed the vision check
 - **Biguine** — needs: the steps with their counts
 - **Bihu** — needs: a hero video that passed the vision check
+- **Black Bottom (dance)** — needs: a lesson or performance the machine studied, with timestamps
 - **Bossa Nova** — needs: a hero video that passed the vision check
 - **Branle** — needs: a hero video that passed the vision check
 - **Brazilian Zouk** — needs: a licensed picture or licensed footage

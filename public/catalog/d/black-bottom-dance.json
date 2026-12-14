@@ -36,6 +36,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Bottom_(dance)",
   "wikidata_qid": "Q608451",
   "unesco": false,
+  "hero_video_youtube_id": "OFTIfk6U3vo",
+  "video_stack": [
+   {
+    "youtube_id": "OFTIfk6U3vo",
+    "role": "hero",
+    "title": "The Black Bottom (1927)",
+    "channel": "StephendelRoser",
+    "hd": true
+   },
+   {
+    "youtube_id": "QBkHZMhAvrc",
+    "role": "rendition",
+    "title": "5 Cool Dance Moves from the 1920s",
+    "channel": "Yestervid",
+    "hd": true
+   },
+   {
+    "youtube_id": "i_iA57YoEoI",
+    "role": "rendition",
+    "title": "How to Dance the Black Bottom",
+    "channel": "CBC",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -99,6 +123,14 @@
   ],
   "movie_ready": true,
   "tradition_status": "revived",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:31:36Z",
+   "soft_fail": [
+    "named"
+   ]
+  },
   "related_slugs": [
    "charleston",
    "lindy-hop"
@@ -381,13 +413,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
@@ -403,6 +431,6 @@
   "polished": false,
   "file": "episodes/black-bottom-dance.json"
  },
- "fingerprint": "8c511c657f3fa2b7",
- "updated": "2026-12-06"
+ "fingerprint": "7e9632c0cfe12f9a",
+ "updated": "2026-12-14"
 }

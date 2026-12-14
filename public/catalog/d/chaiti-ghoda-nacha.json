@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chaiti-ghoda-nacha",
  "name": "Chaiti Ghoda Nacha",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -35,14 +35,28 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chaiti_ghoda",
   "wikidata_qid": "Q15724049",
   "unesco": false,
-  "hero_video_youtube_id": "a1jX37KcA2Y",
+  "hero_video_youtube_id": "hjfo0WVBFxk",
   "video_stack": [
    {
-    "youtube_id": "a1jX37KcA2Y",
+    "youtube_id": "hjfo0WVBFxk",
     "role": "hero",
-    "title": "Puri: Artists Perform Traditional Folk dance 'Chaiti Ghoda Nacha' At Badadanda",
-    "channel": "Argus News",
+    "title": "Ama loka kala  ama parm para chaiti ghoda nacha",
+    "channel": "maa kali. paribar",
     "hd": true
+   },
+   {
+    "youtube_id": "lWvznRBrmmA",
+    "role": "rendition",
+    "title": "CHAITI GHODA NACHA | ଚଇତି ଘୋଡା | Padma Shri Utsab Charan Das | BARABATI FESTIVAL | GHODA HORSE DANCE",
+    "channel": "AVR VENTURES",
+    "hd": true
+   },
+   {
+    "youtube_id": "RX_WxhOO-tc",
+    "role": "rendition",
+    "title": "Chaiti Ghoda Nacha, Puri 8260467122",
+    "channel": "Maheswar Pradhan",
+    "hd": false
    }
   ],
   "tier": "content_ready",
@@ -128,11 +142,14 @@
   "sacred_note": "The horse frame is a ritual object worshipped for eight days before dancing begins; the wooden head is considered a sacred relic and is stored in a temple between seasons.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:qc_replaced",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-18T21:22:15Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:22:09Z",
+   "soft_fail": [
+    "hd",
+    "camera_ok"
+   ]
   },
   "related_slugs": [
    "poikkaal-kuthirai-aattam",
@@ -351,14 +368,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "The horse frame is a ritual object worshipped for eight days before dancing begins; the wooden head is considered a sacred relic and is stored in a temple between seasons.",
  "episodes": {
@@ -370,6 +381,6 @@
   "polished": false,
   "file": "episodes/chaiti-ghoda-nacha.json"
  },
- "fingerprint": "c615294c184d5872",
- "updated": "2026-11-24"
+ "fingerprint": "3e4a33493a84ca5d",
+ "updated": "2026-12-14"
 }

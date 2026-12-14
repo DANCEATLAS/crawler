@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "marathukali",
  "name": "Marathukali",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -30,6 +30,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Poorakkali",
   "wikidata_qid": "Q6755039",
   "unesco": false,
+  "hero_video_youtube_id": "jGrgbZBfBIc",
+  "video_stack": [
+   {
+    "youtube_id": "jGrgbZBfBIc",
+    "role": "hero",
+    "title": "#poorakkali#marathukali#poorolsavam#andolrajeshpanikkar",
+    "channel": "sankumar media",
+    "hd": true
+   },
+   {
+    "youtube_id": "4SNre3ax5MY",
+    "role": "rendition",
+    "title": "Poorakkali-moonam niram-Marathukali-attakkat bhagavati kshetram,kakkat",
+    "channel": "vaisakh kkt",
+    "hd": true
+   },
+   {
+    "youtube_id": "UHp6cba_HRk",
+    "role": "rendition",
+    "title": "Poorakkali Marathukali Introduction 2",
+    "channel": "KMR VIDEO VLOGS",
+    "hd": false
+   },
+   {
+    "youtube_id": "rEpxEUPe-Xg",
+    "role": "rendition",
+    "title": "Kandoth Marathukali #Poorakkali 2025",
+    "channel": "Anju EduWorld",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -124,6 +155,12 @@
   "sacred_note": "Marathukali is a temple ritual performed under strict conditions of abstinence; it involves the recitation of sacred epics and is performed around a consecrated lamp.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:30:22Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "poorakkali"
   ]
@@ -327,14 +364,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Marathukali is a temple ritual performed under strict conditions of abstinence; it involves the recitation of sacred epics and is performed around a consecrated lamp.",
  "episodes": {
@@ -346,6 +377,6 @@
   "polished": false,
   "file": "episodes/marathukali.json"
  },
- "fingerprint": "004fd5dbea82f3ac",
- "updated": "2026-11-27"
+ "fingerprint": "1e6ec37a46c94f89",
+ "updated": "2026-12-14"
 }

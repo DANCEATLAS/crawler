@@ -32,6 +32,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Turkey_dance",
   "wikidata_qid": "Q7855143",
   "unesco": false,
+  "hero_video_youtube_id": "Sljh3CTXZ7M",
+  "video_stack": [
+   {
+    "youtube_id": "Sljh3CTXZ7M",
+    "role": "hero",
+    "title": "The Turkey Dance #short",
+    "channel": "DONNIE LAWS Appalachia",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -59,7 +69,13 @@
   "needs_eyes_on": true,
   "sacred_note": "The Turkey Dance is a significant traditional ceremony that must be completed by sunset. It involves specific regalia and songs that recount tribal history and honor veterans.",
   "movie_ready": true,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_qc": {
+   "verdict": "fail",
+   "checked_at": "2026-12-14T03:31:22Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -200,6 +216,6 @@
   "polished": false,
   "file": "episodes/turkey-dance.json"
  },
- "fingerprint": "ff7187a0ee2b9e9c",
- "updated": "2026-11-24"
+ "fingerprint": "8164412afefed8e1",
+ "updated": "2026-12-14"
 }

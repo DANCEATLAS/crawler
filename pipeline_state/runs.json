@@ -1,94 +1,5 @@
 [
  {
-  "stage": "build",
-  "started": "2026-11-29T19:39:12Z",
-  "finished": "2026-11-29T19:39:55Z",
-  "counters": {
-   "retired_by_audit": 122,
-   "new_rejected_hidden": 238,
-   "new_publish": 559,
-   "existing_research_rejected": 63,
-   "existing_reject": 63,
-   "existing_publish": 195,
-   "new_review_hidden": 178,
-   "existing_review": 92
-  },
-  "notes": [
-   "catalogue built: {'generated_at': '2026-11-29T19:39:54Z', 'count': 1451, 'with_hero': 1198, 'hero_qc_pass': 909, 'deep_profiles': 754, 'movie_ready': 221, 'with_albums': 60, 'with_images': 516, 'with_tutorials': 285, 'content_ready': 1177, 'new_from_pipeline': 559, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 238, 'new_publish': 559, 'existing_research_rejected': 63, 'existing_reject': 63, 'existing_publish': 195, 'new_review_hidden': 178, 'existing_review': 92}, 'pipeline': 'v3.3', 'research_gates': {'unreviewed': 542, 'publish': 754, 'review': 92, 'reject': 63}}"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "teaching",
-  "started": "2026-11-29T19:39:55Z",
-  "finished": "2026-11-29T19:48:13Z",
-  "counters": {
-   "basics_lessons_found": 6,
-   "science_ok": 2,
-   "paper_thin": 3,
-   "paper_ok": 1,
-   "method_ok": 13,
-   "mentor_look_ok": 10,
-   "llm_calls": 36,
-   "llm_failures": 4,
-   "llm_requests": 29,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "teachers ranked: 725; lessons to study for method: 13 (budget 10, 3 on the basics, 0 of them a teacher's talk; 3 read once more for the practices of 21 November, 36 such lessons waiting); engine on",
-   "model trouble: waited_seconds 139, overloaded 2, model_gone 2",
-   "refused for quota: gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 39s, on a video question); gemini-3.5-flash-lite (GenerateContentInputTokensPerModelPerMinute-FreeTier limit 250000, retry in 53s, on a video question)",
-   "teaching research: 156 lessons of 142 teachers studied (156 with the mentor look), 71 topic notes and 29 paper notes, 32 practices with two or more kinds of evidence"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "pedagogy",
-  "started": "2026-11-29T19:48:13Z",
-  "finished": "2026-11-29T20:08:17Z",
-  "counters": {
-   "video_ok": 37,
-   "video_not_a_lesson": 3,
-   "performance_ok": 48,
-   "performance_not_the_dance": 2,
-   "llm_calls": 101,
-   "llm_failures": 10,
-   "llm_requests": 90,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "lessons to study: 40 (budget 40)",
-   "performances to observe: 50",
-   "model trouble: waited_seconds 135, unusable_answer 5, overloaded 3, model_gone 2",
-   "playbook: 467 lessons across 335 dances"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
-  "stage": "footage",
-  "started": "2026-11-29T20:08:17Z",
-  "finished": "2026-11-29T20:09:47Z",
-  "counters": {
-   "lists_read": 21,
-   "clips_kept": 44,
-   "clips_left_out": 39,
-   "lists_with_nothing_kept": 5,
-   "lists_waiting": 0,
-   "llm_calls": 22,
-   "llm_failures": 0,
-   "llm_requests": 21,
-   "llm_unanswered": 0
-  },
-  "notes": [
-   "footage lists: 505 read before, 21 to read, 21 this run"
-  ],
-  "errors": [],
-  "version": "v3.3"
- },
- {
   "stage": "pictures",
   "started": "2026-11-29T20:09:47Z",
   "finished": "2026-11-29T20:12:16Z",
@@ -9609,6 +9520,177 @@
    "not researched, two readers say it is not a dance: Dev Udhni Ekadashi (a religious festival or holiday); Durga Puja (major Hindu festival); Ganesh Chaturthi (Hindu festival celebrating Ganesha); Holi (major Hindu festival); Kalahandi district (a district in southwestern Odisha, India); Krishna (major deity in Hinduism); Malabar Coast (southwestern region of Indian subcontinent); Marionette (a puppet controlled from above); Murshidabad (a town in West Bengal); Nambudiri (Malayali Brahmin caste); Nataraja (depiction of the deity Shiva); Natya Shastra (Sanskrit treatise on performing arts); Padhar (A Hindu caste in India); Puducherry (union territory) (a union territory of India); Pungi (musical instrument); Punjab, India (a state in northwestern India); Punjabi Qisse (tradition of oral story-telling); Punjabi language (Indo-Aryan language); Puranas (vast genre of Hindu literature); Rabi crop (agricultural crops sown in winter); Radha (Hindu goddess and consort of Krishna); Raga (melodic framework for Indian music); Rajmahal (a subdivisional town in Jharkhand); Ramayana (Hindu smriti epic poem); Rasiya (genre of Indian folk music); and 27 more",
    "targets: 0 (llm enabled=True)",
    "model trouble: unusable_answer 5, model_gone 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "hero_qc",
+  "started": "2026-12-14T03:21:38Z",
+  "finished": "2026-12-14T03:39:31Z",
+  "counters": {
+   "new_video_requeued": 11,
+   "gone_film_requeued": 0,
+   "videos_fetched": 226,
+   "verdict_fail": 36,
+   "evicted_for_recrawl": 20,
+   "verdict_pass": 56,
+   "replaced": 16,
+   "vision_pending": 3,
+   "llm_calls": 207,
+   "llm_failures": 9,
+   "llm_requests": 203,
+   "llm_unanswered": 7,
+   "llm_unserved": 7
+  },
+  "notes": [
+   "hero qc targets: 92 of 1673 heroes (vision=True)",
+   "model trouble: waited_seconds 11, day_quota_used_up 7, no_model_available 5, model_gone 2",
+   "refused for quota: gemini-3.5-flash-lite (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 500, retry in 16565s); gemini-3.1-flash-lite (GenerateRequestsPerMinutePerProjectPerModel-FreeTier limit 15, retry in 9s); gemini-3.1-flash-lite (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 500, retry in 15898s); gemini-3.8-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 15837s); gemini-3.7-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 15787s); gemini-3.6-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 15741s); gemini-3.5-flash (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 15741s); gemini-3-flash-preview (GenerateRequestsPerDayPerProjectPerModel-FreeTier limit 20, retry in 15628s)"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "build",
+  "started": "2026-12-14T03:39:31Z",
+  "finished": "2026-12-14T03:40:16Z",
+  "counters": {
+   "retired_by_audit": 122,
+   "new_rejected_hidden": 476,
+   "new_publish": 727,
+   "existing_research_rejected": 69,
+   "existing_reject": 69,
+   "existing_publish": 398,
+   "new_review_hidden": 310,
+   "existing_review": 95,
+   "country_corrected": 27,
+   "region_corrected": 17
+  },
+  "notes": [
+   "catalogue built: {'generated_at': '2026-12-14T03:40:16Z', 'count': 1619, 'with_hero': 1396, 'hero_qc_pass': 1130, 'deep_profiles': 1125, 'movie_ready': 421, 'with_albums': 128, 'with_images': 820, 'with_tutorials': 471, 'content_ready': 1419, 'new_from_pipeline': 727, 'retired': 122, 'counters': {'retired_by_audit': 122, 'new_rejected_hidden': 476, 'new_publish': 727, 'existing_research_rejected': 69, 'existing_reject': 69, 'existing_publish': 398, 'new_review_hidden': 310, 'existing_review': 95, 'country_corrected': 27, 'region_corrected': 17}, 'pipeline': 'v3.3', 'research_gates': {'publish': 1125, 'unreviewed': 330, 'review': 95, 'reject': 69}}"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "experience",
+  "started": "2026-12-14T03:40:20Z",
+  "finished": "2026-12-14T03:40:20Z",
+  "counters": {
+   "listed": 1619,
+   "may_be_taught": 864,
+   "ready_dances": 174,
+   "lines_of_the_scene": 40,
+   "lines_not_made_yet": 17,
+   "lines_every_ready_dance_has": 2,
+   "lines_fewer_than_half_have": 14,
+   "have_names_a_song": 69,
+   "library_has_names_a_song": 225,
+   "have_three_songs": 16,
+   "library_has_three_songs": 41,
+   "have_five_songs_for_a_playlist": 10,
+   "library_has_five_songs_for_a_playlist": 21,
+   "have_ten_songs_to_discover": 10,
+   "library_has_ten_songs_to_discover": 17,
+   "have_the_performers_of_the_style": 17,
+   "library_has_the_performers_of_the_style": 32,
+   "have_may_play_it_itself": 0,
+   "library_has_may_play_it_itself": 0,
+   "have_tempo_with_a_second_witness": 4,
+   "library_has_tempo_with_a_second_witness": 19,
+   "have_knows_the_beat_of_the_song": 27,
+   "library_has_knows_the_beat_of_the_song": 76,
+   "have_teaching_music_could_be_asked_for": 1,
+   "library_has_teaching_music_could_be_asked_for": 6,
+   "have_counted_steps": 172,
+   "library_has_counted_steps": 407,
+   "have_a_moment_to_show": 163,
+   "library_has_a_moment_to_show": 383,
+   "have_a_lesson_map": 37,
+   "library_has_a_lesson_map": 68,
+   "have_counts_as_two_teachers_count": 37,
+   "library_has_counts_as_two_teachers_count": 88,
+   "have_shares_words_of_movement": 63,
+   "library_has_shares_words_of_movement": 135,
+   "have_what_teachers_say": 164,
+   "library_has_what_teachers_say": 386,
+   "have_what_goes_wrong": 113,
+   "library_has_what_goes_wrong": 227,
+   "have_what_learners_say": 152,
+   "library_has_what_learners_say": 361,
+   "have_where_it_belongs": 174,
+   "library_has_where_it_belongs": 857,
+   "have_on_the_map": 31,
+   "library_has_on_the_map": 105,
+   "have_three_pictures": 77,
+   "library_has_three_pictures": 263,
+   "have_linked_to_the_world": 174,
+   "library_has_linked_to_the_world": 864,
+   "have_a_next_dance": 140,
+   "library_has_a_next_dance": 611,
+   "have_ten_things_to_offer": 161,
+   "library_has_ten_things_to_offer": 587,
+   "file_rewritten": 1
+  },
+  "notes": [],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "returns",
+  "started": "2026-12-14T03:40:20Z",
+  "finished": "2026-12-14T03:40:20Z",
+  "counters": {
+   "stages_read": 11,
+   "stages_that_gave_little": 9
+  },
+  "notes": [
+   "canon: a song is held for 45 of 580 dances asked; for 449 the music has another name or none in the catalogue",
+   "crossref: the count is held by two teachers for 91 dances; for 242 one teacher counts and no second was found",
+   "episodes: 6 of 1133 episode packs are complete",
+   "free_music: 538 free recordings gathered for 151 dances; 0 read; 0 offered to a learner",
+   "hero_qc: 337 listed dances have no film; 55 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 1660, a music video, a song or a film 117, few likes or no comments, and its title does not name the dance 28, fewer than 5 likes 24",
+   "moves: of 2119 steps teachers named, 1818 carry a name no other lesson uses; 81 words are shared by five dances",
+   "pedagogy: 422 lessons found wait to be watched; last night 40 were watched and 11 of them were not lessons; the steps question gave counted steps for 9 of 23 dances asked (4 teachers do not count aloud, 10 times the two readers differed)",
+   "research: of 259 new candidates the writer researched in 7 days, 49 were published; 109 were not dances and 93 were second pages of listed dances; last night two readers took 52 out of the queue before the writer and 0 wait to be read; 154 candidates are queued; 234 listed dances were never researched",
+   "tempo: a tempo is measured for 131 of 608 recordings found"
+  ],
+  "errors": [],
+  "version": "v3.3"
+ },
+ {
+  "stage": "checklist",
+  "started": "2026-12-14T03:40:21Z",
+  "finished": "2026-12-14T03:40:21Z",
+  "counters": {
+   "lines": 1035,
+   "written_by_hand": 421,
+   "proposed_by_the_machine": 0,
+   "moved_in_7_days_better": 16,
+   "moved_in_7_days_worse": 10,
+   "moved_in_7_days_new": 84,
+   "moved_in_7_days_gone": 7,
+   "do_not_work": 591,
+   "work_in_part": 345,
+   "work": 99,
+   "questions_nobody_has_answered": 279,
+   "ties_declared": 600,
+   "ties_that_hold": 7,
+   "ties_that_do_not_fit": 27,
+   "ties_open": 566,
+   "never_gone_over_by_a_session": 686,
+   "still_one_line": 246,
+   "not_reached_from_the_launch": 0,
+   "documents_never_read_for_the_list": 19,
+   "not_on_the_list": 0,
+   "bound_to_something_that_is_gone": 0,
+   "forecasts_due": 0,
+   "faults_of_the_source": 0,
+   "grew_by": 43
+  },
+  "notes": [
+   "weakest domains: B The mentor's body (17 of 18 lines do not work); E The mentor's eyes and ears (12 of 13 lines do not work); K Community (18 of 20 lines do not work)"
   ],
   "errors": [],
   "version": "v3.3"

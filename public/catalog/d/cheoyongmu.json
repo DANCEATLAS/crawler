@@ -38,13 +38,34 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Cheoyongmu",
   "wikidata_qid": "Q498220",
   "unesco": true,
-  "hero_video_youtube_id": "DSWYr-FNmQ8",
+  "hero_video_youtube_id": "hz38uVwbuZc",
   "video_stack": [
    {
-    "youtube_id": "DSWYr-FNmQ8",
+    "youtube_id": "hz38uVwbuZc",
     "role": "hero",
-    "title": "Korean Sword Dances and Swastikas",
-    "channel": "Atlantean Gardens",
+    "title": "Cheoyongmu",
+    "channel": "UNESCO",
+    "hd": false
+   },
+   {
+    "youtube_id": "7DwZPimgYFw",
+    "role": "rendition",
+    "title": "МДКМ Соллаль 2023 | танец в масках, Korean traditional dance Cheoyongmu",
+    "channel": "MDKM_RF",
+    "hd": true
+   },
+   {
+    "youtube_id": "gkcCBfQwzaY",
+    "role": "rendition",
+    "title": "처용무",
+    "channel": "ArtsKoreaTV",
+    "hd": false
+   },
+   {
+    "youtube_id": "iD4eoqRIJcs",
+    "role": "rendition",
+    "title": "유네스코 인류무형문화유산, 한국의 처용무 (영문 자막)",
+    "channel": "전통공연예술진흥재단",
     "hd": true
    }
   ],
@@ -77,11 +98,13 @@
   "sacred_note": "Originally performed as a ritual exorcism to drive off evil spirits and protect against smallpox, embodying sacred mythological and Confucian cosmological beliefs.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-16T21:54:45Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:22:01Z",
+   "soft_fail": [
+    "hd"
+   ]
   }
  },
  "profile": {
@@ -185,16 +208,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -208,6 +227,6 @@
   "polished": false,
   "file": "episodes/cheoyongmu.json"
  },
- "fingerprint": "64e44503b4b29846",
- "updated": "2026-11-21"
+ "fingerprint": "9bb4895ca296e3d3",
+ "updated": "2026-12-14"
 }

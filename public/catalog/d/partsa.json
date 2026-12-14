@@ -33,6 +33,37 @@
    "https://georgia.travel/why-georgia-georgian-dance"
   ],
   "unesco": false,
+  "hero_video_youtube_id": "o8O2tWS9R8I",
+  "video_stack": [
+   {
+    "youtube_id": "o8O2tWS9R8I",
+    "role": "hero",
+    "title": "Georgian Dance - \"Partsa\" (ფარცა)",
+    "channel": "Tornike Pkhaladze",
+    "hd": false
+   },
+   {
+    "youtube_id": "61lhsosCxmk",
+    "role": "rendition",
+    "title": "Georgian State Dance Company \"Partsa\"",
+    "channel": "Douglas W. Bush (Doug)",
+    "hd": false
+   },
+   {
+    "youtube_id": "PJt7bY5MFag",
+    "role": "rendition",
+    "title": "Partsa - Gürcü, Georgian dans, dance - İstanbul Kafkas / KAFKAS KARTALLARI",
+    "channel": "İstanbul Kafkas Dans Topluluğu KAFKAS KARTALLARI",
+    "hd": true
+   },
+   {
+    "youtube_id": "wxZ4FszVVs8",
+    "role": "rendition",
+    "title": "Momavali (The Future) Georgian Dance Partsa Perkhuli",
+    "channel": "Ansambli Momavali",
+    "hd": false
+   }
+  ],
   "image_significance": "Gurian round dance with 'live towers'. A representative image shows upright carriage, sweeping arm lines and embroidered dress — Guria, Georgia.",
   "lat": 42,
   "lng": 42,
@@ -44,6 +75,14 @@
   "qc_score": 7.95,
   "last_researched_at": "2026-11-22T19:44:59Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:38:55Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "perkhuli",
    "khorumi",
@@ -53,7 +92,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -93,15 +132,11 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
- "fingerprint": "f051560abaf686fc",
- "updated": "2026-12-13"
+ "fingerprint": "0beb1a05f0b4a461",
+ "updated": "2026-12-14"
 }

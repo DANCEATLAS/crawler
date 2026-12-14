@@ -22,6 +22,23 @@
    "tofo-tofo-dance-group"
   ],
   "unesco": false,
+  "hero_video_youtube_id": "4YAPcJmQRSY",
+  "video_stack": [
+   {
+    "youtube_id": "4YAPcJmQRSY",
+    "role": "hero",
+    "title": "Marumo A Moshate | Young BOY wins the Audience | Kiba / Dinaka",
+    "channel": "Fishermen JNK",
+    "hd": true
+   },
+   {
+    "youtube_id": "iZVwENBT77w",
+    "role": "rendition",
+    "title": "Marumo A Moshate | Kiba / Dinaka | Africa Day",
+    "channel": "Fishermen JNK",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "schema_version": 1,
    "status": "pending",
@@ -34,6 +51,12 @@
   "qc_score": 7.3,
   "last_researched_at": "2026-11-02T14:46:41Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:37:40Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "gumboot",
    "bobaraba",
@@ -43,7 +66,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 3,
   "of": 15,
   "missing": [
    {
@@ -87,10 +110,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -100,6 +119,6 @@
    }
   ]
  },
- "fingerprint": "b4c29df7547c0e5a",
- "updated": "2026-11-21"
+ "fingerprint": "bcbae9ff30ac3de8",
+ "updated": "2026-12-14"
 }

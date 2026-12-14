@@ -1,14 +1,14 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-14T02:35:02Z",
+ "generated_at": "2026-12-14T03:40:19Z",
  "last_night": {
   "date": "2026-12-14",
   "started": "2026-12-14T01:04:53Z",
-  "finished": "2026-12-14T02:35:01Z",
-  "minutes": 90,
-  "questions": 344,
+  "finished": "2026-12-14T02:37:46Z",
+  "minutes": 93,
+  "questions": 358,
   "unanswered": 0,
-  "stages": 17,
+  "stages": 33,
   "errors": [],
   "trouble": [
    "research: model trouble: overloaded 5, day_quota_used_up 4, model_gone 1",
@@ -119,8 +119,8 @@
   },
   {
    "date": "2026-12-14",
-   "minutes": 90,
-   "questions": 344,
+   "minutes": 93,
+   "questions": 358,
    "unanswered": 0,
    "errors": 0
   }
@@ -129,11 +129,11 @@
   "listed": 1619,
   "researched": 1282,
   "published": 1125,
-  "active_ready": 174,
-  "one_short": 184,
-  "two_short": 104,
-  "three_to_five_short": 209,
-  "story_ready_teaching_withheld": 129,
+  "active_ready": 182,
+  "one_short": 178,
+  "two_short": 102,
+  "three_to_five_short": 211,
+  "story_ready_teaching_withheld": 138,
   "lessons_studied": 783,
   "performances_observed": 834
  },
@@ -368,7 +368,7 @@
    "listed": 1619,
    "researched": 1282,
    "published": 1125,
-   "active_ready": 174,
+   "active_ready": 182,
    "lessons_studied": 783,
    "performances_observed": 834
   }
@@ -378,7 +378,7 @@
   "per_night": {
    "listed": 12.0,
    "published": 26.3,
-   "active_ready": 9.1
+   "active_ready": 9.6
   }
  },
  "blockers": [
@@ -395,7 +395,7 @@
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 324
+   "profiles": 295
   },
   {
    "key": "study_video",
@@ -515,16 +515,6 @@
    ]
   },
   {
-   "slug": "bachata-dance",
-   "name": "Bachata (dance)",
-   "needs": [
-    "a hero video that passed the vision check"
-   ],
-   "need_keys": [
-    "hero_video"
-   ]
-  },
-  {
    "slug": "baladi",
    "name": "Baladi",
    "needs": [
@@ -622,6 +612,16 @@
    ],
    "need_keys": [
     "hero_video"
+   ]
+  },
+  {
+   "slug": "black-bottom-dance",
+   "name": "Black Bottom (dance)",
+   "needs": [
+    "a lesson or performance the machine studied, with timestamps"
+   ],
+   "need_keys": [
+    "study_video"
    ]
   },
   {
@@ -883,18 +883,31 @@
   "practices_in_dna": 37
  },
  "last_crawl": {
-  "at": "2026-12-13T23:46:23Z",
+  "at": "2026-12-14T03:14:22Z",
   "hero": {
-   "to_try": 15,
-   "tried": 15,
-   "found": 7
+   "to_try": 148,
+   "tried": 148,
+   "found": 92,
+   "once_more_under_the_new_search": 40,
+   "still_waiting_for_it": 282,
+   "looked_for_with_a_name_in_its_own_language": 34,
+   "found_as_a_small_film": 59,
+   "videos_left_out_by_reason": {
+    "its title and description do not name the dance": 1700,
+    "few likes or no comments, and its title does not name the dance": 28,
+    "a music video, a song or a film": 117,
+    "fewer than 5 likes": 24,
+    "few likes for its views": 6,
+    "may not be shown inside a page": 6,
+    "too short or too long": 5
+   }
   },
   "lessons": {
-   "due": 15,
-   "looked_at": 15,
-   "found": 11,
-   "second_looks": 4,
-   "one_more_lesson": 4,
+   "due": 16,
+   "looked_at": 16,
+   "found": 9,
+   "second_looks": 1,
+   "one_more_lesson": 5,
    "without_a_wider_articles_names": 0
   },
   "viral": {

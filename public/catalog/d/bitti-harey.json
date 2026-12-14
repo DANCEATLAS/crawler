@@ -28,6 +28,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bitti_Harey",
   "wikidata_qid": "Q110129145",
   "unesco": false,
+  "hero_video_youtube_id": "F9VRBN6jEfQ",
+  "video_stack": [
+   {
+    "youtube_id": "F9VRBN6jEfQ",
+    "role": "hero",
+    "title": "Bitti Harey",
+    "channel": "karim Issa",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "_is_sacred": false,
   "research_gate": "publish",
@@ -61,7 +71,16 @@
   ],
   "publish_gate": "publish",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:25:03Z",
+   "soft_fail": [
+    "not_vertical",
+    "camera_ok"
+   ]
+  }
  },
  "profile": {
   "sections": {
@@ -230,7 +249,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 15,
   "missing": [
    {
@@ -270,10 +289,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -289,6 +304,6 @@
   "polished": false,
   "file": "episodes/bitti-harey.json"
  },
- "fingerprint": "13f9b33806426930",
- "updated": "2026-12-08"
+ "fingerprint": "b4a32de3f1727e7a",
+ "updated": "2026-12-14"
 }

@@ -38,6 +38,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Otole_dance",
   "wikidata_qid": "Q124338507",
   "unesco": false,
+  "hero_video_youtube_id": "hlEOvkDY_Zk",
+  "video_stack": [
+   {
+    "youtube_id": "hlEOvkDY_Zk",
+    "role": "hero",
+    "title": "OTOLE DANCE LONDON PART 1 - 2016",
+    "channel": "Doris Opiyo",
+    "hd": true
+   },
+   {
+    "youtube_id": "xaRaOLLQEXg",
+    "role": "rendition",
+    "title": "The Chief(Rwot)of Acholi was welcomed with Otole dance  at OKTOBERFEST Gulu City ",
+    "channel": "Peace Anena",
+    "hd": true
+   },
+   {
+    "youtube_id": "MFjrSG5UV0c",
+    "role": "rendition",
+    "title": "Otole Dance [Acholi Traditional Dance]",
+    "channel": "LUO VIBE Productions",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "_is_sacred": false,
   "research_gate": "publish",
@@ -48,6 +72,12 @@
   "publish_gate": "publish",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:27:42Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "agwara",
    "bakisimba",
@@ -212,7 +242,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -230,10 +260,6 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -254,6 +280,6 @@
   "polished": false,
   "file": "episodes/otole-dance.json"
  },
- "fingerprint": "4226f6fdf3088dcf",
- "updated": "2026-11-21"
+ "fingerprint": "9378e9e835599796",
+ "updated": "2026-12-14"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "mbalax",
  "name": "Mbalax",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "SN"
@@ -39,20 +39,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Mbalax",
   "wikidata_qid": "Q556959",
   "unesco": false,
-  "hero_video_youtube_id": "CshRBcXTexc",
+  "hero_video_youtube_id": "Ew-6qpJ_zKQ",
   "video_stack": [
    {
-    "youtube_id": "CshRBcXTexc",
+    "youtube_id": "Ew-6qpJ_zKQ",
     "role": "hero",
-    "title": "Le Mbalakh, la danse populaire du Sénégal *** BBC Afrique",
-    "channel": "BBC Afrique",
+    "title": "Malick Ndiaye and Galang Crew   ´ Ji Koulou ´ - Sabar / Mbalax",
+    "channel": "Sara Galan",
     "hd": true
    },
    {
-    "youtube_id": "GT73yp45tys",
+    "youtube_id": "jIWJmeIzqVE",
     "role": "rendition",
-    "title": "Leumbeul",
-    "channel": "Danse Mbalax Challenge",
+    "title": "Old Mbalax Dance 🇸🇳🇸🇳",
+    "channel": "Babacar Top",
     "hd": false
    }
   ],
@@ -90,13 +90,11 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-12-10T01:23:15Z",
-   "soft_fail": [
-    "not_talking_head"
-   ]
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:23:04Z",
+   "soft_fail": []
   },
   "tutorials": [
    {
@@ -381,14 +379,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
@@ -541,6 +533,6 @@
   "polished": false,
   "file": "episodes/mbalax.json"
  },
- "fingerprint": "62ed729089321c49",
+ "fingerprint": "172433010e757cd4",
  "updated": "2026-12-14"
 }

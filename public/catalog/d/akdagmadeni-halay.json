@@ -40,6 +40,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Halay",
   "wikidata_qid": "Q24913871",
   "unesco": false,
+  "hero_video_youtube_id": "ZfcNkEjAZE0",
+  "video_stack": [
+   {
+    "youtube_id": "ZfcNkEjAZE0",
+    "role": "hero",
+    "title": "Yozgat Akdağmadeni halay 5",
+    "channel": "Ayhan Çağlayan",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -53,6 +63,12 @@
   "profile_long": "Akdağmadeni halay traces its origins to the early 20th century in the Akdağmadeni district of Yozgat Province, located in Central Anatolia. During this period, Pontic Greek miners migrated from the Eastern Black Sea region to work in Akdağmadeni. These miners brought with them a distinct slow-paced, semi-circular dance known in Pontic Greek as Khalái (Χαλάι). The dance took its name from the refrain of a Turkish folk song popular among the community that accompanied the performance, indicating that these Pontic Greeks were Turkish-speaking. The term eventually caught on among neighboring communities in Cappadocia and was generalized across Turkey to describe all hand-held circular and line folk dances.\n\nHow it is danced relies on a unison semi-circular or line formation with dancers holding each other. The performance begins at a slow, deliberate pace characterized by intense bending movements and rhythmic foot strikes against the earth. Dancers begin the movement on the right foot, stepping diagonally to the right for the first three counts. On the fourth count, the dancers extend their feet toward the center of the circle. On the fifth step, they step backward with the left foot, placing the toe pointed inward and the heel outward. On the sixth step, the dancers return their feet to the position of the fourth step before repeating the entire cycle in synchronized unison.\n\nThe dance is traditionally accompanied by musical instruments including the violin, oud, zurna (a double-reed wind instrument), and davul (a large double-headed drum). The instrumentation blends the lyrical string sounds of the violin and oud with the piercing, high-volume outdoor sonorities of the zurna and davul. Performances often start at a measured, deliberate tempo before gradually accelerating as the musical phrasing intensifies.\n\nParticipants traditionally wear regional Central Anatolian attire suitable for community celebrations. The dancers form a connected chain, holding each other by the fingers, hands, or shoulders. The lead dancer at the front of the line and the trailing dancer at the end often wave a traditional handkerchief known as a mendil to direct the group and emphasize key movement counts.\n\nWhile originally developed by Turkish-speaking Pontic Greek mining families as a communal expression, the dance rapidly spread to broader populations in Cappadocia and neighboring provinces such as Sivas, Çorum, and Kayseri. Each locale adapted the structure into distinct regional variants while maintaining the underlying six-step core, cementing Akdağmadeni's role in the wider lineage of Anatolian halay traditions.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:24:03Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "elaz-g-dik-halay",
    "armenian-dance"
@@ -248,16 +264,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -278,6 +290,6 @@
   "polished": false,
   "file": "episodes/akdagmadeni-halay.json"
  },
- "fingerprint": "fecc3b01608cb569",
- "updated": "2026-11-28"
+ "fingerprint": "e4e612ff31970153",
+ "updated": "2026-12-14"
 }

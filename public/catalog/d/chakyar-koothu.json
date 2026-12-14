@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chakyar-koothu",
  "name": "Chakyar koothu",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -32,6 +32,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chakyar_koothu",
   "wikidata_qid": "Q2740885",
   "unesco": false,
+  "hero_video_youtube_id": "7_Kxpjf1l6k",
+  "video_stack": [
+   {
+    "youtube_id": "7_Kxpjf1l6k",
+    "role": "hero",
+    "title": "Chakyar Koothu at Sree Peralassery Temple. ചാക്യാർ കൂത്ത് / കൂത്ത്. Kerala Classical Art.",
+    "channel": "Swanky Bohemian",
+    "hd": true
+   },
+   {
+    "youtube_id": "oRrWIrdPEc4",
+    "role": "rendition",
+    "title": "Chakyar Koothu | ചാക്യാർക്കൂത്ത് | Indian Folk | Mazha Mizhi |മഴമിഴി |മൾട്ടി മീഡിയ മെഗാസ്ട്രീമിങ്ങ്",
+    "channel": "Bharat Bhavan Kerala",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -60,6 +77,12 @@
   "sacred_note": "Traditionally restricted to performance within temple Koothambalams by members of the Chakyar community as part of temple rituals.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:23:37Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "nangiar-koothu",
    "kathakali",
@@ -184,19 +207,45 @@
   "movie_ready": false,
   "schema": 5,
   "tradition_status": "living",
+  "footage": [
+   {
+    "title": "Chakyar Koothu of Kerala",
+    "url": "https://archive.org/details/dni.ncaa.CVI-BETA_796-BC",
+    "year": 2000,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Cinema Vision India, Mumbai ( CVI ) Collection Surabhi TV Series Identifier BETA/796 Title Chakyar Koothu of Kerala Alternative CVI-BETA_796-BC Medium Betacam ExtentOriginal 00:17:54 Spatial Mumbai Temporal Feature Story For Television Broadcast Created 21.02.2000 Condition Goo",
+    "source": "archive"
+   },
+   {
+    "title": "Conversation with Shri Chakyar Koothu Rajan (Vol. I)",
+    "url": "https://archive.org/details/dni.ncaa.CVI-SUR_R_4978-UMHB",
+    "year": 1998,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Cinema Vision India, Mumbai ( CVI ) Collection Surabhi TV Series Identifier SUR/R/4978 Title Conversation with Shri Chakyar Koothu Rajan (Vol. I) Alternative CVI-SUR_R_4978-UMHB Medium U-Matic (Hi-Band) ExtentOriginal 00:22:19 Spatial Mumbai Temporal Feature Story For Televisio",
+    "source": "archive"
+   },
+   {
+    "title": "Conversation with Shri Chakyar Koothu Rajan (Vol. II)",
+    "url": "https://archive.org/details/dni.ncaa.CVI-SUR_R_4979-UMHB",
+    "year": 1998,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Administrative Source Cinema Vision India, Mumbai ( CVI ) Collection Surabhi TV Series Identifier SUR/R/4979 Title Conversation with Shri Chakyar Koothu Rajan (Vol. II) Alternative CVI-SUR_R_4979-UMHB Medium U-Matic (Hi-Band) ExtentOriginal 00:22:55 Spatial Mumbai Temporal Feature Story For Televisi",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-14T01:31:18Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Traditionally restricted to performance within temple Koothambalams by members of the Chakyar community as part of temple rituals.",
  "episodes": {
@@ -208,6 +257,6 @@
   "polished": false,
   "file": "episodes/chakyar-koothu.json"
  },
- "fingerprint": "2dfbcf85714b28f0",
+ "fingerprint": "c86d67bc30affde2",
  "updated": "2026-12-14"
 }

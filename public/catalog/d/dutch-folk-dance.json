@@ -29,12 +29,49 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dutch_folk_dance",
   "wikidata_qid": "Q2266542",
   "unesco": false,
+  "hero_video_youtube_id": "2_6QGyUj6wI",
+  "video_stack": [
+   {
+    "youtube_id": "2_6QGyUj6wI",
+    "role": "hero",
+    "title": "De Zes Dorpen | Dutch Folk Dance | Dansensemble Phoenix | Fest’ In Folk Corredoura 2025",
+    "channel": "Dansensemble Phoenix",
+    "hd": true
+   },
+   {
+    "youtube_id": "adbtFXlal9k",
+    "role": "rendition",
+    "title": "Tanisha Steals the Show with Dutch Folk Dance | Litera Valley School Patna",
+    "channel": "Nitesh Nishu",
+    "hd": false
+   },
+   {
+    "youtube_id": "z42YziS4ZZg",
+    "role": "rendition",
+    "title": "DUTCH FOLK DANCE [BELANDA] - KELOMPOK 6",
+    "channel": "xiivens niors",
+    "hd": false
+   },
+   {
+    "youtube_id": "O_XD2c94_58",
+    "role": "rendition",
+    "title": "Staphorst | Dutch Folk Dance",
+    "channel": "Dansensemble Phoenix",
+    "hd": true
+   }
+  ],
   "tier": "needs_curation",
   "_is_sacred": false,
   "research_gate": "reject",
   "qc_score": 8.1,
   "last_researched_at": "2026-11-23T23:37:01Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:33:34Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "waltz",
    "ambasse-bey",
@@ -44,7 +81,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 4,
   "of": 15,
   "missing": [
    {
@@ -88,15 +125,11 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
- "fingerprint": "4064414db58ed0b7",
- "updated": "2026-11-24"
+ "fingerprint": "407aab2a7e2b9528",
+ "updated": "2026-12-14"
 }

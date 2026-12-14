@@ -38,6 +38,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Humppa",
   "wikidata_qid": "Q1051575",
   "unesco": false,
+  "hero_video_youtube_id": "HPoVp1zs8sQ",
+  "video_stack": [
+   {
+    "youtube_id": "HPoVp1zs8sQ",
+    "role": "hero",
+    "title": "Europeade humppa, easier version",
+    "channel": "Europeade 2017 Turku (Europeade2017)",
+    "hd": false
+   },
+   {
+    "youtube_id": "ZVwIbEQR_8Q",
+    "role": "rendition",
+    "title": "Grandpa's Humppa Riot / Dance @ Assembly Summer 2012",
+    "channel": "Scrin",
+    "hd": true
+   },
+   {
+    "youtube_id": "2JI8cfp5ybI",
+    "role": "rendition",
+    "title": "The Humppa Dancing Ikarus",
+    "channel": "Ivan K",
+    "hd": true
+   },
+   {
+    "youtube_id": "YXS1ravN33Y",
+    "role": "rendition",
+    "title": "Europeade Ball - Humppa 10/11",
+    "channel": "Europeade - together virtually",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -89,6 +120,14 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:26:23Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "foxtrot",
    "polka",
@@ -289,7 +328,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -309,10 +348,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -327,6 +362,6 @@
   "polished": false,
   "file": "episodes/humppa.json"
  },
- "fingerprint": "7698127b6d701d96",
- "updated": "2026-11-21"
+ "fingerprint": "44b2c3dad4d3c584",
+ "updated": "2026-12-14"
 }

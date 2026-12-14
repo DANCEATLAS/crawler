@@ -14,7 +14,7 @@ Evaluated 2026-12-14. No model calls; existing budgets unchanged.
 | review | 1802 |
 | platform | 1802 |
 
-Technology evidence needing recheck: video_learning, pose_feedback, live_interaction, social_sync, spatial_delivery, music_rights
+Technology evidence needing recheck: video_learning, pose_feedback, social_sync, spatial_delivery, music_rights
 
 Read ACTIVE_PROFILE_STANDARD.md and MUSIC_STRATEGY.md. Detailed gaps: pipeline_state/activation_gaps.json.
 Only research gaps enter the existing capped enrichment queue. Rights, human review and platform work need their own evidence; model retries cannot clear them.

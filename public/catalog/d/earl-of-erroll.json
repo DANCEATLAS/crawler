@@ -31,6 +31,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Earl_of_Erroll_(reel)",
   "wikidata_qid": "Q20046370",
   "unesco": false,
+  "hero_video_youtube_id": "SyU4PEdEXlM",
+  "video_stack": [
+   {
+    "youtube_id": "SyU4PEdEXlM",
+    "role": "hero",
+    "title": "Earl of Erroll",
+    "channel": "Katy Dillon",
+    "hd": true
+   },
+   {
+    "youtube_id": "Ih3r38Y8t-A",
+    "role": "rendition",
+    "title": "2020 Pacific Northwest Virtual Highland Games - Highland Dancing Earl of Erroll",
+    "channel": "Seattle Scottish Highland Games Association",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -57,6 +74,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:31:59Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "M2h0hp2qOK0",
@@ -296,16 +319,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "posture",
     "label": "posture"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
@@ -565,6 +584,6 @@
   "polished": false,
   "file": "episodes/earl-of-erroll.json"
  },
- "fingerprint": "a7b87d380af4aa7c",
- "updated": "2026-11-27"
+ "fingerprint": "012eb9f0519a80df",
+ "updated": "2026-12-14"
 }

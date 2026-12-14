@@ -41,6 +41,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Kumina",
   "wikidata_qid": "Q2425480",
   "unesco": false,
+  "hero_video_youtube_id": "17YaNQTH_iI",
+  "video_stack": [
+   {
+    "youtube_id": "17YaNQTH_iI",
+    "role": "hero",
+    "title": "JAMAICA KUMINA DANCE",
+    "channel": "Shavaughn byndloss",
+    "hd": true
+   },
+   {
+    "youtube_id": "bo42eQWNdo4",
+    "role": "rendition",
+    "title": "Pocomania & Revival Zion: Exploring the Rich History and Spiritual Impact",
+    "channel": "deeptruthja",
+    "hd": false
+   }
+  ],
   "image_significance": "Revivalist possession dance. A representative image shows ceremonial regalia in a ritual context — imagery should be handled respectfully, not as spectacle — Jamaica.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -62,6 +79,14 @@
   "sacred_note": "Kumina is a sacred religious healing tradition involving spirit possession and ancestor veneration; outsiders must respect ritual boundaries and avoid treating sacred ceremonies as secular entertainment.",
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:27:48Z",
+   "soft_fail": [
+    "not_vertical"
+   ]
+  },
   "related_slugs": [
    "jamaican-quadrille",
    "maypole-dance-jamaica",
@@ -163,16 +188,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 4,
   "of": 6,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "picture",
@@ -190,6 +211,6 @@
   "polished": false,
   "file": "episodes/pukkumina.json"
  },
- "fingerprint": "fc706d723a427db9",
- "updated": "2026-11-26"
+ "fingerprint": "f4dde8803e812744",
+ "updated": "2026-12-14"
 }

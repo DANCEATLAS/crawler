@@ -41,6 +41,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Calabrian_tarantella",
   "wikidata_qid": "Q576172",
   "unesco": false,
+  "hero_video_youtube_id": "S0HMJHyFnxY",
+  "video_stack": [
+   {
+    "youtube_id": "S0HMJHyFnxY",
+    "role": "hero",
+    "title": "Tarantella Calabrese a Piazza Duomo Reggio Calabria 13/09/2022",
+    "channel": "Giacomo Ligato - GL PHOTO VIDEO",
+    "hd": true
+   },
+   {
+    "youtube_id": "cfg_FxIDBTQ",
+    "role": "rendition",
+    "title": "Tarantella Calabrese a Piazza Duomo Reggio Calabria  16/092025",
+    "channel": "Giacomo Ligato - GL PHOTO VIDEO",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "status": "pending",
    "captions": []
@@ -67,6 +84,14 @@
   ],
   "movie_ready": true,
   "tradition_status": "revived",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:25:07Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "ballet",
    "tarantella",
@@ -299,7 +324,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -309,10 +334,6 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -330,6 +351,6 @@
   "polished": false,
   "file": "episodes/calabrian-tarantella.json"
  },
- "fingerprint": "d552163af2301716",
- "updated": "2026-12-01"
+ "fingerprint": "fad9fcb6ed691118",
+ "updated": "2026-12-14"
 }

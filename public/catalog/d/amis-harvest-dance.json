@@ -37,6 +37,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Amis_harvest_festivals",
   "wikidata_qid": "Q21041633",
   "unesco": false,
+  "hero_video_youtube_id": "CBMjaxsrpuw",
+  "video_stack": [
+   {
+    "youtube_id": "CBMjaxsrpuw",
+    "role": "hero",
+    "title": "Amis harvest dance, Taiwan",
+    "channel": "travelvideos",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "status": "pending",
    "captions": []
@@ -66,6 +76,12 @@
   "sacred_note": "The songs and dances are considered a serious medium for communicating with ancestors and gods; outsiders should respect the solemnity of the rituals and the specific tribal protocols.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:24:20Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "awa-odori",
    "bon-odori",
@@ -179,16 +195,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -202,6 +214,6 @@
   "polished": false,
   "file": "episodes/amis-harvest-dance.json"
  },
- "fingerprint": "47aaaacc70d90cbd",
- "updated": "2026-11-24"
+ "fingerprint": "916ae916870480ed",
+ "updated": "2026-12-14"
 }

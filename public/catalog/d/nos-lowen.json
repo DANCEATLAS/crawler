@@ -36,6 +36,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Nos_lowen",
   "wikidata_qid": "Q17017392",
   "unesco": false,
+  "hero_video_youtube_id": "-EngqH3s4XY",
+  "video_stack": [
+   {
+    "youtube_id": "-EngqH3s4XY",
+    "role": "hero",
+    "title": "Klub Nos Lowen Ros Vean with Jackson's Claret",
+    "channel": "Neil Davey",
+    "hd": true
+   },
+   {
+    "youtube_id": "71NQrmjSKRs",
+    "role": "rendition",
+    "title": "St Piran Nos Lowen (A night of Cornish Dance) with Skillywidden !",
+    "channel": "Old Bakery Studios Truro",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -49,6 +66,12 @@
   "profile_long": "Nos lowen, translating literally from the Cornish language as 'happy night' (pluralised formally as nosow lowen), is a vibrant style of Cornish-Celtic dance and social gathering that took shape across Cornwall during the 1990s. The movement began roughly twenty years after the broader revival of traditional Cornish dancing had commenced in the 1970s. Earlier revival efforts had largely framed social dance nights through the troyl format—an approach heavily patterned after Scottish or Irish cèilidhs, which typically relied on a formal caller shouting instructions to guide sets of dancers through predetermined figures. In contrast, nos lowen emerged as a distinct reaction against these structured and caller-led constraints, drawing primary inspiration from Brittany's fest noz movement that had revitalized Breton community dance since the 1960s.\n\nThe philosophy of nos lowen centres entirely on communal access and uninhibited participation. To dismantle barriers for novices, the movement strips away the caller entirely, turning the dance floor into an intuitive space of shared physical rhythm. The repertoire intentionally highlights simpler and historically older choreographic categories, notably snake dances and processional furry dances. In these long chain formations, experienced participants guide the line through halls and community spaces, allowing newcomers to link hands, follow the step, and become absorbed in the motion without prior rehearsals or spoken direction. This structure allows dancers to focus on rhythmic cohesion rather than complex memorized sequences.\n\nMusically, nos lowen catalyzed a dynamic shift within contemporary Cornish traditional sound. An associated progressive musical style evolved alongside the dancing, specifically designed to appeal to younger audiences while sustaining the physical demands of long, unbroken communal chains. Ensembles playing for nosow lowen place intense emphasis on driving, repetitive rhythms and extended song arrangements. This deliberate musical repetition builds a communal, trance-like dynamic that sustains dancers through winding pathways. While traditional instruments carry the melodies and rhythms, the sonic atmosphere leans forward into modern folk arrangements, creating an energetic social environment distinct from sedate concert presentations.\n\nThe nos lowen movement was initially spearheaded by traditional dancers alongside the pioneering Cornish folk group Sowena, whose efforts established the viability of caller-free community dancing. Over the following decades, a cadre of influential bands took up the mantle, including Dalla, Tredanek, Davey & Dyer, and Heb Mar. These ensembles expanded the sonic footprint of the revival, composing and arranging extended tracks tailored specifically to the winding lines of snake and furry dances. Alongside the traditional troyl, which also continues to thrive, nos lowen remains a cornerstone of 21st-century Cornish cultural identity, embodying a modern Celtic dance tradition where ancient communal chains meet progressive acoustic drive.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:qc_replaced",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:27:18Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "troyl",
    "furry-dance"
@@ -256,7 +279,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -284,10 +307,6 @@
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -306,6 +325,6 @@
   "polished": false,
   "file": "episodes/nos-lowen.json"
  },
- "fingerprint": "6e2bee323d4cb6e2",
- "updated": "2026-12-02"
+ "fingerprint": "a105f50a48c217e3",
+ "updated": "2026-12-14"
 }

@@ -9,7 +9,9 @@
   "Write it in pipeline_state/checklist.json: new lines with the day they were added, and the day on every line gone over. Publish it; the night rebuilds CHECKLIST.md.",
   "Answer the owner with the picture, in this order: what does not work, the weakest domain first; what does not work together; what I do not understand; where I recommend looking, and why. Not what was done.",
   "No apology. A mistake is entered as a line with what it showed.",
-  "The assumption to work from: what the assistant does not understand is what will bring the project down."
+  "The assumption to work from: what the assistant does not understand is what will bring the project down.",
+  "Before answering, run the watch of platforms by search (rule 16 of the ledger): write each reading against the lines L1.1.1 to L1.1.11 with where it comes from and its day, score any forecast whose event is found, and say whether it is time to call the owner to try.",
+  "Asked how the research or the library is doing: read pipeline_state/returns.json first (rule 17 of the ledger). A stage that ran is not a stage that gave something; the answer is made of what each automation gave back for what it spent, the weakest first."
  ],
  "states": {
   "unknown": "nobody has examined it",
@@ -34,7 +36,7 @@
     "do_not": 47,
     "by_hand": 28,
     "by_hand_that_do_not_work": 16,
-    "questions": 16,
+    "questions": 17,
     "weakest": [
      "T6",
      "T12",
@@ -53,13 +55,13 @@
     "id": "L0.2",
     "says": "The widest knowledge",
     "state": "partial",
-    "rests_on": 206,
+    "rests_on": 214,
     "work": 20,
-    "partly": 75,
-    "do_not": 111,
-    "by_hand": 87,
-    "by_hand_that_do_not_work": 48,
-    "questions": 37,
+    "partly": 79,
+    "do_not": 115,
+    "by_hand": 95,
+    "by_hand_that_do_not_work": 52,
+    "questions": 62,
     "weakest": [
      "V3",
      "A8",
@@ -87,7 +89,7 @@
     "do_not": 61,
     "by_hand": 27,
     "by_hand_that_do_not_work": 21,
-    "questions": 18,
+    "questions": 19,
     "weakest": [
      "P2",
      "P4",
@@ -109,16 +111,17 @@
     "id": "L0.4",
     "says": "People want to keep using it",
     "state": "nothing",
-    "rests_on": 50,
+    "rests_on": 51,
     "work": 2,
     "partly": 7,
-    "do_not": 41,
-    "by_hand": 30,
-    "by_hand_that_do_not_work": 28,
-    "questions": 15,
+    "do_not": 42,
+    "by_hand": 31,
+    "by_hand_that_do_not_work": 29,
+    "questions": 17,
     "weakest": [
      "R1",
      "R5",
+     "R5.1",
      "R6",
      "K1",
      "R4",
@@ -129,8 +132,7 @@
      "R10.m1",
      "R11",
      "R13",
-     "K2",
-     "K3"
+     "K2"
     ]
    }
   ]
@@ -144,10 +146,10 @@
     "state": "nothing",
     "rests_on": 9,
     "work": 0,
-    "partly": 0,
-    "do_not": 9,
+    "partly": 1,
+    "do_not": 8,
     "by_hand": 5,
-    "by_hand_that_do_not_work": 5,
+    "by_hand_that_do_not_work": 4,
     "questions": 3,
     "weakest": [
      "C1",
@@ -159,17 +161,16 @@
     "id": "L1.2",
     "says": "The picture is good enough that a person wants to stay in it: a figure standing in the room, seen with both eyes, wide and bright",
     "state": "nothing",
-    "rests_on": 10,
+    "rests_on": 9,
     "work": 0,
-    "partly": 1,
-    "do_not": 9,
-    "by_hand": 7,
-    "by_hand_that_do_not_work": 7,
-    "questions": 4,
+    "partly": 2,
+    "do_not": 7,
+    "by_hand": 6,
+    "by_hand_that_do_not_work": 5,
+    "questions": 5,
     "weakest": [
      "B1",
      "W11",
-     "W11.m2",
      "W11.m1",
      "B4",
      "B9"
@@ -179,17 +180,18 @@
     "id": "L1.3",
     "says": "A bored person turns to BDF where today they turn to short videos",
     "state": "nothing",
-    "rests_on": 7,
+    "rests_on": 8,
     "work": 1,
     "partly": 2,
-    "do_not": 4,
-    "by_hand": 3,
-    "by_hand_that_do_not_work": 3,
-    "questions": 1,
+    "do_not": 5,
+    "by_hand": 4,
+    "by_hand_that_do_not_work": 4,
+    "questions": 3,
     "weakest": [
      "R1",
      "R4",
-     "R5"
+     "R5",
+     "R5.1"
     ]
    },
    {
@@ -359,7 +361,7 @@
     "do_not": 16,
     "by_hand": 13,
     "by_hand_that_do_not_work": 13,
-    "questions": 2,
+    "questions": 3,
     "weakest": [
      "T12"
     ]
@@ -401,37 +403,37 @@
   ]
  },
  "picture": {
-  "lines": 998,
-  "written_by_hand": 391,
-  "counted_by_the_machine": 601,
-  "proposed_by_the_machine_and_confirmed_by_a_second_model": 6,
+  "lines": 1035,
+  "written_by_hand": 421,
+  "counted_by_the_machine": 614,
+  "proposed_by_the_machine_and_confirmed_by_a_second_model": 0,
   "by_state": {
-   "nightly": 76,
+   "nightly": 68,
    "proven": 0,
    "kept": 31,
-   "partial": 324,
-   "unknown": 91,
-   "nothing": 283,
-   "paper": 73,
-   "gap": 120
+   "partial": 345,
+   "unknown": 90,
+   "nothing": 295,
+   "paper": 76,
+   "gap": 130
   },
-  "work": 107,
-  "partly": 324,
-  "do_not_work": 567,
-  "questions_nobody_has_answered": 234,
+  "work": 99,
+  "partly": 345,
+  "do_not_work": 591,
+  "questions_nobody_has_answered": 279,
   "questions_asked_by_the_machine": 17,
-  "never_gone_over_by_a_session": 673,
+  "never_gone_over_by_a_session": 686,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 221,
-  "say_nothing_of_what_is_not_understood": 95,
+  "still_one_line": 246,
+  "say_nothing_of_what_is_not_understood": 100,
   "ties": {
-   "declared": 526,
+   "declared": 600,
    "hold_with_what_made_them_hold": 7,
    "do_not_fit": 27,
-   "open": 492,
-   "a_line_ahead_of_the_line_it_needs": 145,
-   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 78,
-   "lines_by_hand_tied_to_nothing": 104,
+   "open": 566,
+   "a_line_ahead_of_the_line_it_needs": 181,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 90,
+   "lines_by_hand_tied_to_nothing": 103,
    "do_not_fit_proposed_by_the_machine": 1
   },
   "not_reached_from_the_launch": 0,
@@ -440,7 +442,7 @@
    "due": 0,
    "next_due": "2027-02-20"
   },
-  "what_the_owner_said": 103,
+  "what_the_owner_said": 105,
   "documents": {
    "in_the_repository": 35,
    "read_for_this_list": 9,
@@ -470,12 +472,12 @@
    "lines_a_reading_bears_on": 5
   },
   "moved_in_the_last_7_days": {
-   "better": 14,
-   "worse": 1,
-   "new": 45,
-   "gone": 5
+   "better": 16,
+   "worse": 10,
+   "new": 84,
+   "gone": 7
   },
-  "grew_by": 6,
+  "grew_by": 43,
   "since": "2026-12-13",
   "last_grew_on": "2026-12-14",
   "days_since_it_grew": 0
@@ -510,20 +512,6 @@
    "not_reached_from_the_launch": 0
   },
   {
-   "id": "L",
-   "name": "The launch: the stage at which we go to market",
-   "he": "ההשקה: באיזה שלב יוצאים לשוק",
-   "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps.",
-   "lines": 68,
-   "by_hand": 57,
-   "work": 1,
-   "partly": 5,
-   "do_not": 62,
-   "questions": 57,
-   "share_that_does_not_work": 0.91,
-   "not_reached_from_the_launch": 0
-  },
-  {
    "id": "K",
    "name": "Community",
    "he": "קהילה",
@@ -547,8 +535,22 @@
    "work": 0,
    "partly": 7,
    "do_not": 42,
-   "questions": 20,
+   "questions": 21,
    "share_that_does_not_work": 0.86,
+   "not_reached_from_the_launch": 0
+  },
+  {
+   "id": "L",
+   "name": "The launch: the stage at which we go to market",
+   "he": "ההשקה: באיזה שלב יוצאים לשוק",
+   "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps.",
+   "lines": 85,
+   "by_hand": 73,
+   "work": 1,
+   "partly": 12,
+   "do_not": 72,
+   "questions": 70,
+   "share_that_does_not_work": 0.85,
    "not_reached_from_the_launch": 0
   },
   {
@@ -556,13 +558,13 @@
    "name": "Returning: boredom, the feed, staying",
    "he": "לחזור: שעמום, הפיד, להישאר",
    "why": "Why a bored person turns to BDF and not to short videos, and comes back.",
-   "lines": 25,
-   "by_hand": 17,
+   "lines": 26,
+   "by_hand": 18,
    "work": 2,
    "partly": 4,
-   "do_not": 19,
-   "questions": 12,
-   "share_that_does_not_work": 0.76,
+   "do_not": 20,
+   "questions": 14,
+   "share_that_does_not_work": 0.77,
    "not_reached_from_the_launch": 0
   },
   {
@@ -580,34 +582,6 @@
    "not_reached_from_the_launch": 0
   },
   {
-   "id": "W",
-   "name": "The worlds",
-   "he": "העולמות",
-   "why": "The realities and environments BDF creates: the place, the dress, the people and the sound of each dance's world.",
-   "lines": 39,
-   "by_hand": 18,
-   "work": 3,
-   "partly": 8,
-   "do_not": 28,
-   "questions": 5,
-   "share_that_does_not_work": 0.72,
-   "not_reached_from_the_launch": 0
-  },
-  {
-   "id": "D",
-   "name": "Devices and platforms",
-   "he": "מכשירים ופלטפורמות",
-   "why": "Where BDF runs, and how the library stays free of any one platform.",
-   "lines": 17,
-   "by_hand": 12,
-   "work": 2,
-   "partly": 3,
-   "do_not": 12,
-   "questions": 6,
-   "share_that_does_not_work": 0.71,
-   "not_reached_from_the_launch": 0
-  },
-  {
    "id": "X",
    "name": "Truth",
    "he": "אמת",
@@ -619,6 +593,20 @@
    "do_not": 55,
    "questions": 23,
    "share_that_does_not_work": 0.71,
+   "not_reached_from_the_launch": 0
+  },
+  {
+   "id": "W",
+   "name": "The worlds",
+   "he": "העולמות",
+   "why": "The realities and environments BDF creates: the place, the dress, the people and the sound of each dance's world.",
+   "lines": 37,
+   "by_hand": 16,
+   "work": 3,
+   "partly": 8,
+   "do_not": 26,
+   "questions": 7,
+   "share_that_does_not_work": 0.7,
    "not_reached_from_the_launch": 0
   },
   {
@@ -650,17 +638,31 @@
    "not_reached_from_the_launch": 0
   },
   {
+   "id": "D",
+   "name": "Devices and platforms",
+   "he": "מכשירים ופלטפורמות",
+   "why": "Where BDF runs, and how the library stays free of any one platform.",
+   "lines": 17,
+   "by_hand": 12,
+   "work": 2,
+   "partly": 4,
+   "do_not": 11,
+   "questions": 8,
+   "share_that_does_not_work": 0.65,
+   "not_reached_from_the_launch": 0
+  },
+  {
    "id": "N",
    "name": "The machine",
    "he": "המכונה",
    "why": "The nightly work, its engines, its window, its records.",
-   "lines": 132,
+   "lines": 144,
    "by_hand": 14,
-   "work": 38,
-   "partly": 13,
-   "do_not": 81,
+   "work": 30,
+   "partly": 22,
+   "do_not": 92,
    "questions": 18,
-   "share_that_does_not_work": 0.61,
+   "share_that_does_not_work": 0.64,
    "not_reached_from_the_launch": 0
   },
   {
@@ -682,13 +684,13 @@
    "name": "The library",
    "he": "הספרייה",
    "why": "Every dance of the world: listed, researched, published, ready.",
-   "lines": 72,
-   "by_hand": 49,
+   "lines": 81,
+   "by_hand": 58,
    "work": 14,
-   "partly": 30,
-   "do_not": 28,
-   "questions": 22,
-   "share_that_does_not_work": 0.39,
+   "partly": 34,
+   "do_not": 33,
+   "questions": 46,
+   "share_that_does_not_work": 0.41,
    "not_reached_from_the_launch": 0
   },
   {
@@ -715,7 +717,7 @@
    "work": 8,
    "partly": 155,
    "do_not": 43,
-   "questions": 14,
+   "questions": 15,
    "share_that_does_not_work": 0.21,
    "not_reached_from_the_launch": 0
   }
@@ -744,7 +746,7 @@
      "R5"
     ],
     "found": "2026-12-13",
-    "why": "BDF is to be what a bored person turns to in place of short videos. What makes short video hold people is what the new laws call manipulation, above all toward children. The line between the two is drawn nowhere."
+    "why": "BDF is to be what a bored person turns to in place of short videos. What makes short video hold people is what the new laws call manipulation, above all toward children. The line between the two is drawn nowhere. On 13 December (16:08) he asked for both in one breath: a reward at every moment that makes the person want to stay, and the healthiest experience there has been."
    },
    {
     "between": [
@@ -928,7 +930,7 @@
      "X3"
     ],
     "found": "2026-12-13",
-    "why": "The gate opens when a trial shows that people give up passive apps for it. There are no people before the launch, and no prototype is shown: nothing yet can open the gate but the launch itself."
+    "why": "The gate opens when a trial shows that people give up passive apps for it. The trial is one person, the owner (16:08, 13 December). Whether what holds him holds a child, a beginner or a person with no interest in dance, nothing before the launch can say."
    },
    {
     "between": [
@@ -1017,6 +1019,126 @@
    [
     "L1.1",
     "F6"
+   ],
+   [
+    "L1.1",
+    "L1.12.8"
+   ],
+   [
+    "L1.1.1",
+    "L1.12.5"
+   ],
+   [
+    "L1.1.1",
+    "F1.6"
+   ],
+   [
+    "L1.1.1",
+    "D2"
+   ],
+   [
+    "L1.1.2",
+    "L1.2"
+   ],
+   [
+    "L1.1.2",
+    "B1"
+   ],
+   [
+    "L1.1.2",
+    "D1"
+   ],
+   [
+    "L1.1.3",
+    "B1"
+   ],
+   [
+    "L1.1.3",
+    "L1.5"
+   ],
+   [
+    "L1.1.3",
+    "B5"
+   ],
+   [
+    "L1.1.4",
+    "R14"
+   ],
+   [
+    "L1.1.4",
+    "W2"
+   ],
+   [
+    "L1.1.4",
+    "W10"
+   ],
+   [
+    "L1.1.5",
+    "M12"
+   ],
+   [
+    "L1.1.5",
+    "L1.7"
+   ],
+   [
+    "L1.1.6",
+    "L1.6"
+   ],
+   [
+    "L1.1.6",
+    "E1"
+   ],
+   [
+    "L1.1.6",
+    "E3"
+   ],
+   [
+    "L1.1.6",
+    "R15"
+   ],
+   [
+    "L1.1.7",
+    "D1"
+   ],
+   [
+    "L1.1.8",
+    "D2"
+   ],
+   [
+    "L1.1.8",
+    "D6"
+   ],
+   [
+    "L1.1.8",
+    "T6"
+   ],
+   [
+    "L1.1.9",
+    "L1.13"
+   ],
+   [
+    "L1.1.9",
+    "O3"
+   ],
+   [
+    "L1.1.10",
+    "K2"
+   ],
+   [
+    "L1.1.10",
+    "L1.12.6"
+   ],
+   [
+    "L1.1.11",
+    "P4"
+   ],
+   [
+    "L1.1.11",
+    "C1"
+   ],
+   [
+    "L1.1.11",
+    "F5.3"
    ],
    [
     "L1.2",
@@ -1335,6 +1457,62 @@
     "L2.1"
    ],
    [
+    "L1.12.8.1",
+    "F8"
+   ],
+   [
+    "L1.12.8.1",
+    "F9"
+   ],
+   [
+    "L1.12.8.1",
+    "D1"
+   ],
+   [
+    "L1.12.8.2",
+    "L7"
+   ],
+   [
+    "L1.12.8.2",
+    "D3"
+   ],
+   [
+    "L1.12.8.2",
+    "A10"
+   ],
+   [
+    "L1.12.8.2",
+    "T12"
+   ],
+   [
+    "L1.12.8.3",
+    "L1.12.1"
+   ],
+   [
+    "L1.12.8.3",
+    "R15"
+   ],
+   [
+    "L1.12.8.3",
+    "X4"
+   ],
+   [
+    "L1.12.8.4",
+    "L4"
+   ],
+   [
+    "L1.12.8.4",
+    "F2"
+   ],
+   [
+    "L1.12.8.4",
+    "R10"
+   ],
+   [
+    "L1.12.8.5",
+    "L1.1"
+   ],
+   [
     "L2.1",
     "D1"
    ],
@@ -1599,12 +1777,20 @@
     "F1.5"
    ],
    [
+    "W10.m1",
+    "L1.1.4"
+   ],
+   [
     "W11",
     "E8"
    ],
    [
     "W11",
     "W2"
+   ],
+   [
+    "W11.m1",
+    "C8"
    ],
    [
     "B1",
@@ -1713,6 +1899,26 @@
    [
     "R5",
     "T4"
+   ],
+   [
+    "R5.1",
+    "T4"
+   ],
+   [
+    "R5.1",
+    "C1"
+   ],
+   [
+    "R5.1",
+    "C9"
+   ],
+   [
+    "R5.1",
+    "L4"
+   ],
+   [
+    "R5.1",
+    "R17"
    ],
    [
     "R7",
@@ -2149,6 +2355,10 @@
    [
     "L0.2",
     "K7"
+   ],
+   [
+    "L0.2",
+    "A16"
    ],
    [
     "L0.3",
@@ -2799,6 +3009,14 @@
     "D4"
    ],
    [
+    "D8.m1",
+    "D2"
+   ],
+   [
+    "D8.m2",
+    "B5"
+   ],
+   [
     "D10",
     "D7"
    ],
@@ -2845,6 +3063,86 @@
    [
     "A15",
     "A1"
+   ],
+   [
+    "A16",
+    "N1"
+   ],
+   [
+    "A16",
+    "X3"
+   ],
+   [
+    "A16",
+    "A5"
+   ],
+   [
+    "A16.1",
+    "A1"
+   ],
+   [
+    "A16.1",
+    "A2"
+   ],
+   [
+    "A16.2",
+    "A7"
+   ],
+   [
+    "A16.2",
+    "N1"
+   ],
+   [
+    "A16.3",
+    "A7"
+   ],
+   [
+    "A16.3",
+    "A8"
+   ],
+   [
+    "A16.3",
+    "A5"
+   ],
+   [
+    "A16.4",
+    "A9"
+   ],
+   [
+    "A16.4",
+    "A6"
+   ],
+   [
+    "A16.5",
+    "A5"
+   ],
+   [
+    "A16.5",
+    "V10"
+   ],
+   [
+    "A16.6",
+    "A2"
+   ],
+   [
+    "A16.6",
+    "C4"
+   ],
+   [
+    "A16.7",
+    "A8"
+   ],
+   [
+    "A16.7",
+    "B2"
+   ],
+   [
+    "A16.7",
+    "V10"
+   ],
+   [
+    "A16.8",
+    "M11"
    ],
    [
     "F9",
@@ -2973,6 +3271,102 @@
   ],
   "a_line_ahead_of_the_line_it_needs": [
    {
+    "line": "D1",
+    "state": "partial",
+    "waits_for": "L1.1",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.1.1",
+    "state": "partial",
+    "waits_for": "L1.12.5",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.1.1",
+    "state": "partial",
+    "waits_for": "F1.6",
+    "whose_state_is": "unknown"
+   },
+   {
+    "line": "L1.1.1",
+    "state": "partial",
+    "waits_for": "D2",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "L1.1.2",
+    "state": "partial",
+    "waits_for": "L1.2",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.1.2",
+    "state": "partial",
+    "waits_for": "B1",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "D1",
+    "state": "partial",
+    "waits_for": "L1.1.7",
+    "whose_state_is": "unknown"
+   },
+   {
+    "line": "L1.1.8",
+    "state": "partial",
+    "waits_for": "D2",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "L1.1.8",
+    "state": "partial",
+    "waits_for": "D6",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.1.8",
+    "state": "partial",
+    "waits_for": "T6",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.1.9",
+    "state": "partial",
+    "waits_for": "L1.13",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.1.9",
+    "state": "partial",
+    "waits_for": "O3",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.1.11",
+    "state": "partial",
+    "waits_for": "P4",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.1.11",
+    "state": "partial",
+    "waits_for": "C1",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.1.11",
+    "state": "partial",
+    "waits_for": "F5.3",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "D1",
+    "state": "partial",
+    "waits_for": "L1.2",
+    "whose_state_is": "nothing"
+   },
+   {
     "line": "M6",
     "state": "partial",
     "waits_for": "L1.7",
@@ -3019,6 +3413,54 @@
     "state": "partial",
     "waits_for": "L1.12.4",
     "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.12.8.1",
+    "state": "partial",
+    "waits_for": "F8",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "D3",
+    "state": "partial",
+    "waits_for": "L1.12.8.2",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A10",
+    "state": "partial",
+    "waits_for": "L1.12.8.2",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.12.8.4",
+    "state": "partial",
+    "waits_for": "L4",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.12.8.4",
+    "state": "partial",
+    "waits_for": "F2",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "L1.12.8.4",
+    "state": "partial",
+    "waits_for": "R10",
+    "whose_state_is": "unknown"
+   },
+   {
+    "line": "D1",
+    "state": "partial",
+    "waits_for": "L2.1",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "D1",
+    "state": "partial",
+    "waits_for": "L2.3",
+    "whose_state_is": "unknown"
    },
    {
     "line": "D4",
@@ -3117,6 +3559,12 @@
     "whose_state_is": "nothing"
    },
    {
+    "line": "D1",
+    "state": "partial",
+    "waits_for": "M12",
+    "whose_state_is": "nothing"
+   },
+   {
     "line": "C7",
     "state": "partial",
     "waits_for": "W8",
@@ -3147,9 +3595,27 @@
     "whose_state_is": "nothing"
    },
    {
+    "line": "D1",
+    "state": "partial",
+    "waits_for": "E1",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "D1",
+    "state": "partial",
+    "waits_for": "F1.1",
+    "whose_state_is": "paper"
+   },
+   {
     "line": "C11",
     "state": "partial",
     "waits_for": "D6",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "D1",
+    "state": "partial",
+    "waits_for": "K2",
     "whose_state_is": "nothing"
    },
    {
@@ -3795,6 +4261,54 @@
     "whose_state_is": "unknown"
    },
    {
+    "line": "A16",
+    "state": "partial",
+    "waits_for": "X3",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A7",
+    "state": "partial",
+    "waits_for": "A16.2",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "N1",
+    "state": "partial",
+    "waits_for": "A16.2",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "A16.3",
+    "state": "partial",
+    "waits_for": "A8",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A5",
+    "state": "partial",
+    "waits_for": "A16.5",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "A2",
+    "state": "partial",
+    "waits_for": "A16.6",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "C4",
+    "state": "partial",
+    "waits_for": "A16.6",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "M11",
+    "state": "partial",
+    "waits_for": "A16.8",
+    "whose_state_is": "nothing"
+   },
+   {
     "line": "F9",
     "state": "partial",
     "waits_for": "F8",
@@ -3845,6 +4359,10 @@
   ],
   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": [
    [
+    "L1.1.2",
+    "D1"
+   ],
+   [
     "L1.11",
     "A5"
    ],
@@ -3855,6 +4373,14 @@
    [
     "L1.11",
     "A3"
+   ],
+   [
+    "L1.12.8.1",
+    "F9"
+   ],
+   [
+    "L1.12.8.1",
+    "D1"
    ],
    [
     "L2.2",
@@ -4045,6 +4571,10 @@
     "K7"
    ],
    [
+    "L0.2",
+    "A16"
+   ],
+   [
     "L6",
     "X1"
    ],
@@ -4109,6 +4639,38 @@
     "A1"
    ],
    [
+    "A16",
+    "N1"
+   ],
+   [
+    "A16",
+    "A5"
+   ],
+   [
+    "A16.1",
+    "A1"
+   ],
+   [
+    "A16.1",
+    "A2"
+   ],
+   [
+    "A16.3",
+    "A7"
+   ],
+   [
+    "A16.3",
+    "A5"
+   ],
+   [
+    "A16.4",
+    "A9"
+   ],
+   [
+    "A16.4",
+    "A6"
+   ],
+   [
     "N15",
     "N1"
    ],
@@ -4159,6 +4721,396 @@
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-14",
+   "id": "W11.m2",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W10.m2",
+   "how": "gone",
+   "from": "unknown"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.8",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.7",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.5",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.4",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.3",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.2",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "A16",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "D8.m2",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "D8.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.open.40",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.open.39",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.rule.17",
+   "how": "new",
+   "to": "unknown",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.rule.16",
+   "how": "new",
+   "to": "unknown",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J19",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J18",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J17",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J16",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J15",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J14",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.returns",
+   "how": "new",
+   "to": "nightly",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.crossref",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.moves",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.episodes",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.tempo",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.free_music",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.canon",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.pedagogy",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.hero_qc",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.stage.research",
+   "how": "worse",
+   "from": "nightly",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J13",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "R5.1",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "D1",
+   "how": "better",
+   "from": "paper",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W11.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W10.m1",
+   "how": "changed",
+   "from": "unknown",
+   "to": "nothing"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.5",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.4",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.2",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "N.hole.J12",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.12.8",
+   "how": "better",
+   "from": "nothing",
+   "to": "paper"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.11",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.10",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.9",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.8",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.7",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.5",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.4",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.3",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.2",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "L1.1.1",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
   {
    "day": "2026-12-14",
    "id": "D8.m2",
@@ -4694,7 +5646,7 @@
    "probability": 0.3,
    "made": "2026-12-13",
    "basis": "the session's reading of an afternoon's sources, 13 December 2026; low confidence; to be revised by the watch",
-   "came_true": null,
+   "came_true": true,
    "due": false
   },
   {
@@ -4781,9 +5733,19 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 673,
+  "never_gone_over_by_a_session": 686,
   "still_one_line": [
-   "L1.1",
+   "L1.1.1",
+   "L1.1.2",
+   "L1.1.3",
+   "L1.1.4",
+   "L1.1.5",
+   "L1.1.6",
+   "L1.1.7",
+   "L1.1.8",
+   "L1.1.9",
+   "L1.1.10",
+   "L1.1.11",
    "L1.2",
    "L1.3",
    "L1.4",
@@ -4801,7 +5763,10 @@
    "L1.12.5",
    "L1.12.6",
    "L1.12.7",
-   "L1.12.8",
+   "L1.12.8.2",
+   "L1.12.8.3",
+   "L1.12.8.4",
+   "L1.12.8.5",
    "L2.2",
    "L2.3",
    "L2.4",
@@ -4837,6 +5802,8 @@
    "M3",
    "W2",
    "W9",
+   "W10.m1",
+   "W11.m1",
    "B3.m1",
    "B3.m2",
    "B3.m3",
@@ -4861,7 +5828,7 @@
    "K6",
    "K8",
    "R4",
-   "R5",
+   "R5.1",
    "R6",
    "R8",
    "R9",
@@ -4982,6 +5949,8 @@
    "M16",
    "W12",
    "K11",
+   "D8.m1",
+   "D8.m2",
    "D10",
    "X4",
    "X13",
@@ -4989,6 +5958,14 @@
    "O16",
    "A8",
    "A15",
+   "A16.1",
+   "A16.2",
+   "A16.3",
+   "A16.4",
+   "A16.5",
+   "A16.6",
+   "A16.7",
+   "A16.8",
    "X8.2",
    "X8.3",
    "X8.4",
@@ -5006,12 +5983,17 @@
    "L11"
   ],
   "say_nothing_of_what_is_not_understood": [
+   "L1.1.4",
+   "L1.1.9",
+   "L1.1.11",
    "L1.5",
    "L1.6",
    "L1.7",
    "L1.12.3",
    "L1.12.6",
    "L1.12.7",
+   "L1.12.8.3",
+   "L1.12.8.5",
    "L2.2",
    "L3",
    "P4.2",
@@ -5118,7 +6100,6 @@
    "F8.1.4",
    "F5.1",
    "F5.2",
-   "F5.3",
    "F5.4",
    "F5.5",
    "F5.6",
@@ -6494,6 +7475,39 @@
     "R16",
     "R17"
    ]
+  },
+  {
+   "id": "W104",
+   "on": "2026-12-13",
+   "says": "He is the first tester. The assistant stays alert to which platforms make the experience possible and says 'now, let us go in and try'; he tries BDF there and says whether it is there. The assistant judges the glasses by itself and reads what others say of the experience before he is called. First things probably in 2027; enter when it is an experience he uses. The technology will make the illusion of a friend beside you; some will use it to harvest people's time; ours is to be the healthiest experience that ever existed in technology",
+   "lines": [
+    "L1.12.8",
+    "L1.12.8.1",
+    "L1.12.8.2",
+    "L1.12.8.3",
+    "L1.12.8.4",
+    "L1.12.8.5",
+    "L1.1",
+    "R5.1",
+    "T4",
+    "F9"
+   ]
+  },
+  {
+   "id": "W105",
+   "on": "2026-12-14",
+   "says": "We have many research automations, but do they work well? Is content being added in the optimal way? What content is not being developed right? What content do we need to find so that the checklist works amazingly into a language? We are a content-based product. Find how to improve this process",
+   "lines": [
+    "A16",
+    "A16.1",
+    "A16.2",
+    "A16.3",
+    "A16.4",
+    "A16.5",
+    "A16.6",
+    "A16.7",
+    "A16.8"
+   ]
   }
  ],
  "lines": [
@@ -6517,15 +7531,191 @@
    "state": "nothing",
    "not_understood": [
     "Until 13 December, 15:35, this line read 'glasses as common among children as phones'. The owner: the device will never be with everyone and the best device never exists; that is not the question.",
-    "What must a device be able to do for this? No list is written: how fast it answers, what it shows, what it hears and sees of a person who stands up, how long it can be worn while dancing.",
-    "Makers set ages: headsets from 10 with a parent's account, most at 13; no display glasses were found that allow a child. A kindergarten child cannot wear one. Who wears the device when the learner is five?"
+    "The list of what a device must be able to do is the lines under this one, written on 13 December after the owner said the assistant judges the glasses by itself. No line has a threshold a device can pass or fail, except the height of the figure."
    ],
    "with": [
     "F1.1",
     "C1",
     "P4.1",
     "D1",
-    "F6"
+    "F6",
+    "L1.12.8"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.1",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "Talk answered at the speed of talk, in the person's language, that can be interrupted and can speak first. Read 13 December 2026: a platform open to any developer answers in about four tenths of a second, in 70 languages, and can be interrupted; speaking first is a preview",
+   "state": "partial",
+   "not_understood": [
+    "Not tried by us with the library behind it: how long does an answer take when it must first be found among 1,500 dances?"
+   ],
+   "with": [
+    "L1.12.5",
+    "F1.6",
+    "D2"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.2",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "A figure at full height standing in the room, seen with both eyes. By geometry a figure of 1.75 metres needs about 45 degrees of height from two metres. Read 13 December 2026: see-through glasses of 51 and of 70 degrees are on sale, and a pair of 70 degrees that shows the room through cameras is set for spring 2027",
+   "state": "partial",
+   "not_understood": [
+    "On the 51-degree pair the window is tall and narrow: one dancer fits from a little over two metres, not with arms spread, not a couple, not a circle; its maker gives about an hour of augmented reality on a charge.",
+    "The 70-degree see-through pair hangs on a cable to a puck in the pocket and is sold in four countries. Nobody was found who danced in either."
+   ],
+   "with": [
+    "L1.2",
+    "B1",
+    "D1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.3",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "The figure dances the dance that was asked for, in time",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing was found on 13 December that dances a named dance on any device. The makers of motion are still research (B1)."
+   ],
+   "with": [
+    "B1",
+    "L1.5",
+    "B5"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.4",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "Places and scenes shown around the person as the talk goes. Read 13 December 2026: worlds made in real time exist as one company's experiment for its own subscribers in one country; no door for another company's product was found",
+   "state": "paper",
+   "with": [
+    "R14",
+    "W2",
+    "W10"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.5",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "Music heard in time with the figure",
+   "state": "unknown",
+   "not_understood": [
+    "Not looked at on 13 December."
+   ],
+   "with": [
+    "M12",
+    "L1.7"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.6",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "The person is seen standing up and stepping, by this device or by a second one. Read 13 December 2026: the platform that talks takes one picture a second from a camera, and the cameras of glasses look outward",
+   "state": "nothing",
+   "not_understood": [
+    "One picture a second can show that a person stood up. It cannot show a step. What a phone on a shelf, a watch or earbuds add is known from papers only (E1)."
+   ],
+   "with": [
+    "L1.6",
+    "E1",
+    "E3",
+    "R15"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.7",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "It can be worn while dancing: its weight, its hold, its heat, how long a charge lasts. Read 13 December 2026: 95 to 138 grams; reviewers of the 51-degree pair say it is not worn all day",
+   "state": "unknown",
+   "not_understood": [
+    "No review found speaks of moving fast or turning in any of them."
+   ],
+   "with": [
+    "D1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.8",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "Another company's agent may run on it, with the microphone and the camera. Read 13 December 2026: one maker opened its glasses to others' apps on 10 December and began giving web apps the camera and the microphone; a second system for glasses has a kit for developers; a third lets others build with outside models",
+   "state": "partial",
+   "not_understood": [
+    "Whether an agent may keep the microphone open and speak first on each of them (the owner, 7 December) is not said in what was read.",
+    "Read in reports, not in the makers' own pages."
+   ],
+   "with": [
+    "D2",
+    "D6",
+    "T6"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.9",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "Sold where the person lives, at a price a person pays. Read 13 December 2026: 1,099 to 2,195 dollars; the 70-degree pair in four countries, the 51-degree pair in three",
+   "state": "partial",
+   "with": [
+    "L1.13",
+    "O3"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.10",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "Two people in two places in one visit",
+   "state": "unknown",
+   "not_understood": [
+    "Not looked at on 13 December."
+   ],
+   "with": [
+    "K2",
+    "L1.12.6"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.1.11",
+   "parent": "L1.1",
+   "domain": "L",
+   "text": "From what age it may be worn. Read 13 December 2026: headsets from 10 with a parent's account, most devices from 13; no display glasses were found that allow a child",
+   "state": "partial",
+   "with": [
+    "P4",
+    "C1",
+    "F5.3"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -6852,16 +8042,108 @@
    "id": "L1.12.8",
    "parent": "L1.12",
    "domain": "L",
-   "text": "The trial itself ('the user experience in a simulation'): the experience run on the device before the launch, and what it shows",
-   "state": "nothing",
+   "text": "The trial: the assistant keeps watch; when a platform makes the experience possible it says so; the owner goes in, tries BDF there himself and says whether it is there (the owner, 13 December, 16:08: 'I am going to be the first tester')",
+   "state": "paper",
    "not_understood": [
-    "Who is in the trial? There are no people before the launch (the owner, 2 December: automation only; people's feedback comes later). The session's reading: the machine rehearses the visit on paper every night (the drill), and the first trial with people is the first days of the launch itself. He has not confirmed this reading.",
-    "No prototype is shown to him (2 December). Then who watches the trial and says the gate is open?"
+    "When is he called: for the whole visit on one platform, or already for a part of it? The session's reading of 'when it becomes an experience that I use' is the whole visit. He has not confirmed it."
    ],
    "with": [
     "X3",
     "L2.6",
-    "L2.1"
+    "L2.1",
+    "L1.1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.8.1",
+   "parent": "L1.12.8",
+   "domain": "L",
+   "text": "The watch that says 'now': by search, at every session, against the list of what a platform must be able to do (L1.1.1 to L1.1.11)",
+   "state": "partial",
+   "not_understood": [
+    "It runs only when a session is open: no machine here can search. Between sessions nobody says 'now' (the register, J12)."
+   ],
+   "with": [
+    "F8",
+    "F9",
+    "D1"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "N.hole.J12",
+   "parent": "L1.12.8.1",
+   "domain": "L",
+   "text": "Nobody says \"now\" when no session is open.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J12)",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "hole",
+    "ref": "J12"
+   }
+  },
+  {
+   "id": "L1.12.8.2",
+   "parent": "L1.12.8",
+   "domain": "L",
+   "text": "What he is handed on the day: BDF set up on that platform with the library behind it, and a short list of what to try",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing is prepared. How long does it take to stand BDF up on a platform never seen before? The door and the small files were made for that day and never tried on anything."
+   ],
+   "with": [
+    "L7",
+    "D3",
+    "A10",
+    "T12"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.8.3",
+   "parent": "L1.12.8",
+   "domain": "L",
+   "text": "What he says after trying is kept in his own words, against the parameters of the product and the steps of the visit",
+   "state": "nothing",
+   "with": [
+    "L1.12.1",
+    "R15",
+    "X4"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.8.4",
+   "parent": "L1.12.8",
+   "domain": "L",
+   "text": "Before he is called: what others who use the platform say of the experience, read and set against ours",
+   "state": "partial",
+   "not_understood": [
+    "Read once, on 13 December, for one device, and those were reviewers after a week or two. What people say who have lived for months with an agent that behaves like a friend was not looked for.",
+    "How is another product's experience set against ours, which nobody has tried? Not thought through."
+   ],
+   "with": [
+    "L4",
+    "F2",
+    "R10"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "L1.12.8.5",
+   "parent": "L1.12.8",
+   "domain": "L",
+   "text": "The assistant says by itself whether the glasses work, from the list (L1.1); the owner is not asked to judge a device",
+   "state": "paper",
+   "with": [
+    "L1.1"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -6953,7 +8235,8 @@
    "not_understood": [
     "What do the nearest products measure (fitness in a headset, dance games, language apps), and what do they reach? One weak source says 35 to 45 in a hundred of committed users are still there after 90 days; it is one witness.",
     "How is anything learned about staying before a launch, with no people?",
-    "Since 13 December (15:35) the measure has a name: the person gives up passive apps and says this is better for them (L1.12.1, L1.12.2). Still no numbers, no trial and nobody to ask."
+    "Since 13 December (15:35) the measure has a name: the person gives up passive apps and says this is better for them (L1.12.1, L1.12.2). Still no numbers, no trial and nobody to ask.",
+    "If others harvest people's time, time spent cannot be this product's measure of success (the owner, 13 December, 16:08). His words point to what happened to the person: stood up, moved, laughed, came to rest, met people. Not decided."
    ],
    "with": [
     "R6",
@@ -7272,7 +8555,8 @@
    "state": "paper",
    "not_understood": [
     "How does one character fit itself to every person and stay honest?",
-    "Where does warmth end and what the law calls building emotional dependence begin?"
+    "Where does warmth end and what the law calls building emotional dependence begin?",
+    "13 December (16:08): the technology will make the illusion of a friend, a person beside you. BDF says it is a machine (C9) and behaves like a friend: what it answers when a person asks whether it is their friend is not written."
    ],
    "with": [
     "C1",
@@ -7848,6 +9132,21 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "W10.m1",
+   "parent": "W10",
+   "domain": "W",
+   "text": "The size of the place a scene is built in, against the room a person has to dance in",
+   "state": "nothing",
+   "not_understood": [
+    "A figure at full height needs about 2.1 to 2.6 metres of distance in the glasses read on 13 December (TECHNOLOGY_READINESS.md). What a maker of worlds does with a room smaller than its scene is not known."
+   ],
+   "with": [
+    "L1.1.4"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
    "id": "W11",
    "parent": "W",
    "domain": "W",
@@ -7869,6 +9168,21 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "W11.m1",
+   "parent": "W11",
+   "domain": "W",
+   "text": "The walls and the furniture of the person's room known to the world, so that a person dancing does not meet them",
+   "state": "nothing",
+   "not_understood": [
+    "Headsets draw a boundary of their own. Whether glasses that leave the room visible need one, and who answers when a person is hurt (C8), nobody has read."
+   ],
+   "with": [
+    "C8"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
   },
   {
    "id": "B1",
@@ -8162,9 +9476,9 @@
    "parent": "D",
    "domain": "D",
    "text": "The list of devices and what each can do today, kept current",
-   "state": "paper",
+   "state": "partial",
    "not_understood": [
-    "Held as notes of two dates (7 and 13 December), not as a table that is checked."
+    "Since 13 December the list is the lines L1.1.1 to L1.1.11 and the table in TECHNOLOGY_READINESS.md, with where each reading comes from and a day to look again. It is current only as long as sessions are opened."
    ],
    "with": [
     "F1.1"
@@ -8382,6 +9696,26 @@
    "with": [
     "C1",
     "T4"
+   ],
+   "added": "2026-12-13",
+   "examined": "2026-12-13"
+  },
+  {
+   "id": "R5.1",
+   "parent": "R5",
+   "domain": "R",
+   "text": "The healthiest interactive experience there has been (the owner, 13 December): the illusion of a friend beside you, used for the person's good and not to harvest their time",
+   "state": "nothing",
+   "not_understood": [
+    "What healthy means here is not written: which things BDF does, and which it never does.",
+    "He wants a thrill or a reward at every moment that makes the person want to stay. So do the platforms he wants to overtake. What tells the two apart has to be something that can be checked from outside; none is named."
+   ],
+   "with": [
+    "T4",
+    "C1",
+    "C9",
+    "L4",
+    "R17"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -9039,6 +10373,19 @@
    }
   },
   {
+   "id": "N.hole.J13",
+   "parent": "N1",
+   "domain": "N",
+   "text": "A run started by hand resets the watchdog's clock.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J13)",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "hole",
+    "ref": "J13"
+   }
+  },
+  {
    "id": "N4",
    "parent": "N",
    "domain": "N",
@@ -9209,7 +10556,8 @@
    "text": "Forecasts: dated, with a probability, scored when their date comes",
    "state": "paper",
    "not_understood": [
-    "Ten were written on 13 December from one afternoon's reading. Their worth is in being scored."
+    "Ten were written on 13 December from one afternoon's reading. Their worth is in being scored.",
+    "The first forecast scored had already come true when it was written, at 30 in a hundred: the afternoon's reading had missed a device on sale for a month. Since then no forecast is written before a search for whether it already happened (rule 16)."
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -9554,7 +10902,12 @@
     "probability": 0.3,
     "made": "2026-12-13",
     "basis": "the session's reading of an afternoon's sources, 13 December 2026; low confidence; to be revised by the watch",
-    "came_true": null
+    "came_true": true,
+    "scored": {
+     "on": "2026-12-13",
+     "by": "a session's search",
+     "says": "A see-through pair with a display for each eye and 70 degrees of view has been on sale since the autumn of 2026 at 1,279 dollars, in four countries; it hangs on a cable to a puck in the pocket. It had already happened when this forecast was written at 30 in a hundred."
+    }
    }
   },
   {
@@ -12349,7 +13702,7 @@
    "domain": "R",
    "text": "The mentor knows where learners of a lesson say they are stuck",
    "state": "partial",
-   "figure": "152 of 174 dances on the starting line; 362 of 864 that may be taught",
+   "figure": "152 of 174 dances on the starting line; 361 of 864 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -12414,7 +13767,7 @@
    "domain": "W",
    "text": "The mentor shows three pictures it may show",
    "state": "partial",
-   "figure": "77 of 174 dances on the starting line; 261 of 864 that may be taught",
+   "figure": "77 of 174 dances on the starting line; 263 of 864 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -12505,7 +13858,7 @@
    "domain": "R",
    "text": "The mentor has ten small things to put before a person without being asked",
    "state": "partial",
-   "figure": "161 of 174 dances on the starting line; 586 of 864 that may be taught",
+   "figure": "161 of 174 dances on the starting line; 587 of 864 that may be taught",
    "added": "2026-12-13",
    "bound": {
     "kind": "drill",
@@ -13612,7 +14965,8 @@
     "X6",
     "X7",
     "X11",
-    "K7"
+    "K7",
+    "A16"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -14440,7 +15794,7 @@
    "domain": "N",
    "text": "The night's stage: health",
    "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "figure": "last ran 2026-12-14; no error; the night asked 946 questions of all kinds; about 1000 cheap ones are free each day; 422 lessons found wait to be watched",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14478,8 +15832,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: research",
-   "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "state": "partial",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: of 259 new candidates the writer researched in 7 days, 49 were published; 109 were not dances and 93 were second pages of listed dances; last night two readers took 52 out of the queue before the writer and 0 wait to be read; 154 candidates are queued; 234 listed dances were never researched",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14504,8 +15858,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: hero_qc",
-   "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "state": "partial",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: 337 listed dances have no film; 55 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 1660, a music video, a song or a film 117, few likes or no comments, and its title does not name the dance 28, fewer than 5 likes 24",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14543,8 +15897,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: pedagogy",
-   "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "state": "partial",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: 422 lessons found wait to be watched; last night 40 were watched and 11 of them were not lessons; the steps question gave counted steps for 9 of 23 dances asked (4 teachers do not count aloud, 10 times the two readers differed)",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14582,8 +15936,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: canon",
-   "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "state": "partial",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: a song is held for 45 of 580 dances asked; for 449 the music has another name or none in the catalogue",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14608,8 +15962,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: free_music",
-   "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "state": "partial",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: 538 free recordings gathered for 151 dances; 0 read; 0 offered to a learner",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14621,8 +15975,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: tempo",
-   "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "state": "partial",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: a tempo is measured for 131 of 608 recordings found",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14634,8 +15988,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: episodes",
-   "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "state": "partial",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: 6 of 1133 episode packs are complete",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14738,8 +16092,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: moves",
-   "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "state": "partial",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: of 2119 steps teachers named, 1818 carry a name no other lesson uses; 81 words are shared by five dances",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14751,8 +16105,8 @@
    "parent": "N1",
    "domain": "N",
    "text": "The night's stage: crossref",
-   "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "state": "partial",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: the count is held by two teachers for 91 dances; for 242 one teacher counts and no second was found",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14817,7 +16171,7 @@
    "domain": "N",
    "text": "The night's stage: experience",
    "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "figure": "last ran 2026-12-14; no error; 182 dances are ready and 682 are on the way; they lack most: footwork_counts 546, mistakes 329, hero_video 295; 178 lack one item only (footwork_counts 83, picture 31, mistakes 28)",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14843,7 +16197,7 @@
    "domain": "N",
    "text": "The night's stage: checklist",
    "state": "nightly",
-   "figure": "last ran 2026-12-13; no error",
+   "figure": "last ran 2026-12-14; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14882,7 +16236,7 @@
    "domain": "N",
    "text": "The night's stage: sync",
    "state": "nightly",
-   "figure": "last ran 2026-12-13; no error",
+   "figure": "last ran 2026-12-14; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -14895,11 +16249,102 @@
    "domain": "N",
    "text": "The night's stage: report",
    "state": "nightly",
-   "figure": "last ran 2026-12-13; no error",
+   "figure": "last ran 2026-12-14; no error",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
     "ref": "report"
+   }
+  },
+  {
+   "id": "N.stage.returns",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The night's stage: returns",
+   "state": "nightly",
+   "figure": "last ran 2026-12-14; no error",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "stage",
+    "ref": "returns"
+   }
+  },
+  {
+   "id": "N.hole.J14",
+   "parent": "N1",
+   "domain": "N",
+   "text": "A stage that ran was counted as a stage that works.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J14)",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "hole",
+    "ref": "J14"
+   }
+  },
+  {
+   "id": "N.hole.J15",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The writer was asked about what is not a dance.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J15)",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "hole",
+    "ref": "J15"
+   }
+  },
+  {
+   "id": "N.hole.J16",
+   "parent": "N1",
+   "domain": "N",
+   "text": "A search that failed was repeated unchanged, and why it failed was written nowhere.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J16)",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "hole",
+    "ref": "J16"
+   }
+  },
+  {
+   "id": "N.hole.J17",
+   "parent": "N1",
+   "domain": "N",
+   "text": "A dance with no fixed steps can never be ready.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J17)",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "hole",
+    "ref": "J17"
+   }
+  },
+  {
+   "id": "N.hole.J18",
+   "parent": "N1",
+   "domain": "N",
+   "text": "What is gathered and read by nothing.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J18)",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "hole",
+    "ref": "J18"
+   }
+  },
+  {
+   "id": "N.hole.J19",
+   "parent": "N1",
+   "domain": "N",
+   "text": "A film is shown and counted before anything has watched it.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J19)",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "hole",
+    "ref": "J19"
    }
   },
   {
@@ -17113,6 +18558,32 @@
    }
   },
   {
+   "id": "N.rule.16",
+   "parent": "N14",
+   "domain": "N",
+   "text": "The ledger's rule 16: The assistant keeps the watch and calls the owner to try; he is the first tester",
+   "state": "unknown",
+   "figure": "a standing rule; nothing checks that it is kept",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "ledger",
+    "ref": "rule 16"
+   }
+  },
+  {
+   "id": "N.rule.17",
+   "parent": "N14",
+   "domain": "N",
+   "text": "The ledger's rule 17: A stage that ran is not a stage that gave something",
+   "state": "unknown",
+   "figure": "a standing rule; nothing checks that it is kept",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "ledger",
+    "ref": "rule 17"
+   }
+  },
+  {
    "id": "L.months.1",
    "parent": "L6",
    "domain": "L",
@@ -17708,6 +19179,32 @@
    "bound": {
     "kind": "ledger",
     "ref": "open 38"
+   }
+  },
+  {
+   "id": "N.open.39",
+   "parent": "N12",
+   "domain": "N",
+   "text": "Open work 39: The watch that calls the owner",
+   "state": "gap",
+   "figure": "LEDGER.md, open, in order",
+   "added": "2026-12-13",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 39"
+   }
+  },
+  {
+   "id": "N.open.40",
+   "parent": "N12",
+   "domain": "N",
+   "text": "Open work 40: Content goes where the library is weakest",
+   "state": "gap",
+   "figure": "LEDGER.md, open, in order",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 40"
    }
   },
   {
@@ -18368,6 +19865,36 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "D8.m1",
+   "parent": "D8",
+   "domain": "D",
+   "text": "A common way for a voice, a figure and a world made by different companies to pass data to each other as it happens",
+   "state": "nothing",
+   "not_understood": [
+    "None is known. The first watch (13 December) found each maker's own interface and no shared one."
+   ],
+   "with": [
+    "D2"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "D8.m2",
+   "parent": "D8",
+   "domain": "D",
+   "text": "One clock for all: when the voice, the figure and the music come from different services, which one the others follow",
+   "state": "nothing",
+   "not_understood": [
+    "The count is spoken by one service and the figure lands by another: how far apart they may be before a learner feels it is not measured (B5)."
+   ],
+   "with": [
+    "B5"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
    "id": "D10",
    "parent": "D",
    "domain": "D",
@@ -18507,14 +20034,175 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "A16",
+   "parent": "A",
+   "domain": "A",
+   "text": "Content is added where the library is weakest: what each automation gives back for what it spends, read every night (the owner asked, 14 December)",
+   "state": "partial",
+   "not_understood": [
+    "Read from the machine's own records on 14 December, every weakness below had stood there for weeks and nothing had read it: each stage ran and reported no error, and this list called each of them 'works every night'.",
+    "pipeline/returns.py now reads it each night by rules a session wrote from one day's figures. A stage it does not mark is not thereby good, and it measures what was kept, never whether what was kept is true."
+   ],
+   "with": [
+    "N1",
+    "X3",
+    "A5"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.1",
+   "parent": "A16",
+   "domain": "A",
+   "text": "The writer is asked only about what is a dance and is not listed already: two cheap readers of the candidate's own article, before the writer",
+   "state": "partial",
+   "not_understood": [
+    "Run on the real service on 14 December: 200 candidates read, 107 taken out, every one read by eye and none a dance; 20 read as dances; the queue went from 301 to 154. Whether the writer's new profiles are now published more often than 43 in 258 is read from the first nights after it.",
+    "Two faults in how the readers' copied words were checked were found only by reading the verdicts by eye. Nothing but a session reads them.",
+    "The two known cases of each night are kept in pipeline_state/screen.json: four so far, none wrong, the known dance read 'unclear' twice.",
+    "316 profiles written for new candidates are held for review, 115 of them only as second pages of a listed dance. What they hold about that dance is read by nothing.",
+    "The discovery stage is unchanged: it goes on letting in whatever a dance list links to."
+   ],
+   "with": [
+    "A1",
+    "A2"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.2",
+   "parent": "A16",
+   "domain": "A",
+   "text": "The free questions of a day are spent on what waits: 100 lessons watched a night and 60 dances asked for their steps, not 40 and 24",
+   "state": "paper",
+   "not_understood": [
+    "The nights of 10 to 13 December asked 380 to 446 questions of every kind; about 1,000 cheap ones are free each day (two models, 500 each, measured 24 and 30 November). 444 lessons the crawl had found waited to be watched.",
+    "A budget is still a number a session writes into the workflow. When a queue empties the questions are idle again, and nothing moves them to the next weakest place.",
+    "Nothing measures the free day again. A change by the provider is seen only as refusals."
+   ],
+   "with": [
+    "A7",
+    "N1"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.3",
+   "parent": "A16",
+   "domain": "A",
+   "text": "Counted steps, the item most dances lack: 544 of the 679 dances on the way, and the only item 79 of them lack",
+   "state": "partial",
+   "not_understood": [
+    "Of 339 lessons asked for their steps, 73 gave steps two readers agree on; in 163 the teacher does not count aloud; in 87 the two readers differed. What would settle a difference is not known: only two free models watch a video.",
+    "294 of the 544 have no lesson found at all. Their counted steps can come only from written descriptions (A8), which nothing reads, or from a teacher nobody filmed.",
+    "299 of the 1,057 videos watched as lessons were not lessons: more than one in four of the crawl's finds."
+   ],
+   "with": [
+    "A7",
+    "A8",
+    "A5"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.4",
+   "parent": "A16",
+   "domain": "A",
+   "text": "A film for the dances that have none: looked for by the dance's own-language name; the small film whose own title names the dance; the reason each video is left out, written",
+   "state": "partial",
+   "not_understood": [
+    "The first crawl under the new search (14 December) found 92 films where a day found 7; 282 of the stuck dances still wait, 40 a day. Of 1,886 videos left out, 1,700 do not name the dance in their title or description.",
+    "Read by eye, about one film in eight was a namesake (a band, a harp lesson, a line dance to a song). The film's own words are now read against what the dance is; which of the 92 that reading fails has not been read.",
+    "A film is counted as passed after one look at one picture, and the films of dances that have a lesson are never watched (the register, J19)."
+   ],
+   "with": [
+    "A9",
+    "A6"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.5",
+   "parent": "A16",
+   "domain": "A",
+   "text": "A dance with no fixed steps can never be ready: the line asks every dance for steps with their counts",
+   "state": "nothing",
+   "not_understood": [
+    "How many of the 544 are dances that are improvised, or whose steps follow the drum and not a count, is not counted. readiness.py leaves a rule of applicability from sources 'for the future'.",
+    "Whether such a dance may stand on the line, taught by its movement, its posture and its music, is the owner's field. It was put to him on 14 December."
+   ],
+   "with": [
+    "A5",
+    "V10"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.6",
+   "parent": "A16",
+   "domain": "A",
+   "text": "What is gathered and read by nothing: 510 free recordings (none read), 407 profiles held for review, 927 items for review in the nightly report",
+   "state": "nothing",
+   "not_understood": [
+    "No editor exists and the owner asked for automation only (2 December). A pile that waits for a person waits for ever, and each night adds to it."
+   ],
+   "with": [
+    "A2",
+    "C4"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.7",
+   "parent": "A16",
+   "domain": "A",
+   "text": "The dictionary of movement: what the feet do, so that two names for one movement are one word",
+   "state": "nothing",
+   "not_understood": [
+    "Teachers named 2,059 steps in the lessons studied; 1,768 of those names are used by no other lesson; 77 words are shared by five dances. pipeline/moves.py compares names only.",
+    "The steps question writes down what the feet do for every step it reads. Nothing compares those descriptions with each other.",
+    "A first vocabulary must come from sources (the glossaries of dance, the written descriptions of folk-dance teachers), not from a session's hand. None has been read for it. This is the content the language the owner speaks of is made from."
+   ],
+   "with": [
+    "A8",
+    "B2",
+    "V10"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.8",
+   "parent": "A16",
+   "domain": "A",
+   "text": "The music of a dance has another name than the dance: a song is held for 41 of the 520 dances asked",
+   "state": "nothing",
+   "not_understood": [
+    "For 400 of the 520 the catalogue has no tag by the dance's name. The name of the music stands in some dances' own profiles; nothing reads it out and asks the catalogue by it.",
+    "A tempo is measured for 128 of 593 recordings found; 6 of 1,111 episode packs are complete, and the gaps named most are a recording to listen to (938) and a tempo (898)."
+   ],
+   "with": [
+    "M11"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
    "id": "F9",
    "parent": "F",
    "domain": "F",
-   "text": "The technology watch: six capabilities, each last checked on 11 November and due again on 25 November",
+   "text": "The technology watch: six capabilities last checked on 11 November; devices and the platforms an agent runs on were read again on 13 December by a session's search",
    "state": "partial",
    "not_understood": [
-    "None of the six was checked again. The part of the record that answers 'at which stage of the technology do we launch' has stood still for a month.",
-    "What was read on 7 and 13 December about glasses, makers of motion and the law is in the register and in this list, not in the watch."
+    "Five of the six capabilities of 11 November were not read again on 13 December: reading a film, reading a body, dancing in time from two places, delivery in space, the terms of music.",
+    "The watch runs only when a session is open (J12)."
    ],
    "with": [
     "F8"
@@ -19493,84 +21181,6 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
-  },
-  {
-   "id": "W10.m1",
-   "parent": "W10",
-   "domain": "W",
-   "text": "The geometry and dimensions of the space where the scene is built.",
-   "state": "unknown",
-   "added": "2026-12-14",
-   "machine": {
-    "proposed": "gemini-3.5-flash-lite",
-    "confirmed": "gemini-3.1-flash-lite"
-   },
-   "why": "A maker of worlds cannot place objects or figures without defining the boundaries of the room."
-  },
-  {
-   "id": "W10.m2",
-   "parent": "W10",
-   "domain": "W",
-   "text": "The surface materials and textures assigned to the ground and walls.",
-   "state": "unknown",
-   "added": "2026-12-14",
-   "machine": {
-    "proposed": "gemini-3.5-flash-lite",
-    "confirmed": "gemini-3.1-flash-lite"
-   },
-   "why": "The world needs physical reference points for how light reflects and how feet contact the floor."
-  },
-  {
-   "id": "W11.m1",
-   "parent": "W11",
-   "domain": "W",
-   "text": "The geometric translation of physical walls into world boundaries",
-   "state": "unknown",
-   "added": "2026-12-14",
-   "machine": {
-    "proposed": "gemini-3.5-flash-lite",
-    "confirmed": "gemini-3.1-flash-lite"
-   },
-   "why": "The world cannot anchor in a room without knowing where physical limits lie."
-  },
-  {
-   "id": "W11.m2",
-   "parent": "W11",
-   "domain": "W",
-   "text": "The lighting match between room lamps and virtual sunlight",
-   "state": "unknown",
-   "added": "2026-12-14",
-   "machine": {
-    "proposed": "gemini-3.5-flash-lite",
-    "confirmed": "gemini-3.1-flash-lite"
-   },
-   "why": "The user will not stay in the room if the light feels disconnected from reality."
-  },
-  {
-   "id": "D8.m1",
-   "parent": "D8",
-   "domain": "D",
-   "text": "A shared protocol allowing independent voice, figure and world services to exchange data in real time.",
-   "state": "unknown",
-   "added": "2026-12-14",
-   "machine": {
-    "proposed": "gemini-3.5-flash-lite",
-    "confirmed": "gemini-3.1-flash-lite"
-   },
-   "why": "Different makers use different formats that cannot combine without a common language."
-  },
-  {
-   "id": "D8.m2",
-   "parent": "D8",
-   "domain": "D",
-   "text": "A way to resolve which service takes precedence when inputs from voice, figure and world contradict.",
-   "state": "unknown",
-   "added": "2026-12-14",
-   "machine": {
-    "proposed": "gemini-3.5-flash-lite",
-    "confirmed": "gemini-3.1-flash-lite"
-   },
-   "why": "Without a rule for priority, the system will stall or glitch when components disagree."
   }
  ],
  "updated": "2026-12-14"

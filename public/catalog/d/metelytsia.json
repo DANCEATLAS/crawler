@@ -24,6 +24,30 @@
    "ballet"
   ],
   "unesco": false,
+  "hero_video_youtube_id": "NLE38KU4Jb4",
+  "video_stack": [
+   {
+    "youtube_id": "NLE38KU4Jb4",
+    "role": "hero",
+    "title": "Orlyk - Metelytsia",
+    "channel": "kopczyk17",
+    "hd": false
+   },
+   {
+    "youtube_id": "lFNd3zEogmI",
+    "role": "rendition",
+    "title": "Metelytsia by Sonia Malkine with Ars Choralis",
+    "channel": "monelle",
+    "hd": false
+   },
+   {
+    "youtube_id": "Z0vXfKQq174",
+    "role": "rendition",
+    "title": "Metelytsia ukr tanec",
+    "channel": "Ivan Solonenko",
+    "hd": true
+   }
+  ],
   "image_significance": "The whirling snowstorm dance. A representative image shows folk dress and patterned partner or group figures — Ukraine.",
   "tier": "content_ready",
   "_is_sacred": false,
@@ -31,6 +55,14 @@
   "qc_score": 8.75,
   "last_researched_at": "2026-10-30T17:38:58Z",
   "pipeline_version": "v3.3",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:38:29Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "flamenco",
    "waltz",
@@ -40,7 +72,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 3,
   "of": 15,
   "missing": [
    {
@@ -88,15 +120,11 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
   ]
  },
- "fingerprint": "d231cb1feb5b085e",
- "updated": "2026-11-21"
+ "fingerprint": "baa1bce4c2b1608c",
+ "updated": "2026-12-14"
 }

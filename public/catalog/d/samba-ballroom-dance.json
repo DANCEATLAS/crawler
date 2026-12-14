@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "samba-ballroom-dance",
  "name": "Samba (ballroom dance)",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "BR"
@@ -41,6 +41,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Samba_(ballroom_dance)",
   "wikidata_qid": "Q1340043",
   "unesco": false,
+  "hero_video_youtube_id": "UuHG1C0l0SM",
+  "video_stack": [
+   {
+    "youtube_id": "UuHG1C0l0SM",
+    "role": "hero",
+    "title": "Riccardo Cocchi - Yulia Zagoruychenko | Disney 2016 - Showdance Samba (Original)",
+    "channel": "Marius Mutin",
+    "hd": true
+   },
+   {
+    "youtube_id": "J1-OG8SA-JE",
+    "role": "rendition",
+    "title": "Abba - Dancing Queen | Samba Line Dance 32ct 1Wall | Zaldy Lanas",
+    "channel": "Young Hearts ZL",
+    "hd": true
+   },
+   {
+    "youtube_id": "XyCVBIj97bQ",
+    "role": "rendition",
+    "title": "Maura Higgins and Mark Ballas’s Semi-Finals Samba | Dancing with the Stars",
+    "channel": "Dancing With The Stars",
+    "hd": true
+   },
+   {
+    "youtube_id": "FB_TRqVSukE",
+    "role": "rendition",
+    "title": "Salvo Sinardi - Sasha Kondrashova | 2023 UK Open | Amateur Latin  - Samba",
+    "channel": "Marius Mutin",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -67,6 +98,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:30:48Z",
+   "soft_fail": []
+  },
   "tutorials": [
    {
     "youtube_id": "rMsRzvei_AI",
@@ -330,14 +367,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ],
   "via": {
    "footwork_counts": "lesson",
    "study_video": "lesson"
@@ -600,6 +631,6 @@
   "polished": false,
   "file": "episodes/samba-ballroom-dance.json"
  },
- "fingerprint": "b7c1224158e1d238",
- "updated": "2026-12-02"
+ "fingerprint": "04e57aeaddbdc612",
+ "updated": "2026-12-14"
 }

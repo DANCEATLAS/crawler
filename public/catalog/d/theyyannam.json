@@ -34,6 +34,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Theyyannam",
   "wikidata_qid": "Q104172919",
   "unesco": false,
+  "hero_video_youtube_id": "JNE-_u3dknY",
+  "video_stack": [
+   {
+    "youtube_id": "JNE-_u3dknY",
+    "role": "hero",
+    "title": "Theyyannam theyyannam",
+    "channel": "Spotlight Girls #257",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "_is_sacred": false,
   "research_gate": "publish",
@@ -47,6 +57,12 @@
   "sacred_note": "The dance is described as a ritual folk art form associated with specific communities and agricultural cycles; outsiders should observe with respect for its ritual significance.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:29:10Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "bharatanatyam",
    "kathak",
@@ -152,13 +168,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
@@ -175,6 +187,6 @@
   "polished": false,
   "file": "episodes/theyyannam.json"
  },
- "fingerprint": "2b366eaeb094a979",
- "updated": "2026-11-21"
+ "fingerprint": "a11975105f72096c",
+ "updated": "2026-12-14"
 }

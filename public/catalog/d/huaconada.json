@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "huaconada",
  "name": "Huaconada",
- "state": "teaching_withheld",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "PE"
@@ -33,13 +33,20 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Huaconada",
   "wikidata_qid": "Q604820",
   "unesco": false,
-  "hero_video_youtube_id": "PjjsCAnzXBU",
+  "hero_video_youtube_id": "Mw0s9ickdbg",
   "video_stack": [
    {
-    "youtube_id": "PjjsCAnzXBU",
+    "youtube_id": "Mw0s9ickdbg",
     "role": "hero",
-    "title": "Danza de la Huaconada, presentado en la inauguración de la Feria del Libro Huancayo 2018",
-    "channel": "El Búho!",
+    "title": "La huaconada, danza ritual de Mito",
+    "channel": "UNESCO en español",
+    "hd": false
+   },
+   {
+    "youtube_id": "L08oEYTrLu8",
+    "role": "rendition",
+    "title": "Danza de la HUACONADA en MITO CONCEPCION 2026 #Huaconada",
+    "channel": "Chocoton El Barbaro",
     "hd": true
    }
   ],
@@ -71,11 +78,13 @@
   "sacred_note": "Huaconada is a sacred ritual performance embodying ancestral authority and moral law, restricted to men of proven good conduct who inherit the roles paternally.",
   "movie_ready": false,
   "tradition_status": "living",
-  "hero_source": "crawler:qc_failed_pending_recrawl",
+  "hero_source": "crawler:crowd_wisdom_small",
   "hero_qc": {
-   "verdict": "fail",
-   "checked_at": "2026-11-15T18:01:05Z",
-   "soft_fail": []
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:21:52Z",
+   "soft_fail": [
+    "hd"
+   ]
   }
  },
  "profile": {
@@ -200,14 +209,8 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
-  "of": 6,
-  "missing": [
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   }
-  ]
+  "have": 6,
+  "of": 6
  },
  "teaching_withheld": "Huaconada is a sacred ritual performance embodying ancestral authority and moral law, restricted to men of proven good conduct who inherit the roles paternally.",
  "episodes": {
@@ -219,6 +222,6 @@
   "polished": false,
   "file": "episodes/huaconada.json"
  },
- "fingerprint": "96369504eda1d2a5",
- "updated": "2026-12-06"
+ "fingerprint": "a02a81a7fd22cb1a",
+ "updated": "2026-12-14"
 }

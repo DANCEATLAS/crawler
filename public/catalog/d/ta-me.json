@@ -34,6 +34,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Music_of_Niue",
   "wikidata_qid": "Q14548294",
   "unesco": false,
+  "hero_video_youtube_id": "MRkxkmk2mc0",
+  "video_stack": [
+   {
+    "youtube_id": "MRkxkmk2mc0",
+    "role": "hero",
+    "title": "THREE STAR NATION - TĀ MĒ - \"SIPAIO\"",
+    "channel": "TheCoconetTV",
+    "hd": true
+   },
+   {
+    "youtube_id": "H59C4c6B_9s",
+    "role": "rendition",
+    "title": "Three Star Nation: Tā Mē “Vaka Paopao”",
+    "channel": "TheCoconetTV",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "status": "pending",
    "captions": []
@@ -60,6 +77,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:29:01Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "zamba",
    "highland-fling",
@@ -233,7 +256,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -257,10 +280,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    }
@@ -275,6 +294,6 @@
   "polished": false,
   "file": "episodes/ta-me.json"
  },
- "fingerprint": "2de6747174387dae",
- "updated": "2026-12-12"
+ "fingerprint": "59181afe06098c0f",
+ "updated": "2026-12-14"
 }

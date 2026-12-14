@@ -40,6 +40,16 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Balfolk",
   "wikidata_qid": "Q847080",
   "unesco": true,
+  "hero_video_youtube_id": "3osWhCs27bI",
+  "video_stack": [
+   {
+    "youtube_id": "3osWhCs27bI",
+    "role": "hero",
+    "title": "Danse bretonne : Hanter dro à la mode de Rhuys mené au chant (Dans le jardin de mon père) en 2025",
+    "channel": "Tristan Gloaguen - Muzik-Dañs de Bretagne",
+    "hd": true
+   }
+  ],
   "image_significance": "Half-turn of the Vannetais chain. A representative image shows folk dress and patterned partner or group figures — Brittany (Vannetais), France.",
   "lat": 47.6582,
   "lng": -2.7608,
@@ -97,6 +107,12 @@
   ],
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:26:14Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "an-dro",
    "laride"
@@ -315,7 +331,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -329,10 +345,6 @@
    {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    },
    {
     "key": "study_video",
@@ -349,6 +361,6 @@
   "polished": false,
   "file": "episodes/hanter-dro.json"
  },
- "fingerprint": "010af91849bc36e4",
- "updated": "2026-11-29"
+ "fingerprint": "bd73d73ff72aa229",
+ "updated": "2026-12-14"
 }

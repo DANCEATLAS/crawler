@@ -41,6 +41,23 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sukwa_people",
   "wikidata_qid": "Q112632059",
   "unesco": true,
+  "hero_video_youtube_id": "dRbpe_jasSs",
+  "video_stack": [
+   {
+    "youtube_id": "dRbpe_jasSs",
+    "role": "hero",
+    "title": "Chitipa mwinoghe dance",
+    "channel": "Noxy",
+    "hd": false
+   },
+   {
+    "youtube_id": "BK_olhdTbno",
+    "role": "rendition",
+    "title": "Malawian Traditional Dance: Mwinoghe",
+    "channel": "Culturindaba",
+    "hd": true
+   }
+  ],
   "image_significance": {
    "status": "pending",
    "captions": []
@@ -58,6 +75,14 @@
   "profile_long": "Mwinoghe is a vibrant and relatively recent traditional instrumental dance originating from the northern region of Malawi, specifically practiced among three primary ethnic communities: the Sukwa, the Ndali, and the Bandya. In the local Chisukwa dialect, the very name of the dance translates directly to \"Let us enjoy ourselves,\" capturing the overarching spirit of festivity, joy, and collective happiness that defines every performance. Historically, the dance emerged as a modified offshoot inspired by Indingala, a traditional ceremonial dance native to the neighboring Karonga district. Despite its relatively recent origins, Mwinoghe has secured a prominent place in the cultural landscape of Malawi, frequently taking center stage during major national events, such as annual independence celebrations, as well as local social gatherings and intercommunity festivals.\n\nThe performance structure of Mwinoghe is striking in its spatial organization and acoustic profile. Participants arrange themselves into two parallel rows, with the men standing on one side and the women directly opposite them on the other. Within this formation, the performers execute dynamic physical routines characterized by twisting body movements and elaborate footwork. Crucially, the tradition incorporates no vocal singing whatsoever. Instead, the auditory landscape is shaped entirely by the rhythmic interplay of three drums, a piercing whistle, and the direct commands issued by the group leader, who guides the pacing and shifts of the dance. This distinct instrumental combination creates an energetic atmosphere that draws spectators from all walks of life, transcending social divisions and fostering community cohesion.\n\nThe transmission of Mwinoghe spans both informal community spaces and formal educational institutions. Younger generations primarily acquire the necessary skills and cultural knowledge through direct observation and active participation during live community performances. In addition to this intergenerational transfer, the dance has been successfully integrated into formal academic curricula across primary, secondary, and tertiary educational levels in Malawi. Individual communities have also established dedicated local dance groups that rehearse and perform regularly, ensuring that the tradition remains a living, evolving expression of northern Malawian heritage. Through these institutional and grassroots efforts, Mwinoghe continues to unite diverse populations, celebrating regional cultural identities on both local and national stages.",
   "movie_ready": false,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:26:36Z",
+   "soft_fail": [
+    "hd"
+   ]
+  },
   "related_slugs": [
    "indingala",
    "malipenga"
@@ -233,7 +258,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -261,10 +286,6 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
     "key": "study_video",
     "label": "a lesson or performance the machine studied, with timestamps"
    },
@@ -284,6 +305,6 @@
   "polished": false,
   "file": "episodes/mwinoghe.json"
  },
- "fingerprint": "7e3e2dfb0d733d31",
- "updated": "2026-12-11"
+ "fingerprint": "da61fb6473d6042a",
+ "updated": "2026-12-14"
 }

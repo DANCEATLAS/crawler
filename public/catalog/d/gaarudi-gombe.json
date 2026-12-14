@@ -29,6 +29,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gaarudi_Gombe",
   "wikidata_qid": "Q5515224",
   "unesco": false,
+  "hero_video_youtube_id": "iGJxkMmvbMQ",
+  "video_stack": [
+   {
+    "youtube_id": "iGJxkMmvbMQ",
+    "role": "hero",
+    "title": "Keelu kudure  -  Gaarudi Gombe  - Gombe dance - karaga dance",
+    "channel": "Performing Arts",
+    "hd": true
+   },
+   {
+    "youtube_id": "BAijgkNrIME",
+    "role": "rendition",
+    "title": "Village Fest- Gaarudi Gombe performance",
+    "channel": "DakshinaChitra Museum",
+    "hd": false
+   },
+   {
+    "youtube_id": "WA9pu-Mq3MA",
+    "role": "rendition",
+    "title": "Gaarudi Gombe - Folk dance from Karnataka",
+    "channel": "DakshinaChitra Museum",
+    "hd": true
+   },
+   {
+    "youtube_id": "UchVbTUalzk",
+    "role": "rendition",
+    "title": "Gaarudi Gombe | Karnataka’s Magical Doll Dance | Rare Folk Art of India",
+    "channel": "Kashi Tattva",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": true,
@@ -56,7 +87,13 @@
   "needs_eyes_on": true,
   "sacred_note": "The dance is performed during sacred Hindu festival processions like Mysore Dasara and is used as a medium to ward off evil spirits.",
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_small",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T03:32:07Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -168,16 +205,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 5,
   "of": 6,
   "missing": [
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
    }
   ]
  },
@@ -191,6 +224,6 @@
   "polished": false,
   "file": "episodes/gaarudi-gombe.json"
  },
- "fingerprint": "10170c7ee663de60",
- "updated": "2026-11-21"
+ "fingerprint": "120e9f76ecc7169d",
+ "updated": "2026-12-14"
 }

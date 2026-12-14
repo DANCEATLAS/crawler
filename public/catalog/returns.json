@@ -1,0 +1,205 @@
+{
+ "contract": "da_returns_v1",
+ "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
+ "updated": "2026-12-14T03:40:20Z",
+ "stages": {
+  "research": {
+   "says": "of 259 new candidates the writer researched in 7 days, 49 were published; 109 were not dances and 93 were second pages of listed dances; last night two readers took 52 out of the queue before the writer and 0 wait to be read; 154 candidates are queued; 234 listed dances were never researched",
+   "weak": true,
+   "figures": {
+    "new_researched": 259,
+    "published": 49,
+    "not_dances": 109,
+    "listed_already": 93,
+    "queued": 154,
+    "listed_never_researched": 234,
+    "taken_out_before_the_writer": 52
+   }
+  },
+  "pedagogy": {
+   "says": "422 lessons found wait to be watched; last night 40 were watched and 11 of them were not lessons; the steps question gave counted steps for 9 of 23 dances asked (4 teachers do not count aloud, 10 times the two readers differed)",
+   "weak": true,
+   "figures": {
+    "lessons_waiting": 422,
+    "watched_last_night": 40,
+    "not_lessons": 11,
+    "steps_asked": 23,
+    "steps_counted": 9,
+    "teachers_do_not_count": 4,
+    "readers_differed": 10
+   }
+  },
+  "hero_qc": {
+   "says": "337 listed dances have no film; 55 of them were looked for under the newest search; the videos left out, by reason: its title and description do not name the dance 1660, a music video, a song or a film 117, few likes or no comments, and its title does not name the dance 28, fewer than 5 likes 24",
+   "weak": true,
+   "figures": {
+    "without_a_film": 337,
+    "looked_for_under_the_newest_search": 55,
+    "left_out_by_reason": {
+     "its title and description do not name the dance": 1660,
+     "a music video, a song or a film": 117,
+     "few likes or no comments, and its title does not name the dance": 28,
+     "fewer than 5 likes": 24,
+     "few likes for its views": 6,
+     "may not be shown inside a page": 6,
+     "too short or too long": 5
+    }
+   }
+  },
+  "canon": {
+   "says": "a song is held for 45 of 580 dances asked; for 449 the music has another name or none in the catalogue",
+   "weak": true,
+   "figures": {
+    "asked": 580,
+    "with_a_song": 45,
+    "another_name_or_none": 449
+   }
+  },
+  "free_music": {
+   "says": "538 free recordings gathered for 151 dances; 0 read; 0 offered to a learner",
+   "weak": true,
+   "figures": {
+    "gathered": 538,
+    "read": 0,
+    "offered": 0
+   }
+  },
+  "tempo": {
+   "says": "a tempo is measured for 131 of 608 recordings found",
+   "weak": true,
+   "figures": {
+    "recordings": 608,
+    "with_a_tempo": 131
+   }
+  },
+  "episodes": {
+   "says": "6 of 1133 episode packs are complete",
+   "weak": true,
+   "figures": {
+    "packs": 1133,
+    "complete": 6
+   }
+  },
+  "crossref": {
+   "says": "the count is held by two teachers for 91 dances; for 242 one teacher counts and no second was found",
+   "weak": true,
+   "figures": {
+    "held_by_two": 91,
+    "one_witness": 242
+   }
+  },
+  "moves": {
+   "says": "of 2119 steps teachers named, 1818 carry a name no other lesson uses; 81 words are shared by five dances",
+   "weak": true,
+   "figures": {
+    "steps_named": 2119,
+    "different_names": 1818,
+    "words_shared_by_five_dances": 81
+   }
+  },
+  "experience": {
+   "says": "182 dances are ready and 682 are on the way; they lack most: footwork_counts 546, mistakes 329, hero_video 295; 178 lack one item only (footwork_counts 83, picture 31, mistakes 28)",
+   "weak": false,
+   "figures": {
+    "ready": 182,
+    "on_the_way": 682,
+    "what_they_lack": {
+     "footwork_counts": 546,
+     "mistakes": 329,
+     "hero_video": 295,
+     "study_video": 274,
+     "picture": 247,
+     "signature_moves": 195,
+     "lesson_plan": 163,
+     "posture": 154,
+     "rhythm": 146,
+     "arms": 135,
+     "sound": 117,
+     "story": 115,
+     "formation": 63,
+     "status": 9
+    },
+    "one_item_short": 178,
+    "the_one_item": {
+     "footwork_counts": 83,
+     "picture": 31,
+     "mistakes": 28,
+     "hero_video": 25,
+     "story": 4,
+     "study_video": 2,
+     "sound": 2,
+     "lesson_plan": 1,
+     "posture": 1,
+     "arms": 1
+    }
+   }
+  },
+  "health": {
+   "says": "the night asked 946 questions of all kinds; about 1000 cheap ones are free each day; 422 lessons found wait to be watched",
+   "weak": false,
+   "figures": {
+    "questions_asked_last_night": 946,
+    "cheap_questions_free_a_day": 1000,
+    "lessons_waiting": 422
+   }
+  }
+ },
+ "the_line": {
+  "ready": 182,
+  "on_the_way": 682,
+  "what_they_lack": {
+   "footwork_counts": 546,
+   "mistakes": 329,
+   "hero_video": 295,
+   "study_video": 274,
+   "picture": 247,
+   "signature_moves": 195,
+   "lesson_plan": 163,
+   "posture": 154,
+   "rhythm": 146,
+   "arms": 135,
+   "sound": 117,
+   "story": 115,
+   "formation": 63,
+   "status": 9
+  },
+  "one_item_short": 178,
+  "the_one_item": {
+   "footwork_counts": 83,
+   "picture": 31,
+   "mistakes": 28,
+   "hero_video": 25,
+   "story": 4,
+   "study_video": 2,
+   "sound": 2,
+   "lesson_plan": 1,
+   "posture": 1,
+   "arms": 1
+  }
+ },
+ "the_free_day": {
+  "questions_asked_last_night": 946,
+  "cheap_questions_free_a_day": 1000,
+  "lessons_waiting": 422
+ },
+ "history": [
+  {
+   "night": "2026-12-14",
+   "weak": [
+    "canon",
+    "crossref",
+    "episodes",
+    "free_music",
+    "hero_qc",
+    "moves",
+    "pedagogy",
+    "research",
+    "tempo"
+   ],
+   "ready": 182,
+   "lessons_waiting": 422,
+   "questions": 946,
+   "without_a_film": 337
+  }
+ ]
+}
