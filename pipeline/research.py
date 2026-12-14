@@ -11,6 +11,7 @@ from .catalog import load_catalog, NameIndex, completeness
 from .taxonomy import FAMILIES, REGIONS, country_lookup, sacred_hint
 from .discover import move_like
 from . import sources as S
+from . import screen
 
 RESULTS_DIR = os.environ.get("RESEARCH_DIR", "research_results")
 RESEARCH_SCHEMA = 5   # 4 = movie-ready fields (music_profile, movement_profile, episode_brief, connections); 5 = tradition_status, adaptations for seniors and children, reference footage; bump to re-deepen every record
@@ -712,10 +713,24 @@ def run(budget_new=20, budget_enrich=20, only=None):
     else:
         queued = [c for c in cands.values() if c.get("status") == "queued"]
         queued.sort(key=lambda c: (0 if c.get("wikidata_qid") else 1, c.get("found_at", "")))
+        # Before the writer: is it a dance, and does the atlas list it already? (14 December 2026, pipeline/screen.py.) From
+        # 6 to 13 December the writer researched 258 new candidates and 43 were published; the others were not dances
+        # (Colombia, Dance costume) or second pages of listed dances. Two cheap models read the candidate's own article;
+        # SCREEN_BUDGET candidates a night, 0 = no reading and the queue goes to the writer as it did before.
+        screen_budget = int(os.environ.get("SCREEN_BUDGET", "0") or 0)
+        if screen_budget > 0:
+            try:
+                screen.run_block(llm, rep, cands, NameIndex(catalog), queued, screen_budget)
+            except Exception as e:
+                rep.error(f"screen: {e}")
+                screen_budget = 0          # the reading broke: tonight the queue goes to the writer as before
+            save_state("candidates.json", cands)
         picked = []
         for c in queued:
             if len(picked) >= budget_new:
                 break
+            if c.get("status") != "queued":
+                continue                   # the reading took it out of the queue
             # screen: a dance move/step/figure (by article disambiguator or Wikidata description) is not researched
             desc = c.get("description")
             if not desc and c.get("wikidata_qid"):
@@ -734,10 +749,18 @@ def run(budget_new=20, budget_enrich=20, only=None):
                 rep.inc("screened_out_move")
                 log(f"RESEARCH screen {c.get('slug')}: not researched ({c['screened_out']})")
                 continue
+            if screen_budget > 0 and screen.waits(c):
+                rep.inc("waiting_to_be_read")      # not handed to the writer unread: its reading comes on a later night
+                continue
             picked.append(c)
         save_state("candidates.json", cands)
         targets += [("new", c) for c in picked]
-        targets += [("enrich", d) for d in pick_enrichment_targets(catalog, budget_enrich)]
+        # The places the new candidates did not take go to the dances of the list (14 December 2026): a listed dance that
+        # was never researched cannot reach the starting line, and 254 of them waited that day at about twenty a night.
+        spare = max(0, budget_new - len(picked)) if budget_enrich > 0 else 0
+        if spare:
+            rep.inc("places_given_to_listed_dances", spare)
+        targets += [("enrich", d) for d in pick_enrichment_targets(catalog, budget_enrich + spare)]
     rep.note(f"targets: {len(targets)} (llm enabled={llm.enabled})")
     import time
     deadline = time.time() + 60 * int(os.environ.get("RESEARCH_MAX_MINUTES", "180"))

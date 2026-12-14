@@ -1,0 +1,191 @@
+"""What each automation gave back for what it spent (14 December 2026).
+
+The owner asked that day: the research runs by itself, but does it work well, and is content added in the best way? Read
+from the machine's own records, the answer had stood there for weeks and nothing had read it: the writer spent five in
+six of its answers for new candidates on things that were not dances or were listed already; the night asked about 350
+of the 1,000 cheap questions it is given free while 453 lessons already found waited to be watched; 410 dances were
+asked for a film with the same English words every three weeks; 510 free recordings were gathered and none read. Every
+one of those stages was green: it ran, and it reported no error. The list called each of them "works every night".
+
+A stage that ran is not a stage that gave something. So each night this stage reads, for every automation whose record
+allows it, what it spent and what came of it, says it in one sentence, and marks the stage weak by a rule written here.
+The checklist reads the file: a weak stage is no longer "works every night" but "works in part", with the sentence
+beside it (pipeline/checklist.py, bound lines of kind `stage`). No model is asked; it reads files only.
+
+A rule here is a threshold chosen by a session on the day it was written, from one day's figures. It says where to look;
+it is not a measure of quality, and a stage that is not marked is not thereby good.
+"""
+import glob
+import os
+import time
+from collections import Counter, OrderedDict
+
+from .common import Report, jload, jsave, now_iso
+
+OUT = os.path.join("pipeline_state", "returns.json")
+PUBLIC = os.path.join("public", "catalog", "returns.json")
+FREE_CHEAP_A_DAY = 1000     # two cheap models, 500 requests a day each (measured 24 and 30 November 2026, LEDGER.md); read again when the provider changes it
+DAYS = 7
+KEEP = 60                   # nights of figures kept, to see what does not move
+
+
+def _j(root, *parts, default=None):
+    return jload(os.path.join(root, *parts), default)
+
+
+def _last(runs):
+    out = {}
+    for r in runs:
+        if isinstance(r, dict) and r.get("stage"):
+            out[r["stage"]] = r
+    return out
+
+
+def _c(last, stage):
+    return (last.get(stage) or {}).get("counters") or {}
+
+
+def _days_before(stamp, days):
+    try:
+        t = time.mktime(time.strptime(str(stamp)[:10], "%Y-%m-%d")) - days * 86400
+        return time.strftime("%Y-%m-%d", time.localtime(t))
+    except Exception:
+        return ""
+
+
+def measure(root=".", today=None):
+    """{"stages": {stage: {"says", "weak", "figures"}}, "the_line": {...}, "the_free_day": {...}}; a stage with no record is left out."""
+    runs = _j(root, "pipeline_state", "runs.json", default=[]) or []
+    last = _last(runs)
+    today = today or time.strftime("%Y-%m-%d", time.gmtime())
+    out = OrderedDict()
+
+    def put(stage, says, weak, **figures):
+        out[stage] = {"says": says, "weak": bool(weak), "figures": figures}
+
+    # the writer: what became of the new candidates it researched
+    qc, idx = _j(root, "pipeline_state", "qc_index.json", default={}) or {}, _j(root, "pipeline_state", "research_index.json", default={}) or {}
+    since = _days_before(today, DAYS)
+    new = [q for s, q in qc.items() if (idx.get(s) or {}).get("kind") == "new" and str(q.get("researched_at") or "")[:10] >= since]
+    if "research" in last or new:
+        pub = sum(1 for q in new if q.get("publish_gate") == "publish")
+        nad = sum(1 for q in new if "not_a_dance" in (q.get("reasons") or []))
+        dup = sum(1 for q in new if q.get("publish_gate") != "publish" and "not_duplicate" in (q.get("reasons") or []) and "not_a_dance" not in (q.get("reasons") or []))
+        c = _c(last, "research")
+        taken = int(c.get("screen_not_a_dance") or 0) + int(c.get("screen_listed_already") or 0)
+        cands = _j(root, "pipeline_state", "candidates.json", default={}) or {}
+        queued = sum(1 for v in cands.values() if isinstance(v, dict) and v.get("status") == "queued")
+        listed = [d.get("slug") for d in _j(root, "dance_list.json", default=[]) or [] if isinstance(d, dict)]
+        never = sum(1 for s in listed if not (idx.get(s) or {}).get("researched_at"))
+        says = ("of %d new candidates the writer researched in %d days, %d were published; %d were not dances and %d were second pages of listed dances"
+                % (len(new), DAYS, pub, nad, dup))
+        says += "; last night two readers took %d out of the queue before the writer and %d wait to be read" % (taken, int(c.get("waiting_to_be_read") or 0)) if (taken or c.get("waiting_to_be_read")) else ""
+        says += "; %d candidates are queued; %d listed dances were never researched" % (queued, never)
+        put("research", says, len(new) >= 10 and pub * 2 < len(new), new_researched=len(new), published=pub, not_dances=nad, listed_already=dup, queued=queued,
+            listed_never_researched=never, taken_out_before_the_writer=taken)
+
+    # the lessons: found, watched, and what the watching gave
+    tut = _j(root, "tutorial_results.json", default={}) or {}
+    found = {l.get("youtube_id") for v in tut.values() if isinstance(v, dict) for l in (v.get("lessons") or []) if isinstance(l, dict) and l.get("youtube_id")}
+    watched = {(jload(f, {}) or {}).get("youtube_id") for f in glob.glob(os.path.join(root, "pedagogy", "videos", "*.json"))}
+    if "pedagogy" in last:
+        c = _c(last, "pedagogy")
+        ok, nl = int(c.get("video_ok") or 0), int(c.get("video_not_a_lesson") or 0)
+        so, nc, df = int(c.get("steps_ok") or 0), int(c.get("steps_no_counts") or 0), int(c.get("steps_differ") or 0)
+        waiting, asked = len(found - watched), so + nc + df
+        says = "%d lessons found wait to be watched; last night %d were watched and %d of them were not lessons" % (waiting, ok + nl, nl)
+        says += "; the steps question gave counted steps for %d of %d dances asked (%d teachers do not count aloud, %d times the two readers differed)" % (so, asked, nc, df) if asked else ""
+        put("pedagogy", says, waiting > 3 * max(1, ok + nl) or (asked >= 10 and so * 4 < asked), lessons_waiting=waiting, watched_last_night=ok + nl, not_lessons=nl,
+            steps_asked=asked, steps_counted=so, teachers_do_not_count=nc, readers_differed=df)
+
+    # the films: the dances that have none, and whether the newest search has looked for them
+    cache = _j(root, "crawler_cache.json", default={}) or {}
+    blank = [cache[d["slug"]] for d in _j(root, "dance_list.json", default=[]) or [] if isinstance(d, dict) and d.get("publish") and not d.get("has_hero")
+             and isinstance(cache.get(d.get("slug")), dict) and not cache[d["slug"]].get("hero_video_youtube_id")]
+    if "hero_qc" in last:
+        rules = [int(b.get("rule") or 1) for b in blank]
+        newest = max(rules) if rules else 1
+        looked = sum(1 for r in rules if r == newest) if newest > 1 else 0
+        why = Counter()
+        for b in blank:
+            why.update({k: int(v) for k, v in (b.get("left_out") or {}).items() if isinstance(v, int)})
+        says = "%d listed dances have no film; %d of them were looked for under the newest search" % (len(blank), looked)
+        says += "; the videos left out, by reason: " + ", ".join("%s %d" % (k, v) for k, v in why.most_common(4)) if why else "; why their videos were left out is written for none of them yet"
+        total = sum(1 for d in _j(root, "dance_list.json", default=[]) or [] if isinstance(d, dict))
+        put("hero_qc", says, total and len(blank) * 10 > total, without_a_film=len(blank), looked_for_under_the_newest_search=looked, left_out_by_reason=dict(why.most_common(8)))
+
+    # the music
+    c = _c(last, "canon")
+    if c:
+        a, s, o = int(c.get("asked_so_far") or 0), int(c.get("dances_with_a_song") or 0), int(c.get("dances_whose_music_has_another_name_or_none") or 0)
+        put("canon", "a song is held for %d of %d dances asked; for %d the music has another name or none in the catalogue" % (s, a, o), a >= 50 and s * 5 < a,
+            asked=a, with_a_song=s, another_name_or_none=o)
+    c = _c(last, "free_music")
+    if c:
+        n, r, o = int(c.get("candidates_so_far") or 0), int(c.get("candidates_read_so_far") or 0), int(c.get("offered_to_learners") or 0)
+        put("free_music", "%d free recordings gathered for %d dances; %d read; %d offered to a learner" % (n, int(c.get("dances_with_a_candidate_so_far") or 0), r, o), n > 0 and r == 0,
+            gathered=n, read=r, offered=o)
+    c = _c(last, "tempo")
+    if c:
+        a, w = int(c.get("asked_so_far") or 0), int(c.get("with_a_tempo_so_far") or 0)
+        put("tempo", "a tempo is measured for %d of %d recordings found" % (w, a), a >= 50 and w * 3 < a, recordings=a, with_a_tempo=w)
+    c = _c(last, "episodes")
+    if c:
+        done, packs = int(c.get("status_complete") or 0), sum(int(c.get(k) or 0) for k in ("status_complete", "status_draft", "status_withheld-chapters"))
+        put("episodes", "%d of %d episode packs are complete" % (done, packs), packs >= 50 and done * 10 < packs, packs=packs, complete=done)
+    c = _c(last, "crossref")
+    if c:
+        two, one = int(c.get("counted_and_held_by_two_teachers") or 0), int(c.get("counted_by_one_teacher_waiting_for_a_second") or 0)
+        put("crossref", "the count is held by two teachers for %d dances; for %d one teacher counts and no second was found" % (two, one), two * 2 < one, held_by_two=two, one_witness=one)
+    c = _c(last, "moves")
+    if c:
+        n, d, w = int(c.get("steps_named") or 0), int(c.get("different_names") or 0), int(c.get("words_shared_by_five_dances") or 0)
+        put("moves", "of %d steps teachers named, %d carry a name no other lesson uses; %d words are shared by five dances" % (n, d, w), n >= 100 and d * 10 > n * 8,
+            steps_named=n, different_names=d, words_shared_by_five_dances=w)
+
+    # the line: what the dances on the way lack
+    line = (_j(root, "pipeline_state", "active_ready.json", default={}) or {}).get("profiles") or {}
+    way = [p for p in line.values() if isinstance(p, dict) and p.get("state") == "building"]
+    lack, one = Counter(m for p in way for m in p.get("missing") or []), Counter((p.get("missing") or [None])[0] for p in way if len(p.get("missing") or []) == 1)
+    ready = sum(1 for p in line.values() if isinstance(p, dict) and p.get("state") == "active_ready")
+    the_line = {"ready": ready, "on_the_way": len(way), "what_they_lack": dict(lack.most_common()), "one_item_short": sum(one.values()), "the_one_item": dict(one.most_common())}
+    if "experience" in last and (ready or way):
+        top = ", ".join("%s %d" % (k, v) for k, v in lack.most_common(3))
+        put("experience", "%d dances are ready and %d are on the way; they lack most: %s; %d lack one item only (%s)"
+            % (ready, len(way), top or "nothing", sum(one.values()), ", ".join("%s %d" % (k, v) for k, v in one.most_common(3)) or "none"), False, **the_line)
+
+    # the free day: what the night asked of what it is given
+    start = (last.get("health") or {}).get("started") or ""
+    asked = sum(int((r.get("counters") or {}).get("llm_requests") or 0) for r in runs if isinstance(r, dict) and start and str(r.get("started") or "") >= start)
+    waiting = (out.get("pedagogy") or {}).get("figures", {}).get("lessons_waiting", 0)
+    free = {"questions_asked_last_night": asked, "cheap_questions_free_a_day": FREE_CHEAP_A_DAY, "lessons_waiting": waiting}
+    if "health" in last:
+        put("health", "the night asked %d questions of all kinds; about %d cheap ones are free each day%s" % (asked, FREE_CHEAP_A_DAY, "; %d lessons found wait to be watched" % waiting if waiting else ""),
+            asked * 2 < FREE_CHEAP_A_DAY and waiting > 100, **free)
+    return {"stages": out, "the_line": the_line, "the_free_day": free}
+
+
+def run(root=".", today=None):
+    rep = Report("returns")
+    try:
+        m = measure(root, today)
+    except Exception as e:
+        rep.error("returns: %s" % e)
+        return rep.finish()
+    prev = jload(os.path.join(root, OUT), {}) or {}
+    night = {"night": today or time.strftime("%Y-%m-%d", time.gmtime()), "weak": sorted(s for s, v in m["stages"].items() if v["weak"]),
+             "ready": m["the_line"]["ready"], "lessons_waiting": m["the_free_day"]["lessons_waiting"], "questions": m["the_free_day"]["questions_asked_last_night"],
+             "without_a_film": ((m["stages"].get("hero_qc") or {}).get("figures") or {}).get("without_a_film")}
+    history = [h for h in prev.get("history") or [] if isinstance(h, dict) and h.get("night") != night["night"]] + [night]
+    doc = OrderedDict([("contract", "da_returns_v1"),
+                       ("what_this_is", "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error "
+                                        "and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage."),
+                       ("updated", now_iso()), ("stages", m["stages"]), ("the_line", m["the_line"]), ("the_free_day", m["the_free_day"]), ("history", history[-KEEP:])])
+    jsave(os.path.join(root, OUT), doc)
+    os.makedirs(os.path.dirname(os.path.join(root, PUBLIC)), exist_ok=True)
+    jsave(os.path.join(root, PUBLIC), doc)
+    rep.inc("stages_read", len(m["stages"]))
+    rep.inc("stages_that_gave_little", len(night["weak"]))
+    for s in night["weak"]:
+        rep.note("%s: %s" % (s, m["stages"][s]["says"]))
+    return rep.finish()

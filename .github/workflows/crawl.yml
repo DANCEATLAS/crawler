@@ -30,6 +30,11 @@ jobs:
           YT_API_KEYS: ${{ secrets.YT_API_KEYS }}
           MODE: all
           BUDGET_HERO: "600"
+          # The film search of 14 December 2026 (crawler.py, HERO_RULE 2: the dance's own-language name, and the small film whose
+          # own title names the dance). 410 dances stood at "all filtered" under the older search; this many a day are looked
+          # for once more under the new one, those nearest the starting line first, and the film part stops after this many minutes
+          HERO_WAVE: "40"
+          HERO_MAX_MINUTES: "45"
           BUDGET_TUTORIAL: "150"
           # Lesson rule 2 (24 November 2026): the dances that found no lesson under the older rule are looked for once more,
           # this many a day and for at most this many minutes, those nearest the starting line first (crawler.py, TUT_RULE)

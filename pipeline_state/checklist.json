@@ -10,7 +10,8 @@
   "Answer the owner with the picture, in this order: what does not work, the weakest domain first; what does not work together; what I do not understand; where I recommend looking, and why. Not what was done.",
   "No apology. A mistake is entered as a line with what it showed.",
   "The assumption to work from: what the assistant does not understand is what will bring the project down.",
-  "Before answering, run the watch of platforms by search (rule 16 of the ledger): write each reading against the lines L1.1.1 to L1.1.11 with where it comes from and its day, score any forecast whose event is found, and say whether it is time to call the owner to try."
+  "Before answering, run the watch of platforms by search (rule 16 of the ledger): write each reading against the lines L1.1.1 to L1.1.11 with where it comes from and its day, score any forecast whose event is found, and say whether it is time to call the owner to try.",
+  "Asked how the research or the library is doing: read pipeline_state/returns.json first (rule 17 of the ledger). A stage that ran is not a stage that gave something; the answer is made of what each automation gave back for what it spent, the weakest first."
  ],
  "states": {
   "unknown": "nobody has examined it",
@@ -1682,6 +1683,22 @@
     "T4",
     "F9"
    ]
+  },
+  {
+   "id": "W105",
+   "on": "2026-12-14",
+   "says": "We have many research automations, but do they work well? Is content being added in the optimal way? What content is not being developed right? What content do we need to find so that the checklist works amazingly into a language? We are a content-based product. Find how to improve this process",
+   "lines": [
+    "A16",
+    "A16.1",
+    "A16.2",
+    "A16.3",
+    "A16.4",
+    "A16.5",
+    "A16.6",
+    "A16.7",
+    "A16.8"
+   ]
   }
  ],
  "items": [
@@ -3167,6 +3184,20 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "W10.m1",
+   "parent": "W10",
+   "text": "The size of the place a scene is built in, against the room a person has to dance in",
+   "state": "nothing",
+   "not_understood": [
+    "A figure at full height needs about 2.1 to 2.6 metres of distance in the glasses read on 13 December (TECHNOLOGY_READINESS.md). What a maker of worlds does with a room smaller than its scene is not known."
+   ],
+   "with": [
+    "L1.1.4"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
    "id": "W11",
    "parent": "W",
    "text": "The world joined to the person's own room",
@@ -3179,6 +3210,20 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "W11.m1",
+   "parent": "W11",
+   "text": "The walls and the furniture of the person's room known to the world, so that a person dancing does not meet them",
+   "state": "nothing",
+   "not_understood": [
+    "Headsets draw a boundary of their own. Whether glasses that leave the room visible need one, and who answers when a person is hurt (C8), nobody has read."
+   ],
+   "with": [
+    "C8"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
   },
   {
    "id": "B1",
@@ -7575,7 +7620,8 @@
     "X6",
     "X7",
     "X11",
-    "K7"
+    "K7",
+    "A16"
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
@@ -8651,6 +8697,60 @@
     "ref": "report"
    },
    "added": "2026-12-13"
+  },
+  {
+   "id": "N.stage.returns",
+   "parent": "N1",
+   "bound": {
+    "kind": "stage",
+    "ref": "returns"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "N.hole.J14",
+   "parent": "N1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J14"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "N.hole.J15",
+   "parent": "N1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J15"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "N.hole.J16",
+   "parent": "N1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J16"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "N.hole.J17",
+   "parent": "N1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J17"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "N.hole.J18",
+   "parent": "N1",
+   "bound": {
+    "kind": "hole",
+    "ref": "J18"
+   },
+   "added": "2026-12-14"
   },
   {
    "id": "T.topic.external_focus",
@@ -10192,6 +10292,15 @@
    "added": "2026-12-13"
   },
   {
+   "id": "N.rule.17",
+   "parent": "N14",
+   "bound": {
+    "kind": "ledger",
+    "ref": "rule 17"
+   },
+   "added": "2026-12-14"
+  },
+  {
    "id": "L.months.1",
    "parent": "L6",
    "bound": {
@@ -10613,6 +10722,15 @@
     "ref": "open 39"
    },
    "added": "2026-12-13"
+  },
+  {
+   "id": "N.open.40",
+   "parent": "N12",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 40"
+   },
+   "added": "2026-12-14"
   },
   {
    "id": "M.go.1",
@@ -11211,6 +11329,34 @@
    "examined": "2026-12-13"
   },
   {
+   "id": "D8.m1",
+   "parent": "D8",
+   "text": "A common way for a voice, a figure and a world made by different companies to pass data to each other as it happens",
+   "state": "nothing",
+   "not_understood": [
+    "None is known. The first watch (13 December) found each maker's own interface and no shared one."
+   ],
+   "with": [
+    "D2"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "D8.m2",
+   "parent": "D8",
+   "text": "One clock for all: when the voice, the figure and the music come from different services, which one the others follow",
+   "state": "nothing",
+   "not_understood": [
+    "The count is spoken by one service and the figure lands by another: how far apart they may be before a learner feels it is not measured (B5)."
+   ],
+   "with": [
+    "B5"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
    "id": "D10",
    "parent": "D",
    "text": "BDF with no connection: the library carried on the device",
@@ -11338,6 +11484,155 @@
    ],
    "added": "2026-12-13",
    "examined": "2026-12-13"
+  },
+  {
+   "id": "A16",
+   "parent": "A",
+   "text": "Content is added where the library is weakest: what each automation gives back for what it spends, read every night (the owner asked, 14 December)",
+   "state": "partial",
+   "not_understood": [
+    "Read from the machine's own records on 14 December, every weakness below had stood there for weeks and nothing had read it: each stage ran and reported no error, and this list called each of them 'works every night'.",
+    "pipeline/returns.py now reads it each night by rules a session wrote from one day's figures. A stage it does not mark is not thereby good, and it measures what was kept, never whether what was kept is true."
+   ],
+   "with": [
+    "N1",
+    "X3",
+    "A5"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.1",
+   "parent": "A16",
+   "text": "The writer is asked only about what is a dance and is not listed already: two cheap readers of the candidate's own article, before the writer",
+   "state": "paper",
+   "not_understood": [
+    "Of 258 new candidates the writer researched from 6 to 13 December, 43 were published; 108 were rejected, nearly all as not a dance, and 107 held, 99 of them as second pages of listed dances. The discovery stage lets in whatever a dance list links to (Bhutan, Bengal, Couplet).",
+    "How often the two readers are wrong is not known: two known cases a night are kept in pipeline_state/screen.json, and none has been read yet.",
+    "316 profiles written for new candidates are held for review, 115 of them only as second pages of a listed dance. What they hold about that dance is read by nothing."
+   ],
+   "with": [
+    "A1",
+    "A2"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.2",
+   "parent": "A16",
+   "text": "The free questions of a day are spent on what waits: 100 lessons watched a night and 60 dances asked for their steps, not 40 and 24",
+   "state": "paper",
+   "not_understood": [
+    "The nights of 10 to 13 December asked 380 to 446 questions of every kind; about 1,000 cheap ones are free each day (two models, 500 each, measured 24 and 30 November). 444 lessons the crawl had found waited to be watched.",
+    "A budget is still a number a session writes into the workflow. When a queue empties the questions are idle again, and nothing moves them to the next weakest place.",
+    "Nothing measures the free day again. A change by the provider is seen only as refusals."
+   ],
+   "with": [
+    "A7",
+    "N1"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.3",
+   "parent": "A16",
+   "text": "Counted steps, the item most dances lack: 544 of the 679 dances on the way, and the only item 79 of them lack",
+   "state": "partial",
+   "not_understood": [
+    "Of 339 lessons asked for their steps, 73 gave steps two readers agree on; in 163 the teacher does not count aloud; in 87 the two readers differed. What would settle a difference is not known: only two free models watch a video.",
+    "294 of the 544 have no lesson found at all. Their counted steps can come only from written descriptions (A8), which nothing reads, or from a teacher nobody filmed.",
+    "299 of the 1,057 videos watched as lessons were not lessons: more than one in four of the crawl's finds."
+   ],
+   "with": [
+    "A7",
+    "A8",
+    "A5"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.4",
+   "parent": "A16",
+   "text": "A film for the dances that have none: looked for by the dance's own-language name; the small film whose own title names the dance; the reason each video is left out, written",
+   "state": "paper",
+   "not_understood": [
+    "420 listed dances have no film. 410 stood at 'all filtered': asked every three weeks with the same English words, and by which filter their videos fell was written nowhere. The name in a language of the dance's country was on file for 275 of them, unused.",
+    "A small film is let through to the check that looks at its picture and to the study that watches it. Whether those two keep out a poor or a wrong film of a small dance has been read by eye for no film yet."
+   ],
+   "with": [
+    "A9",
+    "A6"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.5",
+   "parent": "A16",
+   "text": "A dance with no fixed steps can never be ready: the line asks every dance for steps with their counts",
+   "state": "nothing",
+   "not_understood": [
+    "How many of the 544 are dances that are improvised, or whose steps follow the drum and not a count, is not counted. readiness.py leaves a rule of applicability from sources 'for the future'.",
+    "Whether such a dance may stand on the line, taught by its movement, its posture and its music, is the owner's field. It was put to him on 14 December."
+   ],
+   "with": [
+    "A5",
+    "V10"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.6",
+   "parent": "A16",
+   "text": "What is gathered and read by nothing: 510 free recordings (none read), 407 profiles held for review, 927 items for review in the nightly report",
+   "state": "nothing",
+   "not_understood": [
+    "No editor exists and the owner asked for automation only (2 December). A pile that waits for a person waits for ever, and each night adds to it."
+   ],
+   "with": [
+    "A2",
+    "C4"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.7",
+   "parent": "A16",
+   "text": "The dictionary of movement: what the feet do, so that two names for one movement are one word",
+   "state": "nothing",
+   "not_understood": [
+    "Teachers named 2,059 steps in the lessons studied; 1,768 of those names are used by no other lesson; 77 words are shared by five dances. pipeline/moves.py compares names only.",
+    "The steps question writes down what the feet do for every step it reads. Nothing compares those descriptions with each other.",
+    "A first vocabulary must come from sources (the glossaries of dance, the written descriptions of folk-dance teachers), not from a session's hand. None has been read for it. This is the content the language the owner speaks of is made from."
+   ],
+   "with": [
+    "A8",
+    "B2",
+    "V10"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "A16.8",
+   "parent": "A16",
+   "text": "The music of a dance has another name than the dance: a song is held for 41 of the 520 dances asked",
+   "state": "nothing",
+   "not_understood": [
+    "For 400 of the 520 the catalogue has no tag by the dance's name. The name of the music stands in some dances' own profiles; nothing reads it out and asks the catalogue by it.",
+    "A tempo is measured for 128 of 593 recordings found; 6 of 1,111 episode packs are complete, and the gaps named most are a recording to listen to (938) and a tempo (898)."
+   ],
+   "with": [
+    "M11"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
   },
   {
    "id": "F9",
@@ -12136,6 +12431,8 @@
   "L9.m4",
   "B3.m4",
   "K9.m1",
-  "V11.m1"
+  "V11.m1",
+  "W10.m2",
+  "W11.m2"
  ]
 }

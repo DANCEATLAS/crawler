@@ -29,7 +29,7 @@ def _env_int(k, d):
     except Exception:
         return d
 
-DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "person", "bundle", "experience", "redteam", "watch", "checklist_work", "checklist", "sync", "report"]
+DAILY = ["bootstrap", "health", "audit", "discover", "research", "qc", "hero_qc", "build", "teaching", "pedagogy", "footage", "pictures", "canon", "music", "free_music", "tempo", "episodes", "translate", "activation", "readiness", "door", "near", "survival", "films", "moves", "crossref", "teaching_music", "music_orders", "person", "bundle", "experience", "redteam", "returns", "watch", "checklist_work", "checklist", "sync", "report"]
 
 
 def stages_of(stage):
@@ -129,6 +129,8 @@ def main(argv=None):
                 from . import person; results[st] = person.run()
             elif st == "redteam":          # 13 December 2026: one chair a night before one part of the vision, asked by two free models what nobody has named; candidates, never believed unjudged
                 from . import redteam; results[st] = redteam.run()
+            elif st == "returns":          # 14 December 2026: what each automation gave back for what it spent, by rule from the records; a stage that ran is not a stage that gave something
+                from . import returns; results[st] = returns.run()
             elif st == "watch":            # 13 December 2026: one question a night about the world outside, to a free model that searches; a reading with its addresses, never a fact
                 from . import watch; results[st] = watch.run()
             elif st == "checklist_work":   # 13 December 2026: the list works on itself: lines gone over, a document read, candidates judged, by two different models with a control

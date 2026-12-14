@@ -60,6 +60,7 @@ TUT_HARD=["cultural appropriation","misrepresents","inappropriate","disrespectfu
 # English- and Spanish-speaking countries, 33 in 100 of Greece, 31 of Turkey, 1 of Georgia's 14, none of Nepal's 18. The
 # name comes from the title of the dance's Wikipedia article in the languages of its country (other_names).
 TUT_RULE=3
+HERO_RULE=2   # the film search: 1 until 14 December 2026 (the atlas's names, English words, 50 likes and a comment); 2 adds the dance's own-language name and the small film whose title names the dance
 LEVELS=[("advanced",re.compile(r"\badvanced\b|\bpro\b|\bexpert\b",re.I)),("intermediate",re.compile(r"intermediate|level\s*2|improver",re.I)),("beginner",re.compile(r"beginner|basics|for\s*beginners|level\s*1|\bintro\b|\beasy\b|first\s*lesson",re.I))]
 
 def norm(s): return str(s or "").lower()
@@ -199,8 +200,13 @@ def comments(vid,keys,n=100):
         if not tok: break
     return out
 
-def evaluate(ids,names,keys):
+SMALL_LIKES=5   # a film whose own title names the dance and that few people have seen: this many likes are enough to be looked at (14 December 2026)
+def evaluate(ids,names,keys,left=None):
+    """left: a dict that counts, by its first reason, each video left out. Until 14 December 2026 the reason was written
+    nowhere, and 410 dances stood at "all filtered" with nobody able to say by which filter."""
     out=[]
+    def no(why):
+        if left is not None: left[why]=left.get(why,0)+1
     for it in videos(ids,keys):
         sn=it.get("snippet",{}); st=it.get("statistics",{}); cd=it.get("contentDetails",{})
         t=sn.get("title",""); desc=sn.get("description",""); ch=sn.get("channelTitle",""); cat=str(sn.get("categoryId",""))
@@ -209,11 +215,22 @@ def evaluate(ids,names,keys):
         lvr=(likes/views) if views>0 else 0.0; healthy=(views<5000) or (lvr>=0.004)
         nt=norm(t); nd=norm(desc)
         relevant=name_in(nt,names) or name_in(nd,names)
-        ok=relevant and cat!="10" and not MOVIE.search(t+" "+ch) and not SONGHARD.search(t+" "+ch) and emb and 15<=D<=2000 and likes>50 and ncom>0 and healthy
+        base=relevant and cat!="10" and not MOVIE.search(t+" "+ch) and not SONGHARD.search(t+" "+ch) and emb and 15<=D<=2000 and healthy
+        ok=base and likes>50 and ncom>0
         own=name_in(nt,names); strong=bool(STRONG.search(t))
+        # A small dance has small films: nobody commented, forty people liked it. Its own title names the dance, and it
+        # passes every other filter. It is kept as "small" and offered only when no film passes the popular rule; the
+        # check that looks at the film (pipeline/hero_qc.py) and the study that watches it decide, as for every film.
+        small=base and not ok and own and likes>=SMALL_LIKES
         qual=(1.25 if hd else 1.0)*(1.0+min(lvr*8,0.6))
         score=(ncom*12+likes+views*0.0005)*(1 if (strong or own) else 0.4)*qual
-        if ok: out.append({"id":it["id"],"title":t,"channel":ch,"own":own,"hd":hd,"lvr":round(lvr,4),"score":score})
+        if ok or small: out.append({"id":it["id"],"title":t,"channel":ch,"own":own,"hd":hd,"lvr":round(lvr,4),"score":score,"small":small})
+        elif not relevant: no("its title and description do not name the dance")
+        elif cat=="10" or MOVIE.search(t+" "+ch) or SONGHARD.search(t+" "+ch): no("a music video, a song or a film")
+        elif not emb: no("may not be shown inside a page")
+        elif not 15<=D<=2000: no("too short or too long")
+        elif not healthy: no("few likes for its views")
+        else: no("few likes or no comments, and its title does not name the dance" if not own else "fewer than "+str(SMALL_LIKES)+" likes")
     out.sort(key=lambda c:-c["score"]); return out
 
 def verify(name,cs):
@@ -225,29 +242,47 @@ def verify(name,cs):
 
 HERO_BLOCKLIST=None
 
-def pick_hero(dance,keys):
+def pick_hero(dance,keys,native=None):
+    """native: the dance's name in other languages, {"ko": "검무"}, when the article they come from is the dance's own
+    (own_article); None when it was not asked for. Since 14 December 2026 a film may name the dance in its own language,
+    and a dance for which the first searches gave nothing that passes is looked for by that name (as lessons are since
+    rule 3): 410 dances stood at "all filtered" that day, looked for by the same English words every three weeks, and
+    the name in a language of their country was on file for 275 of them."""
     global HERO_BLOCKLIST
     if HERO_BLOCKLIST is None:
         HERO_BLOCKLIST=jload("hero_blocklist.json",{}) or {}
     name=dance.get("name") or dance.get("slug")
-    names=[norm(name)]+[norm(a) for a in dance.get("aliases",[])]; names=[x for x in names if x and len(x)>=3]
+    native=native or {}
+    names=[norm(name)]+[norm(a) for a in dance.get("aliases",[])]+[norm(v) for v in native.values()]
+    names=list(dict.fromkeys(x for x in names if x and (len(x)>=3 or UNSPACED.search(x))))
     blocked=set((HERO_BLOCKLIST.get(dance.get("slug")) or {}).keys())  # videos rejected by hero QC (pipeline/hero_qc.py)
     # a video taken down because it showed another thing of the same name (a pop song, a drill): the name alone finds the
     # namesake again, so the search that names the country goes first
     namesake=any("another_dance" in str((v or {}).get("reason") or "") for v in (HERO_BLOCKLIST.get(dance.get("slug")) or {}).values() if isinstance(v,dict))
     qs=[name+" dance performance"]
     if dance.get("country"): qs=([name+" "+dance["country"]+" dance"]+qs) if namesake else (qs+[name+" "+dance["country"]+" dance"])
-    cands=[]
+    cands=[]; small=[]; left={}; asked=[]
+    def look(ids):
+        got=[c for c in evaluate(ids,names,keys,left) if c["id"] not in blocked]
+        small.extend(c for c in got if c.get("small"))
+        return [c for c in got if not c.get("small")]
     for q in qs:
-        cands=[c for c in evaluate(search_ids(q,keys),names,keys) if c["id"] not in blocked]
+        asked.append(q); cands=look(search_ids(q,keys))
         if cands: break
+    if not cands:
+        for l in lesson_languages(dance.get("country"),native):   # the dance's own name, in the languages of its country: yt-dlp only, no search quota
+            asked.append(native[l]); cands=look(_ytdlp_search(native[l],20))
+            if cands: break
+    if not cands:   # nothing passes the popular rule: the films whose own title names the dance, the most liked first
+        seen=set(); cands=[c for c in sorted(small,key=lambda c:-c["score"]) if not (c["id"] in seen or seen.add(c["id"]))]
     for c in cands[:3]:
         if verify(name,comments(c["id"],keys,20)):
-            status="crowd_wisdom_confident" if c["own"] else "crowd_wisdom_weak"
+            status="crowd_wisdom_small" if c.get("small") else ("crowd_wisdom_confident" if c["own"] else "crowd_wisdom_weak")
             stack=[c]+[x for x in cands if x["id"]!=c["id"]]
             video_stack=[{"youtube_id":s["id"],"role":("hero" if i==0 else "rendition"),"title":s["title"][:140],"channel":s["channel"],"hd":s.get("hd",False)} for i,s in enumerate(stack[:4])]
-            return {"status":status,"hero_video_youtube_id":c["id"],"title":c["title"],"channel":c["channel"],"crowd_score":round(c["score"]),"video_stack":video_stack,"challengers":[x["id"] for x in cands if x["id"]!=c["id"]][:2]}
-    return {"status":"blank","reason":"failed" if cands else "all_filtered"}
+            return dict({"status":status,"hero_video_youtube_id":c["id"],"title":c["title"],"channel":c["channel"],"crowd_score":round(c["score"]),"video_stack":video_stack,"challengers":[x["id"] for x in cands if x["id"]!=c["id"]][:2]},
+                        **({"own_language_names":list(dict.fromkeys(native.values()))[:6]} if native else {}))   # the check that looks at the film reads its title against these too (pipeline/hero_qc.py)
+    return {"status":"blank","reason":"failed" if cands else "all_filtered","left_out":left,"asked":asked[:6]}
 
 def lesson_eval(dance,keys,skip=(),native=None):
     """skip: videos the study already watched for this dance and found not to teach it; they are not offered again.
@@ -386,18 +421,40 @@ def main():
         todo+=[d for d in dances if d.get("publish") and not d.get("has_hero") and _retry(d) and not d.get("wikipedia")]
         todo+=[d for d in dances if not d.get("publish") and not d.get("has_hero") and _retry(d)]
         todo.sort(key=lambda d: 0 if cache.get(d.get("slug")) is None else 1)   # never-tried dances first
-        print("hero: "+str(len(todo))+" to try ("+str(sum(1 for d in todo if cache.get(d.get('slug')) is None))+" never tried)")
+        # The search of 14 December 2026 (HERO_RULE 2: the dance's own-language name, and the small film whose title names
+        # the dance). The dances that found nothing under the older search are looked for once more under this one,
+        # HERO_WAVE a day and those nearest the starting line first; before, each waited three weeks to be asked the same
+        # English words again. After its look under this rule a dance waits the three weeks as before.
+        HERO_WAVE=int(os.environ.get("HERO_WAVE","60")); hline=(jload(os.path.join("pipeline_state","active_ready.json"),{}) or {}).get("profiles") or {}
+        due={d.get("slug") for d in todo}
+        wave=[d for d in dances if d.get("publish") and not d.get("has_hero") and d.get("slug") not in due and isinstance(cache.get(d.get("slug")),dict)
+              and not cache[d["slug"]].get("hero_video_youtube_id") and cache[d["slug"]].get("rule")!=HERO_RULE]
+        wave.sort(key=lambda d: (len((hline.get(d.get("slug")) or {}).get("missing") or []) or 99, d.get("slug") or ""))
+        todo+=wave[:HERO_WAVE]
+        hnames=jload("native_names.json",{}) or {}
+        def _hnative(d):
+            """The dance's names in other languages as the lesson search wrote them down, when the article they come from is
+            the dance's own. Nothing is asked of Wikipedia here: a dance without a record is looked for by the names the atlas has."""
+            names=(hnames.get(d.get("slug")) or {}).get("names") or {}
+            return names if (isinstance(names,dict) and own_article(d,names)) else {}
+        print("hero: "+str(len(todo))+" to try ("+str(sum(1 for d in todo if cache.get(d.get('slug')) is None))+" never tried, "+str(len(wave[:HERO_WAVE]))+" once more under rule "+str(HERO_RULE)+" of "+str(len(wave))+" waiting)")
+        left_all={}; small_found=0; own_asked=0; h_start=time.time(); HERO_MINUTES=int(os.environ.get("HERO_MAX_MINUTES","45"))
         for d in todo:
             if done>=B_HERO: break
-            try: res=pick_hero(d,keys); done+=1
+            if time.time()-h_start>HERO_MINUTES*60: stopped("hero",str(HERO_MINUTES)+" minutes used, the rest wait for tomorrow"); break   # the night waits for the crawl to end
+            try: res=pick_hero(d,keys,_hnative(d)); done+=1
             except RuntimeError as e: stopped("hero",str(e)); break
             except Exception as e: res={"status":"error","reason":str(e)[:80]}
-            if isinstance(res,dict): res["tried_at"]=today
+            if isinstance(res,dict):
+                res["tried_at"]=today; res["rule"]=HERO_RULE
+                for k,v in (res.get("left_out") or {}).items(): left_all[k]=left_all.get(k,0)+v
+                small_found+=1 if res.get("status")=="crowd_wisdom_small" else 0; own_asked+=1 if _hnative(d) else 0
             cache[d["slug"]]=res
             if res.get("hero_video_youtube_id"): out[d["slug"]]=res; wrote+=1; print("HERO ok "+d["slug"]+" "+res["hero_video_youtube_id"])
             jsave("crawler_cache.json",cache); jsave("hero_results.json",out)
         print("hero: +"+str(wrote)+" ("+str(len(out))+" total)")
-        REPORT["hero"]={"to_try":len(todo),"tried":done,"found":wrote}
+        REPORT["hero"]={"to_try":len(todo),"tried":done,"found":wrote,"once_more_under_the_new_search":len(wave[:HERO_WAVE]),"still_waiting_for_it":max(0,len(wave)-HERO_WAVE),
+                        "looked_for_with_a_name_in_its_own_language":own_asked,"found_as_a_small_film":small_found,"videos_left_out_by_reason":left_all}
 
     if MODE in ("all","tutorial"):
         tcache=jload("tutorial_cache.json",{}); tout=jload("tutorial_results.json",{}); done=0; wrote=0; skipped=0
