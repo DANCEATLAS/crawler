@@ -399,5 +399,70 @@ class LookedForAgainTests(TemporaryProject):
         self.assertEqual((report["lessons"]["looked_at"], report["stops"]), (1, ["tut stop: all keys exhausted (quota)"]))
 
 
+class HeroRuleTests(TemporaryProject):
+    """The film search of 14 December 2026 (crawler.py, HERO_RULE 2). 410 dances stood at "all filtered": the same English
+    words every three weeks, the reason written nowhere, and the name in a language of the dance's country on file and unused."""
+    DANCE = {"slug": "geommu", "name": "Geommu", "country": "South Korea", "aliases": [], "wikipedia": "https://en.wikipedia.org/wiki/Geommu"}
+
+    def test_a_small_film_whose_title_names_the_dance_is_kept_and_every_other_is_counted_by_its_reason(self):
+        items = [video("small", "Geommu - sword dance at the village feast", likes=12), video("few", "Geommu, filmed by a visitor", likes=2),
+                 video("other", "A feast in Jinju", likes=900, comments=40), video("song", "Geommu (official music video)", likes=900, comments=40, category="10"),
+                 video("shut", "Geommu on stage", likes=900, comments=40, embeddable=False), video("known", "Geommu, the national troupe", likes=900, comments=40),
+                 video("told", "A sword dance of Korea", likes=900, comments=40, description="This is geommu, as danced in Jinju.")]
+        left = {}
+        with patch.object(crawler, "videos", return_value=items):
+            out = crawler.evaluate([i["id"] for i in items], ["geommu"], None, left)
+        self.assertEqual({c["id"]: c["small"] for c in out}, {"known": False, "told": False, "small": True})
+        self.assertEqual(left, {"fewer than 5 likes": 1, "its title and description do not name the dance": 1, "a music video, a song or a film": 1, "may not be shown inside a page": 1})
+
+    def test_a_dance_is_looked_for_by_its_own_language_name_only_when_the_first_searches_gave_nothing(self):
+        korean = video("k", "진주 검무 공연", likes=300, comments=9)
+        plain = video("e", "A festival evening", likes=300, comments=9)
+        asked = []
+        def ytdlp(q, n=20):
+            asked.append(q); return ["k"]
+        with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_ids", return_value=["e"]), patch.object(crawler, "_ytdlp_search", side_effect=ytdlp), \
+                patch.object(crawler, "videos", side_effect=lambda ids, keys: [v for v in (korean, plain) if v["id"] in ids]), patch.object(crawler, "comments", return_value=[]):
+            found = crawler.pick_hero(self.DANCE, None, {"ko": "검무"})
+            none = crawler.pick_hero(self.DANCE, None)                           # no name in a language of its country: the atlas's names only
+        self.assertEqual((found["hero_video_youtube_id"], found["status"], found["own_language_names"], asked), ("k", "crowd_wisdom_confident", ["검무"], ["검무"]))
+        self.assertEqual((none["status"], none["reason"], none["left_out"], none["asked"]),
+                         ("blank", "all_filtered", {"its title and description do not name the dance": 2}, ["Geommu dance performance", "Geommu South Korea dance"]))
+
+    def test_a_small_film_is_offered_only_when_no_film_passes_the_popular_rule(self):
+        small, known = video("small", "Geommu at the village feast", likes=12), video("known", "Geommu, the national troupe", likes=900, comments=40)
+        def pick(items):
+            with patch.object(crawler, "HERO_BLOCKLIST", {}), patch.object(crawler, "search_ids", return_value=[i["id"] for i in items]), patch.object(crawler, "_ytdlp_search", return_value=[]), \
+                    patch.object(crawler, "videos", return_value=items), patch.object(crawler, "comments", return_value=[]):
+                return crawler.pick_hero(self.DANCE, None)
+        self.assertEqual((pick([small, known])["hero_video_youtube_id"], pick([small, known])["status"]), ("known", "crowd_wisdom_confident"))
+        self.assertEqual((pick([small])["hero_video_youtube_id"], pick([small])["status"]), ("small", "crowd_wisdom_small"))
+
+    def test_the_dances_that_found_nothing_under_the_older_search_are_looked_for_once_more_nearest_the_line_first(self):
+        today = crawler.time.strftime("%Y-%m-%d")
+        slugs = ["far", "near", "nearest", "has", "done", "new"]
+        self.save("dance_list.json", [dict(slug=s, name=s, publish=True, has_hero=(s == "has"), wikipedia="https://en.wikipedia.org/wiki/" + ("Dances_of_a_region" if s == "far" else s)) for s in slugs])
+        blank = {"status": "blank", "reason": "all_filtered", "tried_at": today}
+        self.save("crawler_cache.json", {"far": blank, "near": blank, "nearest": blank, "done": dict(blank, rule=2)})
+        self.save("hero_results.json", {})
+        self.save("native_names.json", {"near": {"at": today, "names": {"ko": "near"}}, "far": {"at": today, "names": {"ko": "a wider thing"}}})
+        self.save("pipeline_state/active_ready.json", {"profiles": {"far": {"missing": ["a", "b", "c"]}, "near": {"missing": ["a", "b"]}, "nearest": {"missing": ["hero_video"]}}})
+        tried = []
+        def pick_hero(d, keys, native=None):
+            tried.append((d["slug"], native))
+            return {"status": "crowd_wisdom_small", "hero_video_youtube_id": "v-" + d["slug"]} if d["slug"] == "nearest" else {"status": "blank", "reason": "all_filtered", "left_out": {"fewer than 5 likes": 2}}
+        with patch.object(crawler, "YT_KEYS", ["k"]), patch.object(crawler, "MODE", "hero"), patch.object(crawler, "pick_hero", side_effect=pick_hero), \
+                patch.dict("os.environ", {"HERO_WAVE": "2"}), patch("builtins.print"):
+            crawler.main()
+        self.assertEqual(tried, [("new", {}), ("nearest", {}), ("near", {"ko": "near"})])       # the dance never tried, then two of the wave, one item from the line first; "done" was looked for under this rule already
+        cache, report = jload("crawler_cache.json"), jload("pipeline_state/crawl_report.json")["hero"]
+        self.assertEqual((cache["near"]["rule"], cache["near"]["tried_at"], cache["far"].get("rule"), cache["nearest"]["hero_video_youtube_id"]), (2, today, None, "v-nearest"))
+        self.assertEqual((report["tried"], report["found"], report["once_more_under_the_new_search"], report["still_waiting_for_it"], report["looked_for_with_a_name_in_its_own_language"],
+                          report["found_as_a_small_film"], report["videos_left_out_by_reason"]), (3, 1, 2, 1, 1, 1, {"fewer than 5 likes": 4}))
+        with patch.object(crawler, "YT_KEYS", ["k"]), patch.object(crawler, "MODE", "hero"), patch.object(crawler, "pick_hero", side_effect=pick_hero), patch("builtins.print"):
+            crawler.main()
+        self.assertEqual(tried[3:], [("far", {})])                # the one left of the wave; its address is a wider article, whose names are not the dance's; nobody is asked twice under one rule
+
+
 if __name__ == "__main__":
     unittest.main()

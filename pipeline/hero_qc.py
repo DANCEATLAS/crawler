@@ -87,8 +87,13 @@ def thumbnail_b64(vid):
 
 def name_in(text, names):
     t = norm(text)
+    raw = str(text or "").lower()
     for nm in names:
         n = norm(nm)
+        if not n:   # a name with no Latin letter (검무, Чачак): it is compared as it is written (14 December 2026)
+            if len(str(nm or "").strip()) >= 2 and str(nm).strip().lower() in raw:
+                return True
+            continue
         if len(n) <= 4:
             if re.search(r"\b" + re.escape(n) + r"\b", t):
                 return True
@@ -215,6 +220,8 @@ def run(budget=80, recheck_days=120, use_vision=True, only=None):
     for s in slugs:
         h = heroes[s]
         d = dances.get(s) or {"slug": s, "name": s.replace("-", " ")}
+        if h.get("own_language_names"):   # a film found by the dance's name in a language of its country names the dance in that language (crawler.py, HERO_RULE 2)
+            d = dict(d, aliases=list(d.get("aliases") or []) + [n for n in h["own_language_names"] if isinstance(n, str)])
         vid = h["hero_video_youtube_id"]
         try:
             res = check_video(vid, d, meta, llm, use_vision)

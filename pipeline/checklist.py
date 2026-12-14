@@ -126,6 +126,8 @@ class World:
         for r in jread(os.path.join(st, "runs.json"), []) or []:
             if isinstance(r, dict) and r.get("stage"):
                 self.stage[r["stage"]] = r
+        # what each stage gave back for what it spent (pipeline/returns.py, 14 December 2026): a stage that ran without error and gave little is not "works every night"
+        self.returns = (jread(os.path.join(st, "returns.json"), {}) or {}).get("stages") or {}
         self.topic = {}
         for f in glob.glob(os.path.join(root, "pedagogy", "science", "*.json")):
             note = jread(f, {}) or {}
@@ -235,7 +237,11 @@ class World:
             if not r:
                 return (("The night's stage: " + ref), "unknown", "no run of it is in the record") if ref in self.everything("stage") else None
             errors = len(r.get("errors") or [])
-            return "The night's stage: " + ref, "partial" if errors else "nightly", "last ran %s; %s" % ((r.get("finished") or r.get("started") or "")[:10], "%d errors" % errors if errors else "no error")
+            gave = self.returns.get(ref) if isinstance(self.returns.get(ref), dict) else {}
+            figure = "last ran %s; %s" % ((r.get("finished") or r.get("started") or "")[:10], "%d errors" % errors if errors else "no error")
+            if gave.get("says"):
+                figure += "; %s%s" % ("it gave little for what it spent: " if gave.get("weak") else "", gave["says"])
+            return "The night's stage: " + ref, "partial" if (errors or gave.get("weak")) else "nightly", figure
         if kind == "topic":
             if ref not in self.everything("topic"):
                 return None
