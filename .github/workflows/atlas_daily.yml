@@ -61,6 +61,10 @@ jobs:
           RESEARCH_NEW: ${{ github.event.inputs.research_new || '40' }}
           RESEARCH_ENRICH: ${{ github.event.inputs.research_enrich || '30' }}
           RESEARCH_COMPLETION_MAX: "10"
+          # before the writer (14 December 2026, pipeline/screen.py): candidates read a night by two cheap models, is it a dance and
+          # does the atlas list it already. Of 258 new candidates researched from 6 to 13 December, 43 were published. Two questions
+          # a candidate; the places the new candidates leave free go to listed dances that were never researched. 0 = no reading.
+          SCREEN_BUDGET: "100"
           HERO_QC_BUDGET: ${{ github.event.inputs.hero_qc_budget || '120' }}
           DISCOVER_MAX_NEW: ${{ github.event.inputs.discover_max_new || '60' }}
           AUDIT_LLM_BUDGET: "150"
@@ -74,14 +78,20 @@ jobs:
           # question whose video the next model refused, and the mentor stage's stop rule read that as "nobody can be asked".
           # The night of 22 Nov ran these same budgets whole (88 video answers here, 20 in the mentor's study, 6 topics and
           # 4 papers read). The rule is repaired, the mentor's study now runs before this one and reads its research first.
-          PEDAGOGY_BUDGET: "40"
+          # 14 December 2026, 40 to 100 lessons: the free day holds about 1,000 cheap questions (LEDGER.md, measured 24 and 30
+          # November) and the nights of 10 to 13 December asked 380 to 446 of every kind, while 444 lessons the crawl had found
+          # waited to be watched, 106 of them for dances that lack only their counted steps or little more. The 40 was set on
+          # 21 November for a free day believed to hold "400 and more". A stage that finds nobody to ask stops by itself.
+          PEDAGOGY_BUDGET: "100"
           # performances observed per day: what a dance looks and sounds like in its own hero video (dances without a lesson on the web)
           PERFORMANCE_BUDGET: "50"
           # the steps question (30 Nov 2026): lessons already studied whose dance still lacks the steps with their counts are
           # asked for exactly that, of two models (two video questions a lesson); it counts only when the two agree
           # 24 a night, 12 before: a night studies up to 40 lessons (37 on 29 November), most of them for dances that lack
           # their counted steps, and about one lesson in four gives steps two readers agree on
-          STEPS_BUDGET: "24"
+          # 14 December 2026, 24 to 60: the queue was emptied every night (24 of 24 waiting on 13 December); with 100 lessons
+          # watched a night more dances come to the question than 24.
+          STEPS_BUDGET: "60"
           # studied videos read against their dance's description (30 Nov 2026): a video found by a dance's NAME may show
           # another thing of that name (a pop song's choreography, a school drill). One text question a video; a video is
           # taken out only when two models both say "another". About a thousand videos were studied before the studies
@@ -109,7 +119,7 @@ jobs:
           TEACHING_MAX_MINUTES: "40"
           # time guards: a slow model day must not eat the run (the judge, the build and the report still have to happen)
           RESEARCH_MAX_MINUTES: "180"
-          PEDAGOGY_MAX_MINUTES: "60"
+          PEDAGOGY_MAX_MINUTES: "90"   # 60 until 14 December 2026: 100 lessons and 60 dances asked for their steps are about 250 video questions
           LLM_TIMEOUT_STRONG: "300"
           # When every usable model is resting (overloaded), a question waits for it instead of being dropped: at most this
           # long a night, and one stage takes at most its share of it. On the night of 23 November 2026 the provider
