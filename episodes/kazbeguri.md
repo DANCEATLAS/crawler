@@ -1,8 +1,8 @@
 # Kazbeguri — episode pack
 
-*Status: draft · built 2026-12-13 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced Georgian dancer and repetiteur who teaches with focused discipline, emphasizing physical dignity, grounded weight, and the stark spirit of the northern mountains.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rhythms of the Caucasus Peak
 NARRATION: This is Kazbeguri. Pre-Christian roots, preserved into the modern era.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (Yr7ufAGsGEk)
 ON SCREEN: Title card: Kazbeguri · Georgia · Pre-Christian roots, preserved into the modern era
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed primarily by men.
 NARRATION: Movement is defined by vigor, physical strictness, and powerful rhythmic foot stomping that echoes the rugged terrain.
 NARRATION: Dancers maintain firm, disciplined upper-body carriage while executing energetic sequences on their feet.
 NARRATION: Watch for Foot Stomping.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (Yr7ufAGsGEk)
 ON SCREEN: Captions name each signature move as it appears
 MUSIC: diegetic (the video's own sound), underscore under narration
 
@@ -310,7 +310,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performers wear an all-black ensemble consisting of long black-coloured shirts, black trousers, black headgear, and pairs of black boots. The austere, dark visual presentation emphasizes the severe alpine character of the dance.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'Yr7ufAGsGEk', 'checked_by_vision_model': True, 'title': 'Kazbeguri - georgian dance of shepherds on Kazbegi mountain'}
 Images: 8 licensed — George Kvizhinadze from Tbilisi, Georgia / Wikimedia Commons / CC BY-SA 2.0 (CC BY-SA 2.0); Alsandro / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Alsandro / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); GeorgianFolk / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); GeorgianFolk / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: Georgian Folk Dance | Kazbeguri [ WWW. ETOILE. APP] — https://archive.org/details/georgian-folk-dance-kazbeguri-www.-etoile.-app
 Motifs: Black leather boots impacting the wooden floor, Austere monochrome silhouette of all-black headgear and shirts, Snow-covered Caucasus mountain backgrounds, Rhythmic resonance of the skin of the doli drum
@@ -320,9 +320,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 294 tutorial(s) of the folk-circle family studied · videos studied: 294
+Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
 
 Sources (3): https://en.wikipedia.org/wiki/Georgian_dance; https://www.wikidata.org/wiki/Q3647082; https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne

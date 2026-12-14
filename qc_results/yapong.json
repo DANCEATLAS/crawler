@@ -1,0 +1,124 @@
+{
+ "slug": "yapong",
+ "qc_at": "2026-12-14T01:50:42Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "review",
+ "qc_score": 9.7,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Yapong"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "78"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "173"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "Created by Bagong Kussudiardja for Jakarta's 450th anniversary in 1977, Yapong g"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "462"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2242"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "7/7 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Indonesia"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Southeast Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": false,
+   "detail": "{\"slug\": \"yapong-dance\", \"score\": 1.0, \"via_alias\": \"Yapong dance\"}"
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=False cues=['spirit'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 8,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 10,
+  "verdict": "publish",
+  "notes": "An exemplary profile. It clearly distinguishes between the original 1977 theatrical ballet and the subsequent evolution of Yapong as a 'tari kreasi baru' (new creation dance). The cultural influences are handled with nuance and accuracy."
+ },
+ "judge_reused": false,
+ "duplicate_of": {
+  "slug": "yapong-dance",
+  "score": 1.0,
+  "via_alias": "Yapong dance"
+ },
+ "is_sacred": false,
+ "restriction": null,
+ "reasons": [
+  "not_duplicate",
+  "judge_score=9.7"
+ ],
+ "citation": {
+  "claims": 7,
+  "supported": 7,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-14T01:13:50Z"
+}

@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Pulling hard on neighbors' fingers",
+          "Jumping off the ground"
+        ],
+        "counts": "4-count simple side-steps.",
+        "duration_minutes": "10",
+        "game_version": "A circle game where children lock pinkies and follow a leader in a winding line around the room without bobbing their heads."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Sudden direction changes",
+          "Bouncing the knees or torso heavily"
+        ],
+        "counts": "4-count or 8-count even rhythms.",
+        "seated_version": "Participants sit in a circle side-by-side, linking hands or pinkies, and tap flat feet in 4-count or 8-count patterns to the left while keeping the torso upright.",
+        "standing_version": "Perform the open-chain step at a slow tempo with reduced step width, maintaining gentle hand linkage.",
+        "tempo_and_range": "Slower tempo with short lateral steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Execute lateral step-close progression in 4 or 8 counts while maintaining a stable torso.",
+          "source": "https://de.wikipedia.org/wiki/Bretonische_T%C3%A4nze"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Chain or circle formation progressing clockwise (to the left) linked by fingers or arms.",
+          "source": "https://de.wikipedia.org/wiki/Bretonische_T%C3%A4nze"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Linked hands, interlocked pinkies, or arm-over-arm (bras dessus, bras dessous); free hands rest on hips, back, skirts, or vest suspenders.",
+      "difficulty": "intermediate",
+      "footwork": "Grounded, flat-footed steps executed in even patterns of 4, 6, or 8 counts; minimal jumping or leaping.",
+      "formation_and_space": "Large circles or long open chains progressing steadily to the left, parallel face-to-face lines, or paired couples.",
+      "hips_and_torso": "Torso is isolated from leg movements and stays strictly balanced without excessive vertical bouncing.",
+      "levels_and_jumps": "Low level, grounded steps; jumps and leaps are rarely performed.",
+      "partnering": "Side-by-side shoulder contact in chains; select modern variants use face-to-face couples.",
+      "posture": "Upright and calm upper body; knees act as shock absorbers so the torso remains steady and level.",
+      "signature_moves": [
+        {
+          "description": "Characteristic arm linkage where each dancer hooks arms over and under their immediate neighbors in the chain.",
+          "name": "bras dessus, bras dessous"
+        }
+      ],
+      "tempo_feel": "Steady, earthbound, and heavy.",
+      "what_to_avoid": "Avoid bouncing or swaying the upper body and head; avoid taking large steps to the right that break the leftward progression."
+    },
+    "music_profile": {
+      "instruments": [
+        "biniou",
+        "bombarde",
+        "accordion",
+        "treujenn-gaol"
+      ],
+      "meter": "4/4, 6/4, or 8/4 even meters",
+      "mood_keywords": [
+        "communal",
+        "rhythmic",
+        "grounded",
+        "festive"
+      ],
+      "musical_form": "Sectional suites (e.g., Ton simple, Bal/Baleau, Ton double)",
+      "reference_recordings": [],
+      "rhythm_pattern": "Even-beat patterns structured in 4, 6, or 8 counts per phrase",
+      "sound_description": "A driving acoustic sound built on the piercing, resonant pairing of the bombarde reed instrument and the biniou bagpipe, or rhythmic accordion chordal backing, interwoven with binary call-and-response vocal phrases.",
+      "tempo_bpm": "",
+      "vocal_style": "kan-ha-diskan (call-and-response traditional singing)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand shoulder-to-shoulder facing the interior of the circle or chain.",
+        "Link hands or pinkies with neighbors, keeping arms held in the local style (e.g., arm over, arm under).",
+        "Keep upper body vertical and stable, absorbing step impacts through flexing knees.",
+        "Step flat-footed to the left side in even counts (4, 6, or 8 beats per measure).",
+        "Execute small, grounded foot placements without high jumping or bouncing the torso."
+      ],
+      "formation": "Closed circles, open chains progressing to the left (clockwise), parallel face-to-face lines, or paired couples.",
+      "level_notes": "Beginners start with basic open-chain lateral steps in an en dro or simple gavotte, focusing on torso stability and maintaining arm linkage with the group.",
+      "rhythm": "Even meters (4/4, 6/4, or 8/4 time signatures)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "10490f17ef439731c408a78c1d6759cd76337eec699be0b37afe8a2bacba3a41",
+  "fingerprint": "e3fd9442c074fe0b54feba9f1b95279eede6d70a22e45518062ec51ff9a1eaec",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +99,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What specific musical recordings or catalog numbers best exemplify the traditional bombarde and biniou duos used for fest-noz suites? Evidence needed: Ethnomusicological archives of Breton traditional music recordings."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +127,18 @@
   ],
   "music_options": [],
   "name": "Breton dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "baa7544b32b4f204",
+      "next_evidence": "Ethnomusicological archives of Breton traditional music recordings.",
+      "question": "What specific musical recordings or catalog numbers best exemplify the traditional bombarde and biniou duos used for fest-noz suites?",
+      "source": "https://en.wikipedia.org/wiki/Breton_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "No specific audio recordings or albums were cited in the provided texts to construct the reference audio catalogue."
+    }
+  ],
+  "research_file": "research_results/breton-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +150,10 @@
   "slug": "breton-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Breton_dance",
-    "https://ich.unesco.org/en/RL/fest-noz-festive-gathering-based-on-the-collective-practice-of-traditional-dances-of-brittany-00707"
+    "https://www.wikidata.org/wiki/Q3015617",
+    "https://fr.wikipedia.org/wiki/Danse_bretonne",
+    "https://de.wikipedia.org/wiki/Bretonische_Tänze"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

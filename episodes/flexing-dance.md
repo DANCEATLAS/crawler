@@ -1,6 +1,6 @@
 # Flexing (dance) — episode pack
 
-*Status: draft · built 2026-12-13 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed)
 
@@ -331,9 +331,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 163 tutorial(s) of the street-urban family studied · videos studied: 163
+Source: 167 tutorial(s) of the street-urban family studied · videos studied: 167
 Counting: 
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: one two three four; cross; 5-6-7-8; let's go; step touch; hit; out; in; drop; bend your knees; one and two; here we go
+Cues: 5-6-7-8; one two three four; cross; let's go; anchor in place; bend your knees; one and two; step touch; drop; hit; out; in
 
 Sources (2): https://en.wikipedia.org/wiki/Flexing_(dance); https://www.wikidata.org/wiki/Q4491043

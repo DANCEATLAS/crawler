@@ -1,12 +1,12 @@
 {
  "youtube_id": "LH_EyxsupRE",
- "slug": "basics-first-steps",
- "dance": "First steps (basics)",
+ "slug": "tap-dance",
+ "dance": "Tap dance",
  "title": "How to TAP DANCE - Beginner Tutorial",
  "teacher": "Taptopia",
  "teacher_key": "taptopia",
- "teacher_score": 48.9,
- "analysed_at": "2026-11-22T20:22:38Z",
+ "teacher_score": 53.7,
+ "analysed_at": "2026-12-14T01:59:01Z",
  "url": "https://www.youtube.com/watch?v=LH_EyxsupRE",
  "comments_read": 60,
  "schema": 3,
@@ -17,14 +17,18 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher demonstrates foundational tap steps, breaks down their individual beats, and explains proper body mechanics like knee bend and ankle relaxation. He provides clear analogies for each movement and guides the learner through slow repetitions before speeding up.",
-  "signature": "",
+  "teacher_system": "The teacher introduces fundamental posture and alignment rules, then breaks down two essential tap steps (ball-heel and shuffle) into individual beat components, explaining common mistakes and how to fix them.",
+  "signature": "Breaking down every step into explicit component beats and offering detailed mechanical imagery like imagining paint on the toe or resistance between the heel and floor.",
   "screen": {
    "views": [
     "front",
-    "back"
+    "back",
+    "side",
+    "feet_closeup"
    ],
    "on_screen": [
+    "step_names",
+    "arrows_or_diagrams",
     "captions"
    ],
    "editing": [
@@ -33,48 +37,77 @@
   },
   "practices": [
    {
-    "tag": "feel_and_groove",
+    "tag": "layering",
     "t": "0:32",
-    "what": "Stand comfortably with feet parallel underneath hips, knees bent over toes, keeping body weight right on top of the feet."
+    "what": "Establishes correct posture by standing with feet parallel under hips and keeping knees bent over toes."
    },
    {
-    "tag": "feel_and_groove",
+    "tag": "imagery",
     "t": "1:13",
-    "what": "Shake out feet using main leg muscles while relaxing ankle muscles so the foot flops around at the end of the leg."
+    "what": "Shakes out feet by using leg muscles while relaxing ankles to let the foot flop around."
    },
    {
     "tag": "chunking",
     "t": "2:03",
-    "what": "Practice heel drops by lifting up the right heel and dropping it into the ground, keeping toes on the ground."
+    "what": "Practises the heel drop beat by lifting and dropping the right heel while keeping toes on the ground."
    },
    {
     "tag": "chunking",
-    "t": "2:38",
-    "what": "Practice ball digs by lifting the leg up and forward, then stepping the ball of the foot into the ground under hips."
+    "t": "2:37",
+    "what": "Practises the ball dig beat by stepping the ball of the foot into the ground under the hips."
    },
    {
     "tag": "chunking",
     "t": "3:15",
-    "what": "Combine ball dig and heel drop into a ball-heel step, shifting weight onto the stepping foot."
+    "what": "Combines ball dig and heel drop to form the ball-heel step, alternating sides."
+   },
+   {
+    "tag": "tempo_ramp",
+    "t": "3:48",
+    "what": "Starts the ball-heel step slowly and gradually increases speed over time."
    },
    {
     "tag": "chunking",
-    "t": "4:24",
-    "what": "Practice brush forward and brush back, making sure the toe tap strikes like a spot on the floor."
+    "t": "4:22",
+    "what": "Practises the shuffle by combining a brush forward and a brush back."
+   },
+   {
+    "tag": "chunking",
+    "t": "4:41",
+    "what": "Practises brush forward by lifting the leg and striking only the ball tap on the floor."
+   },
+   {
+    "tag": "chunking",
+    "t": "4:59",
+    "what": "Practises brush back by pulling the leg slightly back and striking the ball tap while lifting."
    },
    {
     "tag": "tempo_ramp",
     "t": "6:42",
-    "what": "Practice the shuffle ball-heel combination alternating sides, gradually speeding up as you get comfortable."
+    "what": "Combines shuffle and ball-heel into the shuffle ball-heel combination step and practises it at tempo."
    }
   ],
-  "adaptations": [],
+  "adaptations": [
+   {
+    "t": "2:21",
+    "difficulty": "The heel drop beat can be easily lost or hard to achieve clearly",
+    "adjustment": "Picture some imaginary resistance between your heel and the floor",
+    "kind": "mindset"
+   },
+   {
+    "t": "5:08",
+    "difficulty": "Brush beats creating a streak or stripe instead of a clean tap",
+    "adjustment": "Imagine your toe tap is covered in paint so each brush looks like a spot on the floor",
+    "kind": "mindset"
+   }
+  ],
   "entry_points": [
-   "feet_first"
+   "feet_first",
+   "rhythm_first"
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 32,
+   "seconds_before_first_movement": 30,
    "pieces_taught": 2
   },
   "mentor": {
@@ -83,10 +116,16 @@
     "calm",
     "patient",
     "direct",
-    "precise"
+    "precise",
+    "gentle"
    ],
    "beliefs": [],
    "feelings": [
+    {
+     "t": "0:23",
+     "feeling": "awkward",
+     "response": "Don't worry if you don't have tap shoes, let's just get straight into it."
+    },
     {
      "t": "1:02",
      "feeling": "overwhelmed",
@@ -173,43 +212,58 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "It is difficult to be at home and keep the rhythm without waking neighbors or making noise.",
+     "theme": "Finding it hard to balance or keep ankles relaxed",
      "tag": "other",
-     "count": 1
+     "count": 2
+    },
+    {
+     "theme": "Struggling to visualize or understand basic mechanics from other classes",
+     "tag": "other",
+     "count": 3
+    },
+    {
+     "theme": "Feeling too old to start learning tap dance",
+     "tag": "other",
+     "count": 10
     }
    ],
    "clicked": [
     {
-     "theme": "The mechanical breakdown of steps and emphasis on loose ankles made the technique click.",
+     "theme": "Breakdown of mechanics made it finally make sense",
+     "tag": "other",
+     "count": 6
+    },
+    {
+     "theme": "Learning more in minutes here than in expensive in-person classes",
      "tag": "other",
      "count": 3
     }
    ],
    "requests": [
     {
-     "theme": "Viewers ask for more beginner tutorials and pointers for starting out.",
+     "theme": "Dutch subtitles for students",
      "tag": "other",
-     "count": 2
+     "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Fulfilling a lifelong childhood dream of learning how to tap dance.",
+     "theme": "Fulfilling a secret childhood or lifelong dream",
      "tag": "other",
-     "count": 5
+     "count": 8
     },
     {
-     "theme": "Preparing for musical theatre auditions and school plays.",
+     "theme": "Preparing for musical theatre auditions and plays",
      "tag": "other",
-     "count": 7
+     "count": 6
     }
    ]
   },
-  "limits": "The video is a concise digital tutorial; it cannot provide personalized physical corrections or live interaction."
+  "limits": "The video is a concise beginner tutorial focusing on two foundational steps and does not include full routines or partner work."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-22T20:25:09Z",
   "attempts": 1,

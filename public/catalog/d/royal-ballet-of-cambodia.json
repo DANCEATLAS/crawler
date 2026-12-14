@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "royal-ballet-of-cambodia",
  "name": "Royal Ballet of Cambodia (Apsara)",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "KH"
@@ -43,6 +43,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "reject",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-14T01:44:44Z",
+  "pipeline_version": "v3.3",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "The dance is infused with a sacred and symbolic role, traditionally used to pray for peace and prosperity.",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -52,28 +59,23 @@
     "named"
    ]
   },
-  "tutorials": [
-   {
-    "youtube_id": "oEIYHTlbeLA",
-    "title": "The magic of Khmer classical dance | Prumsodun Ok",
-    "channel": "TED",
-    "level": "general",
-    "pos": 3,
-    "neg": 0,
-    "ratio": 3.0,
-    "evidence": [
-     "I did classical dancing as a child, but no one told me the meaning of the gestures. Thank you so much! You make  me so proud to be a Cambodian American.",
-     "Awesome insight on a topic dance I never learned. Thank you so much for your work.",
-     "So beautiful and powerful,  you are a warrior poet. Thank you so much!"
-    ],
-    "lesson_status": "in_review"
-   }
-  ],
   "related_slugs": [
    "apsara-dance",
    "lakhon-khol"
   ]
  },
- "fingerprint": "10d6eee402bbac56",
- "updated": "2026-11-21"
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   }
+  ]
+ },
+ "teaching_withheld": "The dance is infused with a sacred and symbolic role, traditionally used to pray for peace and prosperity.",
+ "fingerprint": "978d5eb135f56486",
+ "updated": "2026-12-14"
 }

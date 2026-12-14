@@ -1,25 +1,136 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Intimate partner embrace",
+          "Neck-strain head drops",
+          "Acrobatic lifts"
+        ],
+        "counts": "1-2-3 side step count",
+        "duration_minutes": "20",
+        "game_version": "Wave Freeze Game: children dance side-to-side wave motions in small pairs and freeze when music stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep back dips (cambrés)",
+          "Rapid head rolls (balão apagado)",
+          "Tight leg interlocking"
+        ],
+        "counts": "Step on count 1, hold count 2, step on count 3.",
+        "seated_version": "Perform side-to-side torso sways and gentle head releases while seated upright in a supportive chair.",
+        "standing_version": "Maintain open partner frame with two-handed grip, performing gentle side steps without deep knee flexion or deep back bends.",
+        "tempo_and_range": "Reduce music tempo to 90-100 BPM; limit hip motion range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure hip isolation occurs without moving the upper shoulder frame.",
+          "source": "https://de.wikipedia.org/wiki/Lambada"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Lateral Quick-Quick-Slow step with weight shifts",
+          "source": "https://de.wikipedia.org/wiki/Lambada"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Core stability and hip isolation",
+          "source": "https://de.wikipedia.org/wiki/Lambada"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Close partner embrace couple dance",
+          "source": "https://en.wikipedia.org/wiki/Lambada_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Close upper-body embrace; leader holds deep around follower's waist/hips; occasional overhead joint spin leads.",
+      "difficulty": "intermediate",
+      "footwork": "Side-to-side stepping without stepping front-to-back; quick weight transfers with reactive outer leg rotation.",
+      "formation_and_space": "Stationary to tight circular spatial path in couples embrace.",
+      "hips_and_torso": "Continuous side-to-side hip sway and wave-like torso undulations isolated from upper shoulders.",
+      "levels_and_jumps": "Low to medium levels; deep knee bends for counter-balancing; acrobatic dips on stage without jumps.",
+      "partnering": "Tight chest-to-chest contact with interlocked legs and continuous lead-follow physical feedback.",
+      "posture": "Arched legs, soft knees, tight torso contact with partner, chest lifted as supporting anchor.",
+      "signature_moves": [
+        {
+          "description": "Follower rotates head loosely in a continuous circular sweep while spinning.",
+          "name": "Balão apagado"
+        },
+        {
+          "description": "Follower swings head side-to-side or in figure-eight patterns guided by upper torso motion.",
+          "name": "Peão (Boneca)"
+        }
+      ],
+      "tempo_feel": "Fast, fluid, driving, continuous wave motion.",
+      "what_to_avoid": "Avoid stepping front-to-back in basic steps; avoid jerking the neck without chest support during head rolls."
+    },
+    "music_profile": {
+      "instruments": [
+        "Electric guitar (guitarrada)",
+        "Carimbó drums",
+        "Synthesizer",
+        "Brass section",
+        "Bass guitar"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "sensual",
+        "tropical",
+        "driving",
+        "festive"
+      ],
+      "musical_form": "Verse-chorus structure with bright instrumental bridges",
+      "reference_recordings": [
+        {
+          "artist": "Pinduca",
+          "title": "Lambada (Sambão)"
+        },
+        {
+          "artist": "Mestre Vieira",
+          "title": "Lambada das Quebradas"
+        },
+        {
+          "artist": "Kaoma",
+          "title": "Chorando se foi (Lambada)"
+        }
+      ],
+      "rhythm_pattern": "Syncopated 2-beat or 4-beat pulse with strong percussion accent on the offbeat",
+      "sound_description": "Fast-paced tropical syncopation driven by prominent hand drums or synth percussion, layered with rhythmic guitarrada riffs and bright vocal melodies.",
+      "tempo_bpm": "110-160",
+      "vocal_style": "Upbeat, melodic, syncopated vocals in Portuguese"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in close partner embrace with arched knees and interlocked legs.",
+        "Step weight onto side leg on count 1 (quick).",
+        "Step supporting leg alongside on count 2 (quick).",
+        "Shift weight fully onto initial side with hip elevation on count 3 (slow).",
+        "Initiate torso wave without altering upper shoulder alignment.",
+        "Repeat basic step to opposite side."
+      ],
+      "formation": "Closed partner embrace",
+      "level_notes": "Requires strong core isolation, balance, and clear follow-lead torso contact.",
+      "rhythm": "Quick-Quick-Slow (4/4 time signature)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "211a451bb353b805ab2d71f84f775011ecd24a39f15efa73a3904dfeee30ad6f",
+  "fingerprint": "d5eeb998c52fe0cb7aa8a9b6489235afd2afbd2d87b287406ec7aaef7e78d002",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
       "Human BDF consent/matching, moderation and measured session synchronization",
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
-    "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
-    ],
+    "research": [],
     "review": [
       "practitioner: current human review with evidence and scope",
       "teaching: current human review with evidence and scope",
@@ -34,7 +145,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How are the precise head roll mechanics of the boneca safely led in social dancing? Evidence needed: Biomechanical video capture of Porto Seguro style lambada instructors."
     ]
   },
   "id": "atlas:lambada",
@@ -45,8 +157,18 @@
   ],
   "music_options": [],
   "name": "Lambada",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "de1f085a834de4f9",
+      "next_evidence": "Biomechanical video capture of Porto Seguro style lambada instructors.",
+      "question": "How are the precise head roll mechanics of the boneca safely led in social dancing?",
+      "source": "https://de.wikipedia.org/wiki/Lambada",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate computer vision feedback on lead-follow neck alignment."
+    }
+  ],
+  "research_file": "research_results/lambada.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +179,12 @@
   },
   "slug": "lambada",
   "sources": [
-    "https://en.wikipedia.org/wiki/Lambada",
-    "https://www.wikidata.org/wiki/Q533946"
+    "https://en.wikipedia.org/wiki/Lambada_(dance)",
+    "https://www.wikidata.org/wiki/Q533946",
+    "https://pt.wikipedia.org/wiki/Lambada",
+    "https://es.wikipedia.org/wiki/Lambada",
+    "https://fr.wikipedia.org/wiki/Lambada",
+    "https://de.wikipedia.org/wiki/Lambada"
   ],
   "state": "researching",
   "video_evidence": [

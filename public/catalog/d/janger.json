@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "janger",
  "name": "Janger",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ID"
@@ -170,6 +170,19 @@
    "checked_at": "2026-12-10T01:22:01Z",
    "soft_fail": []
   },
+  "tutorials": [
+   {
+    "youtube_id": "ttkP2gW6DHg",
+    "title": "Ucapan HUT Kab. Badung ke 15 th dan Tutorial Tari Janger PAUD",
+    "channel": "tk werdhi kumara",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ],
   "related_slugs": [
    "kecak",
    "gandrung"
@@ -474,20 +487,175 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 14,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   }
-  ],
   "via": {
-   "rhythm": "performance",
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "4kx7CMfmKn0",
+   "url": "https://www.youtube.com/watch?v=4kx7CMfmKn0",
+   "title": "Tutorial Tari Janger Mustika Nusantara",
+   "channel": "the mulkans",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Teacher introduces the dance tutorial for Tari Janger Mustika Nusantara."
+    },
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "context",
+     "note": "Teacher explains the motifs and props used in the dance."
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "Demonstrates the first movement with counts from 1 to 8."
+    },
+    {
+     "t": "1:55",
+     "seconds": 115,
+     "segment": "breakdown",
+     "note": "Demonstrates the second movement with lyrics and counts."
+    },
+    {
+     "t": "2:34",
+     "seconds": 154,
+     "segment": "breakdown",
+     "note": "Demonstrates movement with fan and counts."
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "breakdown",
+     "note": "Demonstrates panah-panah piyu movement."
+    },
+    {
+     "t": "5:32",
+     "seconds": 332,
+     "segment": "breakdown",
+     "note": "Demonstrates movement using a shawl (selendang)."
+    }
+   ],
+   "steps": [
+    {
+     "name": "walking with bent knees",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "knees bent, stepping side to side; holding props in hands, arms at chest level",
+     "t": "01:04",
+     "seconds": 64
+    },
+    {
+     "name": "stepping with knee bounce",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping side to side with knee bounces; arms moving up and down",
+     "t": "02:04",
+     "seconds": 124
+    },
+    {
+     "name": "fan gesture and step",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping side to side; holding a fan, opening and closing it",
+     "t": "02:53",
+     "seconds": 173
+    },
+    {
+     "name": "panah-panah biu",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping forward, knees bent; arms extending out to the sides, head turning side to side",
+     "t": "04:00",
+     "seconds": 240
+    }
+   ],
+   "cues": [
+    "Satu dua tiga empat lima enam tujuh delapan"
+   ],
+   "teacher_style": "The teacher introduces the dance steps clearly, explaining props, posture, and counting for each movement. She alternates between speaking about the dance structure and demonstrating the counts step by step.",
+   "distinctive_method": "The teacher combines verbal explanation of lyrics and traditional song segments directly with physical count breakdowns for each dance section.",
+   "what_works": [
+    "Clear verbal counting synchronized with movements",
+    "Detailed explanation of prop handling (fan and shawl)"
+   ],
+   "what_hinders": [
+    "Fixed camera angle limits detailed view of footwork"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 6,
+     "topic": "teaching",
+     "observation": "Title card showing video subject in Indonesian.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 6,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "Teacher standing in front of a colorful wall decoration, explaining dance properties while speaking to the camera.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 103,
+     "end_s": 116,
+     "topic": "movement",
+     "observation": "Teacher demonstrating step with low knee bend while holding a prop, counting out loud.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 234,
+     "end_s": 251,
+     "topic": "movement",
+     "observation": "Teacher demonstrating arm and fan movement while singing along to the backing track.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 398,
+     "end_s": 410,
+     "topic": "movement",
+     "observation": "Teacher demonstrating hand and eye coordination movement.",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "eye movement detail",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.57,
+    "from_s": 43,
+    "to_s": 523,
+    "asked_on": "2026-12-14",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "ttkP2gW6DHg",
    "url": "https://www.youtube.com/watch?v=ttkP2gW6DHg",
@@ -629,6 +797,6 @@
   "polished": false,
   "file": "episodes/janger.json"
  },
- "fingerprint": "f762f0ef0e05c1ab",
- "updated": "2026-12-13"
+ "fingerprint": "86ae080995121edc",
+ "updated": "2026-12-14"
 }

@@ -1,13 +1,95 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex Sanskrit gesture memorization",
+          "Prolonged static squat positions"
+        ],
+        "counts": "4-beat rhythms.",
+        "duration_minutes": "15",
+        "game_version": "Imitate swaying palm trees and ocean waves using soft body sways and hand shapes."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep knee bends",
+          "Rapid foot sliding",
+          "Sudden direction changes"
+        ],
+        "counts": "4-beat slow cycles.",
+        "seated_version": "Perform hand mudras and subtle facial expressions while seated upright in a chair.",
+        "standing_version": "Perform slow side-to-side torso sways without deep knee bends or wide foot placement.",
+        "tempo_and_range": "Slower tempo, comfortable arm movement range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Extensive hand gestures (mudras) prescribed by the classical text Hastha Lakshanadeepika.",
+      "difficulty": "advanced",
+      "footwork": "Soft, sliding footwork synchronous with musical beats.",
+      "formation_and_space": "Solo dynamic space on stage or temple floor.",
+      "hips_and_torso": "Gentle undulating swaying of torso and hips evoking swaying palm leaves and ocean waves.",
+      "levels_and_jumps": "Grounded, low-center stance; strictly avoids sharp jumps or aggressive vertical leaps.",
+      "partnering": "None; traditionally a solo performance art.",
+      "posture": "Parted feet, knees bent outward, erect upper torso, gentle figure-eight side-to-side swaying of the body and hips (Ati Bhanga).",
+      "signature_moves": [
+        {
+          "description": "Gentle figure-eight side-to-side swaying motion of the torso and hips.",
+          "name": "Ati Bhanga"
+        },
+        {
+          "description": "Forty basic dance units categorized into Taganam, Jaganam, Dhaganam, and Sammisram.",
+          "name": "Atavukal"
+        }
+      ],
+      "tempo_feel": "Calm, continuous, soft, and fluid.",
+      "what_to_avoid": "Avoid rigid torso positioning, sharp jerky arm movements, or exaggerated, vulgar facial expressions."
+    },
+    "music_profile": {
+      "instruments": [
+        "Mridangam",
+        "Madhalam",
+        "Idakka",
+        "Flute",
+        "Veena",
+        "Kuzhitalam"
+      ],
+      "meter": "Flexible Carnatic meters (often 4/4 or 8/4 slow cycles)",
+      "mood_keywords": [
+        "Devotional",
+        "Graceful",
+        "Sensual",
+        "Calming",
+        "Serene"
+      ],
+      "musical_form": "Sequential classical suite: Cholkettu, Swarajeti, Varnam, Padam, Tillana, Shlokam, Saptam",
+      "reference_recordings": [],
+      "rhythm_pattern": "Slow, undulating drum pattern featuring rhythmic variations called chollu",
+      "sound_description": "A slow, melodic vocal line in Sopana style accompanied by the soft resonance of the Idakka drum, flute, and rhythmic Kuzhitalam cymbals.",
+      "tempo_bpm": "60-90 BPM",
+      "vocal_style": "Carnatic singing in Sopana style using Manipravalam text"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand with feet parted and knees bent outward, keeping torso erect.",
+        "Initiate the Ati Bhanga posture by gently swaying the upper body and hips in a smooth figure-eight shape.",
+        "Execute soft sliding footwork synchronized with the primary beats of the drum.",
+        "Form hand gestures (mudras) based on the Hastha Lakshanadeepika to accompany the rhythmic movements.",
+        "Employ expressive eye movements and subtle facial gestures to convey the underlying narrative."
+      ],
+      "formation": "Solo performance, traditionally executed in temple or stage settings.",
+      "level_notes": "Requires extensive physical training in knee flexion, smooth torso swaying, and precise hand gesture memory.",
+      "rhythm": "Sopana style rhythm with chollu variations."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "bc5b067da4695ea6cf2148656149bfdca31ba0f982843b20db52f612048cf376",
+  "fingerprint": "283b675bdfdb8341667f6c5c0aa795d3374828b4411954cf0dfdfaa05e51f359",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +97,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +113,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact video recording guidelines needed to capture the subtle eye movement expressions (Abhinaya) in Mohiniyattam? Evidence needed: Detailed performance recording specs for classical Indian Abhinaya."
     ]
   },
   "id": "atlas:mohiniyattam",
@@ -45,8 +125,18 @@
   ],
   "music_options": [],
   "name": "Mohiniyattam",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "1ae115dd84ae25b2",
+      "next_evidence": "Detailed performance recording specs for classical Indian Abhinaya.",
+      "question": "What are the exact video recording guidelines needed to capture the subtle eye movement expressions (Abhinaya) in Mohiniyattam?",
+      "source": "https://en.wikipedia.org/wiki/Mohiniyattam",
+      "status": "candidate_unreviewed",
+      "why_needed": "Facial expressions and eye movements are critical to Mohiniyattam's expressive core but require specific camera proximity to track."
+    }
+  ],
+  "research_file": "research_results/mohiniyattam.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +148,12 @@
   "slug": "mohiniyattam",
   "sources": [
     "https://en.wikipedia.org/wiki/Mohiniyattam",
-    "https://www.britannica.com/art/mohiniyattam"
+    "https://www.wikidata.org/wiki/Q940868",
+    "https://es.wikipedia.org/wiki/Mohiniyattam",
+    "https://fr.wikipedia.org/wiki/Mohiniattam",
+    "https://pt.wikipedia.org/wiki/Mohiniyattam",
+    "https://de.wikipedia.org/wiki/Mohiniyattam"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

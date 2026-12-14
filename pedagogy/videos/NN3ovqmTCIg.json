@@ -1,0 +1,163 @@
+{
+ "youtube_id": "NN3ovqmTCIg",
+ "slug": "kete-akan",
+ "dance": "Kete",
+ "title": "Learning Kete - Day 1",
+ "channel": "Oyoos Art & Crafts ",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-14T02:07:09Z",
+ "url": "https://www.youtube.com/watch?v=NN3ovqmTCIg",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor guides students through traditional Kete hand and body movements with a welcoming and encouraging demeanor. She breaks down the rhythms and movements step-by-step while demonstrating.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces the lesson on Kete dance"
+   },
+   {
+    "t": "0:20",
+    "segment": "breakdown",
+    "note": "Demonstrating hand movement practice"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "watch out to practice",
+   "the hand movements"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "back"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "watch out to practice the hand movements"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Kete hand movements",
+    "counts": "free count",
+    "description": "Traditional rhythmic arm and hand gestures"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstrations from front and back angles",
+    "Friendly and encouraging tone"
+   ],
+   "what_hinders": [
+    "No explicit verbal counting system provided"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:01",
+    "text": "We are getting started to start practicing the dance"
+   },
+   {
+    "t": "0:13",
+    "text": "I guess when you learn this dance you need to go through like that"
+   },
+   {
+    "t": "0:34",
+    "text": "Watch out to practice you know the hand movements"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Teacher stands in front of a white wall, smiling and showing body orientation from the front and back.",
+    "viewpoint": "front and back, unknown mirror",
+    "cannot_infer": "exact footwork",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 20,
+    "end_s": 40,
+    "topic": "movement",
+    "observation": "Instructor demonstrates repetitive upper body hand movements in place.",
+    "viewpoint": "front, unknown mirror",
+    "cannot_infer": "lower body foot placement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Focusing heavily on upper body hand isolation before integrating full body steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-14T02:12:31Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "Feet are out of frame; the video is an introduction and demonstration of hand/arm movements without footwork breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:20",
+      "name": "Hand movement 1",
+      "counts": "1-2-3-4",
+      "feet": "Stationary, slight knee bends",
+      "body": "Hands move in a circular motion in front of the chest, alternating between palms facing each other and palms facing the body"
+     },
+     {
+      "t": "0:40",
+      "name": "Hand movement 2",
+      "counts": "1-2-3-4",
+      "feet": "Stationary, slight knee bends",
+      "body": "Hands move in a rhythmic, sweeping motion from the chest outwards and back, palms facing down"
+     },
+     {
+      "t": "1:45",
+      "name": "Hand movement 3",
+      "counts": "1-2-3-4",
+      "feet": "Stationary, slight knee bends",
+      "body": "Hands move in a gentle, wave-like motion in front of the torso, palms facing up"
+     }
+    ],
+    "pattern": "The dance consists of repeating these three distinct hand movements while maintaining a steady, rhythmic knee bend.",
+    "cannot_tell": "The feet are not visible in the frame, so the exact footwork cannot be determined.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

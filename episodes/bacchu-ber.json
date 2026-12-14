@@ -1,0 +1,396 @@
+{
+ "slug": "bacchu-ber",
+ "name": "Bacchu-ber",
+ "pack_version": "e2",
+ "built_at": "2026-12-14T02:34:06Z",
+ "researched_at": "2026-12-14T01:42:03Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A senior member of the Society of the Bacchu-ber Admirers, focused on precision and tradition.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bacchu-ber",
+   "Ba'cubert",
+   "Bau cubèrt",
+   "Bal cubèrt"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bacchu-ber",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "On August 16th, nine men in white and red form a 'star' of steel, eventually interlocking their swords around a single dancer's neck in a figure known as 'la lève'.",
+     "This is Bacchu-ber. 18th century (first documented 1730)."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Bacchu-ber · France · 18th century (first documented 1730)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "First recorded in 1730, the dance's origins are debated, with theories ranging from Celtic and Roman to Flemish roots.",
+     "It is performed on the feast of Saint Roch, who was invoked during plague outbreaks in the region."
+    ],
+    "on_screen": [
+     "Map: France · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Performed annually on August 16th for the feast of Saint Roch.",
+     "It serves as a patronal celebration for the Pont-de-Cervières district of Briançon.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Nine men form a circle, each holding his own sword hilt and the point of the next dancer's sword.",
+     "They perform a sliding three-step gait to create geometric shapes like stars and triangles, culminating in 'la lève' where swords are locked around a dancer's neck.",
+     "Watch for La lève."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: A closed circle that transforms into triangles, rectangles, and stars"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is accompanied by the 'Dratanla', a repetitive vocal melopeia sung by about ten women.",
+     "No musical instruments are used in the traditional village performance.",
+     "A vocal-only accompaniment consisting of meaningless syllables ('La dratanla...') sung by a group of women, creating a rhythmic pulse for the dancers' feet."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Le Bacchu-ber — Malicorne",
+     "Waveform or rhythm-pattern graphic: Repetitive 'Dratanla' syllables"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear white shirts and trousers, a small black bow tie, a wide red cummerbund, and black pumps.",
+     "Women wear traditional Pont-de-Cervières dress including a white bonnet and charcoal skirt."
+    ],
+    "on_screen": [
+     "Image gallery: 4 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Albert Lebrun, President of France, attended a performance in 1936.",
+     "Frédéric Arnaud is the current President of the Society of the Bacchu-ber Admirers.",
+     "Similar sword dances, known as 'Spadonari', are found across the border in the Italian Cottian Alps, specifically in San Giorio, Fenestrelle, and Giaglione.",
+     "The dance is a member of the European sword dance family."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bacchu-ber is sibling of Spadonari: Similar sword dances performed in the Italian Cottian Alps."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "While performed on a saint's feast day, it is a traditional folk ritual rather than a restricted sacred rite."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In a hidden corner of the French Alps, nine men weave a geometric web of swords to a hypnotic ancient chant.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Repetitive 'Dratanla' syllables",
+  "instruments": [],
+  "vocal_style": "Repetitive melopeia (scat-like syllables)",
+  "musical_form": "Continuous repetitive chant",
+  "mood": [
+   "hypnotic",
+   "rhythmic",
+   "traditional",
+   "repetitive"
+  ],
+  "sound_description": "A vocal-only accompaniment consisting of meaningless syllables ('La dratanla...') sung by a group of women, creating a rhythmic pulse for the dancers' feet.",
+  "listen_before_composing": [
+   "Le Bacchu-ber — Malicorne"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Bacchu-ber (France). Rhythm pattern: Repetitive 'Dratanla' syllables. Vocal style: Repetitive melopeia (scat-like syllables). Form: Continuous repetitive chant. Mood: hypnotic, rhythmic, traditional, repetitive. It should sound like this: A vocal-only accompaniment consisting of meaningless syllables ('La dratanla...') sung by a group of women, creating a rhythmic pulse for the dancers' feet. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Dancers wear white shirts and trousers, a small black bow tie, a wide red cummerbund, and black pumps. Women wear traditional Pont-de-Cervières dress including a white bonnet and charcoal skirt.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABacchu-ber_2003.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ABacchu_ber_2003_2_circles.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ARehearsal_bacchu-ber_1877_alexis_legrand.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Bacchu-ber_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Bacchu-ber_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Bsouli / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABacchu-ber_2003.jpg",
+    "description": "the bacchu-ber, Folk Sword dance in ther Hautes-Alpes, France, Pont-de-cervieres - 16th August 2003"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Bacchu_ber_2003_2_circles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/76/Bacchu_ber_2003_2_circles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Bsouli / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABacchu_ber_2003_2_circles.jpg",
+    "description": "Sword folk dance of the Bacchu-ber in the locality of Pont-de-cervières, in Briançon city (Hautes-Alpes, France)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Rehearsal_bacchu-ber_1877_alexis_legrand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/11/Rehearsal_bacchu-ber_1877_alexis_legrand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Alexis Legrand / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARehearsal_bacchu-ber_1877_alexis_legrand.jpg",
+    "description": "The bacchu-ber, Folk Sword dance in ther Hautes-Alpes, France, Pont-de-cervieres – 1877 rehearsal"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Song_bacchu_ber_1895_raphael_blanchard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Song_bacchu_ber_1895_raphael_blanchard.jpg/1280px-Song_bacchu_ber_1895_raphael_blanchard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Raphaêl Blanchard / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASong_bacchu_ber_1895_raphael_blanchard.jpg",
+    "description": "Transcription of the Bacchu-bert song, the Dratanla, by Raphaël Blanchard, 1895, published in 1914, l'art populaire dans le Briançonnais, le Ba'cubert, ed. Honoré Champion, Paris"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The red cummerbunds against white clothing",
+   "The glint of the steel swords in the August sun",
+   "The rhythmic movement of black pumps on a wooden stage",
+   "The intricate weaving of the sword 'mesh'"
+  ],
+  "costume_notes": "Dancers wear white shirts and trousers, a small black bow tie, a wide red cummerbund, and black pumps. Women wear traditional Pont-de-Cervières dress including a white bonnet and charcoal skirt.",
+  "setting_notes": "Performed annually on August 16th for the feast of Saint Roch. It serves as a patronal celebration for the Pont-de-Cervières district of Briançon.",
+  "map": {
+   "country": "France",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "302 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 302,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1 2 3 4",
+   "1-2-3-4",
+   "let's go",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "hop back",
+   "un dos tres",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step together step",
+   "hajmo zajedno"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bacchu-ber",
+  "https://www.wikidata.org/wiki/Q1627601",
+  "https://it.wikipedia.org/wiki/Bacchu-ber",
+  "https://es.wikipedia.org/wiki/Bacchu-ber",
+  "https://fr.wikipedia.org/wiki/Bacchu-ber"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "75152c8bba5a0da6ebac66c43715b6a3d320eab4aa9c2a2ea0f7128793c15cbf",
+ "hero_checked": null
+}

@@ -1,6 +1,6 @@
 # Sundanese dance — episode pack
 
-*Status: draft · built 2026-12-13 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -115,7 +115,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Flowing arm and hand gestures in sync with the kendang beat
 NARRATION: Step 2: Ngibing couple stepping responding to drum rhythms
 NARRATION: Drill: Listen to the kendang beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -179,7 +179,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Flowing arm and hand gestures in sync with the kendang beat
 NARRATION: Step 2: Ngibing couple stepping responding to drum rhythms
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -244,7 +244,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Flowing arm and hand gestures in sync with the kendang beat
 NARRATION: Step 2: Ngibing couple stepping responding to drum rhythms
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 
@@ -306,9 +306,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 61 tutorial(s) of the ritual-sacred family studied · videos studied: 61
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Demonstration: views used by most teachers: back; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (2): https://en.wikipedia.org/wiki/Sundanese_dances; https://www.wikidata.org/wiki/Q7639201

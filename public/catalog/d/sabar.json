@@ -415,28 +415,111 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "blcxNBbNlYI",
+   "url": "https://www.youtube.com/watch?v=blcxNBbNlYI",
+   "title": "15m SENEGAL SABAR DANCE CLASS = Learn Kaolack, Tcheboudiene etc",
+   "channel": "DanscooL",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-go",
+   "parts": [
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "intro",
+     "note": "Bakary introduces himself and the class"
+    },
+    {
+     "t": "1:37",
+     "seconds": 97,
+     "segment": "breakdown",
+     "note": "Breaking down steps with counts 5-6-7-go"
+    },
+    {
+     "t": "4:52",
+     "seconds": 292,
+     "segment": "music_practice",
+     "note": "Practicing the sequence to traditional drumming music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Sabar step",
+     "counts": "1-2-3-4-5",
+     "description": "Step with right foot, then left, then right, then left, then right; Arms move in a rhythmic, sweeping motion, torso leans slightly",
+     "t": "01:40",
+     "seconds": 100
+    },
+    {
+     "name": "Leg-focused step",
+     "counts": "1-2-3-4-5",
+     "description": "Step right, step left, cross right over left, lift left knee, squat on right; Arms extend and retract, torso follows the leg movement",
+     "t": "06:39",
+     "seconds": 399
+    }
+   ],
+   "cues": [
+    "5, 6, 7, go",
+    "One, two, three, four",
+    "Open and close"
+   ],
+   "teacher_style": "Bakary guides students through structured steps with clear counts and verbal motivation. He repeats demonstrations with music to reinforce rhythm and execution.",
+   "distinctive_method": "Integrating vocalized counts directly into drum rhythm practice to help students transition from breakdown to music.",
+   "what_works": [
+    "Clear counts",
+    "Repetitive practice"
+   ],
+   "what_hinders": [
+    "Minimal verbal explanation of footwork nuances"
+   ],
+   "evidence": [
+    {
+     "start_s": 137,
+     "end_s": 146,
+     "topic": "teaching",
+     "observation": "Bakary demonstrates counts and movements slowly facing the camera",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution on fast foot switches",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.83,
+    "from_s": 77,
+    "to_s": 557,
+    "asked_on": "2026-12-14",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -446,6 +529,6 @@
   "polished": false,
   "file": "episodes/sabar.json"
  },
- "fingerprint": "71175d295a062c11",
- "updated": "2026-12-08"
+ "fingerprint": "d4e233a7ae5ebe53",
+ "updated": "2026-12-14"
 }

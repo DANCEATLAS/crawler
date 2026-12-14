@@ -1,6 +1,6 @@
 # Talchum — episode pack
 
-*Status: draft · built 2026-12-13 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Sangjwachum (Ritual purification dance)
 NARRATION: Hansam-nori (Flicking long sleeve extensions)
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Traditional drum-led folk rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,9 +121,10 @@ NARRATION: Step 1: Sangjwachum (Ritual purification dance)
 NARRATION: Step 2: Hansam-nori (Flicking long sleeve extensions)
 NARRATION: Footwork from the sources: Rhythmic stepping coordinated with drum beats; includes jumping in the lion dance.
 NARRATION: Drill: Basic sleeve flicking
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Mime-based character walks
@@ -131,6 +132,7 @@ NARRATION: Step 4: Sajachum (Coordinated lion movement)
 NARRATION: Drill: Coordinating arm tosses with a steady beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -148,7 +150,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Traditional drum-led folk rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -190,9 +192,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Sangjwachum (Ritual purification dance)
 NARRATION: Step 2: Hansam-nori (Flicking long sleeve extensions)
 NARRATION: Drill: The 'Monk's bounce'
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Mime-based character walks
@@ -203,6 +206,7 @@ NARRATION: Drill: The 'Aristocrat's exaggerated stride'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,7 +224,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Flat floor or open field; audience surrounds the performers in a circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -250,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4.
 NARRATION: Rhythm pattern: Traditional drum-led folk rhythms.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -262,9 +266,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Mime-based character walks
 NARRATION: Step 2: Sajachum (Coordinated lion movement)
 NARRATION: Drill: Call and response with an audience
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Hansam-nori: Rhythmic flicking and tossing of long sleeve extensions to emphasize gestures.
@@ -273,6 +278,7 @@ NARRATION: Drill: Basic two-person lion coordination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -290,7 +296,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on the 'hansam' sleeve movements and upper body gestures while seated. · For children: A 'follow the leader' game where children mimic the walks of different animals or characters. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Flat floor or open field; audience surrounds the performers in a circle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -327,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 61 tutorial(s) of the ritual-sacred family studied · videos studied: 61
-Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop; 1-2 2-2 3-2 4-2 5-2 6-2 7-2 8-2 9-2 10-2
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: deong-ttakki-deongtta-eolssu; nakyang-dongcheon-ihwajeong
 
 Sources (5): https://en.wikipedia.org/wiki/Talchum; https://www.wikidata.org/wiki/Q905351; https://de.wikipedia.org/wiki/Talchum; https://it.wikipedia.org/wiki/Talchum; https://ich.unesco.org/en/RL/01742

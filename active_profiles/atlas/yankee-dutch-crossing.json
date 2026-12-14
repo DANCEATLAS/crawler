@@ -1,0 +1,152 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "4-by-4 square formation of 8 couples (16 dancers) arranged in corner neighbor pairs, dividing into X and O teams.",
+          "source": "https://en.wikipedia.org/wiki/Yankee_Dutch_crossing"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Right and left hand connections during the perimeter grand right and left",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "4-by-4 square of 16 dancers with two intersecting diagonal crossing tracks and an outer perimeter path",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Paired neighbor couples in corners; alternating roles between diagonal X team and perimeter O team",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Four members of the X team traverse a diagonal across the center and return, interacting with diagonal counterparts and corner O team members.",
+          "name": "Diagonal Dutch crossing"
+        },
+        {
+          "description": "Eight members of the O team weave around the entire circumference of the 16-dancer square.",
+          "name": "Perimeter Grand Right and Left"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Failing to return to the original corner after departures; confusing diagonal track paths with outer circle tracks."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "exhilarating",
+        "focused",
+        "playful"
+      ],
+      "musical_form": "four major parts matching the 90-degree rotations of the square",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "",
+      "vocal_style": "caller-directed prompt"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "4-by-4 square formation of 8 couples (16 dancers) arranged in corner pairs",
+      "level_notes": "Taught in extended workshop sessions lasting an hour or more due to extreme spatial complexity.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "e38a79c94fbcbf0759f3d92515e4abd289cb8c524b11966c3e664267a4ed7552",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter",
+      "Investigate: How can multi-agent tracking verify all 16 dancer positions across simultaneous diagonal crossings and perimeter loops in real time? Evidence needed: Video analysis of overhead recordings from the cited YouTube workshop demonstrations."
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "music_structure: meter, rhythm_pattern, sound_description",
+      "interaction: learning_units, feedback_rules, prerequisites",
+      "Investigate: What specific step footwork and call sheet phrasing are used in Joseph Pimentel's 2004 choreography compared to Ernst van Brakel's original? Evidence needed: Published contra caller notes or workshop syllabus sheets by Joseph Pimentel from dance weekend sessions."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:yankee-dutch-crossing",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Yankee Dutch crossing",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "a9ea8e95b4927588",
+      "next_evidence": "Published contra caller notes or workshop syllabus sheets by Joseph Pimentel from dance weekend sessions.",
+      "question": "What specific step footwork and call sheet phrasing are used in Joseph Pimentel's 2004 choreography compared to Ernst van Brakel's original?",
+      "source": "https://en.wikipedia.org/wiki/Yankee_Dutch_crossing",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork, counts, and step mechanics are omitted in the Wikipedia text, preventing precise instructional drills."
+    },
+    {
+      "domain": "platform",
+      "id": "946f4f30bb4a88f4",
+      "next_evidence": "Video analysis of overhead recordings from the cited YouTube workshop demonstrations.",
+      "question": "How can multi-agent tracking verify all 16 dancer positions across simultaneous diagonal crossings and perimeter loops in real time?",
+      "source": "https://en.wikipedia.org/wiki/Yankee_Dutch_crossing",
+      "status": "candidate_unreviewed",
+      "why_needed": "The dance's frequent breakdown occurs at diagonal intersections and corner handover points, which require precise multi-dancer tracking."
+    }
+  ],
+  "research_file": "research_results/yankee-dutch-crossing.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "yankee-dutch-crossing",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Yankee_Dutch_crossing",
+    "https://www.wikidata.org/wiki/Q96415744"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

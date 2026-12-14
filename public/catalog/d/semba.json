@@ -353,7 +353,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -367,14 +367,128 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "Ar-1m55XsyQ",
+   "url": "https://www.youtube.com/watch?v=Ar-1m55XsyQ",
+   "title": "KIZOMBA & SEMBA BASICS DAY 1: Connection & Basics 1 2 3",
+   "channel": "Messina Dance",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the 5 days of kizomba and semba basics"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "Explanation of posture and connection"
+    },
+    {
+     "t": "1:20",
+     "seconds": 80,
+     "segment": "breakdown",
+     "note": "Breakdown of basic 2 (side-to-side step)"
+    },
+    {
+     "t": "1:40",
+     "seconds": 100,
+     "segment": "breakdown",
+     "note": "Breakdown of basic 1 (slow in place basic)"
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "breakdown",
+     "note": "Breakdown of basic 3 (3-step basic)"
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "music_practice",
+     "note": "Practicing the steps to music with a partner"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Side-to-Side Basic (Basic 2)",
+     "description": "Lead steps side to side, bringing feet together between steps."
+    },
+    {
+     "name": "Slow in Place Basic (Basic 1)",
+     "description": "Lower body movement stepping through the floor in place across two beats."
+    },
+    {
+     "name": "3-Step Basic (Basic 3)",
+     "description": "Two steps in the lead's direction, feet together for marca, then two steps in the follower's direction."
+    }
+   ],
+   "cues": [
+    "Feet together is marca",
+    "Weight 50-50",
+    "Feet flat on the ground"
+   ],
+   "images": [
+    "Embraces like a hug",
+    "Everything is an extension of the chest"
+   ],
+   "teacher_style": "The teacher explains posture, connection, and basic steps in detail while demonstrating with a partner. He breaks down the mechanics of weight distribution and foot placement clearly.",
+   "distinctive_method": "Naming the feet-together position as 'marca' and tying it directly to balance and weight distribution before introducing locomotor steps.",
+   "what_works": [
+    "Clear close-ups on foot placement and weight distribution",
+    "Logical progression from posture to individual basic steps"
+   ],
+   "what_hinders": [
+    "Lack of explicit counting makes rhythm harder to track initially"
+   ],
+   "evidence": [
+    {
+     "start_s": 23,
+     "end_s": 34,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates posture standing upright with a partner in hold.",
+     "viewpoint": "front view, unknown mirror status",
+     "cannot_infer": "exact muscular tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 41,
+     "end_s": 56,
+     "topic": "movement",
+     "observation": "Close-up on arm placement and embrace between partners.",
+     "viewpoint": "side view, unknown mirror status",
+     "cannot_infer": "exact pressure applied in the hold",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 109,
+     "end_s": 117,
+     "topic": "movement",
+     "observation": "Close-up of feet showing flat foot contact and proximity.",
+     "viewpoint": "front low angle, unknown mirror status",
+     "cannot_infer": "weight distribution shifts",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -384,6 +498,6 @@
   "polished": false,
   "file": "episodes/semba.json"
  },
- "fingerprint": "c4d44e421f32f026",
- "updated": "2026-12-06"
+ "fingerprint": "d30c7c8762d5ce47",
+ "updated": "2026-12-14"
 }

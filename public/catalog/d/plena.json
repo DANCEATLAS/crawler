@@ -415,7 +415,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -429,13 +429,128 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "9vqokvlEL2I",
+   "url": "https://www.youtube.com/watch?v=9vqokvlEL2I",
+   "title": "Cómo aprender el 2 y 1 de plena ",
+   "channel": "Uru Plena",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-1-2 / 1-1-2-3",
+   "parts": [
+    {
+     "t": "0:47",
+     "seconds": 47,
+     "segment": "intro",
+     "note": "The two instructors introduce themselves and the channel Uru Plena."
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "context",
+     "note": "They explain how the basic step of plena works for men and women."
+    },
+    {
+     "t": "1:05",
+     "seconds": 65,
+     "segment": "full_demo",
+     "note": "Both instructors demonstrate dancing together to music."
+    },
+    {
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "breakdown",
+     "note": "The male instructor breaks down the timing and footwork of the basic step."
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "music_practice",
+     "note": "Demonstration with music continuing the basic step practice."
+    },
+    {
+     "t": "2:17",
+     "seconds": 137,
+     "segment": "layering",
+     "note": "The female instructor explains torso, hip, and shoulder movement corresponding to the footwork."
+    },
+    {
+     "t": "2:54",
+     "seconds": 174,
+     "segment": "music_practice",
+     "note": "Both instructors dance together again to music."
+    },
+    {
+     "t": "3:28",
+     "seconds": 208,
+     "segment": "recap",
+     "note": "Outro, call to action to like, comment, and follow their social media pages."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico de la plena",
+     "counts": "1-1-2",
+     "description": "Basic step where the woman starts to the right with two steps and one to the left, and the man does the opposite."
+    }
+   ],
+   "cues": [
+    "Contar en nuestra mente",
+    "Arriba la música"
+   ],
+   "teacher_style": "The male and female instructors break down the Plena step by step, with the male teacher first explaining the counting and footwork for the basic step and then the female instructor explaining torso and shoulder coordination. They alternate between talking to the camera and demonstrating the movements to music.",
+   "distinctive_method": "Breaking down the upper body coordination (shoulders and hips) in a separate instructional segment after the footwork.",
+   "what_works": [
+    "Clear separation between footwork explanation and upper body/shoulder layering",
+    "Demonstration both solo and with a partner"
+   ],
+   "what_hinders": [
+    "Lack of slow-tempo practice with counted verbal guidance during the footwork breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 52,
+     "end_s": 65,
+     "topic": "teaching",
+     "observation": "Instructors stand side-by-side explaining the gender roles and step counts verbally without music.",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot placement details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 127,
+     "end_s": 151,
+     "topic": "movement",
+     "observation": "Male instructor demonstrates footwork on parquet floor, shifting weight between feet.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution subtleties",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 229,
+     "end_s": 238,
+     "topic": "movement",
+     "observation": "Female instructor demonstrates hip and shoulder coordination for the basic step.",
+     "viewpoint": "front",
+     "cannot_infer": "upper body muscle tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -445,6 +560,6 @@
   "polished": false,
   "file": "episodes/plena.json"
  },
- "fingerprint": "73bfd186ae5e2270",
- "updated": "2026-12-08"
+ "fingerprint": "739ca43d02392c0c",
+ "updated": "2026-12-14"
 }

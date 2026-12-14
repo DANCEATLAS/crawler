@@ -1,0 +1,229 @@
+{
+ "contract": "da_music_card_v1",
+ "slug": "zamba-music",
+ "name": "Zamba (music)",
+ "on_the_starting_line": false,
+ "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
+ "points": {
+  "held": 1,
+  "one_witness": 12,
+  "missing": 16
+ },
+ "a_first_piece_could_be_asked_for": false,
+ "the_music": {
+  "danced_to": {
+   "state": "missing",
+   "the_catalogues_were_asked": false
+  },
+  "tradition": {
+   "state": "one witness",
+   "value": "living",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "belongs_to": {
+   "state": "one witness",
+   "value": "Argentina, South America",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "described": {
+   "state": "one witness",
+   "value": "A slow, gripping South American folk rhythm propelled by the dual resonance of the bombo legüero striking skin and wooden rim. Acoustic nylon-string guitars alternate between melodic runs and strummed chords, supporting expressive, lyrical vocal phrasing built on poetic quatrains.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  }
+ },
+ "time": {
+  "tempo": {
+   "state": "one witness",
+   "value": "its music runs at about 112 beats a minute (or half, or double)",
+   "witnesses": [
+    "a measure of Las golondrinas, Eduardo Falú"
+   ],
+   "beats_a_minute": [
+    103,
+    121
+   ],
+   "measured": [
+    111.7
+   ],
+   "say_otherwise": 0
+  },
+  "meter": {
+   "state": "one witness",
+   "value": "3/4 or 6/8",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "counted": {
+   "state": "missing"
+  },
+  "rhythm_cell": {
+   "state": "one witness",
+   "value": "Dotted eighth note, sixteenth note, two eighth notes, quarter note (croche pointée double, deux croches, noire).",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "rhythm_as_a_grid": {
+   "state": "missing"
+  },
+  "where_the_steps_land": {
+   "state": "missing"
+  },
+  "beat_grids": {
+   "state": "one witness",
+   "value": 1,
+   "witnesses": [
+    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "c720d40e-8453-479b-b6f0-e79a88b1f1ad"
+   ]
+  }
+ },
+ "sound": {
+  "instruments": {
+   "state": "one witness",
+   "value": [
+    "Guitar",
+    "Bombo legüero drum",
+    "Voice"
+   ],
+   "witnesses": [
+    "the dance's research"
+   ],
+   "would_make_it_held": "the instruments credited on the style's recordings in MusicBrainz"
+  },
+  "voice": {
+   "state": "one witness",
+   "value": "Poetic singing in Spanish, alternating four-line stanzas with an eight to ten bar instrumental introduction and recurring refrain.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "key_and_mode": {
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 0,
+    "keys": {
+     "A major": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 1 recordings (AcousticBrainz)"
+   ]
+  },
+  "harmony": {
+   "state": "missing"
+  },
+  "feel": {
+   "state": "missing"
+  }
+ },
+ "form": {
+  "form": {
+   "state": "one witness",
+   "value": "Binary symmetrical structure in two halves ('primera' and 'segunda'), each with an instrumental introduction, two 12-bar stanzas, and a 12-bar estribillo.",
+   "witnesses": [
+    "the dance's research"
+   ]
+  },
+  "length": {
+   "state": "one witness",
+   "value": {
+    "shortest": 231,
+    "middle": 231,
+    "longest": 231
+   },
+   "witnesses": [
+    "the length of 1 real recordings"
+   ]
+  }
+ },
+ "canon": {
+  "songs": {
+   "state": "missing"
+  },
+  "performers": {
+   "state": "missing"
+  },
+  "albums": {
+   "state": "missing"
+  },
+  "recordings": {
+   "state": "held",
+   "value": [
+    {
+     "title": "Zamba del Panuelo",
+     "performer": "Atahualpa Yupanqui",
+     "musicbrainz": "5e5b930f-3478-49c1-b944-a7c0871d073f",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Las golondrinas",
+     "performer": "Eduardo Falú",
+     "musicbrainz": "c720d40e-8453-479b-b6f0-e79a88b1f1ad",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": true
+    },
+    {
+     "title": "Alfonsina y el mar",
+     "performer": "Mercedes Sosa",
+     "musicbrainz": "953595f9-7298-4385-97e4-451ea7ea2ff0",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Zamba de mi esperanza",
+     "performer": "Jorge Cafrune",
+     "musicbrainz": "523b78f6-9dac-480a-b104-0fd8916beb7b",
+     "named_by": "the dance's research",
+     "the_name_stands_in_a_checked_source": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
+  },
+  "free_recordings": {
+   "state": "missing",
+   "candidates_not_read": 0
+  }
+ },
+ "teaching": {
+  "calls": {
+   "state": "missing"
+  },
+  "own_called_instruction": {
+   "state": "missing"
+  },
+  "what_goes_wrong_with_the_music": {
+   "state": "missing"
+  }
+ },
+ "judgement": {
+  "by_measure": {
+   "state": "missing"
+  },
+  "by_those_who_know": {
+   "state": "missing"
+  },
+  "by_listeners": {
+   "state": "missing"
+  }
+ },
+ "care": {
+  "the_tradition_is_named": "Argentina, South America",
+  "inscribed_by_unesco": null
+ },
+ "updated": "2026-12-14"
+}

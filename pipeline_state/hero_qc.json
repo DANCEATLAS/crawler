@@ -7228,10 +7228,11 @@
   "replaced_from": "XJ_1N9vaYx8"
  },
  "boston": {
-  "checked_at": "2026-12-13T02:06:27Z",
-  "hero": "AGZIYOMkAHM",
-  "verdict": "fail",
+  "checked_at": "2026-12-14T01:54:02Z",
+  "hero": "4FpSs900BK8",
+  "verdict": "pass",
   "hard_fail": [
+   "dance_visible",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -7239,7 +7240,7 @@
    "exists": true,
    "embeddable": true,
    "duration_ok": true,
-   "hd": true,
+   "hd": false,
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
@@ -7250,25 +7251,35 @@
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
-   "looks_like_dance": false,
-   "vision_quality": 8
+   "looks_like_dance": true,
+   "vision_quality": 6
   },
   "vision": {
    "dance_visible": true,
-   "people_count": 12,
+   "people_count": 2,
    "talking_head": false,
    "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
-   "camera_quality": "professional",
-   "traditional_or_authentic_context": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "no",
-   "quality": 8,
-   "reason": "Thumbnail shows a Bollywood group performance, not the American Boston waltz."
+   "looks_like_named_dance": "yes",
+   "quality": 6,
+   "reason": "A couple dancing a ballroom waltz style on a wooden floor."
   },
-  "history": [],
-  "remove_from_db": false
+  "history": [
+   {
+    "replaced": "UAG_FBZJVJ8",
+    "with": "4FpSs900BK8",
+    "at": "2026-12-14T01:54:15Z",
+    "reason": [
+     "dance_visible",
+     "looks_like_dance"
+    ]
+   }
+  ],
+  "replaced_from": "UAG_FBZJVJ8"
  },
  "borborbor": {
   "checked_at": "2026-10-31T16:43:58Z",
@@ -46215,33 +46226,51 @@
   "history": []
  },
  "las-chilenas": {
-  "checked_at": "2026-12-08T01:21:47Z",
-  "hero": "h3SXCNjj_4M",
+  "checked_at": "2026-12-14T01:54:52Z",
+  "hero": "NQD_KnDgEAQ",
   "verdict": "fail",
   "hard_fail": [
-   "another_dance"
+   "dance_visible",
+   "not_poster"
   ],
-  "soft_fail": [],
+  "soft_fail": [
+   "hd",
+   "not_talking_head"
+  ],
   "checks": {
-   "another_dance": "La danza de los diablos, a traditional masked devil dance; La danza de los diablos from Oaxaca, Mexico"
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": false,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": false,
+   "not_talking_head": false,
+   "not_poster": false,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 9
   },
   "vision": {
-   "dance_visible": true,
-   "people_count": 5,
-   "talking_head": false,
-   "text_poster_or_graphic": false,
+   "dance_visible": false,
+   "people_count": 1,
+   "talking_head": true,
+   "text_poster_or_graphic": true,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "professional",
    "traditional_or_authentic_context": true,
    "unsafe_or_explicit": false,
-   "looks_like_named_dance": "yes",
-   "quality": 8,
-   "reason": "Dancers in traditional devil masks and attire for Danza de los Diablos."
+   "looks_like_named_dance": "unsure",
+   "quality": 9,
+   "reason": "The thumbnail shows a portrait of a person in traditional attire, not the dance itself."
   },
   "history": [],
-  "remove_from_db": true,
-  "namesake": true
+  "remove_from_db": false
  },
  "logari": {
   "checked_at": "2026-11-15T17:57:32Z",
@@ -57784,12 +57813,11 @@
   "history": []
  },
  "harlem-shake": {
-  "checked_at": "2026-12-13T02:06:44Z",
-  "hero": "jokzbskf7GM",
+  "checked_at": "2026-12-14T01:54:20Z",
+  "hero": "p9V6DrDqn8E",
   "verdict": "fail",
   "hard_fail": [
    "dance_visible",
-   "not_poster",
    "looks_like_dance"
   ],
   "soft_fail": [],
@@ -57804,7 +57832,7 @@
    "named": true,
    "dance_visible": false,
    "not_talking_head": true,
-   "not_poster": false,
+   "not_poster": true,
    "not_vertical": true,
    "camera_ok": true,
    "safe": true,
@@ -57813,9 +57841,9 @@
   },
   "vision": {
    "dance_visible": false,
-   "people_count": 1,
+   "people_count": 2,
    "talking_head": false,
-   "text_poster_or_graphic": true,
+   "text_poster_or_graphic": false,
    "music_video_or_concert_crowd": false,
    "vertical_phone_video": false,
    "camera_quality": "steady_amateur",
@@ -57823,7 +57851,7 @@
    "unsafe_or_explicit": false,
    "looks_like_named_dance": "no",
    "quality": 4,
-   "reason": "Thumbnail shows a person in a Darth Vader costume with text overlay, representing the 2013 internet meme flash mob."
+   "reason": "Two young men looking at a laptop computer, not dancing."
   },
   "history": [
    {
@@ -69084,6 +69112,166 @@
    "looks_like_named_dance": "yes",
    "quality": 7,
    "reason": "Dancer practicing Sundanese Bajidor Kahot dance with large title text overlay."
+  },
+  "history": []
+ },
+ "cajun-waltz": {
+  "checked_at": "2026-12-14T01:54:23Z",
+  "hero": "WSrWBqrfYuc",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 12,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Couples dancing Cajun waltz in an outdoor contest setting."
+  },
+  "history": []
+ },
+ "kazbeguri": {
+  "checked_at": "2026-12-14T01:54:28Z",
+  "hero": "Yr7ufAGsGEk",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 5,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "Dancers performing traditional Georgian male folk dance in authentic costumes with mountain backdrop."
+  },
+  "history": []
+ },
+ "manang-biday": {
+  "checked_at": "2026-12-14T01:54:39Z",
+  "hero": "YAmAKpqQHmQ",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 1,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Dancer in traditional costume performing Manang Biday."
+  },
+  "history": []
+ },
+ "reel-of-the-51st-highlanders": {
+  "checked_at": "2026-12-14T01:54:47Z",
+  "hero": "dT98p61a3Z4",
+  "verdict": "pass",
+  "hard_fail": [],
+  "soft_fail": [],
+  "checks": {
+   "exists": true,
+   "embeddable": true,
+   "duration_ok": true,
+   "hd": true,
+   "not_music_video": true,
+   "not_movie": true,
+   "not_live": true,
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 8
+  },
+  "vision": {
+   "dance_visible": true,
+   "people_count": 20,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 8,
+   "reason": "The image shows people in kilts performing a Scottish country dance in an outdoor setting."
   },
   "history": []
  }

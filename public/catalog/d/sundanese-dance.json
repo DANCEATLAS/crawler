@@ -422,10 +422,53 @@
    "posture": "performance",
    "arms": "performance",
    "rhythm": "performance",
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "WPF1D8Hy8rU",
+   "url": "https://www.youtube.com/watch?v=WPF1D8Hy8rU",
+   "title": "Learning Sundanese Dance – Bajidor Kahot Practice (Full Mirror View)",
+   "channel": "Deena Verawati",
+   "analysed_on": "2026-12-14",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Instructor performs the Bajidor Kahot dance routine from start to finish in a mirror view"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates the choreography front-to-back in a mirror view without speaking. She moves through the entire dance accompanied by traditional music.",
+   "distinctive_method": "Silent full-length demonstration from behind facing a mirror for self-learning",
+   "what_works": [
+    "full mirror view allows following along easily"
+   ],
+   "what_hinders": [
+    "no verbal breakdown or counting provided"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 480,
+     "topic": "movement",
+     "observation": "Instructor performs full dance choreography with fans to traditional Sundanese music",
+     "viewpoint": "back",
+     "cannot_infer": "exact footwork details due to camera angle",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "WPF1D8Hy8rU",
@@ -486,6 +529,6 @@
   "polished": false,
   "file": "episodes/sundanese-dance.json"
  },
- "fingerprint": "73b76ca68554acb1",
- "updated": "2026-12-13"
+ "fingerprint": "ccfb824f5b6ba3d9",
+ "updated": "2026-12-14"
 }

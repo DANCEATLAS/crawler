@@ -1,13 +1,92 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Execute the 5-beat rhythm pattern without hand clapping, following doli drum and chiboni piping.",
+          "source": "https://en.wikipedia.org/wiki/Khorumi"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Opens with a small group of male scouts searching space, expanding into a 30 to 40 dancer linear formation.",
+          "source": "https://en.wikipedia.org/wiki/Khorumi"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "technique not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Begins with a small group of scouts scanning space, transitioning into large-scale, highly precise linear multi-dancer formations.",
+      "hips_and_torso": "technique not described in sources",
+      "levels_and_jumps": "Low spatial levels during scouting phases, erect dynamic presence during march and battle sequences.",
+      "partnering": "None; group sync and line precision.",
+      "posture": "Strict, powerful, erect posture emphasized during line formations, contrasting with dynamic low scouting postures in the prelude.",
+      "signature_moves": [
+        {
+          "description": "Initial low-profile search movement by a small group scanning for campsite and enemy positions.",
+          "name": "Prelude Scout"
+        },
+        {
+          "description": "Dramatic entry of 30 to 40 dancers taking the field in disciplined linear formations.",
+          "name": "Army Entry"
+        }
+      ],
+      "tempo_feel": "Vigilant and measured during search prelude, building to relentless, precise energy during full battle entry.",
+      "what_to_avoid": "Avoid hand-clapping or dynamic breaks that disrupt the straight precision of ensemble lines."
+    },
+    "music_profile": {
+      "instruments": [
+        "doli",
+        "chiboni"
+      ],
+      "meter": "5/8 (3+2)",
+      "mood_keywords": [
+        "martial",
+        "tense",
+        "triumphant",
+        "precise"
+      ],
+      "musical_form": "Sectional narrative building from prelude scouting theme to full army march and victory celebration",
+      "reference_recordings": [],
+      "rhythm_pattern": "Five-beat rhythmic cycle split as 3+2",
+      "sound_description": "An instrumental driving rhythm defined by the sharp acoustic pulse of the doli drum and the continuous, evocative melodic drone of the chiboni bagpipe in a distinct 5-beat (3+2) time signature without vocal accompaniment or hand clapping.",
+      "tempo_bpm": "",
+      "vocal_style": "none (strictly instrumental)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Scout prelude: dynamic low-profile movement searching the area for enemy camps",
+        "Signal sequence: gesture calling the main army onto the field",
+        "Ensemble entry: precise march onto the battlefield in straight lines",
+        "Victory celebration: collective powerful staging following battle sequence"
+      ],
+      "formation": "Small group prelude opening into multi-line precision formations of 30 to 40 dancers",
+      "level_notes": "Requires strict synchronization, physical stamina, and spatial awareness to maintain crisp military lines.",
+      "rhythm": "Five-beat meter (3+2 pattern)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "257fcad4df6112b6d03af991716e053397c3e11ae00e24a359695ff48d6d7fe6",
+  "fingerprint": "ecff36e206c3c8a3b998c621e85d5999320294ccbaf8416ff0fe962f1763b9d3",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +94,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork",
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +111,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns and arm postures define the scout prelude vs. the main line march in traditional Khorumi performance? Evidence needed: Video analysis or pedagogical manuals of the Georgian National Ballet (Sukhishvili) showing footwork counts and postures for Khorumi."
     ]
   },
   "id": "atlas:khorumi",
@@ -45,8 +123,18 @@
   ],
   "music_options": [],
   "name": "Khorumi",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "d77f890340c9fd0c",
+      "next_evidence": "Video analysis or pedagogical manuals of the Georgian National Ballet (Sukhishvili) showing footwork counts and postures for Khorumi.",
+      "question": "What specific step patterns and arm postures define the scout prelude vs. the main line march in traditional Khorumi performance?",
+      "source": "https://en.wikipedia.org/wiki/Khorumi",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork, arm mechanics, and torso postures are currently not described in the available textual sources, preventing accurate movement profiles and derivative adaptations."
+    }
+  ],
+  "research_file": "research_results/khorumi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +146,8 @@
   "slug": "khorumi",
   "sources": [
     "https://en.wikipedia.org/wiki/Khorumi",
-    "https://geofolk.ge/en/article/qartvel-meomarta-sakraluri-cekva-khorumi-/108"
+    "https://www.wikidata.org/wiki/Q2905540",
+    "https://fr.wikipedia.org/wiki/Khorumi"
   ],
   "state": "researching",
   "video_evidence": []

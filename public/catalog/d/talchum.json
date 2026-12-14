@@ -390,28 +390,147 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "9LobaRbrKeQ",
+   "url": "https://www.youtube.com/watch?v=9LobaRbrKeQ",
+   "title": "[K-Community Challenge] Talchum Tutorial #1",
+   "channel": "K-Community Festival",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "Korean",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "intro",
+     "note": "Instructor introduces himself as a transferee of Bongsan Talchum."
+    },
+    {
+     "t": "0:44",
+     "seconds": 44,
+     "segment": "breakdown",
+     "note": "Explaining the five basic dance moves and the basic rhythm (mouth beat)."
+    },
+    {
+     "t": "1:39",
+     "seconds": 99,
+     "segment": "breakdown",
+     "note": "Explaining 'gulsin' (bounce / energy flow)."
+    },
+    {
+     "t": "3:39",
+     "seconds": 219,
+     "segment": "breakdown",
+     "note": "Teaching step one: bulim."
+    },
+    {
+     "t": "4:28",
+     "seconds": 268,
+     "segment": "breakdown",
+     "note": "Teaching step two: head-grabbing."
+    },
+    {
+     "t": "5:35",
+     "seconds": 335,
+     "segment": "breakdown",
+     "note": "Teaching step three: leg lift."
+    },
+    {
+     "t": "6:23",
+     "seconds": 383,
+     "segment": "breakdown",
+     "note": "Teaching step four: ox step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "bulim",
+     "counts": "1-2-3-4",
+     "description": "both feet stay on the floor, squatting down on the beats; arms spread out, fingers curled, drawing a big S in the air and finishing in a V shape above the head",
+     "t": "3:40",
+     "seconds": 220
+    },
+    {
+     "name": "bulim",
+     "counts": "1-2-3-4",
+     "description": "left foot stepping with balance, squatting down on the beats; drawing a big S in the air, right arm in front of chest, left arm to the side",
+     "t": "7:10",
+     "seconds": 430
+    }
+   ],
+   "cues": [
+    "Deong-ttakki-deongtta-eolssu",
+    "Nakyang-dongcheon-ihwajeong"
+   ],
+   "images": [
+    "like when rappers say 'Drop the beat'",
+    "like an excavator scooping up dirt"
+   ],
+   "teacher_style": "The instructor provides clear and structured verbal explanations combined with direct visual demonstrations. He breaks down each step into its individual components, emphasizing rhythm and traditional concepts.",
+   "distinctive_method": "Associating traditional dance calls and rhythms with modern rap analogies like 'Drop the beat'.",
+   "what_works": [
+    "Clear visual breakdown of arm and leg positions",
+    "Connecting movements to descriptive names and imagery"
+   ],
+   "what_hinders": [
+    "Fast transitions between detailed explanations"
+   ],
+   "evidence": [
+    {
+     "start_s": 37,
+     "end_s": 39,
+     "topic": "movement",
+     "observation": "Instructor demonstrates a single bounce movement while holding a mask.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 152,
+     "end_s": 157,
+     "topic": "movement",
+     "observation": "Instructor bends knees deeply while moving upper body and arms.",
+     "viewpoint": "front",
+     "cannot_infer": "tension in legs",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 24,
+    "to_s": 504,
+    "asked_on": "2026-12-14",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -421,6 +540,6 @@
   "polished": false,
   "file": "episodes/talchum.json"
  },
- "fingerprint": "153fc52c5af19776",
- "updated": "2026-12-10"
+ "fingerprint": "01bbe11415f92ced",
+ "updated": "2026-12-14"
 }

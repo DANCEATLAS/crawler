@@ -284,7 +284,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -292,18 +292,164 @@
     "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "eT1jZ3XCynA",
+   "url": "https://www.youtube.com/watch?v=eT1jZ3XCynA",
+   "title": "VE Day 75 | Learn the Lambeth Walk with Jeep Jump Jive",
+   "channel": "Bletchley Park",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "intro",
+     "note": "Introduce themselves and Jeep Jump Jive"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "context",
+     "note": "Explain 1940s CC41 clothing restrictions"
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "context",
+     "note": "Discuss novelty dances and introduce the Lambeth Walk"
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "breakdown",
+     "note": "Explain partner setup and attitude"
+    },
+    {
+     "t": "4:30",
+     "seconds": 270,
+     "segment": "breakdown",
+     "note": "Teach walking forward and back steps"
+    },
+    {
+     "t": "5:10",
+     "seconds": 310,
+     "segment": "breakdown",
+     "note": "Teach linked arm turns around partner"
+    },
+    {
+     "t": "6:04",
+     "seconds": 364,
+     "segment": "music_practice",
+     "note": "Practice first half with music"
+    },
+    {
+     "t": "6:37",
+     "seconds": 397,
+     "segment": "breakdown",
+     "note": "Introduce second half of Lambeth Walk"
+    },
+    {
+     "t": "7:24",
+     "seconds": 444,
+     "segment": "breakdown",
+     "note": "Teach more energetic steps and stomping"
+    }
+   ],
+   "steps": [
+    {
+     "name": "walking",
+     "counts": "1-2-3-4 / 1-2-3-4",
+     "description": "walking forward 4 steps, then backward 4 steps; arms held at chest level, elbows bent",
+     "t": "4:31",
+     "seconds": 271
+    },
+    {
+     "name": "linking arms",
+     "counts": "1-2-3",
+     "description": "3 steps in a circle; partners link right arms and walk in a circle",
+     "t": "5:22",
+     "seconds": 322
+    },
+    {
+     "name": "swapping arms",
+     "counts": "1-2-3",
+     "description": "3 steps in a circle; partners swap to left arms and walk in a circle",
+     "t": "5:32",
+     "seconds": 332
+    },
+    {
+     "name": "walking with extra steps",
+     "counts": "1-2 / 1-2-3",
+     "description": "right-left, then right-left-right; repeat with left-right, then left-right-left; arms held at chest level",
+     "t": "7:56",
+     "seconds": 476
+    },
+    {
+     "name": "parting",
+     "counts": "1-2-3-4",
+     "description": "4 steps in a small circle; partners move away from each other",
+     "t": "9:11",
+     "seconds": 551
+    }
+   ],
+   "cues": [
+    "go big on this",
+    "test the floor"
+   ],
+   "images": [
+    "think the macarena of the 1940s"
+   ],
+   "teacher_style": "The instructors teach with a warm, humorous conversational style, often joking together and sharing historical context. They break down each phrase step by step while encouraging a relaxed, fun approach.",
+   "distinctive_method": "Blending historical costume context and casual humor directly into the dance breakdown",
+   "what_works": [
+    "clear verbal explanation alongside demonstration",
+    "adjusting step sizes for small spaces"
+   ],
+   "what_hinders": [
+    "occasional conversational tangents during counts"
+   ],
+   "evidence": [
+    {
+     "start_s": 431,
+     "end_s": 438,
+     "topic": "movement",
+     "observation": "Instructors demonstrate four walking steps forward with shoulder movement",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight transfer details",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.94,
+    "from_s": 160,
+    "to_s": 640,
+    "asked_on": "2026-12-14",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "6fgKn3SbCYQ",
@@ -360,6 +506,6 @@
   "polished": false,
   "file": "episodes/the-lambeth-walk.json"
  },
- "fingerprint": "a169d793e27c528d",
- "updated": "2026-12-12"
+ "fingerprint": "f7d3f3685cd799a4",
+ "updated": "2026-12-14"
 }

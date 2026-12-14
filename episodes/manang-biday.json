@@ -2,7 +2,7 @@
  "slug": "manang-biday",
  "name": "Manang Biday",
  "pack_version": "e2",
- "built_at": "2026-12-13T02:48:15Z",
+ "built_at": "2026-12-14T02:34:07Z",
  "researched_at": "2026-12-13T01:34:42Z",
  "qc_score": 7.65,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Manang Biday. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (YAmAKpqQHmQ)",
      "Title card: Manang Biday · Philippines · Traditional"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Watch for Handkerchief drop."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (YAmAKpqQHmQ)",
      "Captions name each signature move as it appears",
      "Formation: Danced in partnership or dialogue representing a suitor outside a window and a maiden in a garden"
     ],
@@ -695,7 +695,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "YAmAKpqQHmQ",
+   "checked_by_vision_model": true,
+   "title": "Creative Folkdance- Manang Biday"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -730,8 +734,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "294 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 294,
+  "source": "302 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 302,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -741,17 +745,17 @@
   ],
   "cues": [
    "1-2-3",
-   "1-2-3-4",
    "1 2 3 4",
-   "hop back",
-   "1 2 3 4 5 6",
+   "1-2-3-4",
    "let's go",
-   "putar",
    "1-2-3-4-5-6-7-8",
-   "5-6-7-8",
+   "putar",
+   "hop back",
    "un dos tres",
-   "hajmo zajedno",
-   "don't forget to breathe"
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step together step",
+   "hajmo zajedno"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -771,7 +775,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -789,6 +792,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "be8e197dfe3817584a491dc268866ef616e82193fb50b886b1aad192f3f918ef",
- "hero_checked": null
+ "input_fingerprint": "425c6cb54d25ae71ded246f43c43944db39b4db9390616eeff58750ad9346fda",
+ "hero_checked": "pass"
 }

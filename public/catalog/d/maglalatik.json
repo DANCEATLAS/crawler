@@ -100,6 +100,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "FECDkad53h8",
+    "title": "MAGLALATIK - All figures Dance Tutorial",
+    "channel": "markee choi",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.25,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "qtsbVWl6SWY",
     "title": "Maglalatik Basic Steps 🥥",
     "channel": "Ervie Abina",
@@ -475,82 +486,141 @@
    "url": "https://www.youtube.com/watch?v=qtsbVWl6SWY",
    "title": "Maglalatik Basic Steps 🥥",
    "channel": "Ervie Abina",
-   "analysed_on": "2026-11-07",
+   "analysed_on": "2026-12-14",
    "level": "beginner",
    "language": "en",
    "parts": [
     {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Title card showing Basic Steps of Maglalatik"
-    },
-    {
-     "t": "0:03",
-     "seconds": 3,
-     "segment": "breakdown",
-     "note": "Demonstration of Hayon-hayon step"
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "full_demo",
+     "note": "Hayon-hayon step demonstration"
     },
     {
      "t": "0:12",
      "seconds": 12,
-     "segment": "breakdown",
-     "note": "Demonstration of Jump step"
+     "segment": "full_demo",
+     "note": "Jump step demonstration"
     },
     {
      "t": "0:26",
      "seconds": 26,
-     "segment": "breakdown",
-     "note": "Demonstration of Clockwise step"
+     "segment": "full_demo",
+     "note": "Clockwise step demonstration"
     },
     {
      "t": "0:35",
      "seconds": 35,
-     "segment": "breakdown",
-     "note": "Demonstration of Counter-clockwise step"
+     "segment": "full_demo",
+     "note": "Counter-clockwise step demonstration"
     },
     {
      "t": "0:49",
      "seconds": 49,
-     "segment": "breakdown",
-     "note": "Demonstration of Close Step"
+     "segment": "full_demo",
+     "note": "Close step demonstration"
     },
     {
      "t": "0:56",
      "seconds": 56,
-     "segment": "breakdown",
-     "note": "Demonstration of Waltz Step"
+     "segment": "full_demo",
+     "note": "Waltz step demonstration"
     }
    ],
    "steps": [
     {
-     "name": "Hayon-hayon"
+     "name": "Hayon-hayon",
+     "description": "Basic arm and body movement with coconut shells"
     },
     {
-     "name": "Jump"
+     "name": "Jump",
+     "description": "Jumping movement while striking shells"
     },
     {
-     "name": "Clockwise"
+     "name": "Clockwise",
+     "description": "Moving in a clockwise direction"
     },
     {
-     "name": "Counter-clockwise"
+     "name": "Counter-clockwise",
+     "description": "Moving in a counter-clockwise direction"
     },
     {
-     "name": "Close Step"
+     "name": "Close Step",
+     "description": "Stepping and closing feet together"
     },
     {
-     "name": "Waltz Step"
+     "name": "Waltz Step",
+     "description": "Waltz step variation with coconut shells"
     }
    ],
-   "teacher_style": "The instructor demonstrates basic Maglalatik steps outdoors with text overlays for each step name. She performs each dance movement cleanly with coconut shell props while music plays.",
+   "teacher_style": "The instructor demonstrates basic steps of the dance sequentially to music without verbal instruction. On-screen text labels each step while the dancer performs them outdoors.",
+   "distinctive_method": "Silent demonstration format relying solely on text titles for step identification without spoken instruction or breakdown.",
    "what_works": [
-    "Clear text overlays identifying each step name"
+    "Clear on-screen text labels for each step"
    ],
    "what_hinders": [
-    "No spoken instructions or verbal breakdowns",
-    "Lack of counting or slow practice"
+    "No verbal explanation or breakdown of footwork",
+    "No counting or slow demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 12,
+     "topic": "movement",
+     "observation": "Dancer performs alternating arm movements with coconut shells attached to body and hands",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to camera angle and distance",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 12,
+     "end_s": 26,
+     "topic": "movement",
+     "observation": "Dancer performs jumping movements while striking coconut shells",
+     "viewpoint": "front",
+     "cannot_infer": "lower body foot placement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 26,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "Dancer travels in a circle clockwise while striking shells",
+     "viewpoint": "front",
+     "cannot_infer": "step pattern on the ground",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 35,
+     "end_s": 49,
+     "topic": "movement",
+     "observation": "Dancer travels in a circle counter-clockwise while striking shells",
+     "viewpoint": "front",
+     "cannot_infer": "step pattern on the ground",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 49,
+     "end_s": 56,
+     "topic": "movement",
+     "observation": "Dancer performs a close step movement",
+     "viewpoint": "front",
+     "cannot_infer": "weight transfer specifics",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 56,
+     "end_s": 76,
+     "topic": "movement",
+     "observation": "Dancer performs a waltz step variation with arm movements",
+     "viewpoint": "front",
+     "cannot_infer": "detailed footwork sequence",
+     "verification": "model_candidate"
+    }
    ],
    "seen": {
+    "from_s": 0,
+    "to_s": 480,
     "checked_by_a_person": false
    }
   }
@@ -610,6 +680,6 @@
   "polished": false,
   "file": "episodes/maglalatik.json"
  },
- "fingerprint": "e2b25375b60ecefb",
- "updated": "2026-12-13"
+ "fingerprint": "5bb5ec3886bf760b",
+ "updated": "2026-12-14"
 }

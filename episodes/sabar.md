@@ -1,6 +1,6 @@
 # Sabar — episode pack
 
-*Status: draft · built 2026-12-13 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand facing the drummers to establish the connection
 NARRATION: Listen for the 'bakk' (rhythmic phrase) to initiate movement
-NARRATION: Count it: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars.
+NARRATION: Count it: 5-6-7-go.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.
+NARRATION: Count: 5-6-7-go. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.
 NARRATION: Rhythm pattern: Interlocking parts between seven different drums using hand and stick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,7 +124,7 @@ NARRATION: Drill: Identify the sound of the galan stick
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-go · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute high leg extensions or jumps in sync with the stick strikes
@@ -132,7 +132,7 @@ NARRATION: Step 4: Incorporate rhythmic hip movements (sensual style)
 NARRATION: Drill: Basic weight shift to the main beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-go · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars.
+NARRATION: Count-in: 5-6-7-go.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.
+NARRATION: Count: 5-6-7-go. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.
 NARRATION: Rhythm pattern: Interlocking parts between seven different drums using hand and stick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,7 +195,7 @@ NARRATION: Drill: Matching a simple foot strike to a drum accent
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-go · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack
@@ -203,7 +203,7 @@ NARRATION: Drill: Introduction to hip rotations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-go · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -222,7 +222,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars.
+NARRATION: Count-in: 5-6-7-go.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Soloists perform inside a community circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -253,7 +253,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.
+NARRATION: Count: 5-6-7-go. The meter is Complex, often interpreted in 12/8 or 4/4 with heavy syncopation.
 NARRATION: Rhythm pattern: Interlocking parts between seven different drums using hand and stick.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -267,7 +267,7 @@ NARRATION: Drill: High leg extensions on the off-beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-go · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: High Leg Extension: A sharp, high kick or lift of the leg synchronized with a drum crack
@@ -275,7 +275,7 @@ NARRATION: Drill: Improvising to a lead drummer's solo
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 5-6-7-go · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -294,7 +294,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Focus on hand clapping and rhythmic torso swaying while seated · For children: A 'call and response' game where children mimic the drum sounds with their feet (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars.
+NARRATION: Count-in: 5-6-7-go.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Soloists perform inside a community circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 140 bpm
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 294 tutorial(s) of the folk-circle family studied · videos studied: 294
-Counting: count the Complex, often interpreted in 12/8 or 4/4 with heavy syncopation bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 5-6-7-go
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
+Cues: 5 6 7 go; one two three four; open and close
 
 Sources (6): https://en.wikipedia.org/wiki/Sabar; https://www.wikidata.org/wiki/Q747604; https://fr.wikipedia.org/wiki/Sabar; https://es.wikipedia.org/wiki/Sabar; https://de.wikipedia.org/wiki/Sabar_(Trommel); https://it.wikipedia.org/wiki/Sabar

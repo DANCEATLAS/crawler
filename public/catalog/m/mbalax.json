@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 3,
   "one_witness": 12,
-  "missing": 17
+  "missing": 14
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Mbalax",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -148,10 +152,36 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Ismaël Lô",
+     "musicbrainz": "3a4de95b-22f9-4325-afd6-c4d648befcba",
+     "made_a_work_filed_under_the_style": true
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Iso",
+     "by": "Ismaël Lô",
+     "year": "1994",
+     "wikidata": "Q6085218",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "one witness",
@@ -216,5 +246,5 @@
   "the_tradition_is_named": "Senegal, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-14"
 }

@@ -1,8 +1,8 @@
 # Fanga — episode pack
 
-*Status: draft · built 2026-12-13 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A cultural historian and dancer who emphasizes the symbolic weight of every gesture.
@@ -78,7 +78,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Invocation gesture to the sky
 NARRATION: Invocation gesture to the earth
-NARRATION: Count it: .
+NARRATION: Count it: call-and-response.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: call-and-response.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -116,9 +116,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Invocation gesture to the sky
 NARRATION: Step 2: Invocation gesture to the earth
 NARRATION: Drill: Practice saying 'Alafia' (welcome)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: call-and-response · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic greeting movement
@@ -126,6 +127,7 @@ NARRATION: Step 4: Vocal response 'Alafia' or 'Ashe'
 NARRATION: Drill: Practice saying 'Ashe' (so be it)
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: call-and-response · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -136,14 +138,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: having trouble with the second song line
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the invocation gestures to the earth and sky while seated, focusing on arm extension and torso alignment. · For children: A 'follow the leader' game where children mimic the invocation gestures and shout 'Alafia!'
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the invocation gestures to the earth and sky while seated, focusing on arm extension and torso alignment. · For children: A 'follow the leader' game where children mimic the invocation gestures and shout 'Alafia!' (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: call-and-response.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -172,7 +174,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: call-and-response.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -183,9 +185,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Invocation gesture to the sky
 NARRATION: Step 2: Invocation gesture to the earth
 NARRATION: Drill: Reach to the sky in a controlled, ceremonial motion
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: call-and-response · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rhythmic greeting movement
@@ -196,6 +199,7 @@ NARRATION: Drill: Reach to the earth to acknowledge the ground
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: call-and-response · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -206,14 +210,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: having trouble with the second song line
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the invocation gestures to the earth and sky while seated, focusing on arm extension and torso alignment. · For children: A 'follow the leader' game where children mimic the invocation gestures and shout 'Alafia!'
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the invocation gestures to the earth and sky while seated, focusing on arm extension and torso alignment. · For children: A 'follow the leader' game where children mimic the invocation gestures and shout 'Alafia!' (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: call-and-response.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -242,7 +246,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: call-and-response.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -253,9 +257,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Rhythmic greeting movement
 NARRATION: Step 2: Vocal response 'Alafia' or 'Ashe'
 NARRATION: Drill: Step in time with the Fanga drum rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: call-and-response · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Invocation to the Earth: A symbolic gesture directed toward the ground as part of the opening ceremony.
@@ -264,6 +269,7 @@ NARRATION: Drill: Combine gestures with the vocal call and response
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: call-and-response · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -274,14 +280,14 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: having trouble with the second song line
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the invocation gestures to the earth and sky while seated, focusing on arm extension and torso alignment. · For children: A 'follow the leader' game where children mimic the invocation gestures and shout 'Alafia!'
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the invocation gestures to the earth and sky while seated, focusing on arm extension and torso alignment. · For children: A 'follow the leader' game where children mimic the invocation gestures and shout 'Alafia!' (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: call-and-response.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -320,9 +326,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 294 tutorial(s) of the folk-circle family studied · videos studied: 294
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: call-and-response
+Demonstration: tempo progression: slow → full
+Cues: funga alafia ashe ashe; kambo e lei kambo ashe ashe; you sing
+Common mistakes the studied teachers name: having trouble with the second song line
 
 Sources (2): https://en.wikipedia.org/wiki/Fanga_(dance); https://www.wikidata.org/wiki/Q5433812

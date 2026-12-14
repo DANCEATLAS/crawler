@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gadhika",
  "name": "Gadhika",
- "state": "listed",
+ "state": "story_ready_teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IN"
@@ -12,11 +12,13 @@
   "name": "Gadhika",
   "country": "India",
   "country_code": "IN",
+  "flag_emoji": "🇮🇳",
   "region": "Kerala (Adiya)",
+  "family": "ritual-sacred",
   "era": "Traditional (tribal healing ritual)",
-  "tagline": "Adiya healing ritual to appease angry gods",
-  "profile": "Gadhika (also Gaddika) is a ritual art of the Adiya (Adiyor) scheduled-tribe community of Wayanad district, Kerala, performed to cure disease and ward off misfortune and the evil eye (Wikipedia; Kerala Tourism). The tribe believes that sickness arises from divine displeasure, so the chief priest (Gaddikakaran/Moopan), dressed in red, invokes Lord Shiva, after which deities such as Chamundi, Maniamma, Malamkali and Karimkali are believed to arrive (Kerala Tourism). The dialect blends Kannada and Tulu; it has two forms - public Naattu Gadhika and ritualistic Pooja Gadhika (the latter performed to cure illness or for the safe delivery of a child) - accompanied by wind instruments and drums, often in the Malayalam month of Mithunam (June-July) (Wikipedia; Kerala Tourism).",
-  "insight": "Under the leadership of the Adiya Mooppan and politician P. K. Kalan, Gadhika - once purely ritual - was brought to public platforms inside and outside Kerala without losing its artistic values, and the Kerala Scheduled Tribes Development Department's tribal art fair is named 'Gadhika' in its honour (Wikipedia).",
+  "tagline": "A tribal healing ritual of the Adiya people in Wayanad, Kerala.",
+  "profile": "Gadhika is a ritual art of the Adiya people of Wayanad, Kerala, performed to address illness and misfortune through the invocation of deities. The ritual, led by a chief priest known as the Gaddikakaran, involves singing praises to gods in a blend of Kannada and Tulu. While traditionally a private healing ceremony, the art form was adapted for public stages by tribal leader P.K. Kalan. It remains a living tradition, with the Kerala government hosting annual tribal art fairs under the name 'Gadhika'.",
+  "insight": "In the Malayalam month of Mithunam, the Adiya people of Wayanad perform Gadhika, a ritual where the Gaddikakaran dances in high energy to appease deities like Chuvani, Siddappan, and Malakari.",
   "aliases": [
    "Gaddika",
    "Naattu Gadhika",
@@ -31,17 +33,42 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Gadhika",
-   "https://www.keralatourism.org/kerala-article/2023/gadhika-tribal-dance-wayanad/1334"
+   "https://www.keralatourism.org/kerala-article/2023/gadhika-tribal-dance-wayanad/1334",
+   "https://www.wikidata.org/wiki/Q65323320"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Gadhika",
+  "wikidata_qid": "Q65323320",
   "unesco": false,
   "hero_video_youtube_id": "vJOcwYHDsWE",
   "lat": 11.6854,
   "lng": 76.132,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.7,
+  "last_researched_at": "2026-12-14T01:44:24Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Gadhika, also known as Gaddika, is a traditional ritual art form practiced by the Adiya (or Adiyor) community, a scheduled tribe residing in the Wayanad district of Kerala, India. The practice is deeply rooted in the community's belief system, which attributes sickness, suffering, and misfortune to divine displeasure or the influence of evil eyes and ghosts. The ritual serves as a mechanism for healing and restoring balance, often involving the invocation of deities such as Chuvani, Siddappan, and Malakari. The ceremony is conducted under the guidance of a chief priest, the Gaddikakaran, who leads the proceedings through song and movement.\n\nThe tradition exists in two primary forms: Pooja Gadhika and Nattu Gadhika. Pooja Gadhika is the strictly ritualistic variant, performed for specific needs such as curing disease or ensuring the safe delivery of a child. Nattu Gadhika, by contrast, is a public-facing performance that occurs annually for the general well-being of the community. During these events, the Gaddikakaran interacts with the public, listening to their grievances and offering blessings. The ritual language is a distinct blend of Kannada and Tulu, reflecting the linguistic heritage of the Adiya people.\n\nThe performance space is prepared with specific symbolic items, including a 'muram' (a traditional palm-leaf kitchen tool) and a long bamboo cane. The ritual begins with an offering of money and a formal request for permission from Lord Shiva. Throughout the ceremony, the Gaddikakaran engages in high-energy dancing while singing praises to the deities. The music is provided by traditional instruments, though the specific types are not detailed in the sources.\n\nIn the late 20th century, the art form underwent a significant transition. P.K. Kalan, a prominent Adiyor Mooppan (tribal chief) and politician, led efforts to present Gadhika on public platforms both within and outside Kerala. This shift allowed the art to be appreciated for its aesthetic and cultural value without abandoning its ritualistic core. Today, the Kerala Department of Scheduled Tribes Development honors this tradition by naming its state-wide tribal art fairs 'Gadhika', ensuring the practice remains a visible and living part of the region's cultural landscape.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Gaddhika_tribal_dance_Adiya_kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Gaddhika_tribal_dance_Adiya_kerala.jpg/1280px-Gaddhika_tribal_dance_Adiya_kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4096,
+    "height": 2304,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "attribution": "Vijayanrajapuram / Wikimedia Commons / CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaddhika_tribal_dance_Adiya_kerala.jpg",
+    "description": "Gaddhika Tribal Dance"
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Pooja Gadhika is described as a purely ritualistic form performed for healing and spiritual intervention.",
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:qc_replaced",
   "hero_qc": {
    "verdict": "pass",
@@ -56,52 +83,140 @@
    "vattakkali"
   ]
  },
- "performances": [
-  {
-   "youtube_id": "vJOcwYHDsWE",
-   "url": "https://www.youtube.com/watch?v=vJOcwYHDsWE",
-   "analysed_on": "2026-11-27",
-   "observation": {
-    "setting": "outdoor courtyard at night with dirt floor, near a simple dwelling and trees",
-    "dancers": "group of older women and men, mixed group with musicians and observers standing in the background",
-    "formation_and_space": "circle formation moving in a counterclockwise direction around a central ritual arrangement on the ground",
-    "posture": "slightly bent forward from the waist with soft, flexed knees",
-    "footwork": "stepping rhythmically on the beat, moving side-to-side and pivoting in a circle",
-    "arms_and_hands": "holding hands in a circle initially, later some dancers hold long wooden walking sticks or sway arms",
-    "hips_and_torso": "minimal isolated movements, torso maintains a slight forward inclination with gentle bouncing on the beat",
-    "partnering": "hand-in-hand circle formation with no lead-and-follow partnering",
-    "levels_jumps_turns": "low level with frequent bending of the knees towards the ground, circular turns while maintaining circle formation",
-    "costume_and_props": "women wear brightly colored saris with red head coverings and scarves; some hold walking sticks; background men wear white dhotis and red shawls",
-    "cannot_infer": "fast footwork and exact weight transfer are obscured by low video resolution and lighting",
-    "music_heard": {
-     "instruments": [
-      "drums",
-      "wind instruments"
-     ],
-     "vocals": "chorus",
-     "tempo_feel": "moderate",
-     "meter_feel": "duple"
-    },
-    "signature_moments": [
-     {
-      "start_s": 15,
-      "end_s": 25,
-      "what": "dancers in a circle bend low toward the center while holding hands, then rise and pivot around"
-     },
-     {
-      "start_s": 42,
-      "end_s": 52,
-      "what": "dancers holding wooden sticks lean forward and sweep the sticks low near the ground while stepping in a circle"
-     }
-    ]
+ "profile": {
+  "sections": {
+   "origins_and_history": "Gadhika originated as a magical healing ritual among the Adiya tribe in Wayanad, Kerala. It was historically performed to cure illness and remove evil influences. Under the leadership of P.K. Kalan, the art form expanded from private ritual to public performance.",
+   "how_it_is_danced": "The Gaddikakaran, or chief priest, performs high-energy dancing while singing praises to the gods. The ritual space is marked by a muram and a bamboo cane. Specific footwork and posture are not described in sources.",
+   "music_and_instruments": "The ritual is accompanied by musical instruments, though specific types are not named. The vocal component consists of songs in a mixture of Kannada and Tulu languages.",
+   "costume_and_setting": "The ritual requires rice, coconut, and finger millet. A muram (palm leaf tool) and a long bamboo cane are placed in the ritual space. The Gaddikakaran is described as being dressed in red.",
+   "occasions_and_meaning": "Gadhika is performed to cure disease, ward off miseries, remove ghosts, and ensure the safe delivery of children. It is held annually during the Malayalam month of Mithunam (June/July).",
+   "notable_figures": "P.K. Kalan, an Adiyor Mooppan and politician, and P.K. Karian, an artist who used the form for social reform.",
+   "regional_variants": "Pooja Gadhika (ritualistic) and Nattu Gadhika (public performance).",
+   "lineage": "The tradition is maintained by the Adiya tribe of Wayanad."
+  },
+  "claims": [
+   {
+    "text": "Gadhika is a tribal art form of the Adiya or Adiyor tribe in Wayanad district, Kerala.",
+    "source": "https://en.wikipedia.org/wiki/Gadhika"
    },
-   "seen": {
-    "from_s": 0,
-    "to_s": 300,
-    "checked_by_a_person": false
+   {
+    "text": "The ritual is performed to cure disease and ward off evil.",
+    "source": "https://en.wikipedia.org/wiki/Gadhika"
+   },
+   {
+    "text": "There are two forms: Pooja Gadhika (ritual) and Nattu Gadhika (public).",
+    "source": "https://en.wikipedia.org/wiki/Gadhika"
+   },
+   {
+    "text": "The ritual is held annually in the month of Mithunam.",
+    "source": "https://en.wikipedia.org/wiki/Gadhika"
+   },
+   {
+    "text": "The Gaddikakaran dances with high energy during the ritual.",
+    "source": "https://en.wikipedia.org/wiki/Gadhika"
+   },
+   {
+    "text": "P.K. Kalan brought the ritual to public platforms.",
+    "source": "https://en.wikipedia.org/wiki/Gadhika"
    }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Gaddhika tribal dance Adiya kerala.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Gaddhika_tribal_dance_Adiya_kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Gaddhika_tribal_dance_Adiya_kerala.jpg/1280px-Gaddhika_tribal_dance_Adiya_kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 4096,
+    "height": 2304,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vijayanrajapuram",
+    "description": "Gaddhika Tribal Dance",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaddhika_tribal_dance_Adiya_kerala.jpg",
+    "attribution": "Vijayanrajapuram / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "gaps": [
+   "Specific musical instrument names",
+   "Detailed movement vocabulary",
+   "Specific posture and footwork techniques"
+  ],
+  "confidence": 1.0,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "not described in sources",
+   "instruments": [
+    "musical instruments"
+   ],
+   "vocal_style": "singing the praises of each of their gods",
+   "musical_form": "not described in sources",
+   "mood_keywords": [
+    "ritualistic",
+    "high-energy"
+   ],
+   "reference_recordings": [],
+   "sound_description": "The music is characterized by vocal praise of deities in a mix of Kannada and Tulu, accompanied by traditional musical instruments."
+  },
+  "episode_brief": {
+   "title_hook": "The Healing Rhythms of Wayanad",
+   "logline": "Discover the Gadhika ritual, a sacred healing tradition of the Adiya tribe that transformed from a private ceremony into a public symbol of cultural pride.",
+   "beats": [
+    "Introduction to the Adiya tribe and the Wayanad landscape.",
+    "The role of the Gaddikakaran in community healing.",
+    "The distinction between Pooja Gadhika and Nattu Gadhika.",
+    "The ritual setup: muram, bamboo, and offerings.",
+    "The linguistic blend of Kannada and Tulu in the songs.",
+    "The legacy of P.K. Kalan in public performance.",
+    "The modern role of the Kerala tribal art fair."
+   ],
+   "visual_motifs": [
+    "The muram (palm leaf tool)",
+    "Bamboo cane",
+    "Red attire of the priest"
+   ],
+   "music_cue": "Traditional percussion and vocal chanting in Kannada/Tulu."
+  },
+  "connections": [
+   {
+    "name": "Theyyam",
+    "relation": "shares_region",
+    "note": "Both are ritualistic art forms from Kerala involving the invocation of deities."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "researched_at": "2026-12-14T01:44:24Z",
+  "qc_score": 9.7
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 6,
+  "of": 6,
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
   }
- ],
- "fingerprint": "6805c41cc1272e41",
- "updated": "2026-11-27"
+ },
+ "teaching_withheld": "Pooja Gadhika is described as a purely ritualistic form performed for healing and spiritual intervention.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 7,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/gadhika.json"
+ },
+ "fingerprint": "7bb932543fb59237",
+ "updated": "2026-12-14"
 }

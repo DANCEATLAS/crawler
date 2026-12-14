@@ -378,28 +378,163 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Hallgrim Hansegård [ Frikar] | Halling [ WWW. ETOILE. APP]",
+    "url": "https://archive.org/details/hallgrim-hansegard-frikar-halling-www.-etoile.-app",
+    "year": 2015,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Video by Frikar Dance by Hallgrim Hansegârd Posted by Laurent Guidali Www.Etoile.App",
+    "source": "archive"
+   },
+   {
+    "title": "Norwegian hallingdans",
+    "url": "https://archive.org/details/youtube-AsSgANUfnQQ",
+    "year": 2008,
+    "license": "unknown (Internet Archive)",
+    "license_url": null,
+    "attribution": "Internet Archive",
+    "description": "Norwegian folk dance",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-13T01:46:52Z",
   "qc_score": 9.7
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
    }
   ],
   "via": {
    "arms": "performance",
-   "study_video": "performance"
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "oPgJJMwW48w",
+   "url": "https://www.youtube.com/watch?v=oPgJJMwW48w",
+   "title": "Discover the Ancient Art of Halling Dance: Myretrillkastet Tutorial with Hallgrim Hansegård",
+   "channel": "frikar",
+   "analysed_on": "2026-12-14",
+   "level": "intermediate",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "full_demo",
+     "note": "Full demonstration of the halling dance combination."
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the tutorial topic."
+    },
+    {
+     "t": "0:52",
+     "seconds": 52,
+     "segment": "context",
+     "note": "Historical background on myretrillen and traditional masters."
+    },
+    {
+     "t": "2:55",
+     "seconds": 175,
+     "segment": "breakdown",
+     "note": "Explanation of floor friction and shoe preparation with white tape."
+    },
+    {
+     "t": "4:13",
+     "seconds": 253,
+     "segment": "full_demo",
+     "note": "Demonstration of the Myretrillkastet sequence."
+    },
+    {
+     "t": "5:00",
+     "seconds": 300,
+     "segment": "breakdown",
+     "note": "Preparatory exercises for knee endurance, balance, and weight transfer."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Myretrillen",
+     "description": "A pirouette trick named after Niels S. Garvikmyren requiring ankle and calf control."
+    },
+    {
+     "name": "Røyskattrylle",
+     "description": "Lynx trap step involving crouching and leg extension."
+    },
+    {
+     "name": "Krøking",
+     "description": "Old bronze-age rock carving dancing move combining squats and footwork."
+    }
+   ],
+   "cues": [
+    "Try to keep my core very fixed",
+    "Try to avoid this with the hands",
+    "I take energy from the top and bring down"
+   ],
+   "images": [
+    "the human being is not made for balance, it's always trying to retain balance",
+    "like a screwdriver or the krøkketrykkar",
+    "very similar to the ice skating pirouette"
+   ],
+   "common_mistakes": [
+    "wiggling with the hands",
+    "losing balance"
+   ],
+   "safety": [
+    "prepare your knees to actually endure this"
+   ],
+   "teacher_style": "Hallgrim Hansegård teaches with a mix of historical context, storytelling, and direct physical demonstration. He breaks down movements through preparatory exercises and physical metaphors, emphasizing the principles behind traditional techniques.",
+   "distinctive_method": "Combining detailed historical folklore and origins of specific steps with practical physical conditioning exercises for joint endurance.",
+   "what_works": [
+    "Clear historical context",
+    "Demonstration of preparation exercises",
+    "Visual props like shoe tape"
+   ],
+   "what_hinders": [
+    "Lacks explicit musical counts",
+    "Fast transitions between explanation and demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Performer leaps and executes an aerial kick towards a hat on a pole in front of a white studio backdrop",
+     "viewpoint": "front, mirror unknown",
+     "cannot_infer": "exact height of the hat",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 305,
+     "end_s": 311,
+     "topic": "teaching",
+     "observation": "Teacher squats down to show white tape attached to the sole of his shoe",
+     "viewpoint": "side, mirror unknown",
+     "cannot_infer": "material of the tape",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "T-_MMSEZSs8",
@@ -450,11 +585,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 2,
+  "gaps": 1,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/halling.json"
  },
- "fingerprint": "2c25cfa50653b70d",
- "updated": "2026-12-13"
+ "fingerprint": "610b4ed0bf914c5e",
+ "updated": "2026-12-14"
 }

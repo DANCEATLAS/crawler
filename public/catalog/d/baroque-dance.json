@@ -127,7 +127,20 @@
    "soft_fail": [
     "hd"
    ]
-  }
+  },
+  "tutorials": [
+   {
+    "youtube_id": "4pTo1WZucZQ",
+    "title": "The Bourée Achille part 1 - Baroque dance class",
+    "channel": "Les Jardins Chorégraphiques",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   }
+  ]
  },
  "profile": {
   "sections": {
@@ -550,6 +563,97 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "ikcVm3Fmot0",
+   "url": "https://www.youtube.com/watch?v=ikcVm3Fmot0",
+   "title": "La Bourée d'Achille partie 1 - Cours de danse baroque",
+   "channel": "Les Jardins Chorégraphiques",
+   "analysed_on": "2026-12-14",
+   "level": "intermediate",
+   "language": "fr",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "intro",
+     "note": "Two instructors introduce themselves and explain that they will face backward so viewers can follow along in the same direction."
+    },
+    {
+     "t": "0:46",
+     "seconds": 46,
+     "segment": "context",
+     "note": "Title slide and page 1 of the notation for La Bourée d'Achille."
+    },
+    {
+     "t": "0:55",
+     "seconds": 55,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of steps for page 1."
+    },
+    {
+     "t": "1:46",
+     "seconds": 106,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of steps for page 2."
+    },
+    {
+     "t": "2:19",
+     "seconds": 139,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of steps for page 3."
+    },
+    {
+     "t": "2:50",
+     "seconds": 170,
+     "segment": "music_practice",
+     "note": "Full dance practice to music with the instructors facing away from the camera."
+    }
+   ],
+   "steps": [
+    {
+     "name": "bourée",
+     "counts": "1-2-3-4",
+     "description": "Fluid stepping movement."
+    },
+    {
+     "name": "pas coupé",
+     "counts": "1-2",
+     "description": "Cutting step executed while separating or traveling."
+    }
+   ],
+   "cues": [
+    "1 2 3 4",
+    "bourée",
+    "pas coupé",
+    "c'est ici qu'on se sépare"
+   ],
+   "teacher_style": "The instructor guides students through historic baroque dance notation by demonstrating steps facing away from the camera and matching movements to a musical score. She methodically breaks down each section page by page while providing verbal counts and step names.",
+   "distinctive_method": "Integrating historical dance notation graphics on screen directly alongside live demonstration by instructors facing away from the camera.",
+   "what_works": [
+    "Instructors face away from the camera, mirroring viewer orientation.",
+    "Historical notation diagrams are shown on screen to correlate with steps."
+   ],
+   "what_hinders": [
+    "No slow-motion breakdown of footwork is provided initially."
+   ],
+   "evidence": [
+    {
+     "start_s": 55,
+     "end_s": 115,
+     "topic": "movement",
+     "observation": "Instructors hold hands and demonstrate bourée steps facing away from the camera while a notation diagram is displayed on the left.",
+     "viewpoint": "back, unmirrored",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -602,6 +706,6 @@
   "polished": false,
   "file": "episodes/baroque-dance.json"
  },
- "fingerprint": "7533d7bfeb0c1fd7",
- "updated": "2026-12-13"
+ "fingerprint": "e32c46f70e4a0060",
+ "updated": "2026-12-14"
 }

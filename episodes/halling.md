@@ -1,8 +1,8 @@
 # Halling — episode pack
 
-*Status: draft · built 2026-12-13 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An agile, grounded master dancer who combines deep respect for regional bygdedans heritage with athletic precision.
@@ -119,7 +119,7 @@ NARRATION: Step 1: Step rhythmically in 2/4 or 6/8 meter to establish impetus.
 NARRATION: Step 2: Execute kruking (hooked dancing) close to the floor.
 NARRATION: Footwork from the sources: Rhythmic step sequences individually ordered by the dancer, incorporating low hooked movements (kruking) and high leaping kicks.
 NARRATION: Drill: Practice rhythmic walking steps in time with fiddle accentuation.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -141,9 +141,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: wiggling with the hands
+NARRATION: Teachers of this dance warn against: losing balance
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -187,7 +188,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Step rhythmically in 2/4 or 6/8 meter to establish impetus.
 NARRATION: Step 2: Execute kruking (hooked dancing) close to the floor.
 NARRATION: Drill: Practice low hooked steps close to the floor.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -212,9 +213,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: wiggling with the hands
+NARRATION: Teachers of this dance warn against: losing balance
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -258,7 +260,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Perform acrobatic maneuvers such as nakkespretten or hodestift.
 NARRATION: Step 2: Leap into the air to attempt the hallingkast, kicking a target held 230-280 cm high.
 NARRATION: Drill: Practice targeted jump kicks aiming at elevated marks.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -281,9 +283,10 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: wiggling with the hands
+NARRATION: Teachers of this dance warn against: losing balance
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
@@ -325,9 +328,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 294 tutorial(s) of the folk-circle family studied · videos studied: 294
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: try to keep my core very fixed; try to avoid this with the hands; i take energy from the top and bring down
+Common mistakes the studied teachers name: wiggling with the hands; losing balance
 
 Sources (4): https://en.wikipedia.org/wiki/Halling_(dance); https://www.wikidata.org/wiki/Q1571738; https://fr.wikipedia.org/wiki/Halling_(danse); https://de.wikipedia.org/wiki/Halling

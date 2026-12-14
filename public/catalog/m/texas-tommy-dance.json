@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 1,
+  "held": 2,
   "one_witness": 12,
-  "missing": 16
+  "missing": 15
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,12 +59,13 @@
    ]
   },
   "counted": {
-   "state": "one witness",
-   "value": "teachers count it aloud to twelve",
+   "state": "held",
+   "value": "teachers count it aloud to two, four or eight",
    "witnesses": [
-    "the teacher swinginstyle, in a filmed lesson"
+    "the teacher Brisbane Balboa Swing Dance, in a filmed lesson",
+    "the teacher Syncopated City, in a filmed lesson"
    ],
-   "count": 10,
+   "count": 8,
    "say_otherwise": 1
   },
   "rhythm_cell": {
@@ -97,9 +98,16 @@
      "counts": "1-10",
      "teacher": "swinginstyle",
      "lesson": "OlVEvYT6cyc"
+    },
+    {
+     "step": "Texas Tommy Hip Catch",
+     "counts": "8-count",
+     "teacher": "Brisbane Balboa Swing Dance",
+     "lesson": "nweiOsbRbM8"
     }
    ],
    "witnesses": [
+    "the teacher Brisbane Balboa Swing Dance, in a filmed lesson",
     "the teacher Syncopated City, in a filmed lesson",
     "the teacher swinginstyle, in a filmed lesson"
    ]
@@ -213,7 +221,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -226,5 +240,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }

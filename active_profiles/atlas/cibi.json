@@ -1,13 +1,86 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Execute spatial positioning in semi-circle and leader call-and-response rhythm.",
+          "source": "https://fr.wikipedia.org/wiki/Cibi"
+        },
+        {
+          "description": "Perform upper body martial gestures: chest striking and spear handling mime.",
+          "source": "https://fr.wikipedia.org/wiki/Cibi"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group ensemble in a line or semi-circle advancing under the direction of a central leader.",
+          "source": "https://fr.wikipedia.org/wiki/Cibi"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Striking the chest; miming spear handling",
+      "difficulty": "intermediate",
+      "footwork": "Advancing steps forward; jumping in defiance",
+      "formation_and_space": "Line or semi-circle around a central leader, advancing forward toward opponents",
+      "hips_and_torso": "Chest striking and virile military torso engagement",
+      "levels_and_jumps": "Includes jumps executed as signs of defiance.",
+      "partnering": "Group ensemble operating in unison under a leader; no partner contact",
+      "posture": "Upright, virile martial posture advancing forward",
+      "signature_moves": [
+        {
+          "description": "Miming the handling of a spear in a virile military gesture.",
+          "name": "Spear Mime"
+        },
+        {
+          "description": "Striking the chest with hands as a sign of defiance and rhythm.",
+          "name": "Chest Strike"
+        },
+        {
+          "description": "Jumping upward as an aggressive signal of challenge.",
+          "name": "Defiant Leap"
+        }
+      ],
+      "tempo_feel": "Energetic and vigorous",
+      "what_to_avoid": "Avoid passive or non-committal posture; ensure gestures accurately represent martial tradition without disrespectful exaggeration."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "defiant",
+        "vigorous",
+        "triumphant",
+        "martial"
+      ],
+      "musical_form": "Leader call followed by collective group vocal response",
+      "reference_recordings": [],
+      "rhythm_pattern": "Call-and-response vocal chant with rhythmic chest striking",
+      "sound_description": "A powerful vocal chant driven by a lead caller initiating shouts that are echoed loudly by a group of performers, accented by physical chest-striking sounds.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Shouted group call-and-response chanting featuring threatening lyrics"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a line or semi-circle centered around a leader.",
+        "Listen for the leader's vocal chant call and respond in unison.",
+        "Advance forward toward the opponent or audience while chanting.",
+        "Perform military gestures: mime handling a spear.",
+        "Strike the chest rhythmically and execute defiant jumps."
+      ],
+      "formation": "Line or semi-circle around a central leader.",
+      "level_notes": "Requires high physical vigor, strong vocal projection, and coordinated spatial advancement.",
+      "rhythm": "Chanded rhythm driven by vocal calls, responses, and physical chest strikes."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "21a01ccead26329524d9b6e1956c9e3a543ba422896967351091e3caf093b127",
+  "fingerprint": "06335d9f07696b30a68c80d6a0fb7854a58a9675d16e56deee41ecbabbee1987",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +88,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +105,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact rhythmic footwork counts accompany the chest striking and forward advance during the chant? Evidence needed: Video analysis of the Fiji national rugby team executing the Cibi in official match footage."
     ]
   },
   "id": "atlas:cibi",
@@ -45,8 +117,18 @@
   ],
   "music_options": [],
   "name": "Cibi",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "8f04556e01b3d5dc",
+      "next_evidence": "Video analysis of the Fiji national rugby team executing the Cibi in official match footage.",
+      "question": "What exact rhythmic footwork counts accompany the chest striking and forward advance during the chant?",
+      "source": "https://en.wikipedia.org/wiki/Cibi",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profile footwork details are absent from text sources, requiring breakdown for interactive instruction."
+    }
+  ],
+  "research_file": "research_results/cibi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +140,12 @@
   "slug": "cibi",
   "sources": [
     "https://en.wikipedia.org/wiki/Cibi",
-    "https://digitalnz.org/records/23232325"
+    "https://www.wikidata.org/wiki/Q2384024",
+    "https://es.wikipedia.org/wiki/Cibi",
+    "https://fr.wikipedia.org/wiki/Cibi",
+    "https://pt.wikipedia.org/wiki/Cibi",
+    "https://it.wikipedia.org/wiki/Cibi_(danza)"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

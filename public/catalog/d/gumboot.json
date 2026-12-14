@@ -372,23 +372,183 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "S_WgaAU0mSI",
+   "url": "https://www.youtube.com/watch?v=S_WgaAU0mSI",
+   "title": "Gumboots class step by step",
+   "channel": "Michael Moloi",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and gumboot dance history."
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "warmup",
+     "note": "Hand and foot coordination rhythm warmup."
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "breakdown",
+     "note": "Explanation of body position, knee height, and hand posture."
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "breakdown",
+     "note": "Step 1 breakdown and practice at varying speeds."
+    },
+    {
+     "t": "4:03",
+     "seconds": 243,
+     "segment": "breakdown",
+     "note": "Step 2 breakdown and practice."
+    },
+    {
+     "t": "4:17",
+     "seconds": 257,
+     "segment": "breakdown",
+     "note": "Step 3 breakdown and practice with back view."
+    },
+    {
+     "t": "4:33",
+     "seconds": 273,
+     "segment": "slow_practice",
+     "note": "Steps 1, 2, and 3 combined."
+    },
+    {
+     "t": "5:01",
+     "seconds": 301,
+     "segment": "breakdown",
+     "note": "Step 4 breakdown."
+    },
+    {
+     "t": "5:46",
+     "seconds": 346,
+     "segment": "breakdown",
+     "note": "Step 5 breakdown."
+    },
+    {
+     "t": "6:11",
+     "seconds": 371,
+     "segment": "slow_practice",
+     "note": "Steps 4 and 5 combined."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 1",
+     "counts": "5-6-7-8",
+     "description": "Knee strikes alternating out and in."
+    },
+    {
+     "name": "Step 2",
+     "counts": "5-6-7-8",
+     "description": "Double knee strikes with arm movements."
+    },
+    {
+     "name": "Step 3",
+     "counts": "5-6-7-8",
+     "description": "Ankle crosses."
+    },
+    {
+     "name": "Step 4",
+     "counts": "5-6-7-8",
+     "description": "Side reaches and strikes."
+    },
+    {
+     "name": "Step 5",
+     "counts": "5-6-7-8",
+     "description": "Alternating side boot slaps in squat position."
+    }
+   ],
+   "cues": [
+    "hosaka",
+    "double double",
+    "and out and out and in and in"
+   ],
+   "images": [
+    "It's like riding a horse"
+   ],
+   "safety": [
+    "Protecting your knees and your back"
+   ],
+   "teacher_style": "The teacher structures the lesson progressively, introducing warm-up patterns before teaching numbered steps step-by-step. He alternates between facing front and back, demonstrating at slow and fast tempos while maintaining an enthusiastic and encouraging demeanor.",
+   "distinctive_method": "Breaking down each step with explicit posture rules before combining them into longer sequences.",
+   "what_works": [
+    "Clear progression from slow to fast tempo",
+    "Frequent demonstration from both front and back views"
+   ],
+   "what_hinders": [
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of a projection screen welcoming students.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 34,
+     "end_s": 54,
+     "topic": "movement",
+     "observation": "Teacher demonstrates hand clapping rhythm warmup pattern.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 321,
+     "end_s": 329,
+     "topic": "movement",
+     "observation": "Teacher demonstrates squat body position from the side.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 347,
+     "end_s": 358,
+     "topic": "movement",
+     "observation": "Teacher demonstrates Step 1 alternating leg lifts and strikes.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight transfer specifics",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -398,6 +558,6 @@
   "polished": false,
   "file": "episodes/gumboot.json"
  },
- "fingerprint": "6654c79dbdbc32da",
- "updated": "2026-12-13"
+ "fingerprint": "9f8aa9c3681d0c5a",
+ "updated": "2026-12-14"
 }

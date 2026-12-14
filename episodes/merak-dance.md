@@ -1,6 +1,6 @@
 # Merak dance — episode pack
 
-*Status: draft · built 2026-12-13 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 8.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed reference footage; the how-it-is-danced section; the music & instruments section; teaching steps written out; what to avoid / common mistakes
 
@@ -293,7 +293,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8 and 1-2-3-4-5-6-7-8
 Demonstration: views used by most teachers: front, back; tempo progression: full
 Cues: dilakukan 1 kali gong; bergeser ke kiri 1 gong ke kanan 1 gong; dilakukan sebanyak 2 kali gong; dilakukan ke kiri dan ke kanan dengan posisi badan doyong; dilakukan ke arah kanan dan ke kiri

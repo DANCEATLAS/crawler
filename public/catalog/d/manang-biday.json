@@ -29,6 +29,37 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Manang_Biday",
   "wikidata_qid": "Q6746898",
   "unesco": false,
+  "hero_video_youtube_id": "YAmAKpqQHmQ",
+  "video_stack": [
+   {
+    "youtube_id": "YAmAKpqQHmQ",
+    "role": "hero",
+    "title": "Creative Folkdance- Manang Biday",
+    "channel": "Carla Joy",
+    "hd": true
+   },
+   {
+    "youtube_id": "Nc2cLyZmEJA",
+    "role": "rendition",
+    "title": "Manang Biday | Ilocano Folk Song | robie317",
+    "channel": "robie317",
+    "hd": true
+   },
+   {
+    "youtube_id": "N8kkkSsUxXI",
+    "role": "rendition",
+    "title": "It's Showtime: Dancing in Tandem Grand Champion Maribel and Aldrin's winning piece",
+    "channel": "ABS-CBN Entertainment",
+    "hd": true
+   },
+   {
+    "youtube_id": "mHu1rOLgQ0M",
+    "role": "rendition",
+    "title": "PHILIPPINE FOLK DANCE // MANANG BIDAY // GROUP 1 // P.E PERFORMANCE",
+    "channel": "Angelina Effifany Cruz",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -49,7 +80,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T01:54:39Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -205,36 +242,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 11,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -245,28 +258,84 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "YAmAKpqQHmQ",
+   "url": "https://www.youtube.com/watch?v=YAmAKpqQHmQ",
+   "analysed_on": "2026-12-14",
+   "observation": {
+    "setting": "indoor room with traditional woven walls and a wooden door/window backdrop",
+    "dancers": "one female solo dancer",
+    "formation_and_space": "solo dancer moving in place and turning on a wooden floor",
+    "posture": "upright torso, soft knees, weight shifting between feet",
+    "footwork": "pointing, sliding, leaping, brushing, and stamping steps on the beat; barefoot",
+    "arms_and_hands": "holding skirt sides, lateral arm positions, gesturing with wrist turns (kumintang)",
+    "hips_and_torso": "minimal torso isolation, gentle swaying with steps",
+    "partnering": "none",
+    "levels_jumps_turns": "low jumps, turns and pivots, standing level throughout",
+    "costume_and_props": "light green sheer-sleeved top, peach-colored long skirt with green/white striped hem, green headband; no props held",
+    "cannot_infer": "exact foot weight distribution and subtle ankle articulations due to video compression and framing",
+    "music_heard": {
+     "instruments": [
+      "string instrument",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 14,
+      "what": "pointing foot forward while holding skirt sides and smiling"
+     },
+     {
+      "start_s": 46,
+      "end_s": 56,
+      "what": "kumintang hand gesture with graceful wrist turns while stepping"
+     },
+     {
+      "start_s": 57,
+      "end_s": 66,
+      "what": "hayon-hayon arm movement placing one forearm in front and one behind the waist"
+     },
+     {
+      "start_s": 198,
+      "end_s": 210,
+      "what": "sarok movement pointing foot across and dipping with arms curved"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 14,
+  "gaps": 13,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/manang-biday.json"
  },
- "fingerprint": "d48f19c7ec61ae0e",
- "updated": "2026-12-13"
+ "fingerprint": "64a2291e88ee82e8",
+ "updated": "2026-12-14"
 }

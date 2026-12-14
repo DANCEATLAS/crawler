@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "gumboot-dance",
  "name": "Gumboot dance",
- "state": "active_ready",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "ZA"
@@ -318,147 +318,24 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 15,
+  "have": 13,
   "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
   "via": {
-   "footwork_counts": "lesson",
    "posture": "performance",
-   "rhythm": "lesson",
-   "mistakes": "lesson",
-   "study_video": "lesson"
+   "rhythm": "performance",
+   "study_video": "performance"
   }
  },
- "lessons": [
-  {
-   "youtube_id": "S_WgaAU0mSI",
-   "url": "https://www.youtube.com/watch?v=S_WgaAU0mSI",
-   "title": "Gumboots class step by step",
-   "channel": "Michael Moloi",
-   "analysed_on": "2026-11-03",
-   "level": "beginner",
-   "language": "English",
-   "counting_scheme": "5-6-7-8",
-   "parts": [
-    {
-     "t": "0:00",
-     "seconds": 0,
-     "segment": "intro",
-     "note": "Michael introduces himself and the history of gumboot dance."
-    },
-    {
-     "t": "0:25",
-     "seconds": 25,
-     "segment": "warmup",
-     "note": "Warm up coordination exercise combining hand claps and rhythm."
-    },
-    {
-     "t": "3:18",
-     "seconds": 198,
-     "segment": "context",
-     "note": "Explains body posture, protecting knees and back, and knee height."
-    },
-    {
-     "t": "3:46",
-     "seconds": 226,
-     "segment": "breakdown",
-     "note": "Breaks down step number 1 slowly with hand and foot coordination."
-    },
-    {
-     "t": "4:04",
-     "seconds": 244,
-     "segment": "breakdown",
-     "note": "Breaks down step number 2 (doubles)."
-    },
-    {
-     "t": "4:17",
-     "seconds": 257,
-     "segment": "breakdown",
-     "note": "Breaks down step number 3 (and cross and cross)."
-    },
-    {
-     "t": "4:33",
-     "seconds": 273,
-     "segment": "slow_practice",
-     "note": "Practices steps 1, 2, and 3 together slowly from the back."
-    },
-    {
-     "t": "5:01",
-     "seconds": 301,
-     "segment": "breakdown",
-     "note": "Breaks down step number 4."
-    },
-    {
-     "t": "5:46",
-     "seconds": 346,
-     "segment": "breakdown",
-     "note": "Breaks down step number 5."
-    },
-    {
-     "t": "6:16",
-     "seconds": 376,
-     "segment": "slow_practice",
-     "note": "Practices steps 4 and 5 together slowly."
-    },
-    {
-     "t": "6:57",
-     "seconds": 417,
-     "segment": "slow_practice",
-     "note": "Practices steps 1, 2, 3, 4, and 5 together slowly from the back."
-    }
-   ],
-   "steps": [
-    {
-     "name": "Step 1",
-     "counts": "and-out and-out and-in and-in",
-     "description": "Stepping out and hitting boots with hands in sequence."
-    },
-    {
-     "name": "Step 2",
-     "counts": "doubles doubles",
-     "description": "Double hits on right and left."
-    },
-    {
-     "name": "Step 3",
-     "counts": "and-cross and-cross",
-     "description": "Cross body hitting of the boots."
-    },
-    {
-     "name": "Step 4",
-     "counts": "1-2-3 left-2-3",
-     "description": "Traveling side step pattern hitting boots."
-    },
-    {
-     "name": "Step 5",
-     "counts": "right slap left slap",
-     "description": "Slapping boots across the body alternating sides."
-    }
-   ],
-   "cues": [
-    "and out and out and in and in",
-    "double double",
-    "and cross and cross",
-    "right slap left slap"
-   ],
-   "images": [
-    "It's like riding a horse",
-    "protecting your knees and your back so you're in a spring"
-   ],
-   "safety": [
-    "Your body position needs to be here protecting your knees and your back so you're in a spring."
-   ],
-   "teacher_style": "Michael Moloi guides students through traditional gumboot dance with energetic encouragement and structured breakdown of steps. He demonstrates each movement clearly from both front and back views while building up tempo progressively.",
-   "what_works": [
-    "Clear progressive tempo buildup from slow to fast",
-    "Showing both front and back views for learning"
-   ],
-   "what_hinders": [
-    "No mirrors or multiple students to follow along with"
-   ],
-   "seen": {
-    "checked_by_a_person": false
-   }
-  }
- ],
  "performances": [
   {
    "youtube_id": "fYYYymWvhAI",
@@ -523,6 +400,6 @@
   "polished": false,
   "file": "episodes/gumboot-dance.json"
  },
- "fingerprint": "db12e4a67229ff71",
- "updated": "2026-11-24"
+ "fingerprint": "f630c9b2233941c2",
+ "updated": "2026-12-14"
 }

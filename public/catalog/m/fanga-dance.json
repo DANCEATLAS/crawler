@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 7,
-  "missing": 22
+  "one_witness": 9,
+  "missing": 20
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -58,7 +58,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Funga Alafia song and rhythm",
+     "counts": "call-and-response",
+     "teacher": "His Hem Dance Ministry",
+     "lesson": "7jlD-AKQ9IE"
+    }
+   ],
+   "witnesses": [
+    "the teacher His Hem Dance Ministry, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -124,7 +135,16 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "You sing",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -148,5 +168,5 @@
   "the_tradition_is_named": "Liberia, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-14"
 }

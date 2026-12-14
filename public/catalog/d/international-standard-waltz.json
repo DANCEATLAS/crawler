@@ -351,13 +351,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
@@ -365,13 +361,158 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "9S0444vc8I8",
+   "url": "https://www.youtube.com/watch?v=9S0444vc8I8",
+   "title": "Waltz Basic Steps | Dance Lesson for Beginners",
+   "channel": "Egils Smagris",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction and overview of steps"
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "breakdown",
+     "note": "Box step footwork breakdown"
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "other",
+     "note": "Box step together with partner"
+    },
+    {
+     "t": "1:18",
+     "seconds": 78,
+     "segment": "breakdown",
+     "note": "Box step footwork detail"
+    },
+    {
+     "t": "1:45",
+     "seconds": 105,
+     "segment": "breakdown",
+     "note": "Turning box step to the right"
+    },
+    {
+     "t": "2:05",
+     "seconds": 125,
+     "segment": "other",
+     "note": "Turning box step with partner"
+    },
+    {
+     "t": "2:23",
+     "seconds": 143,
+     "segment": "breakdown",
+     "note": "Closed change footwork"
+    },
+    {
+     "t": "2:54",
+     "seconds": 174,
+     "segment": "other",
+     "note": "Closed change with partner"
+    },
+    {
+     "t": "3:03",
+     "seconds": 183,
+     "segment": "breakdown",
+     "note": "Natural turn and closed change"
+    },
+    {
+     "t": "3:47",
+     "seconds": 227,
+     "segment": "other",
+     "note": "Natural turn and closed change with partner"
+    },
+    {
+     "t": "4:11",
+     "seconds": 251,
+     "segment": "music_practice",
+     "note": "Full demonstration with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Box Step (Man)",
+     "counts": "1-2-3 / 1-2-3",
+     "description": "Right foot forward, left foot side, right foot close; left foot back, right foot side, left foot close; Travels forward and back",
+     "t": "0:16",
+     "seconds": 16
+    },
+    {
+     "name": "Box Step (Lady)",
+     "counts": "1-2-3 / 1-2-3",
+     "description": "Left foot back, right foot side, left foot close; right foot forward, left foot side, right foot close; Travels back and forward",
+     "t": "0:37",
+     "seconds": 37
+    },
+    {
+     "name": "Closed Change (Man)",
+     "counts": "1-2-3 / 1-2-3",
+     "description": "Right foot forward, left foot side, right foot close; left foot forward, right foot side, left foot close; Travels forward",
+     "t": "2:27",
+     "seconds": 147
+    }
+   ],
+   "cues": [
+    "1-2-3",
+    "man starts with right foot forward",
+    "lady starts with left foot back"
+   ],
+   "teacher_style": "The teacher breaks down basic waltz steps systematically, separating parts for men and women before demonstrating them together. He speaks clearly and counts aloud with steady pacing throughout each movement demonstration.",
+   "distinctive_method": "Systematically demonstrating the man's part alone, then the lady's part alone, before combining them together with a partner.",
+   "what_works": [
+    "Clear separation of men's and women's parts",
+    "Demonstration with a partner after solo breakdown"
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation during footwork close-ups"
+   ],
+   "evidence": [
+    {
+     "start_s": 13,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "Instructor demonstrates box step footwork solo, moving forward and back on a hardwood floor",
+     "viewpoint": "side angle, mirrored image",
+     "cannot_infer": "exact weight distribution between heel and toe",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.6,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-14",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -381,6 +522,6 @@
   "polished": false,
   "file": "episodes/international-standard-waltz.json"
  },
- "fingerprint": "105ea3e3bdf4a848",
- "updated": "2026-12-02"
+ "fingerprint": "5e2cf2b7c680c649",
+ "updated": "2026-12-14"
 }

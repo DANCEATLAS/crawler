@@ -1,13 +1,55 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "elephant-foot drums",
+        "gongs",
+        "cymbals"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "celebratory"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by the rhythmic percussion of elephant-foot drums, gongs, and cymbals.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "183eb1935b0e84b9a0baff70f7e6da556b0aef677397ef141c9cf487d921fac0",
+  "fingerprint": "29b98c43e4753423848931a1da1b3c7e2cddb3ba1343bc79216fa2a20ec37088",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +57,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific movement sequences or 'signature' gestures that distinguish the 'unarmed' version from the frame-based version? Evidence needed: Ethnographic studies or dance notation of Dai folk performances."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +87,18 @@
   ],
   "music_options": [],
   "name": "Peacock Dance of the Dai",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "00d8af39253a163f",
+      "next_evidence": "Ethnographic studies or dance notation of Dai folk performances.",
+      "question": "What are the specific movement sequences or 'signature' gestures that distinguish the 'unarmed' version from the frame-based version?",
+      "source": "https://en.wikipedia.org/wiki/Peacock_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "The current sources describe the existence of the two types but lack the technical movement details required for instruction."
+    }
+  ],
+  "research_file": "research_results/dai-peacock-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +109,8 @@
   },
   "slug": "dai-peacock-dance",
   "sources": [
-    "https://en.wikipedia.org/wiki/Peacock_dance",
-    "https://www.chinaodysseytours.com/special-topic-about-china/peacock-dance-of-dai-minority.html"
+    "https://en.wikipedia.org/wiki/Peacock_dance"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

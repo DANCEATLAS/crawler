@@ -1,0 +1,180 @@
+{
+ "youtube_id": "7jlD-AKQ9IE",
+ "slug": "fanga-dance",
+ "dance": "Fanga",
+ "title": "AFRICAN DANCE ~ LEARNING \"FANGA ALAFIA\" WELCOME DANCE SONG (Funga Alafia Dance)",
+ "channel": "His Hem Dance Ministry",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-14T02:08:49Z",
+ "url": "https://www.youtube.com/watch?v=7jlD-AKQ9IE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher breaks down song lyrics and rhythm patterns step by step, demonstrating call-and-response vocal delivery. She encourages students patiently and uses repetition to ensure correct pronunciation and timing.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:09",
+    "segment": "intro",
+    "note": "Introduction and welcoming context about ancestors and energy"
+   },
+   {
+    "t": "0:25",
+    "segment": "breakdown",
+    "note": "Breaking down the Funga Alafia song lyrics and clapping rhythm"
+   },
+   {
+    "t": "1:27",
+    "segment": "music_practice",
+    "note": "Practicing rhythm and song together"
+   },
+   {
+    "t": "2:32",
+    "segment": "slow_practice",
+    "note": "Slow practice and identifying parts students struggle with"
+   },
+   {
+    "t": "3:35",
+    "segment": "follow_along",
+    "note": "Call-and-response song practice"
+   }
+  ],
+  "counting_scheme": "call-and-response",
+  "cues": [
+   "Funga alafia, ashe, ashe",
+   "Kambo e lei kambo, ashe, ashe",
+   "You sing"
+  ],
+  "metaphors": [
+   "energy of the doctor King",
+   "energy of the ancestors"
+  ],
+  "demonstration": {
+   "angles": [],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "having trouble with the second song line"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Funga Alafia song and rhythm",
+    "counts": "call-and-response",
+    "description": "Singing and clapping the welcome song"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "breaking lyrics into smaller chunks",
+    "call-and-response repetition"
+   ],
+   "what_hinders": [
+    "only audio and rhythm shown without dance step demonstration"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:19",
+    "text": "you're welcoming the energy of the ancestors."
+   },
+   {
+    "t": "0:25",
+    "text": "Take a clap and I'll sing it first"
+   },
+   {
+    "t": "2:30",
+    "text": "It's that second one that we're having problems with."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 9,
+    "end_s": 24,
+    "topic": "teaching",
+    "observation": "Teacher speaking over a static image explaining background and context of the song",
+    "viewpoint": "front",
+    "cannot_infer": "any dance movement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 25,
+    "end_s": 50,
+    "topic": "teaching",
+    "observation": "Teacher clapping hands and singing the first lines of the song",
+    "viewpoint": "front",
+    "cannot_infer": "any dance movement",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Focusing intensely on call-and-response song lyrics, pronunciation, and clapping rhythm as the primary foundational lesson before dance movement."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-14T02:14:37Z",
+  "window": {
+   "start_s": 5,
+   "end_s": 485,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "feet are not visible throughout the entire video",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:25",
+      "name": "Fanga Alafia",
+      "counts": "1-2-3-4",
+      "feet": "step right, step left, step right, step left",
+      "body": "arms sweep from center to sides, then up and down"
+     },
+     {
+      "t": "0:50",
+      "name": "Kambo Ile Kambo",
+      "counts": "1-2-3-4",
+      "feet": "step right, step left, step right, step left",
+      "body": "arms sweep from center to sides, then up and down"
+     },
+     {
+      "t": "1:06",
+      "name": "Egun Alafia",
+      "counts": "1-2-3-4",
+      "feet": "step right, step left, step right, step left",
+      "body": "arms sweep from center to sides, then up and down"
+     }
+    ],
+    "pattern": "The dance consists of three distinct movements, each performed to a specific phrase of the song, and the entire sequence repeats.",
+    "cannot_tell": "The video is a tutorial, and the teacher's feet are sometimes out of frame, but the movements are clear.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

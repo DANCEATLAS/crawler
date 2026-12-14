@@ -325,7 +325,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -335,14 +335,68 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "DcNLLxBEnPA",
+   "url": "https://www.youtube.com/watch?v=DcNLLxBEnPA",
+   "title": "Exploring the Artistic Charm of Shandong Haiyang Yangko Master Class: Part One",
+   "channel": "Huan Dance Master Class",
+   "analysed_on": "2026-12-14",
+   "level": "advanced",
+   "language": "Chinese",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "full_demo",
+     "note": "Group choreography demonstration"
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "Teacher coaching and directing students in studio"
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "music_practice",
+     "note": "Full group practice with music"
+    }
+   ],
+   "teacher_style": "The teacher demonstrates and directs dancers in a studio setting. He observes student groups and guides them through movement.",
+   "distinctive_method": "Master class montage combining outdoor and indoor rehearsal footage with live teacher direction.",
+   "what_works": [
+    "Clear visual demonstrations by dancers and teacher."
+   ],
+   "what_hinders": [
+    "Frequent scene changes and fast montage editing obscure step-by-step learning."
+   ],
+   "evidence": [
+    {
+     "start_s": 26,
+     "end_s": 29,
+     "topic": "teaching",
+     "observation": "Teacher in black shirt and cap directing dancers outdoors/indoors",
+     "viewpoint": "side, unknown mirror",
+     "cannot_infer": "exact verbal instruction",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -352,6 +406,6 @@
   "polished": false,
   "file": "episodes/yangko.json"
  },
- "fingerprint": "06d25c44abaef75b",
- "updated": "2026-12-13"
+ "fingerprint": "7814a657b8c9cd64",
+ "updated": "2026-12-14"
 }

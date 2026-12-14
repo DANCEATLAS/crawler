@@ -38,6 +38,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Georgian_dance",
   "wikidata_qid": "Q3647082",
   "unesco": false,
+  "hero_video_youtube_id": "Yr7ufAGsGEk",
+  "video_stack": [
+   {
+    "youtube_id": "Yr7ufAGsGEk",
+    "role": "hero",
+    "title": "Kazbeguri - georgian dance of shepherds on Kazbegi mountain",
+    "channel": "ROMIOSINI National Dance Ensemble",
+    "hd": true
+   },
+   {
+    "youtube_id": "vf8Po_LyztI",
+    "role": "rendition",
+    "title": "Great solo dance(Kazbeguri ,Georgian dance)",
+    "channel": "Shan Mshan",
+    "hd": false
+   },
+   {
+    "youtube_id": "6vB_t5wFC2c",
+    "role": "rendition",
+    "title": "Erisioni Kazbeguri rehearsal",
+    "channel": "Oleksii Soldatov",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -141,6 +165,12 @@
   ],
   "movie_ready": true,
   "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T01:54:28Z",
+   "soft_fail": []
+  },
   "related_slugs": [
    "khorumi",
    "kartuli",
@@ -454,53 +484,100 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "Georgian Folk Dance | Kazbeguri [ WWW. ETOILE. APP]",
+    "url": "https://archive.org/details/georgian-folk-dance-kazbeguri-www.-etoile.-app",
+    "year": 2020,
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Internet Archive",
+    "description": "Georgian Folk Dance Www.Etoile.App",
+    "source": "archive"
+   }
+  ],
   "researched_at": "2026-12-13T01:30:50Z",
   "qc_score": 9.85
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "Yr7ufAGsGEk",
+   "url": "https://www.youtube.com/watch?v=Yr7ufAGsGEk",
+   "analysed_on": "2026-12-14",
+   "observation": {
+    "setting": "stage with projection screen showing mountain backdrop and theatrical stage lighting",
+    "dancers": "mixed group of male and female dancers, including children and teenagers",
+    "formation_and_space": "group formations, lines, circles, and solo groupings moving across the stage",
+    "posture": "upright and rigid torso, firm carriage, knees bent during energetic steps and leaps",
+    "footwork": "fast, percussive stepping, heel clicks, leaps, and heavy stomping matching the music's beat",
+    "arms_and_hands": "arms held out to sides, bent at elbows, or extended; hands moving with choreography; holding hats or props at times",
+    "hips_and_torso": "torso kept upright and still with minimal hip movement",
+    "partnering": "group choreography with no close partnering holds, some overlapping movement",
+    "levels_jumps_turns": "high leaps, low knee drops, turns, and floor movements",
+    "costume_and_props": "traditional black chokha with cartridge loops for males, white fluffy papakha hats; females in colorful long dresses and headwear",
+    "cannot_infer": "exact footwork details obstructed by fast camera cuts and stage lighting effects",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "drums",
+      "wind instruments"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 38,
+      "end_s": 42,
+      "what": "male dancers executing rapid high kicks and leg extensions while traveling across the stage"
+     },
+     {
+      "start_s": 133,
+      "end_s": 145,
+      "what": "male dancers dropping to one knee while maintaining upright torso posture and arm gestures"
+     },
+     {
+      "start_s": 232,
+      "end_s": 242,
+      "what": "solo male dancer performing rapid turns and low kneeling steps"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kazbeguri.json"
  },
- "fingerprint": "1370c2aa122f268c",
- "updated": "2026-12-13"
+ "fingerprint": "6fd9693a90d65e40",
+ "updated": "2026-12-14"
 }

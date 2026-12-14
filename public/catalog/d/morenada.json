@@ -344,28 +344,140 @@
    },
    "derived": true
   },
+  "footage": [
+   {
+    "title": "File:MORENADA ORURO.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/MORENADA_ORURO.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "xomartabra / Wikimedia Commons / CC BY 3.0",
+    "description": "Morenada en el carnaval de Oruro.",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMORENADA_ORURO.webm",
+    "source": "commons"
+   },
+   {
+    "title": "File:MORENADA LAYKAKOTA BLOQUE LOBOS LIMA 2012.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/MORENADA_LAYKAKOTA_BLOQUE_LOBOS_LIMA_2012.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "attribution": "carnalito111 / Wikimedia Commons / CC BY 3.0",
+    "description": "FILMACION DE VIDEO CON EL BLOQUE LOBOS",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMORENADA_LAYKAKOTA_BLOQUE_LOBOS_LIMA_2012.webm",
+    "source": "commons"
+   }
+  ],
   "researched_at": "2026-12-13T01:50:01Z",
   "qc_score": 10.0
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    }
   ],
   "via": {
-   "signature_moves": "performance",
-   "study_video": "performance"
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "TaJu-6r8a2s",
+   "url": "https://www.youtube.com/watch?v=TaJu-6r8a2s",
+   "title": "TEMA: DANZA MORENADA PASOS BÁSICOS 1. 2 Y 3",
+   "channel": "alex chuquivilca",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4 / 1-2-3-4-5-6",
+   "parts": [
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "intro",
+     "note": "Teacher greets students and introduces the dance class for 4th year secondary."
+    },
+    {
+     "t": "1:27",
+     "seconds": 87,
+     "segment": "warmup",
+     "note": "Teacher advises on warming up for 5 to 10 minutes before dancing."
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "Teacher introduces and breaks down step 1 with counts and turns."
+    },
+    {
+     "t": "3:38",
+     "seconds": 218,
+     "segment": "breakdown",
+     "note": "Teacher introduces and breaks down step 2 with crossing and backing movements."
+    },
+    {
+     "t": "7:07",
+     "seconds": 427,
+     "segment": "breakdown",
+     "note": "Teacher introduces and breaks down step 3 with front, middle, and back movements."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso 1",
+     "counts": "1-2-3-4",
+     "description": "Lateral steps and turns."
+    },
+    {
+     "name": "Paso 2",
+     "counts": "1-2-3-4-5-6",
+     "description": "Crossing steps forward and backward."
+    },
+    {
+     "name": "Paso 3",
+     "counts": "1-2-3",
+     "description": "Steps moving forward, to the middle, and backward."
+    }
+   ],
+   "cues": [
+    "¡Preparados!",
+    "Vuelta",
+    "Adelante, al medio, atnás"
+   ],
+   "safety": [
+    "Do a warm-up of 5 to 10 minutes before doing any physical exertion."
+   ],
+   "teacher_style": "The teacher instructs in a classroom setting using spoken explanations and counts while demonstrating the movements. He breaks down the dance into specific numbered steps for men and women.",
+   "distinctive_method": "Separates the practice instructions and gender roles for men and women within the same basic steps.",
+   "what_works": [
+    "Clear step-by-step numbering and repetition of counts"
+   ],
+   "what_hinders": [
+    "Limited camera angles and occluded footwork during turns"
+   ],
+   "evidence": [
+    {
+     "start_s": 150,
+     "end_s": 170,
+     "topic": "teaching",
+     "observation": "Teacher stands in front of the camera talking and gesturing to introduce step 1",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact foot placement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "i0ZmI6qmbBI",
@@ -427,6 +539,6 @@
   "polished": false,
   "file": "episodes/morenada.json"
  },
- "fingerprint": "2d7b1f4d88685a8b",
- "updated": "2026-12-13"
+ "fingerprint": "ef5f316b8d0d3ea4",
+ "updated": "2026-12-14"
 }

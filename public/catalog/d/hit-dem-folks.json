@@ -99,6 +99,17 @@
   },
   "tutorials": [
    {
+    "youtube_id": "4CVvAi7YKRo",
+    "title": "How to Hit Dem Folks in 2021 / Dance Tutorial",
+    "channel": "Lord Hec",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
+   },
+   {
     "youtube_id": "YG_xpHGuWE4",
     "title": "HOW TO HIT DEM FOLKS LIKE AYO & TEO | OFFICIAL TUTORIAL ❗️",
     "channel": "Eli unique",
@@ -661,6 +672,90 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "t3fUNVIUotQ",
+   "url": "https://www.youtube.com/watch?v=t3fUNVIUotQ",
+   "title": "Hit Dem Folks Dance Tutorial",
+   "channel": "CFArts",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces himself and the dance"
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the first variation step-by-step"
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the second variation"
+    },
+    {
+     "t": "1:47",
+     "seconds": 107,
+     "segment": "music_practice",
+     "note": "Teacher demonstrates the dance with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Tree pose leg lift",
+     "description": "Lift leg up like climbing stairs"
+    },
+    {
+     "name": "Flex arm",
+     "description": "Flex the opposite arm of the lifted leg"
+    },
+    {
+     "name": "Chest/body hit",
+     "description": "Hand on chest or lower down taking a bow"
+    }
+   ],
+   "cues": [
+    "tree pose",
+    "flex"
+   ],
+   "images": [
+    "tree poles"
+   ],
+   "common_mistakes": [
+    "bringing the leg up too far to the side resembling an A shape"
+   ],
+   "teacher_style": "The teacher demonstrates movements step-by-step in a casual, direct manner. He breaks down variations and adds a demonstration with music at the end.",
+   "distinctive_method": "Teaching variations of the move based on single or double arm flexes.",
+   "what_works": [
+    "breaking the move down into multiple variations",
+    "showing slow demonstration before music"
+   ],
+   "what_hinders": [
+    "lack of clear counts"
+   ],
+   "evidence": [
+    {
+     "start_s": 25,
+     "end_s": 35,
+     "topic": "movement",
+     "observation": "Teacher demonstrates lifting one leg with bent knee",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact balance or weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -733,6 +828,6 @@
   "polished": false,
   "file": "episodes/hit-dem-folks.json"
  },
- "fingerprint": "0e7ddee381ac3857",
- "updated": "2026-12-13"
+ "fingerprint": "7ad63669e445c3bb",
+ "updated": "2026-12-14"
 }

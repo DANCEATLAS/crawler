@@ -373,11 +373,84 @@
   "via": {
    "posture": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "GLVYogBQp78",
+   "url": "https://www.youtube.com/watch?v=GLVYogBQp78",
+   "title": "Pung cholom class at Casar jurakhul",
+   "channel": "caitnya institute of sankirtana",
+   "analysed_on": "2026-12-14",
+   "level": "intermediate",
+   "language": "Assamese",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher stands in front of students with drums outdoors."
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates footwork and drum movement with students."
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Teacher guides a change in formation and movement direction."
+    },
+    {
+     "t": "2:16",
+     "seconds": 136,
+     "segment": "follow_along",
+     "note": "Students and teacher practice steps in unison."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pung Cholom basic step",
+     "counts": "1-2-3-4",
+     "description": "Drum dance step with drum playing and footwork"
+    }
+   ],
+   "cues": [
+    "One two three",
+    "Dhuru"
+   ],
+   "teacher_style": "The teacher demonstrates the drum dance steps outdoors with students in a group formation. He guides the students by vocalizing rhythms and demonstrating physical posture and footwork.",
+   "distinctive_method": "Outdoor group instruction combining drumming and dance simultaneously.",
+   "what_works": [
+    "Clear visual demonstration in a group setting"
+   ],
+   "what_hinders": [
+    "Outdoor ambient noise and lack of verbal breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates drum positioning and posture in front of students",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork due to distance",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "pH9jNjc6ii0",
@@ -432,6 +505,6 @@
   "polished": false,
   "file": "episodes/pung-cholom.json"
  },
- "fingerprint": "346e1528541b88ac",
- "updated": "2026-12-13"
+ "fingerprint": "7562493e160c236a",
+ "updated": "2026-12-14"
 }

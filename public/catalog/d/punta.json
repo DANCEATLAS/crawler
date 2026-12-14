@@ -140,6 +140,17 @@
      "Your a great teacher ♡"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "i4K0gK3DYFM",
+    "title": "Como Bailar Punta Catracha Paso a Paso 🦄 Bessy Dressy",
+    "channel": "Bessy Dressy",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -357,19 +368,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "arms",
     "label": "arms and hands"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "signature_moves": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
@@ -377,6 +385,157 @@
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "TWbZn1_frlg",
+   "url": "https://www.youtube.com/watch?v=TWbZn1_frlg",
+   "title": "COMO BAILAR PUNTA PASO A PASO | SOPA DE CARACOL 💃🔥",
+   "channel": "Baila Facilito",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-1-2 / 7-y-1-2",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction of the teacher and the basic step of Punta."
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "full_demo",
+     "note": "Demonstration of Punta dancing."
+    },
+    {
+     "t": "1:07",
+     "seconds": 67,
+     "segment": "breakdown",
+     "note": "Explanation of prep exercises and posture."
+    },
+    {
+     "t": "3:02",
+     "seconds": 182,
+     "segment": "breakdown",
+     "note": "Adding foot raises and small steps."
+    },
+    {
+     "t": "4:02",
+     "seconds": 242,
+     "segment": "slow_practice",
+     "note": "Practicing hip movements with small steps."
+    },
+    {
+     "t": "4:37",
+     "seconds": 277,
+     "segment": "other",
+     "note": "Turning while doing the basic step."
+    },
+    {
+     "t": "5:02",
+     "seconds": 302,
+     "segment": "music_practice",
+     "note": "Practicing the first variation with music."
+    },
+    {
+     "t": "5:50",
+     "seconds": 350,
+     "segment": "breakdown",
+     "note": "Teaching the second variation involving circular hip movement."
+    },
+    {
+     "t": "7:12",
+     "seconds": 432,
+     "segment": "slow_practice",
+     "note": "Practicing the circular hip movement variation slowly."
+    },
+    {
+     "t": "7:38",
+     "seconds": 458,
+     "segment": "other",
+     "note": "Turning while doing the second variation."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso básico de Punta (lado a lado)",
+     "counts": "1-2",
+     "description": "Hip movement side to side with bent knees and slight foot lifts"
+    },
+    {
+     "name": "Paso básico con círculo de cadera",
+     "counts": "1-2",
+     "description": "Circular hip movement with bent knees and light weight shifts"
+    }
+   ],
+   "cues": [
+    "flexión de rodillas",
+    "movimiento de cadera",
+    "lado lado",
+    "pasitos pasitos"
+   ],
+   "common_mistakes": [
+    "exagerar el movimiento de cadera",
+    "llevar todo el peso del cuerpo",
+    "moverse demasiado arriba"
+   ],
+   "safety": [
+    "flexión de rodillas",
+    "no te pongas duro"
+   ],
+   "teacher_style": "The teacher breaks down basic hip and footwork combinations step by step, emphasizing posture and relaxation. She demonstrates exercises clearly from different angles before practicing with music.",
+   "distinctive_method": "Breaking down the movement into isolated components (hip sway, knee bend, heel lift) before combining them into rhythm.",
+   "what_works": [
+    "Clear sequential exercises building up to the full step",
+    "Frequent posture reminders"
+   ],
+   "what_hinders": [
+    "Fast transitions into music practice"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 8,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera and introduces the topic verbally.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 51,
+     "end_s": 56,
+     "topic": "movement",
+     "observation": "Teacher demonstrates rapid hip and foot movement facing forward.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 117,
+     "end_s": 128,
+     "topic": "teaching",
+     "observation": "Teacher instructs on separating feet and bending knees while demonstrating.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 246,
+     "end_s": 254,
+     "topic": "movement",
+     "observation": "Teacher turns to the side view to show foot positioning.",
+     "viewpoint": "side, unmirrored",
+     "cannot_infer": "weight transfer",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "hET9oNMt0CM",
    "url": "https://www.youtube.com/watch?v=hET9oNMt0CM",
@@ -610,6 +769,6 @@
   "polished": false,
   "file": "episodes/punta.json"
  },
- "fingerprint": "0c4cab4340b0cadb",
- "updated": "2026-12-13"
+ "fingerprint": "9774c64f11c6edf2",
+ "updated": "2026-12-14"
 }

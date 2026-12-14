@@ -1,0 +1,871 @@
+{
+ "slug": "trasucha",
+ "name": "Trasucha",
+ "pack_version": "e2",
+ "built_at": "2026-12-14T02:34:08Z",
+ "researched_at": "2026-12-14T01:10:42Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic, detail-oriented Belarusian dance teacher who balances rigorous cardiovascular conditioning with precise couple coordination.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Trasucha",
+   "Трасуха",
+   "Пацяруха",
+   "Paciarucha"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Trasucha",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Circles, Rhymes, and Half-Steps of Belarus",
+     "This is Trasucha. 1850s."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Trasucha · Belarus · 1850s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "In the 1850s, the polka spread among Belarusians and was assimilated into the national culture.",
+     "Its penetration into local dance was facilitated by the strong proximity between European polka rhythms and pre-existing Belarusian choreographic traditions.",
+     "As it took root, the 2/4 meter polka combined with local folklore, establishing Trasucha (Belarusian: Трасуха or Пацяруха) as an emblematic folk dance and regional polka variant."
+    ],
+    "on_screen": [
+     "Map: Belarus · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Regarded as a symbol of a typical Belarusian folk dance, Trasucha exemplifies how nineteenth-century social dance forms assimilated into rural choreographic folklore, serving as a display of festive endurance, agility, and communal musical dialogue.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Most often performed in pairs, dancers navigate a circular path using half-steps while executing turns.",
+     "The choreography is decorated with an array of small pas (delicate steps) and demands high physical endurance and technical skill.",
+     "In the wider context of Belarusian polkas, movements often integrate specific motifs such as squats, heel contacts, or leg extensions.",
+     "Watch for Circular half-step turn, Small pas embellishments."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Pairs moving half a step with turns in a circle"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Trasucha is danced to a lively 2/4 meter that reflects great modal and intonational diversity.",
+     "Musical performances are often accompanied by chastushkae (rhymed folk couplets).",
+     "The pulse is 2/4.",
+     "A brisk binary dance tune characterized by diverse modal melodies and punctuated by vocal chastushkae rhymes, carrying dancers through rapid circular half-steps."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Binary eighth and sixteenth note patterns with strong intonational phrasing"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Trasucha is known under variant Belarusian designations including Пацяруха (Paciarucha).",
+     "Trasucha traces its lineage to the Bohemian polka that developed around 1830 and dispersed through European urban centers before integrating into Belarusian traditional dance during the 1850s."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Trasucha is parent of Polka: Trasucha evolved from the Bohemian polka following its spread across Europe in the mid-19th century.",
+     "Trasucha is sibling of Viciebčanka: A regional Belarusian polka variant named after the Vitebsk area.",
+     "Trasucha is sibling of Barysaŭskaja: A regional Belarusian polka variant originating around Barysaw.",
+     "Trasucha is sibling of Hankoŭskaja: A regional Belarusian polka variant."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Begin facing partner in closed or semi-closed social dance hold.",
+     "Execute a half-step moving along the circular path in 2/4 meter.",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how the European polka phenomenon took root in 1850s Belarus to forge Trasucha, a demanding circle dance of paired spins and singing.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the binary 2/4 half-step progression in personal space.",
+   "level": "Level 1: Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the binary 2/4 half-step progression in personal space..",
+      "Level: Level 1: Foundation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, detail-oriented Belarusian dance teacher who balances rigorous cardiovascular conditioning with precise couple coordination."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright partner dance posture allowing rapid rotation and foot placement",
+      "Partner hold suited for couples turning in a circle",
+      "Engaged core supporting rotational movement and couple turns"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Binary eighth and sixteenth note patterns with strong intonational phrasing.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Begin facing partner in closed or semi-closed social dance hold.",
+      "Step 2: Execute a half-step moving along the circular path in 2/4 meter.",
+      "Footwork from the sources: Half-steps (pas) with turning mechanics and small decorative steps",
+      "Drill: Marching on counts 1 and 2 in place to internalize the binary meter."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute a half-turn with partner while stepping on the balls of the feet.",
+      "Step 4: Incorporate small decorative pas (quick alternating foot taps or steps) on accented beats.",
+      "Drill: Gliding half-steps forward along a straight line."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Weight transfers with rhythmic pauses on the balls of the feet."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid falling out of synchronization with partner during circular turns or losing the strict 2/4 binary cadence."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns. · For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns.",
+      "For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the binary 2/4 half-step progression in personal space..",
+      "Regarded as a symbol of a typical Belarusian folk dance, Trasucha exemplifies how nineteenth-century social dance forms assimilated into rural choreographic folklore, serving as a display of festive endurance, agility, and communal musical dialogue.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Coordinate the half-step with a partner along a circular path.",
+   "level": "Level 2: Partner Rotation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Coordinate the half-step with a partner along a circular path..",
+      "Level: Level 2: Partner Rotation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, detail-oriented Belarusian dance teacher who balances rigorous cardiovascular conditioning with precise couple coordination."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright partner dance posture allowing rapid rotation and foot placement",
+      "Partner hold suited for couples turning in a circle",
+      "Engaged core supporting rotational movement and couple turns"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Binary eighth and sixteenth note patterns with strong intonational phrasing.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Begin facing partner in closed or semi-closed social dance hold.",
+      "Step 2: Execute a half-step moving along the circular path in 2/4 meter.",
+      "Drill: Partner connection practice maintaining frame during forward movement."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Execute a half-turn with partner while stepping on the balls of the feet.",
+      "Step 4: Incorporate small decorative pas (quick alternating foot taps or steps) on accented beats.",
+      "Circular half-step turn: A pair-based turn executed while advancing along a circular path via half-steps.",
+      "Small pas embellishments: Quick, light footwork decorations accentuating the 2/4 cadence.",
+      "Drill: Executing half-turns every two measures while stepping."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Continuous circular travel maintaining constant distance."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid falling out of synchronization with partner during circular turns or losing the strict 2/4 binary cadence."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns. · For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns.",
+      "For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Pairs moving half a step with turns in a circle"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Coordinate the half-step with a partner along a circular path..",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Integrate small decorative pas and rapid turning tempo.",
+   "level": "Level 3: Ornamentation & Endurance",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Integrate small decorative pas and rapid turning tempo..",
+      "Level: Level 3: Ornamentation & Endurance. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, detail-oriented Belarusian dance teacher who balances rigorous cardiovascular conditioning with precise couple coordination."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright partner dance posture allowing rapid rotation and foot placement",
+      "Partner hold suited for couples turning in a circle",
+      "Engaged core supporting rotational movement and couple turns"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4.",
+      "Rhythm pattern: Binary eighth and sixteenth note patterns with strong intonational phrasing.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute a half-turn with partner while stepping on the balls of the feet.",
+      "Step 2: Incorporate small decorative pas (quick alternating foot taps or steps) on accented beats.",
+      "Drill: Isolating small quick foot taps between main beats."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Circular half-step turn: A pair-based turn executed while advancing along a circular path via half-steps.",
+      "Small pas embellishments: Quick, light footwork decorations accentuating the 2/4 cadence.",
+      "Drill: Sustained partner circling at full tempo."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Integrating call-and-response rhythm matching traditional chastushkae pacing."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid falling out of synchronization with partner during circular turns or losing the strict 2/4 binary cadence."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns. · For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 2/4 binary foot rhythm seated by tapping alternate heels and toes, accompanied by small rotational arm movements to mirror partner turns.",
+      "For children: Circle Relay: Pairs hold hands in a large ring, alternating half-steps with calling out rhyming verses or clapping on the beat."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Pairs moving half a step with turns in a circle"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate small decorative pas and rapid turning tempo..",
+      "Trasucha traces its lineage to the Bohemian polka that developed around 1830 and dispersed through European urban centers before integrating into Belarusian traditional dance during the 1850s.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4",
+  "rhythm_pattern": "Binary eighth and sixteenth note patterns with strong intonational phrasing",
+  "instruments": [],
+  "vocal_style": "Chastushkae (short, rhythmic folk couplets sung alongside the dance)",
+  "musical_form": "Symmetrical dance reprises typically structured in binary divisions",
+  "mood": [
+   "lively",
+   "energetic",
+   "festive",
+   "rhythmic"
+  ],
+  "sound_description": "A brisk binary dance tune characterized by diverse modal melodies and punctuated by vocal chastushkae rhymes, carrying dancers through rapid circular half-steps.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Trasucha (Belarus). Meter 2/4. Rhythm pattern: Binary eighth and sixteenth note patterns with strong intonational phrasing. Vocal style: Chastushkae (short, rhythmic folk couplets sung alongside the dance). Form: Symmetrical dance reprises typically structured in binary divisions. Mood: lively, energetic, festive, rhythmic. It should sound like this: A brisk binary dance tune characterized by diverse modal melodies and punctuated by vocal chastushkae rhymes, carrying dancers through rapid circular half-steps. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3APrague_Street_Musicians_%28Polka_Band%29.jpg",
+    "https://commons.wikimedia.org/wiki/File%3APolka_finnish_championship_Pispalan_Sottiisia.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ATexas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Prague_Street_Musicians_%28Polka_Band%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Prague_Street_Musicians_%28Polka_Band%29.jpg/1280px-Prague_Street_Musicians_%28Polka_Band%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "genvessel / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APrague_Street_Musicians_%28Polka_Band%29.jpg",
+    "description": "Street musicians in Prague performing a Polka"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Polka_finnish_championship_Pispalan_Sottiisia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Polka_finnish_championship_Pispalan_Sottiisia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Piipari at fi.wikipedia / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APolka_finnish_championship_Pispalan_Sottiisia.jpg",
+    "description": "Polkan SM-kisat Pispalan Sottiisissa Tampereella 2006"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Texas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Texas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG/1280px-Texas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Billy Hathorn / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ATexas_Polka_Music_Museum%2C_Schulenburg_IMG_8217.JPG",
+    "description": "I took photo of Texas Polka Museum in Schulenburg IMG_8217.JPG, with Canon camera"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Polka_%28NYPL_b12147626-5094855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Polka_%28NYPL_b12147626-5094855%29.jpg/1280px-Polka_%28NYPL_b12147626-5094855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Scan by NYPL / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APolka_%28NYPL_b12147626-5094855%29.jpg",
+    "description": "Polka, c. 1840"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/La_Polka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/La_Polka.jpg/1280px-La_Polka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Chaffee A-ii / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_Polka.jpg",
+    "description": "Dates / Origin\n   Date Issued: 1840 - 1849 (Questionable)\n   Place: Paris\n   Publisher: J. Riǵo et Cie\n   Publisher: Maison Martinet, Hautecoeur Frères\n\nTopics\n\n    Théâtre des variétés (Paris, France)"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Berliner_Gramophone_3301Z.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Berliner_Gramophone_3301Z.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Arthur Pryor / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABerliner_Gramophone_3301Z.png",
+    "description": "One of the first trombone and polka records"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Counter-clockwise swirling circular tracks of paired dancers.",
+   "Crisp, close-up footwork showing rapid half-step transfers.",
+   "Smiling partners trading sung chastushkae verses mid-turn."
+  ],
+  "costume_notes": null,
+  "setting_notes": "Regarded as a symbol of a typical Belarusian folk dance, Trasucha exemplifies how nineteenth-century social dance forms assimilated into rural choreographic folklore, serving as a display of festive endurance, agility, and communal musical dialogue.",
+  "map": {
+   "country": "Belarus",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "302 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 302,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1 2 3 4",
+   "1-2-3-4",
+   "let's go",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "hop back",
+   "un dos tres",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step together step",
+   "hajmo zajedno"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "instruments",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage",
+  "the costume & setting section",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Polka",
+  "https://www.wikidata.org/wiki/Q153071",
+  "https://es.wikipedia.org/wiki/Polca",
+  "https://fr.wikipedia.org/wiki/Polka_(danse)",
+  "https://pt.wikipedia.org/wiki/Polca",
+  "https://de.wikipedia.org/wiki/Polka"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "ef36df981553bf56b4b371b56afe4cbb538e6ec11a19da207373655183c36168",
+ "hero_checked": null
+}

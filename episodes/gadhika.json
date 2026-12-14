@@ -1,0 +1,374 @@
+{
+ "slug": "gadhika",
+ "name": "Gadhika",
+ "pack_version": "e2",
+ "built_at": "2026-12-14T02:34:07Z",
+ "researched_at": "2026-12-14T01:44:24Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A cultural historian or an elder from the Adiya community.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Gadhika",
+   "Gaddika",
+   "Naattu Gadhika",
+   "Pooja Gadhika",
+   "Adiya Gadhika"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Gadhika",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Healing Rhythms of Wayanad",
+     "This is Gadhika. Traditional."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (vJOcwYHDsWE)",
+     "Title card: Gadhika · India · Traditional"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Gadhika originated as a magical healing ritual among the Adiya tribe in Wayanad, Kerala.",
+     "It was historically performed to cure illness and remove evil influences.",
+     "Under the leadership of P.K. Kalan, the art form expanded from private ritual to public performance."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Gadhika is performed to cure disease, ward off miseries, remove ghosts, and ensure the safe delivery of children.",
+     "It is held annually during the Malayalam month of Mithunam (June/July).",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for Ritual Dance."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (vJOcwYHDsWE)",
+     "Captions name each signature move as it appears"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The ritual is accompanied by musical instruments, though specific types are not named.",
+     "The vocal component consists of songs in a mixture of Kannada and Tulu languages.",
+     "Listen for the musical instruments.",
+     "The music is characterized by vocal praise of deities in a mix of Kannada and Tulu, accompanied by traditional musical instruments."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The ritual requires rice, coconut, and finger millet.",
+     "A muram (palm leaf tool) and a long bamboo cane are placed in the ritual space.",
+     "The Gaddikakaran is described as being dressed in red."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "P.K. Kalan, an Adiyor Mooppan and politician, and P.K. Karian, an artist who used the form for social reform.",
+     "Pooja Gadhika (ritualistic) and Nattu Gadhika (public performance).",
+     "The tradition is maintained by the Adiya tribe of Wayanad."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Gadhika is shares region of Theyyam: Both are ritualistic art forms from Kerala involving the invocation of deities."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Pooja Gadhika is described as a purely ritualistic form performed for healing and spiritual intervention."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover the Gadhika ritual, a sacred healing tradition of the Adiya tribe that transformed from a private ceremony into a public symbol of cultural pride.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "musical instruments"
+  ],
+  "vocal_style": "singing the praises of each of their gods",
+  "musical_form": null,
+  "mood": [
+   "ritualistic",
+   "high-energy"
+  ],
+  "sound_description": "The music is characterized by vocal praise of deities in a mix of Kannada and Tulu, accompanied by traditional musical instruments.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Gadhika (India). Instruments: musical instruments. Vocal style: singing the praises of each of their gods. Mood: ritualistic, high-energy. It should sound like this: The music is characterized by vocal praise of deities in a mix of Kannada and Tulu, accompanied by traditional musical instruments. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "vJOcwYHDsWE",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The ritual requires rice, coconut, and finger millet. A muram (palm leaf tool) and a long bamboo cane are placed in the ritual space. The Gaddikakaran is described as being dressed in red.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGaddhika_tribal_dance_Adiya_kerala.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Gaddhika_tribal_dance_Adiya_kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Gaddhika_tribal_dance_Adiya_kerala.jpg/1280px-Gaddhika_tribal_dance_Adiya_kerala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Vijayanrajapuram / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGaddhika_tribal_dance_Adiya_kerala.jpg",
+    "description": "Gaddhika Tribal Dance"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The muram (palm leaf tool)",
+   "Bamboo cane",
+   "Red attire of the priest"
+  ],
+  "costume_notes": "The ritual requires rice, coconut, and finger millet. A muram (palm leaf tool) and a long bamboo cane are placed in the ritual space. The Gaddikakaran is described as being dressed in red.",
+  "setting_notes": "Gadhika is performed to cure disease, ward off miseries, remove ghosts, and ensure the safe delivery of children. It is held annually during the Malayalam month of Mithunam (June/July).",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "66 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 66,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "satu dua tiga empat",
+   "always smile",
+   "always hopping"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the how-it-is-danced section",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Gadhika",
+  "https://www.wikidata.org/wiki/Q65323320"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "cb39fd7962bd12fefa9bd2ca29ec9529a525d92c634e7c425218448b2106fc67",
+ "hero_checked": "pass"
+}

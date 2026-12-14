@@ -1,13 +1,118 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex hand-switching during turns",
+          "Long durations that lead to dizziness in the circle"
+        ],
+        "counts": "Simplified 1-2-3-4 counting with loud claps on the 4th beat.",
+        "duration_minutes": "3",
+        "game_version": "The 'Musical Partners' game: when the music stops, whoever you are under the arch with is your 'teammate' for a quick clap sequence."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping during the spring",
+          "Rapid 180-degree pivots",
+          "Fast diagonal travel"
+        ],
+        "counts": "Keep the 4-count phrasing but allow for extra transition time during partner changes.",
+        "seated_version": "Perform the forward and backward arm movements and the 'spring' as a forward lean while seated in a circle.",
+        "standing_version": "Reduce the spring to a small step-touch; eliminate the pivot turn if balance is an issue, simply walking forward and backward.",
+        "tempo_and_range": "Slow the music tempo; reduce the 4 steps to smaller, shuffling steps."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Promenade and Pivot",
+          "source": "https://fr.wikipedia.org/wiki/Chapelloise"
+        },
+        {
+          "description": "The Pastourelle Exchange",
+          "source": "https://fr.wikipedia.org/wiki/Chapelloise"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Progressive double circle mixer",
+          "source": "https://en.wikipedia.org/wiki/Chapelloise"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Leader's right hand holds Follower's left hand. During the pastourelle, the Leader's right arm forms an arch.",
+      "difficulty": "beginner",
+      "footwork": "Simple walking steps or light skips; 4 steps per phrase.",
+      "formation_and_space": "Progressive double circle; leaders on the inside, followers on the outside.",
+      "hips_and_torso": "Facing partner during turns and springs; otherwise facing line of dance.",
+      "levels_and_jumps": "Small social springs (jumps) in the second part.",
+      "partnering": "Constant interaction; partner change occurs every 16 or 32 counts.",
+      "posture": "Upright and social; partners hold hands at waist height with forearms horizontal.",
+      "signature_moves": [
+        {
+          "description": "The follower passes under the leader's raised arm to progress to the next partner.",
+          "name": "Pastourelle"
+        },
+        {
+          "description": "Couples jump lightly toward each other and then back to their starting positions.",
+          "name": "Spring"
+        }
+      ],
+      "tempo_feel": "Bouncy and forward-moving.",
+      "what_to_avoid": "Avoid losing the direction of the circle during the backward walking steps."
+    },
+    "music_profile": {
+      "instruments": [
+        "Accordion",
+        "Fiddle",
+        "Bagpipes",
+        "Hurdy-gurdy"
+      ],
+      "meter": "6/8 or 4/4",
+      "mood_keywords": [
+        "lively",
+        "social",
+        "energetic",
+        "rhythmic"
+      ],
+      "musical_form": "AABB (16 bars total)",
+      "reference_recordings": [
+        {
+          "artist": "Laïs",
+          "title": "'t Smidje"
+        },
+        {
+          "artist": "Hjort Anders Olsson",
+          "title": "Gärdeby Gånglåt"
+        }
+      ],
+      "rhythm_pattern": "Dotted rhythms typical of jigs or steady march beats",
+      "sound_description": "The music is characterized by driving, upbeat folk melodies, often played on accordion or fiddle, with a clear 8-measure or 16-measure structure to match the choreography.",
+      "tempo_bpm": "110",
+      "vocal_style": "Instrumental focus; occasionally accompanied by folk singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Walk 4 steps forward (CCW)",
+        "Pivot 180 degrees and walk 4 steps backward (still CCW)",
+        "Walk 4 steps forward (CW)",
+        "Pivot 180 degrees and walk 4 steps backward (still CW)",
+        "Spring together and apart",
+        "Exchange places (Leader moves out, Follower moves in)",
+        "Spring together and apart",
+        "Pastourelle: Follower turns under arch to next partner"
+      ],
+      "formation": "Double circle of couples",
+      "level_notes": "Beginners should focus on the direction of travel during the pivot turns to avoid collisions.",
+      "rhythm": "6/8 (Jig) or 4/4 (March)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cb8eda14f38903722d1fa4b0a2601e347b83903a7faff65b6c76c867f3cac0f9",
+  "fingerprint": "fb3e296e5e0291899a271755d9faeef78930667b2af5b889bb80a52f56df7dde",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +120,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What are the specific 'Studniówka' record-breaking figures for the Belgijka in Poland? Evidence needed: https://en.wikipedia.org/wiki/Chapelloise"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +137,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there specific hand-grip variations used in the 'pastourelle' across different regions (e.g., Poland vs. France)? Evidence needed: https://en.wikipedia.org/wiki/Chapelloise"
     ]
   },
   "id": "atlas:chapelloise",
@@ -45,8 +149,27 @@
   ],
   "music_options": [],
   "name": "Chapelloise",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "85002140436ba9f2",
+      "next_evidence": "https://en.wikipedia.org/wiki/Chapelloise",
+      "question": "Are there specific hand-grip variations used in the 'pastourelle' across different regions (e.g., Poland vs. France)?",
+      "source": "https://en.wikipedia.org/wiki/Chapelloise",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide accurate visual cues for the interaction_profile and teaching sections."
+    },
+    {
+      "domain": "research",
+      "id": "39d1da88fc8b29b7",
+      "next_evidence": "https://en.wikipedia.org/wiki/Chapelloise",
+      "question": "What are the specific 'Studniówka' record-breaking figures for the Belgijka in Poland?",
+      "source": "https://en.wikipedia.org/wiki/Chapelloise",
+      "status": "candidate_unreviewed",
+      "why_needed": "To quantify the 'occasions_and_meaning' section with concrete numbers as per the documentary standard."
+    }
+  ],
+  "research_file": "research_results/chapelloise.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +181,11 @@
   "slug": "chapelloise",
   "sources": [
     "https://en.wikipedia.org/wiki/Chapelloise",
-    "Source: Chapelloise on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Chapelloise"
+    "https://www.wikidata.org/wiki/Q1062722",
+    "https://fr.wikipedia.org/wiki/Chapelloise",
+    "https://es.wikipedia.org/wiki/Chapelloise",
+    "https://de.wikipedia.org/wiki/Chapelloise",
+    "https://it.wikipedia.org/wiki/Chapelloise"
   ],
   "state": "researching",
   "video_evidence": []

@@ -2,7 +2,7 @@
  "slug": "kete-akan",
  "name": "Kete",
  "pack_version": "e2",
- "built_at": "2026-12-13T02:48:15Z",
+ "built_at": "2026-12-14T02:34:07Z",
  "researched_at": "2026-11-24T22:06:28Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -315,6 +315,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: watch out to practice the hand movements",
       "Teachers of this dance warn against: the teacher mentions that students often forget to move their hands"
      ],
      "on_screen": [
@@ -458,6 +459,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: watch out to practice the hand movements",
       "Teachers of this dance warn against: the teacher mentions that students often forget to move their hands"
      ],
      "on_screen": [
@@ -601,6 +603,7 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: watch out to practice the hand movements",
       "Teachers of this dance warn against: the teacher mentions that students often forget to move their hands"
      ],
      "on_screen": [
@@ -766,19 +769,22 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "right-left",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front",
-   "tempo progression: slow"
+   "views used by most teachers: front, back",
+   "tempo progression: slow → full"
   ],
   "cues": [
+   "watch out to practice",
+   "the hand movements",
    "right",
    "left"
   ],
   "common_mistakes": [
+   "watch out to practice the hand movements",
    "the teacher mentions that students often forget to move their hands"
   ],
   "segment_order": [
@@ -788,6 +794,11 @@
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Kete hand movements",
+    "counts": "free count",
+    "description": "Traditional rhythmic arm and hand gestures"
+   },
    {
     "name": "Basic step",
     "counts": "right-left",
@@ -814,6 +825,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "54fb24adf2d0e610a30d47f4a8117c17c22522e64a09178646f5bf07a6f238b6",
+ "input_fingerprint": "488ff8eb4ce3d23fb0f88e21d414f903df598d9f5cb1b3bc6fefc7fc99effc33",
  "hero_checked": "pass"
 }

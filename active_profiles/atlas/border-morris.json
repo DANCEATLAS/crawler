@@ -1,13 +1,120 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy wooden sticks (use foam or lightweight plastic rods)",
+          "Hard ground strikes"
+        ],
+        "counts": "1-2-3-clash structure.",
+        "duration_minutes": "15",
+        "game_version": "Stick-clash freeze game where children march high and clash sticks on signal, freezing when the music stops."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping",
+          "High knee lifts",
+          "Hard stick impacts that transfer vibration to joints"
+        ],
+        "counts": "1, 2, 3, 4 simple meter tapping.",
+        "seated_version": "Perform stick clashes seated using lightweight sticks or foam batons, striking left, right, and center on downbeats.",
+        "standing_version": "Perform basic foot taps or gentle low marches instead of high step-hops, maintaining face-to-face stick clashing.",
+        "tempo_and_range": "Reduce tempo to 90 BPM; limit high arm raises above shoulder level."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "High single step execution with step-hop rhythm.",
+          "source": "https://en.wikipedia.org/wiki/Border_Morris"
+        },
+        {
+          "description": "Short stick clashing with partner on dynamic beat accents.",
+          "source": "https://en.wikipedia.org/wiki/Border_Morris"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Basic physical stamina for elevated single stepping and hand-eye coordination for stick-striking.",
+          "source": "https://en.wikipedia.org/wiki/Border_Morris"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Group set performance involving 3 to 12 dancers arranged in sets.",
+          "source": "https://en.wikipedia.org/wiki/Border_Morris"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Firm, direct arm swings holding short wooden sticks; overhead and cross-body stick clashes; occasional hat-raising.",
+      "difficulty": "intermediate",
+      "footwork": "High single stepping akin to regional country dance steps; stepping can include clog dancing in specific industrial variants.",
+      "formation_and_space": "Parallel lines or circular sets of 3 to 12 dancers performing spatial passes and turns.",
+      "hips_and_torso": "Dynamic, forward-facing torso with rhythmic bouncy weight shifts.",
+      "levels_and_jumps": "Medium-level jumps during step-hops; low grounding during stick clashes.",
+      "partnering": "Direct face-to-face stick clashing and cross-overs with partner opposite.",
+      "posture": "Upright, energetic torso stance allowing full freedom for high knee lifts and vigorous arm swings.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic, forceful striking of short wooden sticks with a partner.",
+          "name": "Stick Clash"
+        },
+        {
+          "description": "Striking the stick firmly directly onto the ground surface.",
+          "name": "Ground Clash"
+        },
+        {
+          "description": "An elevated, bouncy single step-hop derived from local country dancing.",
+          "name": "High Single Step"
+        }
+      ],
+      "tempo_feel": "Bouncy, driving, and heavily accented.",
+      "what_to_avoid": "Avoid limp arm movements, soft stick contacts, or losing set alignment during high steps."
+    },
+    "music_profile": {
+      "instruments": [
+        "Melodeon",
+        "Fiddle",
+        "Concertina",
+        "Triangle",
+        "Tambourine",
+        "Tuba",
+        "Sousaphone",
+        "Flute",
+        "Oboe"
+      ],
+      "meter": "2/4 or 4/4",
+      "mood_keywords": [
+        "Boisterous",
+        "Energetic",
+        "Rhythmic",
+        "Earthy",
+        "Festive"
+      ],
+      "musical_form": "AABB binary folk dance structure repeated for each figure.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Driving duple meter with steady, accented quarter-note stick strikes and energetic melodic phrasing.",
+      "sound_description": "A driving acoustic folk ensemble sound anchored by melodeon and fiddle, propelled by heavy brass basslines, metallic percussion, loud stick-clashing, and sharp vocal whoops.",
+      "tempo_bpm": "110-128",
+      "vocal_style": "Shouted calls and high-pitched energetic whooping during dance figures."
+    },
+    "teaching": {
+      "basic_steps": [
+        "High single step (lifting knee high in a country dance style step-hop)",
+        "Stick clash (striking short wooden stick against partner's stick on phrase beats)",
+        "Ground clash (striking stick sharply downward against the floor or ground)",
+        "Bowing and hat-raising (formal salute figure performed during set movement)"
+      ],
+      "formation": "Sets of 3 to 12 dancers in opposing lines or small square configurations.",
+      "level_notes": "Beginners focus on rhythm accuracy and clean stick contact before adding high stepping and whooping.",
+      "rhythm": "Duple or quadruple meter folk tune rhythm marked by strong downbeat stick contacts."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "e5e9730f8b766ae9942e7c5ee157ba715fa0c399b2f1bd9fa40868cac31dcf64",
+  "fingerprint": "c3940887d1b86a7e49c56748be922810b75f4250e1c7998c131c8a5ecdca82e2",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +122,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +138,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact step-count sequences for traditional stick-clashing routines such as Bromsberrow Heath or White Ladies Aston? Evidence needed: Video recordings or notation archives of historical Border Morris side performances."
     ]
   },
   "id": "atlas:border-morris",
@@ -45,8 +150,18 @@
   ],
   "music_options": [],
   "name": "Border Morris",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "2cf12c909d0a2b53",
+      "next_evidence": "Video recordings or notation archives of historical Border Morris side performances.",
+      "question": "What are the exact step-count sequences for traditional stick-clashing routines such as Bromsberrow Heath or White Ladies Aston?",
+      "source": "https://en.wikipedia.org/wiki/Border_Morris",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to program step-by-step interactive rhythm and movement tracking."
+    }
+  ],
+  "research_file": "research_results/border-morris.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +173,7 @@
   "slug": "border-morris",
   "sources": [
     "https://en.wikipedia.org/wiki/Border_Morris",
-    "Source: Border Morris on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Border_Morris"
+    "https://www.wikidata.org/wiki/Q4944590"
   ],
   "state": "researching",
   "video_evidence": []

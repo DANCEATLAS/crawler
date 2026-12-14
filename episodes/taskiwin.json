@@ -1,0 +1,852 @@
+{
+ "slug": "taskiwin",
+ "name": "Taskiwin",
+ "pack_version": "e2",
+ "built_at": "2026-12-14T02:34:08Z",
+ "researched_at": "2026-12-14T01:40:43Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder High Atlas practitioner and master drum carver committed to cultural transmission.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Taskiwin",
+   "Taskwin",
+   "High Atlas Berber dance",
+   "Tashelhit dance",
+   "Ahwash subgenre"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Taskiwin",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Horns of the High Atlas: Morocco's Vanishing Martial Dance",
+     "This is Taskiwin. Almoravid period origin · 2017 UNESCO Urgent Safeguarding."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (hsaqPZwcM8o)",
+     "Title card: Taskiwin · Morocco · Almoravid period origin · 2017 UNESCO Urgent Safeguarding"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Taskiwin is an Amazigh martial dance originating from the western High Atlas mountain range in central Morocco, with traditions traced back to the Almoravid period.",
+     "Historically performed by men, it functioned both as combat preparation and as a celebration of battle victories.",
+     "Early 20th-century accounts document its role in maintaining brotherhood within the leffê, a tribal alliance system operating until the 1930s."
+    ],
+    "on_screen": [
+     "Map: Morocco · Africa",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Taskiwin serves as a social link providing identity, continuity, and cohesion for High Atlas communities.",
+     "The multi-part performance structure is intended to guide spectators through reflection on life's happy and unhappy events before transitioning into music designed to ease daily troubles.",
+     "The dance is inscribed on the UNESCO Urgent Safeguarding List.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Tawlaft n tarabbut n uḥwac n taskiwin, adwwaṛ n irḥḥaln g ilbnsirn timzgadiwin.webm (https://upload.wikimedia.org/wikipedia/commons/6/60/Tawlaft_n_tarabbut_n_u%E1%B8%A5wac_n_taskiwin%2C_adwwa%E1%B9%9B_n_ir%E1%B8%A5%E1%B8%A5aln_g_ilbnsirn_timzgadiwin.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance requires approximately 20 male participants arranged in a circle around the central musicians.",
+     "Performance begins with an astara musical call to assemble the community.",
+     "Dancers execute rhythmic shoulder vibrations and foot stomping while carrying individual clay agwal drums.",
+     "Watch for Shoulder Shaking, Foot Stomping."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (hsaqPZwcM8o)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular formation of roughly 20 dancers centered around musicians."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical ensemble features three tallunt (high frame drums), at least one tal'wwatt flute, and individual agwal (small clay goblet-shaped drums) carried by each dancer.",
+     "Accompanying the percussion are the small bells affixed to the Tiskt powder horns worn by the dancers, which produce metallic accents during shoulder movements.",
+     "Listen for the Tallunt (frame drum), Tal'wwatt (flute), Agwal (clay goblet drum), Tiskt bells (powderhorn bells).",
+     "The pulse is 2/4 (binary structure).",
+     "A layered acoustic soundscape featuring high frame drum beats (tallunt) and melodic lines from the tal'wwatt flute, combined with the rhythmic ringing of small metallic bells attached to shoulder horns and percussive taps on small clay agwal drums."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Binary rhythm divided into two distinct sections matching choreographic figures."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Dancers wear a white burnous and a white turban secured by an embroidered belt.",
+     "Across the shoulder hangs a decorated silver scabbard containing a dagger.",
+     "On the left shoulder, dancers wear the Tiskt, a decorated powder horn trimmed with dark burgundy fringes and small bells."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Taskiwin represents a specific subgenre of the broader High Atlas Amazigh Ahwash tradition, native to the western High Atlas range.",
+     "Taskiwin is a martial Amazigh dance tradition classified as a subgenre of Southern Moroccan Ahwash."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Taskiwin is parent of Ahwash: Taskiwin is recognized as a specific subgenre within the broader Ahwash family of Southern Moroccan Amazigh dances."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form a wide circular boundary around the central flute and frame drum musicians",
+     "Sound the opening astara rhythm on individual agwal clay drums to signal the community",
+     "Count it: 1-2, 1-2 (two beats a bar; practice pulse only).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "High in the Western High Atlas mountains, Amazigh villagers perform Taskiwin—an endangered martial dance of shoulder vibrations and silver daggers aimed at restoring peace.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic stance and foot stomping",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic stance and foot stomping.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder High Atlas practitioner and master drum carver committed to cultural transmission."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture carrying a white burnous and shoulder-mounted powder horn and dagger.",
+      "Carrying and playing the agwal drum while keeping arms positioned to support shoulder movement.",
+      "Rapid, isolated shaking and vibrating of the shoulders."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (binary structure).",
+      "Rhythm pattern: Binary rhythm divided into two distinct sections matching choreographic figures..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form a wide circular boundary around the central flute and frame drum musicians",
+      "Step 2: Sound the opening astara rhythm on individual agwal clay drums to signal the community",
+      "Footwork from the sources: Rhythmic stomping of the feet matched to the frame drum cadence.",
+      "Drill: Practice standing upright in relaxed shoulders"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Initiate precise rapid shoulder vibrations while holding the agwal goblet drum",
+      "Step 4: Execute rhythmic foot stomping in synchronization with the binary frame drum meter",
+      "Drill: Execute binary foot stomps to frame drum counts"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid aggressive or combative body language; weapons and movement are intended to attenuate warrior spirit and promote harmony."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums. · For children: Ring game where children shake shoulder bells to make sound only when the flute plays."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums.",
+      "For children: Ring game where children shake shoulder bells to make sound only when the flute plays."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic stance and foot stomping.",
+      "Taskiwin serves as a social link providing identity, continuity, and cohesion for High Atlas communities.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Isolate shoulder vibrations while maintaining rhythm",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Isolate shoulder vibrations while maintaining rhythm.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder High Atlas practitioner and master drum carver committed to cultural transmission."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture carrying a white burnous and shoulder-mounted powder horn and dagger.",
+      "Carrying and playing the agwal drum while keeping arms positioned to support shoulder movement.",
+      "Rapid, isolated shaking and vibrating of the shoulders."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (binary structure).",
+      "Rhythm pattern: Binary rhythm divided into two distinct sections matching choreographic figures..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Maintain shoulder vibration to strike the small bells on the left-shoulder Tiskt powder horn",
+      "Drill: Isolate rapid shoulder shaking without moving lower torso"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Shoulder Shaking: Rapid vibration of the shoulders designed to sound the small bells hanging from the left-shoulder Tiskt horn.",
+      "Foot Stomping: Rhythmic striking of the feet against the ground synchronized with the tallunt frame drums.",
+      "Drill: Combine foot stomping with continuous shoulder vibration"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid aggressive or combative body language; weapons and movement are intended to attenuate warrior spirit and promote harmony."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums. · For children: Ring game where children shake shoulder bells to make sound only when the flute plays."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums.",
+      "For children: Ring game where children shake shoulder bells to make sound only when the flute plays."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circular formation of roughly 20 dancers centered around musicians."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Isolate shoulder vibrations while maintaining rhythm.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Full circle performance with agwal drum positioning",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Full circle performance with agwal drum positioning.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An elder High Atlas practitioner and master drum carver committed to cultural transmission."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright posture carrying a white burnous and shoulder-mounted powder horn and dagger.",
+      "Carrying and playing the agwal drum while keeping arms positioned to support shoulder movement.",
+      "Rapid, isolated shaking and vibrating of the shoulders."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 (binary structure).",
+      "Rhythm pattern: Binary rhythm divided into two distinct sections matching choreographic figures..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute rhythmic foot stomping in synchronization with the binary frame drum meter",
+      "Step 2: Maintain shoulder vibration to strike the small bells on the left-shoulder Tiskt powder horn",
+      "Drill: Maintain agwal holding posture during shoulder work"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Shoulder Shaking: Rapid vibration of the shoulders designed to sound the small bells hanging from the left-shoulder Tiskt horn.",
+      "Foot Stomping: Rhythmic striking of the feet against the ground synchronized with the tallunt frame drums.",
+      "Drill: Execute dynamic changes between binary music sections within the circle formation"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2, 1-2 (two beats a bar; practice pulse only)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid aggressive or combative body language; weapons and movement are intended to attenuate warrior spirit and promote harmony."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums. · For children: Ring game where children shake shoulder bells to make sound only when the flute plays."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums.",
+      "For children: Ring game where children shake shoulder bells to make sound only when the flute plays."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).",
+      "Full tempo, the whole sequence, twice. Formation: Circular formation of roughly 20 dancers centered around musicians."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Full circle performance with agwal drum positioning.",
+      "Taskiwin is a martial Amazigh dance tradition classified as a subgenre of Southern Moroccan Ahwash.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "2/4 (binary structure)",
+  "rhythm_pattern": "Binary rhythm divided into two distinct sections matching choreographic figures.",
+  "instruments": [
+   "Tallunt (frame drum)",
+   "Tal'wwatt (flute)",
+   "Agwal (clay goblet drum)",
+   "Tiskt bells (powderhorn bells)"
+  ],
+  "vocal_style": null,
+  "musical_form": "Binary structure divided into two parts, preceded by an astara opening call.",
+  "mood": [
+   "martial",
+   "reflective",
+   "rhythmic",
+   "solemn"
+  ],
+  "sound_description": "A layered acoustic soundscape featuring high frame drum beats (tallunt) and melodic lines from the tal'wwatt flute, combined with the rhythmic ringing of small metallic bells attached to shoulder horns and percussive taps on small clay agwal drums.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Taskiwin (Morocco). Meter 2/4 (binary structure). Rhythm pattern: Binary rhythm divided into two distinct sections matching choreographic figures.. Instruments: Tallunt (frame drum), Tal'wwatt (flute), Agwal (clay goblet drum), Tiskt bells (powderhorn bells). Form: Binary structure divided into two parts, preceded by an astara opening call.. Mood: martial, reflective, rhythmic, solemn. It should sound like this: A layered acoustic soundscape featuring high frame drum beats (tallunt) and melodic lines from the tal'wwatt flute, combined with the rhythmic ringing of small metallic bells attached to shoulder horns and percussive taps on small clay agwal drums. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "hsaqPZwcM8o",
+   "checked_by_vision_model": true,
+   "title": "Expo Dubai 2020 Morocco Pavilion–Ahwach Taskiwine: (1st Act)  أحواش تاسكيوين"
+  },
+  "wardrobe": {
+   "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
+   "dress_the_narrator": true,
+   "restricted_attire": false,
+   "from_sources": "Dancers wear a white burnous and a white turban secured by an embroidered belt. Across the shoulder hangs a decorated silver scabbard containing a dagger. On the left shoulder, dancers wear the Tiskt, a decorated powder horn trimmed with dark burgundy fringes and small bells.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3A%D8%AA%D8%A7%D8%B3%D9%83%D9%8A%D9%88%D9%8A%D9%86%D8%8C_%D8%A7%D9%84%D8%B1%D9%82%D8%B5%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A%D8%A9_%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%8A%D8%BA_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A_%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%283%29.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%D8%AA%D8%A7%D8%B3%D9%83%D9%8A%D9%88%D9%8A%D9%86%D8%8C_%D8%A7%D9%84%D8%B1%D9%82%D8%B5%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A%D8%A9_%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%8A%D8%BA_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A_%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%D8%AA%D8%A7%D8%B3%D9%83%D9%8A%D9%88%D9%8A%D9%86%D8%8C_%D8%A7%D9%84%D8%B1%D9%82%D8%B5%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A%D8%A9_%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%8A%D8%BA_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A_%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "EL-MASOUDYMOHAMED / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%D8%AA%D8%A7%D8%B3%D9%83%D9%8A%D9%88%D9%8A%D9%86%D8%8C_%D8%A7%D9%84%D8%B1%D9%82%D8%B5%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A%D8%A9_%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%8A%D8%BA_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A_%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8_%283%29.jpg",
+    "description": "تاسكيوين - الرقصة الاحتفالية لأمازيغ الأطلس الكبير الغربي للمغرب. مكان الحفل دوار ارحالن جماعة تمزكدوين دمسيرة اقليم شيشاوة, بتاريخ 27 شتنبر 2021,"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Tawlaft n tarabbut n uḥwac n taskiwin, adwwaṛ n irḥḥaln g ilbnsirn timzgadiwin.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Tawlaft_n_tarabbut_n_u%E1%B8%A5wac_n_taskiwin%2C_adwwa%E1%B9%9B_n_ir%E1%B8%A5%E1%B8%A5aln_g_ilbnsirn_timzgadiwin.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "EL-MASOUDYMOHAMED / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:تاسكيوين - الرقصة الاحتفالية لأمازيغ الأطلس الكبير tawlaft n tarabbut n uḥwac n taskiwin, adwwaṛ n irḥḥaln g ilbnsirn timzgadiwin.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/%D8%AA%D8%A7%D8%B3%D9%83%D9%8A%D9%88%D9%8A%D9%86_-_%D8%A7%D9%84%D8%B1%D9%82%D8%B5%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A%D8%A9_%D9%84%D8%A3%D9%85%D8%A7%D8%B2%D9%8A%D8%BA_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_tawlaft_n_tarabbut_n_u%E1%B8%A5wac_n_taskiwin%2C_adwwa%E1%B9%9B_n_ir%E1%B8%A5%E1%B8%A5aln_g_ilbnsirn_timzgadiwin.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "EL-MASOUDYMOHAMED / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Dark burgundy tassels and silver-sheathed daggers resting against white robes",
+   "Rhythmic vibration of the Tiskt powder horn bells",
+   "Circular spatial arrangement of dancers in High Atlas stone mountain villages"
+  ],
+  "costume_notes": "Dancers wear a white burnous and a white turban secured by an embroidered belt. Across the shoulder hangs a decorated silver scabbard containing a dagger. On the left shoulder, dancers wear the Tiskt, a decorated powder horn trimmed with dark burgundy fringes and small bells.",
+  "setting_notes": "Taskiwin serves as a social link providing identity, continuity, and cohesion for High Atlas communities. The multi-part performance structure is intended to guide spectators through reflection on life's happy and unhappy events before transitioning into music designed to ease daily troubles. The dance is inscribed on the UNESCO Urgent Safeguarding List.",
+  "map": {
+   "country": "Morocco",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "66 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 66,
+  "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "satu dua tiga empat",
+   "always smile",
+   "always hopping"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "notable figures",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Taskiwin",
+  "https://www.wikidata.org/wiki/Q48756613",
+  "https://fr.wikipedia.org/wiki/Taskiwin",
+  "https://it.wikipedia.org/wiki/Taskiwin",
+  "https://ich.unesco.org/en/USL/01256"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "67ae303b3ff24ee1003330ae4069746502cc3f4747d42ab0e5b09b92ebe12e62",
+ "hero_checked": "pass"
+}

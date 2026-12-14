@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "High elevated scissor leaps without assistance"
+        ],
+        "counts": "Count 1-2-3 per measure with clear drum accents.",
+        "duration_minutes": "15",
+        "game_version": "Follow-the-leader game where children take turns leading the line with simple creative poses."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Acrobatic leaps",
+          "Sudden foot stomps",
+          "Deep knee bends"
+        ],
+        "counts": "Counts 1-2 side, count 3 cross.",
+        "seated_version": "Perform arm holds at chest height and tap side-cross steps with feet while seated.",
+        "standing_version": "Execute standard lateral steps without hops, maintaining steady continuous line contact.",
+        "tempo_and_range": "Slower tempo, smaller step width."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Standard 6-measure basic step progression",
+          "source": "https://fr.wikipedia.org/wiki/Tsamikos"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Open circle or line led by a single improvising lead dancer.",
+          "source": "https://de.wikipedia.org/wiki/Tsamikos"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands joined in line, held bent 90 degrees upwards at the elbows or raised to shoulder height.",
+      "difficulty": "intermediate",
+      "footwork": "Precise lateral steps crossing in front, interspersed with low hops on the supporting leg.",
+      "formation_and_space": "Open circle or curved line progressing counterclockwise.",
+      "hips_and_torso": "Stable, dignified torso with weight controlled carefully over supporting feet.",
+      "levels_and_jumps": "Main line stays low to ground; lead dancer performs high acrobatic airborne leaps.",
+      "partnering": "Second dancer provides firm, steady hand support to allow the first dancer to perform leaps and solos.",
+      "posture": "Upright and proud trunk with shoulders back and head held elevated.",
+      "signature_moves": [
+        {
+          "description": "The lead dancer takes off kicking the right leg up followed by the left in a scissor motion, striking the foot with the back of the hand before landing.",
+          "name": "Scissor Leap"
+        }
+      ],
+      "tempo_feel": "Slow and deliberate with controlled pauses for solo improvisation.",
+      "what_to_avoid": "Avoid rushing the steps; emphasis must remain on posture, control, and rhythm rather than speed."
+    },
+    "music_profile": {
+      "instruments": [
+        "Clarinet",
+        "Violin",
+        "Laouto",
+        "Daouli",
+        "Zournas"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "Proud",
+        "Stately",
+        "Heroic",
+        "Deliberate"
+      ],
+      "musical_form": "Strophic repeating melodic phrases structured around line progressions",
+      "reference_recordings": [],
+      "rhythm_pattern": "Ternary 3/4 meter with deliberate accentuation on the primary beats",
+      "sound_description": "Stately 3/4 melodic phrases driven by resonant clarinet or zournas melodies over a steady, pulse-marking daouli or laouto accompaniment.",
+      "tempo_bpm": "70-100 BPM",
+      "vocal_style": "Instrumental or accompanied by traditional Greek folk vocalists"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Measure 1: Side step to the right on the right foot (counts 1-2), cross left foot in front of right (count 3).",
+        "Measures 2-3: Repeat Measure 1 sequence twice more while moving right.",
+        "Measure 4: Side step to the right on the right foot (counts 1-2), slight hop on right foot while bending left leg behind right (count 3).",
+        "Measure 5: Side step to the left on the left foot (counts 1-2), cross right foot in front of left (count 3).",
+        "Measure 6: Side step to the left on the left foot (counts 1-2), slight hop on left foot while bending right leg in front of left (count 3)."
+      ],
+      "formation": "Line or open circle moving counterclockwise (progressing right)",
+      "level_notes": "The basic 6-measure or simplified 8-measure educational step is straightforward; advanced performance focuses on the lead dancer's improvised leaps and balance.",
+      "rhythm": "3/4 meter (also ternary 3/8 or 6/8)"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0d49995db252498c0cf3133dddb1784a98c9b382cd1d518d4b58e1610d38ff63",
+  "fingerprint": "0e21536cfecd1a6a3979b41b62163baa33ee12e6789a0e8fd1c85f3a386e413f",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +116,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What precise mechanical handhold technique best supports the leader during high airborne leaps? Evidence needed: Instructional video demonstration from central Greek dance masters."
     ]
   },
   "id": "atlas:tsamiko",
@@ -45,8 +128,18 @@
   ],
   "music_options": [],
   "name": "Tsamiko",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "016e2b7c970eaed5",
+      "next_evidence": "Instructional video demonstration from central Greek dance masters.",
+      "question": "What precise mechanical handhold technique best supports the leader during high airborne leaps?",
+      "source": "https://en.wikipedia.org/wiki/Tsamiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "To safely teach lead and second dancer dynamics without injury."
+    }
+  ],
+  "research_file": "research_results/tsamiko.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +151,9 @@
   "slug": "tsamiko",
   "sources": [
     "https://en.wikipedia.org/wiki/Tsamiko",
-    "https://www.domnasamiou.gr/?i=portal.en.songs&id=450"
+    "https://www.wikidata.org/wiki/Q3541446",
+    "https://fr.wikipedia.org/wiki/Tsamikos",
+    "https://de.wikipedia.org/wiki/Tsamikos"
   ],
   "state": "researching",
   "video_evidence": []

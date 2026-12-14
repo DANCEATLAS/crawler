@@ -34,6 +34,30 @@
   "wikipedia_url": "https://en.wikipedia.org/wiki/Reel_of_the_51st_Highlanders",
   "wikidata_qid": "Q7306881",
   "unesco": false,
+  "hero_video_youtube_id": "dT98p61a3Z4",
+  "video_stack": [
+   {
+    "youtube_id": "dT98p61a3Z4",
+    "role": "hero",
+    "title": "Scottish Country Dance: Reel of the 51st Division",
+    "channel": "Scottish Country Dancing",
+    "hd": true
+   },
+   {
+    "youtube_id": "DV87CLexQO4",
+    "role": "rendition",
+    "title": "The Reel of the 51st Division, danced by 10 men from Strictly Scottish 2001",
+    "channel": "RSCDS Edinburgh",
+    "hd": false
+   },
+   {
+    "youtube_id": "_Tc0hpJOja0",
+    "role": "rendition",
+    "title": "University of Edinburgh dance the Reel of the 51st Highland Division!",
+    "channel": "Kyle Howie",
+    "hd": true
+   }
+  ],
   "tier": "content_ready",
   "publish_gate": "publish",
   "_is_sacred": false,
@@ -54,7 +78,13 @@
    }
   ],
   "movie_ready": false,
-  "tradition_status": "living"
+  "tradition_status": "living",
+  "hero_source": "crawler:crowd_wisdom_confident",
+  "hero_qc": {
+   "verdict": "pass",
+   "checked_at": "2026-12-14T01:54:47Z",
+   "soft_fail": []
+  }
  },
  "profile": {
   "sections": {
@@ -222,20 +252,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "lesson_plan",
@@ -246,28 +268,80 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "hero_video",
-    "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "arms": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "dT98p61a3Z4",
+   "url": "https://www.youtube.com/watch?v=dT98p61a3Z4",
+   "analysed_on": "2026-12-14",
+   "observation": {
+    "setting": "outdoor public event on a grassy field",
+    "dancers": "8 dancers, mixed gender, in a group",
+    "formation_and_space": "a square set of four couples, with dancers moving in a circle and in lines",
+    "posture": "upright torso, knees slightly bent, weight on the balls of the feet",
+    "footwork": "rhythmic stepping, including skipping and hopping steps, consistent with Scottish country dance",
+    "arms_and_hands": "arms are held at shoulder height or above, hands are joined in a circle or with partners",
+    "hips_and_torso": "torso remains upright, with some rotation during turns",
+    "partnering": "dancers hold hands with partners and other dancers in the set",
+    "levels_jumps_turns": "dancers perform turns and circular movements, with some hopping",
+    "costume_and_props": "men wear kilts, women wear skirts and dresses",
+    "cannot_infer": "the exact footwork is difficult to see due to the distance and the grass",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "dancers in a square formation, holding hands and moving in a circle"
+     },
+     {
+      "start_s": 15,
+      "end_s": 25,
+      "what": "dancers perform a turn with their partners, holding hands"
+     },
+     {
+      "start_s": 30,
+      "end_s": 40,
+      "what": "dancers in a circle, moving in a clockwise direction"
+     },
+     {
+      "start_s": 135,
+      "end_s": 145,
+      "what": "dancers in a circle, moving in a counter-clockwise direction"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/reel-of-the-51st-highlanders.json"
  },
- "fingerprint": "03d68a16982a3332",
- "updated": "2026-12-13"
+ "fingerprint": "a3041b6646caab69",
+ "updated": "2026-12-14"
 }

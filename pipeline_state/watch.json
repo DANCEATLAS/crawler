@@ -24,16 +24,26 @@
     "https://europepmc.org/article/MED/43118836",
     "https://europepmc.org/article/MED/42065978",
     "https://europepmc.org/article/MED/42775941"
+   ],
+   "why_people_stay": [
+    "https://europepmc.org/article/MED/43148131",
+    "https://europepmc.org/article/MED/43139024",
+    "https://europepmc.org/article/MED/43173624",
+    "https://europepmc.org/article/MED/43058267",
+    "https://europepmc.org/article/MED/42933194"
    ]
   },
   "last_read": {
-   "makers_of_motion": "2026-12-13"
+   "makers_of_motion": "2026-12-13",
+   "why_people_stay": "2026-12-14"
   },
   "read": {
-   "makers_of_motion": 5
+   "makers_of_motion": 5,
+   "why_people_stay": 5
   },
   "kept": {
-   "makers_of_motion": 2
+   "makers_of_motion": 2,
+   "why_people_stay": 4
   },
   "found": [
    {
@@ -67,6 +77,70 @@
      "read": "gemini-3.5-flash-lite",
      "confirmed": "gemini-3.1-flash-lite"
     }
+   },
+   {
+    "on": "2026-12-14",
+    "subject": "why_people_stay",
+    "title": "Design and User Experience of the HEROES Exergame: Preliminary Cross-Sectional Observational Study",
+    "published": "2026-12-07",
+    "journal": "JMIR serious games",
+    "address": "https://europepmc.org/article/MED/43148131",
+    "says": "An 8-stroke-patient test of a home exergame using virtual perturbation and reactive stepping showed good usability and safety perception, but only 8 participants were evaluated.",
+    "touches": "P5",
+    "how": "supports",
+    "why": "Provides user experience data for home-based balance training and physical limitations like stroke.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-14",
+    "subject": "why_people_stay",
+    "title": "Adaptation of a Cultural-Based Lifestyle Intervention for Preventing Alzheimer's Disease: The 'IKE Kupuna Project",
+    "published": "2026-12-04",
+    "journal": "Dementia (London, England)",
+    "address": "https://europepmc.org/article/MED/43139024",
+    "says": "A study of 15 interviews and 3 focus groups on adapting a hula-based program for Native Hawaiians found socialization and multidimensional aspects are key to satisfaction and retention.",
+    "touches": "K1",
+    "how": "supports",
+    "why": "Highlights socialization as a key component for retention and community in dance interventions.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-14",
+    "subject": "why_people_stay",
+    "title": "Development and Effectiveness of an AI-Assisted Exergame Based on the Vivifrail Program for Older Adults with Physical Frailty: A Pilot Study",
+    "published": "2026-11-26",
+    "journal": "Healthcare (Basel, Switzerland)",
+    "address": "https://europepmc.org/article/MED/43173624",
+    "says": "A 12-week trial of 60 frail older adults using an AI exergame found 33.3% attrition in the exergame group, low adherence, but high enjoyment and usability.",
+    "touches": "R10",
+    "how": "supports",
+    "why": "Measures adherence and attrition rates among older adults using movement exergames over months.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
+   },
+   {
+    "on": "2026-12-14",
+    "subject": "why_people_stay",
+    "title": "Feasibility and acceptability of Ballet for All Kids: A pilot study of a recreational ballet program for children with autism",
+    "published": "2026-10-24",
+    "journal": "Complementary therapies in clinical practice",
+    "address": "https://europepmc.org/article/MED/42933194",
+    "says": "A trial of a recreational ballet program for 24 children with autism showed a 79% completion rate, high attendance, and significant improvements in participation and reduced repetitive behaviors.",
+    "touches": "P4",
+    "how": "supports",
+    "why": "Shows high retention and feasibility for children with autism engaging in a structured dance program.",
+    "by": {
+     "read": "gemini-3.5-flash-lite",
+     "confirmed": "gemini-3.1-flash-lite"
+    }
    }
   ],
   "nights": [
@@ -83,8 +157,22 @@
     ],
     "how": "read",
     "kept": 2
+   },
+   {
+    "day": "2026-12-14",
+    "subject": "why_people_stay",
+    "in_the_index": 25,
+    "given_newest_first": false,
+    "new": 5,
+    "readings": 5,
+    "models": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "how": "read",
+    "kept": 4
    }
   ],
-  "turn": 1
+  "turn": 2
  }
 }

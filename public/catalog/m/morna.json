@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 3,
   "one_witness": 10,
-  "missing": 19
+  "missing": 16
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "morna",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -128,10 +132,122 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Cesária Évora",
+     "musicbrainz": "ceafdf2f-bc18-4b99-8c71-d1834b0065c3",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Titina",
+     "musicbrainz": "ba46c4a5-8b56-410c-98c2-2f93de5e7047",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Nha Sentimento",
+     "by": "Cesária Évora",
+     "year": "2009",
+     "wikidata": "Q4045330",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cabo Verde",
+     "by": "Cesária Évora",
+     "year": "1997",
+     "wikidata": "Q5015739",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Café Atlantico",
+     "by": "Cesária Évora",
+     "year": "1999",
+     "wikidata": "Q5017224",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "La Diva Aux Pieds Nus",
+     "by": "Cesária Évora",
+     "year": "1988",
+     "wikidata": "Q6462245",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Rogamar",
+     "by": "Cesária Évora",
+     "year": "2006",
+     "wikidata": "Q7357682",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Voz d'Amor",
+     "by": "Cesária Évora",
+     "year": "2003",
+     "wikidata": "Q7942528",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Live à l'Olympia",
+     "by": "Cesária Évora",
+     "year": "1996",
+     "wikidata": "Q6658126",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Miss Perfumado",
+     "by": "Cesária Évora",
+     "year": "1992",
+     "wikidata": "Q10330950",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Cesária",
+     "by": "Cesária Évora",
+     "year": "1995",
+     "wikidata": "Q2947080",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Distino di Belita",
+     "by": "Cesária Évora",
+     "year": "1990",
+     "wikidata": "Q5283009",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "one witness",
@@ -179,5 +295,5 @@
   "the_tradition_is_named": "Cape Verde, Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }

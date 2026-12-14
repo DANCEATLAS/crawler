@@ -1,13 +1,99 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Handling sharp replica daggers or heavy accessories"
+        ],
+        "counts": "Simple 1-2 binary beats.",
+        "duration_minutes": "5",
+        "game_version": "Ring game where children shake shoulder bells to make sound only when the flute plays."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Heavy foot stomping",
+          "Sudden torso twists"
+        ],
+        "counts": "1-2 binary counts for shoulder pulses.",
+        "seated_version": "Perform shoulder shaking and upper-body isolated vibrations while seated in a chair, shaking hand-held shakers or small drums.",
+        "standing_version": "Perform shoulder vibrations standing in place with supported wide base, omitting foot stomping.",
+        "tempo_and_range": "Moderate tempo feel with comfortable upper chest shoulder movement range."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Shoulder vibration technique with Tiskt horn bells accentuation",
+          "source": "https://en.wikipedia.org/wiki/Taskiwin"
+        },
+        {
+          "description": "Circular formation entry following astara musical call",
+          "source": "https://it.wikipedia.org/wiki/Taskiwin"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Carrying and playing the agwal drum while keeping arms positioned to support shoulder movement.",
+      "difficulty": "intermediate",
+      "footwork": "Rhythmic stomping of the feet matched to the frame drum cadence.",
+      "formation_and_space": "Circular formation of roughly 20 dancers centered around musicians.",
+      "hips_and_torso": "Rapid, isolated shaking and vibrating of the shoulders.",
+      "levels_and_jumps": "Ground-level standing posture with stomping actions; no elevated jumps described.",
+      "partnering": "Group circle formation without direct physical pairing.",
+      "posture": "Upright posture carrying a white burnous and shoulder-mounted powder horn and dagger.",
+      "signature_moves": [
+        {
+          "description": "Rapid vibration of the shoulders designed to sound the small bells hanging from the left-shoulder Tiskt horn.",
+          "name": "Shoulder Shaking"
+        },
+        {
+          "description": "Rhythmic striking of the feet against the ground synchronized with the tallunt frame drums.",
+          "name": "Foot Stomping"
+        }
+      ],
+      "tempo_feel": "Steady binary drive supporting rapid shoulder vibrations.",
+      "what_to_avoid": "Avoid aggressive or combative body language; weapons and movement are intended to attenuate warrior spirit and promote harmony."
+    },
+    "music_profile": {
+      "instruments": [
+        "Tallunt (frame drum)",
+        "Tal'wwatt (flute)",
+        "Agwal (clay goblet drum)",
+        "Tiskt bells (powderhorn bells)"
+      ],
+      "meter": "2/4 (binary structure)",
+      "mood_keywords": [
+        "martial",
+        "reflective",
+        "rhythmic",
+        "solemn"
+      ],
+      "musical_form": "Binary structure divided into two parts, preceded by an astara opening call.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Binary rhythm divided into two distinct sections matching choreographic figures.",
+      "sound_description": "A layered acoustic soundscape featuring high frame drum beats (tallunt) and melodic lines from the tal'wwatt flute, combined with the rhythmic ringing of small metallic bells attached to shoulder horns and percussive taps on small clay agwal drums.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a wide circular boundary around the central flute and frame drum musicians",
+        "Sound the opening astara rhythm on individual agwal clay drums to signal the community",
+        "Initiate precise rapid shoulder vibrations while holding the agwal goblet drum",
+        "Execute rhythmic foot stomping in synchronization with the binary frame drum meter",
+        "Maintain shoulder vibration to strike the small bells on the left-shoulder Tiskt powder horn"
+      ],
+      "formation": "Circle of approximately 20 male dancers surrounding central musicians.",
+      "level_notes": "Requires isolated upper-body control for shoulder shaking while maintaining foot stomping and drum play.",
+      "rhythm": "Binary rhythm (two-part musical structure) driven by tallunt frame drums and tal'wwatt flute."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b2ea83caeab00ea0622df5460b62e8be94cb196ff55acb995cf0fc56dc1d1404",
+  "fingerprint": "f7386489e4fa26d03140bac76d945989f1db3dc4a95d4618a15c284a910d895c",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +101,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, social_formats, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +117,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the exact frequency and amplitude of shoulder vibration required to sound the Tiskt bells correctly? Evidence needed: High-frame-rate field recordings of master Taskiwin dancers in High Atlas villages."
     ]
   },
   "id": "atlas:taskiwin",
@@ -45,8 +129,18 @@
   ],
   "music_options": [],
   "name": "Taskiwin",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "07c62c26b2e7e4dc",
+      "next_evidence": "High-frame-rate field recordings of master Taskiwin dancers in High Atlas villages.",
+      "question": "What is the exact frequency and amplitude of shoulder vibration required to sound the Tiskt bells correctly?",
+      "source": "https://ich.unesco.org/en/USL/01256",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to build precise algorithmic motion analysis for teaching shoulder isolation."
+    }
+  ],
+  "research_file": "research_results/taskiwin.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +152,11 @@
   "slug": "taskiwin",
   "sources": [
     "https://en.wikipedia.org/wiki/Taskiwin",
-    "Source: Taskiwin on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Taskiwin"
+    "https://www.wikidata.org/wiki/Q48756613",
+    "https://fr.wikipedia.org/wiki/Taskiwin",
+    "https://it.wikipedia.org/wiki/Taskiwin",
+    "https://ich.unesco.org/en/USL/01256"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

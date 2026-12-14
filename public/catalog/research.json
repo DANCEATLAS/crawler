@@ -2,26 +2,33 @@
  "contract": "da_research_v1",
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
-  "topics": 98,
-  "read": 84,
-  "next": 0,
-  "waiting": 0,
+  "topics": 112,
+  "read": 90,
+  "next": 6,
+  "waiting": 2,
   "thin": 14,
   "no_sources": 0,
   "unanswered": 0,
-  "owner_topics": 32,
-  "owner_read": 25,
-  "papers": 49,
-  "papers_shown": 49,
-  "findings_checked": 388,
+  "owner_topics": 46,
+  "owner_read": 31,
+  "papers": 52,
+  "papers_shown": 52,
+  "findings_checked": 411,
   "searches": 58,
-  "searches_asked": 31
+  "searches_asked": 32
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
- "next": [],
+ "next": [
+  "learning_in_the_first_language",
+  "mouth_music_for_dancing",
+  "songs_that_time_the_work",
+  "call_and_response",
+  "music_with_a_part_left_out",
+  "music_taught_through_movement"
+ ],
  "groups": [
   {
    "key": "ease",
@@ -1391,6 +1398,341 @@
       "counts_and_rhythm"
      ],
      "on": "2026-12-08"
+    }
+   ]
+  },
+  {
+   "key": "voice",
+   "name": "The voice of the lesson, in the learner's language",
+   "owner": true,
+   "topics": [
+    {
+     "key": "the_caller",
+     "name": "the caller",
+     "state": "read",
+     "tags": [
+      "counts_and_rhythm",
+      "music_early"
+     ],
+     "on": "2026-12-14",
+     "principle": "Callers guide dancers by prompting figures and managing the progression of difficulty throughout an event.",
+     "for_the_teacher": [
+      "Begin sessions slowly with easier moves to give learners a chance to succeed early on."
+     ],
+     "findings": [
+      {
+       "finding": "Callers help participants organize themselves and teach the moves during a walkthrough before calling them during the dance.",
+       "quote": "They are responsible for helping attendees find partners and organize themselves into contra lines, for teaching them the moves of the dance during a walkthrough, and for calling the moves during the dance until the dancers have it memorized.",
+       "source": "https://en.wikipedia.org/wiki/Caller_(dancing)"
+      },
+      {
+       "finding": "Callers generally start the evening slowly to help warm dancers up and provide early opportunities for success.",
+       "quote": "Generally callers start the evening slowly to warm dancers up, and to give them chances to succeed during the first tip.",
+       "source": "https://en.wikipedia.org/wiki/Caller_(dancing)"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Caller_(dancing)",
+       "title": "Caller (dancing)",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
+    },
+    {
+     "key": "hearing_a_voice_over_music",
+     "name": "hearing a voice over music",
+     "state": "read",
+     "tags": [
+      "music_early",
+      "counts_and_rhythm"
+     ],
+     "on": "2026-12-14",
+     "principle": "Auditory masking and background sounds affect how speech and music are perceived together, but familiar music and rhythms can support attention and cognitive processing.",
+     "for_the_teacher": [
+      "Use familiar background music so learners can easily tune it out and focus on your spoken instructions."
+     ],
+     "when_it_does_not_apply": "Vocal music or unfamiliar songs can hinder concurrent speech recognition and verbal tasks.",
+     "findings": [
+      {
+       "finding": "Simultaneous sounds within the same critical bandwidth can mask one another, making the quieter sound inaudible or harder to distinguish.",
+       "quote": "when signals are perceived as a combination tone, they are said to reside in the same critical bandwidth.",
+       "source": "https://en.wikipedia.org/wiki/Auditory_masking"
+      },
+      {
+       "finding": "Familiar background music allows listeners to allocate fewer attentional resources to the background and better monitor concurrent speech.",
+       "quote": "familiar music is easier to tune out (listeners already know the song's expectancies) and thus can allocate fewer attentional resources to the background music to better monitor concurrent speech material.",
+       "source": "https://europepmc.org/article/MED/36291252"
+      },
+      {
+       "finding": "Auditory rhythms with a regular beat provide temporal expectations that entrain attention and facilitate perception of visual stimuli.",
+       "quote": "Auditory rhythms with a regular beat provide temporal expectations that entrain attention and facilitate perception of visual stimuli aligned with the beat.",
+       "source": "https://europepmc.org/article/MED/31759191"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Auditory_masking",
+       "title": "Auditory masking",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/36291252",
+       "title": "Familiarity of Background Music Modulates the Cortical Tracking of Target Speech at the \"Cocktail Party\"",
+       "authors": "Brown JA, Bidelman GM.",
+       "year": "2022",
+       "journal": "Brain sciences"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/31759191",
+       "title": "Temporal predictions provided by musical rhythm influence visual memory encoding",
+       "authors": "Johndro H, Jacobs L, Patel AD, Race E.",
+       "year": "2019",
+       "journal": "Acta psychologica"
+      }
+     ]
+    },
+    {
+     "key": "words_set_to_a_tune",
+     "name": "words set to a tune",
+     "state": "read",
+     "tags": [
+      "counts_and_rhythm"
+     ],
+     "on": "2026-12-14",
+     "principle": "Effective song composition aligns linguistic stress with musical meter to enhance comprehension and rhythmic engagement.",
+     "for_the_teacher": [
+      "Use music with a clear, regular beat to help students synchronize their movements.",
+      "When teaching choreography to lyrics, ensure the most important steps land on the stressed syllables and strong beats of the music.",
+      "Encourage students to speak the lyrics or counts aloud to help them feel the natural accentuation before adding movement."
+     ],
+     "findings": [
+      {
+       "finding": "Music is more effective than speech at driving movement because of its regular temporal structure and isochronous beats.",
+       "quote": "Music's peculiar and regular temporal structure is likely to be the main factor fostering tight coupling between sound and movement.",
+       "source": "https://europepmc.org/article/MED/23936534"
+      },
+      {
+       "finding": "Aligning strong linguistic syllables with strong musical beats improves a listener's ability to track the beat and understand the lyrics.",
+       "quote": "Overall, these findings suggest that alignment of linguistic stress and musical meter in song enhances musical beat tracking and comprehension of lyrics by synchronizing neural activity with strong syllables.",
+       "source": "https://europepmc.org/article/MED/22144972"
+      },
+      {
+       "finding": "Good prosody in songwriting involves matching the natural accent of speech with the rhythmic and melodic accents of the music.",
+       "quote": "In this narrow sense, a setting exhibits good prosody when stressed syllables of a lyric fall on stressed beats or prominent melodic notes, so that the sung text approximates natural speech.",
+       "source": "https://en.wikipedia.org/wiki/Prosody_(music)"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://europepmc.org/article/MED/23936534",
+       "title": "Why movement is captured by music, but less by speech: role of temporal regularity",
+       "authors": "Dalla Bella S, Białuńska A, Sowiński J, Sowiński J.",
+       "year": "2013",
+       "journal": "PloS one"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/22144972",
+       "title": "EEG Correlates of Song Prosody: A New Look at the Relationship between Linguistic and Musical Rhythm",
+       "authors": "Gordon RL, Magne CL, Large EW.",
+       "year": "2011",
+       "journal": "Frontiers in psychology"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Prosody_(music)",
+       "title": "Prosody (music)",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
+    },
+    {
+     "key": "spoken_rhythm_syllables",
+     "name": "spoken rhythm syllables",
+     "state": "read",
+     "tags": [
+      "counts_and_rhythm",
+      "culture_and_meaning"
+     ],
+     "on": "2026-12-14",
+     "principle": "Vocalizing rhythmic syllables is a powerful tool for memorizing, communicating, and performing complex rhythmic structures.",
+     "for_the_teacher": [
+      "Teach students to speak rhythmic syllables aloud while practicing their steps to help them internalize the timing.",
+      "Use specific vocal patterns like 'Tha Ka' for two subdivisions or 'Tha Ki Ta' for three to help students distinguish between different rhythmic groupings."
+     ],
+     "findings": [
+      {
+       "finding": "Vocalizing rhythmic syllables allows for the composition, memorization, communication, and performance of rhythms.",
+       "quote": "both allow for the composition, memorization, communication, and performance of rhythms.",
+       "source": "https://en.wikipedia.org/wiki/Konnakol"
+      },
+      {
+       "finding": "The human voice provides a direct way to express percussive aspects of music.",
+       "quote": "The human voice has a direct and dramatic way of expressing the percussive aspects in music directly.",
+       "source": "https://en.wikipedia.org/wiki/Konnakol"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Konnakol",
+       "title": "Konnakol",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
+    },
+    {
+     "key": "counting_aloud",
+     "name": "counting aloud",
+     "state": "read",
+     "tags": [
+      "counts_and_rhythm",
+      "chunking"
+     ],
+     "on": "2026-12-14",
+     "principle": "Counting systems use numbers or specific syllables to help learners maintain a steady pulse, identify stressed beats, and decipher complex rhythmic subdivisions.",
+     "for_the_teacher": [
+      "Use a consistent counting system, such as numbers or syllables, to help the learner identify the stressed beats in a dance phrase.",
+      "Introduce rhythmic syllables for complex steps before explaining the technical timing or note values.",
+      "Ensure the learner maintains a steady pulse by counting aloud with them during practice."
+     ],
+     "findings": [
+      {
+       "finding": "Counting helps learners maintain a consistent tempo and identify which beats are emphasized.",
+       "quote": "In addition to helping to normalize the time taken up by each beat, counting allows easier identification of the beats that are stressed.",
+       "source": "https://en.wikipedia.org/wiki/Counting_(music)"
+      },
+      {
+       "finding": "Using specific syllables for subdivisions can help learners internalize rhythm before they understand fractional note values.",
+       "quote": "In some approaches, \"rote-before-note\", the fractional definitions of notes are not taught to children until after they are able to perform syllable or phrase-based versions of these rhythms.",
+       "source": "https://en.wikipedia.org/wiki/Counting_(music)"
+      },
+      {
+       "finding": "The primary goal of any counting method is to ensure the rhythm remains accurate and the pulse remains steady.",
+       "quote": "However the counting may be syllabized, the important skill is to keep the pulse steady and the division exact.",
+       "source": "https://en.wikipedia.org/wiki/Counting_(music)"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Counting_(music)",
+       "title": "Counting (music)",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
+    },
+    {
+     "key": "rhythm_of_a_language",
+     "name": "rhythm of a language",
+     "state": "read",
+     "tags": [
+      "counts_and_rhythm",
+      "culture_and_meaning"
+     ],
+     "on": "2026-12-14",
+     "principle": "Language rhythm is not a rigid category but a continuum where languages exhibit varying degrees of syllable-timed and stress-timed characteristics depending on context and speaker.",
+     "for_the_teacher": [
+      "Encourage learners to experiment with different rhythmic feels for the same movement, as rhythm is flexible rather than fixed.",
+      "Allow learners to adapt the timing of a movement based on their own natural speed and the specific context of the dance phrase."
+     ],
+     "when_it_does_not_apply": "The source notes that while the continuum model is widely accepted, empirical studies have struggled to find consistent acoustic correlates for these rhythmic types, making the concept a subject of ongoing linguistic debate.",
+     "findings": [
+      {
+       "finding": "Languages do not fit into strict rhythmic categories but instead exist on a continuum where both syllable and stress timing are present to varying degrees.",
+       "quote": "T. F. Mitchell claimed that there is no language which is totally syllable-timed or totally stress-timed; rather, all languages display both sorts of timing.",
+       "source": "https://en.wikipedia.org/wiki/Isochrony"
+      },
+      {
+       "finding": "The rhythmic timing of a language can change based on the speaker's context, speech rate, and individual characteristics.",
+       "quote": "different types of timing will be exhibited by the same speaker on different occasions and in different contexts.",
+       "source": "https://en.wikipedia.org/wiki/Isochrony"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Isochrony",
+       "title": "Isochrony",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
+     ]
+    },
+    {
+     "key": "learning_in_the_first_language",
+     "name": "learning in the first language",
+     "state": "next",
+     "tags": [
+      "from_what_you_already_do",
+      "dance_is_for_everyone"
+     ]
+    },
+    {
+     "key": "mouth_music_for_dancing",
+     "name": "mouth music for dancing",
+     "state": "next",
+     "tags": [
+      "counts_and_rhythm",
+      "culture_and_meaning"
+     ]
+    },
+    {
+     "key": "songs_that_time_the_work",
+     "name": "songs that time the work",
+     "state": "next",
+     "tags": [
+      "counts_and_rhythm",
+      "social_connection"
+     ]
+    },
+    {
+     "key": "call_and_response",
+     "name": "call and response",
+     "state": "next",
+     "tags": [
+      "counts_and_rhythm",
+      "social_connection",
+      "play_and_variation"
+     ]
+    },
+    {
+     "key": "music_with_a_part_left_out",
+     "name": "music with a part left out",
+     "state": "next",
+     "tags": [
+      "music_early",
+      "layering"
+     ]
+    },
+    {
+     "key": "music_taught_through_movement",
+     "name": "music taught through movement",
+     "state": "next",
+     "tags": [
+      "counts_and_rhythm",
+      "music_early",
+      "feel_and_groove"
+     ]
+    },
+    {
+     "key": "saying_the_cue_oneself",
+     "name": "saying the cue oneself",
+     "state": "waiting",
+     "tags": [
+      "counts_and_rhythm",
+      "self_check"
+     ]
+    },
+    {
+     "key": "the_musical_phrase",
+     "name": "the musical phrase",
+     "state": "waiting",
+     "tags": [
+      "counts_and_rhythm",
+      "chunking"
+     ]
     }
    ]
   },
@@ -4709,6 +5051,143 @@
  ],
  "papers": [
   {
+   "key": "paper-med-30555390",
+   "title": "Watching or Listening: How Visual and Verbal Information Contribute to Learning a Complex Dance Phrase",
+   "on": "2026-12-14",
+   "tags": [
+    "demo_first",
+    "character_and_attitude",
+    "learner_as_dancer"
+   ],
+   "authors": "Bläsing BE, Coogan J, Biondi J, Schack T.",
+   "year": "2018",
+   "journal": "Frontiers in psychology",
+   "url": "https://europepmc.org/article/MED/30555390",
+   "cited_by": 8,
+   "principle": "Learning dance movements through visual observation is more effective for recall and accuracy than verbal instruction alone, though both methods support individual interpretation.",
+   "for_the_teacher": [
+    "Prioritize visual demonstration as the primary method for teaching new movement phrases to ensure better recall.",
+    "Use verbal descriptions to supplement visual demonstrations, specifically to help students develop their own interpretation and connection to the movement.",
+    "Combine visual and verbal modalities to provide a multimodal learning experience that supports both technical accuracy and personal expression."
+   ],
+   "when_it_does_not_apply": "The study focused on second-year dance students, so results may differ for absolute beginners or those with different training backgrounds.",
+   "findings": [
+    {
+     "finding": "Visual observation is more effective than verbal instruction for learning and recalling dance movements.",
+     "quote": "Results show that learning from observation resulted in better learning outcomes in terms of both recall and approximation of the model phrase",
+     "source": "https://europepmc.org/article/MED/30555390"
+    },
+    {
+     "finding": "Dancers often prefer visual learning because it aligns with their established training habits.",
+     "quote": "most participants preferred learning initially from observation and found it more familiar, which points toward an influence of learning habit caused by common training practice.",
+     "source": "https://europepmc.org/article/MED/30555390"
+    },
+    {
+     "finding": "Verbal instruction is a valuable tool for supporting a dancer's personal expression and connection to the movement.",
+     "quote": "learning dance movement through verbal instruction might provide a promising way to support dancers' individual interpretation of and identification with the movement material.",
+     "source": "https://europepmc.org/article/MED/30555390"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/30555390",
+     "title": "Watching or Listening: How Visual and Verbal Information Contribute to Learning a Complex Dance Phrase",
+     "authors": "Bläsing BE, Coogan J, Biondi J, Schack T.",
+     "year": "2018",
+     "journal": "Frontiers in psychology"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-29447910",
+   "title": "Preventing non-contact ACL injuries in female athletes: What can we learn from dancers?",
+   "on": "2026-12-14",
+   "tags": [
+    "repetition",
+    "feel_and_groove",
+    "body_adaptation"
+   ],
+   "authors": "Turner C, Crow S, Crowther T, Keating B, Saupan T, Pyfer J, Vialpando K, Lee SP.",
+   "year": "2018",
+   "journal": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
+   "url": "https://europepmc.org/article/MED/29447910",
+   "cited_by": 14,
+   "principle": "Providing specific verbal movement instructions can negatively impact landing mechanics in individuals without prior dance training.",
+   "for_the_teacher": [
+    "Avoid providing complex verbal instructions for landing movements to beginners, as it may disrupt their natural mechanics.",
+    "Focus on building foundational movement experience over time rather than relying on acute verbal corrections for complex physical tasks."
+   ],
+   "when_it_does_not_apply": "The study specifically examined female subjects aged 18-25 and focused on drop landing tasks.",
+   "findings": [
+    {
+     "finding": "Dancers naturally exhibit safer landing mechanics, such as reduced knee valgus, compared to non-dancers.",
+     "quote": "Compared to non-dancers, dancers demonstrated generally greater gluteus maximus activation and a decreased knee abduction (i.e. valgus) angle during drop landing.",
+     "source": "https://europepmc.org/article/MED/29447910"
+    },
+    {
+     "finding": "Verbal instructions can disrupt the landing technique of those who lack dance experience.",
+     "quote": "A significant interaction showed that instruction led to increased knee valgus angle in non-dancers but not dancers (p = .014).",
+     "source": "https://europepmc.org/article/MED/29447910"
+    },
+    {
+     "finding": "Acute movement instruction may be counterproductive for individuals without a background in dance training.",
+     "quote": "Providing acute movement instruction was shown to disrupt the landing mechanics in those with no dance training experience.",
+     "source": "https://europepmc.org/article/MED/29447910"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/29447910",
+     "title": "Preventing non-contact ACL injuries in female athletes: What can we learn from dancers?",
+     "authors": "Turner C, Crow S, Crowther T, Keating B, Saupan T, Pyfer J, Vialpando K, Lee SP.",
+     "year": "2018",
+     "journal": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-31333524",
+   "title": "How Do We Recognize Emotion From Movement? Specific Motor Components Contribute to the Recognition of Each Emotion",
+   "on": "2026-12-14",
+   "tags": [
+    "character_and_attitude",
+    "feel_and_groove",
+    "reason_for_the_movement"
+   ],
+   "authors": "Melzer A, Shafir T, Tsachor RP.",
+   "year": "2019",
+   "journal": "Frontiers in psychology",
+   "url": "https://europepmc.org/article/MED/31333524",
+   "cited_by": 29,
+   "principle": "Specific motor components, such as those defined in Laban Movement Analysis, are sufficient to convey and elicit recognizable emotions even without an explicit intent to portray them.",
+   "for_the_teacher": [
+    "Incorporate specific Laban movement components into choreography to help students embody and communicate intended emotional qualities.",
+    "Encourage students to focus on the physical quality of their movement, as these components alone are sufficient to convey emotion to an audience."
+   ],
+   "when_it_does_not_apply": "The study focused on healthy adults aged 19-48 and specific basic emotions (anger, sadness, fear, happiness); it does not address complex or nuanced emotional states.",
+   "findings": [
+    {
+     "finding": "Specific movement components are enough for observers to identify emotions like happiness, sadness, fear, and anger.",
+     "quote": "our results indicated that these specific Laban motor components not only enhance feeling the associated emotions when moved, but also contribute to recognition of the associated emotions when being observed",
+     "source": "https://europepmc.org/article/MED/31333524"
+    },
+    {
+     "finding": "The ability to recognize emotions from movement occurs even when the person moving is not trying to act out a specific feeling.",
+     "quote": "our current study aimed to investigate if movements composed from those sets would be recognized as expressing those emotions, regardless of any instruction to the mover to portray emotion.",
+     "source": "https://europepmc.org/article/MED/31333524"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/31333524",
+     "title": "How Do We Recognize Emotion From Movement? Specific Motor Components Contribute to the Recognition of Each Emotion",
+     "authors": "Melzer A, Shafir T, Tsachor RP.",
+     "year": "2019",
+     "journal": "Frontiers in psychology"
+    }
+   ]
+  },
+  {
    "key": "paper-med-41059347",
    "title": "Healing minds, moving bodies: measuring the mental health effects of online dance during the COVID-19 pandemic",
    "on": "2026-12-13",
@@ -6781,6 +7260,6 @@
    ]
   }
  ],
- "fingerprint": "2928f0b0ca336d7a",
- "updated": "2026-12-13"
+ "fingerprint": "2ad47e7354978693",
+ "updated": "2026-12-14"
 }

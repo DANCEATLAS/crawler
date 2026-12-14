@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 8,
+  "held": 1,
+  "one_witness": 7,
   "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
@@ -58,8 +58,14 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Kete hand movements",
+     "counts": "free count",
+     "teacher": "Oyoos Art & Crafts ",
+     "lesson": "NN3ovqmTCIg"
+    },
     {
      "step": "Basic step",
      "counts": "right-left",
@@ -68,6 +74,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Oyoos Art & Crafts , in a filmed lesson",
     "the teacher Prince Agyenim Boateng , in a filmed lesson"
    ]
   },
@@ -146,6 +153,10 @@
     {
      "call": "right",
      "teachers": 1
+    },
+    {
+     "call": "the hand movements",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -174,5 +185,5 @@
   "the_tradition_is_named": "Ghana, Asante/Akan (Kumasi)",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-14"
 }

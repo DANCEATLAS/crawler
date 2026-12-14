@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-13T02:50:27Z_
+_Generated 2026-12-14T02:37:46Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ _Generated 2026-12-13T02:50:27Z_
 | dance-in-cuba | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | haitian-carnival | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | punjabi-dance | reject | 10.0 | judge_score=10.0, not_a_dance |  |
+| abhinavabharati | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
 | feather-step | reject | 9.85 | citations, country, region, judge_score=9.85, not_a_dance |  |
 | fleckerl | reject | 9.85 | judge_score=9.85, not_a_dance |  |
@@ -77,6 +78,9 @@ _Generated 2026-12-13T02:50:27Z_
 | rain-dancing | reject | 9.7 | country, judge_score=9.7, not_a_dance, sacred |  |
 | ski-ballet | reject | 9.7 | not_duplicate, sections_filled, judge_score=9.7, not_a_dance | acro-dance |
 | candomble | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
+| bommalattam | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
+| chaupai-poetry | reject | 9.7 | profile_long_len, judge_score=9.7, not_a_dance, sacred |  |
+| royal-ballet-of-cambodia | reject | 9.7 | judge_score=9.7, not_a_dance, sacred |  |
 | right-and-left-grand | reject | 9.65 | insight_concrete, sacred_handled, judge_score=9.65, doubts=1, not_a_dance, sacred |  |
 | grapevine | reject | 9.6 | country, sections_filled, judge_score=9.6, not_a_dance |  |
 | coaster-step | reject | 9.6 | insight_concrete, banned_phrasing, judge_score=9.6, not_a_dance |  |
@@ -127,6 +131,7 @@ _Generated 2026-12-13T02:50:27Z_
 | bodenwieser-ballet | reject | 9.4 | not_duplicate, judge_score=9.4, not_a_dance | expressionist-dance |
 | dartington-morris | reject | 9.4 | judge_score=9.4, not_a_dance |  |
 | icknield-way-morris-men | reject | 9.4 | judge_score=9.4, not_a_dance |  |
+| apsara-aali | reject | 9.4 | judge_score=9.4, not_a_dance |  |
 | you-got-served | reject | 9.35 | judge_score=9.35, not_a_dance |  |
 | winster-guisers | reject | 9.35 | sections_filled, sacred_handled, judge_score=9.35, not_a_dance, sacred |  |
 | pee-wee-s-big-adventure | reject | 9.35 | judge_score=9.35, doubts=1, not_a_dance |  |
@@ -187,6 +192,7 @@ _Generated 2026-12-13T02:50:27Z_
 | beijing-opera | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | gs-boys | reject | 8.95 | judge_score=8.95, not_a_dance |  |
 | moresche | reject | 8.9 | judge_score=8.9, not_a_dance |  |
+| bhikhari-thakur | reject | 8.9 | not_duplicate, judge_score=8.9, not_a_dance | lavanda-naach |
 | israeli-dance | reject | 8.85 | judge_score=8.85, not_a_dance |  |
 | variation | reject | 8.85 | country, insight_concrete, sections_filled, judge_score=8.85, not_a_dance |  |
 | cabbage-patch | reject | 8.85 | sections_filled, judge_score=8.85, doubts=1, not_a_dance |  |
@@ -223,6 +229,7 @@ _Generated 2026-12-13T02:50:27Z_
 | physically-integrated-dance | reject | 8.7 | country, sections_filled, judge_score=8.7, not_a_dance |  |
 | romania | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | raboday | reject | 8.7 | judge_score=8.7, not_a_dance |  |
+| tanhu | reject | 8.7 | judge_score=8.7, not_a_dance |  |
 | party-of-the-people | reject | 8.65 | citations, profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
 | the-maid-of-cashmere | reject | 8.65 | sections_filled, sacred_handled, judge_score=8.65, not_a_dance, sacred |  |
 | crow-hop | reject | 8.65 | citations, sections_filled, judge_score=8.65, not_a_dance, sacred |  |
@@ -296,13 +303,6 @@ _Generated 2026-12-13T02:50:27Z_
 | turkish-people | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | tutsa-naga | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 | cowboy | reject | 8.65 | judge_score=8.65, not_a_dance |  |
-| galala-dance | reject | 8.65 | profile_long_len, sections_filled, judge_score=8.65, not_a_dance |  |
-| paru-parong-bukid | reject | 8.65 | judge_score=8.65, not_a_dance |  |
-| pleskach | reject | 8.65 | sections_filled, judge_score=8.65, not_a_dance |  |
-| vallenato | reject | 8.6 | citations, judge_score=8.6, not_a_dance |  |
-| japan-dance-delight | reject | 8.6 | judge_score=8.6, doubts=1, not_a_dance |  |
-| ballet-folklorico-de-mexico | reject | 8.6 | citations, sacred_handled, judge_score=8.6, not_a_dance, sacred |  |
-| dance-in-china | reject | 8.6 | judge_score=8.6, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 

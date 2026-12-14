@@ -2,7 +2,7 @@
  "slug": "waacking",
  "name": "Waacking",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:10Z",
+ "built_at": "2026-12-14T02:34:08Z",
  "researched_at": "2026-11-07T16:11:11Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -810,6 +810,9 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "hold the position",
+   "hit the points",
+   "from the start",
    "down",
    "back",
    "out",
@@ -817,10 +820,7 @@
    "roll your arm up",
    "touch your hand to the shoulder",
    "push it away",
-   "hit the back of your shoulder",
-   "hold the position",
-   "hit the points",
-   "from the start"
+   "hit the back of your shoulder"
   ],
   "common_mistakes": [
    "going outwards instead of staying close to the ears"
@@ -837,6 +837,17 @@
   ],
   "steps_as_taught": [
    {
+    "name": "side step with arm hits",
+    "counts": "1&2&",
+    "description": "step side left and right with knees; arms strike outward on beats",
+    "t": "3:20"
+   },
+   {
+    "name": "Waacking pose and arm rolls",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
+   },
+   {
     "name": "Lines and Overheads",
     "counts": "5-6-7-8",
     "description": "Rapid rotational arm sweeps and overhead arm placements."
@@ -845,11 +856,6 @@
     "name": "Single Arm Roll",
     "counts": "1-2-3-4",
     "description": "A rotational arm movement that involves rolling the arm up and hitting the back of the shoulder."
-   },
-   {
-    "name": "Waacking pose and arm rolls",
-    "counts": "1-2-3-4-5-6-7-8",
-    "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
    }
   ]
  },
@@ -867,6 +873,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "812b882d9f5c08c44eb72e17b27bf121739682becadf391a58b6b6ecd048e369",
+ "input_fingerprint": "cb10c53b26405a44ad81bbd2abccbbfc9de4a20c8d343a7ca856bad1c5c902ff",
  "hero_checked": "pass"
 }

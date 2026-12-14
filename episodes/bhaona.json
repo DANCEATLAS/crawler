@@ -1,0 +1,430 @@
+{
+ "slug": "bhaona",
+ "name": "Bhaona",
+ "pack_version": "e2",
+ "built_at": "2026-12-14T02:34:06Z",
+ "researched_at": "2026-12-14T01:23:42Z",
+ "qc_score": 10.0,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder satra preceptor and veteran sutradhar, authoritative yet reverent, emphasizing devotion, satra discipline, and clarity of narrative delivery.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bhaona",
+   "Bhawna",
+   "Ankiya Bhaona"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bhaona",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "When Sixty Drums Wake the Namghar",
+     "This is Bhaona. 16th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Bhaona · India · 16th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Bhaona originated in Assam during the early sixteenth century CE, evolving from songs and plays composed by the Vaishnavite saint, polymath, and spiritual reformer Srimant Sankardev.",
+     "Traveling through regions inhabited by diverse hill communities, Sankardev sought to convey spiritual messages and ethical life through drama, deriving inspiration from Sanskrit texts while crafting the Ankiya Nat (one-act play)."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Enacted at any time of day or night throughout the year without seasonal restriction, Bhaona can span multiple consecutive nights.",
+     "The plays dramatize victory of good over evil with themes of divine intervention from Hindu epics and folklore.",
+     "Audiences, informed beforehand by oral invitation, are traditionally arranged with landowners prioritized and served betel leaves and betel nuts.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Bhaona- Krishna and Rukmini.webm (https://upload.wikimedia.org/wikipedia/commons/0/0e/Bhaona-_Krishna_and_Rukmini.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Watch for dhyamali movement, sutradhar pravesh, krishna nas."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Circular or rectangular stage surrounded by spectators, accessed through temporary cloth screens from a green room."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical core rests upon Ankia Geet compositions by Sankardev set across approximately 33 ragas and classified into ghosas and vilaps.",
+     "Songs are performed in Brajavali and Assamese by a chorus of singers called gaayan.",
+     "Listen for the khol, tol.",
+     "Resonant double-headed khol drumming executed by 2 to 60 players in staggered cycles interspersed with brief silences, accompanied by metal tols and group choral singing of Brajavali verses across traditional ragas."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic playing in two or three stages with brief pauses in between (dhyamali)."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performances are staged in namghars, open public grounds, or enclosed pandals lit by castor oil in hollowed banana stems (bhotas) and earthen lamps on arched balukha bamboo frames.",
+     "A green room of cloth screens facilitates entries and exits.",
+     "The sutradhar wears a white tight-fitting vest, a ghuri wrapped over shoulders and crisscrossed at the chest, a gold-bordered silk turban, tulsi garlands, and metallic nupur anklets."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Srimant Sankardev is the sixteenth-century Vaishnavite saint, polymath, and poet who founded the tradition and composed its primary plays and songs.",
+     "The sutradhar serves as the central figure, principal narrator, director, teacher, singer, and dancer.",
+     "The tradition varies according to the distinct satra (Vaishnavite monastery) with which an acting troupe is affiliated, with performers forbidden to cross over between different satras.",
+     "Developed out of Sankardev's sixteenth-century Ankiya Nat, preserved and transmitted across generations through satra monastic communities and village namghars, where an established sutradhar educates and initiates younger artists."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Bhaona is parent of Sattriya: Shares monastic origins in Assam's satras, mask traditions, and foundational movement forms initiated by Srimant Sankardev.",
+     "Bhaona is parent of Ankiya Nat: Bhaona serves as the dramatic staging and physical enactment of the one-act Ankiya Nat plays.",
+     "Bhaona is variant of Putala Bhaona: A traditional puppetry variant that adopts narratives and songs from traditional Bhaona."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Bhaona is a Hindu Vaishnavite devotional performance tradition linked to satra monasteries and namghars; female roles are traditionally acted by male bhaoriyas and casting remains bounded within satra institutional networks."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Behind a white cloth screen in Assam, an ancient theatrical world awakens as drummers leap, clay masks emerge, and a master narrator guides a multi-night Vaishnavite epic.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmic playing in two or three stages with brief pauses in between (dhyamali).",
+  "instruments": [
+   "khol",
+   "tol"
+  ],
+  "vocal_style": "Choral singing by gaayan performing Ankia Geet, ghosas, and vilaps in Brajavali and Assamese.",
+  "musical_form": "Introductory malita history song, followed by dhyamali drumming overtures, invocatory avatar chants by the sutradhar, narrative dramatic songs, and concluding koilankharman.",
+  "mood": [
+   "devotional",
+   "mythic",
+   "reverent",
+   "dramatic"
+  ],
+  "sound_description": "Resonant double-headed khol drumming executed by 2 to 60 players in staggered cycles interspersed with brief silences, accompanied by metal tols and group choral singing of Brajavali verses across traditional ragas.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Bhaona (India). Rhythm pattern: Rhythmic playing in two or three stages with brief pauses in between (dhyamali).. Instruments: khol, tol. Vocal style: Choral singing by gaayan performing Ankia Geet, ghosas, and vilaps in Brajavali and Assamese.. Form: Introductory malita history song, followed by dhyamali drumming overtures, invocatory avatar chants by the sutradhar, narrative dramatic songs, and concluding koilankharman.. Mood: devotional, mythic, reverent, dramatic. It should sound like this: Resonant double-headed khol drumming executed by 2 to 60 players in staggered cycles interspersed with brief silences, accompanied by metal tols and group choral singing of Brajavali verses across traditional ragas. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performances are staged in namghars, open public grounds, or enclosed pandals lit by castor oil in hollowed banana stems (bhotas) and earthen lamps on arched balukha bamboo frames. A green room of cloth screens facilitates entries and exits. The sutradhar wears a white tight-fitting vest, a ghuri wrapped over shoulders and crisscrossed at the chest, a gold-bordered silk turban, tulsi garlands, and metallic nupur anklets. Krishna actors wear yellow dhotis with blue body makeup. Makeup artists (khanikar) prepare pigments from hengul haital, tree gum, vermillion, jaggery, ash, and earthworm extract, dressing mythological characters in painted burnt-clay masks.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASutradhar_in_Bhaona.jpeg",
+    "https://commons.wikimedia.org/wiki/File%3ARAM_BIJOY_ANKIA_NAAT2.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sutradhar_in_Bhaona.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sutradhar_in_Bhaona.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASutradhar_in_Bhaona.jpeg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/RAM_BIJOY_ANKIA_NAAT2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/RAM_BIJOY_ANKIA_NAAT2.jpg/1280px-RAM_BIJOY_ANKIA_NAAT2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Digantatalukdar / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARAM_BIJOY_ANKIA_NAAT2.jpg",
+    "description": "Nagaon, March 21 2024: The talented actors of Abinaswar Gosthi, Nagaon, breathe life into Srimanta Sarkardev's timeless Ankiya Bhaona \"Ram Bijoy\" with their captivating performance under the direction of Dipok Borah in Puranigam, Nagaon, Assam."
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Bhaona- Krishna and Rukmini.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Bhaona-_Krishna_and_Rukmini.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Pranabnlp / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Entry of a demon king in a \"Bhaona\" in Assam.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Entry_of_a_demon_king_in_a_%22Bhaona%22_in_Assam.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Pranabnlp / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:\"Sutradhar\"- A unique dance style from Assam-v1.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%22Sutradhar%22-_A_unique_dance_style_from_Assam-v1.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Pranabnlp / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:\"Sutradhar\"- A unique dance style from Assam-v2.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/%22Sutradhar%22-_A_unique_dance_style_from_Assam-v2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Pranabnlp / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Bhaona.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bhaona.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY 4.0",
+    "attribution": "Nayan jyoti Nath / Wikimedia Commons / CC BY 4.0"
+   },
+   {
+    "title": "File:Sutradhaar Nrritya.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Sutradhaar_Nrritya.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Afughat / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Majuli Tour: Cultural Celebration at Ankiya Bhaona Samaroh (Vol. XXXIII)",
+    "url": "https://archive.org/details/dni.ncaa.IGRMS-MINI_DV_1567-MDV",
+    "year": 2010,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Flickering castor oil flames held in green hollowed banana stalks",
+   "A pristine white curtain dropping to reveal an ornate silk turban and tulsi garland",
+   "Rows of clay-molded asura and deva masks painted in mineral pigments"
+  ],
+  "costume_notes": "Performances are staged in namghars, open public grounds, or enclosed pandals lit by castor oil in hollowed banana stems (bhotas) and earthen lamps on arched balukha bamboo frames. A green room of cloth screens facilitates entries and exits. The sutradhar wears a white tight-fitting vest, a ghuri wrapped over shoulders and crisscrossed at the chest, a gold-bordered silk turban, tulsi garlands, and metallic nupur anklets. Krishna actors wear yellow dhotis with blue body makeup. Makeup artists (khanikar) prepare pigments from hengul haital, tree gum, vermillion, jaggery, ash, and earthworm extract, dressing mythological characters in painted burnt-clay masks.",
+  "setting_notes": "Enacted at any time of day or night throughout the year without seasonal restriction, Bhaona can span multiple consecutive nights. The plays dramatize victory of good over evil with themes of divine intervention from Hindu epics and folklore. Audiences, informed beforehand by oral invitation, are traditionally arranged with landowners prioritized and served betel leaves and betel nuts.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "66 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 66,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "uno dos",
+   "dong-gi-dong",
+   "dong-dong-dong",
+   "dong-ta-dong",
+   "loosen those hips",
+   "connect with the earth",
+   "knees have to be bent",
+   "arms and your hands are free",
+   "satu dua tiga empat",
+   "always smile",
+   "always hopping"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "the how-it-is-danced section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bhaona",
+  "https://www.wikidata.org/wiki/Q405584"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "e82dace51ba30f2052fd65ccf47e25f4af81f70e4c7ca150668f75320024b729",
+ "hero_checked": null
+}

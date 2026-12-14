@@ -1,13 +1,90 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Sharp objects",
+          "Neck-locking maneuvers",
+          "Long durations"
+        ],
+        "counts": "Exaggerated 1-2-3 sliding steps.",
+        "duration_minutes": "5",
+        "game_version": "Use foam noodles to create the 'star' and 'triangle' shapes in a group game."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep kneeling",
+          "Rapid sliding steps",
+          "Heavy steel swords"
+        ],
+        "counts": "Simple 1-2-3 walking counts.",
+        "seated_version": "Perform the sword weaving patterns using light ribbons or sticks while seated in a circle.",
+        "standing_version": "Perform the geometric formations at a walking pace without the sliding step to maintain balance.",
+        "tempo_and_range": "Slower tempo; reduce the depth of the kneeling in 'la lève'."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Each hand is occupied: one holding a hilt, the other a neighbor's sword point",
+      "difficulty": "advanced",
+      "footwork": "A series of 3 small sliding steps (pas glissé)",
+      "formation_and_space": "A closed circle that transforms into triangles, rectangles, and stars",
+      "hips_and_torso": "Stable, moving as a unit within the geometric formations",
+      "levels_and_jumps": "Simultaneous kneeling and rising; no jumps described",
+      "partnering": "Collective chain; all nine dancers are physically linked by swords",
+      "posture": "Upright, maintaining a connected circle through the swords",
+      "signature_moves": [
+        {
+          "description": "Swords interlocked around the neck of a central dancer while the group kneels and rises.",
+          "name": "La lève"
+        }
+      ],
+      "tempo_feel": "Cadenced and rhythmic",
+      "what_to_avoid": "Breaking the sword chain or losing the synchronized three-step rhythm."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "hypnotic",
+        "rhythmic",
+        "traditional",
+        "repetitive"
+      ],
+      "musical_form": "Continuous repetitive chant",
+      "reference_recordings": [
+        {
+          "artist": "Malicorne",
+          "title": "Le Bacchu-ber"
+        }
+      ],
+      "rhythm_pattern": "Repetitive 'Dratanla' syllables",
+      "sound_description": "A vocal-only accompaniment consisting of meaningless syllables ('La dratanla...') sung by a group of women, creating a rhythmic pulse for the dancers' feet.",
+      "tempo_bpm": "",
+      "vocal_style": "Repetitive melopeia (scat-like syllables)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Form a circle of nine men",
+        "Grasp own sword hilt in right hand and neighbor's sword tip in left",
+        "Execute a sliding rhythmic pace of three small steps",
+        "Pass under raised swords to form a triangle",
+        "Interlock swords around the neck of the central dancer for 'la lève'",
+        "Kneel and rise in unison while maintaining the sword lock"
+      ],
+      "formation": "Single circle of nine dancers",
+      "level_notes": "Requires high group coordination and spatial awareness to avoid breaking the sword chain.",
+      "rhythm": "Sliding rhythmic pace in series of three steps"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "f2140dbdbc39bcdcc8e69ec21397e40ef9e5d3a2a5c13b6e37ac1718db35b328",
+  "fingerprint": "41bb77126bc42b600cfc1f5e5ccab24e842b2f7d21c08a1e2a8ab888684c3ce6",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +92,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: Are there specific 'meaningless syllables' in the Dratanla that correspond to specific footwork changes? Evidence needed: https://en.wikipedia.org/wiki/Bacchu-ber"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What is the exact height and speed of the 'pas glissé' during the transitions between geometric shapes? Evidence needed: https://fr.wikipedia.org/wiki/Bacchu-ber"
     ]
   },
   "id": "atlas:bacchu-ber",
@@ -45,8 +122,27 @@
   ],
   "music_options": [],
   "name": "Bacchu-ber",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "c6808904fd18d9cf",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Bacchu-ber",
+      "question": "What is the exact height and speed of the 'pas glissé' during the transitions between geometric shapes?",
+      "source": "https://fr.wikipedia.org/wiki/Bacchu-ber",
+      "status": "candidate_unreviewed",
+      "why_needed": "To ensure the instructional 'lesson ladder' accurately reflects the physical exertion and style of the sliding step."
+    },
+    {
+      "domain": "research",
+      "id": "e5d1c4b20aa50599",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bacchu-ber",
+      "question": "Are there specific 'meaningless syllables' in the Dratanla that correspond to specific footwork changes?",
+      "source": "https://en.wikipedia.org/wiki/Bacchu-ber",
+      "status": "candidate_unreviewed",
+      "why_needed": "To synchronize the music_profile with the movement_profile for interactive learning."
+    }
+  ],
+  "research_file": "research_results/bacchu-ber.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +154,11 @@
   "slug": "bacchu-ber",
   "sources": [
     "https://en.wikipedia.org/wiki/Bacchu-ber",
-    "Source: Bacchu-ber on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Bacchu-ber"
+    "https://www.wikidata.org/wiki/Q1627601",
+    "https://it.wikipedia.org/wiki/Bacchu-ber",
+    "https://es.wikipedia.org/wiki/Bacchu-ber",
+    "https://fr.wikipedia.org/wiki/Bacchu-ber"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

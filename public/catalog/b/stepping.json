@@ -154,16 +154,6 @@
     ]
    },
    {
-    "slug": "gumboot-dance",
-    "name": "Gumboot dance",
-    "ready": true,
-    "why": [
-     "they share music",
-     "one is a variant of the other",
-     "both danced in a group"
-    ]
-   },
-   {
     "slug": "tap-dance",
     "name": "Tap dance",
     "ready": true,
@@ -182,11 +172,20 @@
     ]
    },
    {
+    "slug": "gumboot-dance",
+    "name": "Gumboot dance",
+    "ready": false,
+    "why": [
+     "they share music",
+     "both danced in a group"
+    ]
+   },
+   {
     "slug": "gumboot",
     "name": "Gumboot",
     "ready": false,
     "why": [
-     "listed as related on stepping's page"
+     "one is a variant of the other"
     ]
    }
   ]
@@ -217,5 +216,5 @@
   "clock_started": "2026-12-02"
  },
  "more": "d/stepping.json",
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }

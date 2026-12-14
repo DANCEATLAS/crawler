@@ -1,0 +1,843 @@
+{
+ "slug": "pavane",
+ "name": "Pavane",
+ "pack_version": "e2",
+ "built_at": "2026-12-14T02:34:07Z",
+ "researched_at": "2026-12-14T01:45:23Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A 16th-century Dance Master, focused on 'gravity,' 'honesty,' and the precise display of one's social standing.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Pavane",
+   "Pavan",
+   "Paduana",
+   "Padovana",
+   "Pavin"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Pavane",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Peacock's Parade",
+     "This is Pavane. 16th century."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (B10z9b_PRXw)",
+     "Title card: Pavane · Italy · 16th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The dance is almost certainly of Italian origin, with the earliest music published in Venice in 1508 by Ottaviano Petrucci.",
+     "Its name likely stems from 'padovana' (from Padua), though some 16th-century sources attributed it to the Spanish word for peacock.",
+     "It flourished between 1530 and 1676, becoming the standard opening for European court ceremonies."
+    ],
+    "on_screen": [
+     "Map: Italy · Europe",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Pavane was used to open grand feasts and weddings, serving as a formal entrance for kings, princes, and brides.",
+     "It symbolized dignity, modesty, and social hierarchy, requiring dancers to maintain a 'virginal modesty' and 'humble countenance' while being observed by the court.",
+     "Today it is a revived tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "It is a processional couple dance performed with a 'grave' and 'honest' gravity.",
+     "The basic movement sequence is two simple steps and one double step.",
+     "A simple step involves stepping forward and bringing the feet together while rising on the toes; a double involves three steps and a rise.",
+     "Watch for Se pavaner, Conversion."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (B10z9b_PRXw)",
+     "Captions name each signature move as it appears",
+     "Formation: A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating)."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music is generally in slow duple metre (2/2 or 4/4), though early versions were faster.",
+     "It typically follows an A–A'–B–B'–C–C' form.",
+     "Listen for the Hautbois, Sackbut, Lute, Tabor.",
+     "The pulse is 2/2 or 4/4 at about 70 beats a minute.",
+     "A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Belle qui tiens ma vie — Anonymous (from Arbeau's Orchésographie); Pavane pour une infante défunte — Maurice Ravel; Orchesographie, 1589 (Florilegio Ensemble feat. director: Marcello Serafini) — Thoinot Arbeau (2004)",
+     "Waveform or rhythm-pattern graphic: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet)"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performed in grand ceremonial halls, the dance was a vehicle for displaying 'robes de parade.' Gentlemen danced in capes and with swords, sometimes rounding their arms under their capes to mimic a peacock's tail.",
+     "Ladies wore gowns with long tails that trailed on the floor or were carried by attendants."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Joan Ambrosio Dalza published the first known pavanes in 1508.",
+     "Thoinot Arbeau provided the most detailed choreographic description in 1589.",
+     "The 'Pavane d'Espagne' (Spanish Pavane) was a faster, more complex variant described by Arbeau as resembling the Canarie.",
+     "The Pavane evolved from the 15th-century basse danse."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Pavane is sibling of Galliard: The Pavane was almost always followed by the faster, triple-time Galliard.",
+     "Pavane is parent of Basse danse: The Pavane is a 16th-century evolution of the 15th-century basse danse.",
+     "Pavane is child of Menuet: The grave Pavane is cited as a likely origin for the later Menuet."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Reverence: A formal bow or curtsy to the partner and the authorities.",
+     "Simple Left: Step forward with the left foot, bring the right foot beside it, and rise slightly on the heels.",
+     "Count it: count the 2/2 or 4/4 bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step into the 16th-century court to discover how a simple walk became the ultimate display of Renaissance power and fashion.",
+     "Sources: 9 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the gliding step and heel rise.",
+   "level": "The Noble Walk",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the gliding step and heel rise..",
+      "Level: The Noble Walk. Difficulty of the dance overall: beginner.",
+      "Your instructor: A 16th-century Dance Master, focused on 'gravity,' 'honesty,' and the precise display of one's social standing."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and majestic; 'gravity' in the torso with a 'humble countenance' and eyes occasionally lowered.",
+      "Gentleman holds the lady's hand with his right. In some variants, the gentleman rounds his arm under his cape to create a 'peacock tail' effect.",
+      "Stable and calm; no swaying or sudden movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.",
+      "Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 49 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Reverence: A formal bow or curtsy to the partner and the authorities.",
+      "Step 2: Simple Left: Step forward with the left foot, bring the right foot beside it, and rise slightly on the heels.",
+      "Footwork from the sources: Gliding steps (pas glissés) performed 'terre à terre' (close to the ground). Each step is followed by a gentle rise and fall of the heels on the final beat of the measure.",
+      "Drill: Practice walking forward, bringing feet together on count 2."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Simple Right: Step forward with the right foot, bring the left foot beside it, and rise slightly on the heels.",
+      "Step 4: Double Left: Three steps forward (Left, Right, Left) followed by a rise and fall on the heels.",
+      "Drill: Add the heel rise and fall on the final beat of the bar."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain a steady head height while rising on the toes."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures.",
+      "For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 70 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the gliding step and heel rise..",
+      "The Pavane was used to open grand feasts and weddings, serving as a formal entrance for kings, princes, and brides.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute the standard Pavane sequence.",
+   "level": "The Simple and Double",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute the standard Pavane sequence..",
+      "Level: The Simple and Double. Difficulty of the dance overall: beginner.",
+      "Your instructor: A 16th-century Dance Master, focused on 'gravity,' 'honesty,' and the precise display of one's social standing."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and majestic; 'gravity' in the torso with a 'humble countenance' and eyes occasionally lowered.",
+      "Gentleman holds the lady's hand with his right. In some variants, the gentleman rounds his arm under his cape to create a 'peacock tail' effect.",
+      "Stable and calm; no swaying or sudden movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.",
+      "Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 49 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Conversion: The gentleman leads the lady in a 180-degree turn to change direction.",
+      "Drill: Two simples (Left, then Right) followed by a double."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.",
+      "Conversion: A 180-degree turn where the gentleman dances backward in a circle while leading the lady forward.",
+      "Drill: Practice the sequence moving backward (démarche)."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate the steps with a partner holding hands."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures.",
+      "For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 70 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute the standard Pavane sequence..",
+      "Joan Ambrosio Dalza published the first known pavanes in 1508.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Perform a full circuit with courtly etiquette.",
+   "level": "The Grand Procession",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Perform a full circuit with courtly etiquette..",
+      "Level: The Grand Procession. Difficulty of the dance overall: beginner.",
+      "Your instructor: A 16th-century Dance Master, focused on 'gravity,' 'honesty,' and the precise display of one's social standing."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright and majestic; 'gravity' in the torso with a 'humble countenance' and eyes occasionally lowered.",
+      "Gentleman holds the lady's hand with his right. In some variants, the gentleman rounds his arm under his cape to create a 'peacock tail' effect.",
+      "Stable and calm; no swaying or sudden movements."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.",
+      "Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 49 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Double Left: Three steps forward (Left, Right, Left) followed by a rise and fall on the heels.",
+      "Step 2: Conversion: The gentleman leads the lady in a 180-degree turn to change direction.",
+      "Drill: Perform the opening Reverence."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.",
+      "Conversion: A 180-degree turn where the gentleman dances backward in a circle while leading the lady forward.",
+      "Drill: Execute a 'Conversion' turn to change direction."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Walk with 'gravity,' keeping eyes at a modest level."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures.",
+      "For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating)."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 70 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Perform a full circuit with courtly etiquette..",
+      "The Pavane evolved from the 15th-century basse danse.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 70,
+  "meter": "2/2 or 4/4",
+  "rhythm_pattern": "1/2 - 1/4 - 1/4 (minim-crotchet-crotchet)",
+  "instruments": [
+   "Hautbois",
+   "Sackbut",
+   "Lute",
+   "Tabor",
+   "Violin",
+   "Spinet"
+  ],
+  "vocal_style": "Homophonic or four-part choral (e.g., 'Belle qui tiens ma vie')",
+  "musical_form": null,
+  "mood": [
+   "stately",
+   "grave",
+   "ceremonial",
+   "dignified",
+   "archaic"
+  ],
+  "sound_description": "A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures.",
+  "listen_before_composing": [
+   "Belle qui tiens ma vie — Anonymous (from Arbeau's Orchésographie)",
+   "Pavane pour une infante défunte — Maurice Ravel",
+   "Orchesographie, 1589 (Florilegio Ensemble feat. director: Marcello Serafini) — Thoinot Arbeau (2004)"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Pavane (Italy). Meter 2/2 or 4/4. Tempo about 70 bpm. Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet). Instruments: Hautbois, Sackbut, Lute, Tabor, Violin, Spinet. Vocal style: Homophonic or four-part choral (e.g., 'Belle qui tiens ma vie'). Mood: stately, grave, ceremonial, dignified, archaic. It should sound like this: A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 49
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 70
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "B10z9b_PRXw",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performed in grand ceremonial halls, the dance was a vehicle for displaying 'robes de parade.' Gentlemen danced in capes and with swords, sometimes rounding their arms under their capes to mimic a peacock's tail. Ladies wore gowns with long tails that trailed on the floor or were carried by attendants.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AP1160302_Louvre_Ecole_fran%C3%A7aise_Le_Bal_des_noces_du_duc_de_Joyeuse_INV.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AEdwin_Austin_Abbey_-_A_Pavane.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/P1160302_Louvre_Ecole_fran%C3%A7aise_Le_Bal_des_noces_du_duc_de_Joyeuse_INV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/P1160302_Louvre_Ecole_fran%C3%A7aise_Le_Bal_des_noces_du_duc_de_Joyeuse_INV.jpg/1280px-P1160302_Louvre_Ecole_fran%C3%A7aise_Le_Bal_des_noces_du_duc_de_Joyeuse_INV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Unknown authorUnknown author (French art) / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AP1160302_Louvre_Ecole_fran%C3%A7aise_Le_Bal_des_noces_du_duc_de_Joyeuse_INV.jpg",
+    "description": "Evening ball for the wedding of Anne, Duke of Joyeuse and Marguerite de Vaudémont, on September 24, 1581. Painted in 1581-1582."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Edwin_Austin_Abbey_-_A_Pavane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Edwin_Austin_Abbey_-_A_Pavane.jpg/1280px-Edwin_Austin_Abbey_-_A_Pavane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Edwin Austin Abbey / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AEdwin_Austin_Abbey_-_A_Pavane.jpg",
+    "description": ""
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Trailing gown tails on a polished wooden floor",
+   "The rhythmic beat of a single tabor drum",
+   "A gentleman's hand resting on the hilt of a sword",
+   "Peacock feathers fanning out"
+  ],
+  "costume_notes": "Performed in grand ceremonial halls, the dance was a vehicle for displaying 'robes de parade.' Gentlemen danced in capes and with swords, sometimes rounding their arms under their capes to mimic a peacock's tail. Ladies wore gowns with long tails that trailed on the floor or were carried by attendants.",
+  "setting_notes": "The Pavane was used to open grand feasts and weddings, serving as a formal entrance for kings, princes, and brides. It symbolized dignity, modesty, and social hierarchy, requiring dancers to maintain a 'virginal modesty' and 'humble countenance' while being observed by the court.",
+  "map": {
+   "country": "Italy",
+   "region": "Europe",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "56 tutorial(s) of the classical-court family studied",
+  "videos_studied": 56,
+  "counting": "count the 2/2 or 4/4 bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "shoulders down",
+   "sindhet",
+   "one two",
+   "1 2 3 start",
+   "grab some space",
+   "start with a nice tandu devant",
+   "rise onto the ball of the foot",
+   "straighten both legs",
+   "slide the right foot along",
+   "come down into first position",
+   "right hand in the nice forked hand position",
+   "left hand has droopy fingers situation"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "warmup",
+   "breakdown",
+   "full_demo",
+   "slow_practice",
+   "follow_along",
+   "music_practice"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pavane",
+  "https://www.wikidata.org/wiki/Q180853",
+  "https://it.wikipedia.org/wiki/Pavana",
+  "https://es.wikipedia.org/wiki/Pavana",
+  "https://fr.wikipedia.org/wiki/Pavane",
+  "https://de.wikipedia.org/wiki/Pavane",
+  "https://archive.org/details/danceman235",
+  "https://archive.org/details/danceman056",
+  "https://archive.org/details/danceman085"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "3cc4b1ff9a04aac1c97dcb19f45f662bb621376437b148ddbd4ba6611c848eda",
+ "hero_checked": "pass"
+}

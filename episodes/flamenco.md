@@ -1,6 +1,6 @@
 # Flamenco — episode pack
 
-*Status: complete · built 2026-12-13 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: complete · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A seasoned 'bailaora' with a commanding presence, emphasizing emotional honesty over technical perfection.
@@ -343,7 +343,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: stay in compas; rounded arms; keep your arms up; start off with the pinky; 1 2 3 4; golpe y palmas; derecha; izquierda
+Cues: 1 2 3 4; golpe y palmas; derecha; izquierda; stay in compas; rounded arms; keep your arms up; start off with the pinky
 Common mistakes the studied teachers name: keeping arms straight instead of rounded; moving arms along with the hands
 
 Sources (7): https://en.wikipedia.org/wiki/Flamenco; https://www.wikidata.org/wiki/Q9764; https://es.wikipedia.org/wiki/Flamenco; https://fr.wikipedia.org/wiki/Flamenco; https://pt.wikipedia.org/wiki/Flamenco; https://de.wikipedia.org/wiki/Flamenco; https://ich.unesco.org/en/RL/00363

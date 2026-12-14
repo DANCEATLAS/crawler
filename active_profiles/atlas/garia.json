@@ -1,13 +1,66 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Various mudras which mimic the movements of different aspects of nature",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Both sexes dancing from village to village",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; communal group dance",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Hand gestures specifically designed to mimic movements found in the natural environment.",
+          "name": "Nature Mudras"
+        }
+      ],
+      "tempo_feel": "A gradually increasing tempo throughout the performance",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "Drums",
+        "Flutes"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "Ritualistic",
+        "Agrarian",
+        "Celebratory",
+        "Increasingly energetic"
+      ],
+      "musical_form": "Processional ritual music that builds in intensity",
+      "reference_recordings": [],
+      "rhythm_pattern": "Gradually increasing tempo",
+      "sound_description": "The sound is dominated by the steady, then rapidly accelerating pulse of tribal drums, overlaid with the high-pitched, melodic lines of bamboo flutes.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Begin with slow, rhythmic steps in a communal group formation",
+        "Incorporate mudras (hand gestures) that represent natural elements like trees or animals",
+        "Move in a procession-like manner from one village area to the next",
+        "Gradually increase the speed of footwork in synchronization with the drum beat"
+      ],
+      "formation": "Group dancing, often moving from village to village.",
+      "level_notes": "The basic movements are accessible, but the increasing tempo requires stamina and coordination of hand mudras with fast footwork.",
+      "rhythm": "Accelerando; starting at a moderate pace and steadily increasing in speed."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "c1eab9a21dee5856b515ace1169acb24b9047ec3f21a30a944d845e830f4d002",
+  "fingerprint": "81e8b6b364dcfd38fc760ccd75c261b7484f4b0dec4f25c37322db40fb3c71c5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +68,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What is the specific rhythmic pattern (tala) played on the drums for the Garia dance? Evidence needed: https://en.wikipedia.org/wiki/Dances_of_Tripura"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +87,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific names and meanings of the individual mudras used in Garia? Evidence needed: https://en.wikipedia.org/wiki/Dances_of_Tripura"
     ]
   },
   "id": "atlas:garia",
@@ -45,8 +99,27 @@
   ],
   "music_options": [],
   "name": "Garia",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "88dae0d0c11e92a3",
+      "next_evidence": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+      "question": "What are the specific names and meanings of the individual mudras used in Garia?",
+      "source": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+      "status": "candidate_unreviewed",
+      "why_needed": "To teach the movement profile accurately, the specific 'nature' gestures must be identified rather than generalized."
+    },
+    {
+      "domain": "research",
+      "id": "e8e086dc7d2ba457",
+      "next_evidence": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+      "question": "What is the specific rhythmic pattern (tala) played on the drums for the Garia dance?",
+      "source": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+      "status": "candidate_unreviewed",
+      "why_needed": "The 'gradually increasing tempo' needs a starting and ending BPM and a specific meter for a composer to recreate the sound."
+    }
+  ],
+  "research_file": "research_results/garia.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +131,8 @@
   "slug": "garia",
   "sources": [
     "https://en.wikipedia.org/wiki/Dances_of_Tripura",
-    "https://tripura.gov.in/folk-dances"
+    "https://www.wikidata.org/wiki/Q17071491"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

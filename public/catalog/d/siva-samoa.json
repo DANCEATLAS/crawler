@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "siva-samoa",
  "name": "Siva Samoa",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "WS"
@@ -29,6 +29,10 @@
   "image_significance": "Samoa's graceful storytelling dance. A representative image shows grass or tapa attire and synchronized group motion in an open-air island setting — Samoa.",
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "review",
+  "qc_score": 6.65,
+  "last_researched_at": "2026-12-14T01:41:12Z",
+  "pipeline_version": "v3.3",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -41,6 +45,41 @@
    "haka",
    "otea"
   ]
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 10,
+  "of": 15,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   },
+   {
+    "key": "status",
+    "label": "known to be living, revived or historical"
+   },
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   },
+   {
+    "key": "lesson_plan",
+    "label": "ordered basic steps or a lesson ladder"
+   },
+   {
+    "key": "mistakes",
+    "label": "what to avoid: common mistakes or safety"
+   }
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -94,6 +133,6 @@
    }
   }
  ],
- "fingerprint": "282ac410ae28393a",
- "updated": "2026-12-06"
+ "fingerprint": "0b116bfa40221ec1",
+ "updated": "2026-12-14"
 }

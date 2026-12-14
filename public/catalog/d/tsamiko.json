@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "tsamiko",
  "name": "Tsamiko",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -12,7 +12,9 @@
   "name": "Tsamiko",
   "country": "Greece",
   "country_code": "GR",
+  "flag_emoji": "🇬🇷",
   "region": "Mainland",
+  "family": "folk-circle",
   "era": "Klephtic/armatoloi tradition; iconic of the Greek War of Independence (1821-1830)",
   "tagline": "Mainland 3/4 men's line dance of the klephts.",
   "profile": "A popular mainland Greek folk dance in 3/4 meter, also called Kleftikos for its association with the klephts who fought in the War of Independence. Slow, strict tempo emphasizing 'attitude, style and grace' over steps; dancers link hands bent 90 degrees at the elbows in a line/open circle. The lead dancer performs high acrobatic leaps (scissor-like kicks) supported by the second dancer. Danced almost exclusively by men, sometimes in the fustanella; most popular in Central Greece (Roumeli), the Peloponnese, Thessaly and Epirus. Played by zournas and daouli, or clarinet, violin and laouto (English Wikipedia; Domna Samiou Association).",
@@ -20,7 +22,9 @@
   "aliases": [
    "Tsamikos",
    "Kleftikos (Klephtikos)",
-   "Arvanitikos (in Mani)"
+   "Arvanitikos (in Mani)",
+   "Kleftikos",
+   "Arvanitikos"
   ],
   "related": [
    "Kalamatianos",
@@ -30,7 +34,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Tsamiko",
-   "https://www.domnasamiou.gr/?i=portal.en.songs&id=450"
+   "https://www.domnasamiou.gr/?i=portal.en.songs&id=450",
+   "https://www.wikidata.org/wiki/Q3541446",
+   "https://fr.wikipedia.org/wiki/Tsamikos",
+   "https://de.wikipedia.org/wiki/Tsamikos"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tsamiko",
   "wikidata_qid": "Q3541446",
@@ -46,6 +53,26 @@
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-14T01:39:09Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Tsamiko is a prominent folk dance tradition of mainland Greece, inextricably tied to regional identity and national commemorations of the 1821 Greek War of Independence. Historically referred to as Kleftikos due to its association with the klephts who fought during the revolution, the dance features an open circle or line formation led by a premier dancer who improvises high leaps and athletic maneuvers while supported by the adjacent participant.\n\nThe dance relies on a measured meter—frequently 3/4 time—where emphasis is placed on posture, poise, and personal style rather than complex footwork sequences. Participants hold hands with arms bent 90 degrees upwards at the elbows or raised to shoulder height. While historically executed exclusively by men—frequently wearing the traditional pleated fustanella—modern performances in rural festivals, weddings, and public celebrations feature both male and female dancers.\n\n regional variations exist across mainland Greece. In Central Greece (Roumeli), the style serves as a benchmark standard, while the Peloponnese, Thessaly, and Epirus maintain distinct regional paces. In Epirus, particularly around Ioannina and Thesprotia, the tempo is noticeably slower. In the Mani region of the Peloponnese, the dance is known locally as Arvanitikos. Choreographic patterns range from standard six-measure footwork sequences to simplified eight-measure versions taught in modern educational settings.",
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Kolokotronis_und_seine_Soldaten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Kolokotronis_und_seine_Soldaten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 736,
+    "license": "Public domain",
+    "license_url": null,
+    "attribution": "Peter von Hess / Wikimedia Commons / Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKolokotronis_und_seine_Soldaten.jpg",
+    "description": "Kolokotronis and his wariors"
+   }
+  ],
+  "movie_ready": false,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -56,6 +83,205 @@
    "kalamatianos",
    "syrtos"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The dance is named Tsamiko, literally meaning 'from Chameria' or 'dance of the Chams', although musicologist Samuel Baud-Bovy noted that the Greek dance was not performed among Cham Albanians. Alternative etymologies suggest a link to the word 'Tsamis' meaning 'little hero', or the Thyamis River in Epirus. Also termed Kleftikos, the genre became closely linked to the klephtic fighters during the Greek War of Independence (1821–1830) and remains an emblem of national commemoration.",
+   "how_it_is_danced": "Dancers form a line or open circle, holding hands bent 90 degrees upwards at the elbows or held at shoulder height. The standard progression includes lateral steps to the right crossing the left foot in front, punctuated by low hops with the trailing leg bent. While the line maintains the regular pattern, the lead dancer at the front may pause the line or perform improvised high acrobatic leaps—such as scissor kicks touching the rear foot with the back of the hand—relying on the second dancer for steady physical support.",
+   "music_and_instruments": "Tsamiko music is set in a ternary 3/4 meter (with regional variations noted in 3/8 or 6/8). The tempo remains strict and deliberate, slowing down considerably in Epirote traditions. Musical accompaniment features traditional mainland instruments such as the clarinet, violin, laouto (lute), or zournas accompanied by daouli drumming.",
+   "costume_and_setting": "Performers often wear traditional Greek dress, including the white pleated fustanella skirt historically worn by mainland fighters. The dance is performed at community festivals, weddings, and public events, particularly national celebrations commemorating the declaration of the 1821 Greek War of Independence.",
+   "occasions_and_meaning": "Tsamiko serves as both a festive social dance and a national symbol of bravery and independence. While historically an assertion of male strength and martial camaraderie, modern social dancing embraces both men and women across rural and civic settings.",
+   "notable_figures": "Swiss musicologist Samuel Baud-Bovy documented the musicological distinction regarding the dance's name and its absence among Cham Albanian populations.",
+   "regional_variants": "In Central Greece (Roumeli), Tsamiko is the most prominent folk dance and forms the standard repertoire. In Epirus (Ioannina and Thesprotia), it is executed at a notably slower tempo. In the Mani region of the Peloponnese, it is called Arvanitikos. Related Epirote dances like Osmanatakas, Berati, Kleftes, and Perdikomata are sometimes classified as variations or closely aligned genres.",
+   "lineage": "Originating within the mainland Greek folk dance tradition, Tsamiko belongs to the broader family of open-circle chain dances of the Balkan peninsula, evolving from historical Klephtic traditions into national regional folklore."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Measure 1: Side step to the right on the right foot (counts 1-2), cross left foot in front of right (count 3).",
+    "Measures 2-3: Repeat Measure 1 sequence twice more while moving right.",
+    "Measure 4: Side step to the right on the right foot (counts 1-2), slight hop on right foot while bending left leg behind right (count 3).",
+    "Measure 5: Side step to the left on the left foot (counts 1-2), cross right foot in front of left (count 3).",
+    "Measure 6: Side step to the left on the left foot (counts 1-2), slight hop on left foot while bending right leg in front of left (count 3)."
+   ],
+   "rhythm": "3/4 meter (also ternary 3/8 or 6/8)",
+   "formation": "Line or open circle moving counterclockwise (progressing right)",
+   "level_notes": "The basic 6-measure or simplified 8-measure educational step is straightforward; advanced performance focuses on the lead dancer's improvised leaps and balance."
+  },
+  "claims": [
+   {
+    "text": "Tsamiko is a traditional Greek folk dance performed in 3/4 meter.",
+    "source": "https://en.wikipedia.org/wiki/Tsamiko"
+   },
+   {
+    "text": "The dance places emphasis on style and grace rather than fast steps.",
+    "source": "https://en.wikipedia.org/wiki/Tsamiko"
+   },
+   {
+    "text": "Dancers hold hands bent 90 degrees upwards at the elbows.",
+    "source": "https://en.wikipedia.org/wiki/Tsamiko"
+   },
+   {
+    "text": "Musicologist Samuel Baud-Bovy noted Tsamiko was not danced among Cham Albanians.",
+    "source": "https://en.wikipedia.org/wiki/Tsamiko"
+   },
+   {
+    "text": "Tsamiko was historically associated with klephts during the Greek War of Independence.",
+    "source": "https://en.wikipedia.org/wiki/Tsamiko"
+   },
+   {
+    "text": "In the Mani region, Tsamiko is known as Arvanitikos.",
+    "source": "https://en.wikipedia.org/wiki/Tsamiko"
+   },
+   {
+    "text": "Dancers are arranged in a line or open circle held by elevated hands.",
+    "source": "https://fr.wikipedia.org/wiki/Tsamikos"
+   },
+   {
+    "text": "The simplified educational version uses 8 measures instead of 6.",
+    "source": "https://fr.wikipedia.org/wiki/Tsamikos"
+   }
+  ],
+  "citation": {
+   "claims": 8,
+   "supported": 8,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:Kolokotronis und seine Soldaten.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Kolokotronis_und_seine_Soldaten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Kolokotronis_und_seine_Soldaten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "width": 600,
+    "height": 736,
+    "license": "Public domain",
+    "license_url": null,
+    "artist": "Peter von Hess",
+    "description": "Kolokotronis and his wariors",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKolokotronis_und_seine_Soldaten.jpg",
+    "attribution": "Peter von Hess / Wikimedia Commons / Public domain"
+   }
+  ],
+  "gaps": [
+   "Specific recorded albums explicitly dedicated to Tsamiko tracklists are not detailed in the text."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "70-100 BPM",
+   "meter": "3/4",
+   "rhythm_pattern": "Ternary 3/4 meter with deliberate accentuation on the primary beats",
+   "instruments": [
+    "Clarinet",
+    "Violin",
+    "Laouto",
+    "Daouli",
+    "Zournas"
+   ],
+   "vocal_style": "Instrumental or accompanied by traditional Greek folk vocalists",
+   "musical_form": "Strophic repeating melodic phrases structured around line progressions",
+   "mood_keywords": [
+    "Proud",
+    "Stately",
+    "Heroic",
+    "Deliberate"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Stately 3/4 melodic phrases driven by resonant clarinet or zournas melodies over a steady, pulse-marking daouli or laouto accompaniment."
+  },
+  "movement_profile": {
+   "posture": "Upright and proud trunk with shoulders back and head held elevated.",
+   "footwork": "Precise lateral steps crossing in front, interspersed with low hops on the supporting leg.",
+   "arms_and_hands": "Hands joined in line, held bent 90 degrees upwards at the elbows or raised to shoulder height.",
+   "hips_and_torso": "Stable, dignified torso with weight controlled carefully over supporting feet.",
+   "formation_and_space": "Open circle or curved line progressing counterclockwise.",
+   "partnering": "Second dancer provides firm, steady hand support to allow the first dancer to perform leaps and solos.",
+   "tempo_feel": "Slow and deliberate with controlled pauses for solo improvisation.",
+   "signature_moves": [
+    {
+     "name": "Scissor Leap",
+     "description": "The lead dancer takes off kicking the right leg up followed by the left in a scissor motion, striking the foot with the back of the hand before landing."
+    }
+   ],
+   "levels_and_jumps": "Main line stays low to ground; lead dancer performs high acrobatic airborne leaps.",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Avoid rushing the steps; emphasis must remain on posture, control, and rhythm rather than speed."
+  },
+  "episode_brief": {
+   "title_hook": "The Dance of the Klephts",
+   "logline": "Explore how a proud 3/4 mainland Greek line dance became a soaring symbol of revolution and regional identity.",
+   "beats": [
+    "Open on a village square in Epirus as a clarinet plays a slow 3/4 introduction.",
+    "Demonstrate the handhold with elbows bent at 90 degrees in an open circle.",
+    "Break down the classic 6-measure footwork progressing to the right.",
+    "Show the crucial supporting role of the second dancer holding the lead steady.",
+    "Feature the lead dancer performing a high scissor leap over the drum beat."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master handhold positioning and standard 6-measure footwork.",
+     "drills": [
+      "Practice holding elbows bent at 90 degrees in line.",
+      "Execute side-step and cross-step timing to a slow 3/4 count.",
+      "Combine lateral right progression with hop-and-bend accents."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Traditional pleated white fustanella skirts swaying on beat.",
+    "Firmly clasped hands held elevated at elbow height.",
+    "Clarinet bell turning toward the lead dancer during dynamic leaps."
+   ],
+   "instructor_persona": "Dignified, encouraging mainland Greek folk master emphasizing posture and grace.",
+   "music_cue": "Clarinet lead over steady daouli drum rhythm in deliberate 3/4 time."
+  },
+  "connections": [
+   {
+    "name": "Syrtos",
+    "relation": "sibling",
+    "note": "Shares popularity across mainland Greece and the Peloponnese in community festivities."
+   },
+   {
+    "name": "Berati",
+    "relation": "variant",
+    "note": "Considered a regional variation or related genre in Epirus."
+   }
+  ],
+  "movie_ready": false,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform arm holds at chest height and tap side-cross steps with feet while seated.",
+    "standing_version": "Execute standard lateral steps without hops, maintaining steady continuous line contact.",
+    "tempo_and_range": "Slower tempo, smaller step width.",
+    "counts": "Counts 1-2 side, count 3 cross.",
+    "avoid": [
+     "Acrobatic leaps",
+     "Sudden foot stomps",
+     "Deep knee bends"
+    ]
+   },
+   "children": {
+    "game_version": "Follow-the-leader game where children take turns leading the line with simple creative poses.",
+    "duration_minutes": "15",
+    "counts": "Count 1-2-3 per measure with clear drum accents.",
+    "avoid": [
+     "High elevated scissor leaps without assistance"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-14T01:39:09Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -110,6 +336,15 @@
    }
   }
  ],
- "fingerprint": "beb51198a652293f",
- "updated": "2026-12-06"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/tsamiko.json"
+ },
+ "fingerprint": "271ae629ec040718",
+ "updated": "2026-12-14"
 }

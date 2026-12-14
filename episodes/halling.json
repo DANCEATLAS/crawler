@@ -2,7 +2,7 @@
  "slug": "halling",
  "name": "Halling",
  "pack_version": "e2",
- "built_at": "2026-12-13T02:48:15Z",
+ "built_at": "2026-12-14T02:34:07Z",
  "researched_at": "2026-12-13T01:46:52Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -274,7 +274,7 @@
       "Drill: Practice rhythmic walking steps in time with fiddle accentuation."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -316,16 +316,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: wiggling with the hands",
+      "Teachers of this dance warn against: losing balance"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -416,7 +416,7 @@
       "Drill: Practice low hooked steps close to the floor."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -461,16 +461,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: wiggling with the hands",
+      "Teachers of this dance warn against: losing balance"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -561,7 +561,7 @@
       "Drill: Practice targeted jump kicks aiming at elevated marks."
      ],
      "on_screen": [
-      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Instructor front view, then back view (student's perspective); three repetitions",
       "Counts on screen"
      ],
      "music": "lesson_slow",
@@ -604,16 +604,16 @@
      "code": "mistakes",
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
-     "narration": [],
+     "narration": [
+      "Teachers of this dance warn against: wiggling with the hands",
+      "Teachers of this dance warn against: losing balance"
+     ],
      "on_screen": [
-      "Correction withheld until evidence is available"
+      "Side-by-side: source-supported correction"
      ],
      "music": "silence",
      "options": [],
-     "derived_note": "options are derived teaching suggestions, not facts from the sources",
-     "needs": [
-      "what_to_avoid"
-     ]
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
     },
     {
      "code": "music_run",
@@ -792,45 +792,49 @@
   ]
  },
  "teaching_formula": {
-  "source": "294 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 294,
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
-   "repetitions per step: about 4"
+   "views used by most teachers: front",
+   "tempo progression: full"
   ],
   "cues": [
-   "1-2-3",
-   "1-2-3-4",
-   "1 2 3 4",
-   "hop back",
-   "1 2 3 4 5 6",
-   "let's go",
-   "putar",
-   "1-2-3-4-5-6-7-8",
-   "5-6-7-8",
-   "un dos tres",
-   "hajmo zajedno",
-   "don't forget to breathe"
+   "try to keep my core very fixed",
+   "try to avoid this with the hands",
+   "i take energy from the top and bring down"
   ],
-  "common_mistakes": [],
+  "common_mistakes": [
+   "wiggling with the hands",
+   "losing balance"
+  ],
   "segment_order": [
    "intro",
    "context",
    "full_demo",
-   "breakdown",
-   "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "breakdown"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Myretrillen",
+    "counts": "",
+    "description": "A pirouette trick named after Niels S. Garvikmyren requiring ankle and calf control."
+   },
+   {
+    "name": "Røyskattrylle",
+    "counts": "",
+    "description": "Lynx trap step involving crouching and leg extension."
+   },
+   {
+    "name": "Krøking",
+    "counts": "",
+    "description": "Old bronze-age rock carving dancing move combining squats and footwork."
+   }
+  ]
  },
  "gaps": [
-  "two or more connections",
-  "what to avoid / common mistakes"
+  "two or more connections"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Halling_(dance)",
@@ -841,6 +845,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "1f6ef748c6edb6eb7b4675825cb1637bbd8394774b907ce24eeacc4b3a336ca3",
+ "input_fingerprint": "bf2fd354018f859a53bbfdf40392c7ae0ba9999e174f795a980118961e080776",
  "hero_checked": "pass"
 }

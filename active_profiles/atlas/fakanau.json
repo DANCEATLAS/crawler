@@ -1,13 +1,89 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "The Speech-Singing Vocalization",
+          "source": "https://en.wikipedia.org/wiki/Fakanau"
+        },
+        {
+          "description": "The Niutao Standing Posture",
+          "source": "https://en.wikipedia.org/wiki/Fakanau"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Circular group performance with a central leader",
+          "source": "https://en.wikipedia.org/wiki/Fakanau"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Gestures used to act out moods and narratives, such as fishing or paddling",
+      "difficulty": "intermediate",
+      "footwork": "Standing on one spot without traveling",
+      "formation_and_space": "Dancers in a circle with a master in the center",
+      "hips_and_torso": "Wide swaying of the upper body",
+      "levels_and_jumps": "Low levels (seated/kneeling) or standing; no jumps described",
+      "partnering": "None",
+      "posture": "Seated, kneeling, or standing on the spot",
+      "signature_moves": [
+        {
+          "description": "Dramatic monologue gestures calling to, pleading with, or charming fish",
+          "name": "Fishing Incantation"
+        },
+        {
+          "description": "Gestures mimicking the paddling of a large canoe",
+          "name": "Vaca Lasi Paddling"
+        }
+      ],
+      "tempo_feel": "Faster than fakaseasea and modern fatele",
+      "what_to_avoid": "Traveling away from the spot; the dance is performed in place."
+    },
+    "music_profile": {
+      "instruments": [
+        "Hand-clapping"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "incantatory",
+        "dramatic",
+        "enthusiastic",
+        "fast"
+      ],
+      "musical_form": "Three verses with fast rhythm",
+      "reference_recordings": [
+        {
+          "artist": "Tinilau Matolu and 18 men of Niutao",
+          "title": "Te foe, te fo kia atua!"
+        }
+      ],
+      "rhythm_pattern": "Fast rhythmic clapping in support of three-verse songs",
+      "sound_description": "A percussive and vocal-heavy sound where the melody is delivered as a rhythmic monologue. The primary drive comes from rapid, synchronized hand-clapping and a vocal delivery that sounds like a heightened, rhythmic form of speech.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Between speech and singing (speech-singing)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Assume a seated or standing position in a circular formation",
+        "Listen for the dance master in the center to establish the fast rhythm",
+        "Begin rhythmic hand-clapping in support of the vocal chant",
+        "Execute arm and hand gestures that mimic the narrative (e.g., paddling, calling fish)",
+        "Incorporate upper-body swaying in time with the chant"
+      ],
+      "formation": "Circle around a central dance master",
+      "level_notes": "Requires high coordination between vocal incantation and upper-body storytelling.",
+      "rhythm": "Fast, rhythmic clapping supporting speech-singing"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "3eb4d69ec7dff2637d8a26d6b0d491040b5da6f536d4b701193fa5139541a472",
+  "fingerprint": "42c1c58720d5ab49499f5fc5c1abfc8ba6aa47938d90449febeddc8702c8de88",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +91,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: What are the specific hand gestures used in the 'Te foe' (The Paddle) song? Evidence needed: Consult Gerd Koch's 'Songs of Tuvalu' (2000) for detailed gesture transcriptions."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +109,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Does the 16mm film from October 1960 still exist in an archive for movement analysis? Evidence needed: Search the Museum für Völkerkunde Berlin archives for Gerd Koch's 1960 Tuvalu footage."
     ]
   },
   "id": "atlas:fakanau",
@@ -45,8 +121,27 @@
   ],
   "music_options": [],
   "name": "Fakanau",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "29266831ee6bd44c",
+      "next_evidence": "Search the Museum für Völkerkunde Berlin archives for Gerd Koch's 1960 Tuvalu footage.",
+      "question": "Does the 16mm film from October 1960 still exist in an archive for movement analysis?",
+      "source": "https://en.wikipedia.org/wiki/Fakanau",
+      "status": "candidate_unreviewed",
+      "why_needed": "To precisely document the 'wide swaying' and specific hand gestures described as 'narrative'."
+    },
+    {
+      "domain": "research",
+      "id": "16c4edcb480aa36e",
+      "next_evidence": "Consult Gerd Koch's 'Songs of Tuvalu' (2000) for detailed gesture transcriptions.",
+      "question": "What are the specific hand gestures used in the 'Te foe' (The Paddle) song?",
+      "source": "https://en.wikipedia.org/wiki/Fakanau",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a concrete teaching syllabus for the 'narrative' gestures."
+    }
+  ],
+  "research_file": "research_results/fakanau.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +153,10 @@
   "slug": "fakanau",
   "sources": [
     "https://en.wikipedia.org/wiki/Fakanau",
-    "https://en.wikipedia.org/wiki/Music_of_Tuvalu"
+    "https://www.wikidata.org/wiki/Q5431448",
+    "https://es.wikipedia.org/wiki/Fakanau",
+    "https://de.wikipedia.org/wiki/Fakanau"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

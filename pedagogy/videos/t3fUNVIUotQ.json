@@ -1,0 +1,126 @@
+{
+ "youtube_id": "t3fUNVIUotQ",
+ "slug": "hit-dem-folks",
+ "dance": "Hit Dem Folks",
+ "title": "Hit Dem Folks Dance Tutorial",
+ "channel": "CFArts",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-14T02:05:55Z",
+ "url": "https://www.youtube.com/watch?v=t3fUNVIUotQ",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates movements step-by-step in a casual, direct manner. He breaks down variations and adds a demonstration with music at the end.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Teacher introduces himself and the dance"
+   },
+   {
+    "t": "0:18",
+    "segment": "breakdown",
+    "note": "Teacher breaks down the first variation step-by-step"
+   },
+   {
+    "t": "1:11",
+    "segment": "breakdown",
+    "note": "Teacher breaks down the second variation"
+   },
+   {
+    "t": "1:47",
+    "segment": "music_practice",
+    "note": "Teacher demonstrates the dance with music"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [
+   "tree pose",
+   "flex"
+  ],
+  "metaphors": [
+   "tree poles"
+  ],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "bringing the leg up too far to the side resembling an A shape"
+  ],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Tree pose leg lift",
+    "counts": "",
+    "description": "Lift leg up like climbing stairs"
+   },
+   {
+    "name": "Flex arm",
+    "counts": "",
+    "description": "Flex the opposite arm of the lifted leg"
+   },
+   {
+    "name": "Chest/body hit",
+    "counts": "",
+    "description": "Hand on chest or lower down taking a bow"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "breaking the move down into multiple variations",
+    "showing slow demonstration before music"
+   ],
+   "what_hinders": [
+    "lack of clear counts"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:18",
+    "text": "This is a three-step dance move and there's multiple ways you can do it."
+   },
+   {
+    "t": "0:25",
+    "text": "What looks like the tree pose, the yoga pose like this."
+   },
+   {
+    "t": "0:41",
+    "text": "Part two, you're going to want to do a flex."
+   },
+   {
+    "t": "1:12",
+    "text": "The second way you can do it is you're still going to have your tree pose"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 25,
+    "end_s": 35,
+    "topic": "movement",
+    "observation": "Teacher demonstrates lifting one leg with bent knee",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact balance or weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Teaching variations of the move based on single or double arm flexes."
+ },
+ "attempts": 1
+}

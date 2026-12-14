@@ -11,6 +11,18 @@
    "do_not_fit": 27,
    "the_owner_said": 103,
    "day": "2026-12-13"
+  },
+  {
+   "lines": 998,
+   "by_hand": 391,
+   "by_the_machine": 6,
+   "questions": 234,
+   "questions_by_the_machine": 17,
+   "ties": 526,
+   "hold": 7,
+   "do_not_fit": 27,
+   "the_owner_said": 103,
+   "day": "2026-12-14"
   }
  ],
  "states": {
@@ -235,7 +247,7 @@
   "F.watch.rights_in_a_dance": "nothing",
   "F.watch.funders": "nothing",
   "F.watch.the_market": "nothing",
-  "F.watch.why_people_stay": "nothing",
+  "F.watch.why_people_stay": "partial",
   "F.watch.teaching_with_devices": "nothing",
   "F.watch.children_and_devices": "nothing",
   "A5": "partial",
@@ -742,12 +754,12 @@
   "T.topic.music_made_for_exercise": "partial",
   "T.topic.familiar_music_and_movement": "partial",
   "T.topic.dance_and_its_music_together": "partial",
-  "T.topic.the_caller": "nothing",
-  "T.topic.hearing_a_voice_over_music": "nothing",
-  "T.topic.words_set_to_a_tune": "nothing",
-  "T.topic.spoken_rhythm_syllables": "nothing",
-  "T.topic.counting_aloud": "nothing",
-  "T.topic.rhythm_of_a_language": "nothing",
+  "T.topic.the_caller": "partial",
+  "T.topic.hearing_a_voice_over_music": "partial",
+  "T.topic.words_set_to_a_tune": "partial",
+  "T.topic.spoken_rhythm_syllables": "partial",
+  "T.topic.counting_aloud": "partial",
+  "T.topic.rhythm_of_a_language": "partial",
   "T.topic.learning_in_the_first_language": "nothing",
   "T.topic.mouth_music_for_dancing": "nothing",
   "T.topic.songs_that_time_the_work": "nothing",
@@ -956,7 +968,7 @@
   "O14.21": "kept",
   "O14.22": "kept",
   "X.chair.parent_of_a_small_child": "partial",
-  "X.chair.kindergarten_teacher": "nothing",
+  "X.chair.kindergarten_teacher": "partial",
   "X.chair.physiotherapist": "nothing",
   "X.chair.older_beginner": "nothing",
   "X.chair.wheelchair_dancer": "nothing",
@@ -1005,7 +1017,13 @@
   "N.workflow.weekly_report": "unknown",
   "L1.14": "nothing",
   "L10": "kept",
-  "L11": "unknown"
+  "L11": "unknown",
+  "W10.m1": "unknown",
+  "W10.m2": "unknown",
+  "W11.m1": "unknown",
+  "W11.m2": "unknown",
+  "D8.m1": "unknown",
+  "D8.m2": "unknown"
  },
  "moved": [
   {
@@ -1415,6 +1433,104 @@
    "id": "V11.m1",
    "how": "gone",
    "from": "unknown"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "F.watch.why_people_stay",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "T.topic.the_caller",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "T.topic.hearing_a_voice_over_music",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "T.topic.words_set_to_a_tune",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "T.topic.spoken_rhythm_syllables",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "T.topic.counting_aloud",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "T.topic.rhythm_of_a_language",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "X.chair.kindergarten_teacher",
+   "how": "better",
+   "from": "nothing",
+   "to": "partial"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W10.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W10.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W11.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "W11.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "D8.m1",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-14",
+   "id": "D8.m2",
+   "how": "new",
+   "to": "unknown",
+   "by": "the machine's proposal"
   }
  ]
 }

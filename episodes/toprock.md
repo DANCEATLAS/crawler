@@ -1,6 +1,6 @@
 # Toprock — episode pack
 
-*Status: draft · built 2026-12-08 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 9.25 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the costume & setting section; what to avoid / common mistakes
 
@@ -73,7 +73,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Indian Step: A foundational step derived from tribal dance movements.
 NARRATION: Salsa Step: A step incorporating rhythmic patterns from salsa.
-NARRATION: Count it: .
+NARRATION: Count it: 1-and-2-and-3-and-4-and.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -101,7 +101,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-and-2-and-3-and-4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -116,6 +116,7 @@ NARRATION: Drill: Slow-motion foot placement.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Cross Over: A step involving crossing the legs while pivoting on one foot.
@@ -123,6 +124,7 @@ NARRATION: Step 4: Bronx Step: A localized variation of standing footwork.
 NARRATION: Drill: Rhythmic weight transfer.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,7 +143,7 @@ OPTIONS: Seated or supported option: Perform footwork patterns while seated, foc
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-and-2-and-3-and-4-and.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -171,7 +173,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-and-2-and-3-and-4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -184,6 +186,7 @@ NARRATION: Drill: Linking Indian Step to Salsa Step.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Indian Step: A base step derived from the running/dance typical of some Indian tribes.
@@ -192,6 +195,7 @@ NARRATION: Drill: Practicing the Cross Over transition.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,7 +214,7 @@ OPTIONS: Seated or supported option: Perform footwork patterns while seated, foc
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-and-2-and-3-and-4-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance, typically used to enter the dance space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -240,7 +244,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-and-2-and-3-and-4-and.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -254,6 +258,7 @@ NARRATION: Drill: Controlled descent from standing.
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Indian Step: A base step derived from the running/dance typical of some Indian tribes.
@@ -262,6 +267,7 @@ NARRATION: Drill: Integrating a freeze at the end of a sequence.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-and-2-and-3-and-4-and · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -280,7 +286,7 @@ OPTIONS: Seated or supported option: Perform footwork patterns while seated, foc
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-and-2-and-3-and-4-and.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo performance, typically used to enter the dance space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -317,9 +323,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 
-Demonstration: views used by most teachers: front; tempo progression: slow
-Cues: say the count before the move; name the body part, then the direction; one correction at a time
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-and-2-and-3-and-4-and
+Demonstration: views used by most teachers: front, side, overhead; tempo progression: slow → full
+Cues: good job; one and two and three and four and; ready go
 
 Sources (5): https://en.wikipedia.org/wiki/Toprock; https://www.wikidata.org/wiki/Q3993542; https://fr.wikipedia.org/wiki/Toprock; https://pt.wikipedia.org/wiki/Toprock; https://it.wikipedia.org/wiki/Toprock

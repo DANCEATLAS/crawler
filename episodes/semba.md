@@ -1,6 +1,6 @@
 # Semba — episode pack
 
-*Status: draft · built 2026-12-13 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
@@ -121,7 +121,7 @@ NARRATION: Step 1: Partner embrace with the man's hand on the woman's waist
 NARRATION: Step 2: Rapid forward and lateral walking steps for the woman
 NARRATION: Footwork from the sources: Rapid walking steps for the woman paired with playful steps and caprioles by the man
 NARRATION: Drill: Posture and hold alignment
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -193,7 +193,7 @@ NEEDS: tempo
 NARRATION: Step 1: Partner embrace with the man's hand on the woman's waist
 NARRATION: Step 2: Rapid forward and lateral walking steps for the woman
 NARRATION: Drill: Woman's rapid walking footwork
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -268,7 +268,7 @@ NEEDS: tempo
 NARRATION: Step 1: Playful leading steps and caprioles executed by the man
 NARRATION: Step 2: The umbigada belly-contact movement
 NARRATION: Drill: Timing the close-pull belly touch
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 51 tutorial(s) of the african-diaspora family studied · videos studied: 51
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; bend your knees; quick quick slow; 1-2-3; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees; change the weight; turn on the heels
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: feet together is marca; weight 50-50; feet flat on the ground
 
 Sources (6): https://en.wikipedia.org/wiki/Semba; https://www.wikidata.org/wiki/Q1470503; https://pt.wikipedia.org/wiki/Semba; https://es.wikipedia.org/wiki/Semba; https://fr.wikipedia.org/wiki/Semba_(musique); https://ich.unesco.org/en/RL/02420

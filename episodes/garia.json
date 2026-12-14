@@ -1,0 +1,376 @@
+{
+ "slug": "garia",
+ "name": "Garia",
+ "pack_version": "e2",
+ "built_at": "2026-12-14T02:34:07Z",
+ "researched_at": "2026-12-14T01:43:44Z",
+ "qc_score": 9.45,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A community elder or Ochai (priest) who understands the spiritual link between the mudras and the land.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Garia",
+   "Goria dance",
+   "Garia nritya",
+   "Garia Puja dance",
+   "Tripuri dances"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Garia",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dance of the Sowing Season",
+     "This is Garia. Traditional (agrarian origins)."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (DP6XxFNPwDM)",
+     "Title card: Garia · India · Traditional (agrarian origins)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Garia dance originated among the Tripuri people, who constitute over half of the tribal population in Tripura.",
+     "It is deeply rooted in the practice of jhum (shifting cultivation), an ancient agricultural method.",
+     "The dance is performed during the Garia Puja in April, coinciding with the sowing of crops."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Garia is performed specifically for the Garia Puja festival.",
+     "Its primary meaning is to accompany prayers for a bountiful harvest.",
+     "It marks the 'commencement of their sowing season' and serves as a spiritual invocation before the community enters a period of waiting for the monsoon rains.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance involves both men and women moving in a group.",
+     "The primary technical feature is the use of various mudras (hand gestures) that mimic the movements of different aspects of nature.",
+     "The performance is not stationary; dancers travel from village to village.",
+     "Watch for Nature Mudras."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (DP6XxFNPwDM)",
+     "Captions name each signature move as it appears",
+     "Formation: Both sexes dancing from village to village"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is accompanied by traditional instruments including drums and flutes.",
+     "The percussion provides the rhythmic framework necessary for the accelerating tempo, while the flutes provide the melodic accompaniment.",
+     "Listen for the Drums, Flutes.",
+     "The sound is dominated by the steady, then rapidly accelerating pulse of tribal drums, overlaid with the high-pitched, melodic lines of bamboo flutes."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Gradually increasing tempo"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performances take place in the hill villages of Tripura during the month of April.",
+     "While specific costume details for Garia are not explicitly detailed in the primary source, related Tripuri dances like Lebang Boomani involve women wearing silver chains, rings, bangles, and bronze ear and nose rings, suggesting a similar aesthetic of traditional tribal finery for festive occasions."
+    ],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The sources do not name individual dancers or choreographers, as the dance is a communal folk tradition.",
+     "It is performed by the Tripuri, Marma, Halam, and Reang communities collectively.",
+     "While the core Garia dance is Tripuri, the Marmas (Mogs), Halams, and Reangs share in the festival and conduct their own versions.",
+     "Garia belongs to the broader family of Tripuri folk dances."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Garia is sibling of Lebang Boomani: Performed after Garia during the agricultural lull before the monsoon.",
+     "Garia is variant of Hai-hak: A Halam community specific dance performed for harvest, similar in agricultural origin."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The dance is a ritual accompaniment to Garia Puja prayers for a bountiful harvest."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the hills of Tripura, the Tripuri people welcome the agricultural year with a dance that mimics nature and moves from village to village.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Gradually increasing tempo",
+  "instruments": [
+   "Drums",
+   "Flutes"
+  ],
+  "vocal_style": null,
+  "musical_form": "Processional ritual music that builds in intensity",
+  "mood": [
+   "Ritualistic",
+   "Agrarian",
+   "Celebratory",
+   "Increasingly energetic"
+  ],
+  "sound_description": "The sound is dominated by the steady, then rapidly accelerating pulse of tribal drums, overlaid with the high-pitched, melodic lines of bamboo flutes.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Garia (India). Rhythm pattern: Gradually increasing tempo. Instruments: Drums, Flutes. Form: Processional ritual music that builds in intensity. Mood: Ritualistic, Agrarian, Celebratory, Increasingly energetic. It should sound like this: The sound is dominated by the steady, then rapidly accelerating pulse of tribal drums, overlaid with the high-pitched, melodic lines of bamboo flutes. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "DP6XxFNPwDM",
+   "checked_by_vision_model": true,
+   "title": "Buisu ni - New Kokborok Garia Dance video 2019"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performances take place in the hill villages of Tripura during the month of April. While specific costume details for Garia are not explicitly detailed in the primary source, related Tripuri dances like Lebang Boomani involve women wearing silver chains, rings, bangles, and bronze ear and nose rings, suggesting a similar aesthetic of traditional tribal finery for festive occasions.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AHojagiri.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hojagiri.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Hojagiri.JPG/1280px-Hojagiri.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Akkkanksha / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AHojagiri.JPG",
+    "description": "Hojagiri Dance at  New Delhi World Book Fair 2013"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Bamboo flutes",
+   "Hillside agricultural plots (jhum)",
+   "Intricate hand gestures",
+   "Dust rising from the feet of a moving procession"
+  ],
+  "costume_notes": "Performances take place in the hill villages of Tripura during the month of April. While specific costume details for Garia are not explicitly detailed in the primary source, related Tripuri dances like Lebang Boomani involve women wearing silver chains, rings, bangles, and bronze ear and nose rings, suggesting a similar aesthetic of traditional tribal finery for festive occasions.",
+  "setting_notes": "Garia is performed specifically for the Garia Puja festival. Its primary meaning is to accompany prayers for a bountiful harvest. It marks the 'commencement of their sowing season' and serves as a spiritual invocation before the community enters a period of waiting for the monsoon rains.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "302 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 302,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1 2 3 4",
+   "1-2-3-4",
+   "let's go",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "hop back",
+   "un dos tres",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step together step",
+   "hajmo zajedno"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+  "https://www.wikidata.org/wiki/Q17071491"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "dc9eb965d10c46719d18c161c30f4433e110fe7e827490b28111930e89618085",
+ "hero_checked": "pass"
+}

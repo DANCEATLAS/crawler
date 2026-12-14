@@ -65,6 +65,12 @@
   "safety": [],
   "steps_taught": [
    {
+    "name": "side step with arm hits",
+    "counts": "1&2&",
+    "description": "step side left and right with knees; arms strike outward on beats",
+    "t": "3:20"
+   },
+   {
     "name": "Waacking pose and arm rolls",
     "counts": "1-2-3-4-5-6-7-8",
     "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
@@ -108,7 +114,112 @@
     "verification": "model_candidate"
    }
   ],
-  "distinctive_method": "Breaking down intricate arm rotations into discrete shoulder-to-shoulder paths before adding counts."
+  "distinctive_method": "Breaking down intricate arm rotations into discrete shoulder-to-shoulder paths before adding counts.",
+  "steps_first_study": [
+   {
+    "name": "Waacking pose and arm rolls",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Holding initial waist pose, shifting hands to shoulders, and performing rotational arm sweeps."
+   }
+  ]
  },
- "attempts": 2
+ "attempts": 2,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-14T02:11:17Z",
+  "window": {
+   "start_s": 9,
+   "end_s": 489,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8 / and-1-and-2",
+    "steps": [
+     {
+      "t": "0:30",
+      "name": "pose and shoulder count",
+      "counts": "1-2-3-4",
+      "feet": "feet together, weight neutral",
+      "body": "hands on waist looking down, then hands on shoulders looking up"
+     },
+     {
+      "t": "1:10",
+      "name": "arm swings",
+      "counts": "1-2-3-4",
+      "feet": "feet together",
+      "body": "arms move around head"
+     },
+     {
+      "t": "1:50",
+      "name": "arm rolls",
+      "counts": "1-2-3-4-5-6",
+      "feet": "feet together",
+      "body": "arms roll inward and open out"
+     },
+     {
+      "t": "3:20",
+      "name": "side step with arm hits",
+      "counts": "1&2&",
+      "feet": "step side left and right with knees",
+      "body": "arms strike outward on beats"
+     },
+     {
+      "t": "4:00",
+      "name": "head wrap arms",
+      "counts": "1-2",
+      "feet": "feet together",
+      "body": "arms circle around the head"
+     },
+     {
+      "t": "5:00",
+      "name": "hip rotation and arm frames",
+      "counts": "",
+      "feet": "rotate from left to right on toes",
+      "body": "hips rotate left to right with arms framing head"
+     }
+    ],
+    "pattern": "Steps build sequentially into a short choreography combining waacking arm styling and basic foot and hip weight shifts, repeated across tempo levels.",
+    "cannot_tell": "",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4 / 5-6-7-8 / 1-2-3-4-5-6 / 1-and-2-and",
+    "steps": [
+     {
+      "t": "0:48",
+      "name": "Shoulder touch",
+      "counts": "1-2-3-4",
+      "feet": "Standing still, right foot slightly forward",
+      "body": "Hands on waist, then move to shoulders on count 4"
+     },
+     {
+      "t": "3:21",
+      "name": "Leg and arm movement",
+      "counts": "1-and-2-and",
+      "feet": "Step left, then right",
+      "body": "Arms move in sync with legs"
+     },
+     {
+      "t": "5:00",
+      "name": "Hip rotation",
+      "counts": "1-2",
+      "feet": "Rotate from left to right",
+      "body": "Arms in a fixed position"
+     }
+    ],
+    "pattern": "The dance is taught in sections, with each section consisting of a series of steps that are repeated.",
+    "cannot_tell": "The exact tempo of the music is not specified, and some foot movements are partially obscured by the camera angle.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.33,
+  "agree": "one_step"
+ }
 }

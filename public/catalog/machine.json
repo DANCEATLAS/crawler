@@ -1,58 +1,24 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-13T02:49:10Z",
+ "generated_at": "2026-12-14T02:35:02Z",
  "last_night": {
-  "date": "2026-12-13",
-  "started": "2026-12-13T01:16:03Z",
-  "finished": "2026-12-13T02:49:09Z",
-  "minutes": 93,
-  "questions": 338,
+  "date": "2026-12-14",
+  "started": "2026-12-14T01:04:53Z",
+  "finished": "2026-12-14T02:35:01Z",
+  "minutes": 90,
+  "questions": 344,
   "unanswered": 0,
   "stages": 17,
   "errors": [],
   "trouble": [
-   "research: model trouble: day_quota_used_up 4",
-   "qc: model trouble: waited_seconds 150, overloaded 2, model_gone 1",
-   "teaching: model trouble: waited_seconds 38, rate_limited 2",
-   "pedagogy: model trouble: overloaded 2, unusable_answer 2"
+   "research: model trouble: overloaded 5, day_quota_used_up 4, model_gone 1",
+   "qc: model trouble: waited_seconds 45, overloaded 4, model_gone 1",
+   "hero_qc: model trouble: overloaded 1",
+   "teaching: model trouble: waited_seconds 56, overloaded 1, timeout_or_network 1, unusable_answer 1",
+   "pedagogy: model trouble: unusable_answer 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-25",
-   "minutes": 145,
-   "questions": 333,
-   "unanswered": 3,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-26",
-   "minutes": 124,
-   "questions": 323,
-   "unanswered": 1,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-27",
-   "minutes": 128,
-   "questions": 341,
-   "unanswered": 0,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-28",
-   "minutes": 102,
-   "questions": 326,
-   "unanswered": 0,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-29",
-   "minutes": 138,
-   "questions": 310,
-   "unanswered": 0,
-   "errors": 0
-  },
   {
    "date": "2026-11-30",
    "minutes": 565,
@@ -146,23 +112,30 @@
   },
   {
    "date": "2026-12-13",
-   "minutes": 93,
+   "minutes": 94,
    "questions": 338,
+   "unanswered": 0,
+   "errors": 0
+  },
+  {
+   "date": "2026-12-14",
+   "minutes": 90,
+   "questions": 344,
    "unanswered": 0,
    "errors": 0
   }
  ],
  "counts": {
-  "listed": 1611,
-  "researched": 1255,
-  "published": 1103,
-  "active_ready": 170,
-  "one_short": 173,
-  "two_short": 102,
-  "three_to_five_short": 211,
-  "story_ready_teaching_withheld": 127,
-  "lessons_studied": 756,
-  "performances_observed": 829
+  "listed": 1619,
+  "researched": 1282,
+  "published": 1125,
+  "active_ready": 174,
+  "one_short": 184,
+  "two_short": 104,
+  "three_to_five_short": 209,
+  "story_ready_teaching_withheld": 129,
+  "lessons_studied": 783,
+  "performances_observed": 834
  },
  "line": [
   {
@@ -389,81 +362,90 @@
    "active_ready": 170,
    "lessons_studied": 756,
    "performances_observed": 829
+  },
+  {
+   "date": "2026-12-14",
+   "listed": 1619,
+   "researched": 1282,
+   "published": 1125,
+   "active_ready": 174,
+   "lessons_studied": 783,
+   "performances_observed": 834
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 11.4,
-   "published": 24.9,
-   "active_ready": 8.7
+   "listed": 12.0,
+   "published": 26.3,
+   "active_ready": 9.1
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 544
+   "profiles": 546
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 328
+   "profiles": 329
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 321
+   "profiles": 324
   },
   {
    "key": "study_video",
    "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 278
+   "profiles": 274
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 246
+   "profiles": 247
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 198
+   "profiles": 195
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 162
+   "profiles": 163
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 152
+   "profiles": 154
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 147
+   "profiles": 146
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 137
+   "profiles": 135
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 115
+   "profiles": 117
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 113
+   "profiles": 115
   },
   {
    "key": "formation",
    "label": "formation and use of space",
-   "profiles": 62
+   "profiles": 63
   },
   {
    "key": "status",
@@ -876,34 +858,42 @@
  "owner": {
   "status": "resolved",
   "text": "Nothing needs you. The machine runs every night at no cost.",
-  "verified_at": "2026-12-02"
+  "verified_at": "2026-12-13"
  },
  "study": {
-  "topics": 98,
-  "topics_read": 84,
+  "topics": 112,
+  "topics_read": 90,
   "first": {
-   "topics": 32,
-   "read": 25
+   "topics": 46,
+   "read": 31
   },
-  "papers_read": 49,
-  "lessons_studied": 290,
-  "teachers_studied": 271,
-  "findings_checked": 388,
+  "next": [
+   "learning_in_the_first_language",
+   "mouth_music_for_dancing",
+   "songs_that_time_the_work",
+   "call_and_response",
+   "music_with_a_part_left_out",
+   "music_taught_through_movement"
+  ],
+  "papers_read": 52,
+  "lessons_studied": 300,
+  "teachers_studied": 281,
+  "findings_checked": 411,
   "practices": 43,
   "practices_in_dna": 37
  },
  "last_crawl": {
-  "at": "2026-12-13T00:04:07Z",
+  "at": "2026-12-13T23:46:23Z",
   "hero": {
-   "to_try": 32,
-   "tried": 32,
-   "found": 12
+   "to_try": 15,
+   "tried": 15,
+   "found": 7
   },
   "lessons": {
-   "due": 21,
-   "looked_at": 21,
-   "found": 13,
-   "second_looks": 2,
+   "due": 15,
+   "looked_at": 15,
+   "found": 11,
+   "second_looks": 4,
    "one_more_lesson": 4,
    "without_a_wider_articles_names": 0
   },

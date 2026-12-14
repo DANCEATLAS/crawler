@@ -1,0 +1,188 @@
+{
+ "youtube_id": "SapRnXh6rxE",
+ "slug": "adowa",
+ "dance": "Adowa",
+ "title": "Adowa Tutorial pt3",
+ "channel": "Akosua Finefine TV",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-14T02:07:16Z",
+ "url": "https://www.youtube.com/watch?v=SapRnXh6rxE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates Adowa steps directly while speaking in Twi and English. She repeats movements with energetic vocal counting and encourages viewers to follow along.",
+  "language": "en",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Greeting and introduction to Adowa tutorial pt 2"
+   },
+   {
+    "t": "0:11",
+    "segment": "breakdown",
+    "note": "Demonstrating footwork and body posture"
+   },
+   {
+    "t": "0:21",
+    "segment": "breakdown",
+    "note": "Counting and breaking down steps"
+   },
+   {
+    "t": "1:02",
+    "segment": "breakdown",
+    "note": "Turning and demonstrating upper body and hand gestures"
+   },
+   {
+    "t": "1:51",
+    "segment": "breakdown",
+    "note": "Repeating footwork breakdown and counting"
+   },
+   {
+    "t": "3:27",
+    "segment": "other",
+    "note": "Like, comment, and subscribe outro"
+   }
+  ],
+  "counting_scheme": "1-2-3 / king-king-king",
+  "cues": [
+   "king king king",
+   "one two three"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Adowa step",
+    "counts": "1-2-3",
+    "description": "Foot placement and hand gesture coordination"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear demonstration of footwork and counts",
+    "Repetition of steps"
+   ],
+   "what_hinders": [
+    "Spoken instructions are in Twi with limited English translation"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "Hello my bestie and welcome to Adowa tutorial."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "Instructor wearing traditional Kente cloth and jewelry speaking to the camera",
+    "viewpoint": "front",
+    "cannot_infer": "exact foot movement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 11,
+    "end_s": 16,
+    "topic": "movement",
+    "observation": "Instructor demonstrating foot positioning on a white floor",
+    "viewpoint": "front",
+    "cannot_infer": "weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Combining traditional full costume with verbal breakdown and numerical/vocal counting in Twi."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-14T02:11:38Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2 / king-king-king",
+    "steps": [
+     {
+      "t": "0:40",
+      "name": "Boko",
+      "counts": "1-2",
+      "feet": "Right foot steps in place then left foot in place",
+      "body": "Arms alternate swinging gently at the sides"
+     },
+     {
+      "t": "2:08",
+      "name": "Boko 2",
+      "counts": "1-2",
+      "feet": "Weight shifts right then left",
+      "body": "Hands placed near waist, shoulders pulsing"
+     }
+    ],
+    "pattern": "Alternating steps and rhythmic pulses with traditional posture and hand movements.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3",
+    "steps": [
+     {
+      "t": "0:29",
+      "name": "Basic step",
+      "counts": "1-2-3",
+      "feet": "Step with the right foot, then the left, then the right, shifting weight with each step",
+      "body": "Arms are held out to the sides, moving slightly with the rhythm"
+     },
+     {
+      "t": "2:08",
+      "name": "Side-to-side step",
+      "counts": "1-2",
+      "feet": "Step to the right with the right foot, then bring the left foot to meet it",
+      "body": "Arms are held out to the sides, moving slightly with the rhythm"
+     },
+     {
+      "t": "2:59",
+      "name": "Side-to-side step",
+      "counts": "1-2-3",
+      "feet": "Step to the right with the right foot, then bring the left foot to meet it, then step with the right foot again",
+      "body": "Arms are held out to the sides, moving slightly with the rhythm"
+     }
+    ],
+    "pattern": "The steps are repeated in a sequence, with the teacher demonstrating each one separately before combining them.",
+    "cannot_tell": "The exact rhythm of the music and the specific names of the steps in the local language.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.67
+ }
+}

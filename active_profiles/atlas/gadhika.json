@@ -1,13 +1,60 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "not described in sources",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "The Gaddikakaran dances in high energy while singing.",
+          "name": "Ritual Dance"
+        }
+      ],
+      "tempo_feel": "high energy",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "musical instruments"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritualistic",
+        "high-energy"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "The music is characterized by vocal praise of deities in a mix of Kannada and Tulu, accompanied by traditional musical instruments.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "singing the praises of each of their gods"
+    },
+    "teaching": {
+      "basic_steps": [
+        "not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "2555ae4c19244a804d13f8b5d79cc76066b33b7e9e917d01e7183651e385958c",
+  "fingerprint": "095a2bf9ccc60081eb464dd06db4aafcaf4fe6195b9f035e3b04b52f5305b156",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +62,11 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific musical instruments used in Gadhika? Evidence needed: Ethnographic documentation of Adiya tribal music.",
+      "Investigate: What are the specific movement patterns or footwork of the Gaddikakaran? Evidence needed: Video documentation or detailed choreographic analysis of the ritual."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +93,27 @@
   ],
   "music_options": [],
   "name": "Gadhika",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "0e1b0a1e2e8e8c43",
+      "next_evidence": "Ethnographic documentation of Adiya tribal music.",
+      "question": "What are the specific musical instruments used in Gadhika?",
+      "source": "https://en.wikipedia.org/wiki/Gadhika",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately describe the sound profile for the music_profile section."
+    },
+    {
+      "domain": "research",
+      "id": "a7f8d252fe9dc9e7",
+      "next_evidence": "Video documentation or detailed choreographic analysis of the ritual.",
+      "question": "What are the specific movement patterns or footwork of the Gaddikakaran?",
+      "source": "https://en.wikipedia.org/wiki/Gadhika",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a usable movement_profile for instructors."
+    }
+  ],
+  "research_file": "research_results/gadhika.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +125,8 @@
   "slug": "gadhika",
   "sources": [
     "https://en.wikipedia.org/wiki/Gadhika",
-    "https://www.keralatourism.org/kerala-article/2023/gadhika-tribal-dance-wayanad/1334"
+    "https://www.wikidata.org/wiki/Q65323320"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

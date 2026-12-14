@@ -1,0 +1,812 @@
+{
+ "slug": "khorumi",
+ "name": "Khorumi",
+ "pack_version": "e2",
+ "built_at": "2026-12-14T02:34:07Z",
+ "researched_at": "2026-12-14T01:35:33Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative, focused Georgian master dancer demonstrating sharp spatial alignment and intense martial presence.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Khorumi",
+   "khorumi",
+   "Khorum",
+   "Georgian war dance",
+   "Gadakhveuli Khorumi"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Khorumi",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Five-Beat March of the Georgian Warriors",
+     "This is Khorumi. Ancient origins to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (AZc1BTZqilI)",
+     "Title card: Khorumi · Georgia · Ancient origins to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Khorumi is a war dance originating in the Adjara and Guria regions of southwestern Georgia.",
+     "Originally executed by a small number of men, it has grown over time into a large-scale ensemble dance featuring 30 to 40 dancers.",
+     "In 2013, Khorumi was officially inscribed on the Intangible Cultural Heritage list of Georgia."
+    ],
+    "on_screen": [
+     "Map: Georgia · Middle East",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance evokes the historic Georgian army, embodying themes of search, war, courage, glory, and victory.",
+     "It serves as a historical reminder that readiness for war is necessary to preserve peace.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance begins with a quiet prelude performed by a small group of men searching the area for enemy encampments and suitable campsites.",
+     "After locating the enemy, they signal the main army onto the battlefield.",
+     "The movement moves through tactical search, military conflict, and victory celebration, defined by simple, sharp movements and strict line precision.",
+     "Watch for Prelude Scout, Army Entry."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (AZc1BTZqilI)",
+     "Captions name each signature move as it appears",
+     "Formation: Begins with a small group of scouts scanning space, transitioning into large-scale, highly precise linear multi-dancer formations."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Khorumi is distinguished from most Georgian dances because it is accompanied entirely by instruments and does not feature hand-clapping or polyphonic singing.",
+     "It operates in an asymmetric five-beat (3+2) meter.",
+     "Listen for the doli, chiboni.",
+     "The pulse is 5/8 (3+2).",
+     "An instrumental driving rhythm defined by the sharp acoustic pulse of the doli drum and the continuous, evocative melodic drone of the chiboni bagpipe in a distinct 5-beat (3+2) time signature without vocal accompaniment or hand clapping."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Five-beat rhythmic cycle split as 3+2"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Image gallery: 1 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Originating in Adjara and Guria, Khorumi variants vary primarily by ensemble scale, evolving from historical small-group displays to modern stage adaptations of 30 to 40 performers.",
+     "Khorumi belongs to the traditional war dance lineage of southwestern Georgia (Adjara and Guria), formally preserved via its 2013 inscription on the Intangible Cultural Heritage list of Georgia."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Khorumi is same region of Partsa: Traditional folk dance from the same region of southwestern Georgia (Adjara).",
+     "Khorumi is same region of Acharuli: Regional dance native to Adjara."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Scout prelude: dynamic low-profile movement searching the area for enemy camps",
+     "Signal sequence: gesture calling the main army onto the field",
+     "Count it: count the 5/8 (3+2) bar out loud, then in pairs of bars.",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how a small-group tactical scouting routine in the mountains of Adjara evolved into a dramatic 40-dancer stage battle set to the beat of the doli and chiboni.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the 5-beat (3+2) rhythm pattern",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the 5-beat (3+2) rhythm pattern.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative, focused Georgian master dancer demonstrating sharp spatial alignment and intense martial presence."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Strict, powerful, erect posture emphasized during line formations, contrasting with dynamic low scouting postures in the prelude."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 5/8 (3+2) bar out loud, then in pairs of bars. The meter is 5/8 (3+2).",
+      "Rhythm pattern: Five-beat rhythmic cycle split as 3+2.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Scout prelude: dynamic low-profile movement searching the area for enemy camps",
+      "Step 2: Signal sequence: gesture calling the main army onto the field",
+      "Drill: Count 1-2-3, 1-2 in step with doli drumming"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 5/8 (3+2) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Ensemble entry: precise march onto the battlefield in straight lines",
+      "Step 4: Victory celebration: collective powerful staging following battle sequence",
+      "Drill: Practice silent linear walking maintaining distance without clapping"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 5/8 (3+2) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid hand-clapping or dynamic breaks that disrupt the straight precision of ensemble lines."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 5/8 (3+2) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the 5-beat (3+2) rhythm pattern.",
+      "The dance evokes the historic Georgian army, embodying themes of search, war, courage, glory, and victory.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute spatial scouting tactics and line formation transitions",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute spatial scouting tactics and line formation transitions.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative, focused Georgian master dancer demonstrating sharp spatial alignment and intense martial presence."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Strict, powerful, erect posture emphasized during line formations, contrasting with dynamic low scouting postures in the prelude."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 5/8 (3+2) bar out loud, then in pairs of bars. The meter is 5/8 (3+2).",
+      "Rhythm pattern: Five-beat rhythmic cycle split as 3+2.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Scout prelude: dynamic low-profile movement searching the area for enemy camps",
+      "Step 2: Signal sequence: gesture calling the main army onto the field",
+      "Drill: Practice low scout scanning motions in small groups"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 5/8 (3+2) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Ensemble entry: precise march onto the battlefield in straight lines",
+      "Step 4: Victory celebration: collective powerful staging following battle sequence",
+      "Prelude Scout: Initial low-profile search movement by a small group scanning for campsite and enemy positions.",
+      "Army Entry: Dramatic entry of 30 to 40 dancers taking the field in disciplined linear formations.",
+      "Drill: Execute dynamic line entry maneuvers upon signal"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 5/8 (3+2) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid hand-clapping or dynamic breaks that disrupt the straight precision of ensemble lines."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 5/8 (3+2) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Begins with a small group of scouts scanning space, transitioning into large-scale, highly precise linear multi-dancer formations."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute spatial scouting tactics and line formation transitions.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Synchronize large ensemble precision marching",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Synchronize large ensemble precision marching.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative, focused Georgian master dancer demonstrating sharp spatial alignment and intense martial presence."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Strict, powerful, erect posture emphasized during line formations, contrasting with dynamic low scouting postures in the prelude."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: count the 5/8 (3+2) bar out loud, then in pairs of bars. The meter is 5/8 (3+2).",
+      "Rhythm pattern: Five-beat rhythmic cycle split as 3+2.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Ensemble entry: precise march onto the battlefield in straight lines",
+      "Step 2: Victory celebration: collective powerful staging following battle sequence",
+      "Drill: Full 30+ person synchronized formation shifts in 5/8 time"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 5/8 (3+2) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Prelude Scout: Initial low-profile search movement by a small group scanning for campsite and enemy positions.",
+      "Army Entry: Dramatic entry of 30 to 40 dancers taking the field in disciplined linear formations.",
+      "Drill: High-intensity victory celebration final choreography"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "count the 5/8 (3+2) bar out loud, then in pairs of bars",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid hand-clapping or dynamic breaks that disrupt the straight precision of ensemble lines."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: count the 5/8 (3+2) bar out loud, then in pairs of bars.",
+      "Full tempo, the whole sequence, twice. Formation: Begins with a small group of scouts scanning space, transitioning into large-scale, highly precise linear multi-dancer formations."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Synchronize large ensemble precision marching.",
+      "Khorumi belongs to the traditional war dance lineage of southwestern Georgia (Adjara and Guria), formally preserved via its 2013 inscription on the Intangible Cultural Heritage list of Georgia.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": "5/8 (3+2)",
+  "rhythm_pattern": "Five-beat rhythmic cycle split as 3+2",
+  "instruments": [
+   "doli",
+   "chiboni"
+  ],
+  "vocal_style": "none (strictly instrumental)",
+  "musical_form": "Sectional narrative building from prelude scouting theme to full army march and victory celebration",
+  "mood": [
+   "martial",
+   "tense",
+   "triumphant",
+   "precise"
+  ],
+  "sound_description": "An instrumental driving rhythm defined by the sharp acoustic pulse of the doli drum and the continuous, evocative melodic drone of the chiboni bagpipe in a distinct 5-beat (3+2) time signature without vocal accompaniment or hand clapping.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Khorumi (Georgia). Meter 5/8 (3+2). Rhythm pattern: Five-beat rhythmic cycle split as 3+2. Instruments: doli, chiboni. Vocal style: none (strictly instrumental). Form: Sectional narrative building from prelude scouting theme to full army march and victory celebration. Mood: martial, tense, triumphant, precise. It should sound like this: An instrumental driving rhythm defined by the sharp acoustic pulse of the doli drum and the continuous, evocative melodic drone of the chiboni bagpipe in a distinct 5-beat (3+2) time signature without vocal accompaniment or hand clapping. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "AZc1BTZqilI",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AUS_Navy_070430-N-7434C-006_Sailors_aboard_the_guided_missile_destroyer_USS_The_Sullivans_%28DDG_68%29_watch_local_Georgian_dancer_perform_a_Khorumi_dance.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/US_Navy_070430-N-7434C-006_Sailors_aboard_the_guided_missile_destroyer_USS_The_Sullivans_%28DDG_68%29_watch_local_Georgian_dancer_perform_a_Khorumi_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/US_Navy_070430-N-7434C-006_Sailors_aboard_the_guided_missile_destroyer_USS_The_Sullivans_%28DDG_68%29_watch_local_Georgian_dancer_perform_a_Khorumi_dance.jpg/1280px-US_Navy_070430-N-7434C-006_Sailors_aboard_the_guided_missile_destroyer_USS_The_Sullivans_%28DDG_68%29_watch_local_Georgian_dancer_perform_a_Khorumi_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "U.S. Navy photo by Mass Communication Specialist 2nd Class Michael S. Campbell / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AUS_Navy_070430-N-7434C-006_Sailors_aboard_the_guided_missile_destroyer_USS_The_Sullivans_%28DDG_68%29_watch_local_Georgian_dancer_perform_a_Khorumi_dance.jpg",
+    "description": "BETUMI, Georgia (April 30, 2007) – Sailors aboard the guided missile destroyer USS The Sullivans (DDG 68) watch local Georgian dancer perform a Khorumi dance. The Sullivans is operating in the 6th Fleet area of responsibility as a part of Commander, Naval Forces Europe-Commander U.S. Sixth Fleet’s strategic priority of improving maritime security and safety. U.S. Navy photo by Mass Communication S"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Close-ups of hands beating the doli drum in 3+2 meter",
+   "Wide overhead shots of perfectly straight lines of dancers entering the stage",
+   "Low-angle shots of scouts scanning the horizon during the prelude"
+  ],
+  "costume_notes": null,
+  "setting_notes": "The dance evokes the historic Georgian army, embodying themes of search, war, courage, glory, and victory. It serves as a historical reminder that readiness for war is necessary to preserve peace.",
+  "map": {
+   "country": "Georgia",
+   "region": "Middle East",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "302 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 302,
+  "counting": "count the 5/8 (3+2) bar out loud, then in pairs of bars",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3",
+   "1 2 3 4",
+   "1-2-3-4",
+   "let's go",
+   "1-2-3-4-5-6-7-8",
+   "putar",
+   "hop back",
+   "un dos tres",
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step together step",
+   "hajmo zajedno"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the costume & setting section",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Khorumi",
+  "https://www.wikidata.org/wiki/Q2905540",
+  "https://fr.wikipedia.org/wiki/Khorumi"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "3f9b02af42c620506e77696f7f5a90ef9357e8ce595f6bee676d687a8a131258",
+ "hero_checked": "pass"
+}

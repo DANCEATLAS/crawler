@@ -1,13 +1,105 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex etiquette rules",
+          "Heavy costumes",
+          "Long periods of silence"
+        ],
+        "counts": "Step-together-rise (Simple), Step-step-step-rise (Double).",
+        "duration_minutes": "10",
+        "game_version": "The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Deep bows that strain the back",
+          "Rapid pivots",
+          "Extended periods of rising on toes"
+        ],
+        "counts": "1-2 (Simple), 1-2-3-4 (Double).",
+        "seated_version": "Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures.",
+        "standing_version": "Perform the procession at a slower tempo with a hand on a chair or rail for balance during the heel rises.",
+        "tempo_and_range": "Reduce the distance of the steps; focus on the 'gravity' of the upper body rather than the travel distance."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Gentleman holds the lady's hand with his right. In some variants, the gentleman rounds his arm under his cape to create a 'peacock tail' effect.",
+      "difficulty": "beginner",
+      "footwork": "Gliding steps (pas glissés) performed 'terre à terre' (close to the ground). Each step is followed by a gentle rise and fall of the heels on the final beat of the measure.",
+      "formation_and_space": "A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating).",
+      "hips_and_torso": "Stable and calm; no swaying or sudden movements.",
+      "levels_and_jumps": "Strictly low (basse danse); no jumps or leaps.",
+      "partnering": "Couples hold hands; the gentleman leads the lady through turns (conversions).",
+      "posture": "Upright and majestic; 'gravity' in the torso with a 'humble countenance' and eyes occasionally lowered.",
+      "signature_moves": [
+        {
+          "description": "Strutting like a peacock with affected gravity and slow, deliberate steps.",
+          "name": "Se pavaner"
+        },
+        {
+          "description": "A 180-degree turn where the gentleman dances backward in a circle while leading the lady forward.",
+          "name": "Conversion"
+        }
+      ],
+      "tempo_feel": "Deliberate and measured; every movement is timed to show off the costume.",
+      "what_to_avoid": "Avoid high steps or bouncy movements; do not rush the tempo; avoid looking at the feet."
+    },
+    "music_profile": {
+      "instruments": [
+        "Hautbois",
+        "Sackbut",
+        "Lute",
+        "Tabor",
+        "Violin",
+        "Spinet"
+      ],
+      "meter": "2/2 or 4/4",
+      "mood_keywords": [
+        "stately",
+        "grave",
+        "ceremonial",
+        "dignified",
+        "archaic"
+      ],
+      "musical_form": "A-A'-B-B'-C-C'",
+      "reference_recordings": [
+        {
+          "artist": "Anonymous (from Arbeau's Orchésographie)",
+          "title": "Belle qui tiens ma vie"
+        },
+        {
+          "artist": "Maurice Ravel",
+          "title": "Pavane pour une infante défunte"
+        }
+      ],
+      "rhythm_pattern": "1/2 - 1/4 - 1/4 (minim-crotchet-crotchet)",
+      "sound_description": "A slow, steady duple pulse often marked by a dry drum beat. The melody is typically noble and lacks florid passages, supported by homophonic or simple contrapuntal textures.",
+      "tempo_bpm": "60-80",
+      "vocal_style": "Homophonic or four-part choral (e.g., 'Belle qui tiens ma vie')"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Reverence: A formal bow or curtsy to the partner and the authorities.",
+        "Simple Left: Step forward with the left foot, bring the right foot beside it, and rise slightly on the heels.",
+        "Simple Right: Step forward with the right foot, bring the left foot beside it, and rise slightly on the heels.",
+        "Double Left: Three steps forward (Left, Right, Left) followed by a rise and fall on the heels.",
+        "Conversion: The gentleman leads the lady in a 180-degree turn to change direction."
+      ],
+      "formation": "Processional line of couples.",
+      "level_notes": "Focus on 'gravity' and posture; the feet should glide ('glissée') rather than lift high.",
+      "rhythm": "Slow duple meter with a 'long-short-short' pulse (minim-crotchet-crotchet)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ef33c4403fa0ab9e0dd27849835fba7079bfc53991f3cdabeb31943c017dfc43",
+  "fingerprint": "0c1fc4427761627b4e6e1ab87ec78dc175d23617d340abeda88e5687ec9e00cc",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +107,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'divisions' or ornamentations mentioned by Arbeau that dancers could throw into the steps? Evidence needed: https://en.wikipedia.org/wiki/Pavane"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +124,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How exactly is the 'conversion' turn executed in terms of weight distribution between partners? Evidence needed: https://fr.wikipedia.org/wiki/Pavane"
     ]
   },
   "id": "atlas:pavane",
@@ -45,8 +136,27 @@
   ],
   "music_options": [],
   "name": "Pavane",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "12933987afcf8b48",
+      "next_evidence": "https://fr.wikipedia.org/wiki/Pavane",
+      "question": "How exactly is the 'conversion' turn executed in terms of weight distribution between partners?",
+      "source": "https://de.wikipedia.org/wiki/Pavane",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources describe the gentleman dancing backward and the lady forward, but the precise hand-hold and pivot point are not detailed for interactive recreation."
+    },
+    {
+      "domain": "research",
+      "id": "adc18a2d677d25fb",
+      "next_evidence": "https://en.wikipedia.org/wiki/Pavane",
+      "question": "What are the specific 'divisions' or ornamentations mentioned by Arbeau that dancers could throw into the steps?",
+      "source": "https://en.wikipedia.org/wiki/Pavane",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide advanced learners with authentic variations beyond the basic simple/double steps."
+    }
+  ],
+  "research_file": "research_results/pavane.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +166,17 @@
     "session_modes": []
   },
   "slug": "pavane",
-  "sources": [],
-  "state": "researching",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Pavane",
+    "https://www.wikidata.org/wiki/Q180853",
+    "https://it.wikipedia.org/wiki/Pavana",
+    "https://es.wikipedia.org/wiki/Pavana",
+    "https://fr.wikipedia.org/wiki/Pavane",
+    "https://de.wikipedia.org/wiki/Pavane",
+    "https://archive.org/details/danceman235",
+    "https://archive.org/details/danceman056",
+    "https://archive.org/details/danceman085"
+  ],
+  "state": "teaching_withheld",
   "video_evidence": []
 }

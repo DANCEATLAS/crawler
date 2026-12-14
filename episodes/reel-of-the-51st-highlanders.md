@@ -1,8 +1,8 @@
 # Reel of the 51st Highlanders — episode pack
 
-*Status: draft · built 2026-12-13 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An engaging military dance historian explaining the ingenuity and morale-building power of dance in extreme conditions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The POW Reel That Confused German Spies
 NARRATION: This is Reel of the 51st Highlanders. 1940 (Second World War).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (dT98p61a3Z4)
 ON SCREEN: Title card: Reel of the 51st Highlanders · Scotland · 1940 (Second World War)
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Saltire Formation.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (dT98p61a3Z4)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Ten-dancer set forming a Saint Andrew's Cross (Saltire) pattern across the floor
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -305,7 +305,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Originally rehearsed on the roof of the Laufen Castle prisoner-of-war camp in military prison attire, the dance was first performed formally in a POW hall in Dössel, Germany. In modern practice, it is performed at Scottish country dance gatherings, dress balls, and ceilidhs worldwide.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'dT98p61a3Z4', 'checked_by_vision_model': True, 'title': 'Scottish Country Dance: Reel of the 51st Division'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Laufen Castle stone rooftop against the skyline, Diagram lines mapping out Saint Andrew's Cross on the floor, Historical wartime letters with abbreviated choreography notes
@@ -315,9 +315,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 294 tutorial(s) of the folk-circle family studied · videos studied: 294
+Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
 
 Sources (3): https://en.wikipedia.org/wiki/Reel_of_the_51st_Highlanders; https://www.wikidata.org/wiki/Q7306881; https://de.wikipedia.org/wiki/Reel_of_the_51st_Division

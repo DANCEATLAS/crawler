@@ -1,13 +1,60 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "0",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "The spatial arena functions as a microcosm of Samoan society.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "not described in sources",
+      "mood_keywords": [],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "not described in sources",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [],
+      "formation": "not described in sources",
+      "level_notes": "not described in sources",
+      "rhythm": "not described in sources"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "1b736ae287338711a926ed5f24bee79a49e60fc7e9dbddb299ed56f601a1b135",
+  "fingerprint": "bea972da379310d46dc4e5737b365da1f34237e95c68e50af9126ea3ff5cd238",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +62,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
+      "movement: footwork, posture, what_to_avoid",
       "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What specific movement techniques, hand gestures, and footwork patterns define the Siva? Evidence needed: Field research documentation or ethnographic studies describing Samoan Siva movement mechanics."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +92,18 @@
   ],
   "music_options": [],
   "name": "Siva Samoa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "abaac967f409b60e",
+      "next_evidence": "Field research documentation or ethnographic studies describing Samoan Siva movement mechanics.",
+      "question": "What specific movement techniques, hand gestures, and footwork patterns define the Siva?",
+      "source": "https://en.wikipedia.org/wiki/Samoan_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement technique and footwork details are absent from current sources."
+    }
+  ],
+  "research_file": "research_results/siva-samoa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +113,10 @@
     "session_modes": []
   },
   "slug": "siva-samoa",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Samoan_dance",
+    "https://www.wikidata.org/wiki/Q7532284"
+  ],
   "state": "researching",
   "video_evidence": []
 }

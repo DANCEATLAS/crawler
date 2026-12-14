@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 4,
   "one_witness": 12,
-  "missing": 17
+  "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Mambo",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -135,13 +139,152 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Mambo No. 5",
+     "by": "Perez Prado",
+     "year": "1949",
+     "wikidata": "Q705575",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Mambo Spinoza",
+     "by": null,
+     "year": null,
+     "wikidata": "Q112116540",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Pérez Prado and His Orchestra",
+     "musicbrainz": "09c90630-b2b3-488f-97a2-06d41a85e8ac",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Tito Puente",
+     "musicbrainz": "f19ad155-d809-4770-ab8d-7579467d9f55",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Pérez Prado",
+     "musicbrainz": "9b97150f-f131-4339-921e-8e5d8425f737",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Rubén González",
+     "musicbrainz": "861dbed8-5662-4778-9eca-3abb2245710e",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Orquesta Akokán",
+     "musicbrainz": "9f7942e2-ecdd-4ecb-8511-6ed275084b2a",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Lou Bega",
+     "musicbrainz": "64f9c914-74a0-4f6b-8589-6261851b0ab9",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Abelardo Barroso",
+     "musicbrainz": "36d7768d-6005-4df4-9203-7f65f25cea88",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Beny Moré",
+     "musicbrainz": "7dfd4a6f-5a28-4926-a8e3-4f532f813a7b",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Buman",
+     "musicbrainz": "2bb4884d-d9a7-4ffd-b965-a8d275562967",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "El New El Endogenal",
+     "musicbrainz": "a1e5f94c-7959-4aa3-8f1b-9a34f085d348",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Enrique Jorrín",
+     "musicbrainz": "bc1c8a30-b7ad-463c-b452-be1edb99be55",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Familia de Lobos",
+     "musicbrainz": "98f76980-a726-4a62-b6fb-3f52e938df69",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Grupo Ramirez",
+     "musicbrainz": "23068ca2-5fe8-4223-b987-747d6966c10c",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "La Sonora Matancera",
+     "musicbrainz": "4cdf47ff-256c-40c7-b722-03809b5a23ba",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Los Invasores",
+     "musicbrainz": "5ab48416-2240-46f3-9274-f7b4eb8075b3",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Dance Mania",
+     "by": "Tito Puente",
+     "year": "1958",
+     "wikidata": "Q532031",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Tjader Plays Mambo",
+     "by": "Cal Tjader",
+     "year": "1954",
+     "wikidata": "Q3530032",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Rubén González",
+     "by": "Rubén González",
+     "year": "1975",
+     "wikidata": "Q30599091",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "one witness",
@@ -202,5 +345,5 @@
   "the_tradition_is_named": "Cuba, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-14"
 }

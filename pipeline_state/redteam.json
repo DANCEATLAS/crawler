@@ -74,9 +74,84 @@
      "on": "2026-12-13"
     }
    ]
+  },
+  {
+   "id": "R6",
+   "what": "Volume threshold rules preventing the mentor's musical accompaniment from exceeding safe decibel limits for young children's ears.",
+   "why": "High audio output in a small room can damage children's hearing during prolonged energetic dancing sessions.",
+   "fill": "WHO guidelines on safe listening volumes in enclosed play spaces, measured by decibel constraints.",
+   "count": "0 of 864 dances have safe volume caps.",
+   "named_by": [
+    {
+     "chair": "kindergarten_teacher",
+     "part": "music",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "R7",
+   "what": "The transition protocol to stop the lesson immediately when twenty children scatter or collide.",
+   "why": "Without a rapid freeze command backed by sudden musical changes, mass collisions will cause injury in fifteen minutes.",
+   "fill": "Observer trials recording group scatter rates and emergency pause reaction times.",
+   "count": "0 of 864 dances have emergency stop tracks.",
+   "named_by": [
+    {
+     "chair": "kindergarten_teacher",
+     "part": "music",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "R8",
+   "what": "A standardized set of non-verbal auditory cues or 'ready' signals for starting, stopping, or pausing a dance session.",
+   "why": "Young children often lack the vocabulary to stop a digital mentor; without a gesture-based or sound-based 'kill switch', the child may become overwhelmed or frustrated.",
+   "fill": "An empirical study of kindergarten transition signals and teacher-led attention-getting techniques.",
+   "count": "0 of 864 dances currently include standardized non-verbal interaction protocols.",
+   "named_by": [
+    {
+     "chair": "kindergarten_teacher",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "R9",
+   "what": "A pedagogical metadata layer that maps physical exertion levels to specific developmental age groups.",
+   "why": "The mentor might push a child beyond their physical stamina, leading to injury or refusal to participate, failing the mentor's duty of care.",
+   "fill": "Pediatric exercise physiology guidelines for early childhood dance and movement.",
+   "count": "0 of 864 dances are tagged with physical exertion or developmental appropriateness metrics.",
+   "named_by": [
+    {
+     "chair": "kindergarten_teacher",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "what": "Data structures representing 'safety-first' spatial orientation for group dances conducted in confined, heterogeneous home spaces.",
+   "why": "Without knowing how to adjust group choreography for a single child in a small, cluttered room, the mentor will fail to teach the dance safely.",
+   "fill": "Spatial algorithms for home-based collaborative movement adaptation.",
+   "count": "0 of 864 dances contain logic for adapting multi-person choreography to single-person, small-space execution.",
+   "named_by": [
+    {
+     "chair": "kindergarten_teacher",
+     "part": "music",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-14"
+    }
+   ]
   }
  ],
- "last_id": 5,
+ "last_id": 10,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -89,11 +164,24 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-13",
    "who": "A child development psychologist specializing in early childhood movement and attention spans."
+  },
+  {
+   "by": "kindergarten_teacher",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-14",
+   "who": "A pediatric audiologist specializing in classroom noise exposure."
+  },
+  {
+   "by": "kindergarten_teacher",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-14",
+   "who": "A pediatric physical therapist with expertise in early childhood motor development."
   }
  ],
  "said_to_be_wrong": [],
- "turn": 1,
+ "turn": 2,
  "sat": {
-  "parent_of_a_small_child": 1
+  "parent_of_a_small_child": 1,
+  "kindergarten_teacher": 1
  }
 }

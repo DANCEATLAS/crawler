@@ -1,0 +1,836 @@
+{
+ "slug": "whip-dance",
+ "name": "Whip (dance)",
+ "pack_version": "e2",
+ "built_at": "2026-12-14T02:34:08Z",
+ "researched_at": "2026-12-14T01:12:28Z",
+ "qc_score": 9.6,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An observant, seasoned Texas swing dancer who emphasizes tactile lead-follow connection, patience, and clear spatial lines.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Whip (dance)",
+   "Texas Whip",
+   "Slow Whip"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Whip (dance)",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Texas Tension: The Slotted Precision of the Whip",
+     "This is Whip (dance). 1940s-1950s."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Whip (dance) · United States · 1940s-1950s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Whip emerged in Texas during the 1940s and 1950s as a distinct regional development within the broader American swing dance family.",
+     "Like its companion form Push, it evolved alongside post-war musical shifts, adapting older swing and Lindy Hop mechanics into a refined regional idiom.",
+     "Swing dancing had initially spread across North America from 1920s Harlem ballrooms and Southern ballrooms, but the post-war decades fostered unique regional derivatives across the country."
+    ],
+    "on_screen": [
+     "Map: United States · North America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The Whip functions primarily as a social couple dance rooted in lead-and-follow interaction, musicality, and conversational partner connection.",
+     "Rather than serving liturgical, theatrical, or ritual purposes, it provides social connection on popular dance floors.",
+     "In contemporary competitive and social circuits, swing dances derived from these mid-century forms participate in Jack-and-Jill and Strictly swing formats, where dancers are evaluated on timing, technique, and teamwork without pre-choreographed routines.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The Whip is structured as a slotted swing dance where the partners maintain a defined linear channel.",
+     "It emphasizes the closed position alongside open slotted passes, utilizing a fundamental double resistance or rock step mechanism to communicate movement and momentum between lead and follow.",
+     "Dancers weave elaborate, intricate arm work throughout their patterns without breaking the structural boundary of the slot.",
+     "Watch for double resistance/rock step, the whip, Slow Whip."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: slotted linear track"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The Whip is danced to a wide musical selection reflecting mid-century American vernacular developments.",
+     "Musical styles include blues, pop, jazz, and rock and roll.",
+     "The tempo sits around 60 beats a minute.",
+     "The musical accompaniment ranges across blues, pop, jazz, and rock and roll. In the Slow Whip variation, it is performed to slow blues music played at 60 BPM or slower."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Historically developing in social dance clubs, roadhouses, and community halls across Texas during the 1940s and 1950s, the dance was practiced as an accessible social diversion.",
+     "The sources do not describe specific codified performance costumes or formal uniform attire for the traditional Whip, operating instead within casual and social dance environments."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "the sources do not cite individual inventors or named historical dancers specifically for the Texas Whip, documenting it collectively as a regional innovation of Texas social swing dancers in the 1940s and 1950s alongside the Push.",
+     "The primary variant documented is Slow Whip, a regional modification tailored for slow blues tempos at or below 60 BPM.",
+     "The Whip belongs to the extended lineage of American swing dances, deriving from the vernacular swing traditions that evolved out of 1920s jazz forms such as the Lindy Hop and Charleston."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Whip (dance) is sibling of Push: Both Push and Whip developed in Texas during the 1940s and 1950s as slotted swing dances sharing closed position and double resistance mechanics.",
+     "Whip (dance) is variant of West Coast Swing: Shares slotted positioning, lead-follow dynamics, and core pattern structures.",
+     "Whip (dance) is variant of Imperial Swing: Shares the core whip figure alongside the starter step, crossover side pass, and sugar push.",
+     "Whip (dance) is parent of Lindy Hop: The original vernacular swing ancestor from which mid-century American swing variants evolved."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Establish partner connection in closed or open position along a linear slot",
+     "Execute double resistance rock step",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Explore how Texas dancers in the 1940s reshaped American swing into the Whip, turning slow blues and rock and roll into an intricate slotted conversation.",
+     "Sources: 6 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Establish the slotted track and basic resistance",
+   "level": "Level 1: Foundation",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Establish the slotted track and basic resistance.",
+      "Level: Level 1: Foundation. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An observant, seasoned Texas swing dancer who emphasizes tactile lead-follow connection, patience, and clear spatial lines."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "intricate arm work with active lead-follow connection"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 42 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish partner connection in closed or open position along a linear slot",
+      "Step 2: Execute double resistance rock step",
+      "Footwork from the sources: double resistance/rock step along a slot",
+      "Drill: Linear slot walking drill maintaining parallel paths"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Lead or follow slotted pass with intricate arm work",
+      "Step 4: Anchor or complete return along the slot",
+      "Drill: Double resistance rock step drill with partner frame"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Smooth transition into and out of closed position"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking the linear slot unnecessarily and avoid pulling or forcing the intricate arm work without mutual lead-follow resistance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures. · For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures.",
+      "For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 60 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Establish the slotted track and basic resistance.",
+      "The Whip functions primarily as a social couple dance rooted in lead-and-follow interaction, musicality, and conversational partner connection.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute clean slotted passes with arm connections",
+   "level": "Level 2: Directional Flow",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute clean slotted passes with arm connections.",
+      "Level: Level 2: Directional Flow. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An observant, seasoned Texas swing dancer who emphasizes tactile lead-follow connection, patience, and clear spatial lines."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "intricate arm work with active lead-follow connection"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 42 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Establish partner connection in closed or open position along a linear slot",
+      "Step 2: Execute double resistance rock step",
+      "Drill: Slotted pass drill with lead-follow connection"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Lead or follow slotted pass with intricate arm work",
+      "Step 4: Anchor or complete return along the slot",
+      "double resistance/rock step: A fundamental connection step generating counter-tension between partners to drive linear motion.",
+      "the whip: A core turning and passing figure shared across slotted swing traditions including Imperial and West Coast Swing.",
+      "Drill: Intricate arm work patterns across alternating hands"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Timing drills to blues and rock and roll tempos"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking the linear slot unnecessarily and avoid pulling or forcing the intricate arm work without mutual lead-follow resistance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures. · For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures.",
+      "For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: slotted linear track"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 60 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute clean slotted passes with arm connections.",
+      "the sources do not cite individual inventors or named historical dancers specifically for the Texas Whip, documenting it collectively as a regional innovation of Texas social swing dancers in the 1940s and 1950s alongside the Push.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Maintain steady resistance at ultra-slow tempos",
+   "level": "Level 3: Slow Whip Mastery",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Maintain steady resistance at ultra-slow tempos.",
+      "Level: Level 3: Slow Whip Mastery. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An observant, seasoned Texas swing dancer who emphasizes tactile lead-follow connection, patience, and clear spatial lines."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "intricate arm work with active lead-follow connection"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 42 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Lead or follow slotted pass with intricate arm work",
+      "Step 2: Anchor or complete return along the slot",
+      "Drill: Slow Whip timing drill at 60 BPM"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Slow Whip: A variation executed to slow blues music at tempos of 60 BPM or slower.",
+      "Drill: Controlled double resistance extension without collapsing frame"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Continuous social lead-follow transitions without pre-choreography"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid breaking the linear slot unnecessarily and avoid pulling or forcing the intricate arm work without mutual lead-follow resistance."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures. · For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Seated partners face each other, mirroring the linear forward and backward movement of the double resistance step with gentle hand-to-hand tension and slow arm pass gestures.",
+      "For children: Train Track Game: partners imagine dancing on parallel railroad tracks, practicing smooth pushes and pulls without stepping off the track."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: slotted linear track"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 60 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Maintain steady resistance at ultra-slow tempos.",
+      "The Whip belongs to the extended lineage of American swing dances, deriving from the vernacular swing traditions that evolved out of 1920s jazz forms such as the Lindy Hop and Charleston.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 60,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [],
+  "vocal_style": null,
+  "musical_form": "blues, pop, jazz, and rock and roll",
+  "mood": [
+   "smooth",
+   "connected",
+   "slotted",
+   "bluesy"
+  ],
+  "sound_description": "The musical accompaniment ranges across blues, pop, jazz, and rock and roll. In the Slow Whip variation, it is performed to slow blues music played at 60 BPM or slower.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Whip (dance) (United States). Tempo about 60 bpm. Form: blues, pop, jazz, and rock and roll. Mood: smooth, connected, slotted, bluesy. It should sound like this: The musical accompaniment ranges across blues, pop, jazz, and rock and roll. In the Slow Whip variation, it is performed to slow blues music played at 60 BPM or slower. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 42
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 60
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Historically developing in social dance clubs, roadhouses, and community halls across Texas during the 1940s and 1950s, the dance was practiced as an accessible social diversion. The sources do not describe specific codified performance costumes or formal uniform attire for the traditional Whip, operating instead within casual and social dance environments.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AMoore_Theatre_100_Years_-_swing_dance_04.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASwing_Dancing_photo.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Moore_Theatre_100_Years_-_swing_dance_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Moore_Theatre_100_Years_-_swing_dance_04.jpg/1280px-Moore_Theatre_100_Years_-_swing_dance_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Joe Mabel / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AMoore_Theatre_100_Years_-_swing_dance_04.jpg",
+    "description": "Peter Loggins and Mia Goldsmith swing dancing at the Moore 100 Open House Celebration, celebration of the 100th anniversary of the Moore Theatre, Seattle, Washington."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9b/William_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "William H. Johnson / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AWilliam_H._Johnson_-_Jitterbugs_%28V%29_-_Smithsonian_American_Art_Museum.jpg",
+    "description": "Artist: William H. Johnson, born Florence, SC 1901-died Central Islip, NY 1970\nType: Graphic Arts-Print\nDate: ca. 1941-1942\nTopic: Figure group\n     Ethnic\\African-American\n     Recreation\\dancing\n     Object\\musical instrument\\drum\n     Object\\musical instrument\\horn\nObject number: 1971.136\nMedium: serigraph on paper\nCredit Line: Smithsonian American Art Museum, Gift of Mrs. Douglas E. Younger\nPe"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Swing_Dancing_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Swing_Dancing_photo.jpg/1280px-Swing_Dancing_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "David McSpadden / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASwing_Dancing_photo.jpg",
+    "description": "San Francisco Sunday Streets: Valencia"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "The straight boundary lines of the slotted dance floor",
+   "Hands interlacing and unfolding during intricate arm work",
+   "Tension and release in the joined hands during a double resistance step",
+   "A turntable spinning slow blues vinyl"
+  ],
+  "costume_notes": "Historically developing in social dance clubs, roadhouses, and community halls across Texas during the 1940s and 1950s, the dance was practiced as an accessible social diversion. The sources do not describe specific codified performance costumes or formal uniform attire for the traditional Whip, operating instead within casual and social dance environments.",
+  "setting_notes": "The Whip functions primarily as a social couple dance rooted in lead-and-follow interaction, musicality, and conversational partner connection. Rather than serving liturgical, theatrical, or ritual purposes, it provides social connection on popular dance floors. In contemporary competitive and social circuits, swing dances derived from these mid-century forms participate in Jack-and-Jill and Strictly swing formats, where dancers are evaluated on timing, technique, and teamwork without pre-choreographed routines.",
+  "map": {
+   "country": "United States",
+   "region": "North America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "167 tutorial(s) of the street-urban family studied",
+  "videos_studied": 167,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "5-6-7-8",
+   "one two three four",
+   "cross",
+   "let's go",
+   "anchor in place",
+   "bend your knees",
+   "one and two",
+   "step touch",
+   "drop",
+   "hit",
+   "out",
+   "in"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "meter",
+  "instruments",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Swing_(dance)",
+  "https://www.wikidata.org/wiki/Q123704",
+  "https://es.wikipedia.org/wiki/Swing_(baile)",
+  "https://fr.wikipedia.org/wiki/Swing_(danse)",
+  "https://pt.wikipedia.org/wiki/Swing_(dança)",
+  "https://de.wikipedia.org/wiki/Swing_(Tanz)"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "6258b67d55c3e7fcfe9687ce273a248c0c9b070d498f94c775fdbd27e5dbbf92",
+ "hero_checked": null
+}

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "fakanau",
  "name": "Fakanau",
- "state": "listed",
+ "state": "teaching_withheld",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "TV"
@@ -11,7 +11,10 @@
   "slug": "fakanau",
   "name": "Fakanau",
   "country": "Tuvalu",
+  "country_code": "TV",
+  "flag_emoji": "🇹🇻",
   "region": "Polynesia",
+  "family": "ritual-sacred",
   "era": "Pre-Christian (pre-1860s)",
   "tagline": "The male spell-dance of Tuvalu.",
   "profile": "Fakanau (meaning \"spells\") is a traditional Tuvaluan male dance-song from Niutao and Nukufetau, performed seated or standing without moving from the spot, the story told through arm and upper-body gestures while an elder kept time at the circle’s center. Composed to praise an aliki or toa and to celebrate canoe-building and fishing, it was condemned as erotic and suppressed after Samoan London Missionary Society missionaries arrived from the 1860s, disappearing until its 1960 revival by ethnomusicologist Gerd Koch.",
@@ -32,7 +35,10 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Fakanau",
-   "https://en.wikipedia.org/wiki/Music_of_Tuvalu"
+   "https://en.wikipedia.org/wiki/Music_of_Tuvalu",
+   "https://www.wikidata.org/wiki/Q5431448",
+   "https://es.wikipedia.org/wiki/Fakanau",
+   "https://de.wikipedia.org/wiki/Fakanau"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Fakanau",
   "wikidata_qid": "Q5431448",
@@ -42,11 +48,171 @@
   },
   "tier": "content_ready",
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-14T01:41:33Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Fakanau, which translates to 'spells', represents a specialized genre of Tuvaluan performance that blends rhythmic incantation with stylized physical gesture. Originating primarily on the islands of Niutao and Nukufetau, the dance was historically performed in the faleaitu, or 'house for gods', as an expression of gratitude or during significant community events like canoe building and house construction. The performance is distinct for its vocal delivery, which occupies a tonal space between spoken word and melodic singing, often used to call, plead with, or even mock fish during maritime rituals. \n\nIn its traditional formation, male dancers arrange themselves in a circle. While many Tuvaluan islands practiced the fakanau in a seated position, the Niutao variant is notable for being performed standing or kneeling. At the center of this circle stands an elder dance master who maintains the tempo, guiding the group through a series of fast-paced verses. The movement is concentrated in the upper body, with arms and hands used to illustrate the narrative of the song. These gestures were once so expressive and the swaying so pronounced that Christian missionaries in the 1860s condemned the dance as a 'social evil' due to its perceived eroticism, leading to its near-total disappearance for a century.\n\nThe survival of the fakanau into the modern era is credited to a specific intervention in 1960. Anthropologist Gerd Koch collaborated with 83-year-old Tinilau Matolu, who had learned the ancient songs in 1902. Matolu and a group of elders rehearsed for eleven days to reconstruct the fast rhythms and clapping patterns of their ancestors. This revival culminated in a 16mm film recording and a surge of local popularity on Niutao, where the ancient 'spell-dance' briefly became as popular as modern pop music among the youth. Today, the dance is rarely performed, maintained primarily as an antiquarian legacy of Tuvalu's pre-Christian heritage.",
+  "album_candidates": [
+   {
+    "title": "Songs of Tuvalu",
+    "artist": "Gerd Koch (Recordings)",
+    "source": "https://en.wikipedia.org/wiki/Fakanau",
+    "verified": false
+   }
+  ],
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Historically performed in the faleaitu (house for gods) as an expression of gratitude to the gods and as fishing incantations.",
+  "movie_ready": true,
+  "tradition_status": "revived",
   "related_slugs": [
    "fakaseasea",
    "fatele"
   ]
  },
- "fingerprint": "354d1a5f0b39a49a",
- "updated": "2026-11-21"
+ "profile": {
+  "sections": {
+   "origins_and_history": "The fakanau originated as a sacred and social ritual in the 'faleaitu' (houses of gods) of pre-Christian Tuvalu. It was suppressed after the 1860s by London Missionary Society ministers who viewed the swaying motions as erotic. In 1960, Gerd Koch initiated a revival on Niutao with elder Tinilau Matolu, who had learned the repertoire in 1902 from even older masters.",
+   "how_it_is_danced": "Dancers perform in a circle, either seated, kneeling, or standing on the spot. A dance master in the center keeps time. The technique focuses on arm, hand, and upper-body gestures that act out the 'moods' of the song's narrative. It is described as faster in tempo than the fakaseasea or modern fatele.",
+   "music_and_instruments": "The music is a 'speech-singing' style accompanied by rapid, rhythmic hand-clapping. No melodic instruments are mentioned; the human voice and percussive clapping provide the entire musical structure. The songs are often composed in three verses with a fast rhythm.",
+   "costume_and_setting": "Historically performed in the faleaitu (places of worship) or during community celebrations for canoe and house building. While specific costumes are not detailed in the sources, the setting is communal, often involving the presentation of food by a celebrated community member to the performers.",
+   "occasions_and_meaning": "Fakanau functions as a 'spell' or incantation. It was used for fishing (calling to or charming fish), praising the bravery and wealth of an 'aliki' (chief) or 'toa' (warrior), and celebrating major construction projects. It serves as a dramatic monologue to express gratitude to the gods.",
+   "notable_figures": "Tinilau Matolu (born c. 1877) was the primary informant for the 1960 revival; he learned the dance in 1902 from Kaisami, Tepae, Temaalo, and Poulasi. Gerd Koch was the ethnomusicologist who recorded and filmed the revival. Katea (age 52 in 1960) served as the lead dancer/master for the filmed version.",
+   "regional_variants": "On most islands, it is a seated dance, but on Niutao, it is performed standing or kneeling. It is specifically associated with Niutao and Nukufetau. It shares similarities with the 'lue' and 'sea' dances of Ontong Java.",
+   "lineage": "The fakanau is considered an 'instrumental' genre in Tuvaluan classification (Hoëm, 1992), standing in contrast to 'kakai' (folk tales). It is a sibling to the 'fakaseasea' and 'mako' and is the male counterpart to the women's 'oga' dance."
+  },
+  "claims": [
+   {
+    "text": "Fakanau is a traditional male dance from Niutao and Nukufetau islands.",
+    "source": "https://en.wikipedia.org/wiki/Fakanau"
+   },
+   {
+    "text": "The vocal style is a mix of speech and singing.",
+    "source": "https://en.wikipedia.org/wiki/Fakanau"
+   },
+   {
+    "text": "The dance was suppressed by missionaries who found the swaying erotic.",
+    "source": "https://en.wikipedia.org/wiki/Fakanau"
+   },
+   {
+    "text": "Gerd Koch revived the dance in 1960 on Niutao.",
+    "source": "https://en.wikipedia.org/wiki/Fakanau"
+   },
+   {
+    "text": "Tinilau Matolu learned the dance in 1902 from older masters.",
+    "source": "https://en.wikipedia.org/wiki/Fakanau"
+   },
+   {
+    "text": "The dance was performed in a circle with a master in the center.",
+    "source": "https://en.wikipedia.org/wiki/Fakanau"
+   },
+   {
+    "text": "The 1960 revival became extremely popular locally.",
+    "source": "https://en.wikipedia.org/wiki/Fakanau"
+   }
+  ],
+  "citation": {
+   "claims": 7,
+   "supported": 7,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific BPM for the 'fast' rhythm is not provided.",
+   "Detailed descriptions of specific hand gestures beyond 'narrative' are thin.",
+   "Costume details for the pre-Christian era are not specified."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "not described in sources",
+   "meter": "not described in sources",
+   "rhythm_pattern": "Fast rhythmic clapping in support of three-verse songs",
+   "instruments": [
+    "Hand-clapping"
+   ],
+   "vocal_style": "Between speech and singing (speech-singing)",
+   "musical_form": "Three verses with fast rhythm",
+   "mood_keywords": [
+    "incantatory",
+    "dramatic",
+    "enthusiastic",
+    "fast"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Te foe, te fo kia atua!",
+     "artist": "Tinilau Matolu and 18 men of Niutao"
+    }
+   ],
+   "sound_description": "A percussive and vocal-heavy sound where the melody is delivered as a rhythmic monologue. The primary drive comes from rapid, synchronized hand-clapping and a vocal delivery that sounds like a heightened, rhythmic form of speech."
+  },
+  "episode_brief": {
+   "title_hook": "The Forbidden Spells of Niutao",
+   "logline": "A century after missionaries banned it as 'erotic,' an 83-year-old elder and a German anthropologist race to film the last performance of Tuvalu's ancient spell-dance.",
+   "beats": [
+    "The arrival of Gerd Koch in 1960 Niutao, finding a culture that has nearly forgotten its 'evil' dances.",
+    "Meeting Tinilau Matolu, who remembers the spells he learned in 1902.",
+    "The 11-day rehearsal: a group of elders, average age 67, reclaiming the fast rhythm of their ancestors.",
+    "The scene in the circle: 18 men performing the 'paddling' song with Katea at the center.",
+    "The reaction of the island: the fakanau becomes a 'pop' hit among the local children.",
+    "The 16mm film rolls: capturing the swaying and speech-singing before it fades into 'antiquarian' status."
+   ],
+   "visual_motifs": [
+    "The circular formation of men",
+    "The rhythmic clapping hands",
+    "The 16mm grainy film texture of the 1960 revival",
+    "The 'vaca lasi' (large canoe) on the water"
+   ],
+   "music_cue": "The fast, rhythmic clapping and 'Te foe' chant recorded by Koch in 1960."
+  },
+  "connections": [
+   {
+    "name": "Oga",
+    "relation": "sibling",
+    "note": "The typical women's dance counterpart, also performed seated or kneeling."
+   },
+   {
+    "name": "Fakaseasea",
+    "relation": "sibling",
+    "note": "Another traditional Tuvaluan dance, though the fakanau is faster."
+   },
+   {
+    "name": "Lue",
+    "relation": "variant",
+    "note": "A similar dance found on Ontong Java."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "revived",
+  "researched_at": "2026-12-14T01:41:33Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 4,
+  "of": 6,
+  "missing": [
+   {
+    "key": "hero_video",
+    "label": "a hero video that passed the vision check"
+   },
+   {
+    "key": "picture",
+    "label": "a licensed picture or licensed footage"
+   }
+  ]
+ },
+ "teaching_withheld": "Historically performed in the faleaitu (house for gods) as an expression of gratitude to the gods and as fishing incantations.",
+ "episodes": {
+  "status": "withheld-chapters",
+  "chapters": 0,
+  "scenes": 10,
+  "gaps": 6,
+  "runtime_min": 9,
+  "polished": false,
+  "file": "episodes/fakanau.json"
+ },
+ "fingerprint": "d70fc4944eba0cd8",
+ "updated": "2026-12-14"
 }

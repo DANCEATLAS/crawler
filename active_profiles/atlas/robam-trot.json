@@ -1,13 +1,69 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "not described in sources",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "not described in sources",
+      "posture": "not described in sources",
+      "signature_moves": [],
+      "tempo_feel": "fast-paced",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "stringed instruments",
+        "flute"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "lively",
+        "dramatic",
+        "fast-paced"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Accompanied by a mahori ensemble featuring stringed instruments and flute, delivering a fast-paced folk musical texture distinct from the court pinpeat ensemble.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "technique not described in sources"
+      ],
+      "formation": "not described in sources",
+      "level_notes": "technique not described in sources",
+      "rhythm": "fast-paced rhythm"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "66181d6d85811d2efef5949f2054dea8432b59c05df0420d04d65fc30ba78af7",
+  "fingerprint": "9bbe658a49f0215f56a2364b1b1e5d1a93a6c5d747a52bcb420e6eb3135ef7f1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +71,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
       "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "music_structure: meter, rhythm_pattern",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +89,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific step patterns, spatial paths, and hand gestures used by the deer and hunter characters in Robam Trot? Evidence needed: Video recordings or movement notation of Robam Trot performances."
     ]
   },
   "id": "atlas:robam-trot",
@@ -45,8 +101,18 @@
   ],
   "music_options": [],
   "name": "Robam Trot",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "042ff24b56c964a4",
+      "next_evidence": "Video recordings or movement notation of Robam Trot performances.",
+      "question": "What are the specific step patterns, spatial paths, and hand gestures used by the deer and hunter characters in Robam Trot?",
+      "source": "https://en.wikipedia.org/wiki/Dance_in_Cambodia",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement details such as footwork and posture are missing from the current text sources."
+    }
+  ],
+  "research_file": "research_results/robam-trot.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +123,9 @@
   },
   "slug": "robam-trot",
   "sources": [
-    "https://en.wikipedia.org/wiki/Trot_dance",
-    "https://intocambodia.org/content/trot-dance"
+    "https://en.wikipedia.org/wiki/Dance_in_Cambodia",
+    "https://www.wikidata.org/wiki/Q3015614",
+    "https://fr.wikipedia.org/wiki/Danse_cambodgienne"
   ],
   "state": "researching",
   "video_evidence": []

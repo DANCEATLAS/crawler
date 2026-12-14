@@ -1,6 +1,6 @@
 # The Lambeth Walk — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
@@ -67,7 +67,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Walk forward in rhythm with a swaggering stride, swinging arms opposite to footwork.
 NARRATION: Pause walking motion and turn to face forward or partner at the end of the musical phrase.
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -96,7 +96,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -108,17 +108,17 @@ NARRATION: Step 1: Walk forward in rhythm with a swaggering stride, swinging arm
 NARRATION: Step 2: Pause walking motion and turn to face forward or partner at the end of the musical phrase.
 NARRATION: Footwork from the sources: Rhythmic strolling forward steps in 4-beat or 8-beat walking phrases, stepping heel-to-toe with a bouncy weight shift.
 NARRATION: Drill: Practice walking in tempo with a relaxed, bouncing heel-toe stride.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat.
 NARRATION: Drill: Add natural arm swings and shoulder movement to build swagger.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -136,7 +136,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag. · For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 122 bpm
@@ -166,7 +166,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -177,10 +177,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Walk forward in rhythm with a swaggering stride, swinging arms opposite to footwork.
 NARRATION: Step 2: Pause walking motion and turn to face forward or partner at the end of the musical phrase.
 NARRATION: Drill: Link inner arms with a partner and walk side-by-side around the room.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat.
@@ -190,7 +190,7 @@ NARRATION: Drill: Coordinate forward movement along a circle or line of dance.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,7 +208,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag. · For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples side-by-side moving along the counter-clockwise line of dance, or arranged in facing lines.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 122 bpm
@@ -238,7 +238,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Medium-tempo swing strut with a heavy downbeat landing on the final chorus tag.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -249,10 +249,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Pause walking motion and turn to face forward or partner at the end of the musical phrase.
 NARRATION: Step 2: Hitch right thumb over shoulder while shouting 'Oi!' on the final beat.
 NARRATION: Drill: Practice stopping abruptly on the musical cue.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Cockney Strut: An exaggerated, swaggering stroll forward in rhythmic time.
@@ -261,7 +261,7 @@ NARRATION: Drill: Execute the thumb hitch over the shoulder paired with a unison
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -279,7 +279,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform rhythmic marching feet while seated, swinging arms to the tempo and performing the shoulder thumb hitch on the chorus tag. · For children: 'Follow the Cockney Leader': Children line up behind a leader, strutting in rhythm and competing to give the loudest 'Oi!' on cue. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Couples side-by-side moving along the counter-clockwise line of dance, or arranged in facing lines.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 122 bpm
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 33 tutorial(s) of the ballroom-partner family studied · videos studied: 33
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side step; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; repeat many times
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: go big on this; test the floor
 
 Sources (3): https://en.wikipedia.org/wiki/The_Lambeth_Walk; https://www.wikidata.org/wiki/Q3180642; https://de.wikipedia.org/wiki/Lambeth_Walk

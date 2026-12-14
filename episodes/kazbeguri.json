@@ -2,7 +2,7 @@
  "slug": "kazbeguri",
  "name": "Kazbeguri",
  "pack_version": "e2",
- "built_at": "2026-12-13T02:48:15Z",
+ "built_at": "2026-12-14T02:34:07Z",
  "researched_at": "2026-12-13T01:30:50Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Kazbeguri. Pre-Christian roots, preserved into the modern era."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (Yr7ufAGsGEk)",
      "Title card: Kazbeguri · Georgia · Pre-Christian roots, preserved into the modern era"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Foot Stomping."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (Yr7ufAGsGEk)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
@@ -719,7 +719,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "Yr7ufAGsGEk",
+   "checked_by_vision_model": true,
+   "title": "Kazbeguri - georgian dance of shepherds on Kazbegi mountain"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -832,8 +836,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "294 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 294,
+  "source": "302 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 302,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -843,17 +847,17 @@
   ],
   "cues": [
    "1-2-3",
-   "1-2-3-4",
    "1 2 3 4",
-   "hop back",
-   "1 2 3 4 5 6",
+   "1-2-3-4",
    "let's go",
-   "putar",
    "1-2-3-4-5-6-7-8",
-   "5-6-7-8",
+   "putar",
+   "hop back",
    "un dos tres",
-   "hajmo zajedno",
-   "don't forget to breathe"
+   "5-6-7-8",
+   "1 2 3 4 5 6",
+   "step together step",
+   "hajmo zajedno"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -871,8 +875,7 @@
  "gaps": [
   "tempo (bpm)",
   "meter",
-  "a verified recording to listen to",
-  "a hero video"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Georgian_dance",
@@ -882,6 +885,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "45875f88fa69afa447b8a46217b14056e9dc1d21b8e9c71f27d37d2bd9f1cdbe",
- "hero_checked": null
+ "input_fingerprint": "348f5b2519221e1ce53f335626d8f5bc0a350ec2dc84d058eed8ef069f36ec56",
+ "hero_checked": "pass"
 }

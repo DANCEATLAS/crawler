@@ -1,0 +1,127 @@
+{
+ "youtube_id": "DcNLLxBEnPA",
+ "slug": "yangko",
+ "dance": "Yangko",
+ "title": "Exploring the Artistic Charm of Shandong Haiyang Yangko Master Class: Part One",
+ "channel": "Huan Dance Master Class",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-14T02:07:47Z",
+ "url": "https://www.youtube.com/watch?v=DcNLLxBEnPA",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates and directs dancers in a studio setting. He observes student groups and guides them through movement.",
+  "language": "Chinese",
+  "level": "advanced",
+  "lesson_structure": [
+   {
+    "t": "0:05",
+    "segment": "full_demo",
+    "note": "Group choreography demonstration"
+   },
+   {
+    "t": "0:25",
+    "segment": "breakdown",
+    "note": "Teacher coaching and directing students in studio"
+   },
+   {
+    "t": "1:23",
+    "segment": "music_practice",
+    "note": "Full group practice with music"
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "Clear visual demonstrations by dancers and teacher."
+   ],
+   "what_hinders": [
+    "Frequent scene changes and fast montage editing obscure step-by-step learning."
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 26,
+    "end_s": 29,
+    "topic": "teaching",
+    "observation": "Teacher in black shirt and cap directing dancers outdoors/indoors",
+    "viewpoint": "side, unknown mirror",
+    "cannot_infer": "exact verbal instruction",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Master class montage combining outdoor and indoor rehearsal footage with live teacher direction."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-14T02:17:14Z",
+  "window": {
+   "start_s": 5,
+   "end_s": 485,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a montage of dance performances and short clips of a teacher watching students, but no step-by-step breakdown or instruction takes place.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "0:37",
+      "name": "Basic step",
+      "counts": "1-2-3-4",
+      "feet": "Step forward with the right foot, then the left, then the right, then the left, with a slight bounce on each step",
+      "body": "Arms swing naturally at the sides, with the fan held in the right hand, moving in a circular motion"
+     },
+     {
+      "t": "1:07",
+      "name": "Fan turn",
+      "counts": "1-2-3-4",
+      "feet": "Step forward with the right foot, then the left, then the right, then the left, with a slight bounce on each step",
+      "body": "Arms swing naturally at the sides, with the fan held in the right hand, moving in a circular motion, then the fan is raised above the head and the body turns to"
+     }
+    ],
+    "pattern": "The basic step is repeated, with the fan turn added at the end of each sequence.",
+    "cannot_tell": "The exact footwork is difficult to see due to the camera angle and the dancers' long skirts.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

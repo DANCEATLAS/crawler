@@ -108,6 +108,17 @@
      "i love uprocking. thank you so much for the video. please make more video on uprock"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "B_hSXH7oJnk",
+    "title": "Learn How To Uprock | Drops | Rob Nasty (Forever We Rock)",
+    "channel": "VincaniTV",
+    "level": "general",
+    "pos": 0,
+    "neg": 1,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -624,6 +635,147 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "rMN-UmOATaI",
+   "url": "https://www.youtube.com/watch?v=rMN-UmOATaI",
+   "title": "Bboy Tutorial | UpRock | The art of Batteling | How to Breakance | How to lerarn Uprock BREAKITDOWN",
+   "channel": "Break It Down",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the Brooklyn rock tutorial and channel."
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "breakdown",
+     "note": "Breaking down the basic 4-count Uprock foundation steps."
+    },
+    {
+     "t": "3:10",
+     "seconds": 190,
+     "segment": "breakdown",
+     "note": "Showing a second version of the step and hand positioning."
+    },
+    {
+     "t": "4:02",
+     "seconds": 242,
+     "segment": "breakdown",
+     "note": "Teaching travel methods and directional options."
+    },
+    {
+     "t": "4:54",
+     "seconds": 294,
+     "segment": "breakdown",
+     "note": "Adding attack gestures like knife, slingshot, and grenade."
+    },
+    {
+     "t": "6:26",
+     "seconds": 386,
+     "segment": "breakdown",
+     "note": "Teaching the Ryu defense and kick block variation."
+    },
+    {
+     "t": "7:24",
+     "seconds": 444,
+     "segment": "breakdown",
+     "note": "Teaching the floor open step variation."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Brooklyn Rock / Uprock",
+     "counts": "1-2-3-4",
+     "description": "Neutral start, slide back, shield, pull back with banana hips, and drop down."
+    },
+    {
+     "name": "Travel Method",
+     "counts": "1-2-3-4",
+     "description": "Jumping in different directions while maintaining the basic 4-count rock."
+    },
+    {
+     "name": "Weapon Attacks",
+     "counts": "1-2-3-4",
+     "description": "Incorporating mock weapon gestures like knife, bat, and grenade on the 4th count."
+    },
+    {
+     "name": "Ryu Defense and Kick Block",
+     "counts": "1-2-3-4",
+     "description": "Using leg kicks as a defense mechanism combined with a street fighter block shield."
+    },
+    {
+     "name": "Floor Open Step",
+     "counts": "1-2-3-4",
+     "description": "Opening the legs wide on the floor for an alternative version of the rock."
+    }
+   ],
+   "cues": [
+    "1, slide, 2, shield, 3, back, 4, down",
+    "One, two, three and four"
+   ],
+   "images": [
+    "running man",
+    "shield",
+    "banana",
+    "knife",
+    "baseball bat",
+    "arrow",
+    "slingshot",
+    "stone"
+   ],
+   "safety": [
+    "Always watch your opponent"
+   ],
+   "teacher_style": "The instructor breaks down the choreography step by step, explaining both the movement and its conceptual meaning in battle. He demonstrates multiple variations of the steps and encourages viewers to practice alongside him.",
+   "distinctive_method": "Structuring the traditional street dance moves around mock combat weapon themes (knives, grenades, baseball bats) to explain the aggressive battle aspect of Uprock.",
+   "what_works": [
+    "Clear visual demonstrations from different angles",
+    "Detailed counting and repetition of sequences"
+   ],
+   "what_hinders": [
+    "Rapid switching between variations without full speed practice rounds"
+   ],
+   "evidence": [
+    {
+     "start_s": 122,
+     "end_s": 135,
+     "topic": "movement",
+     "observation": "Instructor demonstrates the initial neutral stance and first count of the foot shuffle.",
+     "viewpoint": "front view, unknown mirror",
+     "cannot_infer": "exact weight distribution between feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "Instructor raises arms overhead to demonstrate the shield position on count two.",
+     "viewpoint": "front view, unknown mirror",
+     "cannot_infer": "precise tension in upper body muscles",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 218,
+     "end_s": 238,
+     "topic": "movement",
+     "observation": "Instructor pulls arms back and pushes hips forward on count three.",
+     "viewpoint": "front view, unknown mirror",
+     "cannot_infer": "floor grip stability",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -635,6 +787,6 @@
   "polished": false,
   "file": "episodes/uprock.json"
  },
- "fingerprint": "1e89f8c257ed15bc",
- "updated": "2026-12-13"
+ "fingerprint": "0bfefb9afb59a6cb",
+ "updated": "2026-12-14"
 }

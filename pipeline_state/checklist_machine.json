@@ -136,7 +136,8 @@
     "proposed": "gemini-3.5-flash-lite",
     "confirmed": "gemini-3.1-flash-lite"
    },
-   "added": "2026-12-13"
+   "added": "2026-12-13",
+   "thrown_out": "2026-12-14"
   },
   {
    "id": "V5.m1",
@@ -148,6 +149,72 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-13"
+  },
+  {
+   "id": "W10.m1",
+   "parent": "W10",
+   "text": "The geometry and dimensions of the space where the scene is built.",
+   "why": "A maker of worlds cannot place objects or figures without defining the boundaries of the room.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "W10.m2",
+   "parent": "W10",
+   "text": "The surface materials and textures assigned to the ground and walls.",
+   "why": "The world needs physical reference points for how light reflects and how feet contact the floor.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "W11.m1",
+   "parent": "W11",
+   "text": "The geometric translation of physical walls into world boundaries",
+   "why": "The world cannot anchor in a room without knowing where physical limits lie.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "W11.m2",
+   "parent": "W11",
+   "text": "The lighting match between room lamps and virtual sunlight",
+   "why": "The user will not stay in the room if the light feels disconnected from reality.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "D8.m1",
+   "parent": "D8",
+   "text": "A shared protocol allowing independent voice, figure and world services to exchange data in real time.",
+   "why": "Different makers use different formats that cannot combine without a common language.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "id": "D8.m2",
+   "parent": "D8",
+   "text": "A way to resolve which service takes precedence when inputs from voice, figure and world contradict.",
+   "why": "Without a rule for priority, the system will stall or glitch when components disagree.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
   }
  ],
  "ties": [
@@ -267,6 +334,19 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-13"
+  },
+  {
+   "between": [
+    "W11",
+    "W2"
+   ],
+   "kind": "needs",
+   "why": "The world requires a defined place as a scene before it joins the room.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
   }
  ],
  "questions": [
@@ -350,6 +430,78 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-13"
+  },
+  {
+   "line": "W10",
+   "asks": "What parameters define the minimum viable state required for a world to render?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "W10",
+   "asks": "How does the input distinguish between static scenery and interactive elements?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "W11",
+   "asks": "How does the virtual world adjust when a person moves a piece of furniture during a lesson?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "W11",
+   "asks": "What happens to the world's scale if the room is too small for the dance?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "C12",
+   "asks": "How does a machine give credit to an encyclopedia without breaking the flow of a lesson?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "C12",
+   "asks": "Does sharing alike apply to the whole app or only to modified text files?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "D8",
+   "asks": "How are latency mismatches between separate voice, figure and world services resolved?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
+  },
+  {
+   "line": "D8",
+   "asks": "Who takes responsibility when one of the combined platform services goes down during a lesson?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-14"
   }
  ],
  "refused": [
@@ -672,6 +824,36 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-13"
+  },
+  {
+   "line": "C12",
+   "what": "A mechanism to attribute text sources within the product experience.",
+   "said": "This is a task or solution, not an element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-14"
+  },
+  {
+   "line": "C12",
+   "what": "A tie: C12 (What the library owes its sources: the encyclopedia's licence asks for credit an) cannot work without C4 (The rights in music: recordings, compositions, what a maker's terms allow)",
+   "said": "C12 and C4 can function independently; they do not have a hard dependency.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-14"
+  },
+  {
+   "line": "C12",
+   "what": "A tie: C12 (What the library owes its sources: the encyclopedia's licence asks for credit an) cannot work without X7 (Every statement a learner acts on carries a grade from the sources that hold it )",
+   "said": "C12 and X7 do not have a hard dependency for launch.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-14"
   }
  ],
  "nights": [
@@ -1054,6 +1236,122 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-14",
+   "visited": [
+    {
+     "line": "W10",
+     "how": "gone over",
+     "needed": [
+      "Spatial geometry and parameters of the room",
+      "Description of lighting conditions and time of day",
+      "Cultural objects and architecture present in the world",
+      "Ground surface properties and materials",
+      "Atmospheric effects like fog, dust, or smoke",
+      "Initial rules governing interactions within the space"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 1,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "W11",
+     "how": "gone over",
+     "needed": [
+      "The method to map a real room into a virtual world",
+      "How world geometry matches the dimensions of the room",
+      "Safety boundaries where walls and furniture meet the dance space",
+      "Lighting transfer from the real room to the rendered world",
+      "Occlusion handling when real furniture blocks virtual figures",
+      "Latency tolerance between room tracking and world display"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "C12",
+     "how": "gone over",
+     "needed": [
+      "The specific encyclopedia licence terms",
+      "Where attribution is displayed on screen",
+      "Whether derivative works must be shared",
+      "The list of text sources used in profiles",
+      "Verification of licence compatibility",
+      "Legal review of share-alike obligations"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 5
+    },
+    {
+     "line": "D8",
+     "how": "gone over",
+     "needed": [
+      "A single stream carrying voice, figure and world without lag",
+      "Agreements letting separate platforms talk to one another",
+      "Knowing which system owns the conversation state at each moment",
+      "A standard format for sending a person's complete interaction history",
+      "Rules for handling conflicting inputs from different platform makers",
+      "Testing whether mixed platforms break the first five minutes"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 2,
+      "questions": 2
+     },
+     "offered": 4
+    }
+   ],
+   "documents": [
+    {
+     "document": "COST_AND_CONTINUITY.md",
+     "part": 1,
+     "of": 1,
+     "how": "the checker failed the control",
+     "depends_on": [
+      "Spending policy restricting calls to free Gemini flash and flash-lite tiers",
+      "Pipeline spending block preventing calls when policy is disabled or expired",
+      "Scheduled source collection, validation, and queue preparation remaining active",
+      "Weekly external research pass operating within ChatGPT plan capacity",
+      "Audit history database growth suppression for unchanged producer updates",
+      "Viral truthfulness with bounded observations and insufficient-data states",
+      "Delivery evidence using durable provider acceptance and fallback receipts",
+      "Independent continuity verifying backup restoration and provider dependencies"
+     ],
+     "returned": 4,
+     "offered": 2
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R6",
+     "how": "known"
+    },
+    {
+     "candidate": "R7",
+     "how": "known"
+    }
+   ],
+   "proposed": 20,
+   "confirmed": 15,
+   "refused": 3,
+   "control_failed": 1,
+   "new_lines": 6,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -1064,7 +1362,11 @@
   "K8": "2026-12-13",
   "R10": "2026-12-13",
   "V11": "2026-12-13",
-  "V5": "2026-12-13"
+  "V5": "2026-12-13",
+  "W10": "2026-12-14",
+  "W11": "2026-12-14",
+  "C12": "2026-12-14",
+  "D8": "2026-12-14"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -1117,17 +1419,32 @@
    "on": "2026-12-13",
    "why": "Micro-lesson segmentation is covered under the shape of a lesson in T5.",
    "as": "T5"
+  },
+  "R6": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-14",
+   "why": "",
+   "as": "C2"
+  },
+  "R7": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-14",
+   "why": "",
+   "as": "L1.10"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 63,
-   "refused": 32,
-   "confirmed": 31,
-   "thrown_out_by_a_session": 4
+   "proposed": 83,
+   "refused": 35,
+   "confirmed": 46,
+   "thrown_out_by_a_session": 5
   },
   "gemini-3.1-flash-lite": {
-   "checked": 63
+   "checked": 81,
+   "failed_the_control": 1
   }
  },
  "contract": "da_checklist_machine_v1",

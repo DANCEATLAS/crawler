@@ -6,14 +6,14 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
    "state": "missing",
-   "the_catalogues_were_asked": false
+   "the_catalogues_were_asked": true
   },
   "tradition": {
    "state": "one witness",
@@ -59,7 +59,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Michael Moloi, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -72,7 +78,42 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Step 1",
+     "counts": "5-6-7-8",
+     "teacher": "Michael Moloi",
+     "lesson": "S_WgaAU0mSI"
+    },
+    {
+     "step": "Step 2",
+     "counts": "5-6-7-8",
+     "teacher": "Michael Moloi",
+     "lesson": "S_WgaAU0mSI"
+    },
+    {
+     "step": "Step 3",
+     "counts": "5-6-7-8",
+     "teacher": "Michael Moloi",
+     "lesson": "S_WgaAU0mSI"
+    },
+    {
+     "step": "Step 4",
+     "counts": "5-6-7-8",
+     "teacher": "Michael Moloi",
+     "lesson": "S_WgaAU0mSI"
+    },
+    {
+     "step": "Step 5",
+     "counts": "5-6-7-8",
+     "teacher": "Michael Moloi",
+     "lesson": "S_WgaAU0mSI"
+    }
+   ],
+   "witnesses": [
+    "the teacher Michael Moloi, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -142,7 +183,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "double double",
+     "teachers": 1
+    },
+    {
+     "call": "hosaka",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -166,5 +220,5 @@
   "the_tradition_is_named": "South Africa, Southern Africa",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }

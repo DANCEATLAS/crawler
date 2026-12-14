@@ -112,6 +112,17 @@
      "Y’all know that’s grown flock dancing! I like it! \nThe instructor is an excellent teacher and easy to follow. Let the stepping flow. I really like he teaching t"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "do-J7L_q8TI",
+    "title": "Learn Chicago Stepping Lessons Online with Good Foot Steppers 1!",
+    "channel": "Rick Ball",
+    "level": "general",
+    "pos": 2,
+    "neg": 3,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -327,6 +338,124 @@
   }
  },
  "lessons": [
+  {
+   "youtube_id": "B2E9YeRQHDo",
+   "url": "https://www.youtube.com/watch?v=B2E9YeRQHDo",
+   "title": "Learn Chicago Stepping Lessons Online with Good Foot Steppers!",
+   "channel": "Rick Ball",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Channel logo and intro screen"
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "context",
+     "note": "Teacher welcomes viewers and explains learning stepping during COVID-19"
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "breakdown",
+     "note": "Introduction to the 8 basic steps and the Ball Method"
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "breakdown",
+     "note": "Introduction to Basic #1 (Basic) and foot numbering explanation"
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of Basic #1 with multiple angles"
+    },
+    {
+     "t": "4:04",
+     "seconds": 244,
+     "segment": "slow_practice",
+     "note": "Slow motion demonstration of Basic #1"
+    },
+    {
+     "t": "5:20",
+     "seconds": 320,
+     "segment": "breakdown",
+     "note": "Introduction and breakdown of Basic #2 (Front)"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic #1 (Basic)",
+     "counts": "1-8",
+     "description": "The foundational eight-step move starting on the left foot."
+    },
+    {
+     "name": "Basic #2 (Front)",
+     "counts": "1-8",
+     "description": "The second basic move focusing on front-and-back spatial patterns."
+    }
+   ],
+   "cues": [
+    "Left Foot is 1",
+    "Right Foot is 2",
+    "Pause",
+    "Left, Right, Left"
+   ],
+   "common_mistakes": [
+    "Thinking the dance is complicated"
+   ],
+   "teacher_style": "The teacher is conversational, encouraging, and enthusiastic, often talking directly to the viewer with humor. He breaks down the steps methodically, using repetition and demonstrating multiple angles to ensure clarity.",
+   "distinctive_method": "Labeling the system 'the Ball Method' and strictly categorizing odd counts to the left foot and even counts to the right foot.",
+   "what_works": [
+    "Showing multiple angles including a mirrored inset",
+    "Breaking down counts clearly with foot assignment"
+   ],
+   "what_hinders": [
+    "Frequent talking during demonstrations can occasionally distract from counting"
+   ],
+   "evidence": [
+    {
+     "start_s": 208,
+     "end_s": 222,
+     "topic": "movement",
+     "observation": "Teacher steps out with his left foot on count one while snapping his fingers.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight distribution between heels and toes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 310,
+     "end_s": 326,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates Basic #1 while numbered graphics appear on screen corresponding to steps.",
+     "viewpoint": "front with mirrored inset",
+     "cannot_infer": "precise floor friction and slipperiness of shoes",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 434,
+     "end_s": 443,
+     "topic": "movement",
+     "observation": "Teacher demonstrates Basic #1 from a side profile angle.",
+     "viewpoint": "side",
+     "cannot_infer": "partner connection or posture tension",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "b1WAQFv7GPg",
    "url": "https://www.youtube.com/watch?v=b1WAQFv7GPg",
@@ -545,6 +674,6 @@
   "polished": false,
   "file": "episodes/chicago-stepping.json"
  },
- "fingerprint": "6d61960b6ffa7e25",
- "updated": "2026-12-13"
+ "fingerprint": "f3108ed5b8f3ce4b",
+ "updated": "2026-12-14"
 }

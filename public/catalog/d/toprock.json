@@ -316,13 +316,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
@@ -333,13 +329,184 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "arms": "performance",
-   "rhythm": "performance",
+   "rhythm": "lesson",
    "sound": "performance",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "0iTG3H54nvg",
+   "url": "https://www.youtube.com/watch?v=0iTG3H54nvg",
+   "title": "How To Toprock - Hip Twists (Indian Step) - FULL Beginners Tutorial",
+   "channel": "pigmie",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-and-2-and-3-and-4-and",
+   "parts": [
+    {
+     "t": "0:01",
+     "seconds": 1,
+     "segment": "intro",
+     "note": "Introduction to the toprock hip twist / Indian step tutorial"
+    },
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "breakdown",
+     "note": "Explaining 4/4 musical timing and counting with 'ands'"
+    },
+    {
+     "t": "0:58",
+     "seconds": 58,
+     "segment": "breakdown",
+     "note": "Marching in place exercise to feel the beat"
+    },
+    {
+     "t": "1:39",
+     "seconds": 99,
+     "segment": "breakdown",
+     "note": "Learning the kick and return on the beat"
+    },
+    {
+     "t": "2:43",
+     "seconds": 163,
+     "segment": "breakdown",
+     "note": "Learning the alternating side step / crossover component"
+    },
+    {
+     "t": "3:58",
+     "seconds": 238,
+     "segment": "layering",
+     "note": "Combining kicks and crossovers together"
+    },
+    {
+     "t": "5:28",
+     "seconds": 328,
+     "segment": "breakdown",
+     "note": "Adding the hip twists / full Indian step"
+    },
+    {
+     "t": "7:39",
+     "seconds": 459,
+     "segment": "music_practice",
+     "note": "Full demonstration and practice of the complete step"
+    }
+   ],
+   "steps": [
+    {
+     "name": "march in place",
+     "counts": "1-and-2-and-3-and-4-and",
+     "description": "shift weight from foot to foot in place; arms relaxed at sides",
+     "t": "1:05",
+     "seconds": 65
+    },
+    {
+     "name": "kick and step",
+     "counts": "1-and-3-and",
+     "description": "kick right foot out on 1, bring it back on \"and\", kick left foot out on 3, bring it back on \"and\"; arms relaxed at sides",
+     "t": "1:45",
+     "seconds": 105
+    },
+    {
+     "name": "front cross step",
+     "counts": "2 / 4",
+     "description": "cross left leg over right on 2, cross right leg over left on 4; arms relaxed at sides",
+     "t": "2:57",
+     "seconds": 177
+    },
+    {
+     "name": "kick and front cross step",
+     "counts": "1-and-2-and-3-and-4-and",
+     "description": "kick right leg on 1, step back on \"and\", cross left leg over right on 2, step back on \"and\", kick left leg on 3, step back on \"and\", cross right leg over left on 4, step back on \"and\"; arms relaxed at",
+     "t": "4:05",
+     "seconds": 245
+    },
+    {
+     "name": "hip twists (Indian step)",
+     "counts": "1-and-2-and-3-and-4-and",
+     "description": "kick right leg on 1, bring it in on \"and\", twist hips and step left leg around the front on 2, bring right leg up on \"and\", drop right leg on \"and\" of 2, pivot and kick left leg to the back on 2, brin",
+     "t": "5:35",
+     "seconds": 335
+    }
+   ],
+   "cues": [
+    "Good job",
+    "One and two and three and four and",
+    "Ready go"
+   ],
+   "images": [
+    "sizzle to the move"
+   ],
+   "teacher_style": "The teacher breaks down each step incrementally, moving from basic rhythms to complex combinations. He demonstrates clearly with verbal counting and provides helpful analogies and tips.",
+   "distinctive_method": "Breaking down a single complex movement into three distinct precursor exercises before combining them with upper and lower body twists.",
+   "what_works": [
+    "Progressive step-by-step layering",
+    "Clear counting and visual overlays",
+    "Different camera angles including overhead foot view"
+   ],
+   "what_hinders": [
+    "None noted"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "Performer demonstrating full toprock Indian step variation standing on a rug",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "exact foot pressure",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 130,
+     "topic": "teaching",
+     "observation": "Teacher standing still and demonstrating count with hand gestures",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 212,
+     "topic": "movement",
+     "observation": "Split screen showing side view and overhead feet view simultaneously",
+     "viewpoint": "side and overhead, unknown mirror",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 450,
+     "end_s": 460,
+     "topic": "movement",
+     "observation": "Close-up overhead view of feet stepping on the carpet",
+     "viewpoint": "overhead, unknown mirror",
+     "cannot_infer": "full body posture",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-14",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "XZHszfU65Es",
    "url": "https://www.youtube.com/watch?v=XZHszfU65Es",
@@ -581,6 +748,6 @@
   "polished": false,
   "file": "episodes/toprock.json"
  },
- "fingerprint": "3a68d4f0161d07a2",
- "updated": "2026-12-08"
+ "fingerprint": "c4d369f8fa003df2",
+ "updated": "2026-12-14"
 }

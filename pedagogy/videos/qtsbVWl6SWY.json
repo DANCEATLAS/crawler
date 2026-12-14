@@ -5,48 +5,52 @@
  "title": "Maglalatik Basic Steps 🥥",
  "channel": "Ervie Abina",
  "viewer_ratio": 2.0,
- "analysed_at": "2026-11-07T17:43:00Z",
+ "analysed_at": "2026-12-14T02:08:55Z",
  "url": "https://www.youtube.com/watch?v=qtsbVWl6SWY",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
  "status": "ok",
  "extraction": {
-  "teacher_style": "The instructor demonstrates basic Maglalatik steps outdoors with text overlays for each step name. She performs each dance movement cleanly with coconut shell props while music plays.",
+  "teacher_style": "The instructor demonstrates basic steps of the dance sequentially to music without verbal instruction. On-screen text labels each step while the dancer performs them outdoors.",
   "language": "en",
   "level": "beginner",
   "lesson_structure": [
    {
-    "t": "0:00",
-    "segment": "intro",
-    "note": "Title card showing Basic Steps of Maglalatik"
-   },
-   {
-    "t": "0:03",
-    "segment": "breakdown",
-    "note": "Demonstration of Hayon-hayon step"
+    "t": "0:02",
+    "segment": "full_demo",
+    "note": "Hayon-hayon step demonstration"
    },
    {
     "t": "0:12",
-    "segment": "breakdown",
-    "note": "Demonstration of Jump step"
+    "segment": "full_demo",
+    "note": "Jump step demonstration"
    },
    {
     "t": "0:26",
-    "segment": "breakdown",
-    "note": "Demonstration of Clockwise step"
+    "segment": "full_demo",
+    "note": "Clockwise step demonstration"
    },
    {
     "t": "0:35",
-    "segment": "breakdown",
-    "note": "Demonstration of Counter-clockwise step"
+    "segment": "full_demo",
+    "note": "Counter-clockwise step demonstration"
    },
    {
     "t": "0:49",
-    "segment": "breakdown",
-    "note": "Demonstration of Close Step"
+    "segment": "full_demo",
+    "note": "Close step demonstration"
    },
    {
     "t": "0:56",
-    "segment": "breakdown",
-    "note": "Demonstration of Waltz Step"
+    "segment": "full_demo",
+    "note": "Waltz step demonstration"
    }
   ],
   "counting_scheme": "",
@@ -67,48 +71,106 @@
    {
     "name": "Hayon-hayon",
     "counts": "",
-    "description": ""
+    "description": "Basic arm and body movement with coconut shells"
    },
    {
     "name": "Jump",
     "counts": "",
-    "description": ""
+    "description": "Jumping movement while striking shells"
    },
    {
     "name": "Clockwise",
     "counts": "",
-    "description": ""
+    "description": "Moving in a clockwise direction"
    },
    {
     "name": "Counter-clockwise",
     "counts": "",
-    "description": ""
+    "description": "Moving in a counter-clockwise direction"
    },
    {
     "name": "Close Step",
     "counts": "",
-    "description": ""
+    "description": "Stepping and closing feet together"
    },
    {
     "name": "Waltz Step",
     "counts": "",
-    "description": ""
+    "description": "Waltz step variation with coconut shells"
    }
   ],
   "absorbability": {
    "what_works": [
-    "Clear text overlays identifying each step name"
+    "Clear on-screen text labels for each step"
    ],
    "what_hinders": [
-    "No spoken instructions or verbal breakdowns",
-    "Lack of counting or slow practice"
+    "No verbal explanation or breakdown of footwork",
+    "No counting or slow demonstration"
    ]
   },
-  "quotes": []
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 4,
+    "end_s": 12,
+    "topic": "movement",
+    "observation": "Dancer performs alternating arm movements with coconut shells attached to body and hands",
+    "viewpoint": "front",
+    "cannot_infer": "exact footwork details due to camera angle and distance",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 12,
+    "end_s": 26,
+    "topic": "movement",
+    "observation": "Dancer performs jumping movements while striking coconut shells",
+    "viewpoint": "front",
+    "cannot_infer": "lower body foot placement",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 26,
+    "end_s": 35,
+    "topic": "movement",
+    "observation": "Dancer travels in a circle clockwise while striking shells",
+    "viewpoint": "front",
+    "cannot_infer": "step pattern on the ground",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 35,
+    "end_s": 49,
+    "topic": "movement",
+    "observation": "Dancer travels in a circle counter-clockwise while striking shells",
+    "viewpoint": "front",
+    "cannot_infer": "step pattern on the ground",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 49,
+    "end_s": 56,
+    "topic": "movement",
+    "observation": "Dancer performs a close step movement",
+    "viewpoint": "front",
+    "cannot_infer": "weight transfer specifics",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 56,
+    "end_s": 76,
+    "topic": "movement",
+    "observation": "Dancer performs a waltz step variation with arm movements",
+    "viewpoint": "front",
+    "cannot_infer": "detailed footwork sequence",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Silent demonstration format relying solely on text titles for step identification without spoken instruction or breakdown."
  },
+ "attempts": 2,
  "steps_study": {
   "version": 3,
-  "asked_at": "2026-11-30T03:50:39Z",
+  "asked_at": "2026-12-14T02:16:55Z",
   "window": {
    "start_s": 0,
    "end_s": 480,
@@ -125,47 +187,47 @@
       "t": "0:04",
       "name": "Hayon-hayon",
       "counts": "",
-      "feet": "stepping side to side, alternating feet",
+      "feet": "stepping side to side, shifting weight",
       "body": "arms moving in hayon-hayon position holding coconut shells"
      },
      {
       "t": "0:13",
       "name": "Jump",
       "counts": "",
-      "feet": "hopping or jumping in place",
-      "body": "arms holding coconut shells at the sides"
+      "feet": "small jumps on place",
+      "body": "holding coconut shells, striking them against body/hands"
      },
      {
       "t": "0:27",
       "name": "Clockwise",
       "counts": "",
       "feet": "stepping in a circle clockwise",
-      "body": "turning in a circle while clicking coconut shells"
+      "body": "turning clockwise while striking coconut shells"
      },
      {
       "t": "0:35",
       "name": "Counter-clockwise",
       "counts": "",
       "feet": "stepping in a circle counter-clockwise",
-      "body": "turning in the opposite direction clicking coconut shells"
+      "body": "turning counter-clockwise while striking coconut shells"
      },
      {
       "t": "0:50",
       "name": "Close Step",
       "counts": "",
       "feet": "stepping and closing feet together",
-      "body": "hands on waist"
+      "body": "hands on hips"
      },
      {
       "t": "0:57",
       "name": "Waltz Step",
       "counts": "",
-      "feet": "step, close, step pattern moving forward and turning",
-      "body": "arms raised holding coconut shells, turning"
+      "feet": "waltz step pattern moving forward and turning",
+      "body": "arms raised holding coconut shells, turning gracefully"
      }
     ],
-    "pattern": "Basic steps of Maglalatik shown individually in sequence without repetition.",
-    "cannot_tell": "Exact counting and rhythm counts.",
+    "pattern": "Basic Maglalatik steps are shown sequentially as a demonstration of fundamental movements.",
+    "cannot_tell": "Exact counting and rhythm names are not spoken or shown on screen.",
     "model": "gemini-3.5-flash-lite"
    },
    {
@@ -178,63 +240,50 @@
       "name": "Hayon-hayon",
       "counts": "",
       "feet": "The dancer shifts weight from one foot to the other while swaying the hips.",
-      "body": "The dancer holds coconut shells in both hands and on the knees, striking them together in a rhythmic swaying motion."
+      "body": "The dancer holds coconut shells on the chest, back, and knees, and strikes them together in a rhythmic swaying motion."
      },
      {
       "t": "0:12",
       "name": "Jump",
       "counts": "",
-      "feet": "The dancer jumps, landing with feet together or slightly apart.",
-      "body": "The dancer strikes the coconut shells on the knees and in the hands while jumping."
+      "feet": "The dancer jumps, landing on both feet, then jumps again while shifting weight.",
+      "body": "The dancer strikes the coconut shells on the knees and chest while jumping."
      },
      {
       "t": "0:27",
       "name": "Clockwise",
       "counts": "",
-      "feet": "The dancer steps in a circle, moving to the right.",
-      "body": "The dancer strikes the coconut shells together while moving in a clockwise direction."
+      "feet": "The dancer steps in a circle in a clockwise direction.",
+      "body": "The dancer strikes the coconut shells together while moving in a circle."
      },
      {
       "t": "0:35",
       "name": "Counter-clockwise",
       "counts": "",
-      "feet": "The dancer steps in a circle, moving to the left.",
-      "body": "The dancer strikes the coconut shells together while moving in a counter-clockwise direction."
+      "feet": "The dancer steps in a circle in a counter-clockwise direction.",
+      "body": "The dancer strikes the coconut shells together while moving in a circle."
      },
      {
       "t": "0:49",
       "name": "Close Step",
       "counts": "",
       "feet": "The dancer takes a step to the side and brings the other foot to meet it.",
-      "body": "The dancer keeps the arms at the sides, striking the coconut shells on the knees."
+      "body": "The dancer keeps the arms at the sides while performing the step."
      },
      {
       "t": "0:57",
       "name": "Waltz Step",
       "counts": "",
-      "feet": "The dancer performs a step-close-step pattern.",
-      "body": "The dancer strikes the coconut shells together in a rhythmic pattern while performing the waltz step."
+      "feet": "The dancer performs a waltz step, stepping forward and bringing the feet together.",
+      "body": "The dancer strikes the coconut shells together while performing the waltz step."
      }
     ],
-    "pattern": "The dance consists of a series of basic steps performed in a specific sequence, often repeating the pattern throughout the dance.",
-    "cannot_tell": "The video does not include audio of the teacher counting, and the specific rhythm or tempo of the music is not provided.",
+    "pattern": "The steps are performed in a sequence, with each step repeated several times before moving on to the next.",
+    "cannot_tell": "The video does not include any audio of the teacher counting or naming the rhythm, and the speed of the dance is not specified.",
     "model": "gemini-3.1-flash-lite"
    }
   ],
   "status": "no_counts",
   "likeness": 0.0
- },
- "identity": {
-  "version": 2,
-  "asked_at": "2026-12-04T20:52:02Z",
-  "readings": [
-   {
-    "verdict": "this_dance",
-    "shows": "Instructional video teaching basic steps of the Maglalatik dance.",
-    "why": "The video demonstrates traditional Maglalatik steps using coconut shell props, which aligns with the described cultural dance and its specific performance requirements.",
-    "model": "gemini-3.1-flash-lite"
-   }
-  ],
-  "verdict": "this_dance"
  }
 }

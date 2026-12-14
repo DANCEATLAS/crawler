@@ -1,8 +1,8 @@
 # Manang Biday — episode pack
 
-*Status: draft · built 2026-12-13 · judge 7.65 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 7.65 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An Ilocano cultural tradition bearer with expertise in regional music, storytelling, and customary dance pantomime
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Window, the Garden, and Lady Biday
 NARRATION: This is Manang Biday. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (YAmAKpqQHmQ)
 ON SCREEN: Title card: Manang Biday · Philippines · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Handkerchief drop.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (YAmAKpqQHmQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Danced in partnership or dialogue representing a suitor outside a window and a maiden in a garden
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -280,7 +280,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'YAmAKpqQHmQ', 'checked_by_vision_model': True, 'title': 'Creative Folkdance- Manang Biday'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Ancestral capiz shell or wooden window (bentana), Lush domestic garden with mango trees, Embroidered handkerchief marked with a heart
@@ -290,9 +290,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 294 tutorial(s) of the folk-circle family studied · videos studied: 294
+Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1-2-3-4; 1 2 3 4; hop back; 1 2 3 4 5 6; let's go; putar; 1-2-3-4-5-6-7-8; 5-6-7-8; un dos tres; hajmo zajedno; don't forget to breathe
+Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
 
 Sources (2): https://en.wikipedia.org/wiki/Manang_Biday; https://www.wikidata.org/wiki/Q6746898

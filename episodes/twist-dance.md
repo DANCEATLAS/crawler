@@ -1,6 +1,6 @@
 # Twist (dance) — episode pack
 
-*Status: draft · built 2026-12-13 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
 

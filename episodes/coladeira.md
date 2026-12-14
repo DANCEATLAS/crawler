@@ -1,6 +1,6 @@
 # Coladeira — episode pack
 
-*Status: draft · built 2026-12-13 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-14 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
@@ -338,9 +338,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 33 tutorial(s) of the ballroom-partner family studied · videos studied: 33
+Source: 35 tutorial(s) of the ballroom-partner family studied · videos studied: 35
 Counting: count the 2-beat bar (2/4) bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 3
-Cues: slow slow quick quick; side step; side close side; side together side; triple step; heel heel ball ball flat; side together; gentlemen left lady right; step point step point; slow quick quick slow; rock step; repeat many times
+Cues: slow slow quick quick; side close side; side together side; triple step; side step; one beat per step; five six seven and; push with the palm; use your right arm; slightly activate the arm; rock replace side together side; weight on the left foot
 
 Sources (4): https://en.wikipedia.org/wiki/Coladeira; https://www.wikidata.org/wiki/Q2982341; https://pt.wikipedia.org/wiki/Coladeira; https://fr.wikipedia.org/wiki/Coladeira

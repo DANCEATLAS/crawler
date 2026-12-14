@@ -1,0 +1,181 @@
+{
+ "youtube_id": "blcxNBbNlYI",
+ "slug": "sabar",
+ "dance": "Sabar",
+ "title": "15m SENEGAL SABAR DANCE CLASS = Learn Kaolack, Tcheboudiene etc",
+ "channel": "DanscooL",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-14T02:10:20Z",
+ "url": "https://www.youtube.com/watch?v=blcxNBbNlYI",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "Bakary guides students through structured steps with clear counts and verbal motivation. He repeats demonstrations with music to reinforce rhythm and execution.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:13",
+    "segment": "intro",
+    "note": "Bakary introduces himself and the class"
+   },
+   {
+    "t": "1:37",
+    "segment": "breakdown",
+    "note": "Breaking down steps with counts 5-6-7-go"
+   },
+   {
+    "t": "4:52",
+    "segment": "music_practice",
+    "note": "Practicing the sequence to traditional drumming music"
+   }
+  ],
+  "counting_scheme": "5-6-7-go",
+  "cues": [
+   "5, 6, 7, go",
+   "One, two, three, four",
+   "Open and close"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic Sabar step",
+    "counts": "1-2-3-4-5",
+    "description": "Step with right foot, then left, then right, then left, then right; Arms move in a rhythmic, sweeping motion, torso leans slightly",
+    "t": "01:40"
+   },
+   {
+    "name": "Leg-focused step",
+    "counts": "1-2-3-4-5",
+    "description": "Step right, step left, cross right over left, lift left knee, squat on right; Arms extend and retract, torso follows the leg movement",
+    "t": "06:39"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear counts",
+    "Repetitive practice"
+   ],
+   "what_hinders": [
+    "Minimal verbal explanation of footwork nuances"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:18",
+    "text": "This is your Sabar teacher, Bakary."
+   },
+   {
+    "t": "1:37",
+    "text": "5, 6, 7, go."
+   },
+   {
+    "t": "4:47",
+    "text": "Okay music, let's go."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 137,
+    "end_s": 146,
+    "topic": "teaching",
+    "observation": "Bakary demonstrates counts and movements slowly facing the camera",
+    "viewpoint": "front",
+    "cannot_infer": "exact weight distribution on fast foot switches",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Integrating vocalized counts directly into drum rhythm practice to help students transition from breakdown to music.",
+  "steps_first_study": [
+   {
+    "name": "Sabar Basic Step",
+    "counts": "5-6-7-go 1-2-3-4",
+    "description": "High leg lift and dynamic arm swing movement"
+   }
+  ]
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-14T02:17:53Z",
+  "window": {
+   "start_s": 77,
+   "end_s": 557,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / 1-2-3-4",
+    "steps": [
+     {
+      "t": "01:40",
+      "name": "Basic step",
+      "counts": "1-2-3-4 / 1-2-3-4-5",
+      "feet": "weight shifting from one foot to the other with knee bounces, then stepping side-to-side and hopping",
+      "body": "arms move in rhythm, twisting and reaching out, upper body bending forward on counts 1-2-3-4-5"
+     },
+     {
+      "t": "06:39",
+      "name": "Step variation",
+      "counts": "1-2-3-4-5",
+      "feet": "stepping right forward, left forward, lifting right knee, stepping and squatting",
+      "body": "arms reach forward and sweep out, torso squatting low on count 5"
+     }
+    ],
+    "pattern": "The teacher introduces a basic energetic Sabar step with counts 5-6-7-8, repeats it in sets, and later adds a variation incorporating leg extensions and squats.",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "5-6-7-8 / 1-2-3-4-5",
+    "steps": [
+     {
+      "t": "01:40",
+      "name": "Basic Sabar step",
+      "counts": "1-2-3-4-5",
+      "feet": "Step with right foot, then left, then right, then left, then right",
+      "body": "Arms move in a rhythmic, sweeping motion, torso leans slightly"
+     },
+     {
+      "t": "06:39",
+      "name": "Leg-focused step",
+      "counts": "1-2-3-4-5",
+      "feet": "Step right, step left, cross right over left, lift left knee, squat on right",
+      "body": "Arms extend and retract, torso follows the leg movement"
+     }
+    ],
+    "pattern": "The steps are taught as individual sequences that are repeated multiple times, often with the teacher counting aloud to guide the rhythm.",
+    "cannot_tell": "The exact name of the steps beyond the teacher's description, and the specific musical rhythm.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "ok",
+  "likeness": 0.83,
+  "agree": "same_counts"
+ }
+}

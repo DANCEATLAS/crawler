@@ -1,13 +1,91 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Overly complex syncopation",
+          "Long durations at maximum speed"
+        ],
+        "counts": "1-2, 1-2",
+        "duration_minutes": "3",
+        "game_version": "A 'follow the leader' game where children must mimic the lead dancer's footwork changes signaled by shoulder taps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid lateral movements",
+          "High-impact steps",
+          "Sudden changes in direction"
+        ],
+        "counts": "Simple 1-2, 1-2 counts.",
+        "seated_version": "Perform the shoulder hold while seated, focusing on rhythmic torso sways and heel taps to the 2/4 beat.",
+        "standing_version": "Reduce the tempo and use a chair for balance if needed; focus on small, controlled steps.",
+        "tempo_and_range": "Significantly reduced tempo; limit lateral travel."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands placed on the shoulders of the dancers on either side",
+      "difficulty": "intermediate",
+      "footwork": "Fast, synchronized steps; specific footwork not detailed in sources beyond its 2/4 timing",
+      "formation_and_space": "Line or open circle; can be stationary or move laterally",
+      "hips_and_torso": "Stable, moving in unison with the line",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group connection via shoulder hold",
+      "posture": "Upright, connected to neighbors through the shoulders",
+      "signature_moves": [
+        {
+          "description": "The lead dancer taps the shoulder of the next dancer to signal a change in the step variation.",
+          "name": "Shoulder Tap Signal"
+        }
+      ],
+      "tempo_feel": "Grigoro (fast) and energetic",
+      "what_to_avoid": "Breaking the shoulder-hold connection or falling out of sync with the 2/4 pulse"
+    },
+    "music_profile": {
+      "instruments": [
+        "Bouzouki",
+        "Guitar",
+        "Baglamas"
+      ],
+      "meter": "2/4",
+      "mood_keywords": [
+        "energetic",
+        "driving",
+        "communal",
+        "fast"
+      ],
+      "musical_form": "8-bar phrases with occasional 6-bar insertions",
+      "reference_recordings": [
+        {
+          "artist": "Mikis Theodorakis",
+          "title": "Zorba's Dance"
+        }
+      ],
+      "rhythm_pattern": "Driving 2/4 beat with 8-measure or occasional 6-measure phrases",
+      "sound_description": "A driving, high-tempo 2/4 rhythm led by the sharp, metallic pluck of the bouzouki, creating a sense of accelerating momentum.",
+      "tempo_bpm": "Fast",
+      "vocal_style": "Rebetiko or Laiko style"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Stand in a line or open circle",
+        "Place hands on the shoulders of neighbors",
+        "Execute synchronized steps in 2/4 time",
+        "Follow the lead dancer's shoulder-tap signals for variations"
+      ],
+      "formation": "Line or open circle with shoulder hold",
+      "level_notes": "The fast tempo requires agility, but the basic steps are more accessible than the slow, heavy hasapiko.",
+      "rhythm": "2/4 meter"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "4ce09e772dfc9475015dde8067eb8bf163bb67257b4eb12150a6c56831e825ef",
+  "fingerprint": "fa53f5333c2cb04d97e137015731f478f90d5b3107025bf0cd802fc96902538d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +93,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: How do the shoulder-tap signals vary between different regional groups? Evidence needed: https://es.wikipedia.org/wiki/Hasapiko"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +110,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific 'standard figures' (Grundfiguren) mentioned in the German source? Evidence needed: https://de.wikipedia.org/wiki/Chasapiko"
     ]
   },
   "id": "atlas:hasaposerviko",
@@ -45,8 +122,27 @@
   ],
   "music_options": [],
   "name": "Hasaposerviko",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7610624aed0c43cd",
+      "next_evidence": "https://de.wikipedia.org/wiki/Chasapiko",
+      "question": "What are the specific 'standard figures' (Grundfiguren) mentioned in the German source?",
+      "source": "https://de.wikipedia.org/wiki/Chasapiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide a concrete syllabus for teaching beyond the basic 2/4 pulse."
+    },
+    {
+      "domain": "research",
+      "id": "08c2d60d43a322fc",
+      "next_evidence": "https://es.wikipedia.org/wiki/Hasapiko",
+      "question": "How do the shoulder-tap signals vary between different regional groups?",
+      "source": "https://es.wikipedia.org/wiki/Hasapiko",
+      "status": "candidate_unreviewed",
+      "why_needed": "To understand the improvisational communication system used by lead dancers."
+    }
+  ],
+  "research_file": "research_results/hasaposerviko.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +154,10 @@
   "slug": "hasaposerviko",
   "sources": [
     "https://en.wikipedia.org/wiki/Hasapiko",
-    "http://dancemuseum.eu/Gallery/Hasaposerviko.html"
+    "https://www.wikidata.org/wiki/Q303377",
+    "https://es.wikipedia.org/wiki/Hasapiko",
+    "https://de.wikipedia.org/wiki/Chasapiko"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

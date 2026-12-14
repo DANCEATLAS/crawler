@@ -141,6 +141,17 @@
      "Thank you so much for sharing"
     ],
     "lesson_status": "in_review"
+   },
+   {
+    "youtube_id": "G-lIQvkaiPY",
+    "title": "Adowa dance classes",
+    "channel": "Prince Agyenim Boateng ",
+    "level": "general",
+    "pos": 0,
+    "neg": 0,
+    "ratio": 0.5,
+    "evidence": [],
+    "lesson_status": "candidate"
    }
   ],
   "related_slugs": [
@@ -511,6 +522,99 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "SapRnXh6rxE",
+   "url": "https://www.youtube.com/watch?v=SapRnXh6rxE",
+   "title": "Adowa Tutorial pt3",
+   "channel": "Akosua Finefine TV",
+   "analysed_on": "2026-12-14",
+   "level": "beginner",
+   "language": "en",
+   "counting_scheme": "1-2-3 / king-king-king",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Greeting and introduction to Adowa tutorial pt 2"
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "breakdown",
+     "note": "Demonstrating footwork and body posture"
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Counting and breaking down steps"
+    },
+    {
+     "t": "1:02",
+     "seconds": 62,
+     "segment": "breakdown",
+     "note": "Turning and demonstrating upper body and hand gestures"
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "breakdown",
+     "note": "Repeating footwork breakdown and counting"
+    },
+    {
+     "t": "3:27",
+     "seconds": 207,
+     "segment": "other",
+     "note": "Like, comment, and subscribe outro"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Adowa step",
+     "counts": "1-2-3",
+     "description": "Foot placement and hand gesture coordination"
+    }
+   ],
+   "cues": [
+    "king king king",
+    "one two three"
+   ],
+   "teacher_style": "The instructor demonstrates Adowa steps directly while speaking in Twi and English. She repeats movements with energetic vocal counting and encourages viewers to follow along.",
+   "distinctive_method": "Combining traditional full costume with verbal breakdown and numerical/vocal counting in Twi.",
+   "what_works": [
+    "Clear demonstration of footwork and counts",
+    "Repetition of steps"
+   ],
+   "what_hinders": [
+    "Spoken instructions are in Twi with limited English translation"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Instructor wearing traditional Kente cloth and jewelry speaking to the camera",
+     "viewpoint": "front",
+     "cannot_infer": "exact foot movement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 11,
+     "end_s": 16,
+     "topic": "movement",
+     "observation": "Instructor demonstrating foot positioning on a white floor",
+     "viewpoint": "front",
+     "cannot_infer": "weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -573,6 +677,6 @@
   "polished": true,
   "file": "episodes/adowa.json"
  },
- "fingerprint": "335a70fb1f777dc2",
- "updated": "2026-12-13"
+ "fingerprint": "ee257fe61951ee7d",
+ "updated": "2026-12-14"
 }
