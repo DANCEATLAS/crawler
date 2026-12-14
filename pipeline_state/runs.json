@@ -9586,5 +9586,31 @@
   ],
   "errors": [],
   "version": "v3.3"
+ },
+ {
+  "stage": "research",
+  "started": "2026-12-14T02:59:02Z",
+  "finished": "2026-12-14T03:06:53Z",
+  "counters": {
+   "control_unclear": 1,
+   "control_right": 1,
+   "screen_failed": 1,
+   "screen_unclear": 30,
+   "screen_not_a_dance": 52,
+   "screen_dance": 12,
+   "screen_one_reading": 5,
+   "llm_calls": 194,
+   "llm_failures": 6,
+   "llm_requests": 192,
+   "llm_unanswered": 5
+  },
+  "notes": [
+   "candidates to read before the writer (is it a dance, is it listed already): 100 of 206 unread",
+   "not researched, two readers say it is not a dance: Dev Udhni Ekadashi (a religious festival or holiday); Durga Puja (major Hindu festival); Ganesh Chaturthi (Hindu festival celebrating Ganesha); Holi (major Hindu festival); Kalahandi district (a district in southwestern Odisha, India); Krishna (major deity in Hinduism); Malabar Coast (southwestern region of Indian subcontinent); Marionette (a puppet controlled from above); Murshidabad (a town in West Bengal); Nambudiri (Malayali Brahmin caste); Nataraja (depiction of the deity Shiva); Natya Shastra (Sanskrit treatise on performing arts); Padhar (A Hindu caste in India); Puducherry (union territory) (a union territory of India); Pungi (musical instrument); Punjab, India (a state in northwestern India); Punjabi Qisse (tradition of oral story-telling); Punjabi language (Indo-Aryan language); Puranas (vast genre of Hindu literature); Rabi crop (agricultural crops sown in winter); Radha (Hindu goddess and consort of Krishna); Raga (melodic framework for Indian music); Rajmahal (a subdivisional town in Jharkhand); Ramayana (Hindu smriti epic poem); Rasiya (genre of Indian folk music); and 27 more",
+   "targets: 0 (llm enabled=True)",
+   "model trouble: unusable_answer 5, model_gone 1"
+  ],
+  "errors": [],
+  "version": "v3.3"
  }
 ]

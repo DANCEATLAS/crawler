@@ -24583,11 +24583,11 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:45:38Z",
+   "version": 2,
+   "asked_at": "2026-12-14T02:59:18Z",
    "readings": [],
    "verdict": "failed",
-   "tries": 1
+   "tries": 2
   }
  },
  "dance-forms-of-tamil-nadu": {
@@ -24642,8 +24642,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:45:43Z",
+   "version": 2,
+   "asked_at": "2026-12-14T02:59:20Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -24656,7 +24656,7 @@
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "city in India",
+     "what": "a city in India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -24710,26 +24710,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-27T19:03:41Z",
   "slug": "dev-udhni-ekadashi",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:45:52Z",
+   "version": 2,
+   "asked_at": "2026-12-14T02:59:25Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Dev Udhni Ekadashi",
      "names": [],
-     "what": "a Hindu holy day",
+     "what": "a religious festival or holiday",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Dev Udhni Ekadashi",
+     "names": [],
+     "what": "a festival or holiday",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a religious festival or holiday",
+  "screened_at": "2026-12-14T02:59:29Z"
  },
  "dhol": {
   "name": "Dhol",
@@ -24821,8 +24830,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:46:04Z",
+   "version": 2,
+   "asked_at": "2026-12-14T02:59:29Z",
    "readings": [
     {
      "subject": "dance",
@@ -24831,7 +24840,7 @@
       "Dhunuchi Nritya",
       "Dhunuchi Naach"
      ],
-     "what": "Bengali Hindu traditional dance",
+     "what": "Bengali Hindu traditional devotional dance",
      "model": "gemini-3.1-flash-lite"
     },
     {
@@ -24841,7 +24850,7 @@
       "Dhunuchi Nritya",
       "Dhunuchi Naach"
      ],
-     "what": "Bengali Hindu traditional dance",
+     "what": "a Bengali Hindu traditional dance",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -24901,22 +24910,15 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:46:13Z",
+   "version": 2,
+   "asked_at": "2026-12-14T02:59:34Z",
    "readings": [
-    {
-     "subject": "not_a_dance",
-     "quote": "Durga (; Sanskrit: दुर्गा, lit. 'The Inaccessible One, The Impenetrable One', IAST: Durgā [d̪urɡaː]) is one of the most important deities in Hinduism.",
-     "names": [],
-     "what": "a deity in Hinduism",
-     "model": "gemini-3.1-flash-lite"
-    },
     {
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "a deity in Hinduism",
-     "model": "gemini-3.5-flash-lite"
+     "what": "a major deity in Hinduism",
+     "model": "gemini-3.1-flash-lite"
     }
    ],
    "verdict": "unclear",
@@ -24931,33 +24933,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-27T19:03:41Z",
   "slug": "durga-puja",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:46:17Z",
+   "version": 2,
+   "asked_at": "2026-12-14T02:59:36Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "Durga Puja (ISO: Durgā Pūjā, Assamese pronunciation: [duɹɡäpuzä] , Bengali pronunciation: [d̪uɾɡapud͡ʒa] ), is a major Hindu festival honouring the goddess Durga",
+     "quote": "Durga Puja (ISO: Durgā Pūjā, Assamese pronunciation: [duɹɡäpuzä] , Bengali pronunciation: [d̪uɾɡapud͡ʒa] ), is a major Hindu festival honouring the goddess Durga and commemorating her victory over Mahishasura.",
      "names": [],
      "what": "major Hindu festival",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Durga Puja (ISO: Durgā Pūjā, Assamese pronunciation: [duɹɡäpuzä] , Bengali pronunciation: [d̪uɾɡapud͡ʒa] ), is a major Hindu festival honouring the goddess Durga and commemorating her victory over Mahishasura.",
      "names": [],
-     "what": "major Hindu festival honouring Durga",
+     "what": "A major Hindu festival",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: major Hindu festival",
+  "screened_at": "2026-12-14T02:59:41Z"
  },
  "folk-dance-forms-of-odisha": {
   "name": "Folk dance forms of Odisha",
@@ -24973,8 +24977,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:46:21Z",
+   "version": 2,
+   "asked_at": "2026-12-14T02:59:41Z",
    "readings": [
     {
      "subject": "dance",
@@ -24983,14 +24987,14 @@
       "Laudi Khela",
       "Gauda Nacha"
      ],
-     "what": "A form of dance",
+     "what": "a form of dance",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "not_a_dance",
-     "quote": "Several folk dance forms evolved in different regions of Odisha",
+     "quote": "Several folk dance forms evolved in different regions of Odisha, Odissi and Chhau being some popular forms.",
      "names": [],
-     "what": "Overview of Odisha folk dances",
+     "what": "Overview of folk dances of Odisha",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -25044,33 +25048,38 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-27T19:03:41Z",
   "slug": "ganesh-chaturthi",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:46:30Z",
+   "version": 2,
+   "asked_at": "2026-12-14T02:59:45Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "Ganesh Chaturthi (ISO: Gaṇeśa Caturthī) (transl.  Festival of Ganesha on the Fourth Day), also known as Vinayaka Chavithi (Vināyaka Cavithī), or Vinayagar Chaturthi (Vināyagar Caturthī), is a Hindu festival",
-     "names": [],
+     "quote": "Ganesh Chaturthi (ISO: Gaṇeśa Caturthī) (transl.  Festival of Ganesha on the Fourth Day), also known as Vinayaka Chavithi (Vināyaka Cavithī), or Vinayagar Chaturthi (Vināyagar Caturthī), is a Hindu festival celebrating the arrival of the Hindu deity Ganesha",
+     "names": [
+      "Vinayaka Chavithi",
+      "Vinayagar Chaturthi"
+     ],
      "what": "Hindu festival celebrating Ganesha",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Ganesh Chaturthi (ISO: Gaṇeśa Caturthī) (transl.  Festival of Ganesha on the Fourth Day), also known as Vinayaka Chavithi (Vināyaka Cavithī), or Vinayagar Chaturthi (Vināyagar Caturthī), is a Hindu festival celebrating the arrival of the Hindu deity",
      "names": [],
-     "what": "a Hindu festival",
+     "what": "Hindu festival",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: Hindu festival celebrating Ganesha",
+  "screened_at": "2026-12-14T03:00:00Z"
  },
  "ghungroo": {
   "name": "Ghungroo",
@@ -25124,12 +25133,12 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:46:40Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:00Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "Goa ( GOH-ə; Konkani: [ɡɔ̃j]; Portuguese: [ˈɡoɐ] ) is a state on the southwestern coast of India",
+     "quote": "Goa ( GOH-ə; Konkani: [ɡɔ̃j]; Portuguese: [ˈɡoɐ] ) is a state on the southwestern coast of India within the Konkan region.",
      "names": [],
      "what": "a state in India",
      "model": "gemini-3.1-flash-lite"
@@ -25138,7 +25147,7 @@
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "state on southwestern coast of India",
+     "what": "a state in India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -25388,15 +25397,22 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:47:09Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:06Z",
    "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Gujarat (Gujarati: Gujarāt, pronounced [ˈɡudʒəɾaːt] ) is a state along the western coast of India.",
+     "names": [],
+     "what": "a state in western India",
+     "model": "gemini-3.1-flash-lite"
+    },
     {
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "a state in western India",
-     "model": "gemini-3.1-flash-lite"
+     "what": "a state in India",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
    "verdict": "unclear",
@@ -25417,8 +25433,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:47:11Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:08Z",
    "readings": [
     {
      "subject": "unclear",
@@ -25446,8 +25462,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:47:15Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:11Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -25515,8 +25531,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:47:24Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:16Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -25621,14 +25637,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "holi",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:47:38Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:20Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -25639,15 +25655,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Holi (IPA: ['hoːli:, hoːɭiː]) is a major Hindu festival of colours, love and spring.",
      "names": [],
      "what": "a major Hindu festival",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: major Hindu festival",
+  "screened_at": "2026-12-14T03:00:25Z"
  },
  "isbn-identifier": {
   "name": "ISBN (identifier)",
@@ -25739,8 +25757,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:47:51Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:25Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -25748,9 +25766,16 @@
      "names": [],
      "what": "a landlocked state in India",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [],
+     "what": "A landlocked state in eastern India",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "one_reading",
+   "verdict": "unclear",
    "tries": 1
   }
  },
@@ -25768,8 +25793,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:47:55Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:29Z",
    "readings": [
     {
      "subject": "unclear",
@@ -25797,8 +25822,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:47:57Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:32Z",
    "readings": [
     {
      "subject": "dance",
@@ -25839,8 +25864,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:48:02Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:37Z",
    "readings": [
     {
      "subject": "dance",
@@ -25849,18 +25874,17 @@
       "Kajari",
       "Kajri"
      ],
-     "what": "Folk song and dance form",
+     "what": "folk song and dance form",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "dance",
-     "quote": "Kajari is a folk song and dance form",
+     "quote": "Kajari is a folk song and dance form from Bhojpuri region of Uttar Pradesh and Bihar.",
      "names": [
       "Kajari",
-      "Kajri",
-      "Kajari"
+      "Kajri"
      ],
-     "what": "folk song and dance form",
+     "what": "Folk song and dance form",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -25876,33 +25900,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "kalahandi-district",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:48:06Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:43Z",
    "readings": [
     {
      "subject": "not_a_dance",
      "quote": "Kalahandi district (Odia: Kɔɭāhāṇḍi) is a district in southwestern Odisha, India.",
      "names": [],
-     "what": "a district in southwestern Odisha",
+     "what": "a district in southwestern Odisha, India",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Kalahandi district (Odia: Kɔɭāhāṇḍi) is a district in southwestern Odisha, India.",
      "names": [],
-     "what": "a district in southwestern Odisha",
+     "what": "A district in Odisha, India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a district in southwestern Odisha, India",
+  "screened_at": "2026-12-14T03:00:47Z"
  },
  "kaleshwari-group-of-monuments": {
   "name": "Kaleshwari Group of Monuments",
@@ -25918,26 +25944,19 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:48:10Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:47Z",
    "readings": [
     {
      "subject": "not_a_dance",
      "quote": "The Kaleshwari Group of Monuments (Gujarati: કલેશ્વરી સ્મારક સમુહ), also known as Kaleshwari-Ni Nal (Gujarati: કલેશ્વરીની નાળ), is located near Lavana village",
      "names": [],
-     "what": "group of historical temple ruins",
+     "what": "group of ancient temple ruins",
      "model": "gemini-3.1-flash-lite"
-    },
-    {
-     "subject": "not_a_dance",
-     "quote": "",
-     "names": [],
-     "what": "group of historical monuments in India",
-     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
-   "tries": 0
+   "verdict": "one_reading",
+   "tries": 1
   }
  },
  "kamar-language": {
@@ -25992,8 +26011,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:48:20Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:52Z",
    "readings": [
     {
      "subject": "dance",
@@ -26001,7 +26020,7 @@
      "names": [
       "Kamsale"
      ],
-     "what": "Folk art performed by devotees",
+     "what": "folk art performed by devotees",
      "model": "gemini-3.1-flash-lite"
     },
     {
@@ -26010,7 +26029,7 @@
      "names": [
       "Kamsale"
      ],
-     "what": "Folk art and dance",
+     "what": "folk art performed by devotees",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -26070,31 +26089,30 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:48:27Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:00:56Z",
    "readings": [
     {
      "subject": "dance",
-     "quote": "Kavadi Aattam (Tamil: காவடி ஆட்டம், romanized: kāvaṭi āṭṭam, lit. 'burden dance') is a ceremonial sacrifice and offering practiced by devotees",
+     "quote": "Kavadi Aattam (Tamil: காவடி ஆட்டம், romanized: kāvaṭi āṭṭam, lit. 'burden dance') is a ceremonial sacrifice and offering practiced by devotees during the worship of Murugan",
      "names": [
-      "Kavadi Aattam",
-      "kāvaṭi āṭṭam"
+      "Kavadi Aattam"
      ],
      "what": "ceremonial sacrifice and offering dance",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "dance",
-     "quote": "Kavadi Aattam (Tamil: காவடி ஆட்டம், romanized: kāvaṭi āṭṭam, lit. 'burden dance') is a ceremonial sacrifice and offering practiced by devotees",
+     "quote": "",
      "names": [
       "Kavadi Aattam",
-      "kāvaṭi āṭṭam"
+      "kāvaṣi āṣṣam"
      ],
      "what": "ceremonial sacrifice and offering dance",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "dance",
+   "verdict": "unclear",
    "tries": 0
   }
  },
@@ -26112,8 +26130,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:48:32Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:00Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26126,7 +26144,7 @@
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "a state in southern India",
+     "what": "A state in southern India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -26148,8 +26166,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:48:36Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:04Z",
    "readings": [
     {
      "subject": "dance",
@@ -26157,7 +26175,7 @@
      "names": [
       "Khada Nach"
      ],
-     "what": "a traditional dance",
+     "what": "A traditional folk dance",
      "model": "gemini-3.1-flash-lite"
     }
    ],
@@ -26327,30 +26345,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "krishna",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:48:57Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:24Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "",
-     "names": [
-      "Govinda",
-      "Madhava",
-      "Gopala"
-     ],
+     "quote": "Krishna (; Sanskrit: कृष्ण, lit. 'Black', IAST: Kṛṣṇa Sanskrit: [ˈkr̩ʂɳɐ] )  also known as Govinda, Madhava, Gopala, and other names and titles is a major deity in Hinduism.",
+     "names": [],
      "what": "major deity in Hinduism",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "is a major deity in Hinduism. He is worshipped as the eighth avatar of Vishnu",
+     "names": [],
+     "what": "a major deity in Hinduism",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: major deity in Hinduism",
+  "screened_at": "2026-12-14T03:01:26Z"
  },
  "kullu-district": {
   "name": "Kullu district",
@@ -26366,8 +26389,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:49:00Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:26Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26516,8 +26539,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:49:18Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:30Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26530,7 +26553,7 @@
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "a state in central India",
+     "what": "A state in central India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -26660,14 +26683,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "malabar-coast",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:49:35Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:34Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26678,15 +26701,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "The Malabar Coast (Malayalam: [mɐlɐbaːr]) is the southwestern region of the Indian subcontinent.",
      "names": [],
-     "what": "a region of India",
+     "what": "southwestern region of the Indian subcontinent",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: southwestern region of Indian subcontinent",
+  "screened_at": "2026-12-14T03:01:38Z"
  },
  "malda-west-bengal": {
   "name": "Malda, West Bengal",
@@ -26856,8 +26881,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:49:57Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:38Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26870,7 +26895,7 @@
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "historical region of west-central India",
+     "what": "a historical region of India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -26892,8 +26917,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:50:00Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:42Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26901,17 +26926,10 @@
      "names": [],
      "what": "geographical region in Punjab, India",
      "model": "gemini-3.1-flash-lite"
-    },
-    {
-     "subject": "not_a_dance",
-     "quote": "",
-     "names": [],
-     "what": "geographical region in Punjab, India",
-     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
-   "tries": 0
+   "verdict": "one_reading",
+   "tries": 1
   }
  },
  "manjira": {
@@ -26998,33 +27016,37 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "marionette",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:50:13Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:47Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "A marionette ( MARR-ee-ə-NET; French: marionnette [maʁjɔnɛt] ), or string puppet, is a puppet controlled from above using wires or strings",
-     "names": [],
+     "quote": "A marionette ( MARR-ee-ə-NET; French: marionnette [maʁjɔnɛt] ), or string puppet, is a puppet controlled from above using wires or strings and a controller depending on regional variations.",
+     "names": [
+      "string puppet"
+     ],
      "what": "a puppet controlled from above",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "A marionette ( MARR-ee-ə-NET; French: marionnette [maʁjɔnɛt] ), or string puppet, is a puppet controlled from above using wires or strings and a controller depending on regional variations.",
      "names": [],
-     "what": "a string puppet",
+     "what": "a puppet controlled using wires",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a puppet controlled from above",
+  "screened_at": "2026-12-14T03:01:51Z"
  },
  "meghalaya": {
   "name": "Meghalaya",
@@ -27040,12 +27062,12 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:50:17Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:51Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "Meghalaya (; IAST: Meghālaya lit. \"the abode of clouds\") is a state in northeast India",
+     "quote": "Meghalaya (; IAST: Meghālaya lit. \"the abode of clouds\") is a state in northeast India, with Shillong as its capital city.",
      "names": [],
      "what": "a state in northeast India",
      "model": "gemini-3.1-flash-lite"
@@ -27228,22 +27250,15 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:50:39Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:55Z",
    "readings": [
     {
-     "subject": "not_a_dance",
-     "quote": "THE NAME: Mrityunjaya Vilaasam",
-     "names": [],
-     "what": "The provided text is insufficient.",
-     "model": "gemini-3.1-flash-lite"
-    },
-    {
      "subject": "unclear",
-     "quote": "THE NAME: Mrityunjaya Vilaasam",
+     "quote": "",
      "names": [],
-     "what": "unknown subject",
-     "model": "gemini-3.5-flash-lite"
+     "what": "subject identity is not provided",
+     "model": "gemini-3.1-flash-lite"
     }
    ],
    "verdict": "unclear",
@@ -27258,14 +27273,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "murshidabad",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:50:43Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:01:59Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -27273,11 +27288,20 @@
      "names": [],
      "what": "a town in West Bengal",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Murshidabad (Bengali pronunciation: [murʃidabad]) is a town in the Indian state of West Bengal.",
+     "names": [],
+     "what": "a town in West Bengal, India",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "one_reading",
+   "verdict": "not_a_dance",
    "tries": 1
-  }
+  },
+  "screened_out": "not a dance: a town in West Bengal",
+  "screened_at": "2026-12-14T03:02:03Z"
  },
  "murugan": {
   "name": "Murugan",
@@ -27331,14 +27355,14 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:52:49Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:03Z",
    "readings": [
     {
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "adherents of the religion Islam",
+     "what": "people who are adherents of Islam",
      "model": "gemini-3.1-flash-lite"
     }
    ],
@@ -27414,21 +27438,21 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:52:57Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:06Z",
    "readings": [
     {
      "subject": "not_a_dance",
      "quote": "Nagaland () is a state in the north-eastern region of India.",
      "names": [],
-     "what": "a state in north-eastern India",
+     "what": "a state in Northeast India",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "A state in India",
+     "what": "a state in India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -27482,33 +27506,42 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "nambudiri",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:53:06Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:11Z",
    "readings": [
     {
      "subject": "not_a_dance",
      "quote": "The Nambudiri (Malayalam: [n̪ɐmbuːd̪iɾi, n̪ɐmbuːɾi]), also transliterated as Nampoothiri, Nambūdiri, Namboodiri, Namboothiri, Namboodri, Namboori, and Nampūtiri, are a Malayali Brahmin caste",
-     "names": [],
+     "names": [
+      "Nampoothiri",
+      "Nambūdiri",
+      "Namboodiri",
+      "Namboothiri",
+      "Namboodri",
+      "Namboori"
+     ],
      "what": "Malayali Brahmin caste",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "The Nambudiri (Malayalam: [n̪ɐmbuːd̪iɾi, n̪ɐmbuːɾi]), also transliterated as Nampoothiri, Nambūdiri, Namboodiri, Namboothiri, Namboodri, Namboori, and Nampūtiri, are a Malayali Brahmin caste, native to what is now the state of Kerala, India",
      "names": [],
-     "what": "Malayali Brahmin caste",
+     "what": "a Malayali Brahmin caste",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: Malayali Brahmin caste",
+  "screened_at": "2026-12-14T03:02:16Z"
  },
  "nataraja": {
   "name": "Nataraja",
@@ -27518,33 +27551,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "nataraja",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:53:10Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:16Z",
    "readings": [
     {
      "subject": "not_a_dance",
      "quote": "Nataraja (Sanskrit: नटराज, IAST: Naṭarāja; Tamil: நடராஜர், Naṭarājar), also known as Adalvallan (ஆடல்வல்லான், Ādalvallāṉ), is a depiction of Shiva, one of the main deities in Hinduism, as the divine cosmic dancer.",
      "names": [],
-     "what": "a depiction of the deity Shiva",
+     "what": "depiction of the deity Shiva",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a depiction of Shiva, one of the main deities in Hinduism, as the divine cosmic dancer",
      "names": [],
-     "what": "a depiction of the deity Shiva",
+     "what": "a depiction of the Hindu deity Shiva",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: depiction of the deity Shiva",
+  "screened_at": "2026-12-14T03:02:20Z"
  },
  "natya-shastra": {
   "name": "Natya Shastra",
@@ -27554,14 +27589,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "natya-shastra",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:53:14Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:21Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -27572,15 +27607,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "The Nāṭya Shāstra (Sanskrit: नाट्य शास्त्र, IAST: Nāṭya Śāstra) is a Sanskrit treatise on the performing arts.",
      "names": [],
-     "what": "A Sanskrit treatise on performing arts.",
+     "what": "a Sanskrit treatise on the performing arts",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: Sanskrit treatise on performing arts",
+  "screened_at": "2026-12-14T03:02:25Z"
  },
  "naumati-baaja": {
   "name": "Naumati Baaja",
@@ -27824,8 +27861,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:53:43Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:25Z",
    "readings": [
     {
      "subject": "dance",
@@ -27841,7 +27878,6 @@
      "subject": "dance",
      "quote": "Ougri Hangel or Ougri Hangen is a Meitei cultural ritual song and dance.",
      "names": [
-      "Ougri",
       "Ougri Hangel",
       "Ougri Hangen"
      ],
@@ -27867,8 +27903,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:53:48Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:29Z",
    "readings": [
     {
      "subject": "dance",
@@ -27878,18 +27914,18 @@
       "snake dance",
       "Paampu attam"
      ],
-     "what": "folk dance from Tamil country",
+     "what": "Folk dance from Tamil country",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "dance",
-     "quote": "Pampattam (snake dance) (Tamil:பாம்பாட்டம்) is a folk dance from Tamil country",
+     "quote": "Pampattam (snake dance) (Tamil:பாம்பாட்டம்) is a folk dance from Tamil country, India.",
      "names": [
       "Pampattam",
       "snake dance",
       "Paampu attam"
      ],
-     "what": "Folk dance from Tamil country, India",
+     "what": "folk dance",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -27905,33 +27941,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "padhar",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:53:52Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:33Z",
    "readings": [
     {
      "subject": "not_a_dance",
      "quote": "The Padhar (Sindhi: پڌڙ) are a Hindu caste found in the state of Gujarat in India.",
      "names": [],
-     "what": "a Hindu caste in India",
+     "what": "A Hindu caste in India",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "The Padhar (Sindhi: پڌڙ) are a Hindu caste found in the state of Gujarat in India.",
      "names": [],
-     "what": "A Hindu caste found in Gujarat",
+     "what": "a Hindu caste found in India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: A Hindu caste in India",
+  "screened_at": "2026-12-14T03:02:37Z"
  },
  "paiki": {
   "name": "Paiki",
@@ -27947,29 +27985,29 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:53:56Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:37Z",
    "readings": [
     {
      "subject": "dance",
-     "quote": "Paiki (also known as Painki and Paika) is a Sadani Nagpuri martial folk dance",
+     "quote": "Paiki (also known as Painki and Paika) is a Sadani Nagpuri martial folk dance of the Chotanagpur plateau region of Jharkhand, Chhattisgarh and Odisha.",
      "names": [
       "Paiki",
       "Painki",
       "Paika"
      ],
-     "what": "Sadani Nagpuri martial folk dance",
+     "what": "martial folk dance",
      "model": "gemini-3.1-flash-lite"
     },
     {
      "subject": "dance",
-     "quote": "Paiki (also known as Painki and Paika) is a Sadani Nagpuri martial folk dance of the Chotanagpur plateau region",
+     "quote": "Paiki (also known as Painki and Paika) is a Sadani Nagpuri martial folk dance of the Chotanagpur plateau region of Jharkhand, Chhattisgarh and Odisha.",
      "names": [
       "Paiki",
       "Painki",
       "Paika"
      ],
-     "what": "martial folk dance of Chotanagpur plateau",
+     "what": "martial folk dance",
      "model": "gemini-3.5-flash-lite"
     }
    ],
@@ -28143,14 +28181,14 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:54:17Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:42Z",
    "readings": [
     {
      "subject": "not_a_dance",
      "quote": "",
      "names": [],
-     "what": "a festival or holiday",
+     "what": "festival",
      "model": "gemini-3.1-flash-lite"
     }
    ],
@@ -28204,14 +28242,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "puducherry-union-territory",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 1,
-   "asked_at": "2026-12-14T02:54:25Z",
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:45Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -28222,15 +28260,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Puducherry (also known as Poudouchéry in French or historically as Pondicherry) is a union territory of India",
      "names": [],
-     "what": "A union territory of India",
+     "what": "a union territory of India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a union territory of India",
+  "screened_at": "2026-12-14T03:02:50Z"
  },
  "puli-kali": {
   "name": "Puli Kali",
@@ -28244,7 +28284,35 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "puli-kali",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:50Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Pulikali (Malayalam: പുലിക്കളി, lit. 'dance of the tiger') is a recreational folk art from the state of Keralam, India, performed during Onam, an annual harvest festival.",
+     "names": [
+      "Pulikali",
+      "Pulikkettikali"
+     ],
+     "what": "recreational folk art",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Pulikali (Malayalam: പുലിക്കളി, lit. 'dance of the tiger') is a recreational folk art from the state of Keralam, India, performed during Onam",
+     "names": [
+      "Pulikali",
+      "Pulikkettikali"
+     ],
+     "what": "recreational folk art",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  }
  },
  "pungi": {
   "name": "Pungi",
@@ -28254,11 +28322,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "pungi",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:54Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The pungi, also known as bīn or Murli, is a musical instrument that originates from the Indian subcontinent.",
+     "names": [],
+     "what": "musical instrument",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The pungi, also known as bīn  or Murli, is a musical instrument that originates from the Indian subcontinent.",
+     "names": [],
+     "what": "musical instrument",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: musical instrument",
+  "screened_at": "2026-12-14T03:02:58Z"
  },
  "punjab": {
   "name": "Punjab",
@@ -28272,7 +28364,29 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "punjab",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:02:58Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Punjab ( pun-JAHB; Punjabi: Panjāb, pronounced [pəɲˈd͡ʒaːb] ) is a geographical, ethnolinguistic, and historical region in South Asia",
+     "names": [],
+     "what": "geographical, ethnolinguistic, and historical region",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [],
+     "what": "geographical, ethnolinguistic, and historical region",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  }
  },
  "punjab-india": {
   "name": "Punjab, India",
@@ -28282,11 +28396,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "punjab-india",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:02Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Punjab ( pun-JAHB; Panjabi: pañjāba, pronounced [pəɲˈd͡ʒaːb] ) is a state in northwestern India.",
+     "names": [],
+     "what": "a state in northwestern India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Punjab ( pun-JAHB; Panjabi: pañjāba, pronounced [pəɲˈd͡ʒaːb] ) is a state in northwestern India.",
+     "names": [],
+     "what": "a state in northwestern India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a state in northwestern India",
+  "screened_at": "2026-12-14T03:03:07Z"
  },
  "punjabi-qisse": {
   "name": "Punjabi Qisse",
@@ -28296,11 +28434,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "punjabi-qisse",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:07Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "A Punjabi Qissa (plural: Qisse) is a tradition of Punjabi language oral story-telling that emerged in Punjab region of eastern Pakistan and northwestern India",
+     "names": [],
+     "what": "tradition of oral story-telling",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "A Punjabi Qissa (plural: Qisse) is a tradition of Punjabi language oral story-telling that emerged in Punjab region",
+     "names": [],
+     "what": "Punjabi language oral story-telling tradition",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: tradition of oral story-telling",
+  "screened_at": "2026-12-14T03:03:11Z"
  },
  "punjabi-language": {
   "name": "Punjabi language",
@@ -28310,11 +28472,37 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "punjabi-language",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:12Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Punjabi (sometimes spelled Panjabi) is an Indo-Aryan language belonging to the Indo-Iranian branch of the Indo-European language family.",
+     "names": [
+      "Panjabi"
+     ],
+     "what": "Indo-Aryan language",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Punjabi (sometimes spelled Panjabi) is an Indo-Aryan language belonging to the Indo-Iranian branch of the Indo-European language family.",
+     "names": [],
+     "what": "An Indo-Aryan language",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Indo-Aryan language",
+  "screened_at": "2026-12-14T03:03:15Z"
  },
  "puranas": {
   "name": "Puranas",
@@ -28324,11 +28512,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "puranas",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:15Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Puranas (Sanskrit: पुराण, romanized: Purāṇa, lit. 'Ancients') are a vast genre of Hindu Literature that include a wide range of topics, especially legends and other traditional lore.",
+     "names": [],
+     "what": "vast genre of Hindu literature",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "are a vast genre of Hindu Literature that include",
+     "names": [],
+     "what": "a vast genre of Hindu Literature",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: vast genre of Hindu literature",
+  "screened_at": "2026-12-14T03:03:20Z"
  },
  "rabi-crop": {
   "name": "Rabi crop",
@@ -28338,11 +28550,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rabi-crop",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:20Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Rabi crops or the rabi harvest, also known as winter crops, are agricultural crops that are sown in winter and harvested in the spring in India, Pakistan, and Bangladesh.",
+     "names": [],
+     "what": "agricultural crops sown in winter",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Rabi crops or the rabi harvest, also known as winter crops, are agricultural crops that are sown in winter",
+     "names": [],
+     "what": "Agricultural crops sown in winter",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: agricultural crops sown in winter",
+  "screened_at": "2026-12-14T03:03:24Z"
  },
  "radha": {
   "name": "Radha",
@@ -28352,11 +28588,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "radha",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:24Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Radha (Sanskrit: राधा, IAST: Rādhā), also called Radhika, is a Hindu goddess and the chief consort of the god Krishna.",
+     "names": [],
+     "what": "Hindu goddess and consort of Krishna",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Radha (Sanskrit: राधा, IAST: Rādhā), also called Radhika, is a Hindu goddess and the chief consort of the god Krishna.",
+     "names": [],
+     "what": "a Hindu goddess",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Hindu goddess and consort of Krishna",
+  "screened_at": "2026-12-14T03:03:28Z"
  },
  "raga": {
   "name": "Raga",
@@ -28366,11 +28626,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "raga",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:28Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "A raga ( RAH-gə; IAST: rāga, Sanskrit: [ɾäːɡɐ]; lit. 'colouring', 'tingeing' or 'dyeing') is a melodic framework for improvisation in Indian classical music akin to a melodic mode.",
+     "names": [],
+     "what": "melodic framework for Indian music",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "A raga ( RAH-gə; IAST: rāga, Sanskrit: [ɾäːɡɐ]; lit. 'colouring', 'tingeing' or 'dyeing') is a melodic framework for improvisation in Indian classical music akin to a melodic mode.",
+     "names": [],
+     "what": "Melodic framework for Indian classical music",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: melodic framework for Indian music",
+  "screened_at": "2026-12-14T03:03:33Z"
  },
  "rajasthan": {
   "name": "Rajasthan",
@@ -28384,7 +28668,29 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rajasthan",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:33Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Rajasthan (Hindi: Rājasthāna, pronounced [ɾaːd͡ʒəsˈtʰaːn] ; lit. 'Land of Kings') is a state in northwestern India.",
+     "names": [],
+     "what": "a state in northwestern India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [],
+     "what": "A state in northwestern India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  }
  },
  "rajmahal": {
   "name": "Rajmahal",
@@ -28394,11 +28700,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rajmahal",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:50Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Rajmahal is a subdivisional town and a notified area in Rajmahal subdivision of the Sahebganj district in the Indian state of Jharkhand.",
+     "names": [],
+     "what": "a subdivisional town in Jharkhand",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Rajmahal is a subdivisional town and a notified area in Rajmahal subdivision of the Sahebganj district",
+     "names": [],
+     "what": "a subdivisional town in Jharkhand",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a subdivisional town in Jharkhand",
+  "screened_at": "2026-12-14T03:03:54Z"
  },
  "rajshahi": {
   "name": "Rajshahi",
@@ -28412,7 +28742,29 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rajshahi",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:54Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Rajshahi (Bengali: রাজশাহী, pronounced [radʒ.ʃaɦi] ) is a metropolitan city and a major urban, administrative, commercial and educational centre of Bangladesh.",
+     "names": [],
+     "what": "metropolitan city in Bangladesh",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [],
+     "what": "metropolitan city and administrative centre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  }
  },
  "rama": {
   "name": "Rama",
@@ -28426,7 +28778,32 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rama",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:03:58Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Rama (; Sanskrit: राम, IAST: Rāma, Sanskrit: [ˈraːmɐ] ), also known as Ram, is a major deity in Hinduism, who is worshipped as one of the prominent avatars of Vishnu.",
+     "names": [
+      "Ram",
+      "Sri Rama"
+     ],
+     "what": "major deity in Hinduism",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [],
+     "what": "major deity in Hinduism",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  }
  },
  "ramayana": {
   "name": "Ramayana",
@@ -28436,11 +28813,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "ramayana",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:03Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The Ramayana (; Sanskrit: रामायणम्, romanized: Rāmāyaṇam), is a Hindu smriti epic poem (also described as a Sanskrit epic) from ancient India.",
+     "names": [],
+     "what": "Hindu smriti epic poem",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The Ramayana (; Sanskrit: रामायणम्, romanized: Rāmāyaṇam), is a Hindu smriti epic poem",
+     "names": [],
+     "what": "a Hindu smriti epic poem",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Hindu smriti epic poem",
+  "screened_at": "2026-12-14T03:04:07Z"
  },
  "rasa-lila": {
   "name": "Rasa lila",
@@ -28454,7 +28855,41 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rasa-lila",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:07Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "The Raslila (Sanskrit: रासलीला, romanized: Rāsalīlā), also rendered the Rasalila, Rasleela, Krishna Leela, or the Ras dance, is part of a traditional story described in Hindu texts such as the Bhagavata Purana and Gita Govinda, where Krishna dances with Radha and the gopis of Braj.",
+     "names": [
+      "Raslila",
+      "Rasalila",
+      "Rasleela",
+      "Krishna Leela",
+      "Ras dance"
+     ],
+     "what": "A traditional Hindu dance story",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "The Raslila (Sanskrit: रासलीला, romanized: Rāsalīlā), also rendered the Rasalila, Rasleela, Krishna Leela, or the Ras dance, is part of a traditional story described in Hindu texts such as the Bhagavata Purana and Gita Govinda, where Krishna dances with Radha and the gopis of Braj.",
+     "names": [
+      "Raslila",
+      "Rasalila",
+      "Rasleela",
+      "Krishna Leela",
+      "Ras dance"
+     ],
+     "what": "Traditional story of Krishna dancing",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  }
  },
  "rasiya": {
   "name": "Rasiya",
@@ -28464,11 +28899,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rasiya",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:11Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Rasiya is a popular genre of Indian folk music from the Braj region of Uttar Pradesh.",
+     "names": [],
+     "what": "genre of Indian folk music",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Rasiya is a popular genre of Indian folk music from the Braj region of Uttar Pradesh.",
+     "names": [],
+     "what": "a popular genre of Indian folk music",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: genre of Indian folk music",
+  "screened_at": "2026-12-14T03:04:15Z"
  },
  "raslila": {
   "name": "Raslila",
@@ -28482,7 +28941,41 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "raslila",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:15Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "The Raslila (Sanskrit: रासलीला, romanized: Rāsalīlā), also rendered the Rasalila, Rasleela, Krishna Leela, or the Ras dance, is part of a traditional story described in Hindu texts",
+     "names": [
+      "Raslila",
+      "Rasalila",
+      "Rasleela",
+      "Krishna Leela",
+      "Ras dance"
+     ],
+     "what": "traditional dance of Krishna",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "The Raslila (Sanskrit: रासलीला, romanized: Rāsalīlā), also rendered the Rasalila, Rasleela, Krishna Leela, or the Ras dance, is part of a traditional story described in Hindu texts such as the Bhagavata Purana and Gita Govinda, where Krishna dances with Radha and the gopis of Braj.",
+     "names": [
+      "Raslila",
+      "Rasalila",
+      "Rasleela",
+      "Krishna Leela",
+      "Ras dance"
+     ],
+     "what": "Traditional story where Krishna dances",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  }
  },
  "ravana": {
   "name": "Ravana",
@@ -28496,7 +28989,29 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "ravana",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:20Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Ravana (Sanskrit: रावण, romanized: Rāvaṇa, lit. 'roaring', IPA: [raːʋɐɳɐ]) is the principal antagonist of the ancient Hindu epic Ramayana and its several other versions.",
+     "names": [],
+     "what": "principal antagonist of the Ramayana",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [],
+     "what": "principal antagonist of the Ramayana",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  }
  },
  "s2cid-identifier": {
   "name": "S2CID (identifier)",
@@ -28506,11 +29021,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "s2cid-identifier",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:23Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Semantic Scholar is a research tool for scientific literature.",
+     "names": [],
+     "what": "research tool for scientific literature",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Semantic Scholar is a research tool for scientific literature.",
+     "names": [],
+     "what": "A research tool for scientific literature.",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: research tool for scientific literature",
+  "screened_at": "2026-12-14T03:04:28Z"
  },
  "saang": {
   "name": "Saang",
@@ -28524,7 +29063,37 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "saang",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:28Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Saang, also known as Swang (meaning \"imitation\") or Svang, is a popular folk dance–theatre form and a traditional style of storytelling",
+     "names": [
+      "Saang",
+      "Swang",
+      "Svang"
+     ],
+     "what": "folk dance-theatre form",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Saang, also known as Swang (meaning \"imitation\") or Svang, is a popular folk dance–theatre form and a traditional style of storytelling",
+     "names": [
+      "Saang",
+      "Swang",
+      "Svang"
+     ],
+     "what": "Popular folk dance-theatre form",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  }
  },
  "sambalpuri-culture": {
   "name": "Sambalpuri culture",
@@ -28534,11 +29103,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "sambalpuri-culture",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:32Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Sambalpuri culture refers to the regional culture of the western districts of the Indian state of Odisha.",
+     "names": [],
+     "what": "regional culture of western Odisha",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Sambalpuri culture refers to the regional culture of the western districts of the Indian state of Odisha.",
+     "names": [],
+     "what": "regional culture of western Odisha",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: regional culture of western Odisha",
+  "screened_at": "2026-12-14T03:04:36Z"
  },
  "sambalpuri-language": {
   "name": "Sambalpuri language",
@@ -28552,7 +29145,22 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "sambalpuri-language",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:38Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Sambalpuri (Sambalpuri: [sɔmbɔlɔpuɾi]) is an Indo-Aryan language variety spoken in western Odisha, India.",
+     "names": [],
+     "what": "Indo-Aryan language variety",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "one_reading",
+   "tries": 1
+  }
  },
  "saurashtra-region": {
   "name": "Saurashtra (region)",
@@ -28562,11 +29170,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "saurashtra-region",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:40Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Kathiawar (Gujarati: [kɑʈʰijɑʋɑɽ]), also known as Saurashtra (Gujarati: [sɔɾɑʂʈrə]), is a peninsula in the south-western Gujarat state in India",
+     "names": [],
+     "what": "a peninsula in Gujarat, India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Kathiawar (Gujarati: [kɑʈʰijɑʋɑɽ]), also known as Saurashtra (Gujarati: [sɔɾɑʂʈrə]), is a peninsula in the south-western Gujarat state in India",
+     "names": [],
+     "what": "a peninsula in Gujarat, India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a peninsula in Gujarat, India",
+  "screened_at": "2026-12-14T03:04:44Z"
  },
  "scheduled-castes-and-tribes": {
   "name": "Scheduled castes and tribes",
@@ -28576,11 +29208,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "scheduled-castes-and-tribes",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:45Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The Scheduled Castes (SCs; anusūcit jāti) and Scheduled Tribes (STs; anusūcit janjāti) are officially designated groups of people and among the most disadvantaged socio-economic groups in India.",
+     "names": [],
+     "what": "disadvantaged socio-economic groups in India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The Scheduled Castes (SCs; anusūcit jāti) and Scheduled Tribes (STs; anusūcit janjāti) are officially designated groups of people and among the most disadvantaged socio-economic groups in India.",
+     "names": [],
+     "what": "officially designated groups of people in India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: disadvantaged socio-economic groups in India",
+  "screened_at": "2026-12-14T03:04:49Z"
  },
  "shekhawati": {
   "name": "Shekhawati",
@@ -28590,11 +29246,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "shekhawati",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:49Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Shekhawati is a region in the northern part of the Indian state of Rajasthan, comprising the districts of Sikar, Jhunjhunu, and Churu.",
+     "names": [],
+     "what": "a region in Rajasthan, India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Shekhawati is a region in the northern part of the Indian state of Rajasthan",
+     "names": [],
+     "what": "a region in Rajasthan, India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a region in Rajasthan, India",
+  "screened_at": "2026-12-14T03:04:53Z"
  },
  "shimla-district": {
   "name": "Shimla district",
@@ -28604,11 +29284,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "shimla-district",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:53Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Shimla district, known as Simla district until 1972, is one of the twelve districts of the state of Himachal Pradesh in northern India.",
+     "names": [],
+     "what": "district in Himachal Pradesh, India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Shimla district, known as Simla district until 1972, is one of the twelve districts",
+     "names": [],
+     "what": "district of Himachal Pradesh, India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: district in Himachal Pradesh, India",
+  "screened_at": "2026-12-14T03:04:57Z"
  },
  "shiva": {
   "name": "Shiva",
@@ -28618,11 +29322,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "shiva",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:04:58Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Shiva (; Sanskrit: शिव, IAST: Śiva, lit. 'The Auspicious One'), also known as Mahadeva (; Sanskrit: महादेव, IAST: Mahādevaḥ, [mɐɦaːd̪eːʋɐh], lit. 'The Great God') and Hara, is one of the principal deities of Hinduism.",
+     "names": [],
+     "what": "principal deity of Hinduism",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Shiva (; Sanskrit: शिव, IAST: Śiva, lit. 'The Auspicious One'), also known as Mahadeva (; Sanskrit: महादेव, IAST: Mahādevaḥ, [mɐɦaːd̪eːʋɐh], lit. 'The Great God') and Hara, is one of the principal deities of Hinduism.",
+     "names": [],
+     "what": "a principal deity of Hinduism",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: principal deity of Hinduism",
+  "screened_at": "2026-12-14T03:05:01Z"
  },
  "shravana": {
   "name": "Shravana",
@@ -28632,11 +29360,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "shravana",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:01Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Shravana (Devanagari: श्रवण), also known as Thiruvonam in Tamil and Malayalam (Tamil: திருவோணம், Malayalam: തിരുവോണം), is the 22nd nakshatra or lunar mansion as used in Hindu astronomy, Hindu calendar and Hindu astrology.",
+     "names": [],
+     "what": "a lunar mansion in Hindu astronomy",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "is the 22nd nakshatra or lunar mansion as used in Hindu astronomy, Hindu calendar and Hindu astrology.",
+     "names": [],
+     "what": "a lunar mansion in Hindu astronomy",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a lunar mansion in Hindu astronomy",
+  "screened_at": "2026-12-14T03:05:06Z"
  },
  "sikhs": {
   "name": "Sikhs",
@@ -28650,7 +29402,22 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "sikhs",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:06Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Sikhs (Gurmukhi: ਸਿੱਖ, romanized: Sikkh, Punjabi pronunciation: [sɪkkʰ]) are followers of Sikhism, a religion that originated in the late 15th century",
+     "names": [],
+     "what": "followers of the religion Sikhism",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "one_reading",
+   "tries": 1
+  }
  },
  "sikkim": {
   "name": "Sikkim",
@@ -28664,7 +29431,29 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "sikkim",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:10Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Sikkim ( SIK-im; Nepali: [ˈsikːim]) is a state in northeast India.",
+     "names": [],
+     "what": "a state in northeast India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [],
+     "what": "a state in northeast India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  }
  },
  "silambu": {
   "name": "Silambu",
@@ -28678,7 +29467,22 @@
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "silambu",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:14Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Silambu (Tamil: சிலம்பு; Malayalam: ചിലമ്പ് /cil’əmpɨ̆/), or Gaggara (Tulu: ಗಗ್ಗರ), is an anklet worn and used in a variety of contexts on the Indian subcontinent.",
+     "names": [],
+     "what": "an anklet worn in various contexts",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "one_reading",
+   "tries": 1
+  }
  },
  "sirmaur-district": {
   "name": "Sirmaur district",
@@ -28688,11 +29492,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "sirmaur-district",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:18Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Sirmaur district is the southernmost district in the Himalayan state of Himachal Pradesh, India.",
+     "names": [],
+     "what": "A district in Himachal Pradesh",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Sirmaur district is the southernmost district in the Himalayan state of Himachal Pradesh, India.",
+     "names": [],
+     "what": "district in Himachal Pradesh",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: A district in Himachal Pradesh",
+  "screened_at": "2026-12-14T03:05:23Z"
  },
  "snake-charming": {
   "name": "Snake charming",
@@ -28702,11 +29530,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "snake-charming",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:23Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Snake charming is the practice of appearing to hypnotize a snake (often a cobra) by playing and waving around an instrument called a pungi.",
+     "names": [],
+     "what": "a traditional street performance practice",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Snake charming is the practice of appearing to hypnotize a snake",
+     "names": [],
+     "what": "practice of appearing to hypnotize snakes",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a traditional street performance practice",
+  "screened_at": "2026-12-14T03:05:26Z"
  },
  "south-malabar": {
   "name": "South Malabar",
@@ -28716,11 +29568,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "south-malabar",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:27Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "South Malabar refers to a geographical area of the southwestern coast of India covering some parts of the present-day Kerala state.",
+     "names": [],
+     "what": "geographical area of southwestern India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "South Malabar refers to a geographical area of the southwestern coast of India covering some parts of the present-day Kerala state.",
+     "names": [],
+     "what": "a geographical area of India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: geographical area of southwestern India",
+  "screened_at": "2026-12-14T03:05:31Z"
  },
  "srinatha": {
   "name": "Srinatha",
@@ -28730,11 +29606,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "srinatha",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:31Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Srinatha (c. 1355-1360 – 1441) was a well-known 15th-century Telugu poet who popularised the Prabandha style of composition.",
+     "names": [],
+     "what": "15th-century Telugu poet",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Srinatha (c. 1355-1360 – 1441) was a well-known 15th-century Telugu poet who popularised the Prabandha style of composition.",
+     "names": [],
+     "what": "a 15th-century Telugu poet",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: 15th-century Telugu poet",
+  "screened_at": "2026-12-14T03:05:35Z"
  },
  "tamil-nadu": {
   "name": "Tamil Nadu",
@@ -28744,11 +29644,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "tamil-nadu",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:35Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Tamil Nadu is the southernmost state of India.",
+     "names": [],
+     "what": "Indian state",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Tamil Nadu is the southernmost state of India.",
+     "names": [],
+     "what": "The southernmost state of India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Indian state",
+  "screened_at": "2026-12-14T03:05:39Z"
  },
  "tamil-calendar": {
   "name": "Tamil calendar",
@@ -28758,11 +29682,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "tamil-calendar",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:39Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The Tamil calendar is a sidereal solar calendar used by the Tamil people.",
+     "names": [],
+     "what": "a sidereal solar calendar",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The Tamil calendar is a sidereal solar calendar used by the Tamil people.",
+     "names": [],
+     "what": "A sidereal solar calendar",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a sidereal solar calendar",
+  "screened_at": "2026-12-14T03:05:43Z"
  },
  "tamils": {
   "name": "Tamils",
@@ -28772,11 +29720,37 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "tamils",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:44Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The Tamils ( TAM-ilz, TAH-milz), also known by their demonym Tamilar, are a Dravidian ethnic group who natively speak the Tamil language",
+     "names": [
+      "Tamilar"
+     ],
+     "what": "Dravidian ethnic group",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The Tamils ( TAM-ilz, TAH-milz), also known by their demonym Tamilar, are a Dravidian ethnic group",
+     "names": [],
+     "what": "a Dravidian ethnic group",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Dravidian ethnic group",
+  "screened_at": "2026-12-14T03:05:48Z"
  },
  "taylor-francis": {
   "name": "Taylor & Francis",
@@ -28786,11 +29760,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "taylor-francis",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:48Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Taylor & Francis Group is a British company that publishes books and academic journals.",
+     "names": [],
+     "what": "British academic publishing company",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Taylor & Francis Group is a British company that publishes books and academic journals.",
+     "names": [],
+     "what": "British publishing company",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: British academic publishing company",
+  "screened_at": "2026-12-14T03:05:52Z"
  },
  "teej": {
   "name": "Teej",
@@ -28800,11 +29798,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "teej",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:52Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Teej (Sanskrit: तीज, meaning \"third\") is a collective term for three Hindu festivals dedicated to the goddess Parvati and her consort Shiva.",
+     "names": [],
+     "what": "collective term for three Hindu festivals",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Teej (Sanskrit: तीज, meaning \"third\") is a collective term for three Hindu festivals dedicated to the goddess Parvati and her consort Shiva.",
+     "names": [],
+     "what": "three Hindu festivals",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: collective term for three Hindu festivals",
+  "screened_at": "2026-12-14T03:05:56Z"
  },
  "telangana": {
   "name": "Telangana",
@@ -28814,11 +29836,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "telangana",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:05:56Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Telangana is a state in southern India on the Deccan Plateau bordering Maharashtra and Chhattisgarh to the north and Andhra Pradesh and Karnataka to the south.",
+     "names": [],
+     "what": "a state in southern India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Telangana is a state in southern India on the Deccan Plateau bordering Maharashtra and Chhattisgarh to the north",
+     "names": [],
+     "what": "state in southern India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a state in southern India",
+  "screened_at": "2026-12-14T03:06:00Z"
  },
  "the-caravan": {
   "name": "The Caravan",
@@ -28828,11 +29874,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "the-caravan",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:00Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The Caravan is an Indian English-language, long-form narrative journalism magazine covering politics and culture.",
+     "names": [],
+     "what": "Indian narrative journalism magazine",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The Caravan is an Indian English-language, long-form narrative journalism magazine covering politics and culture.",
+     "names": [],
+     "what": "an Indian journalism magazine",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Indian narrative journalism magazine",
+  "screened_at": "2026-12-14T03:06:04Z"
  },
  "the-daily-star-bangladesh": {
   "name": "The Daily Star (Bangladesh)",
@@ -28842,11 +29912,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "the-daily-star-bangladesh",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:04Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The Daily Star is a Bangladeshi English-language daily newspaper. It is by far the largest circulating English-language newspaper in the country.",
+     "names": [],
+     "what": "Bangladeshi English-language daily newspaper",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The Daily Star is a Bangladeshi English-language daily newspaper.",
+     "names": [],
+     "what": "Bangladeshi English-language daily newspaper",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Bangladeshi English-language daily newspaper",
+  "screened_at": "2026-12-14T03:06:09Z"
  },
  "the-hindu": {
   "name": "The Hindu",
@@ -28856,11 +29950,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "the-hindu",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:09Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The Hindu is an Indian English-language daily newspaper owned by The Hindu Group, headquartered in Chennai, Tamil Nadu.",
+     "names": [],
+     "what": "Indian English-language daily newspaper",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The Hindu is an Indian English-language daily newspaper owned by The Hindu Group",
+     "names": [],
+     "what": "An Indian English-language daily newspaper",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Indian English-language daily newspaper",
+  "screened_at": "2026-12-14T03:06:12Z"
  },
  "tippani": {
   "name": "Tippani",
@@ -28874,7 +29992,33 @@
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "tippani",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:13Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Tippani is a form of folk dance which originates from the Veraval and Chorwad region of Saurashtra in Gujarat, India.",
+     "names": [
+      "Tippani"
+     ],
+     "what": "folk dance from Gujarat, India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Tippani is a form of folk dance which originates from the Veraval and Chorwad region of Saurashtra in Gujarat, India.",
+     "names": [
+      "Tippani"
+     ],
+     "what": "Folk dance of Gujarat, India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  }
  },
  "tripura": {
   "name": "Tripura",
@@ -28884,11 +30028,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "tripura",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:17Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Tripura () is a state in northeastern India. The third-smallest state in the country, it covers 10,491 km2 (4,051 sq mi); and the seventh-least populous state with a population of 3.67 million.",
+     "names": [],
+     "what": "a state in northeastern India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Tripura () is a state in northeastern India.",
+     "names": [],
+     "what": "A state in northeastern India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a state in northeastern India",
+  "screened_at": "2026-12-14T03:06:21Z"
  },
  "unesco": {
   "name": "UNESCO",
@@ -28898,11 +30066,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "unesco",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:21Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The United Nations Educational, Scientific and Cultural Organization (UNESCO ) is a specialized agency of the United Nations (UN) with the aim of promoting world peace and security through international cooperation in education, arts, sciences and culture.",
+     "names": [],
+     "what": "United Nations specialized agency",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The United Nations Educational, Scientific and Cultural Organization (UNESCO ) is a specialized agency of the United Nations (UN)",
+     "names": [],
+     "what": "Specialized agency of the United Nations",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: United Nations specialized agency",
+  "screened_at": "2026-12-14T03:06:25Z"
  },
  "unesco-intangible-cultural-heritage-lists": {
   "name": "UNESCO Intangible Cultural Heritage Lists",
@@ -28912,11 +30104,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "unesco-intangible-cultural-heritage-lists",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:26Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The United Nations Educational, Scientific and Cultural Organization (UNESCO) established its Lists of Intangible Cultural Heritage with the aim of ensuring better protection of important intangible cultural heritages worldwide and the awareness of their significance.",
+     "names": [],
+     "what": "UNESCO intangible cultural heritage lists",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The United Nations Educational, Scientific and Cultural Organization (UNESCO) established its Lists of Intangible Cultural Heritage",
+     "names": [],
+     "what": "UNESCO heritage lists programme",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: UNESCO intangible cultural heritage lists",
+  "screened_at": "2026-12-14T03:06:30Z"
  },
  "university-of-hawaii-press": {
   "name": "University of Hawaii Press",
@@ -28926,11 +30142,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "university-of-hawaii-press",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:30Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The University of Hawaiʻi Press is a university press that is part of the University of Hawaiʻi.",
+     "names": [],
+     "what": "a university press",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "The University of Hawaiʻi Press is a university press that is part of the University of Hawaiʻi.",
+     "names": [],
+     "what": "a university press",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a university press",
+  "screened_at": "2026-12-14T03:06:34Z"
  },
  "uttar-pradesh": {
   "name": "Uttar Pradesh",
@@ -28944,7 +30184,29 @@
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "uttar-pradesh",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:34Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Uttar Pradesh (UTT-ər prə-DESH, abbr. UP; Hindi: Uttar Pradēś, pronounced [ˈʊt̪ːəɾ pɾə.ˈdeːɕ] , lit. 'Northern Province') is a state located in the northern part of India.",
+     "names": [],
+     "what": "a state in northern India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [],
+     "what": "state located in northern India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  }
  },
  "uttarakhand": {
   "name": "Uttarakhand",
@@ -28954,11 +30216,39 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "uttarakhand",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:38Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Uttarakhand (Hindi: Uttarākhaṇḍ, pronounced [ˈʊt̪ːəɾaːkʰəɳɖ], lit. 'Northern Land'), also known as Uttaranchal (English: ; the official name until 2007), is a state in northern India",
+     "names": [
+      "Uttaranchal"
+     ],
+     "what": "a state in northern India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Uttarakhand (Hindi: Uttarākhaṇḍ, pronounced [ˈʊt̪ːəɾaːkʰəɳɖ], lit. 'Northern Land'), also known as Uttaranchal (English: ; the official name until 2007), is a state in northern India",
+     "names": [
+      "Uttaranchal"
+     ],
+     "what": "A state in northern India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a state in northern India",
+  "screened_at": "2026-12-14T03:06:42Z"
  },
  "vijayadashami": {
   "name": "Vijayadashami",
@@ -28972,7 +30262,22 @@
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "vijayadashami",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:42Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [],
+     "what": "major Hindu festival",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  }
  },
  "vrata": {
   "name": "Vrata",
@@ -28982,11 +30287,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "vrata",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:45Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Vrata is a Sanskrit term meaning \"vow, resolve, devotion\". It refers to religious observances like fasting and pilgrimage (Tirtha) in Indian religions, like Hinduism and Jainism.",
+     "names": [],
+     "what": "Sanskrit term for religious observances",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Vrata is a Sanskrit term meaning \"vow, resolve, devotion\". It refers to religious observances like fasting and pilgrimage (Tirtha) in Indian religions",
+     "names": [],
+     "what": "Sanskrit term for religious observance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Sanskrit term for religious observances",
+  "screened_at": "2026-12-14T03:06:49Z"
  },
  "wajle-ki-bara": {
   "name": "Wajle Ki Bara",
@@ -29000,7 +30329,25 @@
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "wajle-ki-bara",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 2,
+   "asked_at": "2026-12-14T03:06:49Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "",
+     "names": [
+      "Vajle Ki Bara",
+      "Mala Jau Dya Na Ghari"
+     ],
+     "what": "Marathi-language song",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  }
  },
  "wattal": {
   "name": "Wattal",
