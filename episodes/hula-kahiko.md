@@ -1,6 +1,6 @@
 # Hula kahiko — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 10.0 · 10/10 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -123,9 +123,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (5): https://en.wikipedia.org/wiki/Hula; https://www.wikidata.org/wiki/Q866636; https://es.wikipedia.org/wiki/Hula_(danza); https://fr.wikipedia.org/wiki/Hula; https://pt.wikipedia.org/wiki/Hula

@@ -1,6 +1,6 @@
 # modern dance in the United States — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a hero video; licensed images (3 needed); licensed reference footage
 
@@ -125,7 +125,7 @@ NARRATION: Step 1: Natural walking and skipping (Duncan style)
 NARRATION: Step 2: Torso contraction and release (Graham style)
 NARRATION: Footwork from the sources: Often performed barefoot; involves parallel positions rather than the turned-out positions of ballet.
 NARRATION: Drill: Breath-initiated arm swings
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
@@ -198,7 +198,7 @@ NEEDS: tempo
 NARRATION: Step 1: Articulated pelvis movements
 NARRATION: Step 2: Large dramatic leaps (Primus style)
 NARRATION: Drill: Fall and recovery sequences
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
@@ -272,7 +272,7 @@ NEEDS: tempo
 NARRATION: Step 1: Articulated pelvis movements
 NARRATION: Step 2: Large dramatic leaps (Primus style)
 NARRATION: Drill: Polyrhythmic limb isolations
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: count the Variable bar out loud, then in pairs of bars · repetitions: 3
@@ -341,9 +341,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 19 tutorial(s) of the stage-contemporary family studied · videos studied: 19
+Source: 22 tutorial(s) of the stage-contemporary family studied · videos studied: 22
 Counting: count the Variable bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
+Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; satu dua tiga empat lima enam tujuh lapan; keep your feet pointed
 
 Sources (2): https://en.wikipedia.org/wiki/Modern_dance_in_the_United_States; https://www.wikidata.org/wiki/Q6888966

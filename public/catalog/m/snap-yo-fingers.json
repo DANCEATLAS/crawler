@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 4,
-  "missing": 25
+  "one_witness": 7,
+  "missing": 22
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,7 +45,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Yuki Shundo, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -54,7 +60,48 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Step 1",
+     "counts": "5-6-7-8",
+     "teacher": "Yuki Shundo",
+     "lesson": "rjMd-Cxl0tk"
+    },
+    {
+     "step": "Step 2",
+     "counts": "1-2-3-4",
+     "teacher": "Yuki Shundo",
+     "lesson": "rjMd-Cxl0tk"
+    },
+    {
+     "step": "Step 3",
+     "counts": "1-2-3-4",
+     "teacher": "Yuki Shundo",
+     "lesson": "rjMd-Cxl0tk"
+    },
+    {
+     "step": "Step 4",
+     "counts": "1-2-3",
+     "teacher": "Yuki Shundo",
+     "lesson": "rjMd-Cxl0tk"
+    },
+    {
+     "step": "Step 5",
+     "counts": "1-2",
+     "teacher": "Yuki Shundo",
+     "lesson": "rjMd-Cxl0tk"
+    },
+    {
+     "step": "Step 6",
+     "counts": "1-2",
+     "teacher": "Yuki Shundo",
+     "lesson": "rjMd-Cxl0tk"
+    }
+   ],
+   "witnesses": [
+    "the teacher Yuki Shundo, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -117,7 +164,28 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Everything together",
+     "teachers": 1
+    },
+    {
+     "call": "I'm your mirror",
+     "teachers": 1
+    },
+    {
+     "call": "Let's go",
+     "teachers": 1
+    },
+    {
+     "call": "Snap your fingers",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -141,5 +209,5 @@
   "the_tradition_is_named": "United States, North America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-15"
 }

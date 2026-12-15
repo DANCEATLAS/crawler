@@ -1,6 +1,6 @@
 {
  "contract": "da_manifest_v1",
- "generated_at": "2026-12-14T03:40:19Z",
+ "generated_at": "2026-12-15T05:40:22Z",
  "library": "Dance Atlas",
  "what_this_is": "The whole Dance Atlas library, readable by a website or by any agent. Start here, read the rules, then index.json, then one file per dance.",
  "base": "https://raw.githubusercontent.com/DANCEATLAS/crawler/main/public/catalog/",
@@ -19,31 +19,31 @@
    "file": "manifest.json",
    "contract": "da_manifest_v1",
    "holds": "where to start: every file, its contract and the standing rules",
-   "bytes": 11022
+   "bytes": 11025
   },
   {
    "file": "index.json",
    "contract": "da_index_v1",
    "holds": "every dance in a few fields, with the address and fingerprint of its own file",
-   "bytes": 908168
+   "bytes": 920177
   },
   {
    "file": "bdf_teaching_system.json",
    "contract": "da_bdf_teaching_v1",
    "holds": "how to teach anyone to dance: the teaching DNA, how to adjust, the mentor, what to remember about a learner, with the evidence",
-   "bytes": 820354
+   "bytes": 839100
   },
   {
    "file": "active_ready.json",
    "contract": "da_active_ready_v1",
    "holds": "the starting line: which dances have everything a teaching service needs",
-   "bytes": 5849
+   "bytes": 5972
   },
   {
    "file": "machine.json",
    "contract": "da_machine_v1",
    "holds": "how the machine is doing: the last nights, the pace, what holds pages back",
-   "bytes": 16766
+   "bytes": 16839
   },
   {
    "file": "site.json",
@@ -61,13 +61,13 @@
    "file": "research.json",
    "contract": "da_research_v1",
    "holds": "the mentor's reading list: every research topic and where it stands, what was found with its checked quotes, the papers of the open search",
-   "bytes": 378293
+   "bytes": 390236
   },
   {
    "file": "mentor_brief.json",
    "contract": "da_mentor_brief_v1",
    "holds": "the mentor in a few thousand words, sized for an agent's context: the default behaviour, the six moments, what to do when it is hard",
-   "bytes": 21320
+   "bytes": 21476
   },
   {
    "file": "bundles.json",
@@ -121,13 +121,25 @@
    "file": "checklist.json",
    "contract": "da_checklist_v1",
    "holds": "the checklist: every element BDF and Dance Atlas depend on, as one tree of lines with their state; the product as the owner defined it and what each of its four parts rests on; the conditions of the launch gate; the ties between lines (those that hold with what made them hold, those that do not fit, the open ones); the questions nobody has answered; the forecasts; what exists and has no line; an AI asked for a status reads this first, all of it",
-   "bytes": 441351
+   "bytes": 567946
   },
   {
    "file": "watch.json",
    "contract": "da_watch_v1",
    "holds": "the watch: one question a night about the world outside the library (glasses, assistants, makers of motion and of music, children and the law, rights in a dance, funders, the market, why people stay), asked of a free model that searches the web; each reading is one model's reading with the addresses it found it at, read by no session: a lead, never a fact",
    "bytes": 11235
+  },
+  {
+   "file": "returns.json",
+   "contract": "da_returns_v1",
+   "holds": "what each automation gave back for what it spent, by rule from the machine's own records every night: one sentence a stage and a mark on the stages that ran without error and gave little (the writer's new candidates that were not dances, lessons found and not watched, dances asked for a film with the same search, recordings gathered and read by nothing); the mark says where to look and is not a measure of quality",
+   "bytes": 6565
+  },
+  {
+   "file": "craft.json",
+   "contract": "da_craft_v1",
+   "holds": "the craft of teaching movement: what movement directors and movement coaches say about how movement is taught, read from their talks (the owner, 30 November and 14 December 2026): each move is what one talk says at the minute given, in a reader's own words, confirmed against the video by a second model; by kind (an image or a cue, where a movement starts, what is exact and what is free, what makes it mechanical, the reason, the order of work); the people of the craft; what nothing reads. Nothing in it is joined across talks into a rule",
+   "bytes": 21555
   },
   {
    "file": "near.json",
@@ -144,26 +156,26 @@
    "file": "episodes.json",
    "contract": "dw_episodes_v1",
    "holds": "draft scripts per dance (a presentation asset, not proof of readiness)",
-   "bytes": 311831
+   "bytes": 319659
   },
   {
    "file": "dances.app.json",
    "contract": "dw_app_v1",
    "holds": "the older single file the website loaded before the index; kept for compatibility",
-   "bytes": 10003580
+   "bytes": 10190429
   },
   {
    "file": "profiles_v2.json",
    "contract": "dw_profiles_v2",
    "holds": "the older single file of deep profiles; the same content is in d/<slug>.json",
-   "bytes": 12928139
+   "bytes": 13288757
   }
  ],
  "dance_file": {
   "pattern": "d/{slug}.json",
   "contract": "da_dance_v1",
-  "count": 1619,
-  "bytes": 27327344,
+  "count": 1636,
+  "bytes": 28118790,
   "sections": {
    "card": "identity and the short story: names, places, era, family, hero video, pictures, sources",
    "profile": "the deep profile of a published dance: story sections, music, movement, connections, footage, checked claims",
@@ -176,17 +188,17 @@
   "changes": "A dance file carries no clock. Compare the fingerprint in index.json (fp) with the one you kept and fetch only what moved."
  },
  "counts": {
-  "listed": 1619,
-  "researched": 1282,
-  "published": 1125,
-  "active_ready": 182,
-  "one_short": 178,
-  "two_short": 102,
-  "three_to_five_short": 211,
-  "story_ready_teaching_withheld": 138,
-  "lessons_studied": 783,
-  "performances_observed": 834,
-  "in_the_door": 1619
+  "listed": 1636,
+  "researched": 1313,
+  "published": 1153,
+  "active_ready": 186,
+  "one_short": 191,
+  "two_short": 111,
+  "three_to_five_short": 221,
+  "story_ready_teaching_withheld": 141,
+  "lessons_studied": 829,
+  "performances_observed": 884,
+  "in_the_door": 1636
  },
  "teaching": {
   "file": "bdf_teaching_system.json",
@@ -199,7 +211,7 @@
   ]
  },
  "whole_library": {
-  "bytes_behind_this_door": 56352891,
+  "bytes_behind_this_door": 57897400,
   "copy": "A dated copy of the whole repository is published every month: https://github.com/DANCEATLAS/crawler/releases",
   "note": "Small enough to keep on a phone or to load into an agent that works without a connection."
  },

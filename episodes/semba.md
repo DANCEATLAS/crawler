@@ -1,8 +1,8 @@
 # Semba — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Angolan dance bearer rooted in social party traditions.
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Partner embrace with the man's hand on the woman's waist
 NARRATION: Rapid forward and lateral walking steps for the woman
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-together.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -108,7 +108,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-together. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: syncopated percussion patterns anchored by dikanza and guitar.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -124,7 +124,7 @@ NARRATION: Drill: Posture and hold alignment
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-together · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Playful leading steps and caprioles executed by the man
@@ -132,7 +132,7 @@ NARRATION: Step 4: The umbigada belly-contact movement
 NARRATION: Drill: Basic weight transfer to rhythm
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-together · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,14 +143,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: staggering feet when bringing them together
+NARRATION: Teachers of this dance warn against: having space between the feet
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-together.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -181,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-together. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: syncopated percussion patterns anchored by dikanza and guitar.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +197,7 @@ NARRATION: Drill: Woman's rapid walking footwork
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-together · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Playful leading steps and caprioles executed by the man
@@ -207,7 +208,7 @@ NARRATION: Drill: Man's playful steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-together · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -218,14 +219,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: staggering feet when bringing them together
+NARRATION: Teachers of this dance warn against: having space between the feet
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-together.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open social dance floor where couples navigate dynamically
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -256,7 +258,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-together. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: syncopated percussion patterns anchored by dikanza and guitar.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,7 +273,7 @@ NARRATION: Drill: Timing the close-pull belly touch
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-together · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Umbigada: The man pulls his partner close by the waist until their bellies touch.
@@ -280,7 +282,7 @@ NARRATION: Drill: Improvisation with percussive breaks
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-together · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -291,14 +293,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: staggering feet when bringing them together
+NARRATION: Teachers of this dance warn against: having space between the feet
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated upper-body and arm framing version focusing on rhythm and shoulder gestures · For children: A playful rhythm-following partner game focusing on quick steps and responsive movement (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-together.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Open social dance floor where couples navigate dynamically
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -337,9 +340,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
+Counting: 1-2-together
 Demonstration: views used by most teachers: front, side; tempo progression: slow → full
-Cues: feet together is marca; weight 50-50; feet flat on the ground
+Cues: feet together is marca; weight 50-50; feet flat on the ground; side side; rock and rock; balanceo; one two together
+Common mistakes the studied teachers name: staggering feet when bringing them together; having space between the feet
 
 Sources (6): https://en.wikipedia.org/wiki/Semba; https://www.wikidata.org/wiki/Q1470503; https://pt.wikipedia.org/wiki/Semba; https://es.wikipedia.org/wiki/Semba; https://fr.wikipedia.org/wiki/Semba_(musique); https://ich.unesco.org/en/RL/02420

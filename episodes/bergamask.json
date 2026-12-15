@@ -2,7 +2,7 @@
  "slug": "bergamask",
  "name": "Bergamask",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:06Z",
+ "built_at": "2026-12-15T05:37:37Z",
  "researched_at": "2026-11-18T21:03:20Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Bergamask. 16th-19th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (qiCBXpp-Xcs)",
      "Title card: Bergamask · Italy · 16th-19th century"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Circular progression."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (qiCBXpp-Xcs)",
      "Captions name each signature move as it appears"
     ],
     "music": "diegetic (the video's own sound), underscore under narration"
@@ -717,7 +717,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "qiCBXpp-Xcs",
+   "checked_by_vision_model": false,
+   "title": "Marco Uccellini | Aria sopra la Bergamasca"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -772,8 +776,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -782,18 +786,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -811,7 +815,7 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -828,6 +832,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "d7ac093bac04645315b5bf4732dfed9651b638e7ba827d2b280ad8848b21bfbf",
- "hero_checked": null
+ "input_fingerprint": "f517d8965508e347cdfc4922e950db0647ffe3b7b641cacec918cc04b4f636ac",
+ "hero_checked": "fail"
 }

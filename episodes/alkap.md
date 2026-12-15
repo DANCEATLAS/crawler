@@ -1,8 +1,8 @@
 # Alkap — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.15 · 9/9 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.15 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An experienced folk theatre practitioner from the Murshidabad-Rajshahi borderlands with deep knowledge of village performance structures.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Satire and Song in the Bengal Dust
 NARRATION: This is Alkap.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (mP3mXs15AOM)
 ON SCREEN: Title card: Alkap · India and Bangladesh · not described in sources
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Kaap.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (mP3mXs15AOM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Troupe of 10 to 12 artists presenting in an arena setting.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -280,7 +280,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'mP3mXs15AOM', 'checked_by_vision_model': True, 'title': 'Folk Dance of Alkap Gaan | ALIM RAZI | EP 50'}
 Images: 3 licensed — Jonoikobangali / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Wikimedia Commons / Public domain (Public domain); Ami.bangali / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:The Alkap Story.webm — https://upload.wikimedia.org/wikipedia/commons/6/62/The_Alkap_Story.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original; On Alkap, a Folk Form from Bengal (Vol. I) — https://archive.org/details/dni.ncaa.NSS-ACC_12141_VC_241_NSS_DIGN_45-VHS; On Alkap, a Folk Form from Bengal (Vol. II) — https://archive.org/details/dni.ncaa.NSS-ACC_12142_VC_242_NSS_DIGN_46-VHS
 Motifs: The open rural village arena, The sarkar directing the semicircle of performers, Exaggerated theatrical caricatures and comic mimicry
@@ -290,9 +290,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (3): https://en.wikipedia.org/wiki/Alkap; https://www.wikidata.org/wiki/Q4727672; https://es.wikipedia.org/wiki/Alkap

@@ -1,0 +1,120 @@
+{
+ "slug": "angama",
+ "qc_at": "2026-12-15T04:40:14Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 9.85,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Angama"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "56"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "166"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 1657, samurai leader Miyara Chōjū traveled from Yaeyama to Okinawa to pay tri"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "580"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "4583"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "2"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Japan"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "East Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "7 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ancestor', 'spirit', 'offering', 'monk'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 10,
+  "teaching_value": 9,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 10,
+  "verdict": "publish",
+  "notes": "An exemplary profile. It handles the sacred nature of the ritual with appropriate caution, provides clear historical context, and correctly identifies the regional variations of the Yaeyama Islands. The decision to withhold adaptations due to the ritual's sacred status is culturally responsible."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "judge_score=9.85",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-15T04:26:09Z"
+}

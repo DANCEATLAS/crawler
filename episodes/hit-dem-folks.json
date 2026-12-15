@@ -2,7 +2,7 @@
  "slug": "hit-dem-folks",
  "name": "Hit Dem Folks",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-12-03T12:08:53Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -320,9 +320,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape",
       "Teachers of this dance warn against: doing the hit in the wrong part of the music",
-      "Teachers of this dance warn against: being too lazy to try the move",
-      "Teachers of this dance warn against: doing it without a bounce"
+      "Teachers of this dance warn against: being too lazy to try the move"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -472,9 +472,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape",
       "Teachers of this dance warn against: doing the hit in the wrong part of the music",
-      "Teachers of this dance warn against: being too lazy to try the move",
-      "Teachers of this dance warn against: doing it without a bounce"
+      "Teachers of this dance warn against: being too lazy to try the move"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -622,9 +622,9 @@
      "title": "Common mistakes and what to avoid",
      "duration_s": 60,
      "narration": [
+      "Teachers of this dance warn against: bringing the leg up too far to the side resembling an a shape",
       "Teachers of this dance warn against: doing the hit in the wrong part of the music",
-      "Teachers of this dance warn against: being too lazy to try the move",
-      "Teachers of this dance warn against: doing it without a bounce"
+      "Teachers of this dance warn against: being too lazy to try the move"
      ],
      "on_screen": [
       "Side-by-side: source-supported correction",
@@ -770,25 +770,25 @@
    "tempo progression: slow → full"
   ],
   "cues": [
+   "tree pose",
+   "flex",
    "hit dem folks",
    "slam that mother down",
    "pay attention to how i'm knocking my head",
-   "in",
-   "hit",
-   "cross",
-   "pull",
    "bounce with it",
    "one leg go up",
    "put a little bounce into it",
-   "tree pose",
-   "flex"
+   "in",
+   "hit",
+   "cross",
+   "pull"
   ],
   "common_mistakes": [
+   "bringing the leg up too far to the side resembling an a shape",
    "doing the hit in the wrong part of the music",
    "being too lazy to try the move",
    "doing it without a bounce",
-   "having your arm too close in your face",
-   "bringing the leg up too far to the side resembling an a shape"
+   "having your arm too close in your face"
   ],
   "segment_order": [
    "intro",
@@ -799,6 +799,21 @@
   ],
   "steps_as_taught": [
    {
+    "name": "Tree pose leg lift",
+    "counts": "",
+    "description": "Lift leg up like climbing stairs"
+   },
+   {
+    "name": "Flex arm",
+    "counts": "",
+    "description": "Flex the opposite arm of the lifted leg"
+   },
+   {
+    "name": "Chest/body hit",
+    "counts": "",
+    "description": "Hand on chest or lower down taking a bow"
+   },
+   {
     "name": "Hit Dem Folks",
     "counts": "1-2",
     "description": "step with left foot, then right foot; bend body, left arm on top, then switch",
@@ -808,11 +823,6 @@
     "name": "Hit Dem Folks Core Move",
     "counts": "1-2-3 / 5-6-7-8",
     "description": "Cross arms twice, then hit with an arm up and opposite leg lift."
-   },
-   {
-    "name": "Hit Dem Folks",
-    "counts": "1-2-3 and 4 5-6-7 and 8",
-    "description": "Cross arms twice, pull up and hit with leg lift"
    },
    {
     "name": "Hit Dem Folks variation 1",
@@ -830,19 +840,9 @@
     "description": "Using two hands in the hit pose."
    },
    {
-    "name": "Tree pose leg lift",
-    "counts": "",
-    "description": "Lift leg up like climbing stairs"
-   },
-   {
-    "name": "Flex arm",
-    "counts": "",
-    "description": "Flex the opposite arm of the lifted leg"
-   },
-   {
-    "name": "Chest/body hit",
-    "counts": "",
-    "description": "Hand on chest or lower down taking a bow"
+    "name": "Hit Dem Folks",
+    "counts": "1-2-3 and 4 5-6-7 and 8",
+    "description": "Cross arms twice, pull up and hit with leg lift"
    }
   ]
  },
@@ -861,6 +861,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "396037d647dfd98a81b5af7a62654ccfd78b176a57b5148e937265e6b18241e3",
+ "input_fingerprint": "fbdc127820587982991f7666a8a4643a56fadb0628017a2423d447fb19a81ebd",
  "hero_checked": "pass"
 }

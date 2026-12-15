@@ -56,6 +56,42 @@
    "not_said": 0,
    "said_otherwise": 0,
    "on": "2026-12-15"
+  },
+  {
+   "start": 2400,
+   "end": 3000,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch discusses film appreciation and nostalgia rather than specific physical instruction techniques or movement coaching methods.",
+   "checker": "gemini-3.1-flash-lite",
+   "not_said": 0,
+   "said_otherwise": 0,
+   "on": "2026-12-15"
+  },
+  {
+   "start": 3000,
+   "end": 3600,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 0,
+   "outside_the_stretch": 0,
+   "limits": "This stretch of the interview is a casual conversation about films and does not discuss movement training or teaching methods.",
+   "on": "2026-12-15"
+  },
+  {
+   "start": 3600,
+   "end": 4174,
+   "status": "read",
+   "reader": "gemini-3.5-flash-lite",
+   "proposed": 1,
+   "outside_the_stretch": 0,
+   "limits": "This stretch does not show any physical instruction, practice, or demonstration of movement steps.",
+   "checker": "gemini-3.1-flash-lite",
+   "not_said": 0,
+   "said_otherwise": 0,
+   "on": "2026-12-15"
   }
  ],
  "moves": [
@@ -234,10 +270,32 @@
    "reader": "gemini-3.5-flash-lite",
    "checker": "gemini-3.1-flash-lite",
    "stretch": 1800
+  },
+  {
+   "t": "45:37",
+   "who": "Polly Bennett",
+   "kind": "other",
+   "says": "Practicing challenging moves in private, such as trying to learn backflips in a bedroom, helps overcome the barrier of learning difficult choreography.",
+   "cue": "try to backflip",
+   "case": "Annie",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 2400
+  },
+  {
+   "t": "66:00",
+   "who": "Alexei Toliopoulos",
+   "kind": "no_dance_background",
+   "says": "The host points out that the performers doing big show-stopping numbers in Strictly Ballroom are untrained dancers whose movement relies on energy rather than formal training.",
+   "cue": "",
+   "case": "Strictly Ballroom",
+   "reader": "gemini-3.5-flash-lite",
+   "checker": "gemini-3.1-flash-lite",
+   "stretch": 3600
   }
  ],
  "tries": {},
- "read_to": 2400,
+ "read_to": 4174,
  "speakers": [
   {
    "name": "Alexei Toliopoulos",
@@ -259,6 +317,9 @@
   "Steve Coogan",
   "John C Reilly",
   "Baz Luhrmann",
-  "Craig Pearce"
+  "Craig Pearce",
+  "Esther Williams",
+  "Busby Berkeley",
+  "Peter Gennaro"
  ]
 }

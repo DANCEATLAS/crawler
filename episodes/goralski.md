@@ -1,8 +1,8 @@
 # Goralski — episode pack
 
-*Status: draft · built 2026-11-26 · judge 9.15 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.15 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; posture, arms and hands; the costume & setting section; notable figures; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; posture, arms and hands; the costume & setting section; notable figures; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Highlander's Improvisation
 NARRATION: This is Goralski. 17th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (yJB6mSWFFEw)
 ON SCREEN: Title card: Goralski · Poland · 17th century to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: The dance is performed by a pair who dance both together and apart.
 NARRATION: It is highly technical and improvised, consisting of various figures including ozwodnom, bokem, zwyrtanom, wiecnom, drobnom, po dylu, obijanom, grzybowom, po razie, po dwa, and po śtyry.
 NARRATION: The sequence of these figures is dependent on the live music.
 NARRATION: Watch for ozwodnom, bokem, zwyrtanom.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (yJB6mSWFFEw)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: pair dances together as well as apart
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -296,7 +296,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'yJB6mSWFFEw', 'checked_by_vision_model': True, 'title': 'Stockton Goralski'}
 Images: 7 licensed — Lestat (Jan Mehlich) / Wikimedia Commons / CC BY-SA 2.5 (CC BY-SA 2.5); Silar / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Scan by NYPL / Wikimedia Commons / Public domain (Public domain); Chaffee A-ii / Wikimedia Commons / Public domain (Public domain); Biser Todorov / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: File:Góralski taniec i muzyka z regionu Podhala.webm — https://upload.wikimedia.org/wikipedia/commons/6/63/G%C3%B3ralski_taniec_i_muzyka_z_regionu_Podhala.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
 Motifs: mountainous landscapes, live musicians, dancers in traditional attire

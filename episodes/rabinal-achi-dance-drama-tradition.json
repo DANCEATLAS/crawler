@@ -1,0 +1,387 @@
+{
+ "slug": "rabinal-achi-dance-drama-tradition",
+ "name": "Rabinal Achí dance drama tradition",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:39Z",
+ "researched_at": "2026-12-15T04:03:09Z",
+ "qc_score": 9.55,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An elder cofrade from Rabinal who explains the sacred weight of ancestral memory, community discipline, and the spiritual duty of carrying forward the rajawales.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Rabinal Achí dance drama tradition",
+   "Xajoj Tun",
+   "Xajooj Tun",
+   "Danza del Tun",
+   "Der Achí-Krieger"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Rabinal Achí dance drama tradition",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Trial in the Fortress of Kajyubʼ",
+     "This is Rabinal Achí dance drama tradition. 15th century."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Rabinal Achí dance drama tradition · Guatemala · 15th century"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Dating to the fifteenth century, the Rabinal Achí originated as a dynastic drama among the Maya peoples of Guatemala's Verapaz highlands, narrating the political fracture and military conflicts between the Rabinaleb and the expansionist Kʼicheʼ confederation.",
+     "Surviving the Spanish colonial conquest, it was kept alive underground from 1625 until 1856."
+    ],
+    "on_screen": [
+     "Map: Guatemala · Central America",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The drama is performed annually on January 25, the feast day of the Conversion of Saint Paul, the patron saint of Rabinal.",
+     "Beyond historical reenactment, the ceremony is a spiritual communion where the living interact with the rajawales, the ancestral spirits believed to reside in the surrounding hills.",
+     "Participating binds the community to their ancestors while asserting their future reunion with them.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed primarily in cyclical, circular patterns across an open performance ground representing Maya settlements like the fortress of Kajyubʼ.",
+     "Two lead dancers representing Rabinal Achí and Kʼicheʼ Achí execute confrontation movements in the center of the ring while the ensemble circles around them.",
+     "Movement is cyclical to symbolize the loop of life and death, matched by repetitive rhythmic phrasing.",
+     "Watch for Tun Summons Entrance, Cyclical Ring Walk, Central Princely Confrontation."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Circular spatial path surrounding a central staging area designed to simulate ancient Maya fortified centers like Kajyubʼ."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical core is anchored by the tun, an ancient pre-Hispanic wooden slit-drum, accompanied by two trumpets or shawms, with dried gourds occasionally utilized for percussive accentuation.",
+     "The tun is treated as a sacred instrument, played exclusively by a designated community drummer instructed in its ancestral rhythms from an early age.",
+     "Listen for the Tun (wooden slit-drum), Trumpets or shawms, Gourds.",
+     "The sonic signature is established by the hollow, penetrating acoustic resonance of the tun (wooden slit-drum), which commands the tempo and cues actor entrances. Intermittent brassy or reed melodies from two trumpets or shawms weave high-pitched counterpoints over the deep percussion, occasionally supplemented by the dry rattling of gourds. This minimalist acoustic bed underpins extended, stylized vocal monologues spoken in formal indigenous phrasing."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Cyclical, repetitive drum patterns structured around the resonant strikes of the wooden slit-drum."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Staged outdoors on playing areas evoking ancient Maya villages such as the hilltop fortress of Kajyubʼ, the drama relies heavily on carved wooden masks and brightly colored ceremonial costumes.",
+     "These masks allow performers to manifest royal personages, servant figures, and warrior animals, transforming the dancers into living vessels for the rajawales (ancestral spirits)."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical documentation figures include cofrade Bartolo Sis, who safeguarded and transcribed the dialogue in 1850 before sharing it in 1856, and French clergyman Charles-Étienne Brasseur de Bourbourg, who recorded and translated the work into French.",
+     "The core tradition is exclusive to the municipality of Rabinal in the department of Baja Verapaz, Guatemala, where it is preserved by local Maya Achí lineages.",
+     "Rooted in pre-Columbian 15th-century Maya theatrical traditions known collectively as Xajoj Tun, the performance lineage is transmitted down through hereditary indigenous cofradías (religious brotherhoods) in Rabinal."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Rabinal Achí dance drama tradition is variant of Baile de la Conquista: Shares thematic parallels in historical highland Guatemalan dance theatre depicting political confrontation and indigenous heroes like Tecun Uman.",
+     "Rabinal Achí dance drama tradition is influence of Popol Vuh: Both represent rare surviving Highland Maya literary and mytho-historical texts preserved from the pre-Hispanic and colonial eras."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The dance is a sacred ancestral communion where performers wearing masks enter direct contact with the rajawales (spirits of deceased ancestors). Traditionally, performers undergo twenty days of spiritual preparation, request permission from Mayan deities through gifts and dance, and observe thirty days of sexual abstinence before and after performance. Outsiders must respect its sacred ritual character and community custody under local cofradías."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "In the mountain highlands of Rabinal, an unbroken pre-Columbian masked drama summons ancestral warrior spirits to reenact the epic capture and trial of prince Kʼicheʼ Achí.",
+     "Sources: 7 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Cyclical, repetitive drum patterns structured around the resonant strikes of the wooden slit-drum.",
+  "instruments": [
+   "Tun (wooden slit-drum)",
+   "Trumpets or shawms",
+   "Gourds"
+  ],
+  "vocal_style": "Solemn spoken dramatic declamation in the Achi/Kʼicheʼ language, delivered rhythmically by five principal speaking roles.",
+  "musical_form": "Four-act drama accompanied by continuous incidental and procession drumming, cyclical melodic trumpet/shawm themes, and formal recitations.",
+  "mood": [
+   "ceremonial",
+   "solemn",
+   "ancestral",
+   "martial",
+   "cyclical"
+  ],
+  "sound_description": "The sonic signature is established by the hollow, penetrating acoustic resonance of the tun (wooden slit-drum), which commands the tempo and cues actor entrances. Intermittent brassy or reed melodies from two trumpets or shawms weave high-pitched counterpoints over the deep percussion, occasionally supplemented by the dry rattling of gourds. This minimalist acoustic bed underpins extended, stylized vocal monologues spoken in formal indigenous phrasing.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Rabinal Achí dance drama tradition (Guatemala). Rhythm pattern: Cyclical, repetitive drum patterns structured around the resonant strikes of the wooden slit-drum.. Instruments: Tun (wooden slit-drum), Trumpets or shawms, Gourds. Vocal style: Solemn spoken dramatic declamation in the Achi/Kʼicheʼ language, delivered rhythmically by five principal speaking roles.. Form: Four-act drama accompanied by continuous incidental and procession drumming, cyclical melodic trumpet/shawm themes, and formal recitations.. Mood: ceremonial, solemn, ancestral, martial, cyclical. It should sound like this: The sonic signature is established by the hollow, penetrating acoustic resonance of the tun (wooden slit-drum), which commands the tempo and cues actor entrances. Intermittent brassy or reed melodies from two trumpets or shawms weave high-pitched counterpoints over the deep percussion, occasionally supplemented by the dry rattling of gourds. This minimalist acoustic bed underpins extended, stylized vocal monologues spoken in formal indigenous phrasing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Staged outdoors on playing areas evoking ancient Maya villages such as the hilltop fortress of Kajyubʼ, the drama relies heavily on carved wooden masks and brightly colored ceremonial costumes. These masks allow performers to manifest royal personages, servant figures, and warrior animals, transforming the dancers into living vessels for the rajawales (ancestral spirits). Notable dress pieces include feathered adornments for the royal mother Uchuch Qʼuqʼ and totemic regalia designating the thirteen eagles and thirteen jaguars of the Kajyubʼ fortress garrison.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AGuatemala-Mask.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ACodex_Lacambalam_l%C3%A1mina_15.png"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Guatemala-Mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/77/Guatemala-Mask.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AGuatemala-Mask.jpg",
+    "description": ""
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Codex_Lacambalam_l%C3%A1mina_15.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Codex_Lacambalam_l%C3%A1mina_15.png/1280px-Codex_Lacambalam_l%C3%A1mina_15.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Lacambalam / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ACodex_Lacambalam_l%C3%A1mina_15.png",
+    "description": "This drawing is part of the codex also known as Codex Grolier. The day positions are part of a Venus almanaque. The whole codex described all day positions of 13 times 5 Venus years."
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Hand-carved wooden masks representing ancient dynastic lineages and ancestors.",
+   "The striking silhouette of the wooden tun slit-drum positioned at the perimeter.",
+   "Circular warrior formations contrasting with the isolated central princes.",
+   "Vibrant green plumage and regal ceremonial attire of the royal court."
+  ],
+  "costume_notes": "Staged outdoors on playing areas evoking ancient Maya villages such as the hilltop fortress of Kajyubʼ, the drama relies heavily on carved wooden masks and brightly colored ceremonial costumes. These masks allow performers to manifest royal personages, servant figures, and warrior animals, transforming the dancers into living vessels for the rajawales (ancestral spirits). Notable dress pieces include feathered adornments for the royal mother Uchuch Qʼuqʼ and totemic regalia designating the thirteen eagles and thirteen jaguars of the Kajyubʼ fortress garrison.",
+  "setting_notes": "The drama is performed annually on January 25, the feast day of the Conversion of Saint Paul, the patron saint of Rabinal. Beyond historical reenactment, the ceremony is a spiritual communion where the living interact with the rajawales, the ancestral spirits believed to reside in the surrounding hills. Participating binds the community to their ancestors while asserting their future reunion with them. The narrative also underscores fundamental Maya jurisprudence, executing Kʼicheʼ Achí specifically for the capital transgression of attempting to kidnap Rabinaleb children.",
+  "map": {
+   "country": "Guatemala",
+   "region": "Central America",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "70 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 70,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rabinal_Ach%C3%AD",
+  "https://www.wikidata.org/wiki/Q1896961",
+  "https://es.wikipedia.org/wiki/Rabinal_achí",
+  "https://fr.wikipedia.org/wiki/Rabinal_Achí",
+  "https://pt.wikipedia.org/wiki/Rabinal_Achí",
+  "https://de.wikipedia.org/wiki/Rab'inal_Achí",
+  "https://ich.unesco.org/en/RL/00144"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "0ccfe71623882813ec9a4e3d2744639b16ac3fd2265eae63e11ec784b1e49f18",
+ "hero_checked": null
+}

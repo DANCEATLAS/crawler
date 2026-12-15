@@ -328,13 +328,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "arms",
     "label": "arms and hands"
@@ -344,36 +340,194 @@
     "label": "formation and use of space"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "IgcdhiVtzKY",
+   "url": "https://www.youtube.com/watch?v=IgcdhiVtzKY",
+   "title": "\"እስክስታ\" How to Dance Ethiopian Cultural Dance \"Eskista\"Welo ወሎ",
+   "channel": "ወዝወዝ ከ AMBAW ጋር",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Amharic",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the purpose of the video."
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "warmup",
+     "note": "The teacher guides the viewer through shoulder, neck, and torso isolation exercises."
+    },
+    {
+     "t": "1:42",
+     "seconds": 102,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic shoulder movement."
+    },
+    {
+     "t": "2:10",
+     "seconds": 130,
+     "segment": "slow_practice",
+     "note": "The teacher practices the shoulder movement at a slower tempo."
+    },
+    {
+     "t": "2:20",
+     "seconds": 140,
+     "segment": "layering",
+     "note": "The teacher introduces a double shoulder movement."
+    },
+    {
+     "t": "2:52",
+     "seconds": 172,
+     "segment": "music_practice",
+     "note": "The teacher demonstrates the dance with music."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "breakdown",
+     "note": "The teacher explains the double shoulder movement in more detail."
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "breakdown",
+     "note": "The teacher adds side-to-side torso movement to the shoulder dance."
+    },
+    {
+     "t": "4:13",
+     "seconds": 253,
+     "segment": "music_practice",
+     "note": "The teacher performs the full routine with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Shoulder Movement",
+     "counts": "1-2",
+     "description": "Rapid, rhythmic bouncing of the shoulders."
+    },
+    {
+     "name": "Double Shoulder Movement",
+     "counts": "1-2",
+     "description": "A more intense, double-bounce shoulder movement."
+    },
+    {
+     "name": "Torso Movement",
+     "counts": "1-2",
+     "description": "Side-to-side torso movement combined with shoulder bounces."
+    }
+   ],
+   "cues": [
+    "አንድ ሁለት",
+    "ወደ ላይ ወደ ታች",
+    "ቀኝ ግራ"
+   ],
+   "images": [
+    "snake-like neck motion"
+   ],
+   "common_mistakes": [
+    "stiff shoulders",
+    "moving the face while dancing"
+   ],
+   "safety": [
+    "The teacher advises to relax the shoulders and neck to avoid strain."
+   ],
+   "teacher_style": "The teacher is encouraging and provides clear, step-by-step instructions for each movement. He emphasizes the importance of body isolation and practice to master the dance.",
+   "distinctive_method": "The teacher focuses heavily on body isolation exercises before teaching the actual dance steps.",
+   "what_works": [
+    "The teacher breaks down complex movements into simple, manageable steps.",
+    "The teacher uses clear, repetitive verbal cues."
+   ],
+   "what_hinders": [
+    "The video lacks a back-view demonstration, which could make it easier to follow the shoulder movements."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and speaks directly to the viewer.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 33,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher demonstrates shoulder and neck isolation exercises.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 53,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The teacher demonstrates neck stretches.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 103,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The teacher demonstrates torso isolation.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 209,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic shoulder bounce.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 303,
+     "end_s": 308,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the double shoulder bounce.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/eskista.json"
  },
- "fingerprint": "c1812852ed868226",
- "updated": "2026-12-02"
+ "fingerprint": "f4649e48f57dcb89",
+ "updated": "2026-12-15"
 }

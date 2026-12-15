@@ -288,7 +288,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -300,15 +300,97 @@
     "label": "a hero video that passed the vision check"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "_LLUGEFYlFM",
+   "url": "https://www.youtube.com/watch?v=_LLUGEFYlFM",
+   "title": "Basic Moves : PONY STEP Lesson",
+   "channel": "BootScootin",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-and-2-3-and-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the pony step"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "breakdown",
+     "note": "Comparing pony step to a triple step going backwards"
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "Side view demonstration adding the pop or hitch in the front knee"
+    },
+    {
+     "t": "2:05",
+     "seconds": 125,
+     "segment": "recap",
+     "note": "Reviewing the pony step and final sign-off"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Pony Step",
+     "counts": "1-and-2, 3-and-4"
+    }
+   ],
+   "cues": [
+    "Right, left, right, left, right, left",
+    "Pop or hitch",
+    "Right, left, right"
+   ],
+   "images": [
+    "triple step going backwards"
+   ],
+   "teacher_style": "The instructor explains steps clearly by comparing them to familiar concepts like a triple step. He demonstrates movements from multiple angles and encourages learners to practice at their own pace.",
+   "distinctive_method": "Breaking down a novelty fad dance by comparing its footwork directly to standard ballroom triple steps.",
+   "what_works": [
+    "Relating the step to a known movement like a triple step",
+    "Showing multiple angles including side and back views"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 15,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera and introduces the dance step.",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "exact foot weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher turns sideways and demonstrates stepping back with knee pops.",
+     "viewpoint": "side view, unknown if mirrored",
+     "cannot_infer": "precise ground friction",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -318,6 +400,6 @@
   "polished": false,
   "file": "episodes/pony.json"
  },
- "fingerprint": "f91d89271e3c0f74",
- "updated": "2026-12-13"
+ "fingerprint": "f04e8e14bb533468",
+ "updated": "2026-12-15"
 }

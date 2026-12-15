@@ -1,8 +1,8 @@
 # Sarai dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local cultural guide or community elder from western Nepal
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Wakkhai Wa: The Weapon Dance of Western Nepal
 NARRATION: This is Sarai dance. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (okWz1Nclzgg)
 ON SCREEN: Title card: Sarai dance · Nepal · Traditional
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Weapon clashing.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (okWz1Nclzgg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: performed at religious shrines, temples, and kots across hilly regions
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -94,7 +94,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'okWz1Nclzgg', 'checked_by_vision_model': False, 'title': 'Dashain गुल्मीको दशै || परम्परा देखिको पहिचान || Sarai Nach Nepali Festival Dashain ||New Dasai song'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Decorated alam with colored flags, Traditional khukuris and swords, Panchebaja instruments, Hill shrine gatherings
@@ -104,9 +104,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 66 tutorial(s) of the ritual-sacred family studied · videos studied: 66
+Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
 
 Sources (2): https://en.wikipedia.org/wiki/Sarai_dance; https://www.wikidata.org/wiki/Q136659445

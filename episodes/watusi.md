@@ -1,6 +1,6 @@
 # Watusi — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed)
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Stand with knees slightly flexed and head aligned with upper torso.
 NARRATION: Hold arms nearly straight with palms flat and aligned.
-NARRATION: Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count it: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -107,7 +107,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -119,17 +119,17 @@ NARRATION: Step 1: Stand with knees slightly flexed and head aligned with upper 
 NARRATION: Step 2: Hold arms nearly straight with palms flat and aligned.
 NARRATION: Footwork from the sources: One or two small rhythmic steps forward and backward, or standing stationary simulating feet in sand.
 NARRATION: Drill: Practice slight knee bending while holding upper torso upright.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate moving arms up and down in a vertical motion.
 NARRATION: Step 4: Optionally step forward and backward one or two small rhythmic steps.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -141,13 +141,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive waist bending or losing flat palm alignment.
+NARRATION: Teachers of this dance warn against: not tucking arms into ribs
+NARRATION: Teachers of this dance warn against: not adding enough shoulder movement
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -178,7 +180,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -189,10 +191,10 @@ NEEDS: tempo
 NARRATION: Step 1: Stand with knees slightly flexed and head aligned with upper torso.
 NARRATION: Step 2: Hold arms nearly straight with palms flat and aligned.
 NARRATION: Drill: Pump straight arms vertically with flat aligned palms.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Alternate moving arms up and down in a vertical motion.
@@ -201,7 +203,7 @@ NARRATION: Vertical Arm Pump: Alternating vertical up-and-down motion of nearly 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,13 +215,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive waist bending or losing flat palm alignment.
+NARRATION: Teachers of this dance warn against: not tucking arms into ribs
+NARRATION: Teachers of this dance warn against: not adding enough shoulder movement
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer staying largely in place or moving within a small personal space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -250,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.
+NARRATION: Count: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -261,17 +265,17 @@ NEEDS: tempo
 NARRATION: Step 1: Alternate moving arms up and down in a vertical motion.
 NARRATION: Step 2: Optionally step forward and backward one or two small rhythmic steps.
 NARRATION: Drill: Take 1-2 small rhythmic steps forward and back while pumping arms.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Vertical Arm Pump: Alternating vertical up-and-down motion of nearly straight arms with flat palms.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
+COUNTS: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -283,13 +287,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Excessive waist bending or losing flat palm alignment.
+NARRATION: Teachers of this dance warn against: not tucking arms into ribs
+NARRATION: Teachers of this dance warn against: not adding enough shoulder movement
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform alternating vertical arm pumps with flat palms while seated upright in a chair. · For children: Play sand-stepping game where dancers simulate moving through deep sand while pumping arms. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).
+NARRATION: Count-in: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo dancer staying largely in place or moving within a small personal space.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -328,9 +334,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 167 tutorial(s) of the street-urban family studied · videos studied: 167
-Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 5-6-7-8; one two three four; cross; let's go; anchor in place; bend your knees; one and two; step touch; drop; hit; out; in
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-and-2-and-3-and-4-and-5-and-6-and-7-and-8
+Demonstration: views used by most teachers: front, side; tempo progression: full
+Cues: kick; brush; shimmy-shimmy-shake
+Common mistakes the studied teachers name: not tucking arms into ribs; not adding enough shoulder movement
 
 Sources (3): https://en.wikipedia.org/wiki/Watusi_(dance); https://www.wikidata.org/wiki/Q7773761; https://es.wikipedia.org/wiki/Watusi

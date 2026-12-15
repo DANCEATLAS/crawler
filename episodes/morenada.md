@@ -1,6 +1,6 @@
 # Morenada — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; the origins & history section; the occasions & meaning section; the how-it-is-danced section; the music & instruments section; the costume & setting section; notable figures; lineage; two or more connections
 
@@ -311,9 +311,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3-4 / 1-2-3-4-5-6
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 4
-Cues: preparados; vuelta; adelante al medio atns
+Cues: preparados; vuelta; adelante al medio atns; derecha izquierda; derecha izquierda derecha izquierda; cruce con el pie derecho; pie izquierdo cruza por delante; pie derecho pasa a la posicion de atras; pie izquierdo en paralelo del derecho
 
 Sources (6): https://en.wikipedia.org/wiki/Morenada; https://www.wikidata.org/wiki/Q1640587; https://es.wikipedia.org/wiki/Morenada; https://fr.wikipedia.org/wiki/Morenada; https://pt.wikipedia.org/wiki/Morenada; https://it.wikipedia.org/wiki/Morenada

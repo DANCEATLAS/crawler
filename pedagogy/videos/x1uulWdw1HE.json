@@ -1,0 +1,221 @@
+{
+ "youtube_id": "x1uulWdw1HE",
+ "slug": "mazur-dance",
+ "dance": "Mazur",
+ "title": "Mazurka Dance Tutorial",
+ "channel": "Annual Ball Community",
+ "viewer_ratio": 2.0,
+ "analysed_at": "2026-12-15T04:58:49Z",
+ "url": "https://www.youtube.com/watch?v=x1uulWdw1HE",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates the steps with a partner while explaining the movement patterns clearly. He breaks down the routine into three specific partner holds and guides the viewers through each sequence step-by-step.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Welcome and introduction to the Mazurka dance tutorial"
+   },
+   {
+    "t": "0:10",
+    "segment": "breakdown",
+    "note": "Breakdown of the first step: open hold hop and step sequence"
+   },
+   {
+    "t": "1:00",
+    "segment": "breakdown",
+    "note": "Breakdown of the second step: closed waltz hold side hop sequence"
+   },
+   {
+    "t": "2:06",
+    "segment": "breakdown",
+    "note": "Breakdown of the third step: circle hop sequence"
+   },
+   {
+    "t": "3:23",
+    "segment": "recap",
+    "note": "Summary of the three steps taught"
+   },
+   {
+    "t": "4:02",
+    "segment": "music_practice",
+    "note": "Dancing the full routine to music with the partner"
+   }
+  ],
+  "counting_scheme": "hop on the spot, step out, step in",
+  "cues": [
+   "hop on the spot, step out, step in",
+   "hop to the right, step out, step in"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Open Hold Hop Step",
+    "counts": "hop, out, in",
+    "description": "Hopping on the spot, stepping out and stepping in while in an open hold"
+   },
+   {
+    "name": "Closed Waltz Side Hop",
+    "counts": "hop, out, in",
+    "description": "Hopping in waltz position and doing side hop steps"
+   },
+   {
+    "name": "Circle Hop Step",
+    "counts": "hop, out, in",
+    "description": "Circle pattern incorporating hops and steps"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear breakdown of three distinct steps",
+    "Demonstrations from front view with a partner"
+   ],
+   "what_hinders": [
+    "Lack of musical counts or beats during the explanation"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:11",
+    "text": "So the first step of this mazurka dance is hopping to the right"
+   },
+   {
+    "t": "1:01",
+    "text": "The next step of this dance is to close into a waltz position hold"
+   },
+   {
+    "t": "2:07",
+    "text": "And you do the circle step, which is the same count, same hop"
+   },
+   {
+    "t": "3:24",
+    "text": "That is the end of the three steps"
+   },
+   {
+    "t": "3:56",
+    "text": "Feel free to jump up and dance along with us"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 10,
+    "end_s": 29,
+    "topic": "movement",
+    "observation": "Instructor and partner demonstrate the first step with open hold and side hops",
+    "viewpoint": "front view, unknown if mirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 100,
+    "end_s": 121,
+    "topic": "movement",
+    "observation": "Couple transitions to closed waltz position and performs hopping steps",
+    "viewpoint": "front view, unknown if mirrored",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Breaking the entire dance down into exactly three modular hold variations (open, waltz, circle) sharing the same underlying footwork pattern."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-15T05:10:28Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:14",
+      "name": "Open hold step",
+      "counts": "",
+      "feet": "Hold hands, hop on the inside foot, step out with the outside foot, and step in with the inside foot. Repeat in the other direction.",
+      "body": "Face forward, holding inside hands."
+     },
+     {
+      "t": "1:10",
+      "name": "Closed side hop step",
+      "counts": "",
+      "feet": "In closed waltz hold, hop on the spot, step out, step in.",
+      "body": "In closed waltz hold."
+     },
+     {
+      "t": "2:14",
+      "name": "Circle hop step",
+      "counts": "",
+      "feet": "Hop on the spot, step out, step in, moving in a circle.",
+      "body": "In closed waltz hold, turning as a couple."
+     }
+    ],
+    "pattern": "The dance consists of three steps in sequence: open hold step, closed side hop step, and circle hop step, each repeated in both directions.",
+    "cannot_tell": "The exact musical counts are not spoken aloud.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "hop-step-step",
+    "steps": [
+     {
+      "t": "0:15",
+      "name": "Open hold step",
+      "counts": "",
+      "feet": "hop on one foot, step out with the other, step in with the first",
+      "body": "partners hold one hand, moving sideways"
+     },
+     {
+      "t": "1:11",
+      "name": "Waltz hold step",
+      "counts": "",
+      "feet": "hop on one foot, step out with the other, step in with the first",
+      "body": "partners in waltz position, turning"
+     },
+     {
+      "t": "2:15",
+      "name": "Circle step",
+      "counts": "",
+      "feet": "hop on one foot, step out with the other, step in with the first",
+      "body": "partners in waltz position, moving in a circle"
+     }
+    ],
+    "pattern": "The dance consists of three steps: open hold, waltz hold, and circle step, each repeating in both directions.",
+    "cannot_tell": "The speed of the dance is not specified, and the language is English.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts",
+  "likeness": 0.0
+ }
+}

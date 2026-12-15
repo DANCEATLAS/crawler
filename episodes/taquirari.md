@@ -1,8 +1,8 @@
 # Taquirari — episode pack
 
-*Status: draft · built 2026-12-14 · judge 8.4 · 7/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 8.4 · 7/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A lowland Bolivian folklorist with a focus on eastern musical traditions
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rhythms of the Green Lowlands
 NARRATION: This is Taquirari. Colonial to 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (bxaRvhcvVWc)
 ON SCREEN: Title card: Taquirari · Bolivia · Colonial to 20th century
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (bxaRvhcvVWc)
 ON SCREEN: Signature moves — MISSING
 MUSIC: diegetic (the video's own sound), underscore under narration
 NEEDS: how_it_is_danced, signature_moves
@@ -284,7 +284,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'bxaRvhcvVWc', 'checked_by_vision_model': True, 'title': 'Luichi NoDJ ... Bailes Tradicionales - Taquirari 01'}
 Images: 4 licensed — "Bailarines de taquirari" by Carlillasa is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/. Source: https://commons.wikimedia.org/w/index.php?curid=145573012 (CC BY-SA 4.0); "Vestimenta Taquirari de mujeres" by Búho Turquesa is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. Source: https://commons.wikimedia.org/w/index.php?curid=146366064 (CC0 1.0); "Vestimenta Taquirari" by Búho Turquesa is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. Source: https://commons.wikimedia.org/w/index.php?curid=146366055 (CC0 1.0); "Baile Taquirari" by Búho Turquesa is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/deed.en/. Source: https://commons.wikimedia.org/w/index.php?curid=146366056 (CC0 1.0)
 Footage: MISSING
 Motifs: Tropical lowlands and palm landscapes, Acoustic guitars and percussion, Bandas de bronce playing in open-air town plazas
@@ -297,6 +297,6 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 27 tutorial(s) of the latin-caribbean family studied · videos studied: 27
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 3
-Cues: vuelta; floreo; escobilla'o; zapateo; paseo; atrs cruza pisa; mujer pie derecho hombre pie izquierdo; tomamos pareja; let it go; open lunge; simple turn; illusion
+Cues: change your weight; change the angle; one two three five six seven; forward on one back on five; march on the spot; walk forward; do it again; to the side; turn; mujeres; exhibela; abajo
 
 Sources (4): https://en.wikipedia.org/wiki/Music_of_Bolivia; https://www.wikidata.org/wiki/Q3328603; https://es.wikipedia.org/wiki/Música_de_Bolivia; https://fr.wikipedia.org/wiki/Musique_bolivienne

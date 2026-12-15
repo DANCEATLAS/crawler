@@ -1,0 +1,136 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the basic two-handed brass cymbal striking technique while holding the adi battalu in the left hand.",
+          "source": "https://en.wikipedia.org/wiki/Kamsale"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Group performance of 3 to 12 dancers performing synchronized martial and rhythmic cymbal strikes.",
+          "source": "https://en.wikipedia.org/wiki/Kamsale"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Left hand holds the cup-shaped brass cymbal exposed; right hand wields the flat cymbal disc to strike patterns around the head, torso, and back.",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic stepping and low defensive stances coordinated with cymbal strikes.",
+      "formation_and_space": "Group lines, semi-circles, or pairs executing offensive and defensive spatial movements.",
+      "hips_and_torso": "Flexible twisting and bending of the torso to allow cymbals to pass around the body.",
+      "levels_and_jumps": "Low martial crouches transitioning to upright stances.",
+      "partnering": "Group synchronization and paired martial maneuvers simulating offensive and defensive contact.",
+      "posture": "Upright to deep martial knee-bends, maintaining dynamic upper-body balance during cymbal strikes.",
+      "signature_moves": [
+        {
+          "description": "Swirling brass cymbals rapidly around the head, torso, and limbs while striking rhythmic patterns.",
+          "name": "Beesu Kamsale"
+        }
+      ],
+      "tempo_feel": "Energetic, precise, and accelerating syncopations.",
+      "what_to_avoid": "Avoid careless movement of heavy brass cymbals near the face or body; maintain proper grip to prevent dropping or injury."
+    },
+    "music_profile": {
+      "instruments": [
+        "Kamsale (brass idiophones / cymbals)"
+      ],
+      "meter": "4/4 or 3/4 rhythmic cycles",
+      "mood_keywords": [
+        "devotional",
+        "martial",
+        "energetic",
+        "rhythmic",
+        "sacred"
+      ],
+      "musical_form": "Strophic oral epic recitation with rhythmic brass percussion punctuation",
+      "reference_recordings": [],
+      "rhythm_pattern": "Continuous metallic cymbal striking with accelerating rhythmic patterns",
+      "sound_description": "Bright, sharp brass cymbals clashing in driving rhythmic patterns, accompanied by resonant male vocal recitations of devotional epics.",
+      "tempo_bpm": "100-140",
+      "vocal_style": "Unaccompanied or call-and-response oral epic singing of the Kamsale Mela in Kannada"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Hold the cup-shaped brass cymbal (adi battalu) steady in the left hand at chest height.",
+        "Strike the flat brass disc (gari) held in the right hand downwards onto the left cymbal to create a resonant metallic strike.",
+        "Swing both hands in an arc around the torso while maintaining rhythmic striking on primary counts.",
+        "Execute defensive low-stance steps while sweeping the brass cymbals beneath the knees and behind the back."
+      ],
+      "formation": "Group formation ranging from 3 to 12 dancers in linear or circular martial arrangements",
+      "level_notes": "Requires high physical dexterity, wrist control, and rhythm coordination to manipulate metal cymbals around the body without injury.",
+      "rhythm": "Varying tempos matching vocal recitations, driven by rhythmic brass percussion patterns"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "a9b6de5528f766789c001728bd65c677fe78861f407e2148f171df25c56be092",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "interaction: feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific arm movements and trajectory paths are used when swinging the kamsale cymbals behind the back during Beesu Kamsale? Evidence needed: High-frame-rate performance recording of Beesu Kamsale masters."
+    ]
+  },
+  "id": "atlas:kamsale",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Kamsale",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "a939d14df6866dec",
+      "next_evidence": "High-frame-rate performance recording of Beesu Kamsale masters.",
+      "question": "What specific arm movements and trajectory paths are used when swinging the kamsale cymbals behind the back during Beesu Kamsale?",
+      "source": "https://en.wikipedia.org/wiki/Kamsale",
+      "status": "candidate_unreviewed",
+      "why_needed": "Video documentation is required to map spatial mechanics for interactive choreographic analysis."
+    }
+  ],
+  "research_file": "research_results/kamsale.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "kamsale",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kamsale",
+    "https://www.wikidata.org/wiki/Q6359708"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

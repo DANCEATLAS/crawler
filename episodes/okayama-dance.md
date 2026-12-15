@@ -1,6 +1,6 @@
 # Okayama (dance) — episode pack
 
-*Status: draft · built 2026-12-14 · judge 8.95 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 8.95 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; signature moves; the music & instruments section; teaching steps written out; what to avoid / common mistakes
 
@@ -101,7 +101,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -162,7 +162,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -223,7 +223,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NEEDS: tempo, meter
 
 ### 4. Step A — slowly (150 s) · `step_a`
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 NEEDS: teaching steps
@@ -284,9 +284,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 19 tutorial(s) of the stage-contemporary family studied · videos studied: 19
+Source: 22 tutorial(s) of the stage-contemporary family studied · videos studied: 22
 Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 3
-Cues: split your legs; be completely present; share weight; reach into the negative space; reach with your hands; lets warm up; lets start with arms; shoulders roll; shoulder pull; spot running; swing your elbow back; punch up punch down
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full; repetitions per step: about 2
+Cues: split your legs; just be open; open lungs; open eyes; open ears; open senses; open and awake; push three and four; up seven down eight; roll six up seven; satu dua tiga empat lima enam tujuh lapan; keep your feet pointed
 
 Sources (2): https://en.wikipedia.org/wiki/Okayama_(dance); https://www.wikidata.org/wiki/Q48998645

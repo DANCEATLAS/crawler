@@ -1,8 +1,8 @@
 # Earl of Erroll — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A disciplined RSCDS examiner with a focus on historical accuracy and grace.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Earl’s Hidden Steps
 NARRATION: This is Earl of Erroll. 19th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (SyU4PEdEXlM)
 ON SCREEN: Title card: Earl of Erroll · Scotland · 19th century
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: It is a solo Scottish national dance characterized by a soft, balleti
 NARRATION: Dancers perform intricate footwork that requires high technical proficiency and balance.
 NARRATION: While originally a hard-sole dance, it is now performed in soft shoes.
 NARRATION: Watch for Step dancing.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (SyU4PEdEXlM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo, stationary or limited travel on a platform
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Preparation in first position
 NARRATION: Balletic foot placements
-NARRATION: Count it: hop-hop-point / hop-brush-beat / single / together-out-toget.
+NARRATION: Count it: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: hop-hop-point / hop-brush-beat / single / together-out-toget. The meter is 4/4.
+NARRATION: Count: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome at 70 bpm
@@ -120,14 +120,14 @@ NARRATION: Drill: Walking to the 4/4 slow reel beat
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: hop-hop-point / hop-brush-beat / single / together-out-toget · repetitions: 3
+COUNTS: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transition between the two reels
 NARRATION: Drill: Basic Scottish first and second positions
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: hop-hop-point / hop-brush-beat / single / together-out-toget · repetitions: 3
+COUNTS: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -146,7 +146,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the footwork patterns while seated, focusing on the rhythmic tapping of the toes and heels. · For children: A 'follow the leader' game focusing on the precise placement of feet in 'secret' patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: hop-hop-point / hop-brush-beat / single / together-out-toget.
+NARRATION: Count-in: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -176,7 +176,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: hop-hop-point / hop-brush-beat / single / together-out-toget. The meter is 4/4.
+NARRATION: Count: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome at 70 bpm
@@ -189,7 +189,7 @@ NARRATION: Drill: Arm positioning (National style)
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: hop-hop-point / hop-brush-beat / single / together-out-toget · repetitions: 3
+COUNTS: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Transition between the two reels
@@ -198,7 +198,7 @@ NARRATION: Drill: Slow-motion foot placements
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: hop-hop-point / hop-brush-beat / single / together-out-toget · repetitions: 3
+COUNTS: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -217,7 +217,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the footwork patterns while seated, focusing on the rhythmic tapping of the toes and heels. · For children: A 'follow the leader' game focusing on the precise placement of feet in 'secret' patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: hop-hop-point / hop-brush-beat / single / together-out-toget.
+NARRATION: Count-in: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo, stationary or limited travel on a platform
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -247,7 +247,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: hop-hop-point / hop-brush-beat / single / together-out-toget. The meter is 4/4.
+NARRATION: Count: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat. The meter is 4/4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome at 70 bpm
@@ -260,7 +260,7 @@ NARRATION: Drill: Linking steps from the Hill manuscript
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: hop-hop-point / hop-brush-beat / single / together-out-toget · repetitions: 3
+COUNTS: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step dancing: Intricate footwork derived from 19th-century manuscripts
@@ -268,7 +268,7 @@ NARRATION: Drill: Managing the transition between the two reels
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: hop-hop-point / hop-brush-beat / single / together-out-toget · repetitions: 3
+COUNTS: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -287,7 +287,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the footwork patterns while seated, focusing on the rhythmic tapping of the toes and heels. · For children: A 'follow the leader' game focusing on the precise placement of feet in 'secret' patterns. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: hop-hop-point / hop-brush-beat / single / together-out-toget.
+NARRATION: Count-in: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo, stationary or limited travel on a platform
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 100 bpm
@@ -316,7 +316,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed in Scottish National dress (such as the Aboyne dress for women) rather than Highland kilt outfits. The setting is typically a competitive stage or platform at Highland games or dance festivals.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'SyU4PEdEXlM', 'checked_by_vision_model': True, 'title': 'Earl of Erroll'}
 Images: 1 licensed — John Haslam from Dornoch, Scotland / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: The Aboyne dress, Handwritten 19th-century manuscripts, Polished wooden dance platforms, The Earl of Erroll's family crest
@@ -327,8 +327,8 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: hop-hop-point / hop-brush-beat / single / together-out-toget
+Counting: hop-brush-beat-out-in-beat-beat-beat-beat-out-in-beat-beat
 Demonstration: views used by most teachers: front, back; tempo progression: slow → full; repetitions per step: about 2
-Cues: spring onto the right; left behind; out to the second; together out together; hop hop and point; hop brush beat out in beat beat beat beat out in beat; four changes and chorus
+Cues: hop brush beat out in beat beat beat beat out in beat; four changes and chorus; spring onto the right; left behind; out to the second; together out together; hop hop and point
 
 Sources (2): https://en.wikipedia.org/wiki/Earl_of_Erroll_(reel); https://www.wikidata.org/wiki/Q20046370

@@ -1,0 +1,239 @@
+{
+ "youtube_id": "0KUs1f1oaGc",
+ "slug": "paydushko-horo",
+ "dance": "Paydushko Horo",
+ "title": "05  Пайдушко хоро урок",
+ "channel": "Ivan Popov",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-15T05:05:42Z",
+ "url": "https://www.youtube.com/watch?v=0KUs1f1oaGc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technical precision. He uses a methodical approach, breaking down the dance into small, manageable segments.",
+  "language": "Bulgarian",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the dance and its basic structure."
+   },
+   {
+    "t": "0:15",
+    "segment": "full_demo",
+    "note": "The teacher performs the full dance."
+   },
+   {
+    "t": "0:30",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the dance into 12 counts, teaching each step individually."
+   },
+   {
+    "t": "3:50",
+    "segment": "other",
+    "note": "The teacher explains the arm movements for the dance."
+   }
+  ],
+  "counting_scheme": "1-2",
+  "cues": [
+   "1-2",
+   "раз-два"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Basic step",
+    "counts": "1-2",
+    "description": "A step-hop pattern with a limping gait."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher breaks down the dance into small, manageable segments.",
+    "The teacher uses a clear, consistent counting scheme."
+   ],
+   "what_hinders": [
+    "The teacher does not provide any verbal cues or explanations for the steps."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:06",
+    "text": "Един такт се брои: раз, два."
+   },
+   {
+    "t": "0:10",
+    "text": "Представеното хоро се състои от 12 такта."
+   },
+   {
+    "t": "0:30",
+    "text": "Изходно положение: тялото е обърнато към центъра на хорото."
+   },
+   {
+    "t": "3:50",
+    "text": "Описание на ръцете."
+   },
+   {
+    "t": "3:54",
+    "text": "Ръцете са свити в лакти, като отреагират на движението на краката."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher explains the counting scheme for the dance.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 15,
+    "end_s": 25,
+    "topic": "movement",
+    "observation": "The teacher performs the full dance, demonstrating the basic step and arm movements.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 30,
+    "end_s": 40,
+    "topic": "teaching",
+    "observation": "The teacher breaks down the first step of the dance, explaining the footwork.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 350,
+    "end_s": 360,
+    "topic": "teaching",
+    "observation": "The teacher explains the arm movements for the dance, demonstrating how they should react to the footwork.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a very methodical approach, breaking down the dance into small, manageable segments and teaching each step individually."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-15T05:13:54Z",
+  "window": {
+   "start_s": 10,
+   "end_s": 490,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2",
+    "steps": [
+     {
+      "t": "0:36",
+      "name": "1 такт",
+      "counts": "1-2",
+      "feet": "1: preskok s desni v liao / 2: preskok s liao zad desni",
+      "body": "hands on hips"
+     },
+     {
+      "t": "1:13",
+      "name": "5 такт",
+      "counts": "1-2",
+      "feet": "1: podskok na liao krak / 2: preskok na desni v desno",
+      "body": "hands on hips"
+     },
+     {
+      "t": "1:23",
+      "name": "6 такт",
+      "counts": "1-2",
+      "feet": "1: preskok s liao krak pred desni / 2: stôpka s desni zad liao",
+      "body": "hands on hips"
+     },
+     {
+      "t": "2:10",
+      "name": "9 такт",
+      "counts": "1-2",
+      "feet": "1: podskok na liao krak s obratom v desno / 2: stôpka s desni napred",
+      "body": "body turns right"
+     }
+    ],
+    "pattern": "12-measure sequence repeated continuously",
+    "cannot_tell": "none",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2",
+    "steps": [
+     {
+      "t": "0:36",
+      "name": "First measure",
+      "counts": "1-2",
+      "feet": "On 1, hop on the left foot while the right foot crosses in front. On 2, hop on the right foot while the left foot crosses behind.",
+      "body": "Arms are bent at the elbows, hands at shoulder height."
+     },
+     {
+      "t": "1:13",
+      "name": "Fifth measure",
+      "counts": "1-2",
+      "feet": "On 1, hop on the left foot. On 2, hop on the right foot.",
+      "body": "Arms are at the sides."
+     },
+     {
+      "t": "1:24",
+      "name": "Sixth measure",
+      "counts": "1-2",
+      "feet": "On 1, hop on the right foot while the left foot crosses in front. On 2, step with the right foot behind the left.",
+      "body": "Arms are at the sides."
+     },
+     {
+      "t": "2:10",
+      "name": "Ninth measure",
+      "counts": "1-2",
+      "feet": "On 1, hop on the left foot while turning the body to the right. On 2, step forward with the right foot.",
+      "body": "Body turns to the right."
+     },
+     {
+      "t": "2:23",
+      "name": "Tenth measure",
+      "counts": "1-2",
+      "feet": "On 1, hop on the right foot. On 2, step forward with the left foot.",
+      "body": "Body continues to turn."
+     }
+    ],
+    "pattern": "The dance consists of 12 measures, with the first four measures using one set of steps, and the remaining eight measures using another.",
+    "cannot_tell": "The speed of the dance and the language spoken by the teacher.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.89
+ }
+}

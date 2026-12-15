@@ -72734,7 +72734,7 @@
   "history": []
  },
  "sudmalinas": {
-  "checked_at": "",
+  "checked_at": "2026-12-15T04:41:01Z",
   "hero": "UOvDHrSXCHU",
   "verdict": "pass",
   "hard_fail": [],
@@ -72747,13 +72747,34 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": true
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
-  "vision": null,
+  "vision": {
+   "dance_visible": true,
+   "people_count": 100,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "professional",
+   "traditional_or_authentic_context": true,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Large-scale traditional dance festival performance with many dancers in formations."
+  },
   "history": []
  },
  "ugros": {
-  "checked_at": "",
+  "checked_at": "2026-12-15T04:41:10Z",
   "hero": "z4436LbnHgY",
   "verdict": "pass",
   "hard_fail": [],
@@ -72766,13 +72787,34 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": true
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 5
   },
-  "vision": null,
+  "vision": {
+   "dance_visible": true,
+   "people_count": 1,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "unsure",
+   "quality": 5,
+   "reason": "Solo dancer performing a high kick indoors, unclear if it is the authentic Ugros dance."
+  },
   "history": []
  },
  "yankadi-macru": {
-  "checked_at": "",
+  "checked_at": "2026-12-15T04:41:18Z",
   "hero": "9i1kw9cZnk4",
   "verdict": "pass",
   "hard_fail": [],
@@ -72785,9 +72827,30 @@
    "not_music_video": true,
    "not_movie": true,
    "not_live": true,
-   "named": true
+   "named": true,
+   "dance_visible": true,
+   "not_talking_head": true,
+   "not_poster": true,
+   "not_vertical": true,
+   "camera_ok": true,
+   "safe": true,
+   "looks_like_dance": true,
+   "vision_quality": 7
   },
-  "vision": null,
+  "vision": {
+   "dance_visible": true,
+   "people_count": 13,
+   "talking_head": false,
+   "text_poster_or_graphic": false,
+   "music_video_or_concert_crowd": false,
+   "vertical_phone_video": false,
+   "camera_quality": "steady_amateur",
+   "traditional_or_authentic_context": false,
+   "unsafe_or_explicit": false,
+   "looks_like_named_dance": "yes",
+   "quality": 7,
+   "reason": "Shows a West African dance class with a live drummer and instructor leading students."
+  },
   "history": []
  }
 }

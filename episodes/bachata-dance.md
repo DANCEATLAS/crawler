@@ -1,8 +1,8 @@
 # Bachata (dance) — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Warm, encouraging, and rhythmically precise dancer who balances deep respect for authentic Dominican roots with clear technical breakdowns.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rhythm of the Heart: The Global Journey of Dominican Bachata
 NARRATION: This is Bachata (dance). 1960s to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (85USoqN6WZ8)
 ON SCREEN: Title card: Bachata (dance) · Dominican Republic · 1960s to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Bachata is performed as a couple dance in open, semi-closed, or close
 NARRATION: The foundational pattern spans an eight-count sequence.
 NARRATION: Counts 1 through 3 consist of three steps moving to the lead's left (starting on the left foot), followed by a toe tap or foot lift on count 4 accompanied by an exaggerated hip check or pop.
 NARRATION: Watch for Hip Check / Pop, Box Step (Paso de Caja), Body Wave.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (85USoqN6WZ8)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Partner couple dance; stays within a small spatial footprint, moving in tight circles, lateral side-to-side lines, or compact box shapes on the social floor.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -337,7 +337,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Bachata is traditionally danced in informal social settings, including family gatherings, community celebrations, dance halls, and social clubs. Dancers wear standard casual or social evening attire. In formal international competitions—such as the IDO World Bachata Championships—performers wear specialized ballroom or Latin performance costumes designed for stage visibility and athletic movement.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '85USoqN6WZ8', 'checked_by_vision_model': True, 'title': 'ATACA & LA ALEMANA Bachata Dance Performance 40 MILLION VIEW PARTY At THE SALSA ROOM'}
 Images: 2 licensed — Rosiestep / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Salsauom / Wikimedia Commons / CC0 (CC0)
 Footage: VALERIA Bachata Dance Performance At TSR TYSONS — https://archive.org/details/youtube-LWXklkGlcys; Jana"Instrumental Waray Waray Chacha"Bachata dance festival #DonMackieAlyasWaray — https://archive.org/details/83354985-2575617039365107-1385332952476418048-n; claim11 — https://archive.org/details/claim11_202206
 Motifs: Close-up shots of guitar strings being arpeggiated alongside rhythmic bongo play, Detailed footwork angles contrasting authentic box steps with lateral side-steps, Dynamic lighting capturing hip movement accents on beat 4, Wide social floor pans highlighting partner connection and effortless turns
@@ -350,7 +350,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 Source: 3 tutorial(s) of this dance studied · videos studied: 3
 Counting: 1-2-3-mark-5-6-7-mark
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full
-Cues: marcar; izquierda derecha izquierda y marca; derecha izquierda derecha y marca; el peso al suelo; abre cierra abre tap; ancho de tus hombros; lado a lado siempre; 1 2 3 tap; 5 6 7 tap; figure 8 for the hips
+Cues: marcar; izquierda derecha izquierda y marca; derecha izquierda derecha y marca; el peso al suelo; 1 2 3 tap; 5 6 7 tap; figure 8 for the hips; abre cierra abre tap; ancho de tus hombros; lado a lado siempre
 Common mistakes the studied teachers name: having weight up instead of on the floor which restricts hip movement; levantar demasiado las piernas en el tap; mover el torso en vez de solo la cadera
 
 Sources (5): https://en.wikipedia.org/wiki/Bachata_(dance); https://www.wikidata.org/wiki/Q12414569; https://es.wikipedia.org/wiki/Bachata_(baile); https://fr.wikipedia.org/wiki/Bachata_(danse); https://de.wikipedia.org/wiki/Bachata

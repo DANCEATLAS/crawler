@@ -1,0 +1,143 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "15",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Expressive dramatic gestures used to reinforce oral verse, character dialogue, and mimicry",
+      "difficulty": "intermediate",
+      "footwork": "technique not described in sources",
+      "formation_and_space": "Circular central open area or simple elevated wooden platform surrounded by audience",
+      "hips_and_torso": "technique not described in sources",
+      "levels_and_jumps": "technique not described in sources",
+      "partnering": "Interactive character pairing and dialogue trading, traditionally including male actors in female roles",
+      "posture": "Upright, open theatrical stance suited for multi-directional arena performance",
+      "signature_moves": [
+        {
+          "description": "Traditional dance form executed at the start of the Saang performance",
+          "name": "Googa Dhamoda"
+        }
+      ],
+      "tempo_feel": "Dynamic, shifting between slow narrative verse delivery and energetic musical dance interludes",
+      "what_to_avoid": "Avoid turning your back to one section of the surrounding audience for extended periods during central dialogue."
+    },
+    "music_profile": {
+      "instruments": [
+        "sarangi",
+        "dholak",
+        "nagara",
+        "nakkara"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "dramatic",
+        "festive",
+        "devotional",
+        "heroic",
+        "humorous"
+      ],
+      "musical_form": "Opens with an hour of preparatory singing and Bhawani invocation, followed by Chambolas and back-and-forth sung dialogue",
+      "reference_recordings": [],
+      "rhythm_pattern": "Chambola, Kafia, Savia, and Raagani folk song rhythmic cycles",
+      "sound_description": "Resonant Haryanvi Raagani vocals accompanied by melodic sarangi phrasing and driving dholak or nagara drum rhythms suited for open-air acoustic spaces.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Haryanvi Raagani style, involving verse recitation, sung dialogues, and devotional offerings (bhait)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Googa Dhamoda opening dance movement",
+        "Theatrical spatial walking in circular performance area",
+        "Improvised facial and gesture mimicry (naqal)"
+      ],
+      "formation": "Central circular open area or raised wooden platform surrounded 360 degrees by audience",
+      "level_notes": "Beginners focus on vocal articulation, rhythmic verse delivery, dramatic gestures, and spatial awareness in an open-air central setting.",
+      "rhythm": "Accompanied by Raagani folk singing, chambolas, and dholak rhythmic cycles"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "d5a34b010ea848ef57c03418213d2e918b4cd300707f4c448ec88921edc68e90",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the precise footwork patterns and bodily mechanics of the Googa Dhamoda dance form? Evidence needed: Field recording or dance notation study of surviving Saang troupe performances in Haryana."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:saang",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Saang",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "fe8df4d4b73de11d",
+      "next_evidence": "Field recording or dance notation study of surviving Saang troupe performances in Haryana.",
+      "question": "What are the precise footwork patterns and bodily mechanics of the Googa Dhamoda dance form?",
+      "source": "https://en.wikipedia.org/wiki/Saang",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement profiles require specific footwork descriptions for interactive dance instruction."
+    }
+  ],
+  "research_file": "research_results/saang.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "saang",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saang",
+    "https://www.wikidata.org/wiki/Q1346068",
+    "https://de.wikipedia.org/wiki/Swang"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

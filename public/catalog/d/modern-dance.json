@@ -355,32 +355,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 11,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "arms",
     "label": "arms and hands"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -389,13 +373,133 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "0BmoHso6eq0",
+   "url": "https://www.youtube.com/watch?v=0BmoHso6eq0",
+   "title": "Easy dance routine for beginners from Modern Dance Workout",
+   "channel": "DanceClassVideo",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "intro",
+     "note": "Teacher introduces the next exercise using feet in a creative way"
+    },
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates walking forward with directional chest pull"
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "Teacher adds big circle round and clip step"
+    },
+    {
+     "t": "1:22",
+     "seconds": 82,
+     "segment": "follow_along",
+     "note": "Teacher and students practice the sequence together to counts"
+    },
+    {
+     "t": "3:24",
+     "seconds": 204,
+     "segment": "follow_along",
+     "note": "Repeated practice of the routine from different angles"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Walking forward with chest pull",
+     "counts": "1-2-3-4",
+     "description": "Walking forward on alternating legs while leaning forward from the chest."
+    },
+    {
+     "name": "Big circle and clip",
+     "counts": "5-6-7-8",
+     "description": "Large circular step with the right foot followed by a clip step into plié."
+    }
+   ],
+   "cues": [
+    "Take a walk forwards on your right leg",
+    "Big circle round with the right foot",
+    "Jump two feet to one",
+    "Heel up to your hip"
+   ],
+   "images": [
+    "Imagine something is pulling you forwards"
+   ],
+   "teacher_style": "The teacher demonstrates the routine alongside her students while giving verbal cues and counts. She breaks down the choreography step by step and encourages the class with positive feedback.",
+   "distinctive_method": "Combining creative imagery ('something is pulling you through the chest') with structured ballet-derived terminology (plié, parallel) for beginners.",
+   "what_works": [
+    "Clear verbal counts and directional explanations",
+    "Demonstrating alongside students from multiple angles"
+   ],
+   "what_hinders": [
+    "Quick transitions between steps without extensive slow-motion drilling"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 12,
+     "topic": "teaching",
+     "observation": "Teacher explains starting position facing front in parallel.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "Teacher demonstrates leg circle and turn out.",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "exact floor friction",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 122,
+     "end_s": 133,
+     "topic": "teaching",
+     "observation": "Teacher leads group practice counting aloud 1 through 8.",
+     "viewpoint": "side, unknown",
+     "cannot_infer": "individual student alignment",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 154,
+     "end_s": 165,
+     "topic": "movement",
+     "observation": "Teacher shows two-foot jump and heel to hip step from the back view.",
+     "viewpoint": "back, unknown",
+     "cannot_infer": "impact absorption",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -405,6 +509,6 @@
   "polished": false,
   "file": "episodes/modern-dance.json"
  },
- "fingerprint": "344f9f5ee4e6321e",
- "updated": "2026-12-12"
+ "fingerprint": "6e1c1e05ddfe00c9",
+ "updated": "2026-12-15"
 }

@@ -242,7 +242,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -250,36 +250,79 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "hlEOvkDY_Zk",
+   "url": "https://www.youtube.com/watch?v=hlEOvkDY_Zk",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "indoor hall with a green gym floor and audience seated on chairs on the sides",
+    "dancers": "group of mixed men and women",
+    "formation_and_space": "group forming parallel lines and moving in processed paths across the gym floor",
+    "posture": "upright torso with soft knees and slight bounces",
+    "footwork": "rhythmic stepping and shuffling matching the drum beats, impossible to see exact weight transfer due to camera angle and distance",
+    "arms_and_hands": "arms active, holding props like sticks, spears, and shields",
+    "hips_and_torso": "subtle torso bounces and hip movement matching the step",
+    "partnering": "none",
+    "levels_jumps_turns": "mostly upright stepping, brief dips and forward bends",
+    "costume_and_props": "men wear blue sleeveless tops, yellow-orange skirts or wraps, large white feather headdresses, and carry shields and spears; women wear purple and blue striped skirts and tops with white hair accessories and carry short sticks",
+    "cannot_infer": "exact foot placement and precise weight shifts due to wide camera angles and movement",
+    "music_heard": {
+     "instruments": [
+      "drum"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 150,
+      "end_s": 160,
+      "what": "women leading a processional line while ululating and stepping rhythmically"
+     },
+     {
+      "start_s": 195,
+      "end_s": 210,
+      "what": "men holding shields and spears moving forward in mock combat formation"
+     },
+     {
+      "start_s": 235,
+      "end_s": 255,
+      "what": "women stepping in a line with upper body bounces and small turns"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 8,
+  "gaps": 7,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/otole-dance.json"
  },
- "fingerprint": "9378e9e835599796",
- "updated": "2026-12-14"
+ "fingerprint": "bc1270047ea65554",
+ "updated": "2026-12-15"
 }

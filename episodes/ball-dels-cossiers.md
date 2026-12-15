@@ -1,8 +1,8 @@
 # Ball dels Cossiers — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; the music & instruments section; the costume & setting section; two or more connections; teaching steps written out; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A local Majorcan cultural historian specializing in Balearic folklore and post-war revivals.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Resurrected Circle of Majorca
 NARRATION: This is Ball dels Cossiers. 14th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (M3OIodUJw1U)
 ON SCREEN: Title card: Ball dels Cossiers · Spain · 14th century
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: The performance centers on six cossiers and a Lady—played by a man or woman—who is defended from a demon.
 NARRATION: The troupe typically dances in a circle with the Lady in the center, though solemn groups like La Oferta, els Mocadors, the Bandanas, and the Mercançó depart from this circular formation.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (M3OIodUJw1U)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Normally the dance is done in a circle, with the Lady in the center, though solemn troupes deviate from this.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -274,7 +274,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'M3OIodUJw1U', 'checked_by_vision_model': True, 'title': "Ball dels Cossiers d'Algaida - Sant Jaume 2017 (2)"}
 Images: 1 licensed — GMA / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Circular formations in town plazas, The central Lady figure flanked by dancers, Historic manuscript pages from Sóller
@@ -284,9 +284,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (3): https://en.wikipedia.org/wiki/Ball_dels_Cossiers; https://www.wikidata.org/wiki/Q108658210; https://es.wikipedia.org/wiki/Baile_de_los_cossiers

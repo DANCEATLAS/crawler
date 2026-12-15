@@ -2,7 +2,7 @@
  "slug": "mwinoghe",
  "name": "Mwinoghe",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-11-29T19:29:12Z",
  "qc_score": 9.6,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Mwinoghe. Modern (post-1950s derivation)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (dRbpe_jasSs)",
      "Title card: Mwinoghe · Malawi · Modern (post-1950s derivation)"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Dancers line up in two rows, with men on one side and women on the other, performing twisting body movements and elaborate foot movements guided by the group leader's commands."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (dRbpe_jasSs)",
      "Signature moves — MISSING",
      "Formation: Two rows with men on one side and women on the other"
     ],
@@ -717,7 +717,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "dRbpe_jasSs",
+   "checked_by_vision_model": true,
+   "title": "Chitipa mwinoghe dance"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -752,8 +756,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -762,18 +766,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -792,7 +796,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -810,6 +813,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "4d100a62483845d4e6fae5ac5153a91722e95599bc11fbbbf0cb96dde823301e",
- "hero_checked": null
+ "input_fingerprint": "d5be04c880f3fba6bd6601216ba3d6dd298ba0f7b2798cadba7f564ef95f287b",
+ "hero_checked": "pass"
 }

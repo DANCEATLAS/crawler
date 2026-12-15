@@ -235,21 +235,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
@@ -260,14 +248,237 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
    "formation": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "rjMd-Cxl0tk",
+   "url": "https://www.youtube.com/watch?v=rjMd-Cxl0tk",
+   "title": "Lil Jon - Snap Yo Fingers I Dance TUTORIAL Part1/3  I YUKI SHUNDO Choreography",
+   "channel": "Yuki Shundo",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the song."
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "full_demo",
+     "note": "The teacher performs the full choreography to the music."
+    },
+    {
+     "t": "1:19",
+     "seconds": 79,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first step, emphasizing the mirror effect."
+    },
+    {
+     "t": "2:05",
+     "seconds": 125,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the second step, focusing on the walk-back."
+    },
+    {
+     "t": "2:25",
+     "seconds": 145,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the third step, focusing on the in-out movement."
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the fourth step, focusing on the three-step back."
+    },
+    {
+     "t": "3:20",
+     "seconds": 200,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the fifth step, focusing on the arm and leg movement."
+    },
+    {
+     "t": "4:20",
+     "seconds": 260,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the sixth step, focusing on the cross-step."
+    },
+    {
+     "t": "4:42",
+     "seconds": 282,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the seventh step, focusing on the in-out movement with the shoulders."
+    },
+    {
+     "t": "5:17",
+     "seconds": 317,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the eighth step, focusing on the shake and snap."
+    },
+    {
+     "t": "6:15",
+     "seconds": 375,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the ninth step, focusing on the arm swing and side movement."
+    },
+    {
+     "t": "7:48",
+     "seconds": 468,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the final step, focusing on the point and turn."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 1",
+     "counts": "5-6-7-8",
+     "description": "Step with the left foot and swing the arms."
+    },
+    {
+     "name": "Step 2",
+     "counts": "1-2-3-4",
+     "description": "Walk back with the left, right, left, right foot."
+    },
+    {
+     "name": "Step 3",
+     "counts": "1-2-3-4",
+     "description": "Left foot goes in, out, in, out."
+    },
+    {
+     "name": "Step 4",
+     "counts": "1-2-3",
+     "description": "Step back three steps with the hands."
+    },
+    {
+     "name": "Step 5",
+     "counts": "1-2",
+     "description": "Feet together and point up to down."
+    },
+    {
+     "name": "Step 6",
+     "counts": "1-2",
+     "description": "Right foot cross, step, and come back."
+    },
+    {
+     "name": "Step 7",
+     "counts": "1-2-3-4",
+     "description": "In, out, in, out with the knees and arms."
+    },
+    {
+     "name": "Step 8",
+     "counts": "1-2",
+     "description": "Shake and snap."
+    },
+    {
+     "name": "Step 9",
+     "counts": "1-2",
+     "description": "Swing arms right, left, and go to the side."
+    },
+    {
+     "name": "Step 10",
+     "counts": "1-2-3-4",
+     "description": "Point down and step with the left foot, then turn around."
+    }
+   ],
+   "cues": [
+    "Let's go",
+    "I'm your mirror",
+    "Snap your fingers",
+    "Everything together"
+   ],
+   "images": [
+    "running man",
+    "hands to the ceiling"
+   ],
+   "teacher_style": "The teacher uses a direct, step-by-step approach, frequently reminding students that she is mirroring them. She breaks down complex movements into smaller, manageable parts, often demonstrating them at a slower tempo before speeding up.",
+   "distinctive_method": "The teacher uses a mirror-image approach throughout the entire tutorial, which is a very effective way to teach dance choreography.",
+   "what_works": [
+    "The teacher breaks down the choreography into small, manageable segments.",
+    "The teacher uses a mirror-image approach, which makes it easier for students to follow along.",
+    "The teacher demonstrates the steps at a slower tempo before performing them at full speed."
+   ],
+   "what_hinders": [
+    "The teacher does not provide any verbal cues for the counts, which can make it difficult for students to keep track of the rhythm.",
+    "The teacher does not provide any feedback or corrections, which can make it difficult for students to know if they are performing the steps correctly."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher introduces herself and the song, then demonstrates the full choreography.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 120,
+     "end_s": 130,
+     "topic": "movement",
+     "observation": "The teacher breaks down the first step, emphasizing the mirror effect.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 205,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "The teacher breaks down the second step, focusing on the walk-back.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 225,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "The teacher breaks down the third step, focusing on the in-out movement.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 307,
+     "end_s": 317,
+     "topic": "movement",
+     "observation": "The teacher breaks down the fourth step, focusing on the three-step back.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "The teacher breaks down the fifth step, focusing on the arm and leg movement.",
+     "viewpoint": "mirror",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "KH1_HW5ICsc",
@@ -319,6 +530,6 @@
   "polished": false,
   "file": "episodes/snap-yo-fingers.json"
  },
- "fingerprint": "887379394648cdd8",
- "updated": "2026-12-05"
+ "fingerprint": "4e4926713a424abb",
+ "updated": "2026-12-15"
 }

@@ -1,6 +1,6 @@
 # Agbekor — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed images (3 needed); posture, arms and hands; the costume & setting section; notable figures
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Listen for the lead drummer's initial call
 NARRATION: Execute the 'call to turn' transition
-NARRATION: Count it: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars.
+NARRATION: Count it: the teacher uses verbal cues and rhythmic vocalizations rath.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -104,7 +104,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars. The meter is 12/8 (implied by polyrhythmic Ewe structure).
+NARRATION: Count: the teacher uses verbal cues and rhythmic vocalizations rath. The meter is 12/8 (implied by polyrhythmic Ewe structure).
 NARRATION: Rhythm pattern: Highly polyrhythmic interactions between multiple percussion instruments.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -116,10 +116,10 @@ NEEDS: tempo
 NARRATION: Step 1: Listen for the lead drummer's initial call
 NARRATION: Step 2: Execute the 'call to turn' transition
 NARRATION: Drill: Identify the specific rhythm of the 'call to turn'
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues and rhythmic vocalizations rath · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Perform the specific movement sequence dictated by the drum call
@@ -127,7 +127,7 @@ NARRATION: Step 4: Execute the closing 'call to turn' to finish the sequence
 NARRATION: Drill: Practice the basic stance while listening to the polyrhythms
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues and rhythmic vocalizations rath · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -143,7 +143,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher uses verbal cues and rhythmic vocalizations rath.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -172,7 +172,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars. The meter is 12/8 (implied by polyrhythmic Ewe structure).
+NARRATION: Count: the teacher uses verbal cues and rhythmic vocalizations rath. The meter is 12/8 (implied by polyrhythmic Ewe structure).
 NARRATION: Rhythm pattern: Highly polyrhythmic interactions between multiple percussion instruments.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -183,10 +183,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Transition between slow and fast sections as signaled
 NARRATION: Drill: Execute the 'call to turn' movement in isolation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues and rhythmic vocalizations rath · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Call to turn: A specific movement sequence that precedes and follows every drum-called dance variation
@@ -194,7 +194,7 @@ NARRATION: Drill: Sync the turn with a partner to ensure timing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues and rhythmic vocalizations rath · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -210,7 +210,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher uses verbal cues and rhythmic vocalizations rath.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group ensemble; movements are preceded and followed by a 'call to turn'
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -238,7 +238,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars. The meter is 12/8 (implied by polyrhythmic Ewe structure).
+NARRATION: Count: the teacher uses verbal cues and rhythmic vocalizations rath. The meter is 12/8 (implied by polyrhythmic Ewe structure).
 NARRATION: Rhythm pattern: Highly polyrhythmic interactions between multiple percussion instruments.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -250,10 +250,10 @@ NEEDS: tempo
 NARRATION: Step 1: Execute the closing 'call to turn' to finish the sequence
 NARRATION: Step 2: Transition between slow and fast sections as signaled
 NARRATION: Drill: Transition from slow-tempo movement to the 'call to turn'
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues and rhythmic vocalizations rath · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Call to turn: A specific movement sequence that precedes and follows every drum-called dance variation
@@ -261,7 +261,7 @@ NARRATION: Drill: Respond to a surprise drum call for a new movement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: the teacher uses verbal cues and rhythmic vocalizations rath · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -277,7 +277,7 @@ ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars.
+NARRATION: Count-in: the teacher uses verbal cues and rhythmic vocalizations rath.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Group ensemble; movements are preceded and followed by a 'call to turn'
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -314,9 +314,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
-Counting: count the 12/8 (implied by polyrhythmic Ewe structure) bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher uses verbal cues and rhythmic vocalizations rath
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: step step step; turn turn; watch the feet
 
 Sources (2): https://en.wikipedia.org/wiki/Agbekor; https://www.wikidata.org/wiki/Q4691650

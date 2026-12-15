@@ -1,6 +1,6 @@
 # Dougie — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; the hero video's vision check; licensed images (3 needed); two or more connections
 
@@ -138,6 +138,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: not dipping between steps
+NARRATION: Teachers of this dance warn against: staying inside yourself
+NARRATION: Teachers of this dance warn against: not moving the chest
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated side-to-side torso sway and hand-through-hair gesture. · For children: Imitation game copying the hand-through-hair and side-to-side motion.
 MUSIC: silence
@@ -207,6 +209,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: not dipping between steps
+NARRATION: Teachers of this dance warn against: staying inside yourself
+NARRATION: Teachers of this dance warn against: not moving the chest
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated side-to-side torso sway and hand-through-hair gesture. · For children: Imitation game copying the hand-through-hair and side-to-side motion.
 MUSIC: silence
@@ -275,6 +279,8 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: not dipping between steps
+NARRATION: Teachers of this dance warn against: staying inside yourself
+NARRATION: Teachers of this dance warn against: not moving the chest
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated side-to-side torso sway and hand-through-hair gesture. · For children: Imitation game copying the hand-through-hair and side-to-side motion.
 MUSIC: silence
@@ -320,10 +326,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
 Demonstration: views used by most teachers: front, mirror; tempo progression: slow → full; repetitions per step: about 4
-Cues: out step; dip; right left right left
-Common mistakes the studied teachers name: not dipping between steps
+Cues: out step; dip; right left right left; left right right left; put a book bag on; dive in; keep the swag
+Common mistakes the studied teachers name: not dipping between steps; staying inside yourself; not moving the chest
 
 Sources (3): https://en.wikipedia.org/wiki/Dougie; https://www.wikidata.org/wiki/Q934009; https://it.wikipedia.org/wiki/Dougie_(danza)

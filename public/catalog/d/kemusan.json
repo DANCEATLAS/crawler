@@ -253,36 +253,178 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "formation": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "YVQlbKc2uzY",
+   "url": "https://www.youtube.com/watch?v=YVQlbKc2uzY",
+   "title": "【南舞团】《科目三》保姆级分解舞蹈教学【Nan Crew】Haidilao Dance Tutorial",
+   "channel": "北京南舞团",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Chinese",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and the tutorial."
+    },
+    {
+     "t": "0:39",
+     "seconds": 39,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the hand movements."
+    },
+    {
+     "t": "1:30",
+     "seconds": 90,
+     "segment": "breakdown",
+     "note": "The teacher explains the footwork and weight distribution."
+    },
+    {
+     "t": "5:04",
+     "seconds": 304,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand movements with counts."
+    },
+    {
+     "t": "6:47",
+     "seconds": 407,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand movements with counts and variations."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Arm movement",
+     "counts": "1-2-3-4",
+     "description": "stationary; Right hand straight, left hand bent, then switch, then cross arms",
+     "t": "0:43",
+     "seconds": 43
+    },
+    {
+     "name": "Footwork",
+     "counts": "1-2-3-4",
+     "description": "weight on one foot, other foot taps, then switch; upper body leans to the side of the weight-bearing foot",
+     "t": "1:36",
+     "seconds": 96
+    },
+    {
+     "name": "Arm movement",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "stationary; arms rotate and cross",
+     "t": "5:05",
+     "seconds": 305
+    },
+    {
+     "name": "Arm movement",
+     "counts": "1-2-3-4 / 5-6-7-8",
+     "description": "stationary; arms rotate and cross in front of chest",
+     "t": "7:31",
+     "seconds": 451
+    }
+   ],
+   "cues": [
+    "1-2-3-4",
+    "5-6-7-8",
+    "left-right-left-right"
+   ],
+   "images": [
+    "the dance is like a 'gentleman' dance",
+    "the body should maintain an 'N' shape"
+   ],
+   "common_mistakes": [
+    "shifting weight to the wrong side",
+    "not keeping the weight on the supporting leg",
+    "moving the weight before the foot is planted"
+   ],
+   "safety": [
+    "be careful not to hit yourself when doing the wrist twist"
+   ],
+   "teacher_style": "The teacher provides a detailed, step-by-step breakdown of the dance, focusing on technical aspects like weight distribution and hand movements. He encourages students to adapt the dance to their own style while maintaining the core movements.",
+   "distinctive_method": "The teacher emphasizes the importance of weight distribution and explains how it affects the overall look of the dance.",
+   "what_works": [
+    "clear, step-by-step instructions",
+    "focus on common mistakes"
+   ],
+   "what_hinders": [
+    "the teacher speaks quickly"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of a mirror and explains the dance.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 40,
+     "end_s": 50,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the hand movements.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 130,
+     "end_s": 140,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the footwork.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 250,
+     "end_s": 260,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the weight shift.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.91,
+    "from_s": 19,
+    "to_s": 499,
+    "asked_on": "2026-12-15",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "Bup3XZOW4hA",
@@ -338,11 +480,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 9,
+  "gaps": 8,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/kemusan.json"
  },
- "fingerprint": "5ae23e1834eca673",
- "updated": "2026-12-04"
+ "fingerprint": "329eb59ed6fe9da0",
+ "updated": "2026-12-15"
 }

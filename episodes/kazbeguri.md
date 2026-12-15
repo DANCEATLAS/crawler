@@ -1,6 +1,6 @@
 # Kazbeguri — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to
 
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Upright, strict postural setup with shoulders set and core braced
 NARRATION: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -117,15 +117,17 @@ NARRATION: Step 1: Upright, strict postural setup with shoulders set and core br
 NARRATION: Step 2: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
 NARRATION: Footwork from the sources: Vigorous, percussive foot stomping executed in black boots.
 NARRATION: Drill: Stand in neutral mountain stance with rigid spine and level eye line
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Dynamic directional changes driven by vigorous, synchronized pacing
 NARRATION: Drill: Single-count heavy downward foot stomps alternating right and left
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -138,13 +140,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline.
+NARRATION: Teachers of this dance warn against: yumşaq olmamalıdır
+NARRATION: Teachers of this dance warn against: əllər bu qaydada olmamalıdır
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +178,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -185,9 +189,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Upright, strict postural setup with shoulders set and core braced
 NARRATION: Step 2: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
 NARRATION: Drill: Double stomp cadence on alternating feet
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Dynamic directional changes driven by vigorous, synchronized pacing
@@ -196,6 +201,7 @@ NARRATION: Drill: Forward traveling stomp sequence across four counts
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,13 +214,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline.
+NARRATION: Teachers of this dance warn against: yumşaq olmamalıdır
+NARRATION: Teachers of this dance warn against: əllər bu qaydada olmamalıdır
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -244,7 +252,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3-4.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -255,9 +263,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Rhythmic, percussive downward foot stomps onto the flat or ball of the foot
 NARRATION: Step 2: Dynamic directional changes driven by vigorous, synchronized pacing
 NARRATION: Drill: Continuous rhythmic stomping combinations across 16 counts
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Foot Stomping: Forceful, percussive strikes into the floor imitating the rugged, cold alpine terrain.
@@ -265,6 +274,7 @@ NARRATION: Drill: Synchronized line transitions maintaining strict spacing
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -277,13 +287,15 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid loose, casual posture, soft unaccented stepping, or modern theatrical hip movements inconsistent with mountain discipline.
+NARRATION: Teachers of this dance warn against: yumşaq olmamalıdır
+NARRATION: Teachers of this dance warn against: əllər bu qaydada olmamalıdır
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic stomps from a sturdy armless chair, lifting the foot 2 to 4 inches before tapping firmly into the floor while holding an upright mountain posture. · For children: Play 'Mountain Blizzard Freeze', where dancers stomp rhythmically to imitate walking through mountain snow and must freeze in strict posture whenever the drum stops. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -320,9 +332,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: 1-2-3-4
+Common mistakes the studied teachers name: yumşaq olmamalıdır; əllər bu qaydada olmamalıdır
 
 Sources (3): https://en.wikipedia.org/wiki/Georgian_dance; https://www.wikidata.org/wiki/Q3647082; https://fr.wikipedia.org/wiki/Danse_traditionnelle_géorgienne

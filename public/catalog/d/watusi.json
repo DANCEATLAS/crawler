@@ -318,7 +318,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -330,16 +330,143 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "T1gw3XOC5Zs",
+   "url": "https://www.youtube.com/watch?v=T1gw3XOC5Zs",
+   "title": "Learn the Watusi basic step",
+   "channel": "Ben Nash",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the dance style while lying on the floor."
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "full_demo",
+     "note": "The teacher performs the Watusi to music."
+    },
+    {
+     "t": "0:56",
+     "seconds": 56,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the footwork and arm movements."
+    },
+    {
+     "t": "2:18",
+     "seconds": 138,
+     "segment": "layering",
+     "note": "The teacher explains the body movement and how to dance with a partner."
+    },
+    {
+     "t": "3:29",
+     "seconds": 209,
+     "segment": "music_practice",
+     "note": "The teacher practices the steps to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Watusi basic step",
+     "counts": "1-and-2-and-3-and-4-and-5-and-6-and-7-and-8",
+     "description": "A solo dance with knees flexed, alternating vertical arm pumps, and rhythmic footwork."
+    }
+   ],
+   "cues": [
+    "kick",
+    "brush",
+    "shimmy-shimmy-shake"
+   ],
+   "images": [
+    "pushing into the ground",
+    "tuck them into my ribs"
+   ],
+   "common_mistakes": [
+    "not tucking arms into ribs",
+    "not adding enough shoulder movement"
+   ],
+   "teacher_style": "The teacher is informal and enthusiastic, often speaking directly to the camera. He uses a mix of demonstration and verbal explanation to guide the viewer through the steps.",
+   "distinctive_method": "The teacher uses a very casual, conversational approach, even starting the video while lying on the floor, which creates a relaxed and accessible learning environment.",
+   "what_works": [
+    "clear breakdown of footwork and arm movements",
+    "demonstration from multiple angles"
+   ],
+   "what_hinders": [
+    "the teacher's informal and sometimes rambling style"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 25,
+     "topic": "teaching",
+     "observation": "The teacher introduces the dance while lying on the floor, creating a casual atmosphere.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 26,
+     "end_s": 56,
+     "topic": "movement",
+     "observation": "The teacher performs the Watusi with vertical arm pumps and slight knee flexes.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 57,
+     "end_s": 120,
+     "topic": "teaching",
+     "observation": "The teacher focuses on the footwork, explaining the kick and brush.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 224,
+     "end_s": 240,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the body movement from the side.",
+     "viewpoint": "side",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 340,
+     "end_s": 355,
+     "topic": "teaching",
+     "observation": "The teacher explains how to coordinate the arm movements with the body.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 398,
+     "end_s": 410,
+     "topic": "teaching",
+     "observation": "The teacher adds the shoulder shimmy to the movement.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -349,6 +476,6 @@
   "polished": false,
   "file": "episodes/watusi.json"
  },
- "fingerprint": "e5f8b2d7db9d7fdf",
- "updated": "2026-12-02"
+ "fingerprint": "6e58e849a07e5346",
+ "updated": "2026-12-15"
 }

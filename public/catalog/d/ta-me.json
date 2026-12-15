@@ -256,13 +256,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
@@ -272,28 +268,64 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "MRkxkmk2mc0",
+   "url": "https://www.youtube.com/watch?v=MRkxkmk2mc0",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "stage performance in a theater with red curtains and backdrop",
+    "dancers": "large mixed group of adults, youth, and children, both men and women",
+    "formation_and_space": "tiered rows with women and children seated in front rows and men standing in rows behind them",
+    "posture": "seated upright or kneeling on the floor for women/children; standing upright with bent knees for men on the sides",
+    "footwork": "seated dancers do not use footwork; standing men on sides step and stamp in place",
+    "arms_and_hands": "synchronized hand and arm gestures, sweeping motions, clapping, and raising fists",
+    "hips_and_torso": "minimal torso movement, upper body sway with arm gestures",
+    "partnering": "none",
+    "levels_jumps_turns": "seated level, floor level, and standing level; occasional lower stance for men",
+    "costume_and_props": "matching patterned black-and-white tops and dresses, leaf skirts, leaf head garlands, and flower hair ornaments",
+    "cannot_infer": "exact footwork details of standing dancers due to camera angles and framing",
+    "music_heard": {
+     "instruments": [
+      "acoustic guitar"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 139,
+      "end_s": 142,
+      "what": "seated and standing dancers sweep arms outward in unison to the side with open palms"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ta-me.json"
  },
- "fingerprint": "59181afe06098c0f",
- "updated": "2026-12-14"
+ "fingerprint": "5fd36cc5272bc2c1",
+ "updated": "2026-12-15"
 }

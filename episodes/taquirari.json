@@ -2,7 +2,7 @@
  "slug": "taquirari",
  "name": "Taquirari",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:08Z",
+ "built_at": "2026-12-15T05:37:39Z",
  "researched_at": "2026-12-14T01:10:00Z",
  "qc_score": 8.4,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Taquirari. Colonial to 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (bxaRvhcvVWc)",
      "Title card: Taquirari · Bolivia · Colonial to 20th century"
     ],
     "music": "theme (30 s)"
@@ -103,7 +103,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (bxaRvhcvVWc)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -689,7 +689,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "bxaRvhcvVWc",
+   "checked_by_vision_model": true,
+   "title": "Luichi NoDJ ... Bailes Tradicionales - Taquirari 01"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -771,18 +775,18 @@
    "repetitions per step: about 3"
   ],
   "cues": [
-   "vuelta",
-   "floreo",
-   "escobilla'o",
-   "zapateo",
-   "paseo",
-   "atrs cruza pisa",
-   "mujer pie derecho hombre pie izquierdo",
-   "tomamos pareja",
-   "let it go",
-   "open lunge",
-   "simple turn",
-   "illusion"
+   "change your weight",
+   "change the angle",
+   "one two three five six seven",
+   "forward on one back on five",
+   "march on the spot",
+   "walk forward",
+   "do it again",
+   "to the side",
+   "turn",
+   "mujeres",
+   "exhibela",
+   "abajo"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -800,7 +804,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "posture, arms and hands",
   "the how-it-is-danced section",
@@ -818,6 +821,6 @@
  "claims_verified": 7,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "b1649957e4e0f3770c9e4c0b3776086450a4ab5203e2697ea8c1f8ff89fb5163",
- "hero_checked": null
+ "input_fingerprint": "25f06298e0af11db53db740b3acca7f8d4b125c5642ca95bb6c522d091edec43",
+ "hero_checked": "pass"
 }

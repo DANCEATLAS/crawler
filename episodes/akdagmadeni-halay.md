@@ -1,8 +1,8 @@
 # Akdağmadeni halay — episode pack
 
-*Status: draft · built 2026-12-14 · judge 8.65 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 8.65 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A focused, ground-connected Anatolian folk dance specialist emphasizing precise foot placement and community sync.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Underground Origins of Turkey's National Dance
 NARRATION: This is Akdağmadeni halay. early 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ZfcNkEjAZE0)
 ON SCREEN: Title card: Akdağmadeni halay · Turkey · early 20th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed in a semi-circular or line formation with part
 NARRATION: Dancers execute a slow-paced sequence characterized by intense bending movements and rhythmic foot strikes.
 NARRATION: The sequence begins on the right foot, taking three steps diagonally to the right.
 NARRATION: Watch for Left Foot Inward Placement.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ZfcNkEjAZE0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Semi-circular or line formation moving along a curved spatial path
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -315,7 +315,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed at community gatherings and festive celebrations, dancers link hands or shoulders in a line or semi-circle. The first and last dancers in the chain frequently hold and wave a mendil, a traditional handkerchief.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ZfcNkEjAZE0', 'checked_by_vision_model': True, 'title': 'Yozgat Akdağmadeni halay 5'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Close-up of foot strikes and toe-inward/heel-outward placement, Wide shot of connected semi-circular line moving in unison, Mendil handkerchief waving at the head of the chain
@@ -325,9 +325,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (2): https://en.wikipedia.org/wiki/Halay; https://www.wikidata.org/wiki/Q24913871

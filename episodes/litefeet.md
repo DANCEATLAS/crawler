@@ -1,8 +1,8 @@
 # Litefeet — episode pack
 
-*Status: draft · built 2026-11-29 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): meter; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): meter; a verified recording to listen to; licensed images (3 needed); posture, arms and hands; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Harlem street dance expert
@@ -114,7 +114,7 @@ NEEDS: meter
 NARRATION: Step 1: shuffling
 NARRATION: Step 2: Tone Wop
 NARRATION: Drill: shuffling footwork drill
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -135,11 +135,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: doing a shuffle instead of a place
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -182,7 +182,7 @@ NEEDS: meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: shuffling
 NARRATION: Step 2: Tone Wop
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -206,11 +206,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: doing a shuffle instead of a place
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -253,7 +253,7 @@ NEEDS: meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Chicken Noodle Soup
 NARRATION: Step 2: Aunt Jackie
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 8
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3 · repetitions: 3
@@ -276,11 +276,11 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: doing a shuffle instead of a place
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated shuffling and upper body movements inspired by Litefeet. · For children: A fun rhythm game mimicking the weightless footwork of Litefeet. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
 NARRATION: Count-in: 1-2-3.
@@ -320,9 +320,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 1-2-3
-Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 3
-Cues: raise your leg; bring it down; put your hands together
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 8
+Cues: raise your leg; bring it down; put your hands together; tell a friend; feel me; rev up
+Common mistakes the studied teachers name: doing a shuffle instead of a place
 
 Sources (3): https://en.wikipedia.org/wiki/Litefeet; https://www.wikidata.org/wiki/Q20657199; https://pt.wikipedia.org/wiki/Litefeet

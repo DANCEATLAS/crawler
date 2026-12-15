@@ -264,32 +264,79 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "ZfcNkEjAZE0",
+   "url": "https://www.youtube.com/watch?v=ZfcNkEjAZE0",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor evening event, likely a wedding or celebration, with guests seated at tables",
+    "dancers": "group of women and girls, mixed ages",
+    "formation_and_space": "semi-circle, moving slowly to the right",
+    "posture": "upright torso, knees slightly bent, weight shifts with steps",
+    "footwork": "rhythmic stepping, moving to the right, with occasional pauses and slight kicks or toe-heel placements",
+    "arms_and_hands": "linked by hands or fingers, arms held at shoulder height or slightly lower, swaying with the movement",
+    "hips_and_torso": "minimal movement, torso follows the direction of the step",
+    "partnering": "linked in a line, no individual partnering",
+    "levels_jumps_turns": "mostly level, no jumps or floor work, occasional slight turns or pivots",
+    "costume_and_props": "casual and formal dresses, some wearing headscarves",
+    "cannot_infer": "exact footwork details due to camera movement and distance",
+    "music_heard": {
+     "instruments": [
+      "keyboard",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "dancers in a line, holding hands, moving to the right with a rhythmic step"
+     },
+     {
+      "start_s": 15,
+      "end_s": 25,
+      "what": "dancers perform a slight bend and step, maintaining the line formation"
+     },
+     {
+      "start_s": 40,
+      "end_s": 50,
+      "what": "dancers continue the rhythmic step, swaying arms in unison"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/akdagmadeni-halay.json"
  },
- "fingerprint": "e4e612ff31970153",
- "updated": "2026-12-14"
+ "fingerprint": "d29f566ab4adbf6f",
+ "updated": "2026-12-15"
 }

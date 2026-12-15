@@ -82,7 +82,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -90,39 +90,63 @@
     "label": "passed every quality gate and the independent judge"
    },
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
    },
    {
     "key": "signature_moves",
     "label": "two or more signature moves"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "6cb395afe48d579f",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "36BSCDa2Se4",
+   "url": "https://www.youtube.com/watch?v=36BSCDa2Se4",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor park or lawn with a large building and mountains in the background",
+    "dancers": "one solo male dancer",
+    "formation_and_space": "solo stationary dancer on grass",
+    "posture": "upright torso shifting between standing and wide-stance knee bends",
+    "footwork": "feet remain mostly in place with wide stance knee flexions and occasional weight shifts",
+    "arms_and_hands": "arms extend outward, cross over chest, and gesture with open hands",
+    "hips_and_torso": "minimal hip movement, torso bobs and bends with knee flexions",
+    "partnering": "none",
+    "levels_jumps_turns": "standing and squatting levels; no jumps or turns",
+    "costume_and_props": "grey tank top, purple wrap skirt, and shell or bead necklace; barefoot",
+    "cannot_infer": "exact foot placement details and floor contact due to grass and camera angle",
+    "music_heard": {
+     "instruments": [],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 14,
+      "end_s": 22,
+      "what": "dancer bends knees into wide stance, extends arms outward, and claps hands rhythmically while singing"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "dd03c897a7f3aadf",
+ "updated": "2026-12-15"
 }

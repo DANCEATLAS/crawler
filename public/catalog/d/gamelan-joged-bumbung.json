@@ -333,16 +333,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 10,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -357,24 +353,113 @@
     "label": "formation and use of space"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "2kY-fu0j0Ek",
+   "url": "https://www.youtube.com/watch?v=2kY-fu0j0Ek",
+   "title": "Tutorial Tabuh Joged Bumbung | Rindik Bali",
+   "channel": "Restu Pinatih",
+   "analysed_on": "2026-12-15",
+   "level": "intermediate",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:12",
+     "seconds": 12,
+     "segment": "full_demo",
+     "note": "The teacher plays the full Joged Bumbung composition on the rindik."
+    },
+    {
+     "t": "1:11",
+     "seconds": 71,
+     "segment": "breakdown",
+     "note": "Slow demonstration of the main melodic phrase."
+    },
+    {
+     "t": "2:55",
+     "seconds": 175,
+     "segment": "slow_practice",
+     "note": "Slow repetition of the interlocking patterns."
+    },
+    {
+     "t": "3:34",
+     "seconds": 214,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of the transition and ending sequence."
+    },
+    {
+     "t": "5:21",
+     "seconds": 321,
+     "segment": "follow_along",
+     "note": "The teacher plays the piece at a moderate tempo for students to follow."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Main Melody",
+     "counts": "1-2-3-4",
+     "description": "The primary melodic line played with the right hand while the left hand provides the bass."
+    },
+    {
+     "name": "Interlocking Pattern",
+     "counts": "1-2-3-4",
+     "description": "Rapid alternating strikes between the two mallets to create a continuous rhythmic texture."
+    }
+   ],
+   "cues": [
+    "Tabuh Joged Bumbung",
+    "Rindik Bali",
+    "Pelan-pelan"
+   ],
+   "teacher_style": "The teacher demonstrates the musical patterns of the Joged Bumbung on a bamboo rindik instrument. He uses a top-down view to clearly show the mallet placement and interlocking rhythms.",
+   "distinctive_method": "The use of a fixed overhead camera angle specifically designed to show the spatial relationship between the mallets and the bamboo keys.",
+   "what_works": [
+    "The overhead camera angle provides a clear view of which bamboo tubes are being struck.",
+    "The slow-motion segments help in understanding the complex interlocking rhythms."
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation for the specific musical theory or tuning used."
+   ],
+   "evidence": [
+    {
+     "start_s": 12,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "The teacher plays a bamboo xylophone with two mallets, using a top-down view.",
+     "viewpoint": "overhead",
+     "cannot_infer": "exact tuning of each bamboo tube",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 71,
+     "end_s": 120,
+     "topic": "teaching",
+     "observation": "The teacher repeats a specific melodic phrase at a slower tempo.",
+     "viewpoint": "overhead",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -384,6 +469,6 @@
   "polished": false,
   "file": "episodes/gamelan-joged-bumbung.json"
  },
- "fingerprint": "6a53db0f954c9dcc",
- "updated": "2026-12-08"
+ "fingerprint": "fda83c23c45c55e2",
+ "updated": "2026-12-15"
 }

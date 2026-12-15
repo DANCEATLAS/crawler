@@ -242,16 +242,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -265,12 +261,126 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
+   "signature_moves": "lesson",
    "rhythm": "performance",
    "sound": "performance",
-   "study_video": "performance"
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "QzxIs4CJfos",
+   "url": "https://www.youtube.com/watch?v=QzxIs4CJfos",
+   "title": "Manang Biday folk dance|Easy steps",
+   "channel": "Life w Jo",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Dancer in traditional costume poses."
+    },
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "breakdown",
+     "note": "Demonstration of touch step."
+    },
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "breakdown",
+     "note": "Demonstration of waltz step."
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "Demonstration of polka step."
+    },
+    {
+     "t": "0:34",
+     "seconds": 34,
+     "segment": "breakdown",
+     "note": "Demonstration of slide step."
+    },
+    {
+     "t": "0:45",
+     "seconds": 45,
+     "segment": "breakdown",
+     "note": "Demonstration of bleking step."
+    },
+    {
+     "t": "0:48",
+     "seconds": 48,
+     "segment": "breakdown",
+     "note": "Demonstration of change step."
+    },
+    {
+     "t": "1:04",
+     "seconds": 64,
+     "segment": "breakdown",
+     "note": "Demonstration of close step."
+    },
+    {
+     "t": "2:10",
+     "seconds": 130,
+     "segment": "other",
+     "note": "Credits screen showing name and class."
+    }
+   ],
+   "steps": [
+    {
+     "name": "touch step"
+    },
+    {
+     "name": "waltz"
+    },
+    {
+     "name": "polka"
+    },
+    {
+     "name": "slide step"
+    },
+    {
+     "name": "bleking step"
+    },
+    {
+     "name": "change step"
+    },
+    {
+     "name": "close step"
+    }
+   ],
+   "teacher_style": "The instructor demonstrates basic steps with on-screen text labels indicating step names while dancing silently to background music. There is no verbal instruction given during the video.",
+   "distinctive_method": "Silent demonstration relying solely on text overlays for step names.",
+   "what_works": [
+    "Clear on-screen text labels identifying each step."
+   ],
+   "what_hinders": [
+    "No verbal explanation or counts provided."
+   ],
+   "evidence": [
+    {
+     "start_s": 2,
+     "end_s": 7,
+     "topic": "movement",
+     "observation": "Dancer demonstrates touch step with skirt holding.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact counts",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "YAmAKpqQHmQ",
@@ -336,6 +446,6 @@
   "polished": false,
   "file": "episodes/manang-biday.json"
  },
- "fingerprint": "64a2291e88ee82e8",
- "updated": "2026-12-14"
+ "fingerprint": "8dc75489c0273d44",
+ "updated": "2026-12-15"
 }

@@ -3,31 +3,27 @@
  "what_this_is": "The reading list of the mentor's study. A finding is shown only when the words quoted for it were found in the source. Most studies are about learning movement in general, not dance. Read by a machine, not yet checked by a person.",
  "counts": {
   "topics": 112,
-  "read": 90,
-  "next": 6,
-  "waiting": 2,
-  "thin": 14,
+  "read": 93,
+  "next": 2,
+  "waiting": 0,
+  "thin": 17,
   "no_sources": 0,
   "unanswered": 0,
   "owner_topics": 46,
-  "owner_read": 31,
-  "papers": 52,
-  "papers_shown": 52,
-  "findings_checked": 411,
+  "owner_read": 34,
+  "papers": 55,
+  "papers_shown": 55,
+  "findings_checked": 428,
   "searches": 58,
-  "searches_asked": 32
+  "searches_asked": 33
  },
  "a_night": {
   "topics": 6,
   "papers": 4
  },
  "next": [
-  "learning_in_the_first_language",
-  "mouth_music_for_dancing",
-  "songs_that_time_the_work",
-  "call_and_response",
-  "music_with_a_part_left_out",
-  "music_taught_through_movement"
+  "saying_the_cue_oneself",
+  "the_musical_phrase"
  ],
  "groups": [
   {
@@ -1663,63 +1659,166 @@
     {
      "key": "learning_in_the_first_language",
      "name": "learning in the first language",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "from_what_you_already_do",
       "dance_is_for_everyone"
-     ]
+     ],
+     "on": "2026-12-15"
     },
     {
      "key": "mouth_music_for_dancing",
      "name": "mouth music for dancing",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "counts_and_rhythm",
       "culture_and_meaning"
-     ]
+     ],
+     "on": "2026-12-15"
     },
     {
      "key": "songs_that_time_the_work",
      "name": "songs that time the work",
-     "state": "next",
+     "state": "read",
      "tags": [
       "counts_and_rhythm",
       "social_connection"
+     ],
+     "on": "2026-12-15",
+     "principle": "Songs timed to physical labor coordinate movement and synchronize groups while reducing the feeling of boredom.",
+     "for_the_teacher": [
+      "Use rhythmic music and call-and-response patterns early in practice to coordinate movement and build connection."
+     ],
+     "findings": [
+      {
+       "finding": "Rhythmic a cappella work songs increase productivity and coordinate physical movement.",
+       "quote": "Most agricultural work songs were rhythmic, a cappella songs intended to increase productivity while reducing feelings of boredom.",
+       "source": "https://en.wikipedia.org/wiki/Work_song"
+      },
+      {
+       "finding": "A call-and-response format helps foster dialogue and collaboration.",
+       "quote": "The call and response format showcases the ways in which work songs foster dialogue.",
+       "source": "https://en.wikipedia.org/wiki/Work_song"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Work_song",
+       "title": "Work song",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
      ]
     },
     {
      "key": "call_and_response",
      "name": "call and response",
-     "state": "next",
+     "state": "read",
      "tags": [
       "counts_and_rhythm",
       "social_connection",
       "play_and_variation"
+     ],
+     "on": "2026-12-15",
+     "principle": "Call and response creates a conversational back-and-forth structure where one participant performs a phrase and another answers with commentary, repetition, or a contrasting pattern.",
+     "for_the_teacher": [
+      "Demonstrate a short movement phrase and prompt the learner to answer by echoing it or performing a contrasting movement."
+     ],
+     "findings": [
+      {
+       "finding": "Call and response is a compositional technique where two distinct phrases succeed one another like a conversation.",
+       "quote": "In music, call and response is a compositional technique, often a succession of two distinct phrases that works like a conversation in music.",
+       "source": "https://en.wikipedia.org/wiki/Call_and_response_(music)"
+      },
+      {
+       "finding": "The responding group or person can reply with either the exact same pattern or a different one.",
+       "quote": "The master drummer sets a pattern, and the accompanying drummer responds with either the same or a different pattern.",
+       "source": "https://en.wikipedia.org/wiki/Call_and_response_(music)"
+      },
+      {
+       "finding": "Call and response practices in performance frequently incorporate specific body and foot movements.",
+       "quote": "These call-and-response practices were often accompanied with specific dance movements and/or foot movements.",
+       "source": "https://en.wikipedia.org/wiki/Call_and_response_(music)"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Call_and_response_(music)",
+       "title": "Call and response (music)",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      }
      ]
     },
     {
      "key": "music_with_a_part_left_out",
      "name": "music with a part left out",
-     "state": "next",
+     "state": "thin",
      "tags": [
       "music_early",
       "layering"
-     ]
+     ],
+     "on": "2026-12-15"
     },
     {
      "key": "music_taught_through_movement",
      "name": "music taught through movement",
-     "state": "next",
+     "state": "read",
      "tags": [
       "counts_and_rhythm",
       "music_early",
       "feel_and_groove"
+     ],
+     "on": "2026-12-15",
+     "principle": "Training that engages the whole body and all the senses with rhythmic movement builds physical awareness and improves motor control and agility.",
+     "for_the_teacher": [
+      "Incorporate whole-body movements early in practice to build a strong foundation for rhythm and physical awareness.",
+      "Combine physical steps with mental tasks, such as counting or speaking, to improve motor control and agility."
+     ],
+     "findings": [
+      {
+       "finding": "Movement training that uses the whole body helps students build a solid rhythmic foundation and improves musical expression.",
+       "quote": "In response to his observations, he asserted that in order to develop rhythmic ability in his students, he must first, and as early as possible in their development, train them in exercises that utilized the entire body.",
+       "source": "https://en.wikipedia.org/wiki/Dalcroze_eurhythmics"
+      },
+      {
+       "finding": "Combining physical movement with a cognitive task improves dynamic agility and motor control.",
+       "quote": "We use a dual-task paradigm, walking while simultaneously performing a second cognitive task, to assess the effects of divided attention on motor performance and gait control.",
+       "source": "https://europepmc.org/article/MED/20980732"
+      },
+      {
+       "finding": "Long-term adherence to music-based multitask exercise programs can reduce fall risk and improve physical function in older adults.",
+       "quote": "Furthermore, the exercise program reduced the risk of falling (relative risk, 0.69; 95% confidence interval, 0.5-0.9; P = 0.008).",
+       "source": "https://europepmc.org/article/MED/25148876"
+      }
+     ],
+     "sources": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Dalcroze_eurhythmics",
+       "title": "Dalcroze eurhythmics",
+       "authors": "Wikipedia contributors",
+       "journal": "Wikipedia"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/20980732",
+       "title": "Laboratory review: the role of gait analysis in seniors' mobility and fall prevention",
+       "authors": "Bridenbaugh SA, Kressig RW.",
+       "year": "2011",
+       "journal": "Gerontology"
+      },
+      {
+       "url": "https://europepmc.org/article/MED/25148876",
+       "title": "Long-term exercise in older adults: 4-year outcomes of music-based multitask training",
+       "authors": "Hars M, Herrmann FR, Fielding RA, Reid KF, Rizzoli R, Trombetti A.",
+       "year": "2014",
+       "journal": "Calcified tissue international"
+      }
      ]
     },
     {
      "key": "saying_the_cue_oneself",
      "name": "saying the cue oneself",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "counts_and_rhythm",
       "self_check"
@@ -1728,7 +1827,7 @@
     {
      "key": "the_musical_phrase",
      "name": "the musical phrase",
-     "state": "waiting",
+     "state": "next",
      "tags": [
       "counts_and_rhythm",
       "chunking"
@@ -5051,6 +5150,140 @@
  ],
  "papers": [
   {
+   "key": "paper-med-27216230",
+   "title": "More than just dancing: experiences of people with Parkinson's disease in a therapeutic dance program",
+   "on": "2026-12-15",
+   "tags": [
+    "social_connection",
+    "feel_and_groove"
+   ],
+   "authors": "Bognar S, DeFaria AM, O'Dwyer C, Pankiw E, Simic Bogler J, Teixeira S, Nyhof-Young J, Evans C.",
+   "year": "2017",
+   "journal": "Disability and rehabilitation",
+   "url": "https://europepmc.org/article/MED/27216230",
+   "cited_by": 54,
+   "principle": "Therapeutic dance programs can improve social connection, self-identity, and emotional well-being for participants managing health conditions.",
+   "for_the_teacher": [
+    "Create opportunities for students to connect with one another through partner or group movements."
+   ],
+   "findings": [
+    {
+     "finding": "Participation in the dance program helped decrease isolation and improved quality of life.",
+     "quote": "Positive influences of socialization arose through the class, decreasing isolation and improving quality of life.",
+     "source": "https://europepmc.org/article/MED/27216230"
+    },
+    {
+     "finding": "The dance program supported self-improvement and the re-development of the social self.",
+     "quote": "Dancing with Parkinson's classes allow for re-development of the social self, which can increase sense of enjoyment in life.",
+     "source": "https://europepmc.org/article/MED/27216230"
+    },
+    {
+     "finding": "Dancing provided a way to communicate and enhance connection with others.",
+     "quote": "Participants communicate through music and dance to enhance connection with others.",
+     "source": "https://europepmc.org/article/MED/27216230"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/27216230",
+     "title": "More than just dancing: experiences of people with Parkinson's disease in a therapeutic dance program",
+     "authors": "Bognar S, DeFaria AM, O'Dwyer C, Pankiw E, Simic Bogler J, Teixeira S, Nyhof-Young J, Evans C.",
+     "year": "2017",
+     "journal": "Disability and rehabilitation"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-28491483",
+   "title": "Twelve weeks of dance exergaming in overweight and obese adolescent girls: Transfer effects on physical activity, screen time, and self-efficacy",
+   "on": "2026-12-15",
+   "tags": [
+    "praise_and_expectancy",
+    "fun_and_energy",
+    "social_connection"
+   ],
+   "authors": "Staiano AE, Beyl RA, Hsia DS, Katzmarzyk PT, Newton RL.",
+   "year": "2017",
+   "journal": "Journal of sport and health science",
+   "url": "https://europepmc.org/article/MED/28491483",
+   "cited_by": 64,
+   "principle": "Group dance exergaming can successfully boost physical activity self-efficacy, intrinsic motivation, and self-reported activity while reducing recreational screen time among adolescents.",
+   "for_the_teacher": [
+    "Design the online dance lessons to be enjoyable and intrinsically motivating to encourage high participation and completion rates."
+   ],
+   "when_it_does_not_apply": "The study was conducted with overweight and obese adolescent girls aged 14-18 years.",
+   "findings": [
+    {
+     "finding": "Group-based dance exergaming interventions can significantly improve physical activity self-efficacy in participants.",
+     "quote": "The intervention group significantly improved self-efficacy towards PA ( p = 0.028).",
+     "source": "https://europepmc.org/article/MED/28491483"
+    },
+    {
+     "finding": "Participants can maintain high attendance for group-based dance exergaming sessions over a 12-week period.",
+     "quote": "Attendance to the exergaming sessions was high (80%).",
+     "source": "https://europepmc.org/article/MED/28491483"
+    },
+    {
+     "finding": "Engaging in dance exergaming yields high ratings of intrinsic motivation.",
+     "quote": "The intervention group highly rated intrinsic motivation towards exergaming.",
+     "source": "https://europepmc.org/article/MED/28491483"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/28491483",
+     "title": "Twelve weeks of dance exergaming in overweight and obese adolescent girls: Transfer effects on physical activity, screen time, and self-efficacy",
+     "authors": "Staiano AE, Beyl RA, Hsia DS, Katzmarzyk PT, Newton RL.",
+     "year": "2017",
+     "journal": "Journal of sport and health science"
+    }
+   ]
+  },
+  {
+   "key": "paper-med-26393993",
+   "title": "The Effectiveness of Dance Interventions to Improve Older Adults' Health: A Systematic Literature Review",
+   "on": "2026-12-15",
+   "tags": [
+    "body_adaptation",
+    "dance_is_for_everyone"
+   ],
+   "authors": "Hwang PW, Braun KL.",
+   "year": "2015",
+   "journal": "Alternative therapies in health and medicine",
+   "url": "https://europepmc.org/article/MED/26393993",
+   "cited_by": 98,
+   "principle": "Dance interventions can be adjusted for older adults and significantly improve physical fitness, balance, muscular strength, and endurance.",
+   "for_the_teacher": [
+    "Adjust the pace and complexity of the dance movements to accommodate the physical limitations and age of older participants."
+   ],
+   "findings": [
+    {
+     "finding": "Dancing is an appealing physical activity that can be customized to match the age, physical constraints, and culture of specific groups.",
+     "quote": "Dancing has the potential to be an attractive physical activity that can be adjusted to fit a target population's age, physical limitations, and culture.",
+     "source": "https://europepmc.org/article/MED/26393993"
+    },
+    {
+     "finding": "Studies evaluating muscular strength and endurance frequently demonstrated significant positive outcomes.",
+     "quote": "23 of 28 (82%) that used measures of muscular strength and endurance showed significant positive changes",
+     "source": "https://europepmc.org/article/MED/26393993"
+    },
+    {
+     "finding": "Measures of balance showed significant positive improvements in the vast majority of reviewed studies.",
+     "quote": "8 of 9 (89%) that used measures of balance showed significant positive changes",
+     "source": "https://europepmc.org/article/MED/26393993"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://europepmc.org/article/MED/26393993",
+     "title": "The Effectiveness of Dance Interventions to Improve Older Adults' Health: A Systematic Literature Review",
+     "authors": "Hwang PW, Braun KL.",
+     "year": "2015",
+     "journal": "Alternative therapies in health and medicine"
+    }
+   ]
+  },
+  {
    "key": "paper-med-30555390",
    "title": "Watching or Listening: How Visual and Verbal Information Contribute to Learning a Complex Dance Phrase",
    "on": "2026-12-14",
@@ -7260,6 +7493,6 @@
    ]
   }
  ],
- "fingerprint": "2ad47e7354978693",
- "updated": "2026-12-14"
+ "fingerprint": "5ffe9e6599c2b860",
+ "updated": "2026-12-15"
 }

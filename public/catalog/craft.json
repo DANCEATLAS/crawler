@@ -10,24 +10,24 @@
    "image_or_cue",
    "the_reason"
   ],
-  "moves_that_bear_on_it": 7,
-  "from_talks": 1,
+  "moves_that_bear_on_it": 10,
+  "from_talks": 2,
   "by_speakers": 1,
   "answered": false,
   "note": "A session reads these moves and says what they amount to. Until one has, this stands unanswered."
  },
  "counts": {
-  "talks_found": 23,
-  "talks_read_to_the_end": 0,
-  "talks_begun": 1,
-  "talks_not_begun": 22,
-  "minutes_found": 378,
-  "minutes_read": 40,
-  "moves_kept": 16,
-  "speakers_a_move_is_kept_from": 1,
-  "talks_of_the_named_person": 9,
-  "of_them_read_to_the_end": 0,
-  "people_of_the_craft": 8,
+  "talks_found": 25,
+  "talks_read_to_the_end": 2,
+  "talks_begun": 0,
+  "talks_not_begun": 23,
+  "minutes_found": 385,
+  "minutes_read": 74,
+  "moves_kept": 24,
+  "speakers_a_move_is_kept_from": 2,
+  "talks_of_the_named_person": 10,
+  "of_them_read_to_the_end": 2,
+  "people_of_the_craft": 11,
   "of_them_searched_for": 1,
   "talks_whose_video_is_gone": 0
  },
@@ -85,6 +85,36 @@
     "t": "33:30",
     "read_by": "gemini-3.5-flash-lite",
     "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "Performers are told to keep their eyes away because crowds are always looking at them.",
+    "cue": "keep your eyes away",
+    "who": "Polly Bennett",
+    "case": "The Crown",
+    "talk": "auc7f1OPRr0",
+    "t": "2:30",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "To prompt the stance, the coach tells the performer to take their feet apart and turn their knees in.",
+    "cue": "turning your knees in",
+    "who": "Polly Bennett",
+    "case": "Elvis",
+    "talk": "auc7f1OPRr0",
+    "t": "2:46",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "An image of a mosquito on the back of the leg helps the performer adjust their stance.",
+    "cue": "little mosquito on the back of your leg",
+    "who": "Polly Bennett",
+    "case": "Elvis",
+    "talk": "auc7f1OPRr0",
+    "t": "2:50",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
    }
   ],
   "where_it_starts": [
@@ -95,6 +125,16 @@
     "case": null,
     "talk": "5t1X9AzJMsg",
     "t": "7:21",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "Signature movement initiates from the knees rather than the hips.",
+    "cue": null,
+    "who": "Polly Bennett",
+    "case": "Elvis",
+    "talk": "auc7f1OPRr0",
+    "t": "2:37",
     "read_by": "gemini-3.5-flash-lite",
     "checked_by": "gemini-3.1-flash-lite"
    }
@@ -183,6 +223,16 @@
     "t": "20:00",
     "read_by": "gemini-3.5-flash-lite",
     "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "The coach explores where the subject is from, upbringing, internal habits, and what they had for free to understand stage presence.",
+    "cue": null,
+    "who": "Polly Bennett",
+    "case": "Elvis",
+    "talk": "auc7f1OPRr0",
+    "t": "1:02",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
    }
   ],
   "order_of_work": [
@@ -217,6 +267,38 @@
     "t": "21:27",
     "read_by": "gemini-3.5-flash-lite",
     "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "The host points out that the performers doing big show-stopping numbers in Strictly Ballroom are untrained dancers whose movement relies on energy rather than formal training.",
+    "cue": null,
+    "who": "Alexei Toliopoulos",
+    "case": "Strictly Ballroom",
+    "talk": "5t1X9AzJMsg",
+    "t": "66:00",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   }
+  ],
+  "other": [
+   {
+    "says": "Practicing challenging moves in private, such as trying to learn backflips in a bedroom, helps overcome the barrier of learning difficult choreography.",
+    "cue": "try to backflip",
+    "who": "Polly Bennett",
+    "case": "Annie",
+    "talk": "5t1X9AzJMsg",
+    "t": "45:37",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
+   },
+   {
+    "says": "Walking across the room scuffing feet is used to get into the specific character's strut.",
+    "cue": "scuffing your feet",
+    "who": "Polly Bennett",
+    "case": "Bohemian Rhapsody",
+    "talk": "auc7f1OPRr0",
+    "t": "2:04",
+    "read_by": "gemini-3.5-flash-lite",
+    "checked_by": "gemini-3.1-flash-lite"
    }
   ]
  },
@@ -226,8 +308,8 @@
    "title": "Polly Bennett, SALTBURN choreographer and ELVIS movement coach | THE LAST VIDEO STORE PODCAST",
    "channel": "The Betoota Advocate",
    "minutes": 70,
-   "minutes_read": 40,
-   "moves_kept": 16,
+   "minutes_read": 70,
+   "moves_kept": 18,
    "of_the_named_person": true,
    "found_by": "the mentor's research: named by the owner",
    "left_unread": null
@@ -248,8 +330,8 @@
    "title": "Meet the coach who taught Austin Butler how to dance like Elvis",
    "channel": "TODAY",
    "minutes": 4,
-   "minutes_read": 0,
-   "moves_kept": 0,
+   "minutes_read": 4,
+   "moves_kept": 6,
    "of_the_named_person": true,
    "found_by": "the mentor's research: named by the owner",
    "left_unread": null
@@ -473,13 +555,36 @@
    "of_the_named_person": true,
    "found_by": "Polly Bennett podcast",
    "left_unread": null
+  },
+  {
+   "youtube_id": "EN3gHCDY_4A",
+   "title": "Polly Bennett on Fazer's Urban Takeover",
+   "channel": "Alex Bennett",
+   "minutes": 3,
+   "minutes_read": 0,
+   "moves_kept": 0,
+   "of_the_named_person": true,
+   "found_by": "Polly Bennett choreographer interview",
+   "left_unread": null
+  },
+  {
+   "youtube_id": "DqvnVm0lfow",
+   "title": "Sophie Adams - Choreographer and  Movement Director  - Film, TV, fashion and music campaigns",
+   "channel": "Sophie Adams Ballet Company (Sophie Adams Ballet Co)",
+   "minutes": 4,
+   "minutes_read": 0,
+   "moves_kept": 0,
+   "of_the_named_person": false,
+   "found_by": "Polly Bennett choreographer interview",
+   "left_unread": null
   }
  ],
  "people": [
   {
    "name": "Polly Bennett",
    "speaks_in": [
-    "5t1X9AzJMsg"
+    "5t1X9AzJMsg",
+    "auc7f1OPRr0"
    ],
    "named_in": [],
    "searched_for": true
@@ -534,6 +639,30 @@
   },
   {
    "name": "Craig Pearce",
+   "speaks_in": [],
+   "named_in": [
+    "5t1X9AzJMsg"
+   ],
+   "searched_for": false
+  },
+  {
+   "name": "Esther Williams",
+   "speaks_in": [],
+   "named_in": [
+    "5t1X9AzJMsg"
+   ],
+   "searched_for": false
+  },
+  {
+   "name": "Busby Berkeley",
+   "speaks_in": [],
+   "named_in": [
+    "5t1X9AzJMsg"
+   ],
+   "searched_for": false
+  },
+  {
+   "name": "Peter Gennaro",
    "speaks_in": [],
    "named_in": [
     "5t1X9AzJMsg"

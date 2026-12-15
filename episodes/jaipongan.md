@@ -1,8 +1,8 @@
 # Jaipongan — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable Sundanese cultural dance guide grounded in historical context.
@@ -74,7 +74,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. pencak silat-derived martial arts stances
 NARRATION: energetic hip movements
-NARRATION: Count it: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars.
+NARRATION: Count it: 1-2-3-4-5-6-7-8.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -103,7 +103,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars. The meter is stratified polyphony structured monotonically around time cycles.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is stratified polyphony structured monotonically around time cycles.
 NARRATION: Rhythm pattern: derived from ketuk tilu and barrel drums.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -115,17 +115,17 @@ NEEDS: tempo
 NARRATION: Step 1: pencak silat-derived martial arts stances
 NARRATION: Step 2: energetic hip movements
 NARRATION: Drill: Shoulder movement drills
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: shoulder and torso gestures
 NARRATION: Drill: Pencak silat stance alignment
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -136,14 +136,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: weight distribution: putting weight on the front foot instead of the back foot
+NARRATION: Teachers of this dance warn against: arm position: keeping arms too low or not straight
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game
 MUSIC: silence
 OPTIONS: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +175,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars. The meter is stratified polyphony structured monotonically around time cycles.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is stratified polyphony structured monotonically around time cycles.
 NARRATION: Rhythm pattern: derived from ketuk tilu and barrel drums.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -186,10 +187,10 @@ NEEDS: tempo
 NARRATION: Step 1: pencak silat-derived martial arts stances
 NARRATION: Step 2: energetic hip movements
 NARRATION: Drill: Hip isolation exercises to barrel drum beats
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: shoulder and torso gestures
@@ -197,7 +198,7 @@ NARRATION: Ketuk Tilu adaptation: Sensual village dance movements elevated into 
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -208,14 +209,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: weight distribution: putting weight on the front foot instead of the back foot
+NARRATION: Teachers of this dance warn against: arm position: keeping arms too low or not straight
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game
 MUSIC: silence
 OPTIONS: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: solo mixed couples dance troupe performance
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -246,7 +248,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars. The meter is stratified polyphony structured monotonically around time cycles.
+NARRATION: Count: 1-2-3-4-5-6-7-8. The meter is stratified polyphony structured monotonically around time cycles.
 NARRATION: Rhythm pattern: derived from ketuk tilu and barrel drums.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -258,17 +260,17 @@ NEEDS: tempo
 NARRATION: Step 1: energetic hip movements
 NARRATION: Step 2: shoulder and torso gestures
 NARRATION: Drill: Sinden-led partner responsiveness drills
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Ketuk Tilu adaptation: Sensual village dance movements elevated into an elegant performance style
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: 1-2-3-4-5-6-7-8 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -279,14 +281,15 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: weight distribution: putting weight on the front foot instead of the back foot
+NARRATION: Teachers of this dance warn against: arm position: keeping arms too low or not straight
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game
 MUSIC: silence
 OPTIONS: Seated or supported option: seated upper-body and arm movement variations · For children: rhythm-mimicking call-and-response drum game (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars.
+NARRATION: Count-in: 1-2-3-4-5-6-7-8.
 NARRATION: Full tempo, the whole sequence, twice. Formation: solo mixed couples dance troupe performance
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -326,9 +329,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
-Counting: count the stratified polyphony structured monotonically around time cycles bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4-5-6-7-8
+Demonstration: views used by most teachers: front, mirror; tempo progression: slow
+Cues: ayo ayo; satu dua tiga empat; bagus pintar
+Common mistakes the studied teachers name: weight distribution: putting weight on the front foot instead of the back foot; arm position: keeping arms too low or not straight
 
 Sources (3): https://en.wikipedia.org/wiki/Jaipongan; https://www.wikidata.org/wiki/Q3160589; https://fr.wikipedia.org/wiki/Jaipongan

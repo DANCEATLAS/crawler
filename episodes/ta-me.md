@@ -1,8 +1,8 @@
 # Tā Mē — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.45 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; signature moves; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; signature moves; the costume & setting section; notable figures; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A Niuean cultural practitioner or community leader.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Seated Rhythm of Niue
 NARRATION: This is Tā Mē. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (MRkxkmk2mc0)
 ON SCREEN: Title card: Tā Mē · Niue · Traditional
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: The dance is a group performance where women are seated facing the audience and men stand behind them.
 NARRATION: The movements are choreographed to match the lyrics of the songs being performed.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (MRkxkmk2mc0)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Women seated facing the audience, men standing behind them.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -296,7 +296,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'MRkxkmk2mc0', 'checked_by_vision_model': True, 'title': 'THREE STAR NATION - TĀ MĒ - "SIPAIO"'}
 Images: 1 licensed — Rick Rowland / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: MISSING
 Motifs: The selie tree wood used for the palau drum, The seated formation of women, The standing formation of men behind the women
@@ -306,9 +306,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 66 tutorial(s) of the ritual-sacred family studied · videos studied: 66
+Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
 
 Sources (2): https://en.wikipedia.org/wiki/Music_of_Niue; https://www.wikidata.org/wiki/Q14548294

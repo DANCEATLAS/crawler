@@ -426,36 +426,89 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "GRfShco64TA",
+   "url": "https://www.youtube.com/watch?v=GRfShco64TA",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "stage with curtains, public performance",
+    "dancers": "10 children, mixed gender, in pairs",
+    "formation_and_space": "pairs moving in a circular path and lines",
+    "posture": "upright torso, knees slightly bent, weight shifts with steps",
+    "footwork": "half-steps, small pas, heel contacts, leg extensions",
+    "arms_and_hands": "arms held at waist, raised above head, or in partner holds",
+    "hips_and_torso": "mostly upright, some rotation during turns",
+    "partnering": "partner holds, lead and follow",
+    "levels_jumps_turns": "jumps, turns, squats, floor work",
+    "costume_and_props": "traditional Belarusian folk costumes, including embroidered shirts, vests, skirts, and headbands",
+    "cannot_infer": "exact weight transfer and fast footwork details due to camera distance",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "harmonica"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 10,
+      "end_s": 15,
+      "what": "pairs performing circular half-steps with leg extensions"
+     },
+     {
+      "start_s": 47,
+      "end_s": 50,
+      "what": "dancers performing turns with arms raised"
+     },
+     {
+      "start_s": 101,
+      "end_s": 104,
+      "what": "dancers performing leg extensions while hopping"
+     },
+     {
+      "start_s": 129,
+      "end_s": 132,
+      "what": "pairs performing synchronized turns"
+     },
+     {
+      "start_s": 224,
+      "end_s": 226,
+      "what": "dancers kneeling on the floor in a final pose"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/trasucha.json"
  },
- "fingerprint": "08b90ece6fbf12bf",
- "updated": "2026-12-14"
+ "fingerprint": "edc470d0c68c65cb",
+ "updated": "2026-12-15"
 }

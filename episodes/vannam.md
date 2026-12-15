@@ -1,6 +1,6 @@
 # Vannam — episode pack
 
-*Status: draft · built 2026-12-14 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 8.95 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; posture, arms and hands; signature moves; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -99,7 +99,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 3+4 and 3+3 matrha.
+NARRATION: Count: 1-2-3 / chin ga th go go.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -111,14 +111,14 @@ NARRATION: Drill: Observing animal movement
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 3+4 and 3+3 matrha · repetitions: 3
+COUNTS: 1-2-3 / chin ga th go go · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Translating animal gestures into simple poses
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 3+4 and 3+3 matrha · repetitions: 3
+COUNTS: 1-2-3 / chin ga th go go · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -135,7 +135,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 3+4 and 3+3 matrha.
+NARRATION: Count-in: 1-2-3 / chin ga th go go.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -164,7 +164,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 3+4 and 3+3 matrha.
+NARRATION: Count: 1-2-3 / chin ga th go go.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -175,13 +175,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 3+4 and 3+3 matrha · repetitions: 3
+COUNTS: 1-2-3 / chin ga th go go · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 3+4 and 3+3 matrha · repetitions: 3
+COUNTS: 1-2-3 / chin ga th go go · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -198,7 +198,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 3+4 and 3+3 matrha.
+NARRATION: Count-in: 1-2-3 / chin ga th go go.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -227,7 +227,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 3+4 and 3+3 matrha.
+NARRATION: Count: 1-2-3 / chin ga th go go.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -238,13 +238,13 @@ NEEDS: tempo, meter
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 3+4 and 3+3 matrha · repetitions: 3
+COUNTS: 1-2-3 / chin ga th go go · repetitions: 3
 NEEDS: teaching steps
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 3+4 and 3+3 matrha · repetitions: 3
+COUNTS: 1-2-3 / chin ga th go go · repetitions: 3
 NEEDS: signature moves
 
 ### 6. Put it together (120 s) · `combine`
@@ -261,7 +261,7 @@ MUSIC: silence
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 3+4 and 3+3 matrha.
+NARRATION: Count-in: 1-2-3 / chin ga th go go.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -299,7 +299,7 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 6 tutorial(s) of this dance studied · videos studied: 6
-Counting: 3+4 and 3+3 matrha
+Counting: 1-2-3 / chin ga th go go
 Demonstration: views used by most teachers: front, back; tempo progression: full
 Cues: chin ga th go go; thath-thath-tha-nath-thath-tha-nena; thath-thath-tha-nath-tha-nena; thath-thath-tha-nath-tha-nena-thath-thath-tha-nath-tha-nena; tam tam dana tanam; kunda gachi gata; taku taku tari kitta
 

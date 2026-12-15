@@ -1,0 +1,809 @@
+{
+ "slug": "kalela-dance",
+ "name": "Kalela dance",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:38Z",
+ "researched_at": "2026-12-15T04:05:33Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative yet warm Zambian cultural practitioner who emphasizes crisp drill coordination, vocal projection, and communal respect.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Kalela dance"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Kalela dance",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Ranks Around the Drums",
+     "This is Kalela dance. Colonial era (20th century)."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Kalela dance · Zambia · Colonial era (20th century)"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The Kalela dance originated during colonial times in the Luapula Province of Zambia.",
+     "It was adopted by mine workers, who used it for recreation and community expression.",
+     "Kalela shares historical roots with other militaristic mime dances of the colonial era and world wars, including Mganda, Malipenga, and Fwemba, functioning as entertainment and subtle socio-political commentary."
+    ],
+    "on_screen": [
+     "Map: Zambia · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Originally integrated into miners' leisure and community gatherings, Kalela is performed at the Chief's Palace during traditional ceremonies, harvest celebrations, funerals, weddings, and national or state functions.",
+     "It serves as a medium for public commentary, community solidarity, and oral transmission of history.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Kalela is performed in a dance drill formation where dancers organize into two or three lines.",
+     "The dancers step forwards and backwards in synchronized progression while singing along to the percussion.",
+     "Lead dancers guide the lines and dance circular paths around the drums placed at the centre of the performance space.",
+     "Watch for Forward-backward drill line step, Drum-orbit lead guide."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Two or three parallel lines forming a drill rank moving forwards and backwards, circling centrally placed drums"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment consists of two big drums and one small drum, typically played by men and positioned at the centre of the formation.",
+     "Singing is central to the dance, featuring a lead singer supported by vocal responses from the dancers.",
+     "Listen for the Two big drums, One small drum.",
+     "A resonant rhythmic texture dominated by the low resonance of two large drums punctuated by the sharper accents of a single small drum. Over this percussion, a lead vocalist chants poetry and verses, answered by choruses of moving dancers singing in unison."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The dance originated in Luapula Province and was adopted by mine workers; related colonial-era militaristic mime performances include Fwemba among the Tumbuka of Eastern Zambia and Chama, as well as Mganda and Malipenga.",
+     "Kalela belongs to the category of colonial-era militaristic mimes alongside Mganda, Malipenga, and Fwemba."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore",
+    "needs": [
+     "notable_figures"
+    ]
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Kalela dance is sibling of Fwemba: Shares colonial-era roots as a militaristic mime dance used for entertainment and subtle socio-political commentary in Zambia.",
+     "Kalela dance is sibling of Mganda: A related militaristic mime dance emerging during the colonial era and world wars in the region.",
+     "Kalela dance is sibling of Malipenga: Part of the broader family of colonial-era militaristic mime performances shared across Central and Eastern Africa."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Form parallel lines in groups of two or three ranks facing the central drum station",
+     "Advance forward in drill-step synchronization matching the drum cadence",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "From the Copperbelt mines to UNESCO recognition, discover how Zambian workers forged Kalela into a rhythmic dance drill of song, satire, and solidarity.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the synchronized forward and backward drill stepping in a line",
+   "level": "Level 1: Formation & Line Step",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the synchronized forward and backward drill stepping in a line.",
+      "Level: Level 1: Formation & Line Step. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative yet warm Zambian cultural practitioner who emphasizes crisp drill coordination, vocal projection, and communal respect."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright drill posture suitable for linear forward and backward formations"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Form parallel lines in groups of two or three ranks facing the central drum station",
+      "Step 2: Advance forward in drill-step synchronization matching the drum cadence",
+      "Footwork from the sources: Rhythmic stepping moving forwards and backwards in line formation",
+      "Drill: Establish posture in a two-line rank facing a focal marker"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Step backward in unison while maintaining straight rank alignment",
+      "Step 4: Lead dancers execute guiding paths and circular walking patterns around the central drums",
+      "Drill: Step forward four counts in strict sync, pause, and step backward four counts"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Maintain lateral line spacing while moving forward and backward"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking line alignment, crowding the central drummers, or interrupting the lead singer's call"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing. · For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing.",
+      "For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the synchronized forward and backward drill stepping in a line.",
+      "Originally integrated into miners' leisure and community gatherings, Kalela is performed at the Chief's Palace during traditional ceremonies, harvest celebrations, funerals, weddings, and national or state functions.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Integrate call-and-response vocal support while stepping",
+   "level": "Level 2: Singing with Movement",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Integrate call-and-response vocal support while stepping.",
+      "Level: Level 2: Singing with Movement. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative yet warm Zambian cultural practitioner who emphasizes crisp drill coordination, vocal projection, and communal respect."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright drill posture suitable for linear forward and backward formations"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Chant and sing chorus responses in support of the lead vocalist during movement cycles",
+      "Drill: Practice vocal call responses stationary on drum accents"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Forward-backward drill line step: Linear rank progression advancing and retreating to drum counts in coordinated lines",
+      "Drum-orbit lead guide: Circling movement executed by lead dancers around the two big drums and one small drum",
+      "Drill: Execute the forward-backward line drill while chanting vocal refrains"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Synchronize stepping transitions to vocal cue changes from a lead singer"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking line alignment, crowding the central drummers, or interrupting the lead singer's call"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing. · For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing.",
+      "For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two or three parallel lines forming a drill rank moving forwards and backwards, circling centrally placed drums"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Integrate call-and-response vocal support while stepping.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Guide formation flow and circle the central percussion",
+   "level": "Level 3: Lead Dancer Pathways",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Guide formation flow and circle the central percussion.",
+      "Level: Level 3: Lead Dancer Pathways. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative yet warm Zambian cultural practitioner who emphasizes crisp drill coordination, vocal projection, and communal respect."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright drill posture suitable for linear forward and backward formations"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Lead dancers execute guiding paths and circular walking patterns around the central drums",
+      "Step 2: Chant and sing chorus responses in support of the lead vocalist during movement cycles",
+      "Drill: Navigate circular perimeter paths around a central percussion point"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Forward-backward drill line step: Linear rank progression advancing and retreating to drum counts in coordinated lines",
+      "Drum-orbit lead guide: Circling movement executed by lead dancers around the two big drums and one small drum",
+      "Drill: Signal rank movement shifts while dancing around the drums"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Lead the ensemble transition between advancing, retreating, and circle focus"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Breaking line alignment, crowding the central drummers, or interrupting the lead singer's call"
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing. · For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform the forward-and-back cadence with seated foot tapping while maintaining upper-body alignment and participating in choral call-and-response singing.",
+      "For children: Play 'March the Lines', where children form two lines, stepping forward and backward on the big drum beat and freezing when the small drum plays alone."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Two or three parallel lines forming a drill rank moving forwards and backwards, circling centrally placed drums"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Guide formation flow and circle the central percussion.",
+      "Kalela belongs to the category of colonial-era militaristic mimes alongside Mganda, Malipenga, and Fwemba.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "Two big drums",
+   "One small drum"
+  ],
+  "vocal_style": "Call-and-response lead singer with vocal chorus supporting in song and poetry",
+  "musical_form": "Continuous drum-driven cycle accompanying alternating poetic verses and chorus refrains",
+  "mood": [
+   "disciplined",
+   "rhythmic",
+   "celebratory",
+   "vocal"
+  ],
+  "sound_description": "A resonant rhythmic texture dominated by the low resonance of two large drums punctuated by the sharper accents of a single small drum. Over this percussion, a lead vocalist chants poetry and verses, answered by choruses of moving dancers singing in unison.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Kalela dance (Zambia). Instruments: Two big drums, One small drum. Vocal style: Call-and-response lead singer with vocal chorus supporting in song and poetry. Form: Continuous drum-driven cycle accompanying alternating poetic verses and chorus refrains. Mood: disciplined, rhythmic, celebratory, vocal. It should sound like this: A resonant rhythmic texture dominated by the low resonance of two large drums punctuated by the sharper accents of a single small drum. Over this percussion, a lead vocalist chants poetry and verses, answered by choruses of moving dancers singing in unison. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Ranks of parallel dancers moving forward and backward in unison",
+   "Three drums positioned at the exact centre of the dancing arena",
+   "Lead dancers tracing circular paths around the seated drummers"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Originally integrated into miners' leisure and community gatherings, Kalela is performed at the Chief's Palace during traditional ceremonies, harvest celebrations, funerals, weddings, and national or state functions. It serves as a medium for public commentary, community solidarity, and oral transmission of history.",
+  "map": {
+   "country": "Zambia",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "58 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 58,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "rock step",
+   "bend your knees",
+   "quick quick slow",
+   "1-2-3",
+   "y cierra",
+   "y uno dos tres cuatro cinco seis siete ocho",
+   "side step",
+   "have fun",
+   "5-6-7-8-hold",
+   "lets build it up",
+   "now put them together",
+   "bend the knees"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the costume & setting section",
+  "notable figures"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fwemba",
+  "https://www.wikidata.org/wiki/Q136955005",
+  "https://ich.unesco.org/en/RL/01698"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "06b8a9fb80cc68ad19e775d714e517e156f13a46914c642c80f6cb7b764679b6",
+ "hero_checked": null
+}

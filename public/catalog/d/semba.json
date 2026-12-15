@@ -366,23 +366,17 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -500,17 +494,154 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "GClEdlF4Mx0",
+   "url": "https://www.youtube.com/watch?v=GClEdlF4Mx0",
+   "title": "KIZOMBA & SEMBA FOR BEGINNERS: Basic Steps",
+   "channel": "Messina Dance",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-together",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Teacher introduces the dance and partner."
+    },
+    {
+     "t": "0:43",
+     "seconds": 43,
+     "segment": "breakdown",
+     "note": "Demonstrating side steps and weight shift."
+    },
+    {
+     "t": "1:13",
+     "seconds": 73,
+     "segment": "breakdown",
+     "note": "Rock step or balanceo variation."
+    },
+    {
+     "t": "2:08",
+     "seconds": 128,
+     "segment": "breakdown",
+     "note": "Basic 3 step counting."
+    },
+    {
+     "t": "3:07",
+     "seconds": 187,
+     "segment": "breakdown",
+     "note": "Combining step variations and body placement."
+    },
+    {
+     "t": "4:10",
+     "seconds": 250,
+     "segment": "layering",
+     "note": "Focusing on feet coming together without staggering."
+    },
+    {
+     "t": "6:22",
+     "seconds": 382,
+     "segment": "breakdown",
+     "note": "Drilling shuffle turns using basic 3 step."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic 3",
+     "counts": "1-2-together",
+     "description": "lead starts left, follower right, stepping side to side and bringing feet together; open frame",
+     "t": "2:08",
+     "seconds": 128
+    },
+    {
+     "name": "Shuffle Turn",
+     "counts": "1-2-together",
+     "description": "stepping and rotating 90 degrees as a couple; closed frame, rotating",
+     "t": "6:31",
+     "seconds": 391
+    }
+   ],
+   "cues": [
+    "side side",
+    "rock and rock",
+    "balanceo",
+    "one two together"
+   ],
+   "images": [
+    "plus sign"
+   ],
+   "common_mistakes": [
+    "staggering feet when bringing them together",
+    "having space between the feet"
+   ],
+   "teacher_style": "The instructor breaks down footwork step-by-step with clear counting and verbal explanations. He demonstrates both leader and follower perspectives in partner drills.",
+   "distinctive_method": "Breaking down each step into leader and follower individual counts before putting them together in partner connection.",
+   "what_works": [
+    "Clear counts and step-by-step breakdowns for both roles."
+   ],
+   "what_hinders": [
+    "Sometimes rapid transitions between explanation and demonstration."
+   ],
+   "evidence": [
+    {
+     "start_s": 43,
+     "end_s": 52,
+     "topic": "movement",
+     "observation": "Instructor and partner demonstrate side steps facing each other.",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer details from camera angle",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 128,
+     "end_s": 147,
+     "topic": "movement",
+     "observation": "Couple dancing closely together practicing balanceo steps.",
+     "viewpoint": "front",
+     "cannot_infer": "exact torso connection pressure",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 412,
+     "end_s": 433,
+     "topic": "teaching",
+     "observation": "Close-up footwork breakdown showing feet coming together.",
+     "viewpoint": "front",
+     "cannot_infer": "floor friction",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.33,
+    "from_s": 23,
+    "to_s": 503,
+    "asked_on": "2026-12-15",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/semba.json"
  },
- "fingerprint": "b9cf34cf0164a49c",
- "updated": "2026-12-14"
+ "fingerprint": "ed80d7786e80b7cc",
+ "updated": "2026-12-15"
 }

@@ -2,7 +2,7 @@
  "slug": "international-standard-waltz",
  "name": "International Standard Waltz",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-12-02T03:51:38Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -761,15 +761,19 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, side",
+   "views used by most teachers: back, front, side",
    "tempo progression: slow → full"
   ],
   "cues": [
+   "forward",
+   "side",
+   "close",
+   "back",
    "1-2-3",
    "man starts with right foot forward",
    "lady starts with left foot back"
@@ -778,9 +782,15 @@
   "segment_order": [
    "intro",
    "breakdown",
+   "full_demo",
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Box Step",
+    "counts": "1-2-3",
+    "description": "A basic waltz step consisting of a forward, side, and close movement for the lead, and a back, side, and close movement for the follow."
+   },
    {
     "name": "Box Step (Man)",
     "counts": "1-2-3 / 1-2-3",
@@ -818,6 +828,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "e1f0a8dfc98195a89ae028dd80dcb6e9a9ed579a2ffd32b58730fcb81ff4cdb0",
+ "input_fingerprint": "3053455f7e12d9698f93b547750f02e33febf6c284eb9900f3944ccf0e4a1151",
  "hero_checked": null
 }

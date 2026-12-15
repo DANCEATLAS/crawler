@@ -382,13 +382,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 12,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "posture",
     "label": "posture"
@@ -398,19 +394,121 @@
     "label": "arms and hands"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "x1uulWdw1HE",
+   "url": "https://www.youtube.com/watch?v=x1uulWdw1HE",
+   "title": "Mazurka Dance Tutorial",
+   "channel": "Annual Ball Community",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "hop on the spot, step out, step in",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Welcome and introduction to the Mazurka dance tutorial"
+    },
+    {
+     "t": "0:10",
+     "seconds": 10,
+     "segment": "breakdown",
+     "note": "Breakdown of the first step: open hold hop and step sequence"
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "Breakdown of the second step: closed waltz hold side hop sequence"
+    },
+    {
+     "t": "2:06",
+     "seconds": 126,
+     "segment": "breakdown",
+     "note": "Breakdown of the third step: circle hop sequence"
+    },
+    {
+     "t": "3:23",
+     "seconds": 203,
+     "segment": "recap",
+     "note": "Summary of the three steps taught"
+    },
+    {
+     "t": "4:02",
+     "seconds": 242,
+     "segment": "music_practice",
+     "note": "Dancing the full routine to music with the partner"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Open Hold Hop Step",
+     "counts": "hop, out, in",
+     "description": "Hopping on the spot, stepping out and stepping in while in an open hold"
+    },
+    {
+     "name": "Closed Waltz Side Hop",
+     "counts": "hop, out, in",
+     "description": "Hopping in waltz position and doing side hop steps"
+    },
+    {
+     "name": "Circle Hop Step",
+     "counts": "hop, out, in",
+     "description": "Circle pattern incorporating hops and steps"
+    }
+   ],
+   "cues": [
+    "hop on the spot, step out, step in",
+    "hop to the right, step out, step in"
+   ],
+   "teacher_style": "The instructor demonstrates the steps with a partner while explaining the movement patterns clearly. He breaks down the routine into three specific partner holds and guides the viewers through each sequence step-by-step.",
+   "distinctive_method": "Breaking the entire dance down into exactly three modular hold variations (open, waltz, circle) sharing the same underlying footwork pattern.",
+   "what_works": [
+    "Clear breakdown of three distinct steps",
+    "Demonstrations from front view with a partner"
+   ],
+   "what_hinders": [
+    "Lack of musical counts or beats during the explanation"
+   ],
+   "evidence": [
+    {
+     "start_s": 10,
+     "end_s": 29,
+     "topic": "movement",
+     "observation": "Instructor and partner demonstrate the first step with open hold and side hops",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 121,
+     "topic": "movement",
+     "observation": "Couple transitions to closed waltz position and performs hopping steps",
+     "viewpoint": "front view, unknown if mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -420,6 +518,6 @@
   "polished": false,
   "file": "episodes/mazur-dance.json"
  },
- "fingerprint": "dfd687cf2fe6191d",
- "updated": "2026-12-11"
+ "fingerprint": "bf06f581bfad4fcd",
+ "updated": "2026-12-15"
 }

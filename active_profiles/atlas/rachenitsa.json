@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Complex behind-the-back claps that risk tripping",
+          "Excessively fast tempos before basic step mastery"
+        ],
+        "counts": "(1-2) quick step, (3-4) quick step, (5-7) slow jump.",
+        "duration_minutes": "10",
+        "game_version": "Handkerchief Tag: Dancers perform the 2+2+3 step while trying to swirl their cloth without touching others."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "High leaps",
+          "Sudden direction changes",
+          "Overextension during leg-slap movements"
+        ],
+        "counts": "(1-2) left tap, (3-4) right tap, (5-7) left tap.",
+        "seated_version": "Perform the 2+2+3 rhythm by tapping left foot (1-2), right foot (3-4), left foot (5-7) while seated, accompanied by hand claps on chest and thighs.",
+        "standing_version": "Execute step-taps in place without jumps, maintaining the quick-quick-slow timing.",
+        "tempo_and_range": "Reduce tempo to a comfortable pace and keep movements small without high leg lifts."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Mastering the basic 2+2+3 aksak footwork pattern across two measures.",
+          "source": "https://fr.wikipedia.org/wiki/Ra%C4%8Denica"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo, facing couples without handholds, trios (po trojki), or open lines with belt hold (Hvanata Ratschenitza).",
+          "source": "https://de.wikipedia.org/wiki/Ratschenitza"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands rested on hips, or waving a fringed cloth (račenik) in one hand, clapping in front of chest, behind back, or under raised legs.",
+      "difficulty": "intermediate",
+      "footwork": "Measure 1: (1-2) step left foot, (3-4) step right foot, (5-7) step left foot. Measure 2: (1-2) step right foot, (3-4) step left foot, (5-7) step right foot. Leaping runs alternating with slow jumps.",
+      "formation_and_space": "Unlinked solo, facing pairs, trios (po trojki), or open lines/circles with belt hold.",
+      "hips_and_torso": "Flexible and active, supporting quick elevation changes, leg lifts, and torso turns during hand slaps.",
+      "levels_and_jumps": "Alternating low bounding runs with deliberate slow elevated jumps.",
+      "partnering": "Facing partner without physical hold, allowing independent movement and improvisational display.",
+      "posture": "Upright, energetic, ready for springing steps and rapid direction shifts.",
+      "signature_moves": [
+        {
+          "description": "Swirling a fringed cloth overhead with one hand while executing quick 2+2+3 footwork.",
+          "name": "Handkerchief Swirl"
+        },
+        {
+          "description": "Rhythmic strikes of the hands against thighs and feet, executed primarily by male dancers.",
+          "name": "Thigh and Foot Slaps"
+        }
+      ],
+      "tempo_feel": "Fast, springy aksak bounce with rapid eighth-note progression.",
+      "what_to_avoid": "Avoid flattening the asymmetrical 7/8 count into an even meter; do not lose the distinctive 2+2+3 quick-quick-slow accentuation."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "7/8 or 7/16",
+      "mood_keywords": [
+        "lively",
+        "energetic",
+        "fast",
+        "driving"
+      ],
+      "musical_form": "Asymmetrical aksak repetition in 7/8 or 7/16 meter",
+      "reference_recordings": [],
+      "rhythm_pattern": "2+2+3 (short-short-long)",
+      "sound_description": "A rapid driving aksak rhythm in 7/8 or 7/16 time characterized by two quick beats followed by one extended slow beat at tempos reaching 320 eighth notes per minute.",
+      "tempo_bpm": "320",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Measure 1, Counts 1-2 (quick): Step on left foot.",
+        "Measure 1, Counts 3-4 (quick): Step on right foot.",
+        "Measure 1, Counts 5-7 (slow): Step on left foot.",
+        "Measure 2, Counts 1-2 (quick): Step on right foot.",
+        "Measure 2, Counts 3-4 (quick): Step on left foot.",
+        "Measure 2, Counts 5-7 (slow): Step on right foot."
+      ],
+      "formation": "Solo, couples facing, trios (po trojki), or open circle/line with belt or hand hold (Hvanata Ratschenitza).",
+      "level_notes": "Beginners focus on mastering the asymmetrical 2+2+3 count before adding hand clapping, thigh slaps, or handkerchief maneuvers.",
+      "rhythm": "7/8 or 7/16 aksak meter with 2+2+3 accentuation (quick-quick-slow)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "15cfae29105a7bca3ab80f5e4e84626a712844805f053994c6e4adea19c9fb26",
+  "fingerprint": "f4c8f9c155d1681f97575923d1f04db68186dd3e828d3996a681c99166349543",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites",
+      "Investigate: Which specific traditional Bulgarian folk instruments accompany Rachenitsa in regional recordings? Evidence needed: Ethnomusicological documentation of Bulgarian regional ensembles."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +128,18 @@
   ],
   "music_options": [],
   "name": "Rachenitsa",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "27e056713b5d754a",
+      "next_evidence": "Ethnomusicological documentation of Bulgarian regional ensembles.",
+      "question": "Which specific traditional Bulgarian folk instruments accompany Rachenitsa in regional recordings?",
+      "source": "https://de.wikipedia.org/wiki/Ratschenitza",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided source texts state dance characteristics and meter but do not explicitly name the accompanying musical instruments."
+    }
+  ],
+  "research_file": "research_results/rachenitsa.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +150,11 @@
   },
   "slug": "rachenitsa",
   "sources": [
-    "https://en.wikipedia.org/wiki/Bulgarian_folk_dance",
-    "https://socalfolkdance.org/articles/folk_dances_of_bulgaria_moreau.htm"
+    "https://en.wikipedia.org/wiki/Rachenitsa_Nunatak",
+    "https://www.wikidata.org/wiki/Q1132484",
+    "https://fr.wikipedia.org/wiki/Račenica",
+    "https://de.wikipedia.org/wiki/Ratschenitza"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

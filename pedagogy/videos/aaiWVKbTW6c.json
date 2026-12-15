@@ -1,0 +1,83 @@
+{
+ "youtube_id": "aaiWVKbTW6c",
+ "slug": "duranguense",
+ "dance": "Duranguense",
+ "title": "how to dance duranguense",
+ "channel": "Ricardo Ruiz",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-15T04:59:38Z",
+ "url": "https://www.youtube.com/watch?v=aaiWVKbTW6c",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates the dance steps in a casual, home-based setting. He performs the dance continuously to music without verbal instruction or breakdown.",
+  "language": "Spanish",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Text on screen introduces the dance."
+   },
+   {
+    "t": "0:19",
+    "segment": "full_demo",
+    "note": "The teacher performs the dance to music."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [],
+  "absorbability": {
+   "what_works": [
+    "The video provides a clear, full-body view of the dance steps."
+   ],
+   "what_hinders": [
+    "There is no verbal instruction, breakdown, or explanation of the steps."
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "teaching",
+    "observation": "The teacher stands in a room and performs the dance steps to music.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 19,
+    "end_s": 343,
+    "topic": "movement",
+    "observation": "The teacher performs repetitive footwork, shifting weight from side to side while keeping his upper body relatively still.",
+    "viewpoint": "front, not mirrored",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher provides a purely visual demonstration without any verbal guidance or breakdown of the steps."
+ },
+ "attempts": 1
+}

@@ -66,7 +66,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -78,28 +78,8 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -110,15 +90,60 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "bcbae9ff30ac3de8",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "4YAPcJmQRSY",
+   "url": "https://www.youtube.com/watch?v=4YAPcJmQRSY",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoors on a dirt ground, in front of a building, during a public event with an audience",
+    "dancers": "a group of about 10 men, with one male soloist performing at times",
+    "formation_and_space": "a line that moves in a circle, with the soloist moving in front of the line",
+    "posture": "torso is upright, knees are bent, weight is shifted between legs",
+    "footwork": "energetic, rhythmic stepping, with high knee lifts and stomping on the beat",
+    "arms_and_hands": "arms are held out to the sides or raised, hands are open; some dancers hold end-blown pipes",
+    "hips_and_torso": "torso is mostly upright, with some slight forward and backward movement",
+    "partnering": "none",
+    "levels_jumps_turns": "jumps, squats, and some floor work by the soloist",
+    "costume_and_props": "white shirts, blue aprons, plaid skirts, and blue caps; some dancers wear leg rattles",
+    "cannot_infer": "the exact nature of the footwork is difficult to see due to the dust and the camera angle",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "end-blown pipes"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "the group of men in a line, stomping in unison while blowing their pipes"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "dc0a94751fa119c4",
+ "updated": "2026-12-15"
 }

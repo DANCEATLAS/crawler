@@ -238,13 +238,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 11,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "posture",
     "label": "posture"
@@ -254,23 +250,153 @@
     "label": "formation and use of space"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "zdjWwDRTYjk",
+   "url": "https://www.youtube.com/watch?v=zdjWwDRTYjk",
+   "title": "クイチャー講座　　マツガニ　　　　のクイチャー兄弟の踊り方です",
+   "channel": "お祝付け松金",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Japanese",
+   "counting_scheme": "1-2-3 / 1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and explains its cultural meaning."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the full dance sequence."
+    },
+    {
+     "t": "1:17",
+     "seconds": 77,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the footwork and arm movements."
+    },
+    {
+     "t": "2:35",
+     "seconds": 155,
+     "segment": "follow_along",
+     "note": "The teacher leads the viewer through the dance with music."
+    },
+    {
+     "t": "5:14",
+     "seconds": 314,
+     "segment": "recap",
+     "note": "The teacher summarizes the key points and encourages the viewer."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic Step",
+     "counts": "1-2-3",
+     "description": "A rhythmic stomp with arm movements."
+    },
+    {
+     "name": "Clapping Step",
+     "counts": "1-2-3-4",
+     "description": "A step involving clapping in sync with the group."
+    }
+   ],
+   "cues": [
+    "Nino-yoi-sassai",
+    "Hiyasassa",
+    "Haiya"
+   ],
+   "images": [
+    "The dance movements represent clouds, rain, and tears of joy.",
+    "The arm movements are compared to waves.",
+    "The clapping represents driving away evil spirits."
+   ],
+   "common_mistakes": [
+    "The teacher notes that the jumping can be physically demanding and suggests skipping it if necessary."
+   ],
+   "safety": [
+    "The teacher advises that if the jumping is too strenuous, it can be omitted."
+   ],
+   "teacher_style": "The teacher provides a clear, step-by-step breakdown of the dance, emphasizing the cultural significance and emotional intent behind the movements. He maintains a friendly and encouraging tone, offering modifications for those who find the physical demands challenging.",
+   "distinctive_method": "The teacher emphasizes the emotional and cultural connection to the dance, rather than just the technical execution of the steps.",
+   "what_works": [
+    "The teacher breaks down the movements into simple, manageable parts.",
+    "The cultural context helps the viewer understand the intent behind the movements."
+   ],
+   "what_hinders": [
+    "The video is only in Japanese, which may be a barrier for non-Japanese speakers."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and explains the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the full dance sequence.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 117,
+     "end_s": 127,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 145,
+     "end_s": 155,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 235,
+     "end_s": 245,
+     "topic": "teaching",
+     "observation": "The teacher leads the viewer through the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -280,6 +406,6 @@
   "polished": false,
   "file": "episodes/kuichaa.json"
  },
- "fingerprint": "01c7a38d9ff49cf3",
- "updated": "2026-11-24"
+ "fingerprint": "37142bee71d7be14",
+ "updated": "2026-12-15"
 }

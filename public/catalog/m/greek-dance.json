@@ -2,12 +2,12 @@
  "contract": "da_music_card_v1",
  "slug": "greek-dance",
  "name": "Greek dance",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 5,
-  "missing": 24
+  "one_witness": 8,
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -45,7 +45,13 @@
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher shamiramdance, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "missing"
@@ -54,7 +60,42 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Sit and Stretch",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "shamiramdance",
+     "lesson": "sufzux6dIyQ"
+    },
+    {
+     "step": "Step and Leg Lift",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "shamiramdance",
+     "lesson": "sufzux6dIyQ"
+    },
+    {
+     "step": "Grapevine and Leg Lift",
+     "counts": "1-and-2-and-3-and-4",
+     "teacher": "shamiramdance",
+     "lesson": "sufzux6dIyQ"
+    },
+    {
+     "step": "Step, Step, Tap Behind",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "shamiramdance",
+     "lesson": "sufzux6dIyQ"
+    },
+    {
+     "step": "Stomp and Draw a Circle",
+     "counts": "1-2-3-4",
+     "teacher": "shamiramdance",
+     "lesson": "sufzux6dIyQ"
+    }
+   ],
+   "witnesses": [
+    "the teacher shamiramdance, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -123,7 +164,16 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Sit and stretch",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -147,5 +197,5 @@
   "the_tradition_is_named": "Greece, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-11"
+ "updated": "2026-12-15"
 }

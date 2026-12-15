@@ -1,8 +1,8 @@
 # Nos Lowen — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; the how-it-is-danced section; the music & instruments section; the costume & setting section; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic Cornish community dancer who guides by physical momentum rather than spoken instruction, emphasizing collective flow over rigid perfection.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Cornwall's Caller-Free Dance Trance
 NARRATION: This is Nos Lowen. 1990s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (-EngqH3s4XY)
 ON SCREEN: Title card: Nos Lowen · United Kingdom · 1990s
 MUSIC: theme (30 s)
 
@@ -34,7 +34,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Watch for Snake dance, Furry dance.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (-EngqH3s4XY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Open winding chains and lines (snake dances, furry dances) travelling through the hall
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -295,7 +295,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '-EngqH3s4XY', 'checked_by_vision_model': True, 'title': "Klub Nos Lowen Ros Vean with Jackson's Claret"}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Winding serpentine chain of dancers weaving through a hall, Close-up of linked hands passing down the line, Progressive folk ensemble playing acoustic instruments under warm hall lights, Sweating, smiling faces caught in repetitive, hypnotic motion
@@ -305,9 +305,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (2): https://en.wikipedia.org/wiki/Nos_lowen; https://www.wikidata.org/wiki/Q17017392

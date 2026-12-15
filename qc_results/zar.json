@@ -1,0 +1,125 @@
+{
+ "slug": "zar",
+ "qc_at": "2026-12-15T04:40:33Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "reject",
+ "qc_score": 8.6,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Zar"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "77"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "196"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In the 19th century, Oromo women brought to Egypt as slaves would be set free up"
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "712"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "2975"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/8 rate=0.75"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Ethiopia, Sudan, Egypt, Iran"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "Middle East"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'sacred', 'ceremon', 'trance', 'possession', 'exorcis', 'spirit', 'religious', 'offering'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 8,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 7,
+  "is_a_dance": false,
+  "factual_doubt": [
+   "The claim that the ritual is 'exorcistic' (casting the spirit out) is contradicted by the profile's own correct assertion that it is 'adorcistic' (pacification/lifelong relationship).",
+   "The claim that the ritual is 'not for performance' is contradicted by the profile's later statement that it has 'evolved into a form of urban entertainment' and 'public musical performance'."
+  ],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 8,
+  "verdict": "publish",
+  "notes": "Zar is a complex ritual system, not a dance style, though it involves movement. The profile handles the sacred nature of the practice with high sensitivity. The 'is_a_dance' flag is false because it is a spirit-possession healing ritual, not a dance tradition per se, though it is often categorized as such in ethnographic studies."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "judge_score=8.6",
+  "doubts=2",
+  "not_a_dance",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 8,
+  "supported": 6,
+  "rate": 0.75
+ },
+ "researched_at": "2026-12-15T04:29:09Z"
+}

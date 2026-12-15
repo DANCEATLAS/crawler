@@ -2,7 +2,7 @@
  "slug": "texas-tommy-dance",
  "name": "Texas Tommy (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:08Z",
+ "built_at": "2026-12-15T05:37:39Z",
  "researched_at": "2026-12-11T03:26:42Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Texas Tommy (dance). 1910s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (N7RzWwENXwc)",
      "Title card: Texas Tommy (dance) · United States · 1910s"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Breakaway Spin, Hop-Kick Slide."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (N7RzWwENXwc)",
      "Captions name each signature move as it appears",
      "Formation: Non-progressive couple dancing within a stationary spot on the dance floor."
     ],
@@ -722,7 +722,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "N7RzWwENXwc",
+   "checked_by_vision_model": true,
+   "title": "Michael and Evita teach The Texas Tommy - Lindy Hop/Swing Dance Moves"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -826,7 +830,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage"
  ],
@@ -838,6 +841,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "3b2ba8961073a4277c701ad80097c7b04b856c182fd3144fa9b627b6f863a882",
- "hero_checked": null
+ "input_fingerprint": "11ba428cb84d15be3260d40a71a7ec4364b71abb1f7ec6bad5d966be019f9321",
+ "hero_checked": "pass"
 }

@@ -476,23 +476,160 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "LkeFFPCBx7k",
+   "url": "https://www.youtube.com/watch?v=LkeFFPCBx7k",
+   "title": "FOLK 🇦🇷 \"ZAMBA\" Lo básico  para aprender a bailarla- Prof:Eliana C. Bessone",
+   "channel": "Eliana Bessone Folk",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3-4 / 1-i-2-i-3-i / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Introduction to the basic steps of Zamba."
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "breakdown",
+     "note": "Explaining the basic steps: caminado and picado."
+    },
+    {
+     "t": "1:43",
+     "seconds": 103,
+     "segment": "breakdown",
+     "note": "Explaining the quedo step."
+    },
+    {
+     "t": "3:25",
+     "seconds": 205,
+     "segment": "breakdown",
+     "note": "Demonstrating from behind and coordinating steps for choreography."
+    },
+    {
+     "t": "6:19",
+     "seconds": 379,
+     "segment": "music_practice",
+     "note": "Dancing Zamba to background music from behind while calling out figures."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Caminado",
+     "counts": "1-2-3-4",
+     "description": "Step forward with alternating feet, weight on the ball of the foot.; Arms are held out to the sides, slightly bent.",
+     "t": "0:30",
+     "seconds": 30
+    },
+    {
+     "name": "Picado",
+     "counts": "1-and-2-and-3-and-4-and-5-and-6-and-7-8",
+     "description": "Cross one foot over the other, then step to the side with the other foot.; Arms are held out to the sides, slightly bent.",
+     "t": "1:05",
+     "seconds": 65
+    },
+    {
+     "name": "Quedo",
+     "counts": "7-8",
+     "description": "Step to the side and shift weight, then bring the other foot to touch the floor.; Arms are held out to the sides, slightly bent.",
+     "t": "1:47",
+     "seconds": 107
+    }
+   ],
+   "cues": [
+    "caminado",
+    "picado",
+    "quedo",
+    "cruza",
+    "abre"
+   ],
+   "common_mistakes": [
+    "Mixing up the foot placement for cruza and abre in the picado step"
+   ],
+   "teacher_style": "The teacher introduces foundational steps with precise breakdowns before practicing them with counts and directional changes. She then demonstrates the dance from behind to help learners follow along with music.",
+   "distinctive_method": "Switching the camera angle to behind the instructor specifically during practice so students can match left and right feet directly.",
+   "what_works": [
+    "Clear breakdown of footwork from front and back angles",
+    "Counting along with demonstration"
+   ],
+   "what_hinders": [
+    "Rapid transition between multiple steps without long pauses"
+   ],
+   "evidence": [
+    {
+     "start_s": 28,
+     "end_s": 37,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork for caminado facing the camera.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "upper body posture and hand placement during full dance context",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 103,
+     "end_s": 111,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork for picado stepping across.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "weight distribution across the feet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 216,
+     "topic": "movement",
+     "observation": "Teacher shows quedo movement transitioning from cross to side.",
+     "viewpoint": "front, unknown mirror",
+     "cannot_infer": "full fluid continuity at performance speed",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 400,
+     "end_s": 433,
+     "topic": "movement",
+     "observation": "Teacher demonstrates steps from behind, walking in a circular pattern.",
+     "viewpoint": "back, unknown mirror",
+     "cannot_infer": "facial expressions and upper body interaction with partner",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 0.78,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-15",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -502,6 +639,6 @@
   "polished": false,
   "file": "episodes/zamba-music.json"
  },
- "fingerprint": "3f4be66a2ed3deb3",
- "updated": "2026-12-14"
+ "fingerprint": "db53f9e8f900ebf1",
+ "updated": "2026-12-15"
 }

@@ -204,17 +204,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
@@ -225,13 +217,173 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
-   "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "tmweGV8-NaU",
+   "url": "https://www.youtube.com/watch?v=tmweGV8-NaU",
+   "title": "Segmen Jom Belajar Bersama Yusniza Binti Yusuh dalam “Asas Tari Boria”",
+   "channel": "JKKN PULAU PINANG",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Malay",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Title card introduction"
+    },
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "context",
+     "note": "Historical text about Boria"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "Gerak masuk step explanation and demonstration"
+    },
+    {
+     "t": "1:05",
+     "seconds": 65,
+     "segment": "breakdown",
+     "note": "Silang Kaki step explanation and demonstration"
+    },
+    {
+     "t": "1:25",
+     "seconds": 85,
+     "segment": "breakdown",
+     "note": "Gerak Sailor step explanation and demonstration"
+    },
+    {
+     "t": "1:51",
+     "seconds": 111,
+     "segment": "breakdown",
+     "note": "Tangan petik ke atas & angkat kaki sambil petik jari step explanation"
+    },
+    {
+     "t": "2:11",
+     "seconds": 131,
+     "segment": "breakdown",
+     "note": "Hayun kaki, tangan ke depan dan ke belakang step explanation"
+    },
+    {
+     "t": "2:39",
+     "seconds": 159,
+     "segment": "music_practice",
+     "note": "Full dance practice with Boria music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gerak Masuk",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping right, left, right, left...; arms raised in front of the chest, moving from side to side in small circles, ending with a bow and salutation on count 8",
+     "t": "0:36",
+     "seconds": 36
+    },
+    {
+     "name": "Silang Kaki",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping sideways crossing feet behind, alternating sides; arms swaying down to the sides, right and left",
+     "t": "1:11",
+     "seconds": 71
+    },
+    {
+     "name": "Gerak Sailor",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "stepping side and behind, shifting weight; hands on hips, hips swaying",
+     "t": "1:33",
+     "seconds": 93
+    },
+    {
+     "name": "Tangan petik ke atas & angkat kaki sambil petik jari",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "raising one knee after another, snapping fingers; arms rising up, snapping fingers above head",
+     "t": "1:54",
+     "seconds": 114
+    },
+    {
+     "name": "Hayun kaki, tangan ke depan dan ke belakang",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "swinging feet forward and back; arms swinging forward and back",
+     "t": "2:15",
+     "seconds": 135
+    }
+   ],
+   "cues": [
+    "Satu dua tiga empat lima enam tujuh lapan"
+   ],
+   "teacher_style": "The instructor demonstrates basic Boria dance steps clearly from the front, naming each step with on-screen text overlays. She counts from one to eight aloud while performing the movements before transitioning to full music practice.",
+   "distinctive_method": "Structuring the tutorial with dedicated on-screen titles for each named foundational step, followed by a full demonstration with music.",
+   "what_works": [
+    "Clear on-screen step names",
+    "Consistent counting from 1 to 8",
+    "Demonstration matched with music at the end"
+   ],
+   "what_hinders": [
+    "No verbal breakdown of weight shifts or posture"
+   ],
+   "evidence": [
+    {
+     "start_s": 23,
+     "end_s": 60,
+     "topic": "teaching",
+     "observation": "Teacher stands facing front in a room, demonstrating the first step while counting aloud from 1 to 8.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "exact weight distribution on carpet",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 105,
+     "end_s": 124,
+     "topic": "movement",
+     "observation": "Teacher demonstrates cross-step footwork from a stationary front-facing position.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "precise foot alignment",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 239,
+     "end_s": 310,
+     "topic": "movement",
+     "observation": "Teacher performs the sequence of steps continuously to music.",
+     "viewpoint": "front, unmirrored",
+     "cannot_infer": "transitions between individual unfilmed takes",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 3,
+    "to_s": 483,
+    "asked_on": "2026-12-15",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "zrxVwuUbl38",
@@ -303,6 +455,6 @@
   "polished": false,
   "file": "episodes/boria.json"
  },
- "fingerprint": "ce87a8265b311a1c",
- "updated": "2026-11-21"
+ "fingerprint": "1ae6bf49e32847cf",
+ "updated": "2026-12-15"
 }

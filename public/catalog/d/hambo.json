@@ -2,17 +2,39 @@
  "contract": "da_dance_v1",
  "slug": "hambo",
  "name": "Hambo",
- "state": "listed",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
+ "countries": [
+  "SE"
+ ],
  "card": {
   "slug": "hambo",
   "name": "Hambo",
-  "tagline": "Sweden — the country's most-danced partner dance. Every Midsummer ends with a hambo around the maypole.",
-  "profile": "Sweden — the country's most-danced partner dance. Every Midsummer in Sweden ends with at least one hambo around the maypole. A triple-meter turning dance descended from older Scandinavian polskor; flowing, danced in closed embrace, with a small step on every beat.",
-  "insight": "Hambo became Sweden's national dance after Hjalmar Mörk's 1898 manual standardized its 3/4 rhythm and turning-couple form; Skansen open-air museum has hosted public hambo every Friday evening throughout summer since 1891.",
+  "country": "Sweden",
+  "country_code": "SE",
+  "flag_emoji": "🇸🇪",
+  "region": "Europe",
+  "family": "folk-circle",
+  "era": "Late 19th / early 20th century",
+  "tagline": "Swedish couple turning dance in 3/4 time with dalsteg steps.",
+  "profile": "The Hambo is a traditional Swedish couple dance in 3/4 meter rooted in the gammaldans tradition. It features a recurring eight-measure structure that alternates open dalsteg steps with rapid turning measures. Arising in the late 19th and early 20th centuries, it remains popular across Sweden and international folk dance networks.",
+  "insight": "Danced in eight-measure blocks to music at 100 to 120 beats per minute, the Hambo pairs two dalsteg steps with four rapid turns.",
+  "aliases": [
+   "hambopolska",
+   "hamburgska",
+   "hambo-polska"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Hambo",
+   "https://www.wikidata.org/wiki/Q1430717",
+   "https://fr.wikipedia.org/wiki/Hambo",
+   "https://de.wikipedia.org/wiki/Hambo"
+  ],
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hambo",
+  "wikidata_qid": "Q1430717",
   "unesco": false,
   "hero_video_youtube_id": "fif8Zt1ir70",
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "_albums": [
    {
     "title": "Hildegard von Bingen",
@@ -28,11 +50,208 @@
    }
   ],
   "_is_sacred": false,
+  "research_gate": "publish",
+  "qc_score": 10.0,
+  "last_researched_at": "2026-12-15T04:24:30Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Origins and History\nThe Hambo originated in Sweden during the late 19th and early 20th centuries. It traces historical roots to the polka-mazurka, a popular mid-to-late 19th-century European turning dance whose title appeared in the notebooks of Swedish rural folk musicians. Another precursor, the hambo-polska, flourished from the middle of the 19th century into the early 20th century as a blend of older polska variants and newer couple dances. Around 1900, specific turning steps developed into free-standing dances set to older polska tunes with an exaggerated accent on the first beat. The adoption of the accordion in the first half of the 20th century further reinforced this strong primary accent. The modern standard form incorporating dalsteg steps on the opening measures gained broad currency through the 1910s and 1920s.\n\nHow It Is Danced\nDanced in pairs, the Hambo follows a fixed eight-measure pattern in 3/4 time. The couple opens in inside hand hold (man's right, woman's left). In the first measure, dancers step forward on their outside feet (man's left, woman's right), swing their inside foot forward and outward, and create a slight lift by raising the heel of the stationary foot (the dalsteg). The second measure repeats this motion with opposite feet and an inward diagonal swing. In measure three, the couple transitions forward with three steps (man stepping left, right, left; woman stepping right, left, right). Measures four through seven consist of four hambo turns, followed by measure eight where three forward steps reset outside feet to restart the pattern.\n\nMusic and Instruments\nHambo music is played in 3/4 time with a tempo ranging between 100 and 120 beats per minute (33 to 40 measures per minute). The musical structure is strictly built on eight-measure multiples, predominantly composed in major keys. Standard performance places a heavy accent on beat one. During the early 20th century, the accordion became the dominant instrument for playing Hambo dance music, driving its rhythmic emphasis.\n\nCostume and Setting\nThe dance is traditionally performed at Swedish social venues, rural gatherings, and international folk dance clubs. In North America, it is featured in Swedish immigrant social clubs, international folk dance events, contradance intermissions, and social waltz groups. Dancers in formal events or traditional regional contests like the Hälsingehambo may wear regional folk attire, though informal social settings require no specific dress.\n\nOccasions and Meaning\nThe Hambo is a cornerstone of Sweden's gammaldans (\"old-time dance\") tradition. It serves as a major social partner dance and competitive discipline. The annual Hälsingehambon competition in Sweden serves as a world championship event for dancers of the tradition.\n\nNotable Figures\nNo specific individual historical creators are credited in the documentation; the tradition developed through rural folk musicians and community dancers across Sweden.\n\nRegional Variants\nVariations range from historic village styles collected by folklorists to modern competitive and venue-specific adaptations. The version performed at the Hälsingehambo competition is notable for a slow, elegant execution with a prominent dip-and-lift motion known as svikt. Conversely, the version commonly danced at North American contradance venues is played much faster with minimal svikt.\n\nLineage\nThe Hambo is a subclass of Swedish folk music and Polska. It emerged from older polska and polka-mazurka forms and shares common lineage with Swedish folk dances such as slängpolska, snoa, schottis, waltz, and polkett.",
+  "publish_gate": "publish",
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
    "checked_at": "2026-11-02T21:14:48Z",
    "soft_fail": []
+  }
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "The Hambo originated in Sweden during the late 19th and early 20th centuries. It traces historical roots to the polka-mazurka, a popular mid-to-late 19th-century European turning dance whose title appeared in the notebooks of Swedish rural folk musicians. Another precursor, the hambo-polska, flourished from the middle of the 19th century into the early 20th century as a blend of older polska variants and newer couple dances. Around 1900, specific turning steps developed into free-standing dances set to older polska tunes with an exaggerated accent on the first beat. The adoption of the accordion in the first half of the 20th century further reinforced this strong primary accent. The modern standard form incorporating dalsteg steps on the opening measures gained broad currency through the 1910s and 1920s.",
+   "how_it_is_danced": "Danced in pairs, the Hambo follows a fixed eight-measure pattern in 3/4 time. The couple opens in inside hand hold (man's right, woman's left). In the first measure, dancers step forward on their outside feet (man's left, woman's right), swing their inside foot forward and outward, and create a slight lift by raising the heel of the stationary foot (the dalsteg). The second measure repeats this motion with opposite feet and an inward diagonal swing. In measure three, the couple transitions forward with three steps (man stepping left, right, left; woman stepping right, left, right). Measures four through seven consist of four hambo turns, followed by measure eight where three forward steps reset outside feet to restart the pattern.",
+   "music_and_instruments": "Hambo music is played in 3/4 time with a tempo ranging between 100 and 120 beats per minute (33 to 40 measures per minute). The musical structure is strictly built on eight-measure multiples, predominantly composed in major keys. Standard performance places a heavy accent on beat one. During the early 20th century, the accordion became the dominant instrument for playing Hambo dance music, driving its rhythmic emphasis.",
+   "costume_and_setting": "The dance is traditionally performed at Swedish social venues, rural gatherings, and international folk dance clubs. In North America, it is featured in Swedish immigrant social clubs, international folk dance events, contradance intermissions, and social waltz groups. Dancers in formal events or traditional regional contests like the Hälsingehambo may wear regional folk attire, though informal social settings require no specific dress.",
+   "occasions_and_meaning": "The Hambo is a cornerstone of Sweden's gammaldans (\"old-time dance\") tradition. It serves as a major social partner dance and competitive discipline. The annual Hälsingehambon competition in Sweden serves as a world championship event for dancers of the tradition.",
+   "notable_figures": "No specific individual historical creators are credited in the documentation; the tradition developed through rural folk musicians and community dancers across Sweden.",
+   "regional_variants": "Variations range from historic village styles collected by folklorists to modern competitive and venue-specific adaptations. The version performed at the Hälsingehambo competition is notable for a slow, elegant execution with a prominent dip-and-lift motion known as svikt. Conversely, the version commonly danced at North American contradance venues is played much faster with little svikt.",
+   "lineage": "The Hambo is a subclass of Swedish folk music and Polska. It emerged from older polska and polka-mazurka forms and shares common lineage with Swedish folk dances such as slängpolska, snoa, schottis, waltz, and polkett."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Dalsteg measure 1: Step forward on outside foot, swing inside foot forward and out, raising heel of stationary foot.",
+    "Dalsteg measure 2: Step forward on inside foot, swing outside foot forward and in with opposite lift.",
+    "Transition measure 3: Take three steps forward to prepare for turns.",
+    "Turning measures 4-7: Execute four measures of turning steps as a couple.",
+    "Exit measure 8: Take three forward steps to end pattern and free outside foot."
+   ],
+   "rhythm": "3/4 meter with a strong primary accent on beat one.",
+   "formation": "Couples in partner hold dancing along a circular spatial path.",
+   "level_notes": "Requires coordination between partners during rapid turns following open dalsteg measures."
+  },
+  "claims": [
+   {
+    "text": "The Hambo is a traditional couple dance in 3/4 time originating in Sweden.",
+    "source": "https://en.wikipedia.org/wiki/Hambo"
+   },
+   {
+    "text": "The music has a strong accent on the first beat with a tempo of 100 to 120 bpm.",
+    "source": "https://en.wikipedia.org/wiki/Hambo"
+   },
+   {
+    "text": "The dance follows a fixed pattern with tunes structured around eight measures.",
+    "source": "https://en.wikipedia.org/wiki/Hambo"
+   },
+   {
+    "text": "On the first two measures, dancers perform dalsteg steps.",
+    "source": "https://en.wikipedia.org/wiki/Hambo"
+   },
+   {
+    "text": "Sweden hosts an annual Hambo world championship named Hälsingehambon.",
+    "source": "https://en.wikipedia.org/wiki/Hambo"
+   },
+   {
+    "text": "The accordion was a dominant instrument contributing to the heavy accent on beat one.",
+    "source": "https://en.wikipedia.org/wiki/Hambo"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "gaps": [
+   "Specific traditional recordings or music albums are not listed in the sources.",
+   "Detailed footwork breakdown for individual follower turns is not completely detailed in the sources."
+  ],
+  "confidence": 0.95,
+  "music_profile": {
+   "tempo_bpm": "100-120",
+   "meter": "3/4",
+   "rhythm_pattern": "Strong accent on the first beat across fixed eight-measure structures.",
+   "instruments": [
+    "accordion"
+   ],
+   "vocal_style": "not described in sources",
+   "musical_form": "Strict eight-measure blocks, mostly in major keys.",
+   "mood_keywords": [
+    "lively",
+    "rhythmic",
+    "dynamic"
+   ],
+   "reference_recordings": [],
+   "sound_description": "Music in 3/4 meter with a prominent accent on beat one, frequently driven by accordion instrumentation, arranged in predictable eight-bar musical phrasing."
+  },
+  "movement_profile": {
+   "posture": "Upright partner stance maintaining balance during svikt (dip and lift) movements.",
+   "footwork": "Dalsteg steps with heel raises and foot swings in measures 1-2, 3 forward transition steps in measure 3, turning steps in measures 4-7, and 3 forward steps in measure 8.",
+   "arms_and_hands": "Inside hand hold (man's right hand holding woman's left hand) during initial steps, transitioning to partner turning hold.",
+   "hips_and_torso": "Controlled rotational drive between partners during turning measures.",
+   "formation_and_space": "Couples progressing around the room along a shared spatial path.",
+   "partnering": "Couple dance with distinct, asymmetrical step emphases between leader and follower during turns.",
+   "tempo_feel": "Moderate to fast turning drive anchored by accented downbeats.",
+   "signature_moves": [
+    {
+     "name": "Dalsteg",
+     "description": "Forward step accompanied by a diagonal foot swing and a heel lift on the standing foot."
+    },
+    {
+     "name": "Svikt",
+     "description": "A controlled dip-and-lift motion characteristic of elegant performance styles."
+    }
+   ],
+   "levels_and_jumps": "Elevations created by heel lifts during dalsteg steps and vertical dip/lift motions (svikt).",
+   "difficulty": "intermediate",
+   "what_to_avoid": "Failing to accent the primary beat or losing partner coordination during turning measures."
+  },
+  "episode_brief": {
+   "title_hook": "The Swedish Turn: Master the Hambo",
+   "logline": "Explore how Swedish social dancers turn eight bars of 3/4 music into a dynamic partner dance of lifts, swings, and rotations.",
+   "beats": [
+    "Introduction to the 3/4 accordion rhythm with its heavy first-beat accent.",
+    "Demonstration of the open dalsteg step with heel lift and leg swing.",
+    "Partner connection and transition steps on measure three.",
+    "Executing smooth turning mechanics across measures four to seven.",
+    "Comparing the slow Hälsingehambo competition style with fast social variants."
+   ],
+   "lesson_ladder": [
+    {
+     "level": "Beginner",
+     "goal": "Master the individual dalsteg footwork and accent pattern.",
+     "drills": [
+      "Practice step-swing-lift on beat one in solo line formation.",
+      "Count 3/4 measures while emphasizing the primary downbeat."
+     ]
+    },
+    {
+     "level": "Intermediate",
+     "goal": "Execute the full eight-measure sequence with a partner.",
+     "drills": [
+      "Practice inside hand hold walking transition on measure three.",
+      "Drill partner turning step mechanics for four continuous measures."
+     ]
+    },
+    {
+     "level": "Advanced",
+     "goal": "Incorporate svikt (dip and lift) into continuous turns.",
+     "drills": [
+      "Refine svikt balance during rapid rotations at 120 bpm.",
+      "Dance full eight-bar phrases repeatedly without losing spatial alignment."
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "Close-up of heel lifting during the dalsteg swing.",
+    "Wide shot of couples rotating around a dance floor in uniform phrasing.",
+    "Detail of accordion player striking the emphasized first beat."
+   ],
+   "instructor_persona": "An encouraging gammaldans dancer focusing on partner balance, timing, and smooth rotational mechanics.",
+   "music_cue": "Upbeat 3/4 accordion melody at 110 bpm with a heavily accented first beat."
+  },
+  "connections": [
+   {
+    "name": "Polska",
+    "relation": "parent",
+    "note": "Hambo derived in part from older polska turning dance traditions."
+   },
+   {
+    "name": "Slängpolska",
+    "relation": "sibling",
+    "note": "Hambo turning steps were adapted to older music forms like slängpolska."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Perform seated leg swings on beat one to mimic dalsteg motion while clapping on the accented downbeat.",
+    "standing_version": "Execute dalsteg steps in place with stationary hand support, omitting full partner turning loops.",
+    "tempo_and_range": "Reduce tempo to 90 bpm and limit foot swing height.",
+    "counts": "Counts 1-2-3 per measure; emphasize step on 1.",
+    "avoid": [
+     "Rapid partner spins",
+     "High heel lifts causing loss of balance"
+    ]
+   },
+   "children": {
+    "game_version": "Group circle game matching the dalsteg foot swing on count 1 before turning with a partner on signal.",
+    "duration_minutes": "15",
+    "counts": "Count out loud 1-2-3 for each of the eight bars.",
+    "avoid": [
+     "Excessive force when holding hands during partner turns"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T04:24:30Z",
+  "qc_score": 10.0
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 15,
+  "of": 15,
+  "via": {
+   "study_video": "performance"
   }
  },
  "performances": [
@@ -85,6 +304,15 @@
    }
   }
  ],
- "fingerprint": "0462f7f670d85308",
- "updated": "2026-11-27"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/hambo.json"
+ },
+ "fingerprint": "a157873f24939b86",
+ "updated": "2026-12-15"
 }

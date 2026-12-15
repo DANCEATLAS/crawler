@@ -1,8 +1,8 @@
 # Gato (artform) — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, authentic Argentine folk dance master who emphasizes musicality, comic timing, and crisp footwork.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Fast-Footed Courtship of the Argentine Pampas
 NARRATION: This is Gato (artform). Pre-1820 to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ugYlEadur7M)
 ON SCREEN: Title card: Gato (artform) · Argentina · Pre-1820 to present
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Danced by one or two loose couples, the gato represents a courtship g
 NARRATION: The choreography unfolds according to strict musical signals.
 NARRATION: After a musical introduction of eight or ten bars, a caller shouts '¡Adentro!' to signal the start of the first figure, a full circle ('vuelta entera') taking eight bars.
 NARRATION: Watch for Vuelta entera, Zapateo y Zarandeo, Media vuelta.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ugYlEadur7M)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Loose couples executing facing floor patterns including full circles (vuelta entera), half turns (media vuelta), and small turns (giro)
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -328,7 +328,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: The dance was embraced across rural plains and urban spaces alike, flourishing in provincial halls and outdoor country gatherings. Performance garb reflects regional folk attire: dancers wear traditional boots suited for striking the ground during the zapateo, paired with full skirts designed to accentuate the sway of the zarandeo.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ugYlEadur7M', 'checked_by_vision_model': True, 'title': 'En danza: el Gato - Canal Encuentro'}
 Images: 1 licensed — Roblespepe / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Swirling broad folk skirts during zarandeo patterns, Stamping boot leather against floorboards in close-up footwork shots, Open outdoor provincial gatherings with acoustic instruments

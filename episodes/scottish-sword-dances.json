@@ -2,7 +2,7 @@
  "slug": "scottish-sword-dances",
  "name": "Scottish sword dances",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:08Z",
+ "built_at": "2026-12-15T05:37:39Z",
  "researched_at": "2026-11-29T19:27:26Z",
  "qc_score": 9.85,
  "status": "draft",
@@ -67,7 +67,7 @@
      "This is Scottish sword dances. 15th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (m5TzrJuLZ8M)",
      "Title card: Scottish sword dances · Scotland · 15th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Gille Chaluim Step."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (m5TzrJuLZ8M)",
      "Captions name each signature move as it appears",
      "Formation: Solo dancer moving counter-clockwise around crossed swords"
     ],
@@ -684,7 +684,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "m5TzrJuLZ8M",
+   "checked_by_vision_model": true,
+   "title": "Scottish Sword Dance competition at the world famous Braemar Gathering Highland Games in Scotland"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -764,8 +768,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -774,18 +778,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -802,7 +806,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "two or more connections"
  ],
@@ -814,6 +817,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "3e4ff1bb6d0a315a31dcfe1af45ddee7ece662058d02db4fe6a53d5fcd333caa",
- "hero_checked": null
+ "input_fingerprint": "922c68623c2131c21631171eff042d8da457c1ff9e1bc7ceaeb2597178da84d4",
+ "hero_checked": "pass"
 }

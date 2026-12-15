@@ -1,6 +1,6 @@
 # Alkayida — episode pack
 
-*Status: draft · built 2026-12-03 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; signature moves; the costume & setting section; two or more connections
 
@@ -113,7 +113,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Side-to-side body sway
 NARRATION: Step 2: Shoulder movement
 NARRATION: Footwork from the sources: Intensive and free-form
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -135,6 +135,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: keeping the double bounce constant
+NARRATION: Teachers of this dance warn against: not jumping into the step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -178,7 +179,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Side-to-side body sway
 NARRATION: Step 2: Shoulder movement
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -200,6 +201,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: keeping the double bounce constant
+NARRATION: Teachers of this dance warn against: not jumping into the step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -243,7 +245,7 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hand gesture integration
 NARRATION: Step 2: Free-form footwork
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 5-6-7-8 · repetitions: 3
@@ -264,6 +266,7 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Teachers of this dance warn against: keeping the double bounce constant
+NARRATION: Teachers of this dance warn against: not jumping into the step
 ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
 
@@ -307,10 +310,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: 5-6-7-8
-Demonstration: views used by most teachers: front; tempo progression: slow → full
-Cues: get the groove right; don't forget to bounce; cross open cross cross
-Common mistakes the studied teachers name: keeping the double bounce constant
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 2
+Cues: get the groove right; don't forget to bounce; cross open cross cross; in-out-in-in; 1-2-3-4
+Common mistakes the studied teachers name: keeping the double bounce constant; not jumping into the step
 
 Sources (2): https://en.wikipedia.org/wiki/Alkayida; https://www.wikidata.org/wiki/Q16208174

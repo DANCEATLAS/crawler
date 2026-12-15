@@ -1,8 +1,8 @@
 # Zapateado (Spain) — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An authoritative, rhythmic flamenco artist emphasizing crisp timing, foot control, and acoustic clarity.
@@ -79,7 +79,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Taconeado (heel tapping against the floor)
 NARRATION: Simple foot taps matching clear guitar tones
-NARRATION: Count it: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count it: 1-2-3 / 7-and-1.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3 / 7-and-1. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively movement marked on two beats, with the second beat strongly stressed..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,17 +119,17 @@ NARRATION: Step 1: Taconeado (heel tapping against the floor)
 NARRATION: Step 2: Simple foot taps matching clear guitar tones
 NARRATION: Footwork from the sources: Gracious tapping and rapid heel strikes (taconeado) building from simple taps to complex percussive patterns.
 NARRATION: Drill: Tap rhythm on floor marking two primary beats in 6/8
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid percussive heel-toe accents on stressed second beats
 NARRATION: Drill: Emphasise heavy heel strike on beat two
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,12 +140,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 7-and-1.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -174,7 +174,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3 / 7-and-1. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively movement marked on two beats, with the second beat strongly stressed..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -186,10 +186,10 @@ NEEDS: tempo
 NARRATION: Step 1: Taconeado (heel tapping against the floor)
 NARRATION: Step 2: Simple foot taps matching clear guitar tones
 NARRATION: Drill: Alternate heel and toe taps building rhythmic density
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Rapid percussive heel-toe accents on stressed second beats
@@ -198,7 +198,7 @@ NARRATION: Drill: Perform simple repeated melodic footwork combinations
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -209,12 +209,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 7-and-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or featured percussive performance directly aligned with musicians.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -243,7 +243,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only). The meter is 6/8.
+NARRATION: Count: 1-2-3 / 7-and-1. The meter is 6/8.
 NARRATION: Rhythm pattern: Lively movement marked on two beats, with the second beat strongly stressed..
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -255,10 +255,10 @@ NEEDS: tempo
 NARRATION: Step 1: Simple foot taps matching clear guitar tones
 NARRATION: Step 2: Rapid percussive heel-toe accents on stressed second beats
 NARRATION: Drill: High-speed taconeado accenting syncopated guitar phrases
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Taconeado: Rapid percussive heel tapping demonstrating foot agility.
@@ -266,7 +266,7 @@ NARRATION: Drill: Dynamic volume control from soft toe taps to thunderous heel s
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3 / 7-and-1 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -277,12 +277,12 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: losing the rhythm or accent order
+ON SCREEN: Side-by-side: source-supported correction
 MUSIC: silence
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only).
+NARRATION: Count-in: 1-2-3 / 7-and-1.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Solo or featured percussive performance directly aligned with musicians.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -321,9 +321,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 54 tutorial(s) of the african-diaspora family studied · videos studied: 54
-Counting: 1-2-3, 4-5-6 (six subdivisions grouped in two; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that; real quick
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / 7-and-1
+Demonstration: views used by most teachers: back; tempo progression: slow → full
+Cues: fuerte; pisa; un dos tres
+Common mistakes the studied teachers name: losing the rhythm or accent order
 
 Sources (5): https://en.wikipedia.org/wiki/Zapateado_(Spain); https://www.wikidata.org/wiki/Q15623112; https://es.wikipedia.org/wiki/Zapateado_(España); https://fr.wikipedia.org/wiki/Zapateado; https://it.wikipedia.org/wiki/Zapateado

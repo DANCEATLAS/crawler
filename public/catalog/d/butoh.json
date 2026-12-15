@@ -479,7 +479,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -495,20 +495,12 @@
     "label": "formation and use of space"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "rhythm",
     "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -520,6 +512,8 @@
    }
   ],
   "via": {
+   "signature_moves": "lesson",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -594,6 +588,150 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "oeqsI-QFqAU",
+   "url": "https://www.youtube.com/watch?v=oeqsI-QFqAU",
+   "title": "Learn Butoh | Episode 7: Face & Eyes | Lessons in Dark Dance",
+   "channel": "shadowbody",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "parts": [
+    {
+     "t": "0:09",
+     "seconds": 9,
+     "segment": "intro",
+     "note": "Introduction to Learn Butoh Episode 7: Face & Eyes"
+    },
+    {
+     "t": "0:23",
+     "seconds": 23,
+     "segment": "breakdown",
+     "note": "Gradual Face"
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "breakdown",
+     "note": "Silent Scream"
+    },
+    {
+     "t": "2:12",
+     "seconds": 132,
+     "segment": "breakdown",
+     "note": "Hand Face"
+    },
+    {
+     "t": "3:17",
+     "seconds": 197,
+     "segment": "breakdown",
+     "note": "Subtle Movement"
+    },
+    {
+     "t": "3:37",
+     "seconds": 217,
+     "segment": "breakdown",
+     "note": "Wild Tongue"
+    },
+    {
+     "t": "3:59",
+     "seconds": 239,
+     "segment": "breakdown",
+     "note": "Eyes"
+    },
+    {
+     "t": "5:15",
+     "seconds": 315,
+     "segment": "full_demo",
+     "note": "Face performance demonstration"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Gradual Face",
+     "description": "Transitioning from a neutral face into a twisted or monstrous expression."
+    },
+    {
+     "name": "Silent Scream",
+     "description": "Imagining a very loud scream with nothing coming out."
+    },
+    {
+     "name": "Hand Face",
+     "description": "Using hands on the face to connect to the skull and question identity."
+    },
+    {
+     "name": "Subtle Movement",
+     "description": "Feeling tiny tendencies and moving small areas of the face."
+    },
+    {
+     "name": "Wild Tongue",
+     "description": "Moving the tongue inside and outside the mouth as its own dancer."
+    },
+    {
+     "name": "Crossed Eye",
+     "description": "Crossing both eyes toward the center."
+    },
+    {
+     "name": "Disjointed Eye",
+     "description": "Crossing eyes and then taking one eye outwards."
+    },
+    {
+     "name": "Rotten Eye",
+     "description": "Losing control of the eyes as if maggots are in there."
+    },
+    {
+     "name": "White Eye",
+     "description": "Rolling eyes back to show the whites."
+    },
+    {
+     "name": "Glass Ball Eye",
+     "description": "Maintaining an empty look looking at nothing."
+    }
+   ],
+   "cues": [
+    "Neutral face",
+    "Gradual face",
+    "Silent scream",
+    "Hand face",
+    "Subtle movement",
+    "Wild tongue",
+    "Crossed eye",
+    "Disjointed eye",
+    "Rotten eye",
+    "White eye",
+    "Glass ball eye"
+   ],
+   "images": [
+    "The tongue becomes a dancer",
+    "Imagine your ego melting away and my hands being an assistant",
+    "Picture maggots in there"
+   ],
+   "teacher_style": "The instructor guides students through expressive, internal facial and eye movements characteristic of Butoh. He breaks down specific facial exercises using vivid imagery and deliberate pacing.",
+   "distinctive_method": "Focusing exclusively on micro-expressions, facial distortions, and eye manipulations specific to Butoh theater traditions.",
+   "what_works": [
+    "Clear title cards for each concept",
+    "Close-up shots of the eyes and face for detail"
+   ],
+   "what_hinders": [
+    "Lacks verbal counts or structured repetition counts"
+   ],
+   "evidence": [
+    {
+     "start_s": 28,
+     "end_s": 47,
+     "topic": "teaching",
+     "observation": "Instructor maintains a stationary position facing forward under green lighting while explaining gradual face.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "internal muscle engagement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -605,6 +743,6 @@
   "polished": false,
   "file": "episodes/butoh.json"
  },
- "fingerprint": "b1410e176862f552",
- "updated": "2026-12-04"
+ "fingerprint": "44da4269ccd2e726",
+ "updated": "2026-12-15"
 }

@@ -536,7 +536,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 10,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -548,28 +548,155 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "R8Ju_tm530w",
+   "url": "https://www.youtube.com/watch?v=R8Ju_tm530w",
+   "title": "TUTORIAL JAIPONG ALA SANDRINA (PART 1)",
+   "channel": "Sandrina Azzahra",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "intro",
+     "note": "The teacher introduces herself and the tutorial."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "warmup",
+     "note": "The teacher leads a series of stretches and movements to prepare the body."
+    },
+    {
+     "t": "2:30",
+     "seconds": 150,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic steps of the dance."
+    },
+    {
+     "t": "4:00",
+     "seconds": 240,
+     "segment": "count_in",
+     "note": "The teacher introduces counting to the movements."
+    },
+    {
+     "t": "5:05",
+     "seconds": 305,
+     "segment": "breakdown",
+     "note": "The teacher adds arm movements to the footwork."
+    },
+    {
+     "t": "7:30",
+     "seconds": 450,
+     "segment": "music_practice",
+     "note": "The teacher practices the full sequence with counts."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Adep-adep",
+     "counts": "1-8",
+     "description": "A basic stance with weight on the back foot and specific arm positions."
+    }
+   ],
+   "cues": [
+    "Ayo, ayo",
+    "Satu, dua, tiga, empat",
+    "Bagus, pintar"
+   ],
+   "common_mistakes": [
+    "Weight distribution: putting weight on the front foot instead of the back foot.",
+    "Arm position: keeping arms too low or not straight."
+   ],
+   "safety": [
+    "Warm up before dancing to prevent muscle tension."
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, frequently praising the viewer's progress. She uses a friendly, informal tone to make the dance feel accessible and fun.",
+   "distinctive_method": "The teacher emphasizes the importance of weight distribution, specifically instructing the student to feel the weight on the back foot.",
+   "what_works": [
+    "Clear, step-by-step breakdown of movements.",
+    "Repetitive practice with counts.",
+    "Encouraging and positive tone."
+   ],
+   "what_hinders": [
+    "Lack of slow-motion demonstrations for complex movements."
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 8,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a basic dance move with rhythmic arm and leg movements.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 128,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "The teacher performs a series of stretches, including squats and arm extensions.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 255,
+     "end_s": 260,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the foot placement for the 'adep-adep' step.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 312,
+     "end_s": 318,
+     "topic": "movement",
+     "observation": "The teacher shows the body posture for the 'adep-adep' step, emphasizing the bent knees.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 403,
+     "end_s": 414,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the arm movements while maintaining the 'adep-adep' stance.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/jaipongan.json"
  },
- "fingerprint": "026a1d121dead881",
- "updated": "2026-12-08"
+ "fingerprint": "2999188dcae73c62",
+ "updated": "2026-12-15"
 }

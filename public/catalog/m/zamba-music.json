@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 1,
-  "one_witness": 12,
-  "missing": 16
+  "one_witness": 15,
+  "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -61,7 +61,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Eliana Bessone Folk, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -74,7 +80,30 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Caminado",
+     "counts": "1-2-3-4",
+     "teacher": "Eliana Bessone Folk",
+     "lesson": "LkeFFPCBx7k"
+    },
+    {
+     "step": "Picado",
+     "counts": "1-and-2-and-3-and-4-and-5-and-6-and-7-8",
+     "teacher": "Eliana Bessone Folk",
+     "lesson": "LkeFFPCBx7k"
+    },
+    {
+     "step": "Quedo",
+     "counts": "7-8",
+     "teacher": "Eliana Bessone Folk",
+     "lesson": "LkeFFPCBx7k"
+    }
+   ],
+   "witnesses": [
+    "the teacher Eliana Bessone Folk, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "one witness",
@@ -201,7 +230,32 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "abre",
+     "teachers": 1
+    },
+    {
+     "call": "caminado",
+     "teachers": 1
+    },
+    {
+     "call": "cruza",
+     "teachers": 1
+    },
+    {
+     "call": "picado",
+     "teachers": 1
+    },
+    {
+     "call": "quedo",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -225,5 +279,5 @@
   "the_tradition_is_named": "Argentina, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

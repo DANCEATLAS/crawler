@@ -1,6 +1,6 @@
 # The Chicken — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.25 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.25 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): the hero video's vision check; licensed images (3 needed)
 
@@ -120,7 +120,7 @@ NARRATION: Step 1: Stand with feet shoulder-width apart
 NARRATION: Step 2: Flap both arms at the elbows in imitation of wings
 NARRATION: Footwork from the sources: Rhythmic backward kicks of the feet, alternating left and right, often described as 'kicking back their feet'.
 NARRATION: Drill: Isolate elbows and flap in 4/4 time
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -191,7 +191,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate a slight forward lean of the torso
 NARRATION: Drill: Practice alternating backward kicks in place
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -264,7 +264,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Alternate feet while maintaining lateral body movement
 NARRATION: Step 2: Incorporate a slight forward lean of the torso
 NARRATION: Drill: Combine wings and kicks simultaneously
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -334,9 +334,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 167 tutorial(s) of the street-urban family studied · videos studied: 167
+Source: 178 tutorial(s) of the street-urban family studied · videos studied: 178
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 5-6-7-8; one two three four; cross; let's go; anchor in place; bend your knees; one and two; step touch; drop; hit; out; in
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
+Cues: 5-6-7-8; let's go; hit; one two three four; bend your knees; cross; step touch; out; in; drop; right left right; one and two
 
 Sources (2): https://en.wikipedia.org/wiki/Chicken_(dance); https://www.wikidata.org/wiki/Q7722408

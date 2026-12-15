@@ -1,13 +1,97 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Learn the foundational Mati Akhara floor postures and basic body alignment.",
+          "source": "https://en.wikipedia.org/wiki/Sattriya"
+        },
+        {
+          "description": "Master basic footwork (padas) and mudras (hand gestures) used in Sattriya.",
+          "source": "https://en.wikipedia.org/wiki/Sattriya"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo dance for Nritta and Nritya aspects; group ensemble for Natya drama presentations.",
+          "source": "https://en.wikipedia.org/wiki/Sattriya"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Utilizes specific mudras (hand gestures) and arm extensions to express narrative, spiritual ideas, and dramatic characters.",
+      "difficulty": "advanced",
+      "footwork": "Follows classical padas aligned with Natya Shastra principles, incorporating steps, stamps, and turns.",
+      "formation_and_space": "Ranges from stationary solo space in front of the holy manuscript (Manikut) to dynamic spatial paths across stage halls.",
+      "hips_and_torso": "Integrates torso turns, flexions, and fluid upper body bends matching Paurashik (masculine) or Stri (feminine/Lasya) body dynamics.",
+      "levels_and_jumps": "Incorporates grounded floor-work exercises (Mati Akhara) as well as jumps (Jap) within the masculine Paurashik style.",
+      "partnering": "Solo work in Nritta/Nritya; synchronized ensemble interactions and character dialogues in dramatic Natya plays.",
+      "posture": "Includes foundational stances from Mati Akhara (such as Ora), balancing masculine energetic postures and feminine delicate postures.",
+      "signature_moves": [
+        {
+          "description": "Foundational set of 64 basic body exercises and postures essential to Sattriya technical mastery.",
+          "name": "Mati Akhara"
+        },
+        {
+          "description": "Masculine dance style characterized by energetic movements, strong postures, and jumps.",
+          "name": "Paurashik Bhangi"
+        },
+        {
+          "description": "Feminine dance style featuring delicate, graceful movements (Lasya).",
+          "name": "Stri Bhangi"
+        }
+      ],
+      "tempo_feel": "Varies from fast, crisp rhythmic patterns in Nritta to deliberate, fluid pacing during narrative Nritya.",
+      "what_to_avoid": "Avoid disrespecting the spiritual context; traditionally, sacred performances face the Manikut rather than an idol."
+    },
+    "music_profile": {
+      "instruments": [
+        "khol",
+        "manjira",
+        "bhortal",
+        "bihutal",
+        "patital",
+        "khutital",
+        "bansuri",
+        "violin",
+        "harmonium"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "spiritual",
+        "rhythmic",
+        "expressive"
+      ],
+      "musical_form": "Bargeets set to classical ragas, accompanying structural sections of nritta, nritya, and natya.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic accompaniment driven by the dual tonal outputs of the khol drum (high pitch Daina and bass Bewa) along with cymbal patterns.",
+      "sound_description": "A devotional soundscape dominated by the resonant, dual-pitched strokes of the two-faced khol drum paired with the rhythmic clashing of metallic talas (cymbals) and melodic flute or vocal rendering of classical raga-based bargeets.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Vocal singing of classical raga-based bargeets composed by Sankardev and Madhavadeva."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Mati Akhara (foundational floor and body exercises, totaling 64 units)",
+        "Ora (basic stance and positioning)",
+        "Saata (stepping pattern)",
+        "Jhalak (flash/swift movement)",
+        "Pak (turn/spin)",
+        "Jap (jump)"
+      ],
+      "formation": "Solo performance for Nritta and Nritya; group or team arrangements for Natya (Bhaona / Ankiya Nat).",
+      "level_notes": "Training begins with the 64 Mati Akharas before advancing to specific repertoire styles such as Sutradhara, Krishna Nritya, or Nadubhangi.",
+      "rhythm": "Rhythmic structures dictated by the two-faced khol drum and various talas (cymbals)."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "266d109870f88f606fa5266e8247cdddce21287a864002cd5b84569fd02c44d6",
+  "fingerprint": "e70052bd04bdcd4b7f5ded1dd1a6ae9274918378977b552ef37a6bcac0ad8681",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +99,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +116,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the exact physical demonstrations and video breakdowns for each of the 64 individual Mati Akhara exercises? Evidence needed: Video documentation or instructional manuals detailing all 64 Mati Akharas."
     ]
   },
   "id": "atlas:sattriya",
@@ -45,8 +128,18 @@
   ],
   "music_options": [],
   "name": "Sattriya",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7fe62166bfe5cc14",
+      "next_evidence": "Video documentation or instructional manuals detailing all 64 Mati Akharas.",
+      "question": "What are the exact physical demonstrations and video breakdowns for each of the 64 individual Mati Akhara exercises?",
+      "source": "https://en.wikipedia.org/wiki/Sattriya",
+      "status": "candidate_unreviewed",
+      "why_needed": "Essential for building an interactive step-by-step instructional curriculum."
+    }
+  ],
+  "research_file": "research_results/sattriya.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +151,12 @@
   "slug": "sattriya",
   "sources": [
     "https://en.wikipedia.org/wiki/Sattriya",
-    "http://www.sahapedia.org/monasteries-stage-journey-sattriya-nritya-0"
+    "https://www.wikidata.org/wiki/Q2724537",
+    "https://fr.wikipedia.org/wiki/Sattriya",
+    "https://archive.org/details/celebrationoflif0000pani",
+    "https://archive.org/details/sattriyadance00cent",
+    "https://archive.org/details/sgng.10418-an-analytical-and-critical-study-of-bharatanatyam-adavus-and-satt"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

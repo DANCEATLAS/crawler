@@ -1,8 +1,8 @@
 # Trasucha — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.85 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; a hero video; licensed reference footage; the costume & setting section; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; the costume & setting section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, detail-oriented Belarusian dance teacher who balances rigorous cardiovascular conditioning with precise couple coordination.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Circles, Rhymes, and Half-Steps of Belarus
 NARRATION: This is Trasucha. 1850s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (GRfShco64TA)
 ON SCREEN: Title card: Trasucha · Belarus · 1850s
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Most often performed in pairs, dancers navigate a circular path using
 NARRATION: The choreography is decorated with an array of small pas (delicate steps) and demands high physical endurance and technical skill.
 NARRATION: In the wider context of Belarusian polkas, movements often integrate specific motifs such as squats, heel contacts, or leg extensions.
 NARRATION: Watch for Circular half-step turn, Small pas embellishments.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (GRfShco64TA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Pairs moving half a step with turns in a circle
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -325,7 +325,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress: the sources do not describe the costume yet
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'GRfShco64TA', 'checked_by_vision_model': True, 'title': '25 ДШИ - "Белорусская полечка-трасуха"'}
 Images: 6 licensed — genvessel / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Piipari at fi.wikipedia / Wikimedia Commons / Public domain (Public domain); Billy Hathorn / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Scan by NYPL / Wikimedia Commons / Public domain (Public domain); Chaffee A-ii / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Counter-clockwise swirling circular tracks of paired dancers., Crisp, close-up footwork showing rapid half-step transfers., Smiling partners trading sung chastushkae verses mid-turn.
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (6): https://en.wikipedia.org/wiki/Polka; https://www.wikidata.org/wiki/Q153071; https://es.wikipedia.org/wiki/Polca; https://fr.wikipedia.org/wiki/Polka_(danse); https://pt.wikipedia.org/wiki/Polca; https://de.wikipedia.org/wiki/Polka

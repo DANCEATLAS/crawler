@@ -2,7 +2,7 @@
  "slug": "calabrian-tarantella",
  "name": "Calabrian tarantella",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:37Z",
  "researched_at": "2026-11-26T20:08:06Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Calabrian tarantella. traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (S0HMJHyFnxY)",
      "Title card: Calabrian tarantella · Italy · traditional"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for Soprappasso (Intricciata), Tagghjapassu, Illi adornu."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (S0HMJHyFnxY)",
      "Captions name each signature move as it appears",
      "Formation: Couples dance counter-clockwise inside a single circular space called a rota."
     ],
@@ -729,7 +729,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "S0HMJHyFnxY",
+   "checked_by_vision_model": true,
+   "title": "Tarantella Calabrese a Piazza Duomo Reggio Calabria 13/09/2022"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -776,8 +780,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "count the 12/8 and 6/8 time bar out loud, then in pairs of bars",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -786,18 +790,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -815,7 +819,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "what to avoid / common mistakes"
@@ -829,6 +832,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "91412f3bfb1ea940227138bf9325f5f6509cfcdcfe8d2bca0487398d5f1557c0",
- "hero_checked": null
+ "input_fingerprint": "2aba27f488d38baeffb914c4ede5ecd23a5cc66b4124a564cd5abb9fd3679c21",
+ "hero_checked": "pass"
 }

@@ -1,6 +1,6 @@
 # Pavane — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed); licensed reference footage
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Reverence: A formal bow or curtsy to the partner and the authorities.
 NARRATION: Simple Left: Step forward with the left foot, bring the right foot beside it, and rise slightly on the heels.
-NARRATION: Count it: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count it: left up down / right up down.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: left up down / right up down. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,10 +121,10 @@ NARRATION: Step 1: Reverence: A formal bow or curtsy to the partner and the auth
 NARRATION: Step 2: Simple Left: Step forward with the left foot, bring the right foot beside it, and rise slightly on the heels.
 NARRATION: Footwork from the sources: Gliding steps (pas glissés) performed 'terre à terre' (close to the ground). Each step is followed by a gentle rise and fall of the heels on the final beat of the measure.
 NARRATION: Drill: Practice walking forward, bringing feet together on count 2.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: left up down / right up down · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Simple Right: Step forward with the right foot, bring the left foot beside it, and rise slightly on the heels.
@@ -132,7 +132,7 @@ NARRATION: Step 4: Double Left: Three steps forward (Left, Right, Left) followed
 NARRATION: Drill: Add the heel rise and fall on the final beat of the bar.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: left up down / right up down · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -151,7 +151,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: left up down / right up down.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 70 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: left up down / right up down. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -192,10 +192,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Conversion: The gentleman leads the lady in a 180-degree turn to change direction.
 NARRATION: Drill: Two simples (Left, then Right) followed by a double.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: left up down / right up down · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.
@@ -204,7 +204,7 @@ NARRATION: Drill: Practice the sequence moving backward (démarche).
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: left up down / right up down · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -223,7 +223,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: left up down / right up down.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 70 bpm
@@ -254,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 2/2 or 4/4 bar out loud, then in pairs of bars. The meter is 2/2 or 4/4.
+NARRATION: Count: left up down / right up down. The meter is 2/2 or 4/4.
 NARRATION: Rhythm pattern: 1/2 - 1/4 - 1/4 (minim-crotchet-crotchet).
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -265,10 +265,10 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Double Left: Three steps forward (Left, Right, Left) followed by a rise and fall on the heels.
 NARRATION: Step 2: Conversion: The gentleman leads the lady in a 180-degree turn to change direction.
 NARRATION: Drill: Perform the opening Reverence.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: left up down / right up down · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Se pavaner: Strutting like a peacock with affected gravity and slow, deliberate steps.
@@ -277,7 +277,7 @@ NARRATION: Drill: Execute a 'Conversion' turn to change direction.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 2/2 or 4/4 bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: left up down / right up down · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -296,7 +296,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the 'simple' and 'double' steps with the feet while seated, focusing on the rhythmic heel rise and the elegant arm gestures. · For children: The 'Peacock Game': Children wear 'tails' (scarves) and must dance with enough gravity to keep the tail flat on the floor. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 2/2 or 4/4 bar out loud, then in pairs of bars.
+NARRATION: Count-in: left up down / right up down.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A processional 'cortège' of couples circling the room or moving in 'marches and démarches' (advancing and retreating).
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 70 bpm
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 56 tutorial(s) of the classical-court family studied · videos studied: 56
-Counting: count the 2/2 or 4/4 bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; right hand in the nice forked hand position; left hand has droopy fingers situation
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: left up down / right up down
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full
+Cues: left up down; right up down
 
 Sources (9): https://en.wikipedia.org/wiki/Pavane; https://www.wikidata.org/wiki/Q180853; https://it.wikipedia.org/wiki/Pavana; https://es.wikipedia.org/wiki/Pavana; https://fr.wikipedia.org/wiki/Pavane; https://de.wikipedia.org/wiki/Pavane; https://archive.org/details/danceman235; https://archive.org/details/danceman056

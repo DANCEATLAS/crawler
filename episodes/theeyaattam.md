@@ -1,8 +1,8 @@
 # Theeyaattam — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 9.85 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful cultural scholar and master practitioner focusing on ritual history and structural movement components.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Powder, Drum, and Fire: The Sacred Erasing of Theeyaattam
 NARRATION: This is Theeyaattam. Traditional (documented continuously through 18th century to present).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (t8or5cw5060)
 ON SCREEN: Title card: Theeyaattam · India · Traditional (documented continuously through 18th century to present)
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance begins with minimal footwork during the dramatic Koothu pha
 NARRATION: During the Velichchappaadu phase, the oracle holds a small sword and initiates slow, measured steps while circumambulating the floor painting.
 NARRATION: Over 9 or 11 counter-clockwise circles, the movement tempo steadily accelerates until the oracle leaps onto the sacred powder image in a frenzy.
 NARRATION: Watch for Kalam Circumambulation, Kalam Erasing.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (t8or5cw5060)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular spatial path around the floor kalam, terminating inside the artwork boundary
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 't8or5cw5060', 'checked_by_vision_model': True, 'title': 'BHADRAKALI THEEYATTU | PUTHIYAKAVU DEVI TEMPLE KUMARAKOM'}
 Images: 1 licensed — Bijujoswin / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Five-color natural pigment powder drawing (kalam), Flickering brass oil lamp (nilavilakku), Flowing long unknotted hair and red-and-white waist cloth, Bronze ilathalam cymbals striking in high speed
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 66 tutorial(s) of the ritual-sacred family studied · videos studied: 66
+Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
 Counting: count the Flexible metric cycles changing from slow devotional invocations to rapid drum pulses bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
 
 Sources (2): https://en.wikipedia.org/wiki/Theeyaattam; https://www.wikidata.org/wiki/Q7777744

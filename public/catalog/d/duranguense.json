@@ -468,6 +468,62 @@
    }
   },
   {
+   "youtube_id": "aaiWVKbTW6c",
+   "url": "https://www.youtube.com/watch?v=aaiWVKbTW6c",
+   "title": "how to dance duranguense",
+   "channel": "Ricardo Ruiz",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Spanish",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Text on screen introduces the dance."
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "full_demo",
+     "note": "The teacher performs the dance to music."
+    }
+   ],
+   "teacher_style": "The teacher demonstrates the dance steps in a casual, home-based setting. He performs the dance continuously to music without verbal instruction or breakdown.",
+   "distinctive_method": "The teacher provides a purely visual demonstration without any verbal guidance or breakdown of the steps.",
+   "what_works": [
+    "The video provides a clear, full-body view of the dance steps."
+   ],
+   "what_hinders": [
+    "There is no verbal instruction, breakdown, or explanation of the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in a room and performs the dance steps to music.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 19,
+     "end_s": 343,
+     "topic": "movement",
+     "observation": "The teacher performs repetitive footwork, shifting weight from side to side while keeping his upper body relatively still.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
+  {
    "youtube_id": "mmporDW2iq8",
    "url": "https://www.youtube.com/watch?v=mmporDW2iq8",
    "title": "Tutorial Duranguense paso a paso",
@@ -654,6 +710,6 @@
   "polished": false,
   "file": "episodes/duranguense.json"
  },
- "fingerprint": "b741bbec22a8a6ea",
- "updated": "2026-12-01"
+ "fingerprint": "680bc372cee4ef50",
+ "updated": "2026-12-15"
 }

@@ -1,13 +1,109 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy bamboo staves that can pinch feet",
+          "High-velocity accelerations"
+        ],
+        "counts": "1-2-in, 3-4-out counting cadence.",
+        "duration_minutes": "3",
+        "game_version": "Jump-the-Grid game using soft foam sticks or marked floor squares instead of heavy bamboo poles."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid hops",
+          "Accelerating tempos",
+          "Moving bamboo staves"
+        ],
+        "counts": "Simple 4-count rhythm: step in on 1, step in on 2, step out on 3, step out on 4.",
+        "seated_version": "Perform arm swaying movements mimicking tree branches and bird flight from a seated chair position while tapping feet to the bamboo rhythm without physical staves.",
+        "standing_version": "Step across static tape lines on the floor rather than moving bamboo poles to eliminate trip hazards.",
+        "tempo_and_range": "Maintain a steady, slow tempo without accelerating speeds."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Grid Entry and Exit Stepping",
+          "source": "https://en.wikipedia.org/wiki/Cheraw_(dance)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Rhythmic timing and lower limb agility for stepping between moving objects",
+          "source": "https://en.wikipedia.org/wiki/Cheraw_(dance)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Seated bamboo operators paired with standing step dancers in a synchronized group",
+          "source": "https://en.wikipedia.org/wiki/Cheraw_(dance)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Swaying arm gestures mimicking tree branches or bird flight",
+      "difficulty": "advanced",
+      "footwork": "Stepping in and out of opening bamboo poles, crossing over staves, controlled hops, slides, and glides",
+      "formation_and_space": "Grid formation created by parallel horizontal bamboo staves on the ground",
+      "hips_and_torso": "Centered torso maintaining balance during rapid foot transitions",
+      "levels_and_jumps": "Controlled hops, low glides, and rapid stepping at ground level",
+      "partnering": "Synchronization between female dancers and seated bamboo operators",
+      "posture": "Upright posture with light, active lower body suspension for rapid foot movement",
+      "signature_moves": [
+        {
+          "description": "Arm and torso movements imitating the natural swaying of trees",
+          "name": "Tree Sway"
+        },
+        {
+          "description": "Choreographic gestures representing the flight of birds",
+          "name": "Bird Flight"
+        }
+      ],
+      "tempo_feel": "Gradually accelerating tempo demanding faster reaction times",
+      "what_to_avoid": "Stepping out of sync with the bamboo strike pattern to prevent ankles from being caught between clashing staves"
+    },
+    "music_profile": {
+      "instruments": [
+        "Bamboo staves",
+        "Khuang drum",
+        "Darbu gong",
+        "Cymbals",
+        "Accordion",
+        "Mandolin",
+        "Guitar"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "rhythmic",
+        "energetic",
+        "precise",
+        "vibrant"
+      ],
+      "musical_form": "Accelerating rhythmic cycle driven by bamboo percussive strikes",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic tapping on ground poles alternating with horizontal clapping of paired bamboo staves",
+      "sound_description": "Sharp percussive clacking of heavy bamboo staves striking wooden supports and clapping together, supported by the deep acoustic resonance of the khuang drum and metallic chime of the darbu gong.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Step into the opening between horizontal bamboo staves as they part",
+        "Perform a controlled hop on one foot inside the bamboo box",
+        "Slide foot outward past the bamboo before the staves close",
+        "Execute a gliding step across the parallel poles in time with the percussion beat"
+      ],
+      "formation": "Parallel lines of seated bamboo operators holding staves horizontally, with dancers standing and stepping through the central grid",
+      "level_notes": "Requires high temporal precision, agility, and footwork speed to avoid contact with moving bamboo poles",
+      "rhythm": "Strict multi-part percussive beat produced by bamboo staves striking ground supports and clapping together, gradually accelerating"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "52fbeef7c937065f5e09ccf6ce8e984c3f0b0d48e75e0931ffc5dc7a10902cd6",
+  "fingerprint": "9e34fc958c5ccff96323f0b446937d779b4c5ab8c5c2e62a229d1c3540b85c7b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +111,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: feedback_rules"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +128,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact rhythmic count structure (e.g. 4/4 or 2/4) do seated bamboo clappers maintain during accelerating sections? Evidence needed: High-frame-rate video analysis of authentic Mizo Cheraw performances."
     ]
   },
   "id": "atlas:cheraw",
@@ -45,8 +140,18 @@
   ],
   "music_options": [],
   "name": "Cheraw (Bamboo dance)",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "e29feb230e497f35",
+      "next_evidence": "High-frame-rate video analysis of authentic Mizo Cheraw performances.",
+      "question": "What exact rhythmic count structure (e.g. 4/4 or 2/4) do seated bamboo clappers maintain during accelerating sections?",
+      "source": "https://en.wikipedia.org/wiki/Cheraw_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Required to program precise audio-visual sync for interactive motion tracking modules."
+    }
+  ],
+  "research_file": "research_results/cheraw.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +163,7 @@
   "slug": "cheraw",
   "sources": [
     "https://en.wikipedia.org/wiki/Cheraw_(dance)",
-    "https://indianculture.gov.in/video/cheraw-bamboo-dance"
+    "https://www.wikidata.org/wiki/Q27891487"
   ],
   "state": "researching",
   "video_evidence": [

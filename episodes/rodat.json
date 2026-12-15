@@ -2,7 +2,7 @@
  "slug": "rodat",
  "name": "Rodat",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:39Z",
  "researched_at": "2026-11-27T19:56:47Z",
  "qc_score": 9.7,
  "status": "withheld-chapters",
@@ -64,7 +64,7 @@
      "This is Rodat. 19th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (R5jQZOXpbGo)",
      "Title card: Rodat · Malaysia, Indonesia · 19th century to present"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for Pelenggok."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (R5jQZOXpbGo)",
      "Captions name each signature move as it appears",
      "Formation: Group-based with 20-26 performers divided into three functional sections"
     ],
@@ -266,7 +266,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "R5jQZOXpbGo",
+   "checked_by_vision_model": true,
+   "title": "Tari Rodat (video 2  angkatan Seni Tari Fbs Unnes angkatan 2011)"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -354,8 +358,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -364,18 +368,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -394,7 +398,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "two or more connections"
  ],
@@ -405,6 +408,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "1ac0125912beb76a7822fccc25798df92a423599829c43b87c7c631a0fcca785",
- "hero_checked": null
+ "input_fingerprint": "4ec3b2cec4e5aff3e0a25cb5539437195d47e204b13fbb21483078d7755078b0",
+ "hero_checked": "pass"
 }

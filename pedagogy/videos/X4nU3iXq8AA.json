@@ -1,0 +1,172 @@
+{
+ "youtube_id": "X4nU3iXq8AA",
+ "slug": "bunny-hop",
+ "dance": "Bunny hop",
+ "title": "Exciting Easter Bunny Hop Tutorial",
+ "channel": "Adventures In Dance",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-15T05:02:15Z",
+ "url": "https://www.youtube.com/watch?v=X4nU3iXq8AA",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides a brief historical context before breaking down the steps. She uses clear, simple instructions and demonstrates the moves with a partner.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the Bunny Hop and its history."
+   },
+   {
+    "t": "2:03",
+    "segment": "breakdown",
+    "note": "The teacher breaks down the two main steps of the dance."
+   },
+   {
+    "t": "2:29",
+    "segment": "music_practice",
+    "note": "The teacher and her partners perform the dance to music."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "two points to the right",
+   "two points to the left",
+   "hop forward back",
+   "three hops forward"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "slow"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Step 1",
+    "counts": "1-2-3-4-5-6-7-8",
+    "description": "Two taps with the right foot, two taps with the left."
+   },
+   {
+    "name": "Step 2",
+    "counts": "1-2-3-4-5",
+    "description": "One hop forward, one hop backward, and three hops forward."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The steps are broken down into two simple parts.",
+    "The teacher counts out loud while demonstrating."
+   ],
+   "what_hinders": [
+    "The video spends a lot of time on history before teaching the steps."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:07",
+    "text": "Learn how to dance the rockabilly Bunny Hop."
+   },
+   {
+    "t": "0:30",
+    "text": "Join me as we learn how to dance the 1950s Bunny Hop."
+   },
+   {
+    "t": "1:55",
+    "text": "So come on with us and check out this Bunny Hop."
+   },
+   {
+    "t": "2:03",
+    "text": "Step one, two steps to two points to the right, two points to the left."
+   },
+   {
+    "t": "2:15",
+    "text": "Step two, hop forward, back, three hops forward."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 203,
+    "end_s": 214,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the first step by tapping her right foot twice, then her left foot twice, while counting.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 215,
+    "end_s": 226,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the second step by hopping forward, then backward, then three times forward.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 229,
+    "end_s": 308,
+    "topic": "movement",
+    "observation": "The teacher and her partners perform the full sequence in a line, holding each other's hips.",
+    "viewpoint": "front",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a historical narrative to introduce the dance before teaching the steps."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-15T05:12:38Z",
+  "window": {
+   "start_s": 103,
+   "end_s": 583,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4-5-6-7-8",
+    "steps": [
+     {
+      "t": "2:09",
+      "name": "Side steps",
+      "counts": "1-2-3-4-5-6-7-8",
+      "feet": "Step right, close left, step right, close left, step left, close right, step left, close right",
+      "body": "Arms are bent at the elbows with hands near the chest, moving side to side with the steps"
+     },
+     {
+      "t": "2:21",
+      "name": "Forward and back hops",
+      "counts": "1-2-1-2-3",
+      "feet": "Hop forward on both feet, hop back on both feet, then three small hops forward",
+      "body": "Arms remain in the same position"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence of eight side steps followed by the forward and back hop sequence, which then repeats.",
+    "cannot_tell": "The video is a composite of a real person dancing against a static background, so the floor and the environment are not real.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

@@ -262,61 +262,92 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "I10InNdWHhk",
+   "url": "https://www.youtube.com/watch?v=I10InNdWHhk",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor gathering under shady trees in a rural settlement with roundhouses and fences visible",
+    "dancers": "mixed group of older men and women, with some younger men and children watching or briefly joining in",
+    "formation_and_space": "group of musicians seated in a semi-circle under a tree while dancers move informally around the open dusty ground in front of them",
+    "posture": "upright or slightly forward-leaning torso with soft knees and rhythmic shifting of weight",
+    "footwork": "grounded stepping and alternating foot lifts or stomps to the beat on the dusty ground",
+    "arms_and_hands": "arms relaxed at sides or holding walking sticks, flywhisks, or skirts while moving",
+    "hips_and_torso": "gentle bouncing and upper body movement responding to the rhythm",
+    "partnering": "none, solo and independent movement in proximity to others",
+    "levels_jumps_turns": "low level, slight bouncing steps, no significant jumps or floor work",
+    "costume_and_props": "casual clothing, hats, some wearing traditional skirts or head coverings, walking sticks, and animal-tail whisks",
+    "cannot_infer": "panpipes mentioned in the description are not clearly visible or heard in this specific video segment",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "percussion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 22,
+      "end_s": 35,
+      "what": "a man in a blue shirt and hat stepping rhythmically with a walking stick while gesturing toward the seated drummers"
+     },
+     {
+      "start_s": 128,
+      "end_s": 150,
+      "what": "a dancer in a red skirt and headdress performing rhythmic stepping and swinging a flywhisk"
+     },
+     {
+      "start_s": 235,
+      "end_s": 255,
+      "what": "multiple dancers moving with bouncy steps and lifted knees around the open area under the tree"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ngororombe.json"
  },
- "fingerprint": "2e08808ad4f42d77",
- "updated": "2026-12-14"
+ "fingerprint": "dd0eda533040d4a9",
+ "updated": "2026-12-15"
 }

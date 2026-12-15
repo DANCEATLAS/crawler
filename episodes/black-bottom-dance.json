@@ -2,7 +2,7 @@
  "slug": "black-bottom-dance",
  "name": "Black Bottom (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:06Z",
+ "built_at": "2026-12-15T05:37:37Z",
  "researched_at": "2026-12-05T18:25:27Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Black Bottom (dance). 1920s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (OFTIfk6U3vo)",
      "Title card: Black Bottom (dance) · United States · 1920s"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for The Mooch, Mess Around, Break a Leg."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (OFTIfk6U3vo)",
      "Captions name each signature move as it appears",
      "Formation: Solo floor space or coupled linear paths across a dance floor or stage apron."
     ],
@@ -724,7 +724,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "OFTIfk6U3vo",
+   "checked_by_vision_model": true,
+   "title": "The Black Bottom (1927)"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -788,8 +792,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "54 tutorial(s) of the african-diaspora family studied",
-  "videos_studied": 54,
+  "source": "58 tutorial(s) of the african-diaspora family studied",
+  "videos_studied": 58,
   "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -799,17 +803,17 @@
   ],
   "cues": [
    "rock step",
-   "1-2-3",
    "bend your knees",
    "quick quick slow",
-   "keep your legs bent",
-   "engage your glutes",
-   "hit each point",
-   "just step step steps",
-   "keep body in a vertical alignment",
-   "one two",
-   "just like that",
-   "real quick"
+   "1-2-3",
+   "y cierra",
+   "y uno dos tres cuatro cinco seis siete ocho",
+   "side step",
+   "have fun",
+   "5-6-7-8-hold",
+   "lets build it up",
+   "now put them together",
+   "bend the knees"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -825,7 +829,6 @@
   "steps_as_taught": []
  },
  "gaps": [
-  "a hero video",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -838,6 +841,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "ebfac840d0af1a8e3e8b4b67fee1d1e5e986895ac313bd68bf3e1b8aac52ee1f",
- "hero_checked": null
+ "input_fingerprint": "b0cf7b771a76315ff2d529b4b0e0411fbbca97afd6abaeb002abb1f5d8b1c4f6",
+ "hero_checked": "pass"
 }

@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "zar",
  "name": "Zar",
- "state": "listed",
+ "state": "not_published",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IR"
@@ -46,6 +46,13 @@
   "updated_at": "2026-06-08",
   "_is_sacred": true,
   "publish_gate": "publish",
+  "research_gate": "reject",
+  "qc_score": 8.6,
+  "last_researched_at": "2026-12-15T04:29:09Z",
+  "pipeline_version": "v3.3",
+  "is_sacred": true,
+  "needs_eyes_on": true,
+  "sacred_note": "Zar is a healing ritual involving spirit possession; it should be treated as a private religious practice. Outsiders should not treat it as a performance or entertainment unless specifically invited to a public urban variant.",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -56,7 +63,18 @@
    "bandari-dance"
   ]
  },
- "teaching_withheld": "Sacred or restricted: the story is told, the dance is not taught.",
- "fingerprint": "69e6ab4fc51c79e1",
- "updated": "2026-11-21"
+ "readiness": {
+  "standard": "AR-1",
+  "have": 5,
+  "of": 6,
+  "missing": [
+   {
+    "key": "published",
+    "label": "passed every quality gate and the independent judge"
+   }
+  ]
+ },
+ "teaching_withheld": "Zar is a healing ritual involving spirit possession; it should be treated as a private religious practice. Outsiders should not treat it as a performance or entertainment unless specifically invited to a public urban variant.",
+ "fingerprint": "d07e4e0ad1e923a2",
+ "updated": "2026-12-15"
 }

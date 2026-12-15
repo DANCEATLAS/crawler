@@ -1,6 +1,6 @@
 # Milonga (dance) — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; teaching steps written out
 
@@ -78,7 +78,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Rhythmic walking step on every beat (milonga lisa)
 NARRATION: Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)
-NARRATION: Count it: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count it: 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -105,7 +105,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 8-count syncopated meter.
+NARRATION: Count: 1-2-3-4. The meter is 2/4 or 8-count syncopated meter.
 NARRATION: Rhythm pattern: Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -118,16 +118,16 @@ NARRATION: Step 1: Rhythmic walking step on every beat (milonga lisa)
 NARRATION: Step 2: Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)
 NARRATION: Footwork from the sources: Rhythmic walking without complicated figures, stepping on every beat (milonga lisa) or executing double-time weight changes (milonga con traspié)
 NARRATION: Drill: Walk to a steady 2/4 or syncopated beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Practice relaxed upper body posture with partner connection
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -141,13 +141,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Mistakes or clumsiness, as the faster pace makes the dance unforgiving
+NARRATION: Teachers of this dance warn against: leaders drifting into the center of the floor during ochos
+NARRATION: Teachers of this dance warn against: followers shifting weight to one leg before the dance begins
+NARRATION: Teachers of this dance warn against: executing high boleos without checking for nearby dancers
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 8-count syncopated meter.
+NARRATION: Count: 1-2-3-4. The meter is 2/4 or 8-count syncopated meter.
 NARRATION: Rhythm pattern: Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -188,10 +191,10 @@ NEEDS: tempo
 NARRATION: Step 1: Rhythmic walking step on every beat (milonga lisa)
 NARRATION: Step 2: Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)
 NARRATION: Drill: Practice weight changes from one foot to the other in double time
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Quebradas: Improvised, jerky, semi-athletic contortions
@@ -200,7 +203,7 @@ NARRATION: Drill: Execute three steps in two beats
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -213,13 +216,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Mistakes or clumsiness, as the faster pace makes the dance unforgiving
+NARRATION: Teachers of this dance warn against: leaders drifting into the center of the floor during ochos
+NARRATION: Teachers of this dance warn against: followers shifting weight to one leg before the dance begins
+NARRATION: Teachers of this dance warn against: executing high boleos without checking for nearby dancers
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced together in a more compact space without needing to run fast
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -248,7 +254,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2, 1-2 (two beats a bar; practice pulse only). The meter is 2/4 or 8-count syncopated meter.
+NARRATION: Count: 1-2-3-4. The meter is 2/4 or 8-count syncopated meter.
 NARRATION: Rhythm pattern: Syncopated beat with accents on 1st (or 2nd), 4th, 5th, and 7th counts.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -259,10 +265,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Rhythmic walking step on every beat (milonga lisa)
 NARRATION: Step 2: Traspiés or contrapasos (weight changes from one foot to the other in double time or three steps in two beats)
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 2
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Quebradas: Improvised, jerky, semi-athletic contortions
@@ -270,7 +276,7 @@ NARRATION: Cortes: A suggestive pause or sudden break in the figures of the danc
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2, 1-2 (two beats a bar; practice pulse only) · repetitions: 3
+COUNTS: 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -282,13 +288,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Mistakes or clumsiness, as the faster pace makes the dance unforgiving
+NARRATION: Teachers of this dance warn against: leaders drifting into the center of the floor during ochos
+NARRATION: Teachers of this dance warn against: followers shifting weight to one leg before the dance begins
+NARRATION: Teachers of this dance warn against: executing high boleos without checking for nearby dancers
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat.
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated rhythmic tapping and upper body weight shifts following the syncopated 8-count beat. · For children: A rhythmic stepping game mimicking tiny animal walks and pauses to match the syncopated beat. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2, 1-2 (two beats a bar; practice pulse only).
+NARRATION: Count-in: 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Danced together in a more compact space without needing to run fast
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -325,9 +334,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 54 tutorial(s) of the african-diaspora family studied · videos studied: 54
-Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that; real quick
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3-4
+Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 2
+Cues: eje centralizado; conexin con el piso; proteger a la compaera; espacio libre
+Common mistakes the studied teachers name: leaders drifting into the center of the floor during ochos; followers shifting weight to one leg before the dance begins; executing high boleos without checking for nearby dancers
 
 Sources (3): https://en.wikipedia.org/wiki/Milonga_(dance); https://www.wikidata.org/wiki/Q6860415; https://fr.wikipedia.org/wiki/Milonga_(flamenco)

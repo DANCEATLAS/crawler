@@ -248,7 +248,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 6,
   "of": 15,
   "missing": [
    {
@@ -284,15 +284,115 @@
     "label": "a hero video that passed the vision check"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "0KUs1f1oaGc",
+   "url": "https://www.youtube.com/watch?v=0KUs1f1oaGc",
+   "title": "05  Пайдушко хоро урок",
+   "channel": "Ivan Popov",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Bulgarian",
+   "counting_scheme": "1-2",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and its basic structure."
+    },
+    {
+     "t": "0:15",
+     "seconds": 15,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the dance into 12 counts, teaching each step individually."
+    },
+    {
+     "t": "3:50",
+     "seconds": 230,
+     "segment": "other",
+     "note": "The teacher explains the arm movements for the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "1-2",
+     "description": "A step-hop pattern with a limping gait."
+    }
+   ],
+   "cues": [
+    "1-2",
+    "раз-два"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on technical precision. He uses a methodical approach, breaking down the dance into small, manageable segments.",
+   "distinctive_method": "The teacher uses a very methodical approach, breaking down the dance into small, manageable segments and teaching each step individually.",
+   "what_works": [
+    "The teacher breaks down the dance into small, manageable segments.",
+    "The teacher uses a clear, consistent counting scheme."
+   ],
+   "what_hinders": [
+    "The teacher does not provide any verbal cues or explanations for the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher explains the counting scheme for the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 15,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teacher performs the full dance, demonstrating the basic step and arm movements.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 30,
+     "end_s": 40,
+     "topic": "teaching",
+     "observation": "The teacher breaks down the first step of the dance, explaining the footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 350,
+     "end_s": 360,
+     "topic": "teaching",
+     "observation": "The teacher explains the arm movements for the dance, demonstrating how they should react to the footwork.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -302,6 +402,6 @@
   "polished": false,
   "file": "episodes/paydushko-horo.json"
  },
- "fingerprint": "66b8f175f5ca9989",
- "updated": "2026-12-08"
+ "fingerprint": "6939974c60b54ba1",
+ "updated": "2026-12-15"
 }

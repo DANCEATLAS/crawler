@@ -248,16 +248,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 10,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
    },
    {
     "key": "posture",
@@ -272,15 +268,198 @@
     "label": "a hero video that passed the vision check"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "_u-VWOmOZrs",
+   "url": "https://www.youtube.com/watch?v=_u-VWOmOZrs",
+   "title": "Learn The VIRGINIA REEL Dance - Taught by Barry Lanham",
+   "channel": "Randy Lanham",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:05",
+     "seconds": 5,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and its history."
+    },
+    {
+     "t": "0:40",
+     "seconds": 40,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the first part of the dance."
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the middle part of the dance."
+    },
+    {
+     "t": "2:10",
+     "seconds": 130,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the end part of the dance."
+    },
+    {
+     "t": "4:13",
+     "seconds": 253,
+     "segment": "music_practice",
+     "note": "The dancers practice the full dance to music at a slow tempo."
+    },
+    {
+     "t": "5:39",
+     "seconds": 339,
+     "segment": "music_practice",
+     "note": "The dancers practice the full dance to music at a faster tempo."
+    }
+   ],
+   "steps": [
+    {
+     "name": "cross arms with a Do-Si-Do",
+     "counts": "1-2-3-4",
+     "description": "walking around each other in a loop; arms crossed over chest, right arm on top, passing right shoulder to right shoulder, then left to left",
+     "t": "1:54",
+     "seconds": 114
+    },
+    {
+     "name": "bow",
+     "counts": "1-2",
+     "description": "Dancers bow to their partners."
+    },
+    {
+     "name": "right hand turn",
+     "counts": "1-4",
+     "description": "Dancers hold right hands and trade places."
+    },
+    {
+     "name": "left hand turn",
+     "counts": "1-4",
+     "description": "Dancers hold left hands and trade places."
+    },
+    {
+     "name": "two-hand turn",
+     "counts": "1-8",
+     "description": "Dancers hold both hands and circle to the left."
+    },
+    {
+     "name": "Do-Si-Do",
+     "counts": "1-4",
+     "description": "Dancers cross arms and pass right shoulder to right shoulder."
+    },
+    {
+     "name": "Sasha",
+     "counts": "1-8",
+     "description": "The head couple leads the line through an archway."
+    }
+   ],
+   "cues": [
+    "bow to your partner",
+    "right hands shake - how do you do?",
+    "left hands shake - I'm fine thank you",
+    "both hands together - circle left all the way around",
+    "cross arms with a Do-Si-Do",
+    "Sasha"
+   ],
+   "images": [
+    "like you're doing a contra dance"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while observing the dancers. He emphasizes the social and fun aspects of the dance, encouraging dancers to keep it light.",
+   "distinctive_method": "The teacher uses a 'caller' to guide the dancers through the steps, which is a common practice in traditional folk dances.",
+   "what_works": [
+    "The teacher breaks the dance into three distinct parts.",
+    "The teacher uses clear, repetitive verbal cues.",
+    "The teacher demonstrates the dance at different speeds."
+   ],
+   "what_hinders": [
+    "The video does not provide a back view of the dancers, which could make it harder to follow the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 52,
+     "end_s": 54,
+     "topic": "movement",
+     "observation": "The dancers bow to each other while standing in two lines.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 107,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The dancers hold right hands and trade places.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 117,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "The dancers hold left hands and trade places.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 136,
+     "end_s": 139,
+     "topic": "movement",
+     "observation": "The dancers hold both hands and circle to the left.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 207,
+     "topic": "movement",
+     "observation": "The dancers cross arms and perform a Do-Si-Do.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 226,
+     "end_s": 229,
+     "topic": "movement",
+     "observation": "The head couple leads the line through an archway.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.1-flash-lite",
+     "gemini-3.5-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 20,
+    "to_s": 500,
+    "asked_on": "2026-12-15",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -290,6 +469,6 @@
   "polished": false,
   "file": "episodes/virginia-reel-dance.json"
  },
- "fingerprint": "4d84967aedf218bc",
- "updated": "2026-12-02"
+ "fingerprint": "b57c84906ac5c557",
+ "updated": "2026-12-15"
 }

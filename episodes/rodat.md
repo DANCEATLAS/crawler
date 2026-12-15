@@ -1,8 +1,8 @@
 # Rodat — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 9.7 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A cultural historian from Terengganu with a deep respect for the zikir tradition
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Originating from a Baghdad prisoner's plea for mercy, Rodat evolved from 19th-century all-male religious zikir into a vibrant secular spectacle featuring 20 to 26 performers and Hindustani-influenced melodies.
 NARRATION: This is Rodat. 19th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (R5jQZOXpbGo)
 ON SCREEN: Title card: Rodat · Malaysia, Indonesia · 19th century to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The dance involves 20 to 26 performers categorized into pelenggok (ma
 NARRATION: Movements are divided into sitting-kneeling, squatting-standing, and full standing sequences.
 NARRATION: Male dancers primarily perform the squatting-to-standing transitions.
 NARRATION: Watch for Pelenggok.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (R5jQZOXpbGo)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Group-based with 20-26 performers divided into three functional sections
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -104,7 +104,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'R5jQZOXpbGo', 'checked_by_vision_model': True, 'title': 'Tari Rodat (video 2  angkatan Seni Tari Fbs Unnes angkatan 2011)'}
 Images: 6 licensed — Yves Picq http://veton.picq.fr / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); Wiyanto hanafi / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Haridi123 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Goverment of Jakarta Special Capital Region / Wikimedia Commons / Public domain (Public domain); Ferry pepenk / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: The rebana drum, The contrast between male and female chorus groups, The synchronized rising of the pelenggok
@@ -114,9 +114,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (2): https://en.wikipedia.org/wiki/Rodat_(dance); https://www.wikidata.org/wiki/Q7356449

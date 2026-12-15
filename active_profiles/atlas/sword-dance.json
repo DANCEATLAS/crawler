@@ -1,13 +1,98 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Metal weapons",
+          "High-speed chain evolutions",
+          "Over-head balancing"
+        ],
+        "counts": "Emphasis on the '1-2' trot rhythm.",
+        "duration_minutes": "15",
+        "game_version": "Use foam pool noodles to practice the 'lock' formation and weaving through arches."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Jumping over blades",
+          "Rapid head movements",
+          "Deep lunges"
+        ],
+        "counts": "Simple 1-2-3-4 marching counts.",
+        "seated_version": "Perform arm movements and sword 'weaving' using light ribbons or short sticks while seated.",
+        "standing_version": "Slow-motion mock battle movements focusing on balance and upper body reach.",
+        "tempo_and_range": "Reduce tempo by 50%; focus on wrist flexibility rather than footwork."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "One hand grips the hilt, the other may grip the tip of a neighbor's sword (chain) or be raised for balance (solo).",
+      "difficulty": "advanced",
+      "footwork": "A 'jog-trot' where steps fall on the first and middle beats; 'pa de basque' springs and 'shuffles'.",
+      "formation_and_space": "Circular or linear chains; soloists dance over crossed swords or in a restricted central space.",
+      "hips_and_torso": "Stable and centered to maintain balance during complex weaving or weapon balancing.",
+      "levels_and_jumps": "Low jumps over blades; some traditions include high acrobatic leaps or kneeling positions.",
+      "partnering": "Dancers are physically linked by swords in hilt-and-point styles, requiring total group synchronization.",
+      "posture": "Upright and athletic; soloists often dance 'well up on the toes throughout'.",
+      "signature_moves": [
+        {
+          "description": "Dancers weave their swords together to form a star or hexagonal frame.",
+          "name": "The Lock"
+        },
+        {
+          "description": "Dancers jump over or duck under swords held between their partners.",
+          "name": "The Arch"
+        }
+      ],
+      "tempo_feel": "Starts at a steady trot and often builds to a high-speed, acrobatic climax.",
+      "what_to_avoid": "Avoid dropping the 'lock' or breaking the chain, which historically symbolized a failed execution or ritual."
+    },
+    "music_profile": {
+      "instruments": [
+        "Fiddle",
+        "Accordion",
+        "Drums",
+        "Swords and Shields (as percussion)"
+      ],
+      "meter": "4/4 or 6/8",
+      "mood_keywords": [
+        "martial",
+        "rhythmic",
+        "celebratory",
+        "tense"
+      ],
+      "musical_form": "Strophic songs or repetitive folk tunes that accelerate during the finale.",
+      "reference_recordings": [
+        {
+          "artist": "Traditional English",
+          "title": "Rattle Up My Boys"
+        }
+      ],
+      "rhythm_pattern": "Steady rhythmic pulse synchronized with footfalls; clashing metal often provides secondary percussion.",
+      "sound_description": "The soundscape is defined by the sharp, metallic 'ching' of blades meeting, often underpinned by a driving folk fiddle or the rhythmic thud of boots on wood or earth.",
+      "tempo_bpm": "110",
+      "vocal_style": "Narrative captain's songs or operatic vocals in Asian traditions."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Maintain a 'jog-trot' step, landing on the first and middle beats of each bar.",
+        "In solo forms, practice the 'pa de basque' springing from one foot to the other.",
+        "Execute the 'shuffle' by hopping on the supporting leg while moving the free foot outward.",
+        "For chain dances, learn to pass under the 'arch' created by two neighbors' swords.",
+        "Practice the 'lock' or 'star' formation where swords are woven into a single unit."
+      ],
+      "formation": "Chain (hilt-and-point), solo, or opposing lines for mock battles.",
+      "level_notes": "Beginners start with stick-based mock battles or simple solo footwork before attempting linked chain evolutions.",
+      "rhythm": "Varies; English forms often use a steady 4/4 or 6/8 jog-trot rhythm."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "0e49719910d2690ff723e209545c8e256b7fb35ce9a004b40cfcc542e520a524",
+  "fingerprint": "d193d748ed1d9c550656bac974c18cf4238030e411b5b7b0ecda6e722cf0f3a5",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +100,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific 'evolutions' or geometric patterns used in the Nuremberg guild dances of 1600? Evidence needed: https://en.wikipedia.org/wiki/Sword_dance"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -33,7 +116,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How exactly are the swords gripped during the 'lock' in the Kirkby Malzeard tradition? Evidence needed: https://archive.org/details/cu31924019904964"
     ]
   },
   "id": "atlas:sword-dance",
@@ -44,8 +128,27 @@
   ],
   "music_options": [],
   "name": "Sword dance",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "d75c26fe1e63d570",
+      "next_evidence": "https://en.wikipedia.org/wiki/Sword_dance",
+      "question": "What are the specific 'evolutions' or geometric patterns used in the Nuremberg guild dances of 1600?",
+      "source": "https://en.wikipedia.org/wiki/Sword_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "To provide concrete choreography for the historical German variant beyond the general 'chain' description."
+    },
+    {
+      "domain": "video",
+      "id": "b46c40563e385f5a",
+      "next_evidence": "https://archive.org/details/cu31924019904964",
+      "question": "How exactly are the swords gripped during the 'lock' in the Kirkby Malzeard tradition?",
+      "source": "https://archive.org/details/cu31924019904964",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions the lock but not the specific hand-over-hand grip required for a stable structure."
+    }
+  ],
+  "research_file": "research_results/sword-dance.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +160,15 @@
   "slug": "sword-dance",
   "sources": [
     "https://en.wikipedia.org/wiki/Sword_dance",
-    "Source: Sword dance on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Sword_dance"
+    "https://www.wikidata.org/wiki/Q512245",
+    "https://es.wikipedia.org/wiki/Danza_de_las_espadas",
+    "https://fr.wikipedia.org/wiki/Danse_avec_épée",
+    "https://de.wikipedia.org/wiki/Schwerttanz",
+    "https://it.wikipedia.org/wiki/Danza_della_spada",
+    "https://archive.org/details/cu31924019904964",
+    "https://archive.org/details/danceman088"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": [
     {
       "file": "pedagogy/videos/SsvU2l0D8OU.json",

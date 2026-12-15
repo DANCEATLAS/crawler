@@ -1,8 +1,8 @@
 # Fakanau — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful elder or cultural historian who emphasizes the 'spell' nature of the movements.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Forbidden Spells of Niutao
 NARRATION: This is Fakanau. Pre-Christian (pre-1860s).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (ISZHTOyTzrg)
 ON SCREEN: Title card: Fakanau · Tuvalu · Pre-Christian (pre-1860s)
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dancers perform in a circle, either seated, kneeling, or standing on 
 NARRATION: A dance master in the center keeps time.
 NARRATION: The technique focuses on arm, hand, and upper-body gestures that act out the 'moods' of the song's narrative.
 NARRATION: Watch for Fishing Incantation, Vaca Lasi Paddling.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (ISZHTOyTzrg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Dancers in a circle with a master in the center
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -106,7 +106,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'ISZHTOyTzrg', 'checked_by_vision_model': True, 'title': 'Lasalo mo Avia mote la fakaseasea/ fakanau [Fonolasi i NTO]'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: The circular formation of men, The rhythmic clapping hands, The 16mm grainy film texture of the 1960 revival, The 'vaca lasi' (large canoe) on the water
@@ -116,9 +116,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 66 tutorial(s) of the ritual-sacred family studied · videos studied: 66
+Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
 
 Sources (4): https://en.wikipedia.org/wiki/Fakanau; https://www.wikidata.org/wiki/Q5431448; https://es.wikipedia.org/wiki/Fakanau; https://de.wikipedia.org/wiki/Fakanau

@@ -5,15 +5,19 @@
  "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 12,
-  "missing": 17
+  "held": 5,
+  "one_witness": 15,
+  "missing": 9
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Lambada",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -39,16 +43,21 @@
  },
  "time": {
   "tempo": {
-   "state": "one witness",
+   "state": "held",
    "value": "its music runs at 110-160",
    "witnesses": [
-    "the dance's research"
+    "the dance's research",
+    "a measure of Danca Tago Mago, Kaoma",
+    "a measure of Mélodie d'Amour, Kaoma"
    ],
    "beats_a_minute": [
     110,
     160
    ],
-   "measured": [],
+   "measured": [
+    112.0,
+    120.1
+   ],
    "say_otherwise": 0
   },
   "meter": {
@@ -110,7 +119,15 @@
    ]
   },
   "beat_grids": {
-   "state": "missing"
+   "state": "one witness",
+   "value": 2,
+   "witnesses": [
+    "a measure of the sound of 2 recordings by 1 performers (AcousticBrainz)"
+   ],
+   "recordings": [
+    "733679e3-d6ba-4ecd-a17a-438c2bef7e72",
+    "d3612a89-dab5-4b90-89b4-7cbf379240a5"
+   ]
   }
  },
  "sound": {
@@ -136,7 +153,18 @@
    ]
   },
   "key_and_mode": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "major": 1,
+    "minor": 1,
+    "keys": {
+     "A major": 1,
+     "A# minor": 1
+    }
+   },
+   "witnesses": [
+    "a measure of the sound of 2 recordings (AcousticBrainz)"
+   ]
   },
   "harmony": {
    "state": "missing"
@@ -154,21 +182,144 @@
    ]
   },
   "length": {
-   "state": "missing"
+   "state": "one witness",
+   "value": {
+    "shortest": 247,
+    "middle": 250,
+    "longest": 254
+   },
+   "witnesses": [
+    "the length of 2 real recordings"
+   ]
   }
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Lambada",
+     "by": "Kaoma",
+     "year": "1989",
+     "wikidata": "Q701766",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    },
+    {
+     "title": "Danca tago-mago",
+     "by": "Kaoma",
+     "year": "1991",
+     "wikidata": "Q25406126",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Mélodie d'amour",
+     "by": "Kaoma",
+     "year": "1989",
+     "wikidata": "Q25406123",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Moço do dende",
+     "by": "Kaoma",
+     "year": "1992",
+     "wikidata": "Q25406128",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Lambada 3000",
+     "by": "Kaoma",
+     "year": "2009",
+     "wikidata": "Q25406132",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz",
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Kaoma",
+     "musicbrainz": "bc5e04ab-51fe-4364-ac78-54b657ea2848",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "Beto Barbosa",
+     "musicbrainz": "db4302a9-1020-41bd-ae5c-800dd947e5d2",
+     "made_a_work_filed_under_the_style": false
+    },
+    {
+     "name": "Sidney Magal",
+     "musicbrainz": "8f100e7b-731b-4379-99a3-49451a64a090",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
    "state": "missing"
   },
   "recordings": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Lambada",
+     "performer": "Kaoma",
+     "musicbrainz": "837e7ea4-3d93-43e8-9d3a-ef0098be75e4",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Danca Tago Mago",
+     "performer": "Kaoma",
+     "musicbrainz": "733679e3-d6ba-4ecd-a17a-438c2bef7e72",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Mélodie d'Amour",
+     "performer": "Kaoma",
+     "musicbrainz": "d3612a89-dab5-4b90-89b4-7cbf379240a5",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Moco Do Dende",
+     "performer": "Kaoma",
+     "musicbrainz": "a7a871e0-97af-4bc0-8b6e-de8464999956",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Lambada 3000",
+     "performer": "Gregor Salto & Kaoma",
+     "musicbrainz": "d12831a6-feeb-43df-ab38-9c7036a0df4f",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
+   ]
   },
   "free_recordings": {
    "state": "missing",
@@ -209,7 +360,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "its tempo lies in the span the style holds"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -222,5 +379,5 @@
   "the_tradition_is_named": "Brazil, South America",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

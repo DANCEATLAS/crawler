@@ -1,6 +1,6 @@
 # Soca — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; teaching steps written out; what to avoid / common mistakes
 

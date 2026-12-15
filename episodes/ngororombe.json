@@ -2,7 +2,7 @@
  "slug": "ngororombe",
  "name": "Ngororombe",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-11-04T18:27:34Z",
  "qc_score": 7.5,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Ngororombe. traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (I10InNdWHhk)",
      "Title card: Ngororombe · Zimbabwe · traditional"
     ],
     "music": "theme (30 s)"
@@ -103,7 +103,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (I10InNdWHhk)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -706,7 +706,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "I10InNdWHhk",
+   "checked_by_vision_model": true,
+   "title": "Bikita Ngororombe Traditional Dance. Features Chanyau/Chifamba/ Nechena elders"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -744,8 +748,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -754,18 +758,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -784,7 +788,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -801,6 +804,6 @@
  "claims_verified": 5,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "be33710d8d5a6e04a922745dfccb48dcf2e3b8edc085be015fe42c44ba7dc2b0",
- "hero_checked": null
+ "input_fingerprint": "01f9c4905e8a055235ad518edf9f79454ac33ae840219b22b7015bf48f593572",
+ "hero_checked": "pass"
 }

@@ -1,8 +1,8 @@
 # Humppa — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.1 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** a patient, precise instructor who counts out loud, demonstrates from the front and the back, repeats every step slowly three times before speeding up, names mistakes kindly and never rushes
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Pulse of Finland: Discovering Humppa
 NARRATION: This is Humppa. 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (HPoVp1zs8sQ)
 ON SCREEN: Title card: Humppa · Finland · 20th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Dancers move in a 2/4 rhythm with a constant bounce.
 NARRATION: The one-step involves a step on every first beat.
 NARRATION: The Nilkku style uses a slow-slow-quick-quick rhythm, with the first quick step barely taking weight to create a 'limping' gait.
 NARRATION: Watch for Nilkku.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (HPoVp1zs8sQ)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Progressing around the dance floor
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -307,7 +307,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Traditionally performed in social dance halls. No specific costume is required; it is a casual social dance.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'HPoVp1zs8sQ', 'checked_by_vision_model': True, 'title': 'Europeade humppa, easier version'}
 Images: 2 licensed — Wikimedia Commons / CC BY-SA 2.0 de (CC BY-SA 2.0 de); Unknown authorUnknown author / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Tuba, Wooden dance hall floor, Couples dancing in closed position
@@ -317,9 +317,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 1-2, 1-2 (two beats a bar; practice pulse only)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (5): https://en.wikipedia.org/wiki/Humppa; https://www.wikidata.org/wiki/Q1051575; https://es.wikipedia.org/wiki/Humppa; https://fr.wikipedia.org/wiki/Humppa; https://de.wikipedia.org/wiki/Humppa

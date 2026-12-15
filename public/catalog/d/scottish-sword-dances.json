@@ -393,32 +393,88 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "m5TzrJuLZ8M",
+   "url": "https://www.youtube.com/watch?v=m5TzrJuLZ8M",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "A public performance on a stage at an outdoor festival, likely a Highland Games event.",
+    "dancers": "Four young women dancing in a row, each with their own set of crossed swords.",
+    "formation_and_space": "The dancers are in a line, each performing in place over their respective swords.",
+    "posture": "Upright torso, slightly bent knees, and weight primarily on the balls of the feet.",
+    "footwork": "Precise stepping and hopping between the quadrants formed by the crossed swords, with frequent toe-tapping and heel-clicking movements.",
+    "arms_and_hands": "Arms are often held in a high, rounded position with hands near the head, or placed on the hips.",
+    "hips_and_torso": "The torso remains mostly still and upright, with minimal hip movement.",
+    "partnering": "None; each dancer performs independently.",
+    "levels_jumps_turns": "Frequent small jumps and hops, with occasional turns in place.",
+    "costume_and_props": "Traditional Highland dance attire, including kilts, velvet jackets, and knee-high socks. Each dancer has two crossed swords on the floor.",
+    "cannot_infer": "The exact weight transfer and fast footwork are difficult to see clearly due to the camera distance and resolution.",
+    "music_heard": {
+     "instruments": [
+      "Bagpipes"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 8,
+      "end_s": 12,
+      "what": "Dancers perform 'Addressing the Swords', stepping precisely around the blades."
+     },
+     {
+      "start_s": 15,
+      "end_s": 20,
+      "what": "Dancers execute high-energy hops with arms raised in a traditional Highland position."
+     },
+     {
+      "start_s": 42,
+      "end_s": 47,
+      "what": "Dancers perform 'Toe and Heel' steps, tapping their feet in the quadrants."
+     },
+     {
+      "start_s": 120,
+      "end_s": 125,
+      "what": "Dancers perform rapid 'Pas de Basque' steps over the swords."
+     },
+     {
+      "start_s": 145,
+      "end_s": 150,
+      "what": "Dancers finish with a final sequence of hops and a bow."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 4,
+  "gaps": 3,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/scottish-sword-dances.json"
  },
- "fingerprint": "af0f35a36d8fe795",
- "updated": "2026-12-14"
+ "fingerprint": "ed6c7143abf6562c",
+ "updated": "2026-12-15"
 }

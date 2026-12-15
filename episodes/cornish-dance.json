@@ -2,7 +2,7 @@
  "slug": "cornish-dance",
  "name": "Cornish dance",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-11-22T19:40:21Z",
  "qc_score": 8.35,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Cornish dance. 13th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (z-a5uEQTA6o)",
      "Title card: Cornish dance · UK · 13th century to present"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Troyls feature reels, jigs, and waltzes in a social, informal setting."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (z-a5uEQTA6o)",
      "Signature moves — MISSING",
      "Formation: Circular and linear patterns are mentioned as historical influences."
     ],
@@ -697,7 +697,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "z-a5uEQTA6o",
+   "checked_by_vision_model": true,
+   "title": "Seiners Dance - Cornwall Heritage Trust Cornish Dance in Schools Project"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -753,8 +757,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -763,18 +767,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -793,7 +797,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -809,6 +812,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "793ace5d051161483b7d9a8c43525e396923b64d6778e4a3daf5450ccdc08a8d",
- "hero_checked": null
+ "input_fingerprint": "3c74e07cba4c898ed19bfa91ae1a6710e3ad7af57e06a45a842b2c8bb9997b14",
+ "hero_checked": "pass"
 }

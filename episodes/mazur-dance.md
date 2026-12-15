@@ -1,6 +1,6 @@
 # Mazur — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.6 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); instruments; a verified recording to listen to; licensed reference footage; posture, arms and hands; two or more connections
 
@@ -74,7 +74,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Identify the 3/4 or 3/8 meter
 NARRATION: Locate the accent on the second or third beat
-NARRATION: Count it: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count it: hop on the spot, step out, step in.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -101,7 +101,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 3/8.
+NARRATION: Count: hop on the spot, step out, step in. The meter is 3/4 or 3/8.
 NARRATION: Rhythm pattern: Two quavers followed by two crotchets.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -114,10 +114,10 @@ NARRATION: Step 1: Identify the 3/4 or 3/8 meter
 NARRATION: Step 2: Locate the accent on the second or third beat
 NARRATION: Footwork from the sources: A rhythmic figure of a 4-syllable group, consisting of two quavers and two crotchets.
 NARRATION: Drill: Clap the 3/4 meter with a heavy stomp on beat 2
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: hop on the spot, step out, step in · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the four-syllable rhythmic step (two short, two long)
@@ -125,7 +125,7 @@ NARRATION: Step 4: Follow the lead of the wodzirej
 NARRATION: Drill: Clap the 3/4 meter with a heavy stomp on beat 3
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: hop on the spot, step out, step in · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -144,7 +144,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping pattern (two short, two long) while seated to maintain the 3/4 meter. · For children: Follow the Leader: Children must mimic the 'wodzirej' and change their accent from beat 2 to beat 3 when signaled. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: hop on the spot, step out, step in.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -173,7 +173,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 3/8.
+NARRATION: Count: hop on the spot, step out, step in. The meter is 3/4 or 3/8.
 NARRATION: Rhythm pattern: Two quavers followed by two crotchets.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -184,10 +184,10 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Identify the 3/4 or 3/8 meter
 NARRATION: Step 2: Locate the accent on the second or third beat
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: hop on the spot, step out, step in · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Execute the four-syllable rhythmic step (two short, two long)
@@ -196,7 +196,7 @@ NARRATION: Wodzirej lead: The man leading the Mazur directs the figures and flow
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: hop on the spot, step out, step in · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -214,7 +214,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping pattern (two short, two long) while seated to maintain the 3/4 meter. · For children: Follow the Leader: Children must mimic the 'wodzirej' and change their accent from beat 2 to beat 3 when signaled. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: hop on the spot, step out, step in.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner dance led by a 'wodzirej'.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -243,7 +243,7 @@ MUSIC: silence
 NEEDS: posture
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2-3, 2-2-3 (three counts a bar). The meter is 3/4 or 3/8.
+NARRATION: Count: hop on the spot, step out, step in. The meter is 3/4 or 3/8.
 NARRATION: Rhythm pattern: Two quavers followed by two crotchets.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -254,17 +254,17 @@ NEEDS: tempo
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Execute the four-syllable rhythmic step (two short, two long)
 NARRATION: Step 2: Follow the lead of the wodzirej
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: hop on the spot, step out, step in · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Wodzirej lead: The man leading the Mazur directs the figures and flow of the dance.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2-3, 2-2-3 (three counts a bar) · repetitions: 3
+COUNTS: hop on the spot, step out, step in · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -282,7 +282,7 @@ MUSIC: silence
 OPTIONS: Seated or supported option: Perform the rhythmic hand-clapping pattern (two short, two long) while seated to maintain the 3/4 meter. · For children: Follow the Leader: Children must mimic the 'wodzirej' and change their accent from beat 2 to beat 3 when signaled. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2-3, 2-2-3 (three counts a bar).
+NARRATION: Count-in: hop on the spot, step out, step in.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Partner dance led by a 'wodzirej'.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -319,9 +319,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
-Counting: 1-2-3, 2-2-3 (three counts a bar)
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: hop on the spot, step out, step in
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: hop on the spot step out step in; hop to the right step out step in
 
 Sources (2): https://en.wikipedia.org/wiki/Mazur_(dance); https://www.wikidata.org/wiki/Q6799044

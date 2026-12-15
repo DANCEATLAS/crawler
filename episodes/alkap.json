@@ -2,7 +2,7 @@
  "slug": "alkap",
  "name": "Alkap",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:06Z",
+ "built_at": "2026-12-15T05:37:37Z",
  "researched_at": "2026-12-14T01:17:09Z",
  "qc_score": 9.15,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Alkap."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (mP3mXs15AOM)",
      "Title card: Alkap · India and Bangladesh · not described in sources"
     ],
     "music": "theme (30 s)"
@@ -107,7 +107,7 @@
      "Watch for Kaap."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (mP3mXs15AOM)",
      "Captions name each signature move as it appears",
      "Formation: Troupe of 10 to 12 artists presenting in an arena setting."
     ],
@@ -694,7 +694,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "mP3mXs15AOM",
+   "checked_by_vision_model": true,
+   "title": "Folk Dance of Alkap Gaan | ALIM RAZI | EP 50"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -780,8 +784,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -790,18 +794,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -821,7 +825,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "posture, arms and hands",
   "the how-it-is-danced section",
   "the music & instruments section",
@@ -838,6 +841,6 @@
  "claims_verified": 9,
  "claims": 9,
  "polished": false,
- "input_fingerprint": "53ca3ef715f19e98dd04bef89b6a2294a503517fc2c021179f8f436d173bd62c",
- "hero_checked": null
+ "input_fingerprint": "72296c66f7e042d62cc6c5eed421401c768d319dc7f61951a36910834dd35c71",
+ "hero_checked": "pass"
 }

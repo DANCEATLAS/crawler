@@ -1,6 +1,6 @@
 # Hora — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; the hero video's vision check; what to avoid / common mistakes
 
@@ -80,7 +80,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Step forward and to the left with the right foot
 NARRATION: Follow with the left foot
-NARRATION: Count it: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars.
+NARRATION: Count it: step-cross-step-cross-step-kick-step-kick.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -109,7 +109,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars. The meter is 3/8 or mixed folk meter.
+NARRATION: Count: step-cross-step-cross-step-kick-step-kick. The meter is 3/8 or mixed folk meter.
 NARRATION: Rhythm pattern: Limping gait in triple meter or steady pulse driving circular motion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -122,10 +122,10 @@ NARRATION: Step 1: Step forward and to the left with the right foot
 NARRATION: Step 2: Follow with the left foot
 NARRATION: Footwork from the sources: Sequence of three steps forward and one step back, or diagonal steps advancing and retreating while circling
 NARRATION: Drill: Hand-in-hand circle formation
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring the right foot back
@@ -133,7 +133,7 @@ NARRATION: Step 4: Bring the left foot back to complete the sequence
 NARRATION: Drill: Stepping forward left and right
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -152,7 +152,7 @@ OPTIONS: Seated or supported option: Seated circle hand-holding or lap-tap versi
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars.
+NARRATION: Count-in: step-cross-step-cross-step-kick-step-kick.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -183,7 +183,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars. The meter is 3/8 or mixed folk meter.
+NARRATION: Count: step-cross-step-cross-step-kick-step-kick. The meter is 3/8 or mixed folk meter.
 NARRATION: Rhythm pattern: Limping gait in triple meter or steady pulse driving circular motion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -195,10 +195,10 @@ NEEDS: tempo
 NARRATION: Step 1: Step forward and to the left with the right foot
 NARRATION: Step 2: Follow with the left foot
 NARRATION: Drill: Shoulder-hold connection drill
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Bring the right foot back
@@ -209,7 +209,7 @@ NARRATION: Drill: Diagonal traveling steps
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -228,7 +228,7 @@ OPTIONS: Seated or supported option: Seated circle hand-holding or lap-tap versi
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars.
+NARRATION: Count-in: step-cross-step-cross-step-kick-step-kick.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large open or closed circles, concentric circles, or winding spiral formations filling the dance floor
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -259,7 +259,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars. The meter is 3/8 or mixed folk meter.
+NARRATION: Count: step-cross-step-cross-step-kick-step-kick. The meter is 3/8 or mixed folk meter.
 NARRATION: Rhythm pattern: Limping gait in triple meter or steady pulse driving circular motion.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -271,10 +271,10 @@ NEEDS: tempo
 NARRATION: Step 1: Bring the right foot back
 NARRATION: Step 2: Bring the left foot back to complete the sequence
 NARRATION: Drill: Klezmer triple-meter timing drill
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Circle Spin: Dancers join hands and rotate collectively counterclockwise or clockwise while executing step patterns.
@@ -283,7 +283,7 @@ NARRATION: Drill: Multiple concentric circle coordination
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars · repetitions: 3
+COUNTS: step-cross-step-cross-step-kick-step-kick · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -301,7 +301,7 @@ OPTIONS: Seated or supported option: Seated circle hand-holding or lap-tap versi
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars.
+NARRATION: Count-in: step-cross-step-cross-step-kick-step-kick.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Large open or closed circles, concentric circles, or winding spiral formations filling the dance floor
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -340,9 +340,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
-Counting: count the 3/8 or mixed folk meter bar out loud, then in pairs of bars
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: step-cross-step-cross-step-kick-step-kick
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: step cross step cross step kick step kick
 
 Sources (6): https://en.wikipedia.org/wiki/Hora_(dance); https://www.wikidata.org/wiki/Q653485; https://es.wikipedia.org/wiki/Hora_(baile); https://fr.wikipedia.org/wiki/Hora_(danse); https://de.wikipedia.org/wiki/Horo_(Tanz); https://archive.org/details/lunariodeunsiglo00su

@@ -1,5 +1,5 @@
 # QC review queue
-_Generated 2026-12-14T02:37:46Z_
+_Generated 2026-12-15T05:45:10Z_
 
 | slug | gate | score | reasons | duplicate of |
 |---|---|---|---|---|
@@ -29,6 +29,7 @@ _Generated 2026-12-14T02:37:46Z_
 | haitian-carnival | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | punjabi-dance | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | abhinavabharati | reject | 10.0 | judge_score=10.0, not_a_dance, sacred |  |
+| folk-dance-forms-of-odisha | reject | 10.0 | judge_score=10.0, not_a_dance |  |
 | eurythmy | reject | 9.85 | insight_concrete, judge_score=9.85, not_a_dance, sacred |  |
 | feather-step | reject | 9.85 | citations, country, region, judge_score=9.85, not_a_dance |  |
 | fleckerl | reject | 9.85 | judge_score=9.85, not_a_dance |  |
@@ -111,6 +112,7 @@ _Generated 2026-12-14T02:37:46Z_
 | dance-in-cambodia | reject | 9.55 | not_duplicate, judge_score=9.55, not_a_dance | royal-ballet-cambodia |
 | guru-gopinath | reject | 9.55 | judge_score=9.55, not_a_dance |  |
 | music-of-finland | reject | 9.55 | banned_phrasing, judge_score=9.55, not_a_dance |  |
+| marimba-music-traditional-chants-and-dances-from-the-colombi | reject | 9.55 | not_duplicate, judge_score=9.55, not_a_dance, sacred | currulao |
 | cheerleading | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | cheerleading-in-australia | reject | 9.5 | judge_score=9.5, not_a_dance |  |
 | anchor-step | reject | 9.45 | country, insight_concrete, sections_filled, judge_score=9.45, not_a_dance |  |
@@ -301,8 +303,6 @@ _Generated 2026-12-14T02:37:46Z_
 | sophisticated-swing | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 | turkish-language | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
 | turkish-people | reject | 8.65 | judge_score=8.65, not_a_dance |  |
-| tutsa-naga | reject | 8.65 | judge_score=8.65, not_a_dance, sacred |  |
-| cowboy | reject | 8.65 | judge_score=8.65, not_a_dance |  |
 
 ## Audit: possible duplicates kept live, need a human (1)
 
@@ -452,10 +452,170 @@ _Generated 2026-12-14T02:37:46Z_
 | zimbabwe | retire |  | judge: country — This is a sovereign nation, not a dance. |
 | zuvedra | retire |  | judge: group_or_company — Lithuanian dancesport formation dance team. |
 
-## Screened out before research: dance moves, steps, figures (55) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
+## Screened out before research: dance moves, steps, figures (215) — not Atlas entries; to rescue one, set its status back to "queued" in pipeline_state/candidates.json
 
 | candidate | why |
 |---|---|
+| folk-long-song-performance-technique-of-limbe-performances-c | not a dance: a performance technique |
+| al-jertiq-practices-rituals-and-expressions-for-preservation | not a dance: practices, rituals and expressions |
+| rai-popular-folk-song-of-algeria | not a dance: popular folk song of Algeria |
+| sevdalinka-traditional-urban-folk-song | not a dance: traditional urban folk song |
+| chakan-embroidery-art-in-the-republic-of-tajikistan | not a dance: embroidery art |
+| surova-folk-feast-in-pernik-region | not a dance: A folk feast |
+| arirang-folk-song-in-the-democratic-people-s-republic-of-kor | not a dance: folk song |
+| three-genres-of-traditional-dance-in-bali | not a dance: list of traditional Balinese dances |
+| folk-art-of-the-matyo-embroidery-of-a-traditional-community | not a dance: embroidery of a traditional community |
+| knowledge-skills-and-rituals-related-to-the-annual-renewal-o | not a dance: cultural heritage practice |
+| arirang-lyrical-folk-song-in-the-republic-of-korea | not a dance: lyrical folk song |
+| kumiodori-traditional-okinawan-musical-theatre | not a dance: traditional Okinawan musical theatre |
+| urtiin-duu-traditional-folk-long-song | not a dance: traditional folk long song |
+| bistritsa-babi-archaic-polyphony-dances-and-rituals-from-the | not a dance: group performing polyphony and rituals |
+| kutiyattam-sanskrit-theatre | not a dance: Sanskrit theatre |
+| craft-of-making-ong-ho-folk-woodblock-printings | not a dance: traditional Vietnamese woodblock printing craft |
+| iftar-eftari-iftar-iftor-and-its-socio-cultural-traditions | not a dance: socio-cultural traditions of breaking fast |
+| the-epic-of-samba-gueladio | not a dance: an epic poem or story |
+| me-imurska-popevka-a-folksong-from-me-imurje | not a dance: a folksong from Međimurje |
+| vi-and-giam-folk-songs-of-nghe-tinh | not a dance: folk songs of Nghệ Tĩnh |
+| petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrain | not a dance: Ukrainian ornamental folk art style |
+| fest-noz-festive-gathering-based-on-the-collective-practice | not a dance: festive gathering |
+| baltic-song-and-dance-celebrations | not a dance: festival or series of events |
+| yadav | not a dance: grouping of peasant-pastoral castes |
+| west-bengal | not a dance: a state in eastern India |
+| wattal | not a dance: Indian cultural entrepreneur and music director |
+| wajle-ki-bara | not a dance: Marathi-language song |
+| vijayadashami | not a dance: major Hindu festival |
+| uttar-pradesh | not a dance: a state in northern India |
+| silambu | not a dance: an anklet worn in various contexts |
+| sikkim | not a dance: a state in northeast India |
+| sikhs | not a dance: followers of the religion Sikhism |
+| sambalpuri-language | not a dance: Indo-Aryan language variety |
+| ravana | not a dance: principal antagonist of the Ramayana |
+| rama | not a dance: major deity in Hinduism |
+| rajshahi | not a dance: metropolitan city in Bangladesh |
+| rajasthan | not a dance: a state in northwestern India |
+| punjab | not a dance: geographical, ethnolinguistic, and historical region |
+| nagaland | not a dance: a state in Northeast India |
+| muslims | not a dance: people who are adherents of Islam |
+| meghalaya | not a dance: a state in northeast India |
+| malwa | not a dance: historical region of west-central India |
+| madhya-pradesh | not a dance: a state in central India |
+| kullu-district | not a dance: a district in Himachal Pradesh |
+| kerala | not a dance: a state in southern India |
+| kaleshwari-group-of-monuments | not a dance: group of ancient temple ruins |
+| jharkhand | not a dance: a landlocked state in India |
+| himachal-pradesh | not a dance: a state in northern India |
+| harikatha | not a dance: Hindu traditional discourse |
+| gujarat | not a dance: a state in western India |
+| goa | not a dance: a state in India |
+| durga | not a dance: a major deity in Hinduism |
+| darjeeling | not a dance: a city in West Bengal |
+| vrata | not a dance: Sanskrit term for religious observances |
+| uttarakhand | not a dance: a state in northern India |
+| university-of-hawaii-press | not a dance: a university press |
+| unesco-intangible-cultural-heritage-lists | not a dance: UNESCO intangible cultural heritage lists |
+| unesco | not a dance: United Nations specialized agency |
+| tripura | not a dance: a state in northeastern India |
+| the-hindu | not a dance: Indian English-language daily newspaper |
+| the-daily-star-bangladesh | not a dance: Bangladeshi English-language daily newspaper |
+| the-caravan | not a dance: Indian narrative journalism magazine |
+| telangana | not a dance: a state in southern India |
+| teej | not a dance: collective term for three Hindu festivals |
+| taylor-francis | not a dance: British academic publishing company |
+| tamils | not a dance: Dravidian ethnic group |
+| tamil-calendar | not a dance: a sidereal solar calendar |
+| tamil-nadu | not a dance: Indian state |
+| srinatha | not a dance: 15th-century Telugu poet |
+| south-malabar | not a dance: geographical area of southwestern India |
+| snake-charming | not a dance: a traditional street performance practice |
+| sirmaur-district | not a dance: A district in Himachal Pradesh |
+| shravana | not a dance: a lunar mansion in Hindu astronomy |
+| shiva | not a dance: principal deity of Hinduism |
+| shimla-district | not a dance: district in Himachal Pradesh, India |
+| shekhawati | not a dance: a region in Rajasthan, India |
+| scheduled-castes-and-tribes | not a dance: disadvantaged socio-economic groups in India |
+| saurashtra-region | not a dance: a peninsula in Gujarat, India |
+| sambalpuri-culture | not a dance: regional culture of western Odisha |
+| s2cid-identifier | not a dance: research tool for scientific literature |
+| rasiya | not a dance: genre of Indian folk music |
+| ramayana | not a dance: Hindu smriti epic poem |
+| rajmahal | not a dance: a subdivisional town in Jharkhand |
+| raga | not a dance: melodic framework for Indian music |
+| radha | not a dance: Hindu goddess and consort of Krishna |
+| rabi-crop | not a dance: agricultural crops sown in winter |
+| puranas | not a dance: vast genre of Hindu literature |
+| punjabi-language | not a dance: Indo-Aryan language |
+| punjabi-qisse | not a dance: tradition of oral story-telling |
+| punjab-india | not a dance: a state in northwestern India |
+| pungi | not a dance: musical instrument |
+| puducherry-union-territory | not a dance: a union territory of India |
+| padhar | not a dance: A Hindu caste in India |
+| natya-shastra | not a dance: Sanskrit treatise on performing arts |
+| nataraja | not a dance: depiction of the deity Shiva |
+| nambudiri | not a dance: Malayali Brahmin caste |
+| murshidabad | not a dance: a town in West Bengal |
+| marionette | not a dance: a puppet controlled from above |
+| malabar-coast | not a dance: southwestern region of Indian subcontinent |
+| krishna | not a dance: major deity in Hinduism |
+| kalahandi-district | not a dance: a district in southwestern Odisha, India |
+| holi | not a dance: major Hindu festival |
+| ganesh-chaturthi | not a dance: Hindu festival celebrating Ganesha |
+| durga-puja | not a dance: major Hindu festival |
+| dev-udhni-ekadashi | not a dance: a religious festival or holiday |
+| phalgun | not a dance: twelfth month of Hindu lunar calendar |
+| partition-of-india | not a dance: division of British India |
+| parai | not a dance: a traditional percussion instrument |
+| pandavani | not a dance: folk singing style |
+| palkuriki-somanatha | not a dance: A poet in Telugu and Kannada |
+| nagini | not a dance: half-human, half-serpent mythological being |
+| north-india | not a dance: a geographical region of India |
+| north-bihar | not a dance: northern region of Bihar state |
+| nepal | not a dance: a landlocked country in South Asia |
+| navratri | not a dance: annual Hindu festival |
+| naumati-baaja | not a dance: group of nine musical instruments |
+| nagpuri-culture | not a dance: culture of the Nagpuria people |
+| myanmar | not a dance: a country in Southeast Asia |
+| murugan | not a dance: Hindu god of war |
+| monsoon | not a dance: seasonal reversing wind |
+| mizoram | not a dance: a state in northeastern India |
+| mithila-region | not a dance: geographical and cultural region |
+| minicoy | not a dance: an island in Lakshadweep, India |
+| mariamman | not a dance: Hindu goddess of weather |
+| manjira | not a dance: a pair of clash cymbals |
+| male-mahadeshwara-hills | not a dance: pilgrim town in Karnataka, India |
+| maldives | not a dance: archipelagic country in South Asia |
+| malda-district | not a dance: a district in West Bengal, India |
+| malda-west-bengal | not a dance: city in West Bengal |
+| mahishasura | not a dance: a bovine asura in Hinduism |
+| mahisagar-district | not a dance: a district in Gujarat, India |
+| maharashtra | not a dance: a state in western India |
+| lists-of-iso-639-codes | not a dance: list of language code standards |
+| lakshadweep | not a dance: a union territory of India |
+| lakhmi-chand | not a dance: Indian poet of Haryanvi language |
+| konkan | not a dance: a stretch of land |
+| kongu-nadu | not a dance: geographical region in Tamil Nadu |
+| kokna | not a dance: Indian Adivasi tribal community |
+| khol | not a dance: a terracotta two-sided drum |
+| kartika-month | not a dance: eighth month of Hindu calendar |
+| kamar-language | not a dance: an Indic language |
+| issn-identifier | not a dance: eight-digit code for periodical publications |
+| isbn-identifier | not a dance: numeric commercial book identifier |
+| hindi-dance-music | not a dance: a music genre |
+| hindi-cinema | not a dance: India's Hindi-language film industry |
+| haryana | not a dance: a state in northwestern India |
+| guinness-world-records | not a dance: British reference book of records |
+| gugga | not a dance: folk Hindu deity |
+| government-museum-chennai | not a dance: museum of human history |
+| gopal-caste | not a dance: Indian caste from Odisha State |
+| gokulapati-koormanathakavi | not a dance: a person |
+| gogaji | not a dance: folk Hindu deity |
+| ghungroo | not a dance: musical anklet of metallic bells |
+| folk-dances-of-punjab | not a dance: overview of Punjabi folk dances |
+| doi-identifier | not a dance: a persistent digital object identifier |
+| dholki | not a dance: two-headed hand drum percussion instrument |
+| dhol | not a dance: double-headed drum |
+| dayachand-mayna | not a dance: poet and folklore artist |
+| dance-forms-of-tamil-nadu | not a dance: overview of Tamil Nadu dance forms |
+| couplet | not a dance: a pair of successive lines |
 | clog-dancing | dance move/step/figure: Clog dancing is a form of step dance characterised by the wearing of inflexible, woode |
 | zouk-musical-movement | dance move/step/figure: Zouk is a musical movement and dance pioneered by the French Antillean band Kassav' in |
 | temani-dance | dance move/step/figure: The Yemenite step (Tza’ad Temani) is a dance step widely practiced by Yemenite Jewish  |
@@ -503,21 +663,6 @@ A step on |
 | nip-up | dance move/step/figure: acrobatic move |
 | rock-step | dance move/step/figure: dance move |
 | slutdrop | dance move/step/figure: type of dance |
-| wing | dance move/step/figure: silver syllabus Waltz Ballroom Dance move |
-| aerial | dance move/step/figure: swing dance move |
-| whisk | dance move/step/figure: ballroom dance step used in a waltz |
-| ice-dance | dance move/step/figure: discipline of figure skating that draws from ballroom dancing |
-| triple-step | dance move/step/figure: generic term for dance step patterns that involves three steps or rhythms, typically e |
-| corta-jaca | dance move/step/figure: step from the syllabus of the International Style ballroom samba |
-| basic | dance move/step/figure: dance move-related |
-| non-dance | dance move/step/figure: Non-dance (or nondance) is a choreographic movement within contemporary dance. It bega |
-| moonwalk | dance move/step/figure: dance move in which the dancer moves backwards |
-| suzie-q | dance move/step/figure: name of a dance step |
-| air-guitar | dance move/step/figure: form of dance and movement |
-| chasse | dance move/step/figure: dance step |
-| botafogo | dance move/step/figure: figure in Samba |
-| gancho | dance move/step/figure: dance move |
-| dance-improvisation | dance move/step/figure: spontaneous creation of movement |
 
 ## Possible duplicates found in discovery
 
@@ -544,3 +689,22 @@ A step on |
 | chalypso | calypso-tt | 0.933 |
 | perini-sivatandavam | perini-shivatandavam | 0.974 |
 | tapeinos-horos | tapeinos-horo | 0.963 |
+| lakalaka-dances-and-sung-speeches-of-tonga | lakalaka | 1.0 |
+| samba-de-roda-of-the-reconcavo-of-bahia | roda | 1.0 |
+| cocolo-dance-drama-tradition | cocolo | 1.0 |
+| gwoka-music-song-dance-and-cultural-practice-representative | gwoka | 1.0 |
+| kopachkata-a-social-dance-from-the-village-of-dramche-pijane | kopacka-folk-dance | 1.0 |
+| music-and-dance-of-the-merengue-in-the-dominican-republic | merengue | 1.0 |
+| alardah-alnajdiyah-dance-drumming-and-poetry-in-saudi-arabia | alardah-alnajdiyah | 1.0 |
+| zaouli-popular-music-and-dance-of-the-guro-communities-in-co | zaouli-cote-divoire | 1.0 |
+| kochari-traditional-group-dance | kochari | 1.0 |
+| talchum-mask-dance-drama-in-the-republic-of-korea | talchum | 1.0 |
+| orteke-traditional-performing-art-in-kazakhstan-dance-puppet | orteke | 1.0 |
+| highlife-music-and-dance | highlife | 1.0 |
+| bigwala-gourd-trumpet-music-and-dance-of-the-busoga-kingdom | bigwala | 1.0 |
+| nongak-community-band-music-dance-and-rituals-in-the-republi | pungmul | 1.0 |
+| wititi-dance-of-the-colca-valley | wititi | 1.0 |
+| rumba-in-cuba-a-festive-combination-of-music-and-dances-and | catalan-rumba | 1.0 |
+| khon-masked-dance-drama-in-thailand | khon-thailand | 1.0 |
+| dabkeh-traditional-dance-in-palestine | dabke | 1.0 |
+| yalli-kochari-tenzere-traditional-group-dances-of-nakhchivan | yalli | 1.0 |

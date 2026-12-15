@@ -1,0 +1,451 @@
+{
+ "slug": "padayani",
+ "name": "Padayani",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:38Z",
+ "researched_at": "2026-12-15T04:30:24Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A seasoned 'Asan' (master) from the Kadammanitta Padayani Village, emphasizing both the martial precision and the spiritual devotion.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Padayani",
+   "Padeni",
+   "Patayani",
+   "Kolam Thullal"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Padayani",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The 1,001 Barks of Bhairavi",
+     "This is Padayani. 11th century to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (WNbeCaCxnLQ)",
+     "Title card: Padayani · India · 11th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The earliest historical record of Padayani is the Talakkad inscription of 1024 CE, which mentions taxes collected by the Chera king Rajasimha for the festival.",
+     "It originated as Kolam Thullal, a healing ritual performed by the Tinta sub-sect of the Ganaka community to treat psychological dysfunctions.",
+     "Another lineage links the dance to the military parades and martial arts training (Kalari) of Nair soldiers, reflected in the name 'Padayani', which means a row of warriors."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Padayani is performed annually between mid-December and mid-May.",
+     "It is a mark of homage to the Mother Goddess Bhadrakali and celebrates her victory over the demon Darika.",
+     "The ritual is believed to provide protection to human beings and is often performed as an offering (vazhipadu) for wellness.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Neelamperoor Padayani - നിലമ്പേരൂർ പടയണി - Wiki Loves Onam 2024.webm (https://upload.wikimedia.org/wikipedia/commons/3/32/Neelamperoor_Padayani_-_%E0%B4%A8%E0%B4%BF%E0%B4%B2%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%87%E0%B4%B0%E0%B5%82%E0%B5%BC_%E0%B4%AA%E0%B4%9F%E0%B4%AF%E0%B4%A3%E0%B4%BF_-_Wiki_Loves_Onam_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performance involves a dozen or more dancers who wear highly stylized masks and towering headgears.",
+     "The movement includes the 'fencing march' style reminiscent of ancient martial arts.",
+     "Specific dance forms like Thavadi and Pulavrutham are integrated into the ritual.",
+     "Watch for Kolam Thullal, Adavi."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (WNbeCaCxnLQ)",
+     "Captions name each signature move as it appears",
+     "Formation: Performed in the 'Kalam' (temple ground); involves processions and rows of performers."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The primary rhythmic accompaniment is the patayani thappu, a large frame drum.",
+     "Other percussion instruments include the chenda, para (a traditional drum), and kumbham (pot).",
+     "Listen for the Patayani thappu, Chenda, Para, Kumbham.",
+     "The sound is dominated by the resonant, sharp strikes of the Thappu frame drum, accompanied by the deep thud of the Para and the high-pitched Chenda. The music transitions from solemn devotional songs to fast-paced rhythmic cycles as the dancers enter the ground."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic patterns played on the Thappu to evoke the Goddess"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The hallmark of Padayani is the kolam, a mask made from areca palm spathes (palmyra barks) and painted with natural colors.",
+     "These headgears can be massive; the Bhairavi kolam at Othera uses 1001 palm barks.",
+     "The setting is always a Bhagavati (Bhadrakali) temple, specifically in the central Travancore region."
+    ],
+    "on_screen": [
+     "Image gallery: 3 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Prof. Kadammanitta Vasudevan Pillai is a chief exponent and author of authoritative works on the form.",
+     "The poet Kadammanitta Ramakrishnan was instrumental in the proposal for the Padayani Village.",
+     "Variants are specific to temple locations: Kadammanitta is known for its 10-day festival and 'Adavi' ritual; Othera is famous for the 1001-bark Bhairavi kolam; Kunnamthanam features the unique Ambarayakshy descending in a chariot; and Kurampala performs the ritual only once every five years.",
+     "The dance is a collaborative effort between communities: the Ganaka (Kaniyar) community provides the ritual expertise, lyrics, and mask designs, while the Nair community performs the dance."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Padayani is sibling of Theyyam: Similar ritual mask dance from Northern Kerala; Padayani is specific to Central Travancore.",
+     "Padayani is parent of Kolam Thullal: The ancient healing ritual from which Padayani evolved.",
+     "Padayani is shares music of Velakali: Often performed alongside Padayani during temple processions."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Padayani is a divine ritual performed in Bhagavati temples to worship Bhadrakali; it involves evoking the presence of the Goddess through specific songs and drumming."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Witness the transformation of areca palm spathes into towering gods as a Kerala village dances to pacify the rage of Kali.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmic patterns played on the Thappu to evoke the Goddess",
+  "instruments": [
+   "Patayani thappu",
+   "Chenda",
+   "Para",
+   "Kumbham"
+  ],
+  "vocal_style": "Folk songs (lyrics written by the Ganaka community)",
+  "musical_form": "Starts with ceremonial drumming to evoke the deity, followed by rhythmic accompaniment for various Kolams",
+  "mood": [
+   "ritualistic",
+   "intense",
+   "devotional",
+   "rhythmic",
+   "satirical"
+  ],
+  "sound_description": "The sound is dominated by the resonant, sharp strikes of the Thappu frame drum, accompanied by the deep thud of the Para and the high-pitched Chenda. The music transitions from solemn devotional songs to fast-paced rhythmic cycles as the dancers enter the ground.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Padayani (India). Rhythm pattern: Rhythmic patterns played on the Thappu to evoke the Goddess. Instruments: Patayani thappu, Chenda, Para, Kumbham. Vocal style: Folk songs (lyrics written by the Ganaka community). Form: Starts with ceremonial drumming to evoke the deity, followed by rhythmic accompaniment for various Kolams. Mood: ritualistic, intense, devotional, rhythmic, satirical. It should sound like this: The sound is dominated by the resonant, sharp strikes of the Thappu frame drum, accompanied by the deep thud of the Para and the high-pitched Chenda. The music transitions from solemn devotional songs to fast-paced rhythmic cycles as the dancers enter the ground. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "WNbeCaCxnLQ",
+   "checked_by_vision_model": true,
+   "title": "Kadammanitta Padayani | Padayani Festivals of Kerala"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The hallmark of Padayani is the kolam, a mask made from areca palm spathes (palmyra barks) and painted with natural colors. These headgears can be massive; the Bhairavi kolam at Othera uses 1001 palm barks. The setting is always a Bhagavati (Bhadrakali) temple, specifically in the central Travancore region. The performance area is often lit by a bonfire or traditional lamps.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABhairavi_16_Areca_palm_leaf_performing.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A101_Pala_Bhairavi_Kolam.jpg",
+    "https://commons.wikimedia.org/wiki/File%3AKottayam_manimala_alapra_tacharikkal_padayani.png"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Bhairavi_16_Areca_palm_leaf_performing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Bhairavi_16_Areca_palm_leaf_performing.jpg/1280px-Bhairavi_16_Areca_palm_leaf_performing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "PraveenP / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABhairavi_16_Areca_palm_leaf_performing.jpg",
+    "description": "Padayani at Kottangal Devi Temple. Bhairavi kolam using 16 Areca palm leaf performing"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/101_Pala_Bhairavi_Kolam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/101_Pala_Bhairavi_Kolam.jpg/1280px-101_Pala_Bhairavi_Kolam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Amal Moham / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A101_Pala_Bhairavi_Kolam.jpg",
+    "description": "This is the 101 Pala Bhairavi Kolam which is seen in the padayani in Kerala"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Kottayam_manimala_alapra_tacharikkal_padayani.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Kottayam_manimala_alapra_tacharikkal_padayani.png/1280px-Kottayam_manimala_alapra_tacharikkal_padayani.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Amruthan Alapra / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKottayam_manimala_alapra_tacharikkal_padayani.png",
+    "description": "padayani"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Neelamperoor Padayani - നിലമ്പേരൂർ പടയണി - Wiki Loves Onam 2024.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Neelamperoor_Padayani_-_%E0%B4%A8%E0%B4%BF%E0%B4%B2%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%87%E0%B4%B0%E0%B5%82%E0%B5%BC_%E0%B4%AA%E0%B4%9F%E0%B4%AF%E0%B4%A3%E0%B4%BF_-_Wiki_Loves_Onam_2024.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sahya Digital Conservation Foundation / Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Pulavrutham Padayani Kallooppara 2025 4.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Pulavrutham_Padayani_Kallooppara_2025_4.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Pulavrutham Padayani Kallooppara 2025 3.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Pulavrutham_Padayani_Kallooppara_2025_3.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Pulavrutham Padayani Kallooppara 2025 1.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Pulavrutham_Padayani_Kallooppara_2025_1.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Pulavrutham Padayani Kallooppara 2025 5.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Pulavrutham_Padayani_Kallooppara_2025_5.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "File:Pulavrutham Padayani Kallooppara 2025 2.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Pulavrutham_Padayani_Kallooppara_2025_2.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Wikimedia Commons / CC BY-SA 4.0"
+   },
+   {
+    "title": "Padayani: A Folk Dance of Kerala (Vol. I)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-37-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Padayani: A Folk Dance of Kerala (Vol. II)",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-38-VHS",
+    "year": null,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "The flickering light of the temple bonfire against the painted masks",
+   "The vibrant green, yellow, and red of the natural pigments",
+   "The towering verticality of the areca palm structures",
+   "The rhythmic vibration of the Thappu drum skin"
+  ],
+  "costume_notes": "The hallmark of Padayani is the kolam, a mask made from areca palm spathes (palmyra barks) and painted with natural colors. These headgears can be massive; the Bhairavi kolam at Othera uses 1001 palm barks. The setting is always a Bhagavati (Bhadrakali) temple, specifically in the central Travancore region. The performance area is often lit by a bonfire or traditional lamps.",
+  "setting_notes": "Padayani is performed annually between mid-December and mid-May. It is a mark of homage to the Mother Goddess Bhadrakali and celebrates her victory over the demon Darika. The ritual is believed to provide protection to human beings and is often performed as an offering (vazhipadu) for wellness. It also includes 'Vinodhams' or satirical plays that provide social relief and entertainment.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "70 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 70,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Padayani",
+  "https://www.wikidata.org/wiki/Q3595849",
+  "https://archive.org/details/celebrationoflif0000pani"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "3ef2652289679f1d1cf239f3fc99e11a89bb463f1d313a4b5c3110fadbdc2bbe",
+ "hero_checked": "pass"
+}

@@ -274,7 +274,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 9,
   "of": 15,
   "missing": [
    {
@@ -294,24 +294,150 @@
     "label": "arms and hands"
    },
    {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "signature_moves": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "TKGbkq8Sdl4",
+   "url": "https://www.youtube.com/watch?v=TKGbkq8Sdl4",
+   "title": "Agbekor Class Dance SMC",
+   "channel": "MOre MEDIA",
+   "analysed_on": "2026-12-15",
+   "level": "mixed",
+   "language": "English",
+   "counting_scheme": "the teacher uses verbal cues and rhythmic vocalizations rath",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "full_demo",
+     "note": "The teacher and students perform a sequence of Agbekor steps together."
+    },
+    {
+     "t": "0:25",
+     "seconds": 25,
+     "segment": "breakdown",
+     "note": "The teacher isolates and repeats specific leg and arm movements for the students to follow."
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "slow_practice",
+     "note": "The group practices the movements at a slower tempo to focus on coordination."
+    },
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "music_practice",
+     "note": "The group integrates the movements with the live drumming."
+    },
+    {
+     "t": "2:45",
+     "seconds": 165,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates a specific transition and has the students repeat it."
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "follow_along",
+     "note": "The teacher leads the group through a continuous sequence of steps."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Agbekor basic step",
+     "description": "A rhythmic, grounded step involving coordinated arm and leg movements."
+    },
+    {
+     "name": "Turn",
+     "description": "A transitional movement signaled by the drummer."
+    }
+   ],
+   "cues": [
+    "Step, step, step",
+    "Turn, turn",
+    "Watch the feet"
+   ],
+   "teacher_style": "The teacher leads the group through repetitive, high-energy movement sequences while actively participating in the dance. She uses verbal cues and physical demonstrations to guide the students through the complex polyrhythms.",
+   "distinctive_method": "The teacher relies on continuous, repetitive demonstration and rhythmic vocal cues rather than verbal explanation or standard counting.",
+   "what_works": [
+    "The teacher's active participation and clear, repetitive demonstrations help students follow the complex movements.",
+    "The use of live drumming provides a clear rhythmic foundation for the dancers."
+   ],
+   "what_hinders": [
+    "The lack of explicit counting or verbal breakdown of the rhythm makes it difficult for beginners to grasp the timing.",
+    "The fast-paced nature of the dance and the complexity of the polyrhythms can be overwhelming."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher and students are performing a synchronized, high-energy dance sequence with rhythmic arm and leg movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 25,
+     "end_s": 35,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates a specific leg lift and arm swing, then encourages the students to repeat it.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 100,
+     "end_s": 110,
+     "topic": "movement",
+     "observation": "The group is practicing a sequence of steps at a slower tempo, focusing on coordination.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 150,
+     "end_s": 160,
+     "topic": "movement",
+     "observation": "The dancers are integrating their movements with the live drumming, maintaining synchronization.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 245,
+     "end_s": 255,
+     "topic": "teaching",
+     "observation": "The teacher demonstrates a transition movement and has the students repeat it.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 330,
+     "end_s": 340,
+     "topic": "movement",
+     "observation": "The teacher leads the group through a continuous sequence of steps, maintaining the rhythm.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -321,6 +447,6 @@
   "polished": false,
   "file": "episodes/agbekor.json"
  },
- "fingerprint": "8e4ba3c68c27ba88",
- "updated": "2026-12-14"
+ "fingerprint": "4e47a25255b2af92",
+ "updated": "2026-12-15"
 }

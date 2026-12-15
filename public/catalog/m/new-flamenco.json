@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
+  "held": 3,
   "one_witness": 5,
-  "missing": 24
+  "missing": 21
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "New Flamenco",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "performers whom MusicBrainz users tag with it"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -101,10 +105,77 @@
    "state": "missing"
   },
   "performers": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "name": "Jesse Cook",
+     "musicbrainz": "6e5490ff-714c-4e8c-9e7c-89a9f37bf9df",
+     "made_a_work_filed_under_the_style": true
+    },
+    {
+     "name": "El Barrio",
+     "musicbrainz": "b6d756a2-bb87-4c7f-9c26-e12ae0e56b8d",
+     "made_a_work_filed_under_the_style": false
+    }
+   ],
+   "witnesses": [
+    "MusicBrainz users' tag",
+    "works that Wikidata files under the style"
+   ]
   },
   "albums": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Frontiers",
+     "by": "Jesse Cook",
+     "year": "2007",
+     "wikidata": "Q5506058",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Gravity",
+     "by": "Jesse Cook",
+     "year": "1996",
+     "wikidata": "Q5598035",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "The Rumba Foundation",
+     "by": "Jesse Cook",
+     "year": null,
+     "wikidata": "Q7761821",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Vertigo",
+     "by": "Jesse Cook",
+     "year": "1998",
+     "wikidata": "Q7922945",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    },
+    {
+     "title": "Free Fall",
+     "by": "Jesse Cook",
+     "year": "2000",
+     "wikidata": "Q5499826",
+     "witnesses": [
+      "its performer is tagged with the style in MusicBrainz"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each album"
+   ]
   },
   "recordings": {
    "state": "one witness",
@@ -152,5 +223,5 @@
   "the_tradition_is_named": "Spain, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-15"
 }

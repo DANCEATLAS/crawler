@@ -1,8 +1,8 @@
 # Sourashtra folk dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the music & instruments section; the costume & setting section; notable figures
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An engaging documentary presenter and traditional dance practitioner who balances cultural respect for sacred rituals with energetic demonstration of folk patterns.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Rhythms of Shakti and the Divine Jester
 NARRATION: This is Sourashtra folk dance. Traditional / Continuous.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (LluxpFXIMpA)
 ON SCREEN: Title card: Sourashtra folk dance · India · Traditional / Continuous
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: The Gebbi is performed by women in counterclockwise circular formatio
 NARRATION: If space is limited or many participants join, dancers form concentric circles moving in opposite directions.
 NARRATION: The dance incorporates circular and spiral paths with handclaps, starting slowly and gradually increasing in speed.
 NARRATION: Watch for Gebbi Circle, Dandi Strike, Konangi Jesters Mime.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (LluxpFXIMpA)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Counterclockwise circles around a central lamp or vessel; concentric circles moving in opposite directions when space is constrained; expanding paired formations multiplying from 2 to 4, 8, 16 performers.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -96,7 +96,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'LluxpFXIMpA', 'checked_by_vision_model': False, 'title': 'sourashtra-konangi folk dance'}
 Images: 1 licensed — Desvanbhaskar (talk) (Uploads) / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Illuminated clay pot (Thandili Diva) surrounded by flowers, Concentric circles of dancers moving in opposing directions, Wooden sticks clashing rhythmically in spiral paths, Expressive facial comedy of the Konangi jester
@@ -106,9 +106,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (2): https://en.wikipedia.org/wiki/Folk_dances_of_Sourashtra; https://www.wikidata.org/wiki/Q24930335

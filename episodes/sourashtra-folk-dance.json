@@ -2,7 +2,7 @@
  "slug": "sourashtra-folk-dance",
  "name": "Sourashtra folk dance",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:08Z",
+ "built_at": "2026-12-15T05:37:39Z",
  "researched_at": "2026-11-22T17:33:18Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -68,7 +68,7 @@
      "This is Sourashtra folk dance. Traditional / Continuous."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (LluxpFXIMpA)",
      "Title card: Sourashtra folk dance · India · Traditional / Continuous"
     ],
     "music": "theme (30 s)"
@@ -114,7 +114,7 @@
      "Watch for Gebbi Circle, Dandi Strike, Konangi Jesters Mime."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (LluxpFXIMpA)",
      "Captions name each signature move as it appears",
      "Formation: Counterclockwise circles around a central lamp or vessel; concentric circles moving in opposite directions when space is constrained; expanding paired formations multiplying from 2 to 4, 8, 16 performers."
     ],
@@ -267,7 +267,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "LluxpFXIMpA",
+   "checked_by_vision_model": false,
+   "title": "sourashtra-konangi folk dance"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -314,8 +318,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -324,18 +328,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -354,7 +358,7 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
+  "the hero video's vision check",
   "licensed images (3 needed)",
   "licensed reference footage",
   "the music & instruments section",
@@ -368,6 +372,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "250ccdbad1e3abfecc9e9a9e167c5bde65d7e81b437279fbca906f6e870c21be",
- "hero_checked": null
+ "input_fingerprint": "4d0776bc0860f2be8a9c87515195950fec37bfceb0e5604b35b9b0f0a3ab63f9",
+ "hero_checked": "fail"
 }

@@ -2,7 +2,7 @@
  "slug": "morenada",
  "name": "Morenada",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-12-13T01:50:01Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -802,8 +802,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "1 tutorial(s) of this dance studied",
-  "videos_studied": 1,
+  "source": "2 tutorial(s) of this dance studied",
+  "videos_studied": 2,
   "counting": "1-2-3-4 / 1-2-3-4-5-6",
   "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
@@ -814,13 +814,20 @@
   "cues": [
    "preparados",
    "vuelta",
-   "adelante al medio atns"
+   "adelante al medio atns",
+   "derecha izquierda",
+   "derecha izquierda derecha izquierda",
+   "cruce con el pie derecho",
+   "pie izquierdo cruza por delante",
+   "pie derecho pasa a la posicion de atras",
+   "pie izquierdo en paralelo del derecho"
   ],
   "common_mistakes": [],
   "segment_order": [
    "intro",
    "warmup",
-   "breakdown"
+   "breakdown",
+   "music_practice"
   ],
   "steps_as_taught": [
    {
@@ -837,6 +844,31 @@
     "name": "Paso 3",
     "counts": "1-2-3",
     "description": "Steps moving forward, to the middle, and backward."
+   },
+   {
+    "name": "Paso Basico",
+    "counts": "",
+    "description": "Levantamientos de derecha e izquierda con un pequeño balanceo del cuerpo."
+   },
+   {
+    "name": "Laterales",
+    "counts": "",
+    "description": "Balanceo con un pequeño giro cambiando de posicion."
+   },
+   {
+    "name": "Huevito",
+    "counts": "",
+    "description": "Cruce con el pie derecho sobre el izquierdo y viceversa."
+   },
+   {
+    "name": "Patadas Laterales",
+    "counts": "",
+    "description": "Cruce por delante, avance y patada lateral."
+   },
+   {
+    "name": "Quebrado Lateral",
+    "counts": "",
+    "description": "Quebro con la pierna derecha, paso, abro y cierro con la izquierda."
    }
   ]
  },
@@ -862,6 +894,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "814198f0616c6f877d03ab4748952155440aeb072dcb2a42a101bb7a5b0c0b09",
+ "input_fingerprint": "22d11b001c8b67e77a300fcfc88c8147cad15e8a8a9c18bd0a56e3a340903f2c",
  "hero_checked": "pass"
 }

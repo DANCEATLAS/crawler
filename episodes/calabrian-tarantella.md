@@ -1,8 +1,8 @@
 # Calabrian tarantella — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed); licensed reference footage; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable community dance leader grounded in Calabrian traditions.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Inside the Rota: Calabria's Living Circle
 NARRATION: This is Calabrian tarantella. traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (S0HMJHyFnxY)
 ON SCREEN: Title card: Calabrian tarantella · Italy · traditional
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Performed by couples—man-woman, man-man, or woman-woman—within a 
 NARRATION: The master of dance (u mastru i ballu) manages turns and selects participants.
 NARRATION: Movement features an upright, static trunk combined with frantic lower-body footwork based on terzine.
 NARRATION: Watch for Soprappasso (Intricciata), Tagghjapassu, Illi adornu.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (S0HMJHyFnxY)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples dance counter-clockwise inside a single circular space called a rota.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -323,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'S0HMJHyFnxY', 'checked_by_vision_model': True, 'title': 'Tarantella Calabrese a Piazza Duomo Reggio Calabria 13/09/2022'}
 Images: 1 licensed — No machine-readable author provided. Marcuscalabresus assumed (based on copyright claims). / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: A single moving circle of participants in a cobblestone piazza, Traditional instruments like the organetto and tamburello, Upright posture with energetic leg work, Expressive hand movements and foulards
@@ -333,9 +333,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: count the 12/8 and 6/8 time bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (4): https://en.wikipedia.org/wiki/Calabrian_tarantella; https://www.wikidata.org/wiki/Q576172; https://it.wikipedia.org/wiki/Tarantella_calabrese; https://es.wikipedia.org/wiki/Tarantella_calabresa

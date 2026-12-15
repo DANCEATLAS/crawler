@@ -1,8 +1,8 @@
 # Mambo (dance) — episode pack
 
-*Status: draft · built 2026-12-10 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An exacting, charismatic New York mambo veteran grounded in the Palladium lineage, teaching with rhythmic vocalizations, crisp counts, and deep cultural reverence.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Count of Two: When Havana Met Broadway
 NARRATION: This is Mambo (dance). 1940s-1950s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (xy9iIWvrMgk)
 ON SCREEN: Title card: Mambo (dance) · Cuba · 1940s-1950s
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: The original Cuban dance was characterized by unconstrained physical 
 NARRATION: Dancers described mambo as feeling the music through the body.
 NARRATION: In partner dancing, couples face each other in a closed Latin dance frame, executing mirrored footwork over an 8-count measure in 4/4 meter involving 12 movements, characterized by slight halts on even counts.
 NARRATION: Watch for Break on 2, Palladium Son Timing, Freestyle Shines.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (xy9iIWvrMgk)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples dancing on the spot or along tight slots within crowded ballroom spaces, alternating between closed partnering and independent solo work
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -330,7 +330,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'xy9iIWvrMgk', 'checked_by_vision_model': True, 'title': 'Mambo Dancing in Bogotá - Colombia'}
 Images: 1 licensed — Angélica Martínez / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: Mimi 8mm film titled: NUDE MAMBO DANCE — https://archive.org/details/nc-40-nude-mambo-dance-mimi-16.27min; Nudie Cuties 40 — https://archive.org/details/nc-40
 Motifs: Black-and-white Mexican cabaret cinema clips of Pérez Prado and Ninón Sevilla, Neon lights and packed floorboards of the Palladium Ballroom at Broadway and 53rd Street, Extreme close-ups of percussionist hands striking congas and cowbells, Overhead shots tracking mirrored partner footwork shifting precisely on count two

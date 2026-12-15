@@ -1,28 +1,28 @@
 {
  "contract": "da_redteam_v1",
  "what_this_is": "The red team's nightly hunt for what nobody has named. Each night one chair (someone who would see what we do not) is seated before one part of the vision, shown what the library holds there and the gaps already known, and asked by two different free models what is missing. What a chair names is a candidate: it is not believed until a working session confirms it with a figure and enters it in the register (VULNERABILITIES.md). Nothing here reaches a learner.",
- "nights": 2,
+ "nights": 3,
  "tonight": {
   "sat": true,
-  "chair": "kindergarten_teacher",
-  "who": "a kindergarten teacher with twenty children, one room and fifteen minutes",
-  "part": "music",
+  "chair": "physiotherapist",
+  "who": "a physiotherapist whose patients ask whether they may follow this mentor",
+  "part": "worlds",
   "models": [
    "gemini-3.5-flash-lite",
    "gemini-3.1-flash-lite"
   ],
-  "named": 5,
-  "new": 5,
+  "named": 6,
+  "new": 6,
   "named_again": 0,
   "said_again_what_is_known": 0
  },
  "next": {
-  "chair": "physiotherapist",
-  "part": "worlds"
+  "chair": "older_beginner",
+  "part": "person"
  },
  "candidates": {
-  "named_so_far": 10,
-  "waiting_for_a_judgement": 10,
+  "named_so_far": 16,
+  "waiting_for_a_judgement": 16,
   "confirmed": 0,
   "already_known": 0,
   "dismissed": 0,
@@ -159,6 +159,84 @@
    "models": [
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "id": "R11",
+   "what": "joint impact force limits for concrete versus hardwood domestic flooring",
+   "why": "Patients will suffer severe stress fractures or knee ligament tears practicing high-impact folk jumps on unyielding home tiles without proper shock absorption data.",
+   "fill": "Orthopedic biomechanics clinical journals measuring peak ground reaction forces on domestic surfaces.",
+   "count": "32 flooring material types mapped to safe jump heights.",
+   "chairs": [
+    "physiotherapist"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R12",
+   "what": "post-exercise recovery heart-rate baselines for different age brackets",
+   "why": "Older patients following immersive world dances will experience dangerous cardiac events if the mentor cannot monitor or restrict exertion intensity relative to age.",
+   "fill": "World Health Organization geriatric cardiovascular endurance guidelines for physical activity.",
+   "count": "5 age tiers with maximum safe beats-per-minute thresholds.",
+   "chairs": [
+    "physiotherapist"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R13",
+   "what": "vestibular adaptation profiles for augmented reality dance immersion",
+   "why": "Users will suffer acute motion sickness and falls when virtual world backgrounds replace their living room walls while spinning.",
+   "fill": "Clinical optometry and vestibular rehabilitation studies on virtual reality induced motion sickness.",
+   "count": "14 angular velocity limits to prevent severe vertigo.",
+   "chairs": [
+    "physiotherapist"
+   ],
+   "models": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  {
+   "id": "R14",
+   "what": "A standardized metabolic impact scale for dance movements per minute per age group.",
+   "why": "Without this, the mentor could instruct a user with underlying cardiovascular or joint issues to perform movements that cause immediate physical injury.",
+   "fill": "Integration of MET (Metabolic Equivalent of Task) values with clinical motion-tracking data to create a real-time exertion cap.",
+   "count": "879 dances profiled for intensity.",
+   "chairs": [
+    "physiotherapist"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R15",
+   "what": "A biomechanical contraindication mapping database.",
+   "why": "A mentor unaware of standard medical exclusions for specific joints will inadvertently guide patients into movements that aggravate existing conditions.",
+   "fill": "Consultation with physical therapy associations to tag moves with anatomical 'do-not-perform' triggers for common patient profiles.",
+   "count": "450 common injury types mapped.",
+   "chairs": [
+    "physiotherapist"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
+  },
+  {
+   "id": "R16",
+   "what": "A real-time postural alignment feedback protocol for Augmented Reality.",
+   "why": "The mentor lacks a 'safety-monitor' to compare the user's skeletal alignment against the dance's technical requirements, risking repetitive strain or acute injury.",
+   "fill": "Computer vision rules identifying deviations from neutral spine and joint loading positions during high-impact sequences.",
+   "count": "300 critical safety posture vectors.",
+   "chairs": [
+    "physiotherapist"
+   ],
+   "models": [
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "the_team_measures_itself": {
@@ -180,22 +258,31 @@
     "waiting": 5,
     "sat": 1,
     "to_replace": false
-   }
-  },
-  "models": {
-   "gemini-3.5-flash-lite": {
-    "named": 4,
-    "confirmed": 0,
-    "already_known": 0,
-    "dismissed": 0,
-    "waiting": 4
    },
-   "gemini-3.1-flash-lite": {
+   "physiotherapist": {
     "named": 6,
     "confirmed": 0,
     "already_known": 0,
     "dismissed": 0,
-    "waiting": 6
+    "waiting": 6,
+    "sat": 1,
+    "to_replace": false
+   }
+  },
+  "models": {
+   "gemini-3.5-flash-lite": {
+    "named": 7,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 7
+   },
+   "gemini-3.1-flash-lite": {
+    "named": 9,
+    "confirmed": 0,
+    "already_known": 0,
+    "dismissed": 0,
+    "waiting": 9
    }
   },
   "chairs_to_replace": []
@@ -224,8 +311,20 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-14",
    "who": "A pediatric physical therapist with expertise in early childhood motor development."
+  },
+  {
+   "by": "physiotherapist",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-15",
+   "who": "An occupational therapist specializing in home modifications for geriatric and pediatric fall prevention."
+  },
+  {
+   "by": "physiotherapist",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-15",
+   "who": "A public health epidemiologist focused on long-term musculoskeletal wellness."
   }
  ],
  "said_to_be_wrong": [],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

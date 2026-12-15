@@ -327,36 +327,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -365,22 +341,78 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "mP3mXs15AOM",
+   "url": "https://www.youtube.com/watch?v=mP3mXs15AOM",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor stage at a festival, with a large tree and a statue in the background",
+    "dancers": "one male performer dressed as a female (chhokra)",
+    "formation_and_space": "solo performer moving across the stage",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, often with a slight bounce on the beat; precise footwork is difficult to see due to the long skirt",
+    "arms_and_hands": "arms are held in various positions, often raised or extended, hands are expressive and sometimes hold a microphone",
+    "hips_and_torso": "gentle swaying and hip movements that follow the rhythm of the music",
+    "partnering": "none",
+    "levels_jumps_turns": "the dancer performs turns and spins, maintaining a consistent level",
+    "costume_and_props": "a bright orange sari, a pink blouse, a headpiece with flowers, and a microphone",
+    "cannot_infer": "the long skirt obscures the precise footwork and weight transfer; the camera angle and distance make it difficult to see subtle movements",
+    "music_heard": {
+     "instruments": [
+      "harmonium",
+      "tabla",
+      "flute"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "the dancer performs a series of rhythmic steps while spinning, with arms extended"
+     },
+     {
+      "start_s": 130,
+      "end_s": 135,
+      "what": "the dancer executes a graceful turn, allowing the sari to flare out"
+     },
+     {
+      "start_s": 230,
+      "end_s": 235,
+      "what": "the dancer performs a rapid, continuous spin, showcasing the movement of the sari"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 12,
+  "gaps": 11,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/alkap.json"
  },
- "fingerprint": "c709f8b4d029a808",
- "updated": "2026-12-14"
+ "fingerprint": "648eb84983ce1868",
+ "updated": "2026-12-15"
 }

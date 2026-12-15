@@ -1,13 +1,76 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "advanced",
+      "footwork": "not described in sources",
+      "formation_and_space": "Dancers proceed from community sites to the shrine; performances occur within the shrine pavilion or precincts.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "None; individual and group ritual roles",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "The first dance in the ritual sequence",
+          "name": "Gongen-mai"
+        },
+        {
+          "description": "The 'pony dance' involving specific animal-mimetic movements",
+          "name": "Koma-mai"
+        },
+        {
+          "description": "The 'bird dance' featuring avian-inspired gestures",
+          "name": "Tori-mai"
+        }
+      ],
+      "tempo_feel": "Ritualistic and measured",
+      "what_to_avoid": "Avoid performing outside of the sacred context or without community authorization."
+    },
+    "music_profile": {
+      "instruments": [
+        "Flute",
+        "Taiko"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "sacred",
+        "ritualistic",
+        "solemn",
+        "celebratory"
+      ],
+      "musical_form": "A suite of nine distinct ritual pieces",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic patterns provided by taiko drums",
+      "sound_description": "The sound is characterized by the high-pitched melodies of the flute over the resonant, rhythmic grounding of the taiko drum, creating a ritualistic atmosphere suitable for dawn performances.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Procession from dedicated community sites to the shrine",
+        "Entrance into the shrine precinct at dawn",
+        "Performance of the Gongen-mai (opening dance)",
+        "Execution of masked sequences including the shishi-mai",
+        "Performance of child-specific dance segments",
+        "Conclusion of the nine-dance cycle at noon"
+      ],
+      "formation": "Varies by dance; includes solo masked performances and group child dances",
+      "level_notes": "Transmission is restricted to members of the four local communities; not taught as a general hobby.",
+      "rhythm": "Coordinated with taiko drum beats and flute melodies"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "19c99f22f326c2b382894c7338baabd98872c2b08b191540f0454f775717dc76",
+  "fingerprint": "31b4c94faa9ae791644dc969cf5a59eb2e6600e49f3e4096bf667807cf26208d",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +78,10 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "movement: footwork, posture",
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific differences in dance style between the four communities (Osato, Azukisawa, Nagamine, Taniuchi)? Evidence needed: https://ich.unesco.org/en/RL/00275"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +97,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns for the Koma-mai and Tori-mai dances? Evidence needed: https://ich.unesco.org/en/RL/00275"
     ]
   },
   "id": "atlas:dainichido-bugaku",
@@ -45,8 +109,27 @@
   ],
   "music_options": [],
   "name": "Dainichido Bugaku",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "4b7bf3c30155c0f0",
+      "next_evidence": "https://ich.unesco.org/en/RL/00275",
+      "question": "What are the specific footwork patterns for the Koma-mai and Tori-mai dances?",
+      "source": "https://ich.unesco.org/en/RL/00275",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources name the dances but do not describe the physical mechanics needed for teaching or recreation."
+    },
+    {
+      "domain": "research",
+      "id": "8d28c1445928c726",
+      "next_evidence": "https://ich.unesco.org/en/RL/00275",
+      "question": "What are the specific differences in dance style between the four communities (Osato, Azukisawa, Nagamine, Taniuchi)?",
+      "source": "https://ich.unesco.org/en/RL/00275",
+      "status": "candidate_unreviewed",
+      "why_needed": "UNESCO mentions variations among the four groups, but the specific stylistic markers are missing."
+    }
+  ],
+  "research_file": "research_results/dainichido-bugaku.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +141,10 @@
   "slug": "dainichido-bugaku",
   "sources": [
     "https://en.wikipedia.org/wiki/Dainichido_Bugaku",
-    "https://ich.unesco.org/en/RL/dainichido-bugaku-00275"
+    "https://www.wikidata.org/wiki/Q11435617",
+    "https://fr.wikipedia.org/wiki/Dainichidō_bugaku",
+    "https://ich.unesco.org/en/RL/00275"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

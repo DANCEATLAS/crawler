@@ -2,11 +2,11 @@
  "contract": "da_mentor_brief_v1",
  "what_this_is": "How to teach anyone to dance, as far as the nightly study has come. Use 'default' as the way to teach, 'moments' at the points that decide whether a learner stays, 'when_it_is_hard' and 'when_a_feeling_shows' to answer the person, and 'remember' over time. It is evidence, not a verdict: watched and read by a machine, not checked by a person, not tested on learners. The whole study with its proof is in bdf_teaching_system.json.",
  "stands_on": {
-  "teachers_studied": 281,
-  "lessons_studied_for_method": 300,
-  "comments_read": 14910,
-  "science_findings_checked": 411,
-  "practices_with_two_or_more_kinds": 37,
+  "teachers_studied": 290,
+  "lessons_studied_for_method": 310,
+  "comments_read": 15349,
+  "science_findings_checked": 428,
+  "practices_with_two_or_more_kinds": 38,
   "practices_total": 43
  },
  "default": [
@@ -194,13 +194,18 @@
    "theme": "Be a mentor",
    "do": "Give permission to pause and to come back tomorrow.",
    "kinds_of_evidence": 2
+  },
+  {
+   "theme": "Pass it on",
+   "do": "Say why you teach it this way, so the learner can pass it on.",
+   "kinds_of_evidence": 2
   }
  ],
  "moments": [
   {
    "moment": "opening",
    "title": "How they open",
-   "seen": 281,
+   "seen": 289,
    "teachers_do": [
     "Greets the viewers and introduces shuffle dance basics specifically tailored for older adults and those finding it difficult to train.",
     "The teacher introduces the lesson, listing the turns to be covered and inviting the learner to find a space to move.",
@@ -210,7 +215,7 @@
   {
    "moment": "before_hard_part",
    "title": "Before a hard part",
-   "seen": 383,
+   "seen": 403,
    "teachers_do": [
     "The teacher offers a simplified starting point on the spot if learners struggle at first.",
     "The teacher explains the correct knee alignment for a plié, emphasizing the importance of not overextending.",
@@ -220,7 +225,7 @@
   {
    "moment": "after_mistake",
    "title": "After a mistake",
-   "seen": 105,
+   "seen": 111,
    "teachers_do": [
     "The teacher shares her own past confusion about the term 'close your ribcage' to make the concept relatable and less intimidating.",
     "The teacher tells the learner to lift their legs to see the steps more clearly, framing the adjustment as a way to make the learning process easier.",
@@ -230,7 +235,7 @@
   {
    "moment": "after_success",
    "title": "After a success",
-   "seen": 124,
+   "seen": 129,
    "teachers_do": [
     "The teacher encourages the learner and expresses hope that the explanation was clear.",
     "The teacher tells the learner they are doing great and that if they can do this, they can definitely dance.",
@@ -240,7 +245,7 @@
   {
    "moment": "check_in",
    "title": "Checking in",
-   "seen": 90,
+   "seen": 96,
    "teachers_do": [
     "The teacher encourages the learner to return to the basics if they feel lost or overwhelmed during the turn breakdown.",
     "Maybe pause this video, put yourself some music on and practice this first movement.",
@@ -250,7 +255,7 @@
   {
    "moment": "closing",
    "title": "How they close",
-   "seen": 135,
+   "seen": 138,
    "teachers_do": [
     "The teacher transitions the learner into practicing the full sequence along with the music.",
     "The teacher invites the learner to check out their website for more in-depth dancing programs if they want to learn more technique.",
@@ -442,8 +447,8 @@
     "experts going too fast to learn in a day"
    ],
    "teachers_offer": [
-    "The teacher explains what flamenco is before diving into the workshop details and rhythm practice.",
-    "The teacher emphasizes that becoming a dancer is a journey that requires years of practice and learning from the community."
+    "The teacher honestly tells the learner that the next part is harder and suggests they keep practicing the previous steps if they are struggling.",
+    "The teacher explains what flamenco is before diving into the workshop details and rhythm practice."
    ],
    "research_adds": [
     "Break down movements into small skill chunks for focused practice.",
@@ -454,7 +459,7 @@
  "when_a_feeling_shows": [
   {
    "feeling": "frustrated",
-   "seen": 50,
+   "seen": 53,
    "teachers_answer": [
     "The teacher validates the feeling by sharing her own past confusion about the term 'close your ribcage'.",
     "Acknowledge that à la seconde turns are complicated, but encourage learners not to give up on them."
@@ -462,7 +467,7 @@
   },
   {
    "feeling": "awkward",
-   "seen": 42,
+   "seen": 47,
    "teachers_answer": [
     "The teacher encourages the learner to have fun and add as much body sway as they want, making it easier to change weight.",
     "The teacher validates the feeling of being a \"trunk\" and offers a solution to help the learner feel more fluid."
@@ -470,7 +475,7 @@
   },
   {
    "feeling": "overwhelmed",
-   "seen": 27,
+   "seen": 30,
    "teachers_answer": [
     "The teacher advises students to return to the basics and focus on the fundamental positions when they feel lost or confused.",
     "The teacher acknowledges that the steps can be confusing and suggests repeating the sequence multiple times."
@@ -494,10 +499,18 @@
   },
   {
    "feeling": "tired",
-   "seen": 13,
+   "seen": 19,
    "teachers_answer": [
     "The teacher suggests that these movements are a perfect way to relax after a long day of work or study.",
     "The teacher gives permission to relax and breathe before starting again."
+   ]
+  },
+  {
+   "feeling": "joyful",
+   "seen": 4,
+   "teachers_answer": [
+    "Encourages the learner to find the 'vibe' of the dance, focusing on the feeling of jumping within oneself.",
+    "The teacher encourages the learner to pose at the end of the dance, celebrating the completion of the movement."
    ]
   },
   {
@@ -515,20 +528,12 @@
     "The teacher explains that keeping hands centered prevents the learner from looking bored and helps their body energy flow.",
     "The teacher suggests that if the learner is not bothered, they can just do the move slowly."
    ]
-  },
-  {
-   "feeling": "joyful",
-   "seen": 2,
-   "teachers_answer": [
-    "Encourages the learner to find the 'vibe' of the dance, focusing on the feeling of jumping within oneself.",
-    "The teacher encourages the learner to pose at the end of the dance, celebrating the completion of the movement."
-   ]
   }
  ],
  "what_teachers_believe": [
   {
    "about": "Who can dance",
-   "teachers": 70,
+   "teachers": 73,
    "in_their_words": [
     "Dancing and learning shuffle moves are accessible to older adults and those who find training difficult.",
     "Anyone can look cool and confident at a party, even if they do not know how to dance initially."
@@ -536,7 +541,7 @@
   },
   {
    "about": "What dancing is for",
-   "teachers": 42,
+   "teachers": 43,
    "in_their_words": [
     "Dancing is for social situations, like weddings and parties, where you can have fun with others.",
     "Line dancing is versatile and can be performed to almost any country song."
@@ -544,7 +549,7 @@
   },
   {
    "about": "How people learn",
-   "teachers": 131,
+   "teachers": 135,
    "in_their_words": [
     "Repetition is the mother of learning for building muscle memory in the body.",
     "Consistent practice and patience are the keys to overcoming initial difficulties in learning to dance."
@@ -552,7 +557,7 @@
   },
   {
    "about": "What a teacher is for",
-   "teachers": 11,
+   "teachers": 12,
    "in_their_words": [
     "The teacher's role is to help people learn to dance simply and socially, not to teach complex technique.",
     "A teacher acts as a role model who must act respectfully and teach others who want to learn."
@@ -574,6 +579,6 @@
   "how much talk and how much movement they like",
   "their body, their room and whether they have a partner"
  ],
- "fingerprint": "66aa87df05c2570f",
- "updated": "2026-12-14"
+ "fingerprint": "a1598e30bc5bf54f",
+ "updated": "2026-12-15"
 }

@@ -264,32 +264,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -298,22 +278,76 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "z-a5uEQTA6o",
+   "url": "https://www.youtube.com/watch?v=z-a5uEQTA6o",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "A school gymnasium or dance studio with wall bars and a wooden floor.",
+    "dancers": "A group of about 12 children, both boys and girls.",
+    "formation_and_space": "The dancers start in a circle, then move in a clockwise direction, and occasionally pair up to turn.",
+    "posture": "Upright torso, with knees slightly bent during the stepping.",
+    "footwork": "A rhythmic stepping pattern, involving lifting the knees and placing the feet firmly on the floor, seemingly in time with the music.",
+    "arms_and_hands": "The dancers hold hands in a circle, and when pairing up, they hold hands with their partners.",
+    "hips_and_torso": "The torso remains relatively still while the legs and feet perform the steps.",
+    "partnering": "The dancers hold hands in a circle and briefly pair up to turn with a partner.",
+    "levels_jumps_turns": "The dancers maintain a standing level, with some lifting of the knees, and perform turns with partners.",
+    "costume_and_props": "The dancers are wearing matching white t-shirts and black shorts, and are barefoot.",
+    "cannot_infer": "The exact footwork and weight transfer are difficult to see due to the camera angle and the distance of the dancers.",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The dancers hold hands in a circle and perform a rhythmic stepping pattern while moving clockwise."
+     },
+     {
+      "start_s": 25,
+      "end_s": 30,
+      "what": "The dancers pair up and turn with their partners while holding hands."
+     },
+     {
+      "start_s": 53,
+      "end_s": 58,
+      "what": "The dancers pair up and turn with their partners while holding hands."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 11,
+  "gaps": 10,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/cornish-dance.json"
  },
- "fingerprint": "97e56493b08ac6c2",
- "updated": "2026-12-14"
+ "fingerprint": "eeb1e3d1ba4b6de4",
+ "updated": "2026-12-15"
 }

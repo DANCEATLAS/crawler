@@ -324,7 +324,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -334,23 +334,69 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "S0HMJHyFnxY",
+   "url": "https://www.youtube.com/watch?v=S0HMJHyFnxY",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor public square at night, during a festival or community gathering",
+    "dancers": "mixed group of men and women; couples dancing in the center of a circle of onlookers",
+    "formation_and_space": "a circular formation (rota) where couples dance in the center, with the group of onlookers forming the perimeter",
+    "posture": "upright, relatively static torso, with knees slightly bent and active",
+    "footwork": "fast, intricate stepping patterns, including quick, rhythmic foot-crossing and cutting steps; the footwork is highly syncopated and matches the rapid tempo of the music",
+    "arms_and_hands": "arms are held in various positions, sometimes low, sometimes on hips, or extended while holding hands with a partner; no props held by dancers",
+    "hips_and_torso": "torso remains relatively stable while the lower body performs the intricate footwork; some subtle hip movement is visible",
+    "partnering": "couples dance together, often holding hands or maintaining a close, interactive proximity, with one partner leading the other in turns",
+    "levels_jumps_turns": "dancers perform turns and spins, with some occasional low-level movements, but no floor work or high jumps",
+    "costume_and_props": "casual modern clothing (jeans, t-shirts, blouses); no specific traditional costumes or props worn or held by the dancers",
+    "cannot_infer": "the rapid, intricate footwork is difficult to analyze in detail due to the camera's distance and the low-light conditions of the outdoor setting",
+    "music_heard": {
+     "instruments": [
+      "zampogna",
+      "organetto",
+      "tamburello"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "compound"
+    },
+    "signature_moments": [
+     {
+      "start_s": 25,
+      "end_s": 35,
+      "what": "a couple in the center of the circle holding hands and performing a series of rapid, intricate footwork steps while turning"
+     },
+     {
+      "start_s": 130,
+      "end_s": 140,
+      "what": "a couple dancing in the center, with the man leading the woman in a turn while they maintain a close, rhythmic connection"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/calabrian-tarantella.json"
  },
- "fingerprint": "fad9fcb6ed691118",
- "updated": "2026-12-14"
+ "fingerprint": "107d049608c33a85",
+ "updated": "2026-12-15"
 }

@@ -92,7 +92,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -100,43 +100,70 @@
     "label": "passed every quality gate and the independent judge"
    },
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "0beb1a05f0b4a461",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "o8O2tWS9R8I",
+   "url": "https://www.youtube.com/watch?v=o8O2tWS9R8I",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "stage performance in a large theater",
+    "dancers": "large group of men and women",
+    "formation_and_space": "circular formations, lines, and complex vertical structures (towers)",
+    "posture": "upright torso, knees bent, weight shifts with agility",
+    "footwork": "fast, rhythmic stepping, often on the balls of the feet, synchronized with the beat",
+    "arms_and_hands": "arms held out to the sides, linked with others, or raised; hands often open",
+    "hips_and_torso": "torso remains relatively stable while legs and feet perform intricate movements",
+    "partnering": "dancers hold hands in circles; men support other men to form towers",
+    "levels_jumps_turns": "dancers jump, squat, and perform rapid turns; vertical towers are formed by climbing onto shoulders",
+    "costume_and_props": "men in traditional Georgian tunics, trousers, and boots; women in long, flowing dresses with headpieces",
+    "cannot_infer": "the speed of the footwork and the exact nature of the weight transfer are difficult to determine due to the fast-paced choreography and camera movement",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "doli (drum)",
+      "stringed instrument"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 152,
+      "end_s": 158,
+      "what": "dancers climb onto each other's shoulders to form a multi-level tower while the group continues to move in a circle"
+     },
+     {
+      "start_s": 218,
+      "end_s": 228,
+      "what": "a female dancer performs rapid, continuous spins while moving across the stage"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "cf6924f8f01a530c",
+ "updated": "2026-12-15"
 }

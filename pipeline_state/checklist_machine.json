@@ -286,6 +286,62 @@
    },
    "added": "2026-12-14",
    "from": "COST_AND_CONTINUITY.md"
+  },
+  {
+   "id": "R1.m1",
+   "parent": "R1",
+   "text": "An automated queue that selects the next dance offer based on recent movement.",
+   "why": "The feed must generate unprompted suggestions continuously as the user finishes each piece.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "R1.m2",
+   "parent": "R1",
+   "text": "A standard transition format that bridges disparate dance styles seamlessly.",
+   "why": "Moving between styles must cost no effort, requiring a unified protocol for style switching.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "P2.m1",
+   "parent": "P2",
+   "text": "Visual demonstration triggers that present immediate options without asking the learner for verbal input.",
+   "why": "The line specifically mandates showing instead of asking, requiring direct visual presentation capabilities.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "P2.m2",
+   "parent": "P2",
+   "text": "Implicit preference indicators gathered continuously from tiny physical adjustments.",
+   "why": "BDF must find what fits without questioning, needing alternative signals from the person's body.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "N16.m1",
+   "parent": "N16",
+   "text": "A weekly pass playbook and log recording weekly editorial decisions, health, and next steps must run.",
+   "why": "The document is an editorial log detailing weekly pass operations, health, read counts, approvals, merges, retirements, notes, and next steps.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15",
+   "from": "EDITORIAL_LOG.md"
   }
  ],
  "ties": [
@@ -483,6 +539,19 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-14"
+  },
+  {
+   "between": [
+    "K5",
+    "L8.7"
+   ],
+   "kind": "needs",
+   "why": "Social and community features require established standards for consent, guardian protection, and moderation.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
   }
  ],
  "questions": [
@@ -692,6 +761,78 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "added": "2026-12-14"
+  },
+  {
+   "line": "K5",
+   "asks": "How are minor accounts separated or protected when dancing with adults?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "line": "K5",
+   "asks": "What specific automated signals trigger human intervention for harassment?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "line": "B1",
+   "asks": "How can a single generative body model represent distinct physical dynamics for hundreds of culturally diverse dances without losing authenticity?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "line": "B1",
+   "asks": "What minimal representation of movement allows zero-shot synthesis of an entirely unseen dance style?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "line": "R1",
+   "asks": "How does the feed determine the exact moment to present a new offer without breaking concentration?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "line": "R1",
+   "asks": "What prevents the endless feed from becoming exhausting rather than inviting?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "line": "P2",
+   "asks": "What signals instantly tell BDF a demonstrated style fits the person?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "line": "P2",
+   "asks": "How does BDF transition from a silent demonstration to a shared conversation?",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "added": "2026-12-15"
   }
  ],
  "refused": [
@@ -1094,6 +1235,26 @@
     "confirmed": "gemini-3.1-flash-lite"
    },
    "on": "2026-12-14"
+  },
+  {
+   "line": "B1",
+   "what": "A standard coordinate representation for all joints, limbs, and facial features across any dance style.",
+   "said": "already on the list as B2. This is a technical implementation detail, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-15"
+  },
+  {
+   "line": "B1",
+   "what": "A transformation layer converting abstract dance notations into continuous joint angle trajectories.",
+   "said": "already on the list as B2. This is a solution/task, not a required element of the product.",
+   "by": {
+    "proposed": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   },
+   "on": "2026-12-15"
   }
  ],
  "nights": [
@@ -1708,6 +1869,121 @@
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite"
    ]
+  },
+  {
+   "day": "2026-12-15",
+   "visited": [
+    {
+     "line": "K5",
+     "how": "gone over",
+     "needed": [
+      "Clear rules for adult-minor interactions",
+      "Methods for detecting harassment",
+      "Identity verification for age groups",
+      "Standards for reporting abusive behavior",
+      "Protocols for intervening in disputes",
+      "Policies for banning repeat offenders"
+     ],
+     "returned": {
+      "children": 0,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 3
+    },
+    {
+     "line": "B1",
+     "how": "gone over",
+     "needed": [
+      "A motion model that accepts any dance and outputs correct joint coordinates",
+      "A universal syntax mapping style steps into standard body primitives",
+      "Motion capture data or reference videos covering diverse dance traditions",
+      "Verification routines checking whether generated movement satisfies biomechanical limits",
+      "A rendering pipeline translating abstract motion streams into lifelike poses",
+      "Benchmarking test suites measuring stylistic fidelity across varied genres"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "R1",
+     "how": "gone over",
+     "needed": [
+      "A continuous flow of dance suggestions matched to what the person enjoys",
+      "A mechanism for transitioning smoothly between different dance styles without friction",
+      "Data on which dances have close physical or stylistic affinities",
+      "A method for presenting options without requiring the user to speak or choose",
+      "A measure of when a suggestion feels timely versus intrusive",
+      "An inventory of diverse dance styles ready for immediate display"
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 0,
+      "questions": 2
+     },
+     "offered": 4
+    },
+    {
+     "line": "P2",
+     "how": "gone over",
+     "needed": [
+      "A seamless way for BDF to demonstrate options rather than asking questions.",
+      "Mapping every dance style to immediate visual examples.",
+      "Real-time recognition of subtle positive signals during demonstration.",
+      "Methods to bypass verbal preference queries entirely.",
+      "Determining the first visual offerings for unprompted users.",
+      "Contextual triggers that switch between demonstration styles effortlessly."
+     ],
+     "returned": {
+      "children": 2,
+      "ties": 3,
+      "questions": 2
+     },
+     "offered": 4
+    }
+   ],
+   "documents": [
+    {
+     "document": "EDITORIAL_LOG.md",
+     "part": 1,
+     "of": 1,
+     "how": "read",
+     "depends_on": [
+      "Daily automated runs and health checks",
+      "Weekly pass screening and log entries",
+      "Dance page approvals, merges, and retirements",
+      "Editor notes and corrections to dance entries",
+      "Addition of new sources for dance metrics and steps",
+      "Next pass gap-hunt targets for tempo and licensed footage",
+      "Review queue for thin-source and movie-ready pages"
+     ],
+     "returned": 1,
+     "offered": 1
+    }
+   ],
+   "candidates": [
+    {
+     "candidate": "R10",
+     "how": "known"
+    },
+    {
+     "candidate": "R11",
+     "how": "known"
+    }
+   ],
+   "proposed": 16,
+   "confirmed": 14,
+   "refused": 2,
+   "control_failed": 0,
+   "new_lines": 5,
+   "models": [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+   ]
   }
  ],
  "visited": {
@@ -1726,7 +2002,11 @@
   "C1": "2026-12-14",
   "E3": "2026-12-14",
   "C5": "2026-12-14",
-  "V3": "2026-12-14"
+  "V3": "2026-12-14",
+  "K5": "2026-12-15",
+  "B1": "2026-12-15",
+  "R1": "2026-12-15",
+  "P2": "2026-12-15"
  },
  "documents": {
   "ACTIVE_PROFILE_STANDARD.md": {
@@ -1748,6 +2028,13 @@
    "parts_read": 1,
    "of": 1,
    "on": "2026-12-14",
+   "by": "gemini-3.5-flash-lite"
+  },
+  "EDITORIAL_LOG.md": {
+   "mark": "4cbbaf145c0f",
+   "parts_read": 1,
+   "of": 1,
+   "on": "2026-12-15",
    "by": "gemini-3.5-flash-lite"
   }
  },
@@ -1814,17 +2101,31 @@
    "on": "2026-12-14",
    "why": "P4 already covers ages, what the body can do, and what is safe for each age group.",
    "as": "P4"
+  },
+  "R10": {
+   "verdict": "known",
+   "by": "gemini-3.5-flash-lite",
+   "on": "2026-12-15",
+   "why": "The room layout and obstacle safety are already covered by E8 (The room: where the furniture is, what is safe).",
+   "as": "E8"
+  },
+  "R11": {
+   "verdict": "known",
+   "by": "gemini-3.1-flash-lite",
+   "on": "2026-12-15",
+   "why": "The safety of movement, including floor impact, is covered by the health and safety requirements in C2.",
+   "as": "C2"
   }
  },
  "score": {
   "gemini-3.5-flash-lite": {
-   "proposed": 105,
-   "refused": 40,
-   "confirmed": 63,
+   "proposed": 121,
+   "refused": 42,
+   "confirmed": 77,
    "thrown_out_by_a_session": 7
   },
   "gemini-3.1-flash-lite": {
-   "checked": 103,
+   "checked": 119,
    "failed_the_control": 1
   }
  },

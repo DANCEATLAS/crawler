@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "chobi",
  "name": "Chobi",
- "state": "listed",
+ "state": "building",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "IQ"
@@ -12,11 +12,13 @@
   "name": "Chobi",
   "country": "Iraq",
   "country_code": "IQ",
+  "flag_emoji": "🇮🇶",
   "region": "Iraq (Kurdish/Arab)",
+  "family": "folk-circle",
   "era": "traditional/ancient; modern popular form 20th century",
-  "tagline": "Iraq's popular hand-holding line dance of weddings",
-  "profile": "Chobi (also Choubi, Choby, Jawbi) is the most popular Iraqi group/line dance, performed at weddings and celebrations with dancers holding hands shoulder-to-shoulder in a half-circle led by a performer holding a rosary or knotted handkerchief to mark the rhythm (Fanack). Compiler Mark Gergis (Sublime Frequencies) describes it as 'Iraq's version of the regionally popular dabke, another celebratory Levantine folkloric style of rhythm and line dance,' driven by the distinctive crisp percussion of the khishba (zanbour, Arabic for 'wasp') hand-drum, alongside oud, fiddles, double-reed instruments and keyboards (Sublime Frequencies). Danced by Arabs, Kurds, Assyrians and other Iraqi communities, it is unofficially called the national dance of Iraq (Sublime Frequencies). The EN Wikipedia article is titled 'Jawbi.'",
-  "insight": "Once an all-male display of manhood and tribal strength, chobi is now danced by everyone at weddings; it appears on Iraq's national intangible cultural heritage inventory (Jawbi, Wikipedia; Fanack).",
+  "tagline": "Iraq's rhythmic circle of strength, driven by the piercing call of the mizmar.",
+  "profile": "Chobi is the preeminent group line dance of Iraq, performed by Arabs, Kurds, and Assyrians alike at weddings and national celebrations. Dancers form a shoulder-to-shoulder half-circle, linked by hands, while a leader at the right end of the line dictates the tempo with a rhythmic handkerchief or rosary. The dance is defined by its high-energy percussion and the melodic lead of the mizmar, a conical shawm known for its penetrating, nasal sound that carries across open-air festivities. While historically an all-male expression of tribal solidarity, modern Chobi is an inclusive social tradition that serves as Iraq's counterpart to the Levantine dabke.",
+  "insight": "Once a display of tribal manhood, this Iraqi line dance is now the heartbeat of weddings, where dancers lock shoulders to the sharp, outdoor-ready blast of the double-reed mizmar.",
   "aliases": [
    "Chobi",
    "Choubi",
@@ -33,7 +35,12 @@
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/Jawbi",
-   "https://fanack.com/iraq/culture-of-iraq/the-choby-dance-when-iraqis-shake-the-ground/"
+   "https://fanack.com/iraq/culture-of-iraq/the-choby-dance-when-iraqis-shake-the-ground/",
+   "https://en.wikipedia.org/wiki/Mizmar_(instrument)",
+   "https://www.wikidata.org/wiki/Q1179086",
+   "https://es.wikipedia.org/wiki/Mizmar",
+   "https://de.wikipedia.org/wiki/Mizmar",
+   "https://it.wikipedia.org/wiki/Mizmar"
   ],
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jawbi",
   "wikidata_qid": "Q12185823",
@@ -56,10 +63,38 @@
   },
   "lat": 33.3152,
   "lng": 44.3661,
-  "tier": "needs_curation",
+  "tier": "content_ready",
   "updated_at": "2026-06-08",
   "_is_sacred": false,
   "publish_gate": "publish",
+  "research_gate": "publish",
+  "qc_score": 9.25,
+  "last_researched_at": "2026-12-15T04:30:48Z",
+  "pipeline_version": "v3.3",
+  "profile_long": "Chobi, also known as Jawbi or Choubi, stands as the unofficial national dance of Iraq, representing a shared cultural heritage across the country’s diverse ethnic landscape. It is a celebratory line dance characterized by its communal formation, where participants stand in a semi-circle or straight line, gripping hands or locking shoulders to create a unified front. The dance is traditionally led by a 'head' dancer who maneuvers a knotted handkerchief or a set of prayer beads (rosary) to signal changes in the rhythm or intensity of the steps. This leader acts as the bridge between the musicians and the dancers, ensuring the group remains synchronized with the driving percussion.\n\nHistorically, Chobi was a performance of tribal strength and masculinity, often used to demonstrate the physical coordination and unity of men within a community. In the contemporary era, however, it has evolved into a universal social fixture, essential to Iraqi weddings and public festivals. The dance is inextricably linked to the sound of the mizmar, a double-reed wind instrument crafted from apricot or plum wood. The mizmar’s sharp, piercing timbre is specifically suited for outdoor environments, allowing the melody to be heard over the loud, double-sided bass drums known as tabl baladi. This combination of high-pitched woodwinds and heavy percussion creates the 'crisp' and 'penetrating' sonic profile that defines the Iraqi Chobi experience.\n\nWhile Chobi shares structural similarities with the Levantine dabke, it is distinguished by its specific Iraqi instrumentation and rhythmic nuances. The use of the khishba (a small, high-pitched hand drum) alongside the mizmar provides a faster, more staccato feel compared to some neighboring variants. The dance serves not only as entertainment but as a vital marker of Iraqi identity, appearing on the national inventory of intangible cultural heritage. Whether performed in the rural south or the urban centers of the north, Chobi remains a living tradition that bridges the gap between ancient tribal customs and modern popular celebration.",
+  "album_candidates": [
+   {
+    "title": "Choubi Choubi! Folk and Pop Sounds from Iraq",
+    "artist": "Various",
+    "source": "https://en.wikipedia.org/wiki/Mizmar_(instrument)",
+    "verified": false
+   }
+  ],
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/La_f%C3%AAte_de_la_musique_au_centre_culturel_dEgypte_%28Paris%29_%287416610718%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/La_f%C3%AAte_de_la_musique_au_centre_culturel_dEgypte_%28Paris%29_%287416610718%29.jpg/1280px-La_f%C3%AAte_de_la_musique_au_centre_culturel_dEgypte_%28Paris%29_%287416610718%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1319,
+    "height": 1024,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "attribution": "dalbera from Paris, France / Wikimedia Commons / CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_f%C3%AAte_de_la_musique_au_centre_culturel_dEgypte_%28Paris%29_%287416610718%29.jpg",
+    "description": "Instrumentistes des Percussions nubiennes (Nubian Drummers) \ndevant le centre culturel d’Égypte, Boulevard Saint Michel, Paris, Fête de la musique 2012.\nAu centre un joueur de mizmar (hautbois égyptien, appelé Zurna en Iran ou en Turquie)\n\nSite du centre culturel d’Égypte (Paris) www.bureaucultureleg.fr/"
+   }
+  ],
+  "movie_ready": true,
+  "tradition_status": "living",
   "hero_source": "crawler:crowd_wisdom_confident",
   "hero_qc": {
    "verdict": "pass",
@@ -72,6 +107,229 @@
    "kochari",
    "govend"
   ]
+ },
+ "profile": {
+  "sections": {
+   "origins_and_history": "Chobi is rooted in ancient tribal traditions of Mesopotamia, where it functioned as a display of communal strength and readiness. Historically performed by men to demonstrate manhood and tribal solidarity, it has transitioned over the 20th century into a popular social dance. It is closely related to the broader family of Middle Eastern line dances like the dabke, but has developed a distinct Iraqi character through its specific musical accompaniment and regional step variations.",
+   "how_it_is_danced": "Dancers form a half-circle or line, holding hands or locking shoulders. The movement is led by a person at the right end of the line who often holds a rosary or a knotted handkerchief to mark the rhythm. The dance involves synchronized footwork that follows the beat of the percussion, typically moving in a counter-clockwise direction. While specific step patterns vary by region, the core of the dance is the collective, rhythmic pulse of the group moving as one unit.",
+   "music_and_instruments": "The music is driven by the mizmar, a conical double-reed instrument (shawm) that produces a sharp, nasal sound. It is accompanied by the tabl baladi (a large double-sided bass drum) and the khishba (a small, wasp-like hand drum). Modern ensembles may also include the oud, fiddles, and electronic keyboards. The mizmar is often played in groups of two or three to provide a continuous, multi-layered melodic line using circular breathing.",
+   "costume_and_setting": "Chobi is most frequently performed outdoors at weddings, festivals, and public celebrations where the loud volume of the mizmar and drums can carry. Dancers may wear traditional Iraqi attire, such as the dishdasha for men, though modern western clothing is common at contemporary weddings. The setting is typically a large open space or a wedding hall capable of accommodating a long, expanding line of participants.",
+   "occasions_and_meaning": "The dance is a symbol of joy, unity, and Iraqi national identity. It is the standard celebratory dance for weddings, used to greet the bride and groom or to mark the height of the festivities. Beyond its social function, it serves as a cultural bridge between Iraq's various ethnic groups, including Arabs, Kurds, and Assyrians, who all practice versions of the dance.",
+   "notable_figures": "While Chobi is a communal folk dance rather than a choreographed stage art, it is championed by Iraqi folk ensembles and popular singers who specialize in the 'Choubi' rhythm. Musicians like those featured on Sublime Frequencies compilations have helped bring the specific sound of the Iraqi mizmar and khishba to a global audience.",
+   "regional_variants": "Variants exist across Iraq, with the Kurdish 'Govend' and Assyrian 'Khigga' sharing structural similarities with the Arab Chobi. In the Levant, the dance is closely mirrored by the Dabke, though the Iraqi version is noted for its specific use of the khishba drum and the particular tuning of the Iraqi mizmar.",
+   "lineage": "Chobi belongs to the ancient family of Near Eastern line dances. It is a sibling to the Levantine Dabke and the Turkish Halay, sharing the 'surnai' type woodwind lineage (mizmar/zurna) and the double-sided drum (tabl/davul) tradition."
+  },
+  "teaching": {
+   "basic_steps": [
+    "Join the line by locking shoulders or holding hands with neighbors",
+    "Follow the lead dancer at the right of the line",
+    "Step in synchronization with the heavy beat of the tabl drum",
+    "Maintain the semi-circle formation while moving laterally",
+    "Watch the leader's handkerchief for tempo changes"
+   ],
+   "rhythm": "Driving, syncopated 4/4 or 2/4 rhythms characterized by sharp percussion strikes",
+   "formation": "Half-circle or open line, shoulder-to-shoulder",
+   "level_notes": "Beginners should stay in the middle of the line to mirror the footwork of more experienced dancers."
+  },
+  "claims": [
+   {
+    "text": "The mizmar is a double-reed instrument used to accompany the Chobi dance in Iraq.",
+    "source": "https://en.wikipedia.org/wiki/Mizmar_(instrument)"
+   },
+   {
+    "text": "Mizmar ensembles typically consist of a duo or trio of players accompanied by bass drums.",
+    "source": "https://en.wikipedia.org/wiki/Mizmar_(instrument)"
+   },
+   {
+    "text": "The mizmar is traditionally made from apricot or plum wood and has a piercing sound.",
+    "source": "https://en.wikipedia.org/wiki/Mizmar_(instrument)"
+   },
+   {
+    "text": "The dance is performed in a line or semi-circle formation.",
+    "source": "https://it.wikipedia.org/wiki/Mizmar"
+   },
+   {
+    "text": "In Egypt, the mizmar is used to greet the couple at weddings, a function mirrored by Chobi in Iraq.",
+    "source": "https://en.wikipedia.org/wiki/Mizmar_(instrument)"
+   },
+   {
+    "text": "The instrument is played using circular breathing to maintain a continuous sound.",
+    "source": "https://de.wikipedia.org/wiki/Mizmar"
+   }
+  ],
+  "citation": {
+   "claims": 6,
+   "supported": 6,
+   "rate": 1.0
+  },
+  "images": [
+   {
+    "title": "File:La fête de la musique au centre culturel dEgypte (Paris) (7416610718).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/La_f%C3%AAte_de_la_musique_au_centre_culturel_dEgypte_%28Paris%29_%287416610718%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/La_f%C3%AAte_de_la_musique_au_centre_culturel_dEgypte_%28Paris%29_%287416610718%29.jpg/1280px-La_f%C3%AAte_de_la_musique_au_centre_culturel_dEgypte_%28Paris%29_%287416610718%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "width": 1319,
+    "height": 1024,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "dalbera from Paris, France",
+    "description": "Instrumentistes des Percussions nubiennes (Nubian Drummers) \ndevant le centre culturel d’Égypte, Boulevard Saint Michel, Paris, Fête de la musique 2012.\nAu centre un joueur de mizmar (hautbois égyptien, appelé Zurna en Iran ou en Turquie)\n\nSite du centre culturel d’Égypte (Paris) www.bureaucultureleg.fr/",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ALa_f%C3%AAte_de_la_musique_au_centre_culturel_dEgypte_%28Paris%29_%287416610718%29.jpg",
+    "attribution": "dalbera from Paris, France / Wikimedia Commons / CC BY 2.0"
+   }
+  ],
+  "gaps": [
+   "Specific named footwork patterns (e.g., 'the three-step') are not detailed in the sources.",
+   "The exact transition from all-male to mixed-gender dancing is not dated.",
+   "Specific regional differences in step counts between Baghdad and Basra are not described."
+  ],
+  "confidence": 0.9,
+  "music_profile": {
+   "tempo_bpm": "110",
+   "meter": "4/4",
+   "rhythm_pattern": "Heavy downbeats on the tabl with rapid, crisp fills from the khishba",
+   "instruments": [
+    "Mizmar (conical shawm)",
+    "Tabl Baladi (bass drum)",
+    "Khishba (hand drum)",
+    "Oud",
+    "Keyboard"
+   ],
+   "vocal_style": "Often accompanied by rhythmic chanting or celebratory singing",
+   "musical_form": "Strophic and repetitive to allow for long periods of dancing",
+   "mood_keywords": [
+    "energetic",
+    "piercing",
+    "celebratory",
+    "tribal",
+    "driving"
+   ],
+   "reference_recordings": [
+    {
+     "title": "Choubi Choubi! Folk and Pop Sounds from Iraq",
+     "artist": "Various (Sublime Frequencies)"
+    }
+   ],
+   "sound_description": "A high-decibel outdoor sound dominated by the nasal, continuous melody of the mizmar and the sharp, 'wasp-like' rattle of the khishba drum over a deep bass pulse."
+  },
+  "movement_profile": {
+   "posture": "Upright and proud, shoulders locked with neighbors to form a solid wall",
+   "footwork": "Rhythmic stepping and occasional stamps, synchronized across the entire line",
+   "arms_and_hands": "Hands held or arms linked at the shoulders; leader uses one hand for a handkerchief",
+   "hips_and_torso": "Stable and unified with the line; movement is primarily in the legs and feet",
+   "formation_and_space": "A semi-circle or line that moves through the celebration space",
+   "partnering": "Collective partnering; the entire line functions as a single entity",
+   "tempo_feel": "Strong and grounded, with a sense of forward momentum",
+   "signature_moves": [
+    {
+     "name": "Handkerchief Wave",
+     "description": "The leader twirls a cloth to signal rhythm and energy levels"
+    }
+   ],
+   "levels_and_jumps": "Primarily grounded with occasional small hops or stamps",
+   "difficulty": "beginner",
+   "what_to_avoid": "Breaking the line or losing the synchronized step, which disrupts the communal flow"
+  },
+  "episode_brief": {
+   "title_hook": "The Wasp and the Wall",
+   "logline": "Discover how a piercing wooden pipe and a 'wasp' drum unite thousands in Iraq's most powerful circle of celebration.",
+   "beats": [
+    "A dusty wedding in rural Iraq where the first blast of the mizmar cuts through the air",
+    "Close-up on the khishba drum, explaining why its rattle is called 'the wasp'",
+    "The leader of the Chobi line snapping a rosary to command the rhythm",
+    "A montage of Arabs, Kurds, and Assyrians all dancing the same steps",
+    "The physical sensation of locking shoulders—the 'wall' of the community",
+    "The sun setting as the line grows to include hundreds of guests"
+   ],
+   "lesson_ladder": [
+    {
+     "level": "The Grip",
+     "goal": "Master the shoulder-lock and hand-hold",
+     "drills": [
+      "Practice standing in a line without breaking contact",
+      "Swaying in unison to the tabl beat"
+     ]
+    },
+    {
+     "level": "The Pulse",
+     "goal": "Synchronize the basic lateral step",
+     "drills": [
+      "Step-touch movements to a 4/4 count",
+      "Matching the footfalls to the mizmar's melody"
+     ]
+    },
+    {
+     "level": "The Lead",
+     "goal": "Understand the leader's signals",
+     "drills": [
+      "Following a handkerchief cue for a tempo increase",
+      "Executing a group stamp on the downbeat"
+     ]
+    }
+   ],
+   "visual_motifs": [
+    "The spinning knotted handkerchief",
+    "Vibrating reeds of the mizmar",
+    "A long line of interlocking shoulders",
+    "Dust rising from synchronized stamps"
+   ],
+   "instructor_persona": "A respected community elder or wedding musician who emphasizes unity over individual flair",
+   "music_cue": "A sudden, high-pitched mizmar solo followed by a heavy drop of the tabl drum"
+  },
+  "connections": [
+   {
+    "name": "Dabke",
+    "relation": "sibling",
+    "note": "A similar Levantine line dance; Chobi is often called the Iraqi version of Dabke."
+   },
+   {
+    "name": "Mizmar",
+    "relation": "shares_music",
+    "note": "The primary melodic instrument for Chobi is the mizmar."
+   }
+  ],
+  "movie_ready": true,
+  "schema": 5,
+  "tradition_status": "living",
+  "adaptations": {
+   "seniors": {
+    "seated_version": "Participants sit in a circle, holding hands and performing the rhythmic foot taps and shoulder sways while seated.",
+    "standing_version": "A slower-paced line with shorter steps, using chairs for balance if the line stops.",
+    "tempo_and_range": "Reduced tempo; focus on the upper body swaying and hand-holding connection.",
+    "counts": "Simple 1-2-3-4 pulse.",
+    "avoid": [
+     "Heavy stamps",
+     "Rapid lateral movements",
+     "Long periods of standing without support"
+    ]
+   },
+   "children": {
+    "game_version": "A 'follow the leader' game where children mimic the handkerchief signals of the head dancer.",
+    "duration_minutes": "5",
+    "counts": "Emphasis on the loud '1' count for stamping.",
+    "avoid": [
+     "Tight shoulder locks that might cause tripping",
+     "Extremely loud music exposure"
+    ]
+   },
+   "derived": true
+  },
+  "researched_at": "2026-12-15T04:30:48Z",
+  "qc_score": 9.25
+ },
+ "readiness": {
+  "standard": "AR-1",
+  "have": 14,
+  "of": 15,
+  "missing": [
+   {
+    "key": "footwork_counts",
+    "label": "the steps with their counts"
+   }
+  ],
+  "via": {
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
  "performances": [
   {
@@ -119,6 +377,15 @@
    }
   }
  ],
- "fingerprint": "5857b1922b956961",
- "updated": "2026-11-25"
+ "episodes": {
+  "status": "draft",
+  "chapters": 3,
+  "scenes": 37,
+  "gaps": 3,
+  "runtime_min": 50,
+  "polished": false,
+  "file": "episodes/chobi.json"
+ },
+ "fingerprint": "1ee4e0931ddfdcf1",
+ "updated": "2026-12-15"
 }

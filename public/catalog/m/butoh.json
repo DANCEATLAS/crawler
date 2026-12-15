@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 2,
-  "missing": 27
+  "one_witness": 3,
+  "missing": 26
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -101,7 +101,52 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Crossed eye",
+     "teachers": 1
+    },
+    {
+     "call": "Disjointed eye",
+     "teachers": 1
+    },
+    {
+     "call": "Glass ball eye",
+     "teachers": 1
+    },
+    {
+     "call": "Gradual face",
+     "teachers": 1
+    },
+    {
+     "call": "Hand face",
+     "teachers": 1
+    },
+    {
+     "call": "Neutral face",
+     "teachers": 1
+    },
+    {
+     "call": "Rotten eye",
+     "teachers": 1
+    },
+    {
+     "call": "Silent scream",
+     "teachers": 1
+    },
+    {
+     "call": "Subtle movement",
+     "teachers": 1
+    },
+    {
+     "call": "White eye",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -125,5 +170,5 @@
   "the_tradition_is_named": "Japan, Japan",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-15"
 }

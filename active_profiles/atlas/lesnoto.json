@@ -1,13 +1,103 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Shoulder holds that strain shoulder joints",
+          "Fast tempo acceleration before basic counts are secured"
+        ],
+        "counts": "1-2-3 (slow), 1-2 (quick), 1-2 (quick)",
+        "duration_minutes": "5",
+        "game_version": "Follow-the-leader circle game holding hands while maintaining the 3-steps-right, 1-step-left rhythm."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Squats",
+          "Acrobatic turns",
+          "High leg lifts"
+        ],
+        "counts": "Slow (1-3), quick (4-5), quick (6-7)",
+        "seated_version": "Perform step-touch foot patterns seated, stepping foot outward on slow beat (1-3) and tapping opposite foot on quick beats (4-7).",
+        "standing_version": "Execute footwork while holding a stationary support or wall, reducing knee lift height.",
+        "tempo_and_range": "Maintain a steady slow tempo without accelerating to 7/16; keep steps compact."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "7/8 asymmetric footwork sequence (Measure 1 right step, Measure 2 right step with left leg lift, Measure 3 left step with right leg lift).",
+          "source": "https://fr.wikipedia.org/wiki/Lesnoto"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to count asymmetric 7/8 rhythm (3+2+2).",
+          "source": "https://en.wikipedia.org/wiki/Lesnoto"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Open circle or curved line moving right with W-handhold or shoulder hold.",
+          "source": "https://en.wikipedia.org/wiki/Lesnoto"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Handhold joined at shoulder height in a 'W' shape (right palm up, left palm down) or horizontal shoulder hold (Za ramo). Leader may hold a handkerchief.",
+      "difficulty": "beginner",
+      "footwork": "Side step right, cross step left in front, side step right, left leg lift or touch, side step left, right leg lift or touch.",
+      "formation_and_space": "Curved open line or circle moving to the right, led by the dancer on the far right.",
+      "hips_and_torso": "Torso remains facing center while lower body progresses along the line pattern.",
+      "levels_and_jumps": "Option for squats or elevated knee lifts on counts 4-7 during measures 2 and 3.",
+      "partnering": "Connected through W-handhold or shoulder hold across the line.",
+      "posture": "Upright body alignment in open line formation.",
+      "signature_moves": [
+        {
+          "description": "Leader performs turns, squats, or acrobatic improvisations while supported by the second dancer.",
+          "name": "Leader handkerchief tricks"
+        }
+      ],
+      "tempo_feel": "Starts slow and deliberate, steadily accelerating to very fast.",
+      "what_to_avoid": "Colliding with other lines due to poor direction control by the end leader."
+    },
+    "music_profile": {
+      "instruments": [],
+      "meter": "7/8 (3+2+2), accelerating to 7/16",
+      "mood_keywords": [
+        "lively",
+        "deliberate",
+        "celebratory"
+      ],
+      "musical_form": "Three-measure musical phrase structure corresponding to spatial movement",
+      "reference_recordings": [
+        {
+          "artist": "not described in sources",
+          "title": "Makedonsko devojče"
+        }
+      ],
+      "rhythm_pattern": "Slow (3 beats), quick (2 beats), quick (2 beats)",
+      "sound_description": "Built upon an asymmetric 7/8 rhythm divided into slow-quick-quick beats that gradually speeds up toward a fast 7/16 pace.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Measure 1 (Beat 1-3): Step right foot to the right.",
+        "Measure 1 (Beat 4-7): Step left foot across in front of right foot.",
+        "Measure 2 (Beat 1-3): Step right foot to the right.",
+        "Measure 2 (Beat 4-7): Raise left knee in front or touch left foot in front of right.",
+        "Measure 3 (Beat 1-3): Step left foot to the left.",
+        "Measure 3 (Beat 4-7): Raise right knee in front or touch right foot in front of left."
+      ],
+      "formation": "Open circle or curved line moving right",
+      "level_notes": "Beginners master the 3-measure 7/8 footing pattern before adding shoulder holds or leader variations.",
+      "rhythm": "7/8 meter (3+2+2 counted slow-quick-quick), accelerating into 7/16"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "b62733229a0ef1187bd46253b2f124a4105dc63468e5924bec5c9beeed3ea291",
+  "fingerprint": "888d111308dc8dca972bc1e01e8570a3d995e5f8441a81969bf698c4a14be846",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +105,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules",
+      "Investigate: What specific traditional instruments (e.g. gajda, tapan, kaval) accompany Lesnoto performances? Evidence needed: Ethnomusicological field recordings of Macedonian oro music."
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -45,8 +133,18 @@
   ],
   "music_options": [],
   "name": "Lesnoto",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "f4918ec08b671581",
+      "next_evidence": "Ethnomusicological field recordings of Macedonian oro music.",
+      "question": "What specific traditional instruments (e.g. gajda, tapan, kaval) accompany Lesnoto performances?",
+      "source": "https://en.wikipedia.org/wiki/Lesnoto",
+      "status": "candidate_unreviewed",
+      "why_needed": "To construct an accurate music profile for audio recreation."
+    }
+  ],
+  "research_file": "research_results/lesnoto.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +154,11 @@
     "session_modes": []
   },
   "slug": "lesnoto",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lesnoto",
+    "https://www.wikidata.org/wiki/Q3236733",
+    "https://fr.wikipedia.org/wiki/Lesnoto"
+  ],
   "state": "researching",
   "video_evidence": []
 }

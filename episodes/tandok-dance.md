@@ -1,6 +1,6 @@
 # Tandok dance — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.45 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage; notable figures; two or more connections; what to avoid / common mistakes
 
@@ -72,7 +72,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Hand movements mimicking the gathering of rice into a container
 NARRATION: Formation changes with the tandok placed in the center
-NARRATION: Count it: .
+NARRATION: Count it: the teacher does not use a verbal counting scheme, relying i.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -99,7 +99,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher does not use a verbal counting scheme, relying i.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -110,15 +110,17 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Hand movements mimicking the gathering of rice into a container
 NARRATION: Step 2: Formation changes with the tandok placed in the center
 NARRATION: Drill: Mimic the scooping motion of gathering rice.
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a verbal counting scheme, relying i · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tor Tor style movements
 NARRATION: Drill: Practice the rhythmic hand movements to a steady beat.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a verbal counting scheme, relying i · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -137,7 +139,7 @@ OPTIONS: Seated or supported option: Focus on the hand and arm gestures of the r
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying i.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -166,7 +168,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher does not use a verbal counting scheme, relying i.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -176,9 +178,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Hand movements mimicking the gathering of rice into a container
 NARRATION: Step 2: Formation changes with the tandok placed in the center
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a verbal counting scheme, relying i · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Tor Tor style movements
@@ -187,6 +190,7 @@ NARRATION: Tor Tor movement: Movements derived from the traditional Tor Tor danc
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a verbal counting scheme, relying i · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -204,7 +208,7 @@ OPTIONS: Seated or supported option: Focus on the hand and arm gestures of the r
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying i.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers form a formation with the tandok in the middle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -232,7 +236,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: the teacher does not use a verbal counting scheme, relying i.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
 ON SCREEN: Metronome — tempo MISSING, use a slow comfortable pulse
@@ -242,9 +246,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Formation changes with the tandok placed in the center
 NARRATION: Step 2: Tor Tor style movements
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a verbal counting scheme, relying i · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Rice gathering gesture: Hand movements that illustrate the atmosphere of gathering rice into a container.
@@ -252,6 +257,7 @@ NARRATION: Tor Tor movement: Movements derived from the traditional Tor Tor danc
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: the teacher does not use a verbal counting scheme, relying i · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -269,7 +275,7 @@ OPTIONS: Seated or supported option: Focus on the hand and arm gestures of the r
 NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: the teacher does not use a verbal counting scheme, relying i.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Dancers form a formation with the tandok in the middle.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -306,9 +312,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 66 tutorial(s) of the ritual-sacred family studied · videos studied: 66
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: the teacher does not use a verbal counting scheme, relying i
+Demonstration: views used by most teachers: front; tempo progression: full
+Cues: say the count before the move; name the body part, then the direction; one correction at a time
 
 Sources (2): https://en.wikipedia.org/wiki/Tandok_dance; https://www.wikidata.org/wiki/Q111167927

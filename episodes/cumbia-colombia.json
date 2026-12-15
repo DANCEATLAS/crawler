@@ -2,7 +2,7 @@
  "slug": "cumbia-colombia",
  "name": "Cumbia (Colombia)",
  "pack_version": "e2",
- "built_at": "2026-12-11T04:48:50Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-12-02T03:38:16Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Cumbia (Colombia). 17th century to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (HN1PHJE1ZFE)",
      "Title card: Cumbia (Colombia) · Colombia · 17th century to present"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Candle defense, Sombrero conquest."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (HN1PHJE1ZFE)",
      "Captions name each signature move as it appears",
      "Formation: Couples progress counter-clockwise in a circular pathway around central musicians."
     ],
@@ -728,7 +728,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "HN1PHJE1ZFE",
+   "checked_by_vision_model": true,
+   "title": "Cumbia"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -885,8 +889,7 @@
   ]
  },
  "gaps": [
-  "a verified recording to listen to",
-  "a hero video"
+  "a verified recording to listen to"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Cumbia_(Colombia)",
@@ -899,6 +902,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "79ed9ed79b713e3489f2ee601ef9711316f9ffc37d09dec1f0779cd7adc0f542",
- "hero_checked": null
+ "input_fingerprint": "2fdc1fe22af0082e510cc10bdd359b0e1841735a9ae3cc1d2550fb039aa80872",
+ "hero_checked": "pass"
 }

@@ -352,32 +352,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 12,
   "of": 15,
   "missing": [
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "lesson_plan",
@@ -386,22 +366,92 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "bxaRvhcvVWc",
+   "url": "https://www.youtube.com/watch?v=bxaRvhcvVWc",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "A stage with a large screen backdrop, likely a folkloric festival or competition.",
+    "dancers": "One couple, a man and a woman.",
+    "formation_and_space": "The couple moves in a circular path around the stage, often facing each other.",
+    "posture": "Upright torso, with the man occasionally leaning slightly forward or bending his knees during turns.",
+    "footwork": "The couple performs a rhythmic, light stepping pattern, with the man often using a heel-toe motion. The steps are quick and syncopated, matching the 2/4 rhythm.",
+    "arms_and_hands": "The couple holds hands, with the man often raising one arm to lead the woman in turns. The woman's free hand often rests on her hip or holds her skirt.",
+    "hips_and_torso": "The dancers maintain a relatively upright torso, with subtle hip movements during turns.",
+    "partnering": "The couple maintains a close, constant hold, with the man leading the woman through various turns and movements.",
+    "levels_jumps_turns": "The couple performs several turns, with the woman spinning under the man's raised arm. There are no jumps or floor work.",
+    "costume_and_props": "The man wears a suit, a hat, and boots. The woman wears a floral-patterned dress with a white belt.",
+    "cannot_infer": "The low resolution of the video makes it difficult to see the exact footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "guitar",
+      "accordion",
+      "drum"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 37,
+      "end_s": 42,
+      "what": "The man leads the woman in a series of turns while they maintain a close hold."
+     },
+     {
+      "start_s": 53,
+      "end_s": 57,
+      "what": "The man performs a rhythmic heel-toe step while the woman turns."
+     },
+     {
+      "start_s": 114,
+      "end_s": 118,
+      "what": "The man raises his arm to lead the woman in a turn, while they both maintain a rhythmic, light stepping pattern."
+     },
+     {
+      "start_s": 130,
+      "end_s": 134,
+      "what": "The couple performs a series of turns, with the woman spinning under the man's raised arm."
+     },
+     {
+      "start_s": 144,
+      "end_s": 148,
+      "what": "The man leads the woman in a turn, while they both maintain a rhythmic, light stepping pattern."
+     },
+     {
+      "start_s": 221,
+      "end_s": 225,
+      "what": "The man leads the woman in a series of turns while they maintain a close hold."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/taquirari.json"
  },
- "fingerprint": "ef9408cfd6c2ac0b",
- "updated": "2026-12-14"
+ "fingerprint": "7865a9bcee305ca8",
+ "updated": "2026-12-15"
 }

@@ -71,7 +71,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -87,43 +87,79 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "76a12ff7a7e35184",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "aVoRmIIPfJk",
+   "url": "https://www.youtube.com/watch?v=aVoRmIIPfJk",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor festival, grassy field, sunny day",
+    "dancers": "large group of men and women, mixed, performing in couples and as a group",
+    "formation_and_space": "couples in the center, group in a large circle around them",
+    "posture": "upright, energetic, knees bent for jumps and stamps",
+    "footwork": "stamping, jumping, stepping on the beat",
+    "arms_and_hands": "arms extended, hands on hips, clapping, holding hands with partners",
+    "hips_and_torso": "some torso movement during jumps and turns",
+    "partnering": "couples holding hands, leading and following in turns and jumps",
+    "levels_jumps_turns": "jumps, turns, squats",
+    "costume_and_props": "traditional Chuvash folk costumes, colorful shirts and skirts",
+    "cannot_infer": "low resolution makes it difficult to see precise footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 5,
+      "what": "couples jumping and stamping in a circle"
+     },
+     {
+      "start_s": 15,
+      "end_s": 20,
+      "what": "couples holding hands and turning"
+     },
+     {
+      "start_s": 30,
+      "end_s": 35,
+      "what": "men performing jumps while women watch"
+     },
+     {
+      "start_s": 45,
+      "end_s": 50,
+      "what": "group performing a synchronized squat and stamp"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "8bd887eff3adda6e",
+ "updated": "2026-12-15"
 }

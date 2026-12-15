@@ -1,8 +1,8 @@
 # Amis harvest dance — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; the music & instruments section; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the music & instruments section; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A respectful cultural guide or tribal member.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Circle of the Amis
 NARRATION: This is Amis harvest dance. Traditional.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (CBMjaxsrpuw)
 ON SCREEN: Title card: Amis harvest dance · Taiwan · Traditional
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Participants dance hand-in-hand in a circle.
 NARRATION: The primary movements are walking, running, and jumping.
 NARRATION: The dance is led by a singer, and the movements vary by region, with coastal areas exhibiting more complex patterns.
 NARRATION: Watch for Circular dance.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (CBMjaxsrpuw)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Circular formation with elders in the center.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -96,7 +96,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'CBMjaxsrpuw', 'checked_by_vision_model': True, 'title': 'Amis harvest dance, Taiwan'}
 Images: 1 licensed — Danieltw93 / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Rooster-feather hats, Interlinked hands in a circle, Betel nut bags, Campfire light
@@ -106,9 +106,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 66 tutorial(s) of the ritual-sacred family studied · videos studied: 66
+Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
 
 Sources (2): https://en.wikipedia.org/wiki/Amis_harvest_festivals; https://www.wikidata.org/wiki/Q21041633

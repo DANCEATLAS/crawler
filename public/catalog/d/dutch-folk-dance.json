@@ -81,7 +81,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -93,43 +93,80 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "407aab2a7e2b9528",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "2_6QGyUj6wI",
+   "url": "https://www.youtube.com/watch?v=2_6QGyUj6wI",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor stage at night, public performance",
+    "dancers": "group of 10, mixed men and women",
+    "formation_and_space": "starts in a line, moves into couples, then a circle, then back to couples",
+    "posture": "upright torso, knees slightly bent, weight shifts with steps",
+    "footwork": "rhythmic stepping, including side-steps, kicks, and hops, generally on the beat",
+    "arms_and_hands": "arms held at sides, on hips, or linked with partners; some hand-holding in circle",
+    "hips_and_torso": "mostly still, with some rotation during turns",
+    "partnering": "couples hold each other, lead and follow in turns and spins",
+    "levels_jumps_turns": "includes jumps, spins, and turns",
+    "costume_and_props": "traditional folk attire: women in skirts, blouses, and white caps; men in trousers, shirts, vests, and caps",
+    "cannot_infer": "low resolution makes precise footwork details difficult to see",
+    "music_heard": {
+     "instruments": [
+      "accordion",
+      "flute"
+     ],
+     "vocals": "none",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "dancers in a line performing rhythmic side-steps with hands on hips"
+     },
+     {
+      "start_s": 50,
+      "end_s": 60,
+      "what": "couples spinning together in a close hold"
+     },
+     {
+      "start_s": 125,
+      "end_s": 135,
+      "what": "couples performing a quick turn and spin sequence"
+     },
+     {
+      "start_s": 220,
+      "end_s": 230,
+      "what": "dancers performing a jump while in a circle formation"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "48621b4cfbc974f3",
+ "updated": "2026-12-15"
 }

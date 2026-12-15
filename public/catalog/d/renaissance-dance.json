@@ -340,20 +340,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
@@ -363,12 +355,145 @@
   "via": {
    "posture": "performance",
    "arms": "performance",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "sound": "performance",
+   "lesson_plan": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "45PBlB-nrH4",
+   "url": "https://www.youtube.com/watch?v=45PBlB-nrH4",
+   "title": "How to Dance Through Time: The Majesty of Renaissance Dance | Dancetime",
+   "channel": "DancetimePublication",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "spezzato-spezzato-step-step-destice",
+   "parts": [
+    {
+     "t": "0:02",
+     "seconds": 2,
+     "segment": "context",
+     "note": "Introduction to 16th-century dance history and social significance."
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "Step-by-step instruction for the Riverenza bow."
+    },
+    {
+     "t": "1:12",
+     "seconds": 72,
+     "segment": "other",
+     "note": "Instruction on the etiquette of the kiss gesture."
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "breakdown",
+     "note": "Demonstration of Galliard steps."
+    },
+    {
+     "t": "1:42",
+     "seconds": 102,
+     "segment": "breakdown",
+     "note": "Demonstration of Saltarello steps."
+    },
+    {
+     "t": "1:57",
+     "seconds": 117,
+     "segment": "full_demo",
+     "note": "Performance of Nido d'Amore with music and costume."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Riverenza",
+     "description": "A formal bow involving stepping forward and back, bending knees, and closing feet."
+    },
+    {
+     "name": "Galliard",
+     "description": "A dance characterized by virtuosic jumps."
+    },
+    {
+     "name": "Saltarello",
+     "counts": "spezzato-spezzato-step-step-destice",
+     "description": "A lively dance step sequence."
+    }
+   ],
+   "cues": [
+    "left foot forward",
+    "left foot back",
+    "bend both of your knees",
+    "straightening putting both feet together"
+   ],
+   "teacher_style": "The teacher provides historical context and demonstrates specific steps with a partner. The presentation is formal, focusing on the etiquette and technique of Renaissance court dance.",
+   "distinctive_method": "The teacher integrates historical etiquette and gesture instruction alongside the physical dance steps.",
+   "what_works": [
+    "Clear visual demonstrations of the steps",
+    "Historical context helps understand the purpose of the movements"
+   ],
+   "what_hinders": [
+    "Lack of slow-motion breakdowns for complex steps",
+    "No verbal counting for the rhythm of the steps"
+   ],
+   "evidence": [
+    {
+     "start_s": 1,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher uses historical illustrations to introduce the dance style.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 101,
+     "end_s": 112,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a bow by stepping forward, back, and bending knees.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 125,
+     "end_s": 135,
+     "topic": "movement",
+     "observation": "The male dancer performs a jump as part of the Galliard.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 148,
+     "end_s": 156,
+     "topic": "movement",
+     "observation": "The couple performs a sequence of steps while holding hands.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 215,
+     "topic": "movement",
+     "observation": "The couple performs a choreographed dance in period costumes.",
+     "viewpoint": "front",
+     "cannot_infer": "unknown",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "5Bbl5wt9jmM",
    "url": "https://www.youtube.com/watch?v=5Bbl5wt9jmM",
@@ -505,6 +630,6 @@
   "polished": false,
   "file": "episodes/renaissance-dance.json"
  },
- "fingerprint": "85ee65bea8eada1f",
- "updated": "2026-11-24"
+ "fingerprint": "22e65b3ba648ad63",
+ "updated": "2026-12-15"
 }

@@ -2,7 +2,7 @@
  "slug": "bitti-harey",
  "name": "Bitti Harey",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:06Z",
+ "built_at": "2026-12-15T05:37:37Z",
  "researched_at": "2026-11-15T17:29:55Z",
  "qc_score": 8.55,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Bitti Harey. Contemporary."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (F9VRBN6jEfQ)",
      "Title card: Bitti Harey · Niger · Contemporary"
     ],
     "music": "theme (30 s)"
@@ -101,7 +101,7 @@
     "duration_s": 75,
     "narration": [],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (F9VRBN6jEfQ)",
      "Signature moves — MISSING"
     ],
     "music": "diegetic (the video's own sound), underscore under narration",
@@ -687,7 +687,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "F9VRBN6jEfQ",
+   "checked_by_vision_model": true,
+   "title": "Bitti Harey"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -742,8 +746,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -752,18 +756,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -782,7 +786,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -803,6 +806,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "b7ce40289c3b1a2ea627949f79e78234178acaabaec227fe8c70ff978be81856",
- "hero_checked": null
+ "input_fingerprint": "06d2bf3d53ea760eb84643aebc89e7a4259f5000560d82f274f78e2e2f7432ea",
+ "hero_checked": "pass"
 }

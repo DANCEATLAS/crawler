@@ -337,32 +337,79 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 12,
+  "have": 14,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "xvUgmdTUkcc",
+   "url": "https://www.youtube.com/watch?v=xvUgmdTUkcc",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "indoor banquet hall or community center with wooden floor, dining tables with white tablecloths, mirrors on the wall, and an audience seated on chairs and on the floor",
+    "dancers": "one young boy dancing solo for most of the video, joined briefly by an older male dancer",
+    "formation_and_space": "solo dancer moving across the center of the wooden dance floor in front of the seated audience",
+    "posture": "upright torso, erect posture, with slight bends and turns of the upper body",
+    "footwork": "small steps, alternating heel-toe or flat steps, walking turns, and brief kicks while keeping balance",
+    "arms_and_hands": "arms holding, swinging, and looping round wooden sieves (tatsia) in continuous circular and figure-eight motions around the head, torso, and under armpits",
+    "hips_and_torso": "minimal hip movement, torso remains relatively stable while leaning slightly to accommodate arm circles",
+    "partnering": "none",
+    "levels_jumps_turns": "standing throughout most of the dance, dropping to one knee briefly while spinning the sieve near the floor",
+    "costume_and_props": "young boy wears a white collared shirt, dark vest, dark trousers, and dark shoes; holding a round wooden sieve (tatsia) containing a plastic glass of liquid",
+    "cannot_infer": "exact footwork details are obscured by camera angles and distance; weight transfer mechanics cannot be verified from the low-resolution video framing",
+    "music_heard": {
+     "instruments": [
+      "string instrument resembling guitar or lute",
+      "percussion"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 12,
+      "end_s": 16,
+      "what": "spinning the wooden sieve in a vertical loop overhead and around the body with one hand"
+     },
+     {
+      "start_s": 105,
+      "end_s": 110,
+      "what": "sweeping the sieve in a low horizontal circle close to the floor while leaning the torso forward"
+     },
+     {
+      "start_s": 132,
+      "end_s": 138,
+      "what": "kneeling on one knee while continuously spinning the sieve around the body"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/tatsia.json"
  },
- "fingerprint": "611d7e600c9aa2ad",
- "updated": "2026-12-14"
+ "fingerprint": "cb930d8839cb3cfb",
+ "updated": "2026-12-15"
 }

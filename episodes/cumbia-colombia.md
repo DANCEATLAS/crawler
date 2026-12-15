@@ -1,8 +1,8 @@
 # Cumbia (Colombia) — episode pack
 
-*Status: draft · built 2026-12-11 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video
+**Gaps** (handed to the research queue): a verified recording to listen to
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic coastal Colombian folklorist who balances crisp historical knowledge with warmth and rhythmic precision.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Flames in the River Night: The Story of Colombian Cumbia
 NARRATION: This is Cumbia (Colombia). 17th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (HN1PHJE1ZFE)
 ON SCREEN: Title card: Cumbia (Colombia) · Colombia · 17th century to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: When examining how it is danced, cumbia functions as an open courtshi
 NARRATION: The woman holds a bundle of lit candles in her right hand to maintain personal distance and guide the trajectory, using her left hand to raise and sway the hem of her broad skirt.
 NARRATION: The man dances around her in fluid counter-clockwise arcs, performing courtship gestures with his sombrero vueltiao by fanning her or attempting to place the hat upon her head.
 NARRATION: Watch for Candle defense, Sombrero conquest.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (HN1PHJE1ZFE)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Couples progress counter-clockwise in a circular pathway around central musicians.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -332,7 +332,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'HN1PHJE1ZFE', 'checked_by_vision_model': True, 'title': 'Cumbia'}
 Images: 6 licensed — No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain (Public domain); No machine-readable author provided. Joseacuario assumed (based on copyright claims). / Wikimedia Commons / Public domain (Public domain); Inuyasha iqq / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Luis Pérez / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Luis Pérez / Wikimedia Commons / CC BY 2.0 (CC BY 2.0)
 Footage: Folclórico Pacífico — https://archive.org/details/alcaldia-de-barranquilla-cumbia-2015; Marzo 2025: Empresarios Mexicanos, Danza Mexica y Carnaval de Barranquilla — https://archive.org/details/pcampa-Marzo_2025_-_Empresarios_Mexicanos_Danza_Mexica_y_Carnaval_de_Barranquilla
 Motifs: Flickering candlelight against white cotton shirts, Swirling red and white polleras skirts in motion, Close-ups of fingers covering holes on bamboo flauta de millo, Hands striking animal hide drumheads

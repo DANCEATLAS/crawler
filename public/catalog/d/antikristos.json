@@ -81,7 +81,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 8,
   "of": 15,
   "missing": [
    {
@@ -101,26 +101,6 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
@@ -129,15 +109,71 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "7b7b67d4afabc972",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "CEe1gCZIh90",
+   "url": "https://www.youtube.com/watch?v=CEe1gCZIh90",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor public festival, likely a Greek festival, with a stage and audience",
+    "dancers": "group of men and women, mixed, dancing in couples",
+    "formation_and_space": "couples facing each other, moving in a line or circle formation",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, including side-to-side steps, kicks, and turns, generally on the beat",
+    "arms_and_hands": "arms held out to the sides, sometimes raised, or holding hands with partner",
+    "hips_and_torso": "minimal hip movement, torso remains relatively stable",
+    "partnering": "couples face each other, sometimes holding hands or moving independently while maintaining proximity",
+    "levels_jumps_turns": "some jumps, turns, and occasional kneeling",
+    "costume_and_props": "traditional Greek costumes, including fustanella for men and various dresses for women",
+    "cannot_infer": "exact footwork details due to camera distance and low resolution",
+    "music_heard": {
+     "instruments": [
+      "clarinet",
+      "bouzouki",
+      "percussion"
+     ],
+     "vocals": "solo",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 1,
+      "end_s": 10,
+      "what": "men in a line performing synchronized side-to-side steps with kicks"
+     },
+     {
+      "start_s": 130,
+      "end_s": 135,
+      "what": "dancers kneeling in a line while others continue to dance around them"
+     },
+     {
+      "start_s": 208,
+      "end_s": 215,
+      "what": "couples holding hands and raising them above their heads while turning"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "213d621047a42667",
+ "updated": "2026-12-15"
 }

@@ -334,31 +334,157 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "sound": "performance",
-   "study_video": "performance"
+   "mistakes": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "kv5gS3ZF0rM",
+   "url": "https://www.youtube.com/watch?v=kv5gS3ZF0rM",
+   "title": "How to Jerk in 2022 | Dance Tutorial",
+   "channel": "Lord Hec",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "and-1-and-2",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Teacher introduces the tutorial with dancing and greeting."
+    },
+    {
+     "t": "0:18",
+     "seconds": 18,
+     "segment": "context",
+     "note": "Teacher explains the dance consists of three moves."
+    },
+    {
+     "t": "0:21",
+     "seconds": 21,
+     "segment": "breakdown",
+     "note": "Teacher breaks down the first move called the reject."
+    },
+    {
+     "t": "1:21",
+     "seconds": 81,
+     "segment": "breakdown",
+     "note": "Teacher demonstrates the reject from the back view."
+    },
+    {
+     "t": "4:35",
+     "seconds": 275,
+     "segment": "breakdown",
+     "note": "Teacher introduces and breaks down the second move called the little hay."
+    },
+    {
+     "t": "7:23",
+     "seconds": 443,
+     "segment": "breakdown",
+     "note": "Teacher introduces and breaks down the third move called the pin drop or knee drop."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Reject",
+     "counts": "and-1",
+     "description": "Lift left leg on and, kick and switch legs."
+    },
+    {
+     "name": "Little Hay",
+     "counts": "1-2-3-4",
+     "description": "Low motion shifting weight back and forth opening and closing legs."
+    },
+    {
+     "name": "Pin Drop / Knee Drop",
+     "counts": "1",
+     "description": "Place right foot behind the knee without dropping directly onto the knee."
+    }
+   ],
+   "cues": [
+    "Left leg comes up on and",
+    "Right foot is kicking up",
+    "Push it back",
+    "Open and close"
+   ],
+   "images": [
+    "like a science",
+    "like rocking science"
+   ],
+   "common_mistakes": [
+    "Literally drop on your knees"
+   ],
+   "safety": [
+    "Do not literally drop on your knees"
+   ],
+   "teacher_style": "The instructor uses an energetic, casual, and humorous teaching persona, breaking down steps into counts while encouraging viewers. He demonstrates moves multiple times from different angles with verbal pep talks and self-deprecation.",
+   "distinctive_method": "Combining high-energy performance moments with frequent comedic banter and meta-commentary about teaching.",
+   "what_works": [
+    "Breaking down steps into slow counts",
+    "Showing both front and back views"
+   ],
+   "what_hinders": [
+    "Frequent comedic interruptions and digressions"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 5,
+     "topic": "movement",
+     "observation": "Teacher dances across the floor performing energetic footwork and arm swings.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact foot placement due to fast movement",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 22,
+     "end_s": 28,
+     "topic": "teaching",
+     "observation": "Teacher demonstrates the reject step slowly with counts, bending knees and lifting legs.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 121,
+     "end_s": 126,
+     "topic": "movement",
+     "observation": "Teacher turns around to demonstrate the same step from the back.",
+     "viewpoint": "back, unmirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 440,
+     "end_s": 445,
+     "topic": "movement",
+     "observation": "Teacher demonstrates the little hay low motion step.",
+     "viewpoint": "front, mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "TZdvihA7Y1A",
@@ -399,11 +525,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/the-jerk.json"
  },
- "fingerprint": "952a834e3c23edfc",
- "updated": "2026-12-05"
+ "fingerprint": "521e834cbf4f11a5",
+ "updated": "2026-12-15"
 }

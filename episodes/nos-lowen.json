@@ -2,7 +2,7 @@
  "slug": "nos-lowen",
  "name": "Nos Lowen",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-11-22T17:38:58Z",
  "qc_score": 9.7,
  "status": "draft",
@@ -66,7 +66,7 @@
      "This is Nos Lowen. 1990s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (-EngqH3s4XY)",
      "Title card: Nos Lowen · United Kingdom · 1990s"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Snake dance, Furry dance."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (-EngqH3s4XY)",
      "Captions name each signature move as it appears",
      "Formation: Open winding chains and lines (snake dances, furry dances) travelling through the hall"
     ],
@@ -710,7 +710,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "-EngqH3s4XY",
+   "checked_by_vision_model": true,
+   "title": "Klub Nos Lowen Ros Vean with Jackson's Claret"
+  },
   "wardrobe": {
    "policy": "neutral dress: the sources do not describe the costume yet",
    "dress_the_narrator": false,
@@ -746,8 +750,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -756,18 +760,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -787,7 +791,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "posture, arms and hands",
@@ -803,6 +806,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "59964bcb39bf61ec1612ff5327c7f03fde5433f93931744b4c345ebf863ca23e",
- "hero_checked": null
+ "input_fingerprint": "6ae9103bcd153aa8f5cb1c06be457ef97e93fc6f8bdb05f287f12105534c6314",
+ "hero_checked": "pass"
 }

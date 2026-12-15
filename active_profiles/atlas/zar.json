@@ -1,13 +1,78 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "May hold ritual objects like canes or swords; otherwise fluid",
+      "difficulty": "advanced",
+      "footwork": "Rhythmic stepping or shuffling in a circle; not highly codified",
+      "formation_and_space": "Circular formation around a central point (table or altar)",
+      "hips_and_torso": "Heavy emphasis on torso swaying and hip-shaking to rattle the manjur belt",
+      "levels_and_jumps": "Primarily ground-level; culminates in collapse (svenimento)",
+      "partnering": "None; individual response to spirits within a group setting",
+      "posture": "Starts seated or relaxed, moving to an upright but fluid stance during trance",
+      "signature_moves": [
+        {
+          "description": "Rapid side-to-side or circular movement of the head to induce trance",
+          "name": "Head-tossing"
+        },
+        {
+          "description": "Specific hip movements designed to create maximum sound from the hoof-belt",
+          "name": "Manjur-shaking"
+        }
+      ],
+      "tempo_feel": "Accelerating from meditative to frantic",
+      "what_to_avoid": "Avoid mimicking the trance state without ritual context; do not interrupt a dancer in trance."
+    },
+    "music_profile": {
+      "instruments": [
+        "Tanbūra (bowl lyre)",
+        "Manjur (goat-hoof belt)",
+        "Tabla",
+        "Nugāra (drum)"
+      ],
+      "meter": "Often 4/4 or 6/8 with heavy syncopation",
+      "mood_keywords": [
+        "Ecstatic",
+        "Healing",
+        "Intense",
+        "Rhythmic"
+      ],
+      "musical_form": "Repetitive cycles that increase in intensity and tempo",
+      "reference_recordings": [
+        {
+          "artist": "Ensemble Shanbehzadeh",
+          "title": "Zār"
+        }
+      ],
+      "rhythm_pattern": "Incalzante (pressing) and saccadé (jerky/staccato) rhythms",
+      "sound_description": "A driving, percussive soundscape dominated by the metallic-yet-earthy rattle of goat hooves and the hypnotic, melodic plucking of the tanbūra lyre.",
+      "tempo_bpm": "Starts slow, accelerating to high-speed trance tempos",
+      "vocal_style": "Incantations, Islamic praise chants, and call-and-response"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Seated rhythmic swaying of the upper body to the beat of the tanbūra",
+        "Standing and circling a central table or offering area",
+        "Rhythmic head-tossing (zikr-like movement) increasing in speed",
+        "Hip-shaking to activate the manjur belt",
+        "Ecstatic free movement leading to trance or collapse"
+      ],
+      "formation": "Circle around a central table or altar",
+      "level_notes": "Technique is secondary to spiritual response; beginners focus on the rhythmic swaying.",
+      "rhythm": "Accelerating polyrhythmic percussion"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "cb6a9782fd70f347b89d8c3c6b278bcd004e56d1d8bf17606271884113b85c29",
+  "fingerprint": "9e5c7532ae6d1b34b12d7e3639984880936248064c531b59174a4ae211f811fd",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +80,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic differences between the 'hot' Zar Nugara and the 'cool' Zar Bori? Evidence needed: https://en.wikipedia.org/wiki/Z%C4%81r"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +97,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: Are there accessible recordings of the specific hip movements used to activate the manjur belt? Evidence needed: https://it.wikipedia.org/wiki/Zaar"
     ]
   },
   "id": "atlas:zar",
@@ -45,8 +109,27 @@
   ],
   "music_options": [],
   "name": "Zar",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "fbd70c1e6ea926ac",
+      "next_evidence": "https://it.wikipedia.org/wiki/Zaar",
+      "question": "Are there accessible recordings of the specific hip movements used to activate the manjur belt?",
+      "source": "https://it.wikipedia.org/wiki/Zaar",
+      "status": "candidate_unreviewed",
+      "why_needed": "To accurately teach the signature percussive movement of the dance."
+    },
+    {
+      "domain": "research",
+      "id": "23704e1c7c7d20a8",
+      "next_evidence": "https://en.wikipedia.org/wiki/Z%C4%81r",
+      "question": "What are the specific rhythmic differences between the 'hot' Zar Nugara and the 'cool' Zar Bori?",
+      "source": "https://en.wikipedia.org/wiki/Z%C4%81r",
+      "status": "candidate_unreviewed",
+      "why_needed": "To distinguish between the variants in a musical profile for composers."
+    }
+  ],
+  "research_file": "research_results/zar.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +140,11 @@
   },
   "slug": "zar",
   "sources": [
-    "https://www.iranicaonline.org/articles/zar/",
-    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4801492/"
+    "https://en.wikipedia.org/wiki/Z%C4%81r",
+    "https://www.wikidata.org/wiki/Q3503028",
+    "https://fr.wikipedia.org/wiki/Zār",
+    "https://it.wikipedia.org/wiki/Zaar"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

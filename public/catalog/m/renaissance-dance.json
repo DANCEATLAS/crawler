@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 4,
+  "held": 1,
+  "one_witness": 3,
   "missing": 25
  },
  "a_first_piece_could_be_asked_for": false,
@@ -50,8 +50,14 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "Saltarello",
+     "counts": "spezzato-spezzato-step-step-destice",
+     "teacher": "DancetimePublication",
+     "lesson": "45PBlB-nrH4"
+    },
     {
      "step": "Galliard Basic",
      "counts": "1-2-3-4-5",
@@ -60,7 +66,8 @@
     }
    ],
    "witnesses": [
-    "the teacher Adventures In Dance, in a filmed lesson"
+    "the teacher Adventures In Dance, in a filmed lesson",
+    "the teacher DancetimePublication, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -117,6 +124,14 @@
     {
      "call": "curtsy and bow",
      "teachers": 1
+    },
+    {
+     "call": "left foot back",
+     "teachers": 1
+    },
+    {
+     "call": "left foot forward",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -145,5 +160,5 @@
   "the_tradition_is_named": "Italy, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-15"
 }

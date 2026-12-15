@@ -513,10 +513,120 @@
    "arms": "performance",
    "formation": "performance",
    "signature_moves": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "rhythm": "lesson",
+   "study_video": "lesson"
   }
  },
+ "lessons": [
+  {
+   "youtube_id": "nP-LUbKCJhw",
+   "url": "https://www.youtube.com/watch?v=nP-LUbKCJhw",
+   "title": "Обучение Грузинского танца-\"Казбегури\"/Gürcü rəqsi olan-\"Kazbeguri\" nin öyrədilməsi.#tutorial#dance#",
+   "channel": "_safarov_ali",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Azerbaijani",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Greeting and introduction"
+    },
+    {
+     "t": "0:19",
+     "seconds": 19,
+     "segment": "full_demo",
+     "note": "Demonstration of the routine"
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "breakdown",
+     "note": "Breakdown of the first part"
+    },
+    {
+     "t": "1:52",
+     "seconds": 112,
+     "segment": "breakdown",
+     "note": "Breakdown of the second part"
+    },
+    {
+     "t": "2:46",
+     "seconds": 166,
+     "segment": "breakdown",
+     "note": "Breakdown of the third part"
+    },
+    {
+     "t": "3:46",
+     "seconds": 226,
+     "segment": "breakdown",
+     "note": "Breakdown of the fourth part"
+    },
+    {
+     "t": "4:37",
+     "seconds": 277,
+     "segment": "full_demo",
+     "note": "Putting all four parts together"
+    },
+    {
+     "t": "5:37",
+     "seconds": 337,
+     "segment": "recap",
+     "note": "Closing remarks"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Kazbeguri basic element",
+     "counts": "1-2-3-4",
+     "description": "Four-part solo movement sequence"
+    }
+   ],
+   "cues": [
+    "1-2-3-4"
+   ],
+   "common_mistakes": [
+    "Yumşaq olmamalıdır",
+    "Əllər bu qaydada olmamalıdır"
+   ],
+   "teacher_style": "The instructor provides a structured demonstration and breakdown of traditional elements. He explains posture and hand positioning while guiding learners through repetitions.",
+   "distinctive_method": "Breaking down a four-part solo mountain dance sequence sequentially with verbal error corrections.",
+   "what_works": [
+    "Clear division into four parts",
+    "Demonstration before detailed explanation"
+   ],
+   "what_hinders": [
+    "Spoken explanations are brief"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "Teacher standing in studio welcoming viewers",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 54,
+     "end_s": 104,
+     "topic": "movement",
+     "observation": "Demonstrating the first part counting 1 to 4 with footwork and arm positions",
+     "viewpoint": "front",
+     "cannot_infer": "exact weight transfer details in fast footwork",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "Yr7ufAGsGEk",
@@ -578,6 +688,6 @@
   "polished": false,
   "file": "episodes/kazbeguri.json"
  },
- "fingerprint": "6fd9693a90d65e40",
- "updated": "2026-12-14"
+ "fingerprint": "e5eb2065e045d111",
+ "updated": "2026-12-15"
 }

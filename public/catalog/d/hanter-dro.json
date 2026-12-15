@@ -331,7 +331,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 13,
   "of": 15,
   "missing": [
    {
@@ -339,28 +339,64 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "study_video": "performance"
+  }
  },
+ "performances": [
+  {
+   "youtube_id": "3osWhCs27bI",
+   "url": "https://www.youtube.com/watch?v=3osWhCs27bI",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "a dance studio or hall with a wooden floor and wood-paneled walls",
+    "dancers": "a group of about 15 adults, mostly women, with one man",
+    "formation_and_space": "a closed circle, moving clockwise (to the left)",
+    "posture": "upright torso, knees slightly bent, weight shifting from foot to foot",
+    "footwork": "a sequence of steps to the left (clockwise) followed by a smaller step to the right (counter-clockwise), creating a net movement to the left; the steps are on the beat",
+    "arms_and_hands": "dancers hold hands in a circle, arms bent at the elbow, hands held at chest height; the arms move slightly in time with the steps but do not swing",
+    "hips_and_torso": "the torso remains relatively still, with some natural movement from the steps",
+    "partnering": "dancers are connected in a circle by holding hands",
+    "levels_jumps_turns": "no jumps, squats, or turns; the dance remains at a consistent level",
+    "costume_and_props": "casual clothing, including t-shirts, pants, and skirts; no specific props",
+    "cannot_infer": "the exact footwork is difficult to discern due to the camera distance and the dancers' clothing",
+    "music_heard": {
+     "instruments": [
+      "none"
+     ],
+     "vocals": "call and response",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 4,
+      "end_s": 8,
+      "what": "the dancers perform a series of steps to the left, followed by a step to the right, while holding hands in a circle"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 5,
+  "gaps": 4,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/hanter-dro.json"
  },
- "fingerprint": "bd73d73ff72aa229",
- "updated": "2026-12-14"
+ "fingerprint": "f6fa4b58b04aec9b",
+ "updated": "2026-12-15"
 }

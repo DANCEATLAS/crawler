@@ -1,0 +1,435 @@
+{
+ "slug": "rasa-lila",
+ "name": "Rasa lila",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:39Z",
+ "researched_at": "2026-12-15T03:59:34Z",
+ "qc_score": 9.35,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A senior Braj theatre master or Manipuri guru combining strict adherence to scripture with deep reverence for ritual performance.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Rasa lila",
+   "Raslila",
+   "Rasalila",
+   "Rasleela",
+   "Krishna Leela"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Rasa lila",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Night that Lasted Billions of Years",
+     "This is Rasa lila. 15th century CE to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Rasa lila · India · 15th century CE to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The origin of Rasa lila is rooted in the devotional Bhakti cult of the historical Braj region in Uttar Pradesh.",
+     "Textual descriptions trace back through the Bhagavata Purana and Gita Govinda, with dramatic roots identified in Bhasa's play Balacharitam, which documented the pastoral hallisaka dance accompanied by dindima drums.",
+     "The formal performance tradition in Vrindavan was founded in the early 15th century CE by Swami Sri Uddhavaghamanda Devacharya, a Nimbarka Sampradaya saint, at Vamshivata."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Rasa lila dramatises the spiritual narrative where Krishna plays his flute in the forest of Vrindavana, summoning the gopis and miraculously expanding a single night to the span of a kalpa (4.32 billion years) to dance with each maiden through Yogamaya.",
+     "In Vaishnava theology, this amorous play symbolizes the soul's pure devotion (Suddha-bhakti) and transcendence over lust.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: The Dancing Feet (https://archive.org/details/dli.MoI.films.098)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performances take place in the open air on circular stages, which are sometimes covered.",
+     "In the traditional Braj staging, young boys depict the central characters of Krishna, Radha, and the gopis, while adult males take on the supporting roles.",
+     "Dramatic enactment involves spoken dialogue, song, and stylized expressive physical movement (abhinaya).",
+     "Watch for Dandi striking, Abhinaya enactment."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Circular spatial path danced around central characters on circular outdoor stages"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment consists of folk songs, Braj Vani devotional poetry, and sacred singing.",
+     "Historically, early antecedents described in dramatic literature utilized the dindima drum, an ancient loud procession drum.",
+     "Listen for the dandi (sticks), dindima (historically).",
+     "The sonic atmosphere is defined by melodic devotional singing conveying Vaishnava poetry, punctuated by the sharp rhythmic clatter of wooden dandi sticks striking in unison. Chanted verses narrating the lilas of Krishna intertwine with vocal calls and traditional folk melodies across circular temple grounds."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "In the Braj tradition, theatrical costumes reflect the court culture of the Mughal era.",
+     "Settings are traditionally open-air circular arenas located in sanctified grounds such as Vamshivata in Vrindavan, temple courtyards, or dedicated performance mandapas.",
+     "In Assam, performances are held across monastic institutions known as satras."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures include dramatist Bhasa; Swami Sri Uddhavaghamanda Devacharya, who initiated the Vrindavan performance tradition; his guru Swami Sri Harivyasa Devacharya and Swami Shri Shribhatta; Mahaprabhu Shri Vallabhacharya and Vitthalanatha Gusaiji; King Bhagya Chandra, who established Manipuri Rasa Lila in 1779; and Kathak revivalist Uma Sharma, who revived Natwari Nritya in the 1960s.",
+     "The primary regional forms include the Braj folk theatre of Mathura and Vrindavan in Uttar Pradesh; the Pushtimarg tradition in Nathdwara; the classical Manipuri Rasa Lila; the Gaudiya Vaishnava Raas Utsava in Nadia, Santipur (Vanga Raas), and Nabadwip (Shakta Raas) in West Bengal; and the Raas Mahotsava celebrated in the satras of Assam, notably in Majuli, Nalbari, and Howly.",
+     "Tracing lineage from ancient ritual theatre and the hallisaka dance of cowherds, the Braj Raslila evolved through Nimbarka and Vallabhacharya lineages into a progenitor of classical Kathak (Natwari Nritya) in northern India and classical Manipuri dance in northeastern India."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Rasa lila is child of Kathak: Kathak evolved from the Raslila of Braj and was traditionally known as Natwari Nritya.",
+     "Rasa lila is variant of Manipuri: Manipuri classical dance incorporates a distinct regional Rasa Lila established by Bhagya Chandra in 1779.",
+     "Rasa lila is influence of Bharatanatyam: Rasa lila serves as a major narrative theme in classical Bharatanatyam repertoires.",
+     "Rasa lila is influence of Odissi: Episodes of Krishna's rasa with the gopis provide key thematic material for Odissi dance."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Rasa lila represents the highest realm of divine love (Suddha-bhakti) in Vaishnavism, portraying Krishna's spiritual dalliance with Radha and the gopis. In traditional communities, leading parts represent divine deities and require ritual sanctity (puja)."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step onto the sacred circular stages of Vrindavan and Manipur to uncover how an ancient forest myth evolved into India's most sublime sacred dance drama.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "dandi (sticks)",
+   "dindima (historically)"
+  ],
+  "vocal_style": "Devotional folk songs and Vani poetic chanting",
+  "musical_form": "Devotional theatrical score featuring narrative verses, dialogue songs, and rhythmic stick clacking",
+  "mood": [
+   "devotional",
+   "mystic",
+   "ecstatic",
+   "sacred",
+   "sweet"
+  ],
+  "sound_description": "The sonic atmosphere is defined by melodic devotional singing conveying Vaishnava poetry, punctuated by the sharp rhythmic clatter of wooden dandi sticks striking in unison. Chanted verses narrating the lilas of Krishna intertwine with vocal calls and traditional folk melodies across circular temple grounds.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Rasa lila (India). Instruments: dandi (sticks), dindima (historically). Vocal style: Devotional folk songs and Vani poetic chanting. Form: Devotional theatrical score featuring narrative verses, dialogue songs, and rhythmic stick clacking. Mood: devotional, mystic, ecstatic, sacred, sweet. It should sound like this: The sonic atmosphere is defined by melodic devotional singing conveying Vaishnava poetry, punctuated by the sharp rhythmic clatter of wooden dandi sticks striking in unison. Chanted verses narrating the lilas of Krishna intertwine with vocal calls and traditional folk melodies across circular temple grounds. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "In the Braj tradition, theatrical costumes reflect the court culture of the Mughal era. Settings are traditionally open-air circular arenas located in sanctified grounds such as Vamshivata in Vrindavan, temple courtyards, or dedicated performance mandapas. In Assam, performances are held across monastic institutions known as satras.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AVishnu.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ARasa_Lila_in_Manipuri_dance_style.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ASri_Mariamman_Temple_Singapore_2_amk.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Vishnu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Vishnu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Unknown authorUnknown author / Wikimedia Commons / Public domain",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVishnu.jpg",
+    "description": "Closeup of Vishnu, seated in the lotus position on a lotus. From depiction of the poet Jayadeva bowing to Vishnu, Gouache on paper \nPahari,  \n\nThe very picture of devotion, bare-bodied, head bowed, legs crossed and hands folded, Jayadeva stands at left, with the implements of worship placed before the lotus-seat of Vishnu who sits there, blessing the poet."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Rasa_Lila_in_Manipuri_dance_style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Rasa_Lila_in_Manipuri_dance_style.jpg/1280px-Rasa_Lila_in_Manipuri_dance_style.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "https://www.flickr.com/photos/matsukin/ / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARasa_Lila_in_Manipuri_dance_style.jpg",
+    "description": "Rasa Lila in Manipuri dance style."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sri_Mariamman_Temple_Singapore_2_amk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Sri_Mariamman_Temple_Singapore_2_amk.jpg/1280px-Sri_Mariamman_Temple_Singapore_2_amk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "AngMoKio / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASri_Mariamman_Temple_Singapore_2_amk.jpg",
+    "description": "Krishna's statue at the Sri Mariamman Temple, Singapore."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Nagaon_Raasleela_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Nagaon_Raasleela_9.jpg/1280px-Nagaon_Raasleela_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Digantatalukdar / Wikimedia Commons / CC BY 4.0",
+    "license": "CC BY 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANagaon_Raasleela_9.jpg",
+    "description": "Krishna and Radha and other gopis during the celebration of Rashlila in Nagaon, Assam."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Nagaon_Raasleela_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Nagaon_Raasleela_6.jpg/1280px-Nagaon_Raasleela_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Digantatalukdar / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ANagaon_Raasleela_6.jpg",
+    "description": "Raslila celebration in Assam."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Rasalila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Rasalila.jpg/1280px-Rasalila.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rajtatra / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ARasalila.jpg",
+    "description": "rasalila"
+   }
+  ],
+  "footage": [
+   {
+    "title": "The Dancing Feet",
+    "url": "https://archive.org/details/dli.MoI.films.098",
+    "year": 1962,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Ballet on Mahabharata, Ramayana and Raslila and Sitar recital",
+    "url": "https://archive.org/details/dni.ncaa.ICCR-130-VHS",
+    "year": null,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Glimpses of Rasalila by Vraja-Vrindavan Artists",
+    "url": "https://archive.org/details/dni.ncaa.IGNCA-1749-VHS",
+    "year": 1994,
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Circular earthen performance arenas surrounded by lit oil lamps",
+   "Ornate Mughal-inspired crowns and silk attire worn by young actors",
+   "Wooden dandi sticks meeting in mid-air in geometric circles",
+   "Flowing waters of the Yamuna River at twilight"
+  ],
+  "costume_notes": "In the Braj tradition, theatrical costumes reflect the court culture of the Mughal era. Settings are traditionally open-air circular arenas located in sanctified grounds such as Vamshivata in Vrindavan, temple courtyards, or dedicated performance mandapas. In Assam, performances are held across monastic institutions known as satras.",
+  "setting_notes": "Rasa lila dramatises the spiritual narrative where Krishna plays his flute in the forest of Vrindavana, summoning the gopis and miraculously expanding a single night to the span of a kalpa (4.32 billion years) to dance with each maiden through Yogamaya. In Vaishnava theology, this amorous play symbolizes the soul's pure devotion (Suddha-bhakti) and transcendence over lust. Key performance occasions include Krishna Janmashtami, the spring festival of Holi, the Raas Utsava in Bengal, and the annual Raas Mahotsava in Assam during late November or early December.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "70 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 70,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Raslila",
+  "https://www.wikidata.org/wiki/Q2121790",
+  "https://de.wikipedia.org/wiki/Ras_lila"
+ ],
+ "claims_verified": 10,
+ "claims": 11,
+ "polished": false,
+ "input_fingerprint": "bbe6ef1bf0c48713651f16af2c0c9781827c899767bbbfe3d80dc4ea842ed04c",
+ "hero_checked": null
+}

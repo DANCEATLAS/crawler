@@ -2,7 +2,7 @@
  "slug": "macarena-dance",
  "name": "Macarena (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-12T04:21:09Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-12-08T22:00:14Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Macarena (dance). 1990s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (1HaXZ4rMB2U)",
      "Title card: Macarena (dance) · Spain · 1990s"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for Arm Extension and Flip, Quarter-Turn Hop."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (1HaXZ4rMB2U)",
      "Captions name each signature move as it appears",
      "Formation: Individual dancers arranged in grid lines facing a common wall, executing quarter turns to face all four directions sequentially."
     ],
@@ -717,7 +717,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "1HaXZ4rMB2U",
+   "checked_by_vision_model": true,
+   "title": "Macarena line dance"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -840,7 +844,6 @@
   ]
  },
  "gaps": [
-  "a hero video",
   "licensed images (3 needed)",
   "two or more connections"
  ],
@@ -855,6 +858,6 @@
  "claims_verified": 7,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "f36db2579f1b206bfc4af22ec65ce774d5df093b2323eb93c1f92ef1f43ba93f",
- "hero_checked": null
+ "input_fingerprint": "1c8a36171fb8570c147869e562eeb6a9d78533e0f5c0cff3624e48fead1e6626",
+ "hero_checked": "pass"
 }

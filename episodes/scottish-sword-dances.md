@@ -1,8 +1,8 @@
 # Scottish sword dances — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A certified Highland dance judge
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Legend claims the dance originated when Noah, intoxicated on fermented wine, crossed two vines and danced above them while his piper, Gillidh Callum, played, creating the ancestor of the modern Gille Chaluim.
 NARRATION: This is Scottish sword dances. 15th century to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (m5TzrJuLZ8M)
 ON SCREEN: Title card: Scottish sword dances · Scotland · 15th century to present
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ NARRATION: The dancer performs a series of steps around two crossed swords.
 NARRATION: The dancer must remain upright, moving through the four quadrants without touching the blades.
 NARRATION: Steps include 'Addressing the Swords', 'Open Pas de Basque', and 'Toe and Heel'.
 NARRATION: Watch for Gille Chaluim Step.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (m5TzrJuLZ8M)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo dancer moving counter-clockwise around crossed swords
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -301,7 +301,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Historically, dancers wore Highland dress, sometimes with bells on their legs. Modern competitive dancers wear formal Highland attire, including kilts and ghillies (soft shoes).
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'm5TzrJuLZ8M', 'checked_by_vision_model': True, 'title': 'Scottish Sword Dance competition at the world famous Braemar Gathering Highland Games in Scotland'}
 Images: 5 licensed — After Johan Baptista van Uther / Wikimedia Commons / Public domain (Public domain); John Benjamin Stone / Wikimedia Commons / Public domain (Public domain); Iphigenia Wang / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Iphigenia Wang / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); David Cunliffe / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Crossed broadswords, Highland kilt, Bagpiper in motion
@@ -311,9 +311,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (3): https://en.wikipedia.org/wiki/Scottish_sword_dances; https://www.wikidata.org/wiki/Q117663; https://de.wikipedia.org/wiki/Gillie_Callum

@@ -1,0 +1,146 @@
+{
+ "youtube_id": "2kY-fu0j0Ek",
+ "slug": "gamelan-joged-bumbung",
+ "dance": "gamelan joged bumbung",
+ "title": "Tutorial Tabuh Joged Bumbung | Rindik Bali",
+ "channel": "Restu Pinatih",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-15T05:04:20Z",
+ "url": "https://www.youtube.com/watch?v=2kY-fu0j0Ek",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher demonstrates the musical patterns of the Joged Bumbung on a bamboo rindik instrument. He uses a top-down view to clearly show the mallet placement and interlocking rhythms.",
+  "language": "Indonesian",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:12",
+    "segment": "full_demo",
+    "note": "The teacher plays the full Joged Bumbung composition on the rindik."
+   },
+   {
+    "t": "1:11",
+    "segment": "breakdown",
+    "note": "Slow demonstration of the main melodic phrase."
+   },
+   {
+    "t": "2:55",
+    "segment": "slow_practice",
+    "note": "Slow repetition of the interlocking patterns."
+   },
+   {
+    "t": "3:34",
+    "segment": "breakdown",
+    "note": "Detailed breakdown of the transition and ending sequence."
+   },
+   {
+    "t": "5:21",
+    "segment": "follow_along",
+    "note": "The teacher plays the piece at a moderate tempo for students to follow."
+   }
+  ],
+  "counting_scheme": "1-2-3-4",
+  "cues": [
+   "Tabuh Joged Bumbung",
+   "Rindik Bali",
+   "Pelan-pelan"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "overhead"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": 4
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Main Melody",
+    "counts": "1-2-3-4",
+    "description": "The primary melodic line played with the right hand while the left hand provides the bass."
+   },
+   {
+    "name": "Interlocking Pattern",
+    "counts": "1-2-3-4",
+    "description": "Rapid alternating strikes between the two mallets to create a continuous rhythmic texture."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The overhead camera angle provides a clear view of which bamboo tubes are being struck.",
+    "The slow-motion segments help in understanding the complex interlocking rhythms."
+   ],
+   "what_hinders": [
+    "Lack of verbal explanation for the specific musical theory or tuning used."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:08",
+    "text": "Joged Bumbung"
+   },
+   {
+    "t": "0:12",
+    "text": "Tutorial Tabuh Joged Bumbung"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 12,
+    "end_s": 60,
+    "topic": "movement",
+    "observation": "The teacher plays a bamboo xylophone with two mallets, using a top-down view.",
+    "viewpoint": "overhead",
+    "cannot_infer": "exact tuning of each bamboo tube",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 71,
+    "end_s": 120,
+    "topic": "teaching",
+    "observation": "The teacher repeats a specific melodic phrase at a slower tempo.",
+    "viewpoint": "overhead",
+    "cannot_infer": "none",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The use of a fixed overhead camera angle specifically designed to show the spatial relationship between the mallets and the bamboo keys."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-15T05:12:58Z",
+  "window": {
+   "start_s": 51,
+   "end_s": 531,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The video shows a continuous demonstration of playing the Rindik, a Balinese musical instrument, with no breakdown of steps.",
+    "cannot_tell": "The video is a musical tutorial, not a dance tutorial, so there are no dance steps to report.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

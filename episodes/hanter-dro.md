@@ -1,8 +1,8 @@
 # Hanter Dro — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage; teaching steps written out
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A knowledgeable fest-noz practitioner.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Half-Turn: Unlocking the Hanter Dro
 NARRATION: This is Hanter Dro. Traditional (revived 20th c.).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (3osWhCs27bI)
 ON SCREEN: Title card: Hanter Dro · France · Traditional (revived 20th c.)
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Dancers form a chain, standing side-by-side with a 'gavotte' arm hold
 NARRATION: The movement is a 'feet dance' with no arm swinging.
 NARRATION: The basic step is a Branle double to the left followed by a Branle simple to the right.
 NARRATION: Watch for Branle double, Branle simple.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (3osWhCs27bI)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Chain moving to the left.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -317,7 +317,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed in modern fest-noz settings. Historically, it was a social dance of the Pays Vannetais. No specific costume is required for modern participation.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '3osWhCs27bI', 'checked_by_vision_model': True, 'title': 'Danse bretonne : Hanter dro à la mode de Rhuys mené au chant (Dans le jardin de mon père) en 2025'}
 Images: 3 licensed — Man vyi / Wikimedia Commons / Public domain (Public domain); Unuaiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Unuaiga / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Close-ups of feet on wooden floors., Wide shots of a chain of dancers., The gavotte arm hold.
@@ -327,9 +327,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (4): https://en.wikipedia.org/wiki/Balfolk; https://www.wikidata.org/wiki/Q847080; https://fr.wikipedia.org/wiki/Hanter-dro; https://de.wikipedia.org/wiki/Hanter-dro

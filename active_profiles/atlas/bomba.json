@@ -1,13 +1,117 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Heavy rum barrels",
+          "Complex 6/8 Yubá rhythms"
+        ],
+        "counts": "Simple 1-2 counts.",
+        "duration_minutes": "15",
+        "game_version": "Mirror Game: One child is the 'drum' and must clap when the 'dancer' stomps."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid-fire Seis Corrido",
+          "Deep knee bends during piquetes",
+          "Spinning"
+        ],
+        "counts": "Standard 1-2-3-4 walking counts.",
+        "seated_version": "Focus on 'piquetes' using hand claps or lap taps to cue a drummer.",
+        "standing_version": "Slow Sicá walking steps with a chair for balance during the 'saludo'.",
+        "tempo_and_range": "Use the Belén rhythm (slowest) to reduce cardiovascular strain."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "The 'Piquete' must have elegance, firmness, and shape.",
+          "source": "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Executing a 'Piquete' that is markable by the drummer.",
+          "source": "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Physical fitness for high-intensity rhythmic challenges.",
+          "source": "https://pt.wikipedia.org/wiki/Bomba_(gênero_musical)"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "A circle (sobera'o) where dancers take turns challenging the lead drummer.",
+          "source": "https://es.wikipedia.org/wiki/Bomba_(música)"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Women use hands to hold and manipulate the skirt/petticoat; men use body gestures.",
+      "difficulty": "advanced",
+      "footwork": "Improvised 'piquetes' ranging from walking steps to rapid-fire strikes.",
+      "formation_and_space": "Soloist in the center of a circle (sobera'o).",
+      "hips_and_torso": "Used to signal accents to the drummer; movement is grounded.",
+      "levels_and_jumps": "Mostly low to medium levels; jumps are rare but can be part of improvised piquetes.",
+      "partnering": "Primarily solo challenge to the drummer; Cuembé variant can be danced in pairs.",
+      "posture": "Erect but flexible; elegance and firmness (elegancia y firmeza).",
+      "signature_moves": [
+        {
+          "description": "An improvised rhythmic gesture or step intended to be 'marked' by the drummer.",
+          "name": "Piquete"
+        },
+        {
+          "description": "The drummer's immediate rhythmic response to the dancer's move.",
+          "name": "Repique"
+        }
+      ],
+      "tempo_feel": "The dancer controls the tempo, often accelerating to a peak.",
+      "what_to_avoid": "Avoid lifting the skirt above the chest or letting it touch the floor; do not ignore the drummer's response."
+    },
+    "music_profile": {
+      "instruments": [
+        "Barril Primo (Subidor)",
+        "Barril Buleador (Seguidor)",
+        "Cuás",
+        "Maraca"
+      ],
+      "meter": "2/4, 4/4, or 6/8",
+      "mood_keywords": [
+        "defiant",
+        "communal",
+        "energetic",
+        "rhythmic"
+      ],
+      "musical_form": "Verse-chorus alternation with improvised lyrics.",
+      "reference_recordings": [
+        {
+          "artist": "Hermanos Emmanueli Náter",
+          "title": "Bombazos"
+        }
+      ],
+      "rhythm_pattern": "3-3-2 (Sicá) or compound 6/8 (Yubá)",
+      "sound_description": "A dense percussion-driven sound characterized by the sharp, high-pitched 'repique' of the lead drum mimicking a dancer's feet, over a steady, deep thumping of support drums and the clicking of wooden sticks.",
+      "tempo_bpm": "70-160",
+      "vocal_style": "Antiphonal call-and-response; lead singer (cantador) improvises verses."
+    },
+    "teaching": {
+      "basic_steps": [
+        "Paseo: Strolling around the circle to mark territory and space.",
+        "Saludo: Bowing or greeting the Primo barrel (lead drum).",
+        "Piquetes: Executing improvised steps with elegance and firmness.",
+        "Subir ritmo: Gradually increasing the speed and complexity of steps to challenge the drummer.",
+        "Despedida: Bowing to the drum to signal the end of the turn."
+      ],
+      "formation": "Solo dancer within a circle (sobera'o) of musicians and spectators.",
+      "level_notes": "Beginners start with the Sicá rhythm, focusing on the basic 'walking' step before attempting improvised piquetes.",
+      "rhythm": "Varies by style; Sicá is 2/4 or 4/4, Yubá is 6/8."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "45293b2fd2649a46216e51f4526bb00a4e29a38a7c95aba688fa885e92f6abd0",
+  "fingerprint": "524735a16151fc1ea5d4c8121907ab51692a1484c414498c97ec6253f17bdfa0",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +119,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "Investigate: What are the specific footwork patterns for the 'Yubá Sencillo' vs 'Yubá Doble'? Evidence needed: https://es.wikipedia.org/wiki/Bomba_(música)"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +135,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: How do the hand positions of the drummer change between the 'sones' of the south and 'seises' of the north? Evidence needed: https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)"
     ]
   },
   "id": "atlas:bomba",
@@ -45,8 +147,27 @@
   ],
   "music_options": [],
   "name": "Bomba",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "7648430865b6945a",
+      "next_evidence": "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)",
+      "question": "How do the hand positions of the drummer change between the 'sones' of the south and 'seises' of the north?",
+      "source": "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source mentions sub-variations are characterized by hand position, which is vital for accurate drumming instruction."
+    },
+    {
+      "domain": "research",
+      "id": "aa97fdfca4f2e807",
+      "next_evidence": "https://es.wikipedia.org/wiki/Bomba_(música)",
+      "question": "What are the specific footwork patterns for the 'Yubá Sencillo' vs 'Yubá Doble'?",
+      "source": "https://es.wikipedia.org/wiki/Bomba_(música)",
+      "status": "candidate_unreviewed",
+      "why_needed": "The source identifies these as basic steps but does not describe the mechanics."
+    }
+  ],
+  "research_file": "research_results/bomba.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,7 +179,12 @@
   "slug": "bomba",
   "sources": [
     "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)",
-    "Source: Bomba (Puerto Rico) on Wikipedia, CC BY-SA 4.0. Read: https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)"
+    "https://www.wikidata.org/wiki/Q2278063",
+    "https://es.wikipedia.org/wiki/Bomba_(música)",
+    "https://fr.wikipedia.org/wiki/Bomba",
+    "https://pt.wikipedia.org/wiki/Bomba_(gênero_musical)",
+    "https://it.wikipedia.org/wiki/Bomba_(musica)",
+    "https://archive.org/details/Pokemon_Revista_27"
   ],
   "state": "researching",
   "video_evidence": [

@@ -115,10 +115,116 @@
    }
   ]
  },
- "hear": [],
+ "hear": [
+  {
+   "title": "Lambada",
+   "artist": "Kaoma",
+   "named_in_sources": true,
+   "named_by": "the open catalogues, under the style",
+   "two_sources": true,
+   "links": {
+    "spotify": "https://open.spotify.com/search/Kaoma%20Lambada",
+    "apple_music": "https://music.apple.com/search?term=Kaoma%20Lambada",
+    "youtube_music": "https://music.youtube.com/search?q=Kaoma%20Lambada",
+    "youtube": "https://www.youtube.com/results?search_query=Kaoma%20Lambada",
+    "deezer": "https://www.deezer.com/search/Kaoma%20Lambada"
+   }
+  },
+  {
+   "title": "Danca Tago Mago",
+   "artist": "Kaoma",
+   "named_in_sources": false,
+   "named_by": "the open catalogues, under the style",
+   "two_sources": true,
+   "links": {
+    "spotify": "https://open.spotify.com/search/Kaoma%20Danca%20Tago%20Mago",
+    "apple_music": "https://music.apple.com/search?term=Kaoma%20Danca%20Tago%20Mago",
+    "youtube_music": "https://music.youtube.com/search?q=Kaoma%20Danca%20Tago%20Mago",
+    "youtube": "https://www.youtube.com/results?search_query=Kaoma%20Danca%20Tago%20Mago",
+    "deezer": "https://www.deezer.com/search/Kaoma%20Danca%20Tago%20Mago"
+   }
+  },
+  {
+   "title": "Mélodie d'Amour",
+   "artist": "Kaoma",
+   "named_in_sources": false,
+   "named_by": "the open catalogues, under the style",
+   "two_sources": true,
+   "links": {
+    "spotify": "https://open.spotify.com/search/Kaoma%20M%C3%A9lodie%20d%27Amour",
+    "apple_music": "https://music.apple.com/search?term=Kaoma%20M%C3%A9lodie%20d%27Amour",
+    "youtube_music": "https://music.youtube.com/search?q=Kaoma%20M%C3%A9lodie%20d%27Amour",
+    "youtube": "https://www.youtube.com/results?search_query=Kaoma%20M%C3%A9lodie%20d%27Amour",
+    "deezer": "https://www.deezer.com/search/Kaoma%20M%C3%A9lodie%20d%27Amour"
+   }
+  },
+  {
+   "title": "Moco Do Dende",
+   "artist": "Kaoma",
+   "named_in_sources": false,
+   "named_by": "the open catalogues, under the style",
+   "two_sources": true,
+   "links": {
+    "spotify": "https://open.spotify.com/search/Kaoma%20Moco%20Do%20Dende",
+    "apple_music": "https://music.apple.com/search?term=Kaoma%20Moco%20Do%20Dende",
+    "youtube_music": "https://music.youtube.com/search?q=Kaoma%20Moco%20Do%20Dende",
+    "youtube": "https://www.youtube.com/results?search_query=Kaoma%20Moco%20Do%20Dende",
+    "deezer": "https://www.deezer.com/search/Kaoma%20Moco%20Do%20Dende"
+   }
+  },
+  {
+   "title": "Lambada 3000",
+   "artist": "Gregor Salto & Kaoma",
+   "named_in_sources": false,
+   "named_by": "the open catalogues, under the style",
+   "two_sources": true,
+   "links": {
+    "spotify": "https://open.spotify.com/search/Gregor%20Salto%20%26%20Kaoma%20Lambada%203000",
+    "apple_music": "https://music.apple.com/search?term=Gregor%20Salto%20%26%20Kaoma%20Lambada%203000",
+    "youtube_music": "https://music.youtube.com/search?q=Gregor%20Salto%20%26%20Kaoma%20Lambada%203000",
+    "youtube": "https://www.youtube.com/results?search_query=Gregor%20Salto%20%26%20Kaoma%20Lambada%203000",
+    "deezer": "https://www.deezer.com/search/Gregor%20Salto%20%26%20Kaoma%20Lambada%203000"
+   }
+  }
+ ],
  "discover": {
-  "performers": [],
-  "songs": [],
+  "performers": [
+   "Kaoma",
+   "Beto Barbosa",
+   "Sidney Magal"
+  ],
+  "songs": [
+   {
+    "title": "Lambada",
+    "by": "Kaoma",
+    "year": "1989",
+    "two_sources": true
+   },
+   {
+    "title": "Danca tago-mago",
+    "by": "Kaoma",
+    "year": "1991",
+    "two_sources": true
+   },
+   {
+    "title": "Mélodie d'amour",
+    "by": "Kaoma",
+    "year": "1989",
+    "two_sources": true
+   },
+   {
+    "title": "Moço do dende",
+    "by": "Kaoma",
+    "year": "1992",
+    "two_sources": true
+   },
+   {
+    "title": "Lambada 3000",
+    "by": "Kaoma",
+    "year": "2009",
+    "two_sources": true
+   }
+  ],
   "albums": [],
   "from": "what the open catalogues file under the style, each held by two witnesses (the performer is filed under the style by a second catalogue, or the work's own title names the style); nobody listened"
  },
@@ -157,7 +263,7 @@
    {
     "slug": "bachata-dance",
     "name": "Bachata (dance)",
-    "ready": false,
+    "ready": true,
     "why": [
      "same family of dances",
      "same meter",
@@ -186,11 +292,11 @@
    "oldest_since": "2026-12-14"
   },
   "recording": {
-   "held": 0,
-   "oldest_since": null
+   "held": 5,
+   "oldest_since": "2026-12-15"
   },
   "clock_started": "2026-12-02"
  },
  "more": "d/lambada.json",
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

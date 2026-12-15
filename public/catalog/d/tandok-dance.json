@@ -393,7 +393,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -405,24 +405,139 @@
     "label": "posture"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "SIGO_2_imp4",
+   "url": "https://www.youtube.com/watch?v=SIGO_2_imp4",
+   "title": "TARI TANDOK (Sumatera Utara) | TUTORIAL TARI TRADISIONAL",
+   "channel": "Kamubisatari",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Indonesian",
+   "counting_scheme": "the teacher does not use a verbal counting scheme, relying i",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance with a traditional greeting."
+    },
+    {
+     "t": "0:14",
+     "seconds": 14,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the hand and arm movements."
+    },
+    {
+     "t": "0:38",
+     "seconds": 38,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the footwork."
+    },
+    {
+     "t": "0:49",
+     "seconds": 49,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates how to handle the tandok."
+    },
+    {
+     "t": "1:26",
+     "seconds": 86,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance routine."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Hand and arm movements",
+     "description": "Graceful, fluid movements of the hands and arms."
+    },
+    {
+     "name": "Footwork",
+     "description": "Small, rhythmic steps that emphasize the connection to the ground."
+    },
+    {
+     "name": "Tandok handling",
+     "description": "Using the tandok as a prop, moving it from the head to the hands and back."
+    }
+   ],
+   "teacher_style": "The teacher demonstrates the dance movements clearly and silently, allowing the viewer to focus on the choreography. She uses on-screen text to guide the viewer through the different sections of the dance.",
+   "distinctive_method": "The teacher uses a completely silent, demonstration-based approach, relying on visual cues and on-screen text rather than verbal instruction.",
+   "what_works": [
+    "The teacher's clear, repetitive movements make the choreography easy to follow.",
+    "The use of on-screen text helps to organize the lesson."
+   ],
+   "what_hinders": [
+    "The lack of verbal instruction or counting may make it difficult for some learners to grasp the rhythm."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "movement",
+     "observation": "The teacher performs a traditional greeting with hands pressed together.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 14,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teacher demonstrates fluid hand and arm movements.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 38,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher demonstrates rhythmic footwork.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 49,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "The teacher demonstrates how to lift and hold the tandok.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 126,
+     "end_s": 135,
+     "topic": "movement",
+     "observation": "The teacher performs a sequence of the dance.",
+     "viewpoint": "front, not mirrored",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -432,6 +547,6 @@
   "polished": false,
   "file": "episodes/tandok-dance.json"
  },
- "fingerprint": "b509f25280555589",
- "updated": "2026-12-02"
+ "fingerprint": "b5e39f2581a27edb",
+ "updated": "2026-12-15"
 }

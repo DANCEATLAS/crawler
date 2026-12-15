@@ -1,8 +1,8 @@
 # Texas Tommy (dance) — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic vernacular jazz dance historian and Lindy Hop specialist focused on historical accuracy and dynamic partner connection.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Barbary Coast Breakaway
 NARRATION: This is Texas Tommy (dance). 1910s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (N7RzWwENXwc)
 ON SCREEN: Title card: Texas Tommy (dance) · United States · 1910s
 MUSIC: theme (30 s)
 
@@ -37,7 +37,7 @@ NARRATION: Executed by couples in non-progressive spatial positioning, the dance
 NARRATION: Dancers start in a closed position before executing a breakaway spin, sending the follower outward while maintaining a single-hand connection.
 NARRATION: Ethel Williams described the fundamental movement pattern as a loose step, hop-kick, step, hop-kick, followed by four runs, or a kick and hop three times on each foot followed by a slide.
 NARRATION: Watch for Breakaway Spin, Hop-Kick Slide.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (N7RzWwENXwc)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Non-progressive couple dancing within a stationary spot on the dance floor.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -330,7 +330,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Early performances took place in Barbary Coast dance halls, cabarets, and upscale hotel ballrooms such as the Fairmont. On theatrical stages like Broadway's Ziegfeld Follies, dancers wore period formalwear, theatrical dresses, or tuxedo suits suitable for high-momentum acrobatics and dramatic partner releases.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'N7RzWwENXwc', 'checked_by_vision_model': True, 'title': 'Michael and Evita teach The Texas Tommy - Lindy Hop/Swing Dance Moves'}
 Images: 1 licensed — undetermined, published in The Salt Lake Tribune / Wikimedia Commons / Public domain (Public domain)
 Footage: MISSING
 Motifs: Historic San Francisco Barbary Coast neon and dance hall facades, Archival 1911 newspaper-style sheet music graphics, High-contrast floor footwork tracing the 8-count breakaway path

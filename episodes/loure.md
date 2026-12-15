@@ -1,6 +1,6 @@
 # loure — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.55 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out; what to avoid / common mistakes
 
@@ -309,9 +309,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 56 tutorial(s) of the classical-court family studied · videos studied: 56
+Source: 58 tutorial(s) of the classical-court family studied · videos studied: 58
 Counting: count the 6/4 or 3/4 bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; right hand in the nice forked hand position; left hand has droopy fingers situation
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
 
 Sources (5): https://en.wikipedia.org/wiki/Loure; https://www.wikidata.org/wiki/Q1205331; https://es.wikipedia.org/wiki/Loure; https://fr.wikipedia.org/wiki/Loure_(danse); https://de.wikipedia.org/wiki/Loure

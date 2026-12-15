@@ -1,8 +1,8 @@
 # Macarena (dance) — episode pack
 
-*Status: draft · built 2026-12-12 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed); two or more connections
+**Gaps** (handed to the research queue): licensed images (3 needed); two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic, accessible pop choreography coach delivering clear count-by-count breakdowns.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The 16-Step Craze That Took Over the World
 NARRATION: This is Macarena (dance). 1990s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (1HaXZ4rMB2U)
 ON SCREEN: Title card: Macarena (dance) · Spain · 1990s
 MUSIC: theme (30 s)
 
@@ -35,7 +35,7 @@ MUSIC: underscore
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Dancers stand in an open floor formation and execute a sequential 16-count sequence: extending right then left arm forward (palms down, then palms up), crossing arms to opposite shoulders, placing hands behind the head, touching opposite hips, resting hands on back waist, wiggling the hips, and completing a 90-degree quarter-turn jump to repeat facing a new wall.
 NARRATION: Watch for Arm Extension and Flip, Quarter-Turn Hop.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (1HaXZ4rMB2U)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Individual dancers arranged in grid lines facing a common wall, executing quarter turns to face all four directions sequentially.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -323,7 +323,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: No specialized traditional costume exists for the dance. In the iconic 1996 music video directed by Vincent Calvet, performers danced in 1990s casual pop attire alongside Los del Río wearing formal suits against a white backdrop. Socially, it is performed in everyday attire across discotheques, sporting arenas, and party venues.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '1HaXZ4rMB2U', 'checked_by_vision_model': True, 'title': 'Macarena line dance'}
 Images: 1 licensed — BMG / RCA / Zafiro S.A. / Wikimedia Commons / Public domain (Public domain)
 Footage: Saudi Teen Arrested For Macarena Dance Final — https://archive.org/details/SaudiTeenArrestedForMacarenaDanceFinal; Chastity Learns The Macarena — https://archive.org/details/chastity-learns-the-macarena; BLITZERS(블리처스) - 마카레나(Macarena) DANCE PRACTICE VIDEO (Prince ver) — https://archive.org/details/youtube-0xUZIpXP4Bk; Dance the Macarena with Wil Veloz (VHS, 1996) — https://archive.org/details/dance-the-macarena-wil-veloz-1996-vhs; 1996 VHS • Dance the Macarena 60 FPS — https://archive.org/details/TheVistaGroup-DancetheMacarena1996; Hot New Dances Learn To Dance The Macarena Also The Train, Tootsie Roll And Much More! — https://archive.org/details/hotnewdanceslearntodancethemacarenaalsothetraintootsierollandmuchmore1
 Motifs: Minimalist white background echoing the 1996 music video set, Grid lines on the floor marking the four 90-degree wall turns, Split-screen comparisons of modern dancers and 1990s archival clips

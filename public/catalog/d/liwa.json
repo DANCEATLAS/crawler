@@ -78,16 +78,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 9,
   "of": 15,
   "missing": [
    {
     "key": "published",
     "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
     "key": "status",
@@ -98,35 +94,66 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "66981f3b02a8ff9d",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "_wp5tt--4lQ",
+   "url": "https://www.youtube.com/watch?v=_wp5tt--4lQ",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "Public outdoor plaza at night, likely a market or cultural venue.",
+    "dancers": "Group of men and boys, mixed ages.",
+    "formation_and_space": "Circle formation with a central group of musicians and a few dancers; the outer ring of dancers moves in a counter-clockwise circle.",
+    "posture": "Upright torso, knees slightly bent, weight shifts with the step.",
+    "footwork": "Rhythmic stepping, often a step-touch or a light hop on the beat, moving around the circle.",
+    "arms_and_hands": "Arms are often held out to the sides or raised, sometimes clapping; some dancers hold their thobe or use their hands to gesture.",
+    "hips_and_torso": "Subtle torso swaying and rhythmic movement, but no pronounced hip isolations.",
+    "partnering": "None; dancers move independently within the circle.",
+    "levels_jumps_turns": "Mostly upright, occasional light hops or small jumps; no floor work or complex turns.",
+    "costume_and_props": "Traditional white thobes and ghutras (head coverings).",
+    "cannot_infer": "Specific footwork details are obscured by the long, loose-fitting thobes and the camera angle.",
+    "music_heard": {
+     "instruments": [
+      "mizmar",
+      "drums"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The group moves in a circle while the mizmar plays a repetitive, high-pitched melody and the drums provide a steady, driving beat."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "bcc24874d1405428",
+ "updated": "2026-12-15"
 }

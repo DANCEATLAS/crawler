@@ -9,9 +9,9 @@
   "original: it leans on no one song and no one voice"
  ],
  "meter": {
-  "dances": 858,
+  "dances": 872,
   "ready": 5,
-  "ready_on_the_starting_line": 1,
+  "ready_on_the_starting_line": 3,
   "complete": 0,
   "ready_with_a_label_that_names_its_tradition": 0,
   "pieces_wanted": 11,
@@ -80,27 +80,31 @@
     {
      "dance": "kuduro",
      "has": "missing"
+    },
+    {
+     "dance": "lambada",
+     "has": "one witness"
     }
    ]
   },
   "lacking": {
-   "danced_to": 801,
-   "tempo": 842,
-   "counted": 770
+   "danced_to": 810,
+   "tempo": 854,
+   "counted": 781
   },
   "lacking_together": {
-   "danced_to + tempo + counted": 722,
-   "danced_to + tempo": 71,
-   "tempo + counted": 38,
+   "danced_to + tempo + counted": 727,
+   "danced_to + tempo": 74,
+   "tempo + counted": 42,
    "tempo": 11,
-   "danced_to + counted": 7,
-   "counted": 3,
+   "danced_to + counted": 8,
+   "counted": 4,
    "danced_to": 1
   },
   "the_sound": {
    "instruments": {
     "authenticated": 0,
-    "one_witness": 645
+    "one_witness": 657
    },
    "rhythm_as_a_grid": {
     "authenticated": 0,
@@ -111,7 +115,7 @@
     "one_witness": 0
    },
    "key_and_mode": {
-    "authenticated": 18,
+    "authenticated": 20,
     "one_witness": 57
    },
    "harmony": {
@@ -120,11 +124,236 @@
    },
    "form": {
     "authenticated": 0,
-    "one_witness": 583
+    "one_witness": 595
    }
   }
  },
  "queue": [
+  {
+   "slug": "bachata-dance",
+   "name": "Bachata (dance)",
+   "on_the_starting_line": true,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Bachata",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 100-160 bpm",
+     "witnesses": [
+      "the dance's research",
+      "a measure of Cuando me enamoro, Enrique Iglesias & Juan Luis Guerra",
+      "a measure of Incondicional, Prince Royce",
+      "a measure of Burbujas de amor, Juan Luis Guerra 4.40"
+     ],
+     "beats_a_minute": [
+      100,
+      160
+     ],
+     "measured": [
+      125.0,
+      126.0,
+      129.0
+     ],
+     "say_otherwise": 0
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Alfonso Y Monica Oficial, in a filmed lesson",
+      "the teacher Howcast, in a filmed lesson",
+      "the teacher Lau Dance, in a filmed lesson"
+     ],
+     "count": 8,
+     "say_otherwise": 0
+    },
+    "key_and_mode": {
+     "value": {
+      "major": 3,
+      "minor": 0,
+      "keys": {
+       "C major": 2,
+       "C# major": 1
+      }
+     },
+     "witnesses": [
+      "a measure of the sound of 3 recordings (AcousticBrainz)"
+     ]
+    },
+    "length": {
+     "value": {
+      "shortest": 200,
+      "middle": 207,
+      "longest": 251
+     },
+     "witnesses": [
+      "the length of 3 real recordings"
+     ]
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "slow",
+     "beats_a_minute": 100
+    },
+    {
+     "level": "faster",
+     "beats_a_minute": 113
+    },
+    {
+     "level": "full",
+     "beats_a_minute": 126
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Bachata. The music: Bachata. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  },
+  {
+   "slug": "cumbia-colombia",
+   "name": "Cumbia (Colombia)",
+   "on_the_starting_line": true,
+   "ready": true,
+   "complete": false,
+   "authenticated": {
+    "danced_to": {
+     "value": "Cumbia",
+     "witnesses": [
+      "works that Wikidata files under this name",
+      "performers whom MusicBrainz users tag with it"
+     ]
+    },
+    "tempo": {
+     "value": "its music runs at 80-110",
+     "witnesses": [
+      "the dance's research",
+      "a measure of Pachuco, A.B. Quintanilla III & Kumbia Kings",
+      "a measure of Por ti baby, AB Quintanilla & Kumbia All Starz & Flex",
+      "a measure of Que levante la mano, Américo",
+      "a measure of Chiquilla, A.B. Quintanilla III & Kumbia All Starz"
+     ],
+     "beats_a_minute": [
+      80,
+      110
+     ],
+     "measured": [
+      92.0,
+      93.9,
+      110.0,
+      115.8
+     ],
+     "say_otherwise": 0
+    },
+    "counted": {
+     "value": "teachers count it aloud to two, four or eight",
+     "witnesses": [
+      "the teacher Baila Facilito, in a filmed lesson",
+      "the teacher Yopi Quintero, in a filmed lesson"
+     ],
+     "count": 8,
+     "say_otherwise": 0
+    },
+    "key_and_mode": {
+     "value": {
+      "major": 2,
+      "minor": 2,
+      "keys": {
+       "D minor": 1,
+       "F minor": 1,
+       "A# major": 1,
+       "C major": 1
+      }
+     },
+     "witnesses": [
+      "a measure of the sound of 4 recordings (AcousticBrainz)"
+     ]
+    },
+    "length": {
+     "value": {
+      "shortest": 191,
+      "middle": 199,
+      "longest": 223
+     },
+     "witnesses": [
+      "the length of 4 real recordings"
+     ]
+    }
+   },
+   "waits_for": {
+    "instruments": {
+     "has": "one witness",
+     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
+    },
+    "rhythm_as_a_grid": {
+     "has": "missing",
+     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
+    },
+    "feel": {
+     "has": "missing",
+     "lacks": "straight or swung, and by how much: it can only be measured on sound"
+    },
+    "harmony": {
+     "has": "missing",
+     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
+    },
+    "form": {
+     "has": "one witness",
+     "lacks": "a second witness that does not depend on the first"
+    },
+    "belongs_to": {
+     "has": "one witness",
+     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
+    }
+   },
+   "levels": [
+    {
+     "level": "slow",
+     "beats_a_minute": 80
+    },
+    {
+     "level": "faster",
+     "beats_a_minute": 91
+    },
+    {
+     "level": "full",
+     "beats_a_minute": 102
+    }
+   ],
+   "asked_of_the_maker": "Teaching music for the dance Cumbia. The music: Cumbia. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
+   "label": "Made music, for teaching.",
+   "the_label_names_its_tradition": false
+  },
   {
    "slug": "salsa",
    "name": "Salsa",
@@ -239,117 +468,6 @@
    "the_label_names_its_tradition": false
   },
   {
-   "slug": "bachata-dance",
-   "name": "Bachata (dance)",
-   "on_the_starting_line": false,
-   "ready": true,
-   "complete": false,
-   "authenticated": {
-    "danced_to": {
-     "value": "Bachata",
-     "witnesses": [
-      "works that Wikidata files under this name",
-      "performers whom MusicBrainz users tag with it"
-     ]
-    },
-    "tempo": {
-     "value": "its music runs at 100-160 bpm",
-     "witnesses": [
-      "the dance's research",
-      "a measure of Cuando me enamoro, Enrique Iglesias & Juan Luis Guerra",
-      "a measure of Incondicional, Prince Royce",
-      "a measure of Burbujas de amor, Juan Luis Guerra 4.40"
-     ],
-     "beats_a_minute": [
-      100,
-      160
-     ],
-     "measured": [
-      125.0,
-      126.0,
-      129.0
-     ],
-     "say_otherwise": 0
-    },
-    "counted": {
-     "value": "teachers count it aloud to two, four or eight",
-     "witnesses": [
-      "the teacher Alfonso Y Monica Oficial, in a filmed lesson",
-      "the teacher Howcast, in a filmed lesson",
-      "the teacher Lau Dance, in a filmed lesson"
-     ],
-     "count": 8,
-     "say_otherwise": 0
-    },
-    "key_and_mode": {
-     "value": {
-      "major": 3,
-      "minor": 0,
-      "keys": {
-       "C major": 2,
-       "C# major": 1
-      }
-     },
-     "witnesses": [
-      "a measure of the sound of 3 recordings (AcousticBrainz)"
-     ]
-    },
-    "length": {
-     "value": {
-      "shortest": 200,
-      "middle": 207,
-      "longest": 251
-     },
-     "witnesses": [
-      "the length of 3 real recordings"
-     ]
-    }
-   },
-   "waits_for": {
-    "instruments": {
-     "has": "one witness",
-     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
-    },
-    "rhythm_as_a_grid": {
-     "has": "missing",
-     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
-    },
-    "feel": {
-     "has": "missing",
-     "lacks": "straight or swung, and by how much: it can only be measured on sound"
-    },
-    "harmony": {
-     "has": "missing",
-     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
-    },
-    "form": {
-     "has": "one witness",
-     "lacks": "a second witness that does not depend on the first"
-    },
-    "belongs_to": {
-     "has": "one witness",
-     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
-    }
-   },
-   "levels": [
-    {
-     "level": "slow",
-     "beats_a_minute": 100
-    },
-    {
-     "level": "faster",
-     "beats_a_minute": 113
-    },
-    {
-     "level": "full",
-     "beats_a_minute": 126
-    }
-   ],
-   "asked_of_the_maker": "Teaching music for the dance Bachata. The music: Bachata. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
-   "label": "Made music, for teaching.",
-   "the_label_names_its_tradition": false
-  },
-  {
    "slug": "bossa-nova",
    "name": "Bossa Nova",
    "on_the_starting_line": false,
@@ -449,120 +567,6 @@
     }
    ],
    "asked_of_the_maker": "Teaching music for the dance Bossa Nova. The music: Bossa Nova. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
-   "label": "Made music, for teaching.",
-   "the_label_names_its_tradition": false
-  },
-  {
-   "slug": "cumbia-colombia",
-   "name": "Cumbia (Colombia)",
-   "on_the_starting_line": false,
-   "ready": true,
-   "complete": false,
-   "authenticated": {
-    "danced_to": {
-     "value": "Cumbia",
-     "witnesses": [
-      "works that Wikidata files under this name",
-      "performers whom MusicBrainz users tag with it"
-     ]
-    },
-    "tempo": {
-     "value": "its music runs at 80-110",
-     "witnesses": [
-      "the dance's research",
-      "a measure of Pachuco, A.B. Quintanilla III & Kumbia Kings",
-      "a measure of Por ti baby, AB Quintanilla & Kumbia All Starz & Flex",
-      "a measure of Que levante la mano, Américo",
-      "a measure of Chiquilla, A.B. Quintanilla III & Kumbia All Starz"
-     ],
-     "beats_a_minute": [
-      80,
-      110
-     ],
-     "measured": [
-      92.0,
-      93.9,
-      110.0,
-      115.8
-     ],
-     "say_otherwise": 0
-    },
-    "counted": {
-     "value": "teachers count it aloud to two, four or eight",
-     "witnesses": [
-      "the teacher Baila Facilito, in a filmed lesson",
-      "the teacher Yopi Quintero, in a filmed lesson"
-     ],
-     "count": 8,
-     "say_otherwise": 0
-    },
-    "key_and_mode": {
-     "value": {
-      "major": 2,
-      "minor": 2,
-      "keys": {
-       "D minor": 1,
-       "F minor": 1,
-       "A# major": 1,
-       "C major": 1
-      }
-     },
-     "witnesses": [
-      "a measure of the sound of 4 recordings (AcousticBrainz)"
-     ]
-    },
-    "length": {
-     "value": {
-      "shortest": 191,
-      "middle": 199,
-      "longest": 223
-     },
-     "witnesses": [
-      "the length of 4 real recordings"
-     ]
-    }
-   },
-   "waits_for": {
-    "instruments": {
-     "has": "one witness",
-     "lacks": "the instruments credited on the style's recordings in MusicBrainz"
-    },
-    "rhythm_as_a_grid": {
-     "has": "missing",
-     "lacks": "the rhythm written as a grid of beats, voice by voice (which drum on which count): nobody wrote it"
-    },
-    "feel": {
-     "has": "missing",
-     "lacks": "straight or swung, and by how much: it can only be measured on sound"
-    },
-    "harmony": {
-     "has": "missing",
-     "lacks": "the chords of real recordings: the measures exist in a frozen public source and are not kept yet"
-    },
-    "form": {
-     "has": "one witness",
-     "lacks": "a second witness that does not depend on the first"
-    },
-    "belongs_to": {
-     "has": "one witness",
-     "lacks": "whose music it is, by a second witness that does not depend on the first: a made piece is not offered before its label can name the tradition it learned from"
-    }
-   },
-   "levels": [
-    {
-     "level": "slow",
-     "beats_a_minute": 80
-    },
-    {
-     "level": "faster",
-     "beats_a_minute": 91
-    },
-    {
-     "level": "full",
-     "beats_a_minute": 102
-    }
-   ],
-   "asked_of_the_maker": "Teaching music for the dance Cumbia. The music: Cumbia. Teachers count it aloud to two, four or eight. No singing and no words: a voice is added over it in the lesson. Room is left for that voice. Original: it leans on no one song and no one voice.",
    "label": "Made music, for teaching.",
    "the_label_names_its_tradition": false
   },
@@ -711,5 +715,5 @@
   "pieces_refused": 0,
   "kept_and_not_heard_by_a_person": 0
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

@@ -1,0 +1,162 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [
+        {
+          "description": "Ensure circular spacing is preserved relative to the central figures on outdoor circular platforms.",
+          "source": "https://de.wikipedia.org/wiki/Ras_lila"
+        }
+      ],
+      "learning_units": [
+        {
+          "description": "Holding and manipulating dandi (sticks) during devotional group circular movement.",
+          "source": "https://en.wikipedia.org/wiki/Raslila"
+        }
+      ],
+      "prerequisites": [
+        {
+          "description": "Ability to move within an ensemble circular formation while holding wooden sticks.",
+          "source": "https://en.wikipedia.org/wiki/Raslila"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Traditional Braj troupe consisting of young boys portraying Radha, Krishna, and gopis, supported by adult male actors.",
+          "source": "https://de.wikipedia.org/wiki/Ras_lila"
+        },
+        {
+          "description": "Manipuri ensemble performed either jointly by boys and girls or solely by girls.",
+          "source": "https://en.wikipedia.org/wiki/Raslila"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Carrying and striking wooden dandi (sticks) during dance sections",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular spatial path danced around central deities or performers on circular outdoor stages",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Group circular dancing facing inward or pairing with stick strikes",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Rhythmic striking of handheld wooden sticks while moving along a circular path.",
+          "name": "Dandi striking"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Treating the performance as secular entertainment or worldly romance rather than devotional worship."
+    },
+    "music_profile": {
+      "instruments": [
+        "dandi (sticks)",
+        "dindima (historically)"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "devotional",
+        "ecstatic",
+        "reverent",
+        "sacred"
+      ],
+      "musical_form": "Devotional accompaniment framing dramatic dialogues, narrative verses, and circular dance episodes",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "Devotional singing of Vani texts and regional folk verses paired with rhythmic percussive strikes from hand-held dandi sticks or sacred drums.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Devotional singing and folk song transcription of Vani poetry"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Gather in a circular formation around the central dramatic space",
+        "Grasp a pair of dandi (wooden sticks) in both hands",
+        "Step rhythmically along the circular path to devotional accompaniment",
+        "Strike the dandi sticks in synchronization with neighboring dancers"
+      ],
+      "formation": "Circular outdoor stage, surrounding central figures of Radha and Krishna",
+      "level_notes": "In Braj, young boys perform the primary sacred roles; Manipuri formats involve stick-striking circular choreography for youth or female ensembles.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "f4d496093d3c1e4c11297146b5f4d28d0efc5b328426ae04344b40725b28d961",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork, posture",
+      "music_structure: meter, rhythm_pattern",
+      "Investigate: What specific rhythmic meters (talas) and stick-striking patterns are used in 18th-century Manipuri Rasa Lila compared to Braj folk theatre? Evidence needed: Musicological and choreographic transcriptions of Bhagya Chandra's Rasa Lila texts and Braj Vani notations."
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review",
+      "Investigate: What community and ritual restrictions govern the teaching or simulation of Radha and Krishna roles by individuals outside traditional Braj troupes? Evidence needed: Fieldwork documentation on temple performance rules in Vrindavan and Mathura."
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods"
+    ]
+  },
+  "id": "atlas:raslila",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Raslila",
+  "open_questions": [
+    {
+      "domain": "research",
+      "id": "deddec9298e3cf8b",
+      "next_evidence": "Musicological and choreographic transcriptions of Bhagya Chandra's Rasa Lila texts and Braj Vani notations.",
+      "question": "What specific rhythmic meters (talas) and stick-striking patterns are used in 18th-century Manipuri Rasa Lila compared to Braj folk theatre?",
+      "source": "https://en.wikipedia.org/wiki/Raslila",
+      "status": "candidate_unreviewed",
+      "why_needed": "To design precise interactive movement modules and tempo cues without relying on generalized Indian rhythm concepts."
+    },
+    {
+      "domain": "review",
+      "id": "593783ccda13bd34",
+      "next_evidence": "Fieldwork documentation on temple performance rules in Vrindavan and Mathura.",
+      "question": "What community and ritual restrictions govern the teaching or simulation of Radha and Krishna roles by individuals outside traditional Braj troupes?",
+      "source": "https://de.wikipedia.org/wiki/Ras_lila",
+      "status": "candidate_unreviewed",
+      "why_needed": "In Braj tradition, the actors (svarupas) are treated as divine embodiments; training systems must adhere to devotional etiquette."
+    }
+  ],
+  "research_file": "research_results/raslila.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "raslila",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Raslila",
+    "https://www.wikidata.org/wiki/Q2121790",
+    "https://de.wikipedia.org/wiki/Ras_lila"
+  ],
+  "state": "teaching_withheld",
+  "video_evidence": []
+}

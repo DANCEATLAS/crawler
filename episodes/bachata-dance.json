@@ -2,7 +2,7 @@
  "slug": "bachata-dance",
  "name": "Bachata (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:06Z",
+ "built_at": "2026-12-15T05:37:37Z",
  "researched_at": "2026-11-30T22:43:31Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Bachata (dance). 1960s to present."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (85USoqN6WZ8)",
      "Title card: Bachata (dance) · Dominican Republic · 1960s to present"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Hip Check / Pop, Box Step (Paso de Caja), Body Wave."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (85USoqN6WZ8)",
      "Captions name each signature move as it appears",
      "Formation: Partner couple dance; stays within a small spatial footprint, moving in tight circles, lateral side-to-side lines, or compact box shapes on the social floor."
     ],
@@ -735,7 +735,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "85USoqN6WZ8",
+   "checked_by_vision_model": true,
+   "title": "ATACA & LA ALEMANA Bachata Dance Performance 40 MILLION VIEW PARTY At THE SALSA ROOM"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -826,12 +830,12 @@
    "izquierda derecha izquierda y marca",
    "derecha izquierda derecha y marca",
    "el peso al suelo",
-   "abre cierra abre tap",
-   "ancho de tus hombros",
-   "lado a lado siempre",
    "1 2 3 tap",
    "5 6 7 tap",
-   "figure 8 for the hips"
+   "figure 8 for the hips",
+   "abre cierra abre tap",
+   "ancho de tus hombros",
+   "lado a lado siempre"
   ],
   "common_mistakes": [
    "having weight up instead of on the floor which restricts hip movement",
@@ -858,6 +862,11 @@
     "description": "Side-to-side basic step danced in place with minimal travel"
    },
    {
+    "name": "Bachata Basic Side to Side",
+    "counts": "1-2-3-tap, 5-6-7-tap",
+    "description": "Three steps to one side followed by a tap with a hip check, then repeat to the other side."
+   },
+   {
     "name": "Básico de bachata",
     "counts": "1-2-3-4, 5-6-7-8",
     "description": "Basic side-to-side step starting with the left foot moving left, followed by a tap."
@@ -866,16 +875,10 @@
     "name": "Movimiento de cadera",
     "counts": "1-2-3-4, 5-6-7-8",
     "description": "Hip movement coordinating with steps and alternating sides."
-   },
-   {
-    "name": "Bachata Basic Side to Side",
-    "counts": "1-2-3-tap, 5-6-7-tap",
-    "description": "Three steps to one side followed by a tap with a hip check, then repeat to the other side."
    }
   ]
  },
  "gaps": [
-  "a hero video",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -888,6 +891,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "e70759eb9d3ff0c9571471f2cbf144a1bc5c9f1d0ae8b07c8a4f232c201b7a47",
- "hero_checked": null
+ "input_fingerprint": "551e2a3da125b7efab6e682e7d559ec92bc7ca3a6db7ba9c2c05cd25b63cf6b3",
+ "hero_checked": "pass"
 }

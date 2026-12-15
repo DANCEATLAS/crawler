@@ -72,16 +72,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 9,
   "of": 15,
   "missing": [
    {
     "key": "published",
     "label": "passed every quality gate and the independent judge"
-   },
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
     "key": "status",
@@ -92,24 +88,8 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "lesson_plan",
@@ -118,13 +98,56 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "baa1bce4c2b1608c",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "NLE38KU4Jb4",
+   "url": "https://www.youtube.com/watch?v=NLE38KU4Jb4",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "stage in a hall, likely a performance or concert",
+    "dancers": "group of 10 dancers, 5 men and 5 women",
+    "formation_and_space": "starts in a line, moves into a circle, then couples",
+    "posture": "upright, active, energetic",
+    "footwork": "fast, rhythmic steps, including hops and jumps; precise footwork is obscured by the distance and camera angle",
+    "arms_and_hands": "arms held at waist, extended to the side, or linked with partners",
+    "hips_and_torso": "some torso movement during spins, but generally upright",
+    "partnering": "couples hold hands and spin together",
+    "levels_jumps_turns": "frequent spinning, jumps, and a moment where dancers form a base for others to jump over",
+    "costume_and_props": "traditional Ukrainian folk costumes: embroidered shirts, vests, skirts, and hats",
+    "cannot_infer": "the exact footwork and weight transfer are difficult to see due to the distance and low resolution of the video",
+    "music_heard": {
+     "instruments": [
+      "accordion"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "fast",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 228,
+      "end_s": 235,
+      "what": "dancers form a human base by bending over, and other dancers jump over them"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "02e68ecfc8bc21ed",
+ "updated": "2026-12-15"
 }

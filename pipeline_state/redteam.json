@@ -149,9 +149,99 @@
      "on": "2026-12-14"
     }
    ]
+  },
+  {
+   "id": "R11",
+   "what": "joint impact force limits for concrete versus hardwood domestic flooring",
+   "why": "Patients will suffer severe stress fractures or knee ligament tears practicing high-impact folk jumps on unyielding home tiles without proper shock absorption data.",
+   "fill": "Orthopedic biomechanics clinical journals measuring peak ground reaction forces on domestic surfaces.",
+   "count": "32 flooring material types mapped to safe jump heights.",
+   "named_by": [
+    {
+     "chair": "physiotherapist",
+     "part": "worlds",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "R12",
+   "what": "post-exercise recovery heart-rate baselines for different age brackets",
+   "why": "Older patients following immersive world dances will experience dangerous cardiac events if the mentor cannot monitor or restrict exertion intensity relative to age.",
+   "fill": "World Health Organization geriatric cardiovascular endurance guidelines for physical activity.",
+   "count": "5 age tiers with maximum safe beats-per-minute thresholds.",
+   "named_by": [
+    {
+     "chair": "physiotherapist",
+     "part": "worlds",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "R13",
+   "what": "vestibular adaptation profiles for augmented reality dance immersion",
+   "why": "Users will suffer acute motion sickness and falls when virtual world backgrounds replace their living room walls while spinning.",
+   "fill": "Clinical optometry and vestibular rehabilitation studies on virtual reality induced motion sickness.",
+   "count": "14 angular velocity limits to prevent severe vertigo.",
+   "named_by": [
+    {
+     "chair": "physiotherapist",
+     "part": "worlds",
+     "model": "gemini-3.5-flash-lite",
+     "on": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "R14",
+   "what": "A standardized metabolic impact scale for dance movements per minute per age group.",
+   "why": "Without this, the mentor could instruct a user with underlying cardiovascular or joint issues to perform movements that cause immediate physical injury.",
+   "fill": "Integration of MET (Metabolic Equivalent of Task) values with clinical motion-tracking data to create a real-time exertion cap.",
+   "count": "879 dances profiled for intensity.",
+   "named_by": [
+    {
+     "chair": "physiotherapist",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "R15",
+   "what": "A biomechanical contraindication mapping database.",
+   "why": "A mentor unaware of standard medical exclusions for specific joints will inadvertently guide patients into movements that aggravate existing conditions.",
+   "fill": "Consultation with physical therapy associations to tag moves with anatomical 'do-not-perform' triggers for common patient profiles.",
+   "count": "450 common injury types mapped.",
+   "named_by": [
+    {
+     "chair": "physiotherapist",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "R16",
+   "what": "A real-time postural alignment feedback protocol for Augmented Reality.",
+   "why": "The mentor lacks a 'safety-monitor' to compare the user's skeletal alignment against the dance's technical requirements, risking repetitive strain or acute injury.",
+   "fill": "Computer vision rules identifying deviations from neutral spine and joint loading positions during high-impact sequences.",
+   "count": "300 critical safety posture vectors.",
+   "named_by": [
+    {
+     "chair": "physiotherapist",
+     "part": "worlds",
+     "model": "gemini-3.1-flash-lite",
+     "on": "2026-12-15"
+    }
+   ]
   }
  ],
- "last_id": 10,
+ "last_id": 16,
  "chairs_named_as_missing": [
   {
    "by": "parent_of_a_small_child",
@@ -176,12 +266,25 @@
    "model": "gemini-3.1-flash-lite",
    "on": "2026-12-14",
    "who": "A pediatric physical therapist with expertise in early childhood motor development."
+  },
+  {
+   "by": "physiotherapist",
+   "model": "gemini-3.5-flash-lite",
+   "on": "2026-12-15",
+   "who": "An occupational therapist specializing in home modifications for geriatric and pediatric fall prevention."
+  },
+  {
+   "by": "physiotherapist",
+   "model": "gemini-3.1-flash-lite",
+   "on": "2026-12-15",
+   "who": "A public health epidemiologist focused on long-term musculoskeletal wellness."
   }
  ],
  "said_to_be_wrong": [],
- "turn": 2,
+ "turn": 3,
  "sat": {
   "parent_of_a_small_child": 1,
-  "kindergarten_teacher": 1
+  "kindergarten_teacher": 1,
+  "physiotherapist": 1
  }
 }

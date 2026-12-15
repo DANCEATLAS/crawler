@@ -1,0 +1,151 @@
+{
+ "youtube_id": "HWMubox5iO0",
+ "slug": "pavane",
+ "dance": "Pavane",
+ "title": "Step by Step Tutorial on How to Dance the Carolingian Pavane | SCA Renaissance Dance",
+ "channel": "Lynne Fairchild",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-15T04:49:04Z",
+ "url": "https://www.youtube.com/watch?v=HWMubox5iO0",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher provides historical context and step-by-step breakdown of the dance in her living room. She uses a toy as a placeholder for a dance partner.",
+  "language": "English",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:03",
+    "segment": "intro",
+    "note": "Introduction and background information on music and choreography"
+   },
+   {
+    "t": "0:35",
+    "segment": "breakdown",
+    "note": "Breaking down the steps starting on the left foot"
+   },
+   {
+    "t": "5:01",
+    "segment": "music_practice",
+    "note": "Dancing the routine with music"
+   }
+  ],
+  "counting_scheme": "left up down / right up down",
+  "cues": [
+   "left up down",
+   "right up down"
+  ],
+  "metaphors": [
+   "pretend there is a man that goes down on one knee",
+   "here is my lord on his knee"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "side"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Simple step and double step",
+    "counts": "left up down, right up down, left, right, left, right up dow",
+    "description": "Basic simple and double steps moving forward and backward in a circle"
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "clear verbal explanation of footwork",
+    "repeating the breakdown multiple times"
+   ],
+   "what_hinders": [
+    "limited dance space in the room"
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:04",
+    "text": "Today I'm going to be teaching the Carolingian Pavan."
+   },
+   {
+    "t": "0:35",
+    "text": "Now like most dances, you are going to start on your left foot."
+   },
+   {
+    "t": "7:14",
+    "text": "I hope that was fun watching and thank you for watching the video"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 35,
+    "end_s": 60,
+    "topic": "movement",
+    "observation": "Teacher demonstrates footwork moving forward and back on a rug",
+    "viewpoint": "side, unknown mirror",
+    "cannot_infer": "exact weight distribution",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Using a stuffed animal toy to represent the dance partner while explaining partner positioning and kneeling"
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-15T05:05:55Z",
+  "window": {
+   "start_s": 15,
+   "end_s": 495,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "left-up-down / right-up-down / left-right-left-up-down",
+    "steps": [
+     {
+      "t": "0:39",
+      "name": "single",
+      "counts": "",
+      "feet": "step left, rise on balls of feet, lower heels",
+      "body": "none"
+     },
+     {
+      "t": "0:45",
+      "name": "single",
+      "counts": "",
+      "feet": "step right, rise on balls of feet, lower heels",
+      "body": "none"
+     },
+     {
+      "t": "0:51",
+      "name": "double",
+      "counts": "",
+      "feet": "step left, step right, step left, rise on balls of feet, lower heels",
+      "body": "none"
+     }
+    ],
+    "pattern": "The dance consists of a sequence of singles and doubles, which are repeated in a pattern.",
+    "cannot_tell": "The video does not show the full body of the dancer at all times, and the speed of the dance is not specified.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

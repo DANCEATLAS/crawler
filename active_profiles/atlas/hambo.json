@@ -1,13 +1,96 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Excessive force when holding hands during partner turns"
+        ],
+        "counts": "Count out loud 1-2-3 for each of the eight bars.",
+        "duration_minutes": "15",
+        "game_version": "Group circle game matching the dalsteg foot swing on count 1 before turning with a partner on signal."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Rapid partner spins",
+          "High heel lifts causing loss of balance"
+        ],
+        "counts": "Counts 1-2-3 per measure; emphasize step on 1.",
+        "seated_version": "Perform seated leg swings on beat one to mimic dalsteg motion while clapping on the accented downbeat.",
+        "standing_version": "Execute dalsteg steps in place with stationary hand support, omitting full partner turning loops.",
+        "tempo_and_range": "Reduce tempo to 90 bpm and limit foot swing height."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [
+        {
+          "description": "Learn the Dalsteg step pattern: step forward on outside foot, swing inside foot diagonally out, and lift heel of standing foot on beat 1.",
+          "source": "https://en.wikipedia.org/wiki/Hambo"
+        }
+      ],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Partner couple dance moving progressionally around the floor.",
+          "source": "https://en.wikipedia.org/wiki/Hambo"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Inside hand hold (man's right hand holding woman's left hand) during initial steps, transitioning to partner turning hold.",
+      "difficulty": "intermediate",
+      "footwork": "Dalsteg steps with heel raises and foot swings in measures 1-2, 3 forward transition steps in measure 3, turning steps in measures 4-7, and 3 forward steps in measure 8.",
+      "formation_and_space": "Couples progressing around the room along a shared spatial path.",
+      "hips_and_torso": "Controlled rotational drive between partners during turning measures.",
+      "levels_and_jumps": "Elevations created by heel lifts during dalsteg steps and vertical dip/lift motions (svikt).",
+      "partnering": "Couple dance with distinct, asymmetrical step emphases between leader and follower during turns.",
+      "posture": "Upright partner stance maintaining balance during svikt (dip and lift) movements.",
+      "signature_moves": [
+        {
+          "description": "Forward step accompanied by a diagonal foot swing and a heel lift on the standing foot.",
+          "name": "Dalsteg"
+        },
+        {
+          "description": "A controlled dip-and-lift motion characteristic of elegant performance styles.",
+          "name": "Svikt"
+        }
+      ],
+      "tempo_feel": "Moderate to fast turning drive anchored by accented downbeats.",
+      "what_to_avoid": "Failing to accent the primary beat or losing partner coordination during turning measures."
+    },
+    "music_profile": {
+      "instruments": [
+        "accordion"
+      ],
+      "meter": "3/4",
+      "mood_keywords": [
+        "lively",
+        "rhythmic",
+        "dynamic"
+      ],
+      "musical_form": "Strict eight-measure blocks, mostly in major keys.",
+      "reference_recordings": [],
+      "rhythm_pattern": "Strong accent on the first beat across fixed eight-measure structures.",
+      "sound_description": "Music in 3/4 meter with a prominent accent on beat one, frequently driven by accordion instrumentation, arranged in predictable eight-bar musical phrasing.",
+      "tempo_bpm": "100-120",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Dalsteg measure 1: Step forward on outside foot, swing inside foot forward and out, raising heel of stationary foot.",
+        "Dalsteg measure 2: Step forward on inside foot, swing outside foot forward and in with opposite lift.",
+        "Transition measure 3: Take three steps forward to prepare for turns.",
+        "Turning measures 4-7: Execute four measures of turning steps as a couple.",
+        "Exit measure 8: Take three forward steps to end pattern and free outside foot."
+      ],
+      "formation": "Couples in partner hold dancing along a circular spatial path.",
+      "level_notes": "Requires coordination between partners during rapid turns following open dalsteg measures.",
+      "rhythm": "3/4 meter with a strong primary accent on beat one."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d2d8c341d28ca794d4e8408b583d10af1acb368a1981b446187afd7184875a6a",
+  "fingerprint": "4bf3310f803edfcb0486e9490e3292fa9709d3469ec571a5a28187fd56311456",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +98,7 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "interaction: feedback_rules, prerequisites"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +114,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What exact footwork counts do the man and woman perform during measures four through seven of the turn? Evidence needed: Video analysis or manual detailing man and woman's distinct turning steps."
     ]
   },
   "id": "atlas:hambo",
@@ -45,8 +126,18 @@
   ],
   "music_options": [],
   "name": "Hambo",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "02cf3aa58a7ec18f",
+      "next_evidence": "Video analysis or manual detailing man and woman's distinct turning steps.",
+      "question": "What exact footwork counts do the man and woman perform during measures four through seven of the turn?",
+      "source": "https://en.wikipedia.org/wiki/Hambo",
+      "status": "candidate_unreviewed",
+      "why_needed": "The provided text leaves the turn step section headings empty without specific foot placements."
+    }
+  ],
+  "research_file": "research_results/hambo.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -56,7 +147,12 @@
     "session_modes": []
   },
   "slug": "hambo",
-  "sources": [],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hambo",
+    "https://www.wikidata.org/wiki/Q1430717",
+    "https://fr.wikipedia.org/wiki/Hambo",
+    "https://de.wikipedia.org/wiki/Hambo"
+  ],
   "state": "researching",
   "video_evidence": []
 }

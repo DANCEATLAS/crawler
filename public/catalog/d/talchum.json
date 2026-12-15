@@ -542,6 +542,163 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "YxO_vugfRiM",
+   "url": "https://www.youtube.com/watch?v=YxO_vugfRiM",
+   "title": "[K-Community Challenge] Talchum Tutorial #2",
+   "channel": "K-Community Festival",
+   "analysed_on": "2026-12-15",
+   "level": "intermediate",
+   "language": "Korean",
+   "counting_scheme": "deong-ttakki-deongtta-eolssu",
+   "parts": [
+    {
+     "t": "0:07",
+     "seconds": 7,
+     "segment": "intro",
+     "note": "Introduction of the mentor and overview of the group dance"
+    },
+    {
+     "t": "0:29",
+     "seconds": 29,
+     "segment": "breakdown",
+     "note": "Explanation of the group dance sequence of eight moves"
+    },
+    {
+     "t": "0:53",
+     "seconds": 53,
+     "segment": "slow_practice",
+     "note": "Review of bulim and single sawi moves"
+    },
+    {
+     "t": "2:05",
+     "seconds": 125,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of double sawi leg and arm movements"
+    },
+    {
+     "t": "3:44",
+     "seconds": 224,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of yeonpungdae move"
+    },
+    {
+     "t": "4:13",
+     "seconds": 253,
+     "segment": "breakdown",
+     "note": "Detailed breakdown of magpie step"
+    },
+    {
+     "t": "4:53",
+     "seconds": 293,
+     "segment": "follow_along",
+     "note": "Putting all group dance moves together in order"
+    },
+    {
+     "t": "6:21",
+     "seconds": 381,
+     "segment": "other",
+     "note": "Tips for creating a competition entry video"
+    }
+   ],
+   "steps": [
+    {
+     "name": "bulim",
+     "counts": "deong-ttakki-deongtta",
+     "description": "Opening preparatory stance and movement"
+    },
+    {
+     "name": "single sawi",
+     "counts": "deong-ttakki-deongtta-eolssu",
+     "description": "Mouth beat step performed while forming a circle"
+    },
+    {
+     "name": "double sawi",
+     "counts": "deong-ttakki-deongtta-eolssu",
+     "description": "Spinning step facing the center with arm swings over the head"
+    },
+    {
+     "name": "yeonpungdae",
+     "counts": "deong-ttakki-deongtta-eolssu",
+     "description": "Butterfly-like jump with crossed arms in front of the chest"
+    },
+    {
+     "name": "magpie step",
+     "counts": "deong-ttakki-deongtta-eolssu",
+     "description": "Energetic jump with hands passing ears pointing to the sky"
+    }
+   ],
+   "cues": [
+    "deong-ttakki-deongtta-eolssu",
+    "eolssu",
+    "deong"
+   ],
+   "images": [
+    "resembles a butterfly fluttering its wings as it flies up",
+    "resembles the steps of the magpie bird"
+   ],
+   "teacher_style": "The teacher stands in a studio wearing traditional costume and clearly explains each step by breaking down arm and leg movements separately. He then demonstrates the sequence with rhythm and counts before combining them into full choreography.",
+   "distinctive_method": "Structuring the traditional group dance tutorial around specific named character-inspired steps like magpie step and butterfly movement (yeonpungdae) paired with rhythmic mnemonic counts.",
+   "what_works": [
+    "Breaking down complex moves into separate arm and leg practice",
+    "Clear verbal explanation of timing and counts"
+   ],
+   "what_hinders": [
+    "Fast transitions between detailed instruction and full-speed demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 54,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher demonstrates basic talchum stance with arms extended and rhythmic bouncing",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact foot placement on jumps",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 216,
+     "end_s": 220,
+     "topic": "movement",
+     "observation": "Teacher demonstrates leg movement for double sawi turning in place",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "weight distribution details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 236,
+     "end_s": 244,
+     "topic": "movement",
+     "observation": "Teacher demonstrates arm movement by swinging arm over head and unwinding in front of face",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "shoulder tension",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 405,
+     "end_s": 412,
+     "topic": "movement",
+     "observation": "Teacher demonstrates yeonpungdae with jump and arm extension",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "landing impact absorption",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 433,
+     "end_s": 440,
+     "topic": "movement",
+     "observation": "Teacher demonstrates magpie step jumping with arms passing ears",
+     "viewpoint": "front, unknown if mirrored",
+     "cannot_infer": "exact height of jump",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -553,6 +710,6 @@
   "polished": false,
   "file": "episodes/talchum.json"
  },
- "fingerprint": "dec0cbc27f5dd20d",
- "updated": "2026-12-14"
+ "fingerprint": "c28e6971334d8d09",
+ "updated": "2026-12-15"
 }

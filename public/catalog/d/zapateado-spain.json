@@ -316,7 +316,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -336,28 +336,111 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "MNhax1i24Wg",
+   "url": "https://www.youtube.com/watch?v=MNhax1i24Wg",
+   "title": "COMO BAILAR EL ZAPATEADO | HUAPANGO 💃 (DESDE CERO) ✅",
+   "channel": "Baila Facilito",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "es",
+   "counting_scheme": "1-2-3 / 7-and-1",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "Instructor introduces herself and the zapateado footwork."
+    },
+    {
+     "t": "0:33",
+     "seconds": 33,
+     "segment": "breakdown",
+     "note": "Detailed step-by-step breakdown of foot taps."
+    },
+    {
+     "t": "1:41",
+     "seconds": 101,
+     "segment": "slow_practice",
+     "note": "Practicing the steps at a slow tempo."
+    },
+    {
+     "t": "3:05",
+     "seconds": 185,
+     "segment": "breakdown",
+     "note": "Explaining the importance of listening to the strong accent sound."
+    },
+    {
+     "t": "3:52",
+     "seconds": 232,
+     "segment": "follow_along",
+     "note": "Demonstrating the steps from the back angle."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Zapateado Basic Footwork",
+     "counts": "1-2-3",
+     "description": "One strong stomp followed by two regular steps alternating feet."
+    }
+   ],
+   "cues": [
+    "fuerte",
+    "pisa",
+    "un dos tres"
+   ],
+   "common_mistakes": [
+    "losing the rhythm or accent order"
+   ],
+   "safety": [
+    "flexionar tus rodillas para que no te lastimes"
+   ],
+   "teacher_style": "The instructor explains steps clearly with descriptive breakdowns and progressive tempo increases. She emphasizes auditory cues and rhythm to help students master the footwork.",
+   "distinctive_method": "Focusing heavily on audio cues and foot sound quality as a primary feedback mechanism for correct rhythm.",
+   "what_works": [
+    "clear counting and pacing",
+    "repetitive practice at increasing speeds"
+   ],
+   "what_hinders": [
+    "limited angles shown during footwork breakdown"
+   ],
+   "evidence": [
+    {
+     "start_s": 37,
+     "end_s": 48,
+     "topic": "teaching",
+     "observation": "Instructor demonstrates single strong step followed by two lighter steps using boots on wooden floor.",
+     "viewpoint": "back, unknown if mirrored",
+     "cannot_infer": "exact weight transfer technique",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 7,
+  "gaps": 6,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/zapateado-spain.json"
  },
- "fingerprint": "c7e5b38609e78b74",
- "updated": "2026-12-13"
+ "fingerprint": "363cec144724ffc1",
+ "updated": "2026-12-15"
 }

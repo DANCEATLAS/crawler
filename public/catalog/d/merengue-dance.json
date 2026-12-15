@@ -282,27 +282,210 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "4GcP62qKWdY",
+   "url": "https://www.youtube.com/watch?v=4GcP62qKWdY",
+   "title": "CÓMO BAILAR MERENGUE💃🕺 BIEN EXPLICADO PASO A PASO - CLASES DE RITMOS LATINOS #01",
+   "channel": "Viaje de Éxito - Clases de Salsa y Bachata",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teachers introduce themselves and the dance style."
+    },
+    {
+     "t": "0:11",
+     "seconds": 11,
+     "segment": "breakdown",
+     "note": "The teachers explain the basic step in place, focusing on weight transfer and knee flexion."
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "breakdown",
+     "note": "The teachers explain the forward and backward step variation."
+    },
+    {
+     "t": "2:26",
+     "seconds": 146,
+     "segment": "breakdown",
+     "note": "The teachers introduce the pivot turn variation."
+    },
+    {
+     "t": "4:27",
+     "seconds": 267,
+     "segment": "breakdown",
+     "note": "The teachers explain the basic step in a closed position with a partner."
+    },
+    {
+     "t": "5:27",
+     "seconds": 327,
+     "segment": "breakdown",
+     "note": "The teachers explain the pivot turn with a partner."
+    },
+    {
+     "t": "7:02",
+     "seconds": 422,
+     "segment": "breakdown",
+     "note": "The teachers explain a more complex turn variation with a partner."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Básico en el lugar",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Step in place, alternating left and right foot, weight shifts with each step; Knees flexed, hips move naturally with the steps",
+     "t": "0:27",
+     "seconds": 27
+    },
+    {
+     "name": "Adelante y atrás",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Left foot steps forward, right foot in place, left foot steps back, right foot in place; Knees flexed, hips move naturally with the steps",
+     "t": "1:13",
+     "seconds": 73
+    },
+    {
+     "name": "Giro pivot",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Left foot steps forward, right foot in place, left foot steps back, right foot in place, then pivot on the balls of the feet; Arms held, body turns to the right",
+     "t": "2:36",
+     "seconds": 156
+    },
+    {
+     "name": "Giro pivot mujer",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Right foot steps back, left foot in place, right foot steps forward, left foot in place, then pivot on the balls of the feet; Arms held, body turns to the right",
+     "t": "3:34",
+     "seconds": 214
+    },
+    {
+     "name": "Básico en pareja",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Men step with left foot, women with right foot, alternating in place; Partners hold hands, palms touching",
+     "t": "4:38",
+     "seconds": 278
+    },
+    {
+     "name": "Vuelta 1 - Giro con pivot",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Partners step in place, then pivot on the balls of the feet; Partners hold hands, arms raised above heads, body rotates",
+     "t": "5:49",
+     "seconds": 349
+    },
+    {
+     "name": "Vuelta 2 - Candado hombre",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Partners step in place; Woman turns to the right, man turns to the left, arms raised above heads and crossed",
+     "t": "7:34",
+     "seconds": 454
+    }
+   ],
+   "cues": [
+    "La energía va hacia abajo",
+    "Una rodilla delante de la otra",
+    "Flexión de rodillas"
+   ],
+   "images": [
+    "La energía va hacia la tierra"
+   ],
+   "common_mistakes": [
+    "Flexionar las rodillas hacia afuera o hacia adelante"
+   ],
+   "safety": [
+    "Mantener una distancia constante entre los cuerpos"
+   ],
+   "teacher_style": "The teachers provide clear, step-by-step instructions with a focus on weight transfer and body mechanics. They demonstrate moves from both front and back angles to ensure the viewer can easily follow along.",
+   "distinctive_method": "The teachers emphasize the importance of maintaining a constant distance between partners and using the hands to guide the follower's turns.",
+   "what_works": [
+    "Clear, step-by-step instructions",
+    "Demonstrations from multiple angles",
+    "Focus on weight transfer and body mechanics"
+   ],
+   "what_hinders": [
+    "The pace might be too fast for some beginners"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teachers introduce themselves and the dance style.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 11,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the basic step in place, focusing on weight transfer and knee flexion.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 108,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the forward and backward step variation.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 226,
+     "end_s": 240,
+     "topic": "movement",
+     "observation": "The teachers introduce the pivot turn variation.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 427,
+     "end_s": 440,
+     "topic": "movement",
+     "observation": "The teachers demonstrate the basic step in a closed position with a partner.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 0,
+    "to_s": 480,
+    "asked_on": "2026-12-15",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -312,6 +495,6 @@
   "polished": false,
   "file": "episodes/merengue-dance.json"
  },
- "fingerprint": "d551d10706a9d8fc",
- "updated": "2026-11-30"
+ "fingerprint": "d06df12e4a7c3bb8",
+ "updated": "2026-12-15"
 }

@@ -1,6 +1,6 @@
 # Fanga — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -116,7 +116,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Invocation gesture to the sky
 NARRATION: Step 2: Invocation gesture to the earth
 NARRATION: Drill: Practice saying 'Alafia' (welcome)
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: call-and-response · repetitions: 3
@@ -185,7 +185,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Invocation gesture to the sky
 NARRATION: Step 2: Invocation gesture to the earth
 NARRATION: Drill: Reach to the sky in a controlled, ceremonial motion
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: call-and-response · repetitions: 3
@@ -257,7 +257,7 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Rhythmic greeting movement
 NARRATION: Step 2: Vocal response 'Alafia' or 'Ashe'
 NARRATION: Drill: Step in time with the Fanga drum rhythm
-ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: call-and-response · repetitions: 3
@@ -326,10 +326,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Source: 2 tutorial(s) of this dance studied · videos studied: 2
 Counting: call-and-response
-Demonstration: tempo progression: slow → full
-Cues: funga alafia ashe ashe; kambo e lei kambo ashe ashe; you sing
+Demonstration: views used by most teachers: front; tempo progression: slow → full; repetitions per step: about 4
+Cues: funga alafia ashe ashe; kambo e lei kambo ashe ashe; you sing; step close step close; welcome to everyone; open arms; peace love goodwill to you; we're glad you've come
 Common mistakes the studied teachers name: having trouble with the second song line
 
 Sources (2): https://en.wikipedia.org/wiki/Fanga_(dance); https://www.wikidata.org/wiki/Q5433812

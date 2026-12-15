@@ -1,0 +1,816 @@
+{
+ "slug": "coupe-decale",
+ "name": "Coupe-Decale",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:38Z",
+ "researched_at": "2026-12-15T04:27:23Z",
+ "qc_score": 10.0,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Coupe-Decale",
+   "couper-decaler",
+   "coupe decale",
+   "CDD",
+   "couper-decaler-travailler"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Coupe-Decale",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Rhythm Against the Curfew: The Story of Coupé-Décalé",
+     "This is Coupe-Decale. early 2000s."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (rIFSTWv-7Cs)",
+     "Title card: Coupe-Decale · Cote d'Ivoire · early 2000s"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Coupé-décalé was created around 2001 by a group of young Ivorian diaspora entertainers in Paris known as the Jet Set, led by Douk Saga.",
+     "Gathering at clubs such as the Atlantis, Nelson, and Alyzée, the group built a nightlife subculture around ostentatious fashion, Congolese rumba atalaku vocal style, and money-throwing rituals called travaillement.",
+     "The term coupé-décalé emerged at the Alyzée club when DJ Rams announced Douk Saga's dancing over the microphone."
+    ],
+    "on_screen": [
+     "Map: Cote d'Ivoire · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Coupé-décalé served as a cultural coping mechanism during Côte d'Ivoire's political crisis, choosing celebration and carefreeness over war themes.",
+     "It expresses themes of personal success, resourcefulness, maintaining 'bonne ambiance' (a good mood), and defying hardship.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The dance is performed as an energetic social dance focused on micro-gestures, fast footwork, and topical pantomime.",
+     "Early steps like Boro Sanguy's 'coupé-cloué' mixed Congolese ndombolo footwork with hip-hop smurf and breakdancing.",
+     "Dancers respond to live MC instructions, executing named dance moves such as 'danse de la Moto', 'Drogbacité' (imitating football player Didier Drogba), 'Grippe Aviaire' (avian flu bird gestures), or imitating chained hands.",
+     "Watch for Coupé-cloué, Danse de la Moto, Grippe Aviaire."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (rIFSTWv-7Cs)",
+     "Captions name each signature move as it appears",
+     "Formation: Unpartnered group floor plan, dancers occupying a central circle or facing the DJ booth in a crowded club setting."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical backdrop combines deep electronic sub-bass, minimalist drum-machine arrangements, and sampled African percussion loops derived from zouglou, youssoumba, and ndombolo.",
+     "Central to the sound is the atalaku—a hype vocalist who chants repetitive phrases, creative slang in Nouchi or pseudo-Lingala, and live praises over the rhythm.",
+     "Listen for the drum machine, synthesizer bass, sampled percussion, vocal microphone.",
+     "The pulse is 4/4 at about 130 beats a minute.",
+     "A high-bpm electronic dance sound marked by continuous sub-bass, rapid snare hits, sampled West African percussion loops, and an energetic hype man (atalaku) shouting rhythmic slogans over the mix."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Listen later: Sagacité — Douk Saga; Hommage à Jonathan — DJ Arafat; Grippe Aviaire — DJ Lewis",
+     "Waveform or rhythm-pattern graphic: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original"
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key creators include Douk Saga (Stéphane Doukouré), Le Molare, Lino Versace, Boro Sanguy, and DJ Jacob.",
+     "The genre's global evolution was later spearheaded by figures such as DJ Arafat, Debordo Leekunfa, Serge Beynaud, DJ Lewis, and Francky Dicaprio.",
+     "Variants include Parisian diaspora hybrids like Jessy Matador's 'Afrikan New Style' (blending Caribbean and urban beats in 'Décalé Gwada') and cross-over adaptations by French, Malian, and Congolese artists such as Mokobé and Djouna Big One Mumbafu.",
+     "Rooted in Ivorian zouglou and youssoumba, heavily influenced by Congolese ndombolo, rumba atalaku practices, and La Sape fashion subculture."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Coupe-Decale is parent of zouglou: Coupé-décalé took its musical foundation from Zouglou, reversing its serious sociopolitical commentary into pure party entertainment.",
+     "Coupe-Decale is parent of ndombolo: Congolese ndombolo provided key physical movement roots, including Boro Sanguy's initial coupé-cloué steps.",
+     "Coupe-Decale is influence of kwassa kwassa: Congolese kwassa kwassa dance served as a primary historical influence on the Jet Set's early movement style."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Coupé-cloué baseline: bounce hips while shifting weight rapidly between feet",
+     "Bien galopper: execute fast galloping side-steps to the percussive pulse",
+     "Count it: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "How a group of Ivorian migrants in Paris turned nightlife swagger into a movement that redefined West African pop music during wartime.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master basic stance and swagger",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master basic stance and swagger.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, confident, and chest-out stance displaying clothing, with relaxed knees ready for sudden directional changes.",
+      "Gestural pantomime mimicking driving a motorcycle, bird wing flaps, hand-cuffing, or money-throwing motions.",
+      "Rhythmic torso bounces coordinated with hip isolations derived from Congolese ndombolo."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 91 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Coupé-cloué baseline: bounce hips while shifting weight rapidly between feet",
+      "Step 2: Bien galopper: execute fast galloping side-steps to the percussive pulse",
+      "Footwork from the sources: Fast galloping side-steps ('bien galopper'), weight shifts, and steps adapted from ndombolo and urban hip-hop.",
+      "Drill: Practice the Farot-Farot chest-out stance"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Farot-farot stance: puff chest, adjust imaginary designer collar, and flash hands outward",
+      "Step 4: Grippe Aviaire gesture: flap elbows rhythmically while stepping side to side",
+      "Drill: Basic 4/4 weight-shift bounce"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Travaillement bill-peeling arm pantomime"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff posture, somber facial expressions, or rigid mechanical stepping; the emphasis is on swagger, attitude, and playful gesture."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures. · For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures.",
+      "For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 130 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master basic stance and swagger.",
+      "Coupé-décalé served as a cultural coping mechanism during Côte d'Ivoire's political crisis, choosing celebration and carefreeness over war themes.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Execute topical gestures and galloping footwork",
+   "level": "Intermediate",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Execute topical gestures and galloping footwork.",
+      "Level: Intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, confident, and chest-out stance displaying clothing, with relaxed knees ready for sudden directional changes.",
+      "Gestural pantomime mimicking driving a motorcycle, bird wing flaps, hand-cuffing, or money-throwing motions.",
+      "Rhythmic torso bounces coordinated with hip isolations derived from Congolese ndombolo."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 91 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Travaillement mimicry: reach into jacket and peel off imaginary bills over the floor",
+      "Drill: Bien galopper side-to-side shuffle"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Coupé-cloué: Ndombolo footwork fused with hip-hop smurf and break steps.",
+      "Danse de la Moto: Pantomime of gripping handlebars and accelerating a motorcycle.",
+      "Drill: Danse de la Moto handlebar acceleration step"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Grippe Aviaire arm-flapping pattern"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff posture, somber facial expressions, or rigid mechanical stepping; the emphasis is on swagger, attitude, and playful gesture."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures. · For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures.",
+      "For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Unpartnered group floor plan, dancers occupying a central circle or facing the DJ booth in a crowded club setting."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 130 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute topical gestures and galloping footwork.",
+      "Key creators include Douk Saga (Stéphane Doukouré), Le Molare, Lino Versace, Boro Sanguy, and DJ Jacob.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Combine complex footwork loops with live atalaku calls",
+   "level": "Advanced",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Combine complex footwork loops with live atalaku calls.",
+      "Level: Advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An energetic, charismatic Ivorian dancer-choreographer with an authoritative knowledge of Nouchi slang and club culture."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, confident, and chest-out stance displaying clothing, with relaxed knees ready for sudden directional changes.",
+      "Gestural pantomime mimicking driving a motorcycle, bird wing flaps, hand-cuffing, or money-throwing motions.",
+      "Rhythmic torso bounces coordinated with hip isolations derived from Congolese ndombolo."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: 1-2-3-4 then 5-6-7-8 (eight counts, two bars). The meter is 4/4.",
+      "Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome at 91 bpm"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)"
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Grippe Aviaire gesture: flap elbows rhythmically while stepping side to side",
+      "Step 2: Travaillement mimicry: reach into jacket and peel off imaginary bills over the floor",
+      "Drill: Coupé-cloué ndombolo-hiphop fusion pattern"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Grippe Aviaire: Flapping arms and head tilts mimicking an avian flu bird.",
+      "Drogbacité: Imitating the iconic gestures and steps of footballer Didier Drogba.",
+      "Drill: Speed variation matching dynamic DJ tempo drops"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Improvised solo routine integrating signature moves"
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff posture, somber facial expressions, or rigid mechanical stepping; the emphasis is on swagger, attitude, and playful gesture."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures. · For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform upper-body gestures while seated, including the farot-farot chest expansion, motorcycle handlebar pantomime, and money-throwing gestures.",
+      "For children: Play 'MC Says': Children follow the leader's calls to switch between 'Danse de la Moto', 'Grippe Aviaire', and 'Drogbacité'."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: 1-2-3-4 then 5-6-7-8 (eight counts, two bars).",
+      "Full tempo, the whole sequence, twice. Formation: Unpartnered group floor plan, dancers occupying a central circle or facing the DJ booth in a crowded club setting."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full at 130 bpm"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Combine complex footwork loops with live atalaku calls.",
+      "Rooted in Ivorian zouglou and youssoumba, heavily influenced by Congolese ndombolo, rumba atalaku practices, and La Sape fashion subculture.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": 130,
+  "meter": "4/4",
+  "rhythm_pattern": "Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples",
+  "instruments": [
+   "drum machine",
+   "synthesizer bass",
+   "sampled percussion",
+   "vocal microphone"
+  ],
+  "vocal_style": "Atalaku animation featuring spoken praise, shouting, Nouchi slang, pseudo-Lingala phrases, and onomatopoeia",
+  "musical_form": "Loop-based electronic tracks featuring open percussive breakdowns for MC shouting and dance cues",
+  "mood": [
+   "hedonistic",
+   "energetic",
+   "celebratory",
+   "percussive",
+   "ostentatious"
+  ],
+  "sound_description": "A high-bpm electronic dance sound marked by continuous sub-bass, rapid snare hits, sampled West African percussion loops, and an energetic hype man (atalaku) shouting rhythmic slogans over the mix.",
+  "listen_before_composing": [
+   "Sagacité — Douk Saga",
+   "Hommage à Jonathan — DJ Arafat",
+   "Grippe Aviaire — DJ Lewis"
+  ],
+  "prompt": "Original instrumental composition in the musical world of Coupe-Decale (Cote d'Ivoire). Meter 4/4. Tempo about 130 bpm. Rhythm pattern: Minimalist digital pulse driven by repetitive snare-drum accents, kick bass, and percussive African samples. Instruments: drum machine, synthesizer bass, sampled percussion, vocal microphone. Vocal style: Atalaku animation featuring spoken praise, shouting, Nouchi slang, pseudo-Lingala phrases, and onomatopoeia. Form: Loop-based electronic tracks featuring open percussive breakdowns for MC shouting and dance cues. Mood: hedonistic, energetic, celebratory, percussive, ostentatious. It should sound like this: A high-bpm electronic dance sound marked by continuous sub-bass, rapid snare hits, sampled West African percussion loops, and an energetic hype man (atalaku) shouting rhythmic slogans over the mix. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": 91
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": 130
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "rIFSTWv-7Cs",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress: the sources do not describe the costume yet",
+   "dress_the_narrator": false,
+   "restricted_attire": false,
+   "from_sources": null,
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Flashy designer clothing, dark sunglasses, and luxury watches",
+   "Banknotes fluttering through club lighting during travaillement",
+   "Crowded outdoor maquis bars on Abidjan's Princess Street at daybreak"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Coupé-décalé served as a cultural coping mechanism during Côte d'Ivoire's political crisis, choosing celebration and carefreeness over war themes. It expresses themes of personal success, resourcefulness, maintaining 'bonne ambiance' (a good mood), and defying hardship.",
+  "map": {
+   "country": "Cote d'Ivoire",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "178 tutorial(s) of the street-urban family studied",
+  "videos_studied": 178,
+  "counting": "1-2-3-4 then 5-6-7-8 (eight counts, two bars)",
+  "counting_basis": "meter-derived practice pulse; step timing not validated",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "5-6-7-8",
+   "let's go",
+   "hit",
+   "one two three four",
+   "bend your knees",
+   "cross",
+   "step touch",
+   "out",
+   "in",
+   "drop",
+   "right left right",
+   "one and two"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the costume & setting section"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Coup%C3%A9-d%C3%A9cal%C3%A9",
+  "https://www.wikidata.org/wiki/Q513357",
+  "https://fr.wikipedia.org/wiki/Coupé-décalé",
+  "https://es.wikipedia.org/wiki/Coupé-décalé",
+  "https://de.wikipedia.org/wiki/Coupé_Décalé"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "0f96bc69191978c409959cb7297d396116c8f092c75fa5ef75254fcfbb2443d5",
+ "hero_checked": "pass"
+}

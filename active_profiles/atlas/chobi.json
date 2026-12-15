@@ -1,13 +1,95 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [
+          "Tight shoulder locks that might cause tripping",
+          "Extremely loud music exposure"
+        ],
+        "counts": "Emphasis on the loud '1' count for stamping.",
+        "duration_minutes": "5",
+        "game_version": "A 'follow the leader' game where children mimic the handkerchief signals of the head dancer."
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [
+          "Heavy stamps",
+          "Rapid lateral movements",
+          "Long periods of standing without support"
+        ],
+        "counts": "Simple 1-2-3-4 pulse.",
+        "seated_version": "Participants sit in a circle, holding hands and performing the rhythmic foot taps and shoulder sways while seated.",
+        "standing_version": "A slower-paced line with shorter steps, using chairs for balance if the line stops.",
+        "tempo_and_range": "Reduced tempo; focus on the upper body swaying and hand-holding connection."
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands held or arms linked at the shoulders; leader uses one hand for a handkerchief",
+      "difficulty": "beginner",
+      "footwork": "Rhythmic stepping and occasional stamps, synchronized across the entire line",
+      "formation_and_space": "A semi-circle or line that moves through the celebration space",
+      "hips_and_torso": "Stable and unified with the line; movement is primarily in the legs and feet",
+      "levels_and_jumps": "Primarily grounded with occasional small hops or stamps",
+      "partnering": "Collective partnering; the entire line functions as a single entity",
+      "posture": "Upright and proud, shoulders locked with neighbors to form a solid wall",
+      "signature_moves": [
+        {
+          "description": "The leader twirls a cloth to signal rhythm and energy levels",
+          "name": "Handkerchief Wave"
+        }
+      ],
+      "tempo_feel": "Strong and grounded, with a sense of forward momentum",
+      "what_to_avoid": "Breaking the line or losing the synchronized step, which disrupts the communal flow"
+    },
+    "music_profile": {
+      "instruments": [
+        "Mizmar (conical shawm)",
+        "Tabl Baladi (bass drum)",
+        "Khishba (hand drum)",
+        "Oud",
+        "Keyboard"
+      ],
+      "meter": "4/4",
+      "mood_keywords": [
+        "energetic",
+        "piercing",
+        "celebratory",
+        "tribal",
+        "driving"
+      ],
+      "musical_form": "Strophic and repetitive to allow for long periods of dancing",
+      "reference_recordings": [
+        {
+          "artist": "Various (Sublime Frequencies)",
+          "title": "Choubi Choubi! Folk and Pop Sounds from Iraq"
+        }
+      ],
+      "rhythm_pattern": "Heavy downbeats on the tabl with rapid, crisp fills from the khishba",
+      "sound_description": "A high-decibel outdoor sound dominated by the nasal, continuous melody of the mizmar and the sharp, 'wasp-like' rattle of the khishba drum over a deep bass pulse.",
+      "tempo_bpm": "110",
+      "vocal_style": "Often accompanied by rhythmic chanting or celebratory singing"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Join the line by locking shoulders or holding hands with neighbors",
+        "Follow the lead dancer at the right of the line",
+        "Step in synchronization with the heavy beat of the tabl drum",
+        "Maintain the semi-circle formation while moving laterally",
+        "Watch the leader's handkerchief for tempo changes"
+      ],
+      "formation": "Half-circle or open line, shoulder-to-shoulder",
+      "level_notes": "Beginners should stay in the middle of the line to mirror the footwork of more experienced dancers.",
+      "rhythm": "Driving, syncopated 4/4 or 2/4 rhythms characterized by sharp percussion strikes"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "fedb7e3e93ddb0e859b7c3ce8971d263eb1a5beed531acb7a280544f1c80d94e",
+  "fingerprint": "023388913576fda90c277d1ccc9fec5350306be512820c4e3df9fdb3b79d9c2b",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +97,6 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -46,7 +125,7 @@
   "music_options": [],
   "name": "Chobi",
   "open_questions": [],
-  "research_file": null,
+  "research_file": "research_results/chobi.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,8 +136,11 @@
   },
   "slug": "chobi",
   "sources": [
-    "https://en.wikipedia.org/wiki/Jawbi",
-    "https://fanack.com/iraq/culture-of-iraq/the-choby-dance-when-iraqis-shake-the-ground/"
+    "https://en.wikipedia.org/wiki/Mizmar_(instrument)",
+    "https://www.wikidata.org/wiki/Q1179086",
+    "https://es.wikipedia.org/wiki/Mizmar",
+    "https://de.wikipedia.org/wiki/Mizmar",
+    "https://it.wikipedia.org/wiki/Mizmar"
   ],
   "state": "researching",
   "video_evidence": []

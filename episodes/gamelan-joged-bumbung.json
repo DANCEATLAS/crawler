@@ -2,7 +2,7 @@
  "slug": "gamelan-joged-bumbung",
  "name": "gamelan joged bumbung",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-11-10T17:08:54Z",
  "qc_score": 9.15,
  "status": "draft",
@@ -248,7 +248,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4.",
       "Rhythm pattern: includes interlocking kotekan patterns between players for elaboration.",
       "Clap it first, then step it in place."
      ],
@@ -274,7 +274,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -291,7 +291,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -333,7 +333,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -397,7 +397,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4.",
       "Rhythm pattern: includes interlocking kotekan patterns between players for elaboration.",
       "Clap it first, then step it in place."
      ],
@@ -423,7 +423,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -440,7 +440,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -482,7 +482,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -545,7 +545,7 @@
      "title": "Count and rhythm",
      "duration_s": 60,
      "narration": [
-      "Count: .",
+      "Count: 1-2-3-4.",
       "Rhythm pattern: includes interlocking kotekan patterns between players for elaboration.",
       "Clap it first, then step it in place."
      ],
@@ -571,7 +571,7 @@
       "Counts on screen"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "teaching steps"
@@ -588,7 +588,7 @@
       "Instructor front and back view; slow, then half tempo"
      ],
      "music": "lesson_slow",
-     "counts": "",
+     "counts": "1-2-3-4",
      "repetitions": 3,
      "needs": [
       "signature moves"
@@ -630,7 +630,7 @@
      "title": "Dance it to the music",
      "duration_s": 120,
      "narration": [
-      "Count-in: .",
+      "Count-in: 1-2-3-4.",
       "Full tempo, the whole sequence, twice."
      ],
      "on_screen": [
@@ -787,41 +787,39 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
-  "counting": "",
-  "counting_basis": "missing",
+  "source": "1 tutorial(s) of this dance studied",
+  "videos_studied": 1,
+  "counting": "1-2-3-4",
+  "counting_basis": "studied dance-specific tutorial",
   "demonstration": [
-   "views used by most teachers: front, back, side",
-   "tempo progression: slow → half → full",
+   "views used by most teachers: overhead",
+   "tempo progression: slow → full",
    "repetitions per step: about 4"
   ],
   "cues": [
-   "1-2-3",
-   "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
-   "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
-   "5-6-7-8",
-   "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "tabuh joged bumbung",
+   "rindik bali",
+   "pelan-pelan"
   ],
   "common_mistakes": [],
   "segment_order": [
-   "intro",
-   "context",
    "full_demo",
    "breakdown",
    "slow_practice",
-   "follow_along",
-   "music_practice",
-   "recap"
+   "follow_along"
   ],
-  "steps_as_taught": []
+  "steps_as_taught": [
+   {
+    "name": "Main Melody",
+    "counts": "1-2-3-4",
+    "description": "The primary melodic line played with the right hand while the left hand provides the bass."
+   },
+   {
+    "name": "Interlocking Pattern",
+    "counts": "1-2-3-4",
+    "description": "Rapid alternating strikes between the two mallets to create a continuous rhythmic texture."
+   }
+  ]
  },
  "gaps": [
   "tempo (bpm)",
@@ -843,6 +841,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "09350a5c45b3ea956afb59649549c63d358b72493b61e37e08d081b0a7c5e151",
+ "input_fingerprint": "a549432497dd787dc4fc1ee5bdf11faf031d619dd20e6006da788bcbe19beabd",
  "hero_checked": "pass"
 }

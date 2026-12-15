@@ -272,24 +272,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
    {
     "key": "story",
     "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "mistakes",
@@ -300,15 +288,110 @@
     "label": "a hero video that passed the vision check"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "X4nU3iXq8AA",
+   "url": "https://www.youtube.com/watch?v=X4nU3iXq8AA",
+   "title": "Exciting Easter Bunny Hop Tutorial",
+   "channel": "Adventures In Dance",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the Bunny Hop and its history."
+    },
+    {
+     "t": "2:03",
+     "seconds": 123,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the two main steps of the dance."
+    },
+    {
+     "t": "2:29",
+     "seconds": 149,
+     "segment": "music_practice",
+     "note": "The teacher and her partners perform the dance to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Step 1",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Two taps with the right foot, two taps with the left."
+    },
+    {
+     "name": "Step 2",
+     "counts": "1-2-3-4-5",
+     "description": "One hop forward, one hop backward, and three hops forward."
+    }
+   ],
+   "cues": [
+    "two points to the right",
+    "two points to the left",
+    "hop forward back",
+    "three hops forward"
+   ],
+   "teacher_style": "The teacher provides a brief historical context before breaking down the steps. She uses clear, simple instructions and demonstrates the moves with a partner.",
+   "distinctive_method": "The teacher uses a historical narrative to introduce the dance before teaching the steps.",
+   "what_works": [
+    "The steps are broken down into two simple parts.",
+    "The teacher counts out loud while demonstrating."
+   ],
+   "what_hinders": [
+    "The video spends a lot of time on history before teaching the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 203,
+     "end_s": 214,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the first step by tapping her right foot twice, then her left foot twice, while counting.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 215,
+     "end_s": 226,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the second step by hopping forward, then backward, then three times forward.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 229,
+     "end_s": 308,
+     "topic": "movement",
+     "observation": "The teacher and her partners perform the full sequence in a line, holding each other's hips.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -318,6 +401,6 @@
   "polished": false,
   "file": "episodes/bunny-hop.json"
  },
- "fingerprint": "190624940b1bc666",
- "updated": "2026-12-06"
+ "fingerprint": "d33f50fc06c0b8a2",
+ "updated": "2026-12-15"
 }

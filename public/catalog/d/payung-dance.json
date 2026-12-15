@@ -346,7 +346,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 6,
+  "have": 7,
   "of": 15,
   "missing": [
    {
@@ -380,14 +380,55 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "0Aq0DUD39zM",
+   "url": "https://www.youtube.com/watch?v=0Aq0DUD39zM",
+   "title": "[Tutorial] TARI PAYUNG Babendi - Sumatera Barat Minangkabau Dance - KBRI Abu Dhabi [HD]",
+   "channel": "sri wisnu",
+   "analysed_on": "2026-12-15",
+   "level": "intermediate",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "full_demo",
+     "note": "Full demonstration of the Payung dance by a male and female dancer."
+    }
+   ],
+   "teacher_style": "The instructor provides a demonstration video of the Payung dance without verbal instruction or talking. The dancers perform the traditional choreography in full costume with props.",
+   "distinctive_method": "Demonstration-only performance without verbal instructions or tutorials.",
+   "what_works": [
+    "Clear full-body view of the choreography and prop usage."
+   ],
+   "what_hinders": [
+    "No verbal explanation or breakdown of the steps."
+   ],
+   "evidence": [
+    {
+     "start_s": 4,
+     "end_s": 22,
+     "topic": "movement",
+     "observation": "Male and female dancers performing traditional Minangkabau dance steps using an umbrella and shawl.",
+     "viewpoint": "front",
+     "cannot_infer": "exact footwork details due to wide shot",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -397,6 +438,6 @@
   "polished": false,
   "file": "episodes/payung-dance.json"
  },
- "fingerprint": "dfc0f13715b1eddb",
- "updated": "2026-12-04"
+ "fingerprint": "5126dc65aff933b6",
+ "updated": "2026-12-15"
 }

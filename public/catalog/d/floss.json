@@ -258,7 +258,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -266,16 +266,8 @@
     "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "formation",
     "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "sound",
@@ -291,12 +283,137 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "0Kj3wWKjMSQ",
+   "url": "https://www.youtube.com/watch?v=0Kj3wWKjMSQ",
+   "title": "How to Do The Backpack Kid Dance (THE FLOSS) | Deepak Tulsyan Dance Tutorial",
+   "channel": "Deepak Tulsyan",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-and-2-3-and-4-5-and-6-7-and-8",
+   "parts": [
+    {
+     "t": "0:04",
+     "seconds": 4,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the dance move."
+    },
+    {
+     "t": "0:20",
+     "seconds": 20,
+     "segment": "full_demo",
+     "note": "The teacher performs the full dance move."
+    },
+    {
+     "t": "0:32",
+     "seconds": 32,
+     "segment": "breakdown",
+     "note": "The teacher breaks the move into waist and hand movements."
+    },
+    {
+     "t": "0:46",
+     "seconds": 46,
+     "segment": "breakdown",
+     "note": "The teacher explains the waist movement."
+    },
+    {
+     "t": "1:10",
+     "seconds": 70,
+     "segment": "breakdown",
+     "note": "The teacher explains the hand movement."
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "follow_along",
+     "note": "The teacher combines the waist and hand movements for practice."
+    }
+   ],
+   "steps": [
+    {
+     "name": "waist movement",
+     "counts": "1-and-2",
+     "description": "rhythmic side-to-side hip swings"
+    },
+    {
+     "name": "hand movement",
+     "counts": "1-and-2",
+     "description": "alternating arm swings with clenched fists"
+    }
+   ],
+   "cues": [
+    "back, forward, change",
+    "right side, change, left side, change"
+   ],
+   "common_mistakes": [
+    "elbows bending"
+   ],
+   "safety": [
+    "make sure that your elbows bend now"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions by breaking down the movement into two distinct parts. He uses a supportive approach, demonstrating the steps alongside two young students to show the movement from different perspectives.",
+   "distinctive_method": "The teacher uses a two-part breakdown method, isolating the lower body and upper body movements before combining them.",
+   "what_works": [
+    "the breakdown of the move into two separate components",
+    "the use of a slow tempo for practice",
+    "the repetition of the steps"
+   ],
+   "what_hinders": [
+    "the lack of a back-view demonstration"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "the teacher stands in front of the camera with two students behind him",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "the teacher performs the floss with rhythmic arm and hip swings",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "the teacher demonstrates the hip movement by shifting his weight from side to side",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 110,
+     "end_s": 120,
+     "topic": "movement",
+     "observation": "the teacher demonstrates the arm movement with clenched fists",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "SUz4Jcvb0tw",
    "url": "https://www.youtube.com/watch?v=SUz4Jcvb0tw",
@@ -386,6 +503,6 @@
   "polished": false,
   "file": "episodes/floss.json"
  },
- "fingerprint": "d8428859d3a70e91",
- "updated": "2026-11-24"
+ "fingerprint": "47a1cb82647e3e82",
+ "updated": "2026-12-15"
 }

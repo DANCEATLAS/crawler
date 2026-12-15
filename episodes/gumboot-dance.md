@@ -1,6 +1,6 @@
 # Gumboot dance — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.7 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; two or more connections; what to avoid / common mistakes
 
@@ -313,9 +313,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 54 tutorial(s) of the african-diaspora family studied · videos studied: 54
+Source: 58 tutorial(s) of the african-diaspora family studied · videos studied: 58
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that; real quick
+Cues: rock step; bend your knees; quick quick slow; 1-2-3; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees
 
 Sources (5): https://en.wikipedia.org/wiki/Gumboot_dance; https://www.wikidata.org/wiki/Q1434111; https://es.wikipedia.org/wiki/Gumboot; https://fr.wikipedia.org/wiki/Gumboot_(danse); https://de.wikipedia.org/wiki/Gummistiefel-Tanz

@@ -231,7 +231,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 8,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -239,16 +239,8 @@
     "label": "origins, meaning and occasions, dress and setting — written from sources"
    },
    {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
     "key": "posture",
     "label": "posture"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
    },
    {
     "key": "sound",
@@ -264,6 +256,8 @@
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
+   "signature_moves": "lesson",
    "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
@@ -359,6 +353,139 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "ZdodzFESQIs",
+   "url": "https://www.youtube.com/watch?v=ZdodzFESQIs",
+   "title": "Azonto & Alkayida Dance Tutorials like a Pro",
+   "channel": "Global Boga",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the dance styles he will teach."
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the Alkayida dance step by step."
+    },
+    {
+     "t": "1:53",
+     "seconds": 113,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the Azonto dance step by step."
+    },
+    {
+     "t": "2:42",
+     "seconds": 162,
+     "segment": "breakdown",
+     "note": "The teacher breaks down a basic step used in both dances."
+    },
+    {
+     "t": "4:48",
+     "seconds": 288,
+     "segment": "music_practice",
+     "note": "The teacher performs the full routine to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Alkayida",
+     "counts": "1-2-3-4",
+     "description": "A side-to-side body sway with arm movements."
+    },
+    {
+     "name": "Azonto",
+     "counts": "1-2-3-4",
+     "description": "A seated, twisting motion with arm movements."
+    },
+    {
+     "name": "Basic Step",
+     "counts": "1-2-3-4",
+     "description": "A jumping step with arm movements."
+    }
+   ],
+   "cues": [
+    "in-out-in-in",
+    "1-2-3-4"
+   ],
+   "images": [
+    "arms matching the footwork"
+   ],
+   "common_mistakes": [
+    "not jumping into the step"
+   ],
+   "safety": [
+    "ensure you feel comfortable"
+   ],
+   "teacher_style": "The teacher is energetic and encouraging, focusing on breaking down steps into simple, manageable parts. He uses a conversational tone to keep the viewer engaged and motivated throughout the tutorial.",
+   "distinctive_method": "The teacher uses a conversational, encouraging tone to keep the viewer engaged and motivated.",
+   "what_works": [
+    "The teacher breaks down the steps into simple, manageable parts.",
+    "The teacher uses clear, repetitive cues."
+   ],
+   "what_hinders": [
+    "The teacher does not use a mirror, which can make it difficult to follow along."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher is standing in front of the camera, explaining the dance steps.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 26,
+     "end_s": 36,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Alkayida dance, swaying his body from side to side.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 153,
+     "end_s": 163,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the Azonto dance, sitting back and twisting his body.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 242,
+     "end_s": 252,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a basic step, jumping and moving his arms.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 448,
+     "end_s": 458,
+     "topic": "movement",
+     "observation": "The teacher performs the full routine to music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -370,6 +497,6 @@
   "polished": false,
   "file": "episodes/alkayida.json"
  },
- "fingerprint": "04b8ac360327234f",
- "updated": "2026-12-03"
+ "fingerprint": "ee1081c0990076ec",
+ "updated": "2026-12-15"
 }

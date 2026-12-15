@@ -1,0 +1,881 @@
+{
+ "slug": "puli-kali",
+ "name": "Puli Kali",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:39Z",
+ "researched_at": "2026-12-15T03:58:11Z",
+ "qc_score": 9.85,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An experienced sangam lead dancer from Thrissur who balances fierce theatrical characterisation with disciplined community pride.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Puli Kali",
+   "Pulikkali",
+   "Pulikkettikali",
+   "Dance of the Tiger"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Puli Kali",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Stripes, Bells, and the Roar of Thrissur",
+     "This is Puli Kali. Late 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Puli Kali · India · Late 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Pulikali dates back more than 200 years to Rama Varma Sakthan Thampuran, the Maharaja of Cochin, who introduced the folk art to celebrate Onam with a dance capturing wild masculine strength.",
+     "Originally known as 'Pulikkettikali', it featured performers painted as tigers executing peculiar steps that resembled feline movements.",
+     "Later, performers along Pattalam Road, including the Konar, popularised the genre by staging theatrical depictions of a hunter tracking a beast."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Pulikali is performed primarily during Onam, the annual harvest festival of Kerala, culminating on the fourth day of festivities (Naalaam Onam or Chathayam).",
+     "It is also staged during other festive occasions.",
+     "Centered on the literal meaning 'play of the tigers', the performance dramatises the relationship between the apex predator and human hunters.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: File:Pulikkali - പുലിക്കളി.webm (https://upload.wikimedia.org/wikipedia/commons/6/6c/Pulikkali_-_%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Performers dance through urban streets in processional formation, moving to the beat of percussive instruments.",
+     "The central movement involves dancers bouncing, stalking, and rhythmically shaking their bellies so that the painted tiger faces on their abdomens ripple and appear animated.",
+     "Performers adopt feline body language, imitating prowling beasts, preying on simulated animals, and dodging or clashing with actors dressed as hunters.",
+     "Watch for Belly Shake, Tiger Stalk, Hunt Skirmish."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Large outdoor street procession that halts periodically for open circular mock-hunts."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The dance is driven exclusively by heavy percussive ensembles without vocal lyrics.",
+     "The rhythmic backbone is provided by regional drums including the chenda, thakil, and udukku, accompanied by the rhythmic striking of the chengila (bronze gong).",
+     "Listen for the Chenda, Thakil, Udukku, Chengila.",
+     "The sonic identity is forged by thunderous percussive clatter. The deep and sharp tones of the chenda and thakil provide constant rhythmic propulsion, while the smaller udukku adds rapid counter-patterns and the metallic chengila keeps the time, punctuated by the metallic jingle of waist bells worn by dozens of dancing tigers."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Driving syncopated street rhythms featuring rapid drum rolls and rhythmic accents matching belly shaking."
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "The striking visual signature of Pulikali relies on full-body paint made from tempera powder blended with varnish or enamel.",
+     "Performers shave their body hair before undergoing a two-coat painting process that takes five to seven hours, rendering vivid yellow, red, and black tiger stripes or leopard spots.",
+     "Dancers wear wide waist belts adorned with small bells that rattle with every step, along with ready-made masks, artificial teeth, protruding tongues, beards, and mustaches."
+    ],
+    "on_screen": [
+     "Image gallery: 6 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "The founding historical figure is Rama Varma Sakthan Thampuran, the Maharaja of Cochin who introduced the tradition over two centuries ago.",
+     "In the neighbourhood of Pattalam Road, the Konar played an important role in developing and popularising the steps and hunter-and-beast narrative.",
+     "The epicenter of Pulikali is Thrissur district in Kerala, where neighbourhood sangams compete to create the most elaborate floats and best-dressed tigers.",
+     "Originating from 18th-century royal patronage under Maharaja Sakthan Thampuran as Pulikkettikali, the art evolved through street groups along Pattalam Road into a community-driven civic festival."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Puli Kali is variant of Bagha Nacha: Tiger dance tradition from Odisha featuring painted tiger performers.",
+     "Puli Kali is sibling of Hulivesha: Coastal Karnataka tiger dance performed during Navaratri."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Assume a wide, bent-knee feline crouch with elbows bent and claws curved forward.",
+     "Step forward in a low stalk, shifting weight smoothly between the balls of the feet to simulate tiger pacing.",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "On the fourth day of Onam, hundreds of body-painted tigers take over Thrissur's grand round, bouncing and shaking their bells in a two-century-old festival of predator and hunter.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master the low tiger posture and walking stalk.",
+   "level": "Prowl Mechanics",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master the low tiger posture and walking stalk..",
+      "Level: Prowl Mechanics. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced sangam lead dancer from Thrissur who balances fierce theatrical characterisation with disciplined community pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low-slung, prowling crouch with bent knees, arched spine, and wide stance imitating a feline predator.",
+      "Curved arms with fingers bent into claws, raised in threatening or prowling positions.",
+      "Rhythmic shaking, bouncing, and contracting of the belly and torso to animate the painted face."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Driving syncopated street rhythms featuring rapid drum rolls and rhythmic accents matching belly shaking..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Assume a wide, bent-knee feline crouch with elbows bent and claws curved forward.",
+      "Step 2: Step forward in a low stalk, shifting weight smoothly between the balls of the feet to simulate tiger pacing.",
+      "Footwork from the sources: Bouncing, stalking paces with low weight transfers and sudden forward springs.",
+      "Drill: Practice deep bent-knee crouches maintaining an engaged core."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Contract and release the abdominal muscles in time with the drum accent to make the painted tiger face shake.",
+      "Step 4: Execute a forward spring or mock pounce, landing softly on flexed knees with arms raised.",
+      "Drill: Perform slow prowling steps keeping weight balanced over flexed knees."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate claw gestures with alternating forward steps."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, upright posture or passive torso movement, as the belly animation and feline crouch are essential."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts. · For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts.",
+      "For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master the low tiger posture and walking stalk..",
+      "Pulikali is performed primarily during Onam, the annual harvest festival of Kerala, culminating on the fourth day of festivities (Naalaam Onam or Chathayam).",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "Isolate abdominal pulses while stepping to percussion.",
+   "level": "The Belly Rhythms",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: Isolate abdominal pulses while stepping to percussion..",
+      "Level: The Belly Rhythms. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced sangam lead dancer from Thrissur who balances fierce theatrical characterisation with disciplined community pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low-slung, prowling crouch with bent knees, arched spine, and wide stance imitating a feline predator.",
+      "Curved arms with fingers bent into claws, raised in threatening or prowling positions.",
+      "Rhythmic shaking, bouncing, and contracting of the belly and torso to animate the painted face."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Driving syncopated street rhythms featuring rapid drum rolls and rhythmic accents matching belly shaking..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Circle an opponent or hunter in a predatory posture while shaking the waist to sound the belt bells.",
+      "Drill: Isolate rapid belly pushes in a stationary stance."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Belly Shake: Rapid contraction and release of the abdomen that makes the painted tiger mouth ripple while waist bells rattle.",
+      "Tiger Stalk: Prowling walk in a low crouch with feline claw posturing and sharp head turns.",
+      "Drill: Bounce gently on the balls of the feet while sustaining the belly shake."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Coordinate the shake with the jingling cadence of a waist belt."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, upright posture or passive torso movement, as the belly animation and feline crouch are essential."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts. · For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts.",
+      "For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Large outdoor street procession that halts periodically for open circular mock-hunts."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Isolate abdominal pulses while stepping to percussion..",
+      "The founding historical figure is Rama Varma Sakthan Thampuran, the Maharaja of Cochin who introduced the tradition over two centuries ago.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "Execute explosive leaps and theatrical dodging with a partner.",
+   "level": "The Mock Hunt",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: Execute explosive leaps and theatrical dodging with a partner..",
+      "Level: The Mock Hunt. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An experienced sangam lead dancer from Thrissur who balances fierce theatrical characterisation with disciplined community pride."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Low-slung, prowling crouch with bent knees, arched spine, and wide stance imitating a feline predator.",
+      "Curved arms with fingers bent into claws, raised in threatening or prowling positions.",
+      "Rhythmic shaking, bouncing, and contracting of the belly and torso to animate the painted face."
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Driving syncopated street rhythms featuring rapid drum rolls and rhythmic accents matching belly shaking..",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Execute a forward spring or mock pounce, landing softly on flexed knees with arms raised.",
+      "Step 2: Circle an opponent or hunter in a predatory posture while shaking the waist to sound the belt bells.",
+      "Drill: Spring forward from a crouch into a landing with soft knees."
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 3",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Hunt Skirmish: Mock theatrical combat where dancers leap, evade, and engage performers dressed as hunters.",
+      "Drill: Enact evasion footwork shifting rapidly left and right."
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right.",
+      "Drill: Combine prowl, belly shake, and mock-combat into a continuous loop."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid stiff, upright posture or passive torso movement, as the belly animation and feline crouch are essential."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction",
+      "Options card: Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts. · For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts."
+     ],
+     "music": "silence",
+     "options": [
+      "Seated or supported option: Perform seated in an armless chair; execute paw gestures, head turns, and gentle rhythmic abdominal contractions in time with drum beats without standing impacts.",
+      "For children: 'Tiger and Hunter' freeze game: children prowl and shake bells while drums play, freezing in a tiger pose whenever the drumming halts."
+     ],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Large outdoor street procession that halts periodically for open circular mock-hunts."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Execute explosive leaps and theatrical dodging with a partner..",
+      "Originating from 18th-century royal patronage under Maharaja Sakthan Thampuran as Pulikkettikali, the art evolved through street groups along Pattalam Road into a community-driven civic festival.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Driving syncopated street rhythms featuring rapid drum rolls and rhythmic accents matching belly shaking.",
+  "instruments": [
+   "Chenda",
+   "Thakil",
+   "Udukku",
+   "Chengila"
+  ],
+  "vocal_style": "Instrumental only; no vocal singing described.",
+  "musical_form": "Continuous processional drumming that accelerates during dramatised hunts and circle displays.",
+  "mood": [
+   "energetic",
+   "thunderous",
+   "festive",
+   "pulsing",
+   "playful"
+  ],
+  "sound_description": "The sonic identity is forged by thunderous percussive clatter. The deep and sharp tones of the chenda and thakil provide constant rhythmic propulsion, while the smaller udukku adds rapid counter-patterns and the metallic chengila keeps the time, punctuated by the metallic jingle of waist bells worn by dozens of dancing tigers.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Puli Kali (India). Rhythm pattern: Driving syncopated street rhythms featuring rapid drum rolls and rhythmic accents matching belly shaking.. Instruments: Chenda, Thakil, Udukku, Chengila. Vocal style: Instrumental only; no vocal singing described.. Form: Continuous processional drumming that accelerates during dramatised hunts and circle displays.. Mood: energetic, thunderous, festive, pulsing, playful. It should sound like this: The sonic identity is forged by thunderous percussive clatter. The deep and sharp tones of the chenda and thakil provide constant rhythmic propulsion, while the smaller udukku adds rapid counter-patterns and the metallic chengila keeps the time, punctuated by the metallic jingle of waist bells worn by dozens of dancing tigers. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "The striking visual signature of Pulikali relies on full-body paint made from tempera powder blended with varnish or enamel. Performers shave their body hair before undergoing a two-coat painting process that takes five to seven hours, rendering vivid yellow, red, and black tiger stripes or leopard spots. Dancers wear wide waist belts adorned with small bells that rattle with every step, along with ready-made masks, artificial teeth, protruding tongues, beards, and mustaches. The performance is set in the open streets, specifically progressing along Palace Road, Karunakaran Nambiar Road, Shornur Road, A. R. Menon Road, and MG Road toward the Swaraj Round in Thrissur.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3AVadakkumnathan_Temple.jpg",
+    "https://commons.wikimedia.org/wiki/File%3A%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF_%E0%B4%95%E0%B4%B2%E0%B4%BE%E0%B4%95%E0%B4%BE%E0%B4%B0%E0%B5%BB.JPG",
+    "https://commons.wikimedia.org/wiki/File%3AKudamatom_at_thrissur_pooram_2013_7618.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Vadakkumnathan_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Vadakkumnathan_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Adarsh Padmanabhan / Wikimedia Commons / CC BY 3.0",
+    "license": "CC BY 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AVadakkumnathan_Temple.jpg",
+    "description": "Vadakkumnathan Temple's Thekke Gopura Vathil"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF_%E0%B4%95%E0%B4%B2%E0%B4%BE%E0%B4%95%E0%B4%BE%E0%B4%B0%E0%B5%BB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF_%E0%B4%95%E0%B4%B2%E0%B4%BE%E0%B4%95%E0%B4%BE%E0%B4%B0%E0%B5%BB.JPG/1280px-%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF_%E0%B4%95%E0%B4%B2%E0%B4%BE%E0%B4%95%E0%B4%BE%E0%B4%B0%E0%B5%BB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Manojk at Malayalam Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3A%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF_%E0%B4%95%E0%B4%B2%E0%B4%BE%E0%B4%95%E0%B4%BE%E0%B4%B0%E0%B5%BB.JPG",
+    "description": "ദേഹത്ത് പുലിയുടെ വർണം എഴുതുന്ന ഒരു കലാകാരൻ"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Kudamatom_at_thrissur_pooram_2013_7618.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kudamatom_at_thrissur_pooram_2013_7618.JPG/1280px-Kudamatom_at_thrissur_pooram_2013_7618.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Rameshng / Wikimedia Commons / CC BY-SA 3.0",
+    "license": "CC BY-SA 3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3AKudamatom_at_thrissur_pooram_2013_7618.JPG",
+    "description": "A Snap from the Kudamatom at Thrissur Pooram 2013"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Pulikkali_during_Onam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Pulikkali_during_Onam.jpg/1280px-Pulikkali_during_Onam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Midhun Subhash / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APulikkali_during_Onam.jpg",
+    "description": "Pulikkali during Onam festival in Kerala, India."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Body_Painting_Puli_Kali_Artist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/Body_Painting_Puli_Kali_Artist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Ramesh Lalwani / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABody_Painting_Puli_Kali_Artist.jpg",
+    "description": "Puli Kali (\"Puli\" = Leopard/Tiger &amp; \"Kali\" = Play in Malayalam language) also known as Kaduvakali is a colorful recreational folk art from the state of Kerala. It is performed by trained artists to entertain people on the occasion of Onam, an annual harvest festival, celebrated mainly in the Indian state of Kerala. On the fourth day of Onam celebrations (Nalaam Onam), performers painted like t"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Photowalk_during_pulikali_at_Thrissur_2024_%2875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Photowalk_during_pulikali_at_Thrissur_2024_%2875%29.jpg/1280px-Photowalk_during_pulikali_at_Thrissur_2024_%2875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "User:Joseph Lazer / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3APhotowalk_during_pulikali_at_Thrissur_2024_%2875%29.jpg",
+    "description": "Photowalk during pulikali at Thrissur round 2024"
+   }
+  ],
+  "footage": [
+   {
+    "title": "File:Pulikkali - പുലിക്കളി.webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Pulikkali_-_%E0%B4%AA%E0%B5%81%E0%B4%B2%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B4%B3%E0%B4%BF.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "year": null,
+    "license": "CC BY-SA 4.0",
+    "attribution": "Sahya Digital Conservation Foundation / Wikimedia Commons / CC BY-SA 4.0"
+   }
+  ],
+  "motifs": [
+   "Glossy yellow and black paint drying under morning fans",
+   "Heavy leather belts loaded with jingling brass bells",
+   "Rippling painted tiger eyes on expanding and contracting bellies",
+   "Procession floats surrounded by waving crowds along Swaraj Round"
+  ],
+  "costume_notes": "The striking visual signature of Pulikali relies on full-body paint made from tempera powder blended with varnish or enamel. Performers shave their body hair before undergoing a two-coat painting process that takes five to seven hours, rendering vivid yellow, red, and black tiger stripes or leopard spots. Dancers wear wide waist belts adorned with small bells that rattle with every step, along with ready-made masks, artificial teeth, protruding tongues, beards, and mustaches. The performance is set in the open streets, specifically progressing along Palace Road, Karunakaran Nambiar Road, Shornur Road, A. R. Menon Road, and MG Road toward the Swaraj Round in Thrissur.",
+  "setting_notes": "Pulikali is performed primarily during Onam, the annual harvest festival of Kerala, culminating on the fourth day of festivities (Naalaam Onam or Chathayam). It is also staged during other festive occasions. Centered on the literal meaning 'play of the tigers', the performance dramatises the relationship between the apex predator and human hunters. At Naduvilal on the Swaraj Round in Thrissur, troupes make a ritual offering of a coconut to the Ganapati shrine before circling the city centre.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "178 tutorial(s) of the street-urban family studied",
+  "videos_studied": 178,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, side, back",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 3"
+  ],
+  "cues": [
+   "5-6-7-8",
+   "let's go",
+   "hit",
+   "one two three four",
+   "bend your knees",
+   "cross",
+   "step touch",
+   "out",
+   "in",
+   "drop",
+   "right left right",
+   "one and two"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "layering",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Pulikali",
+  "https://www.wikidata.org/wiki/Q3595695",
+  "https://es.wikipedia.org/wiki/Pulikali"
+ ],
+ "claims_verified": 12,
+ "claims": 12,
+ "polished": false,
+ "input_fingerprint": "a9d691ca100eb1e3b9d4855cd07737d46f0ef912cec9ac7dc625a3de093b24c6",
+ "hero_checked": null
+}

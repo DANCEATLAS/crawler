@@ -302,33 +302,143 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
    "arms": "performance",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
    "study_video": "lesson"
   }
  },
  "lessons": [
+  {
+   "youtube_id": "TfL6ZcpVc9s",
+   "url": "https://www.youtube.com/watch?v=TfL6ZcpVc9s",
+   "title": "Mr Jones Litefeet basic tutorial: Rev ups",
+   "channel": "Litefeetjones",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Welcomes viewers and introduces tutorial number two on rev ups."
+    },
+    {
+     "t": "0:26",
+     "seconds": 26,
+     "segment": "context",
+     "note": "Explains the history of rev ups and their origin in Litefeet."
+    },
+    {
+     "t": "1:03",
+     "seconds": 63,
+     "segment": "breakdown",
+     "note": "Demonstrates back-in-the-day rev ups for rookies."
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "breakdown",
+     "note": "Explains current open-and-down standard rev ups with base positioning."
+    },
+    {
+     "t": "3:13",
+     "seconds": 193,
+     "segment": "breakdown",
+     "note": "Introduces variables and counting for rev ups."
+    },
+    {
+     "t": "6:01",
+     "seconds": 361,
+     "segment": "breakdown",
+     "note": "Covers end points and arm positioning during rev ups."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Back in the day rev up",
+     "counts": "8 counts",
+     "description": "Earlier style of rev up footwork."
+    },
+    {
+     "name": "Current standard rev up",
+     "counts": "8 counts",
+     "description": "Open and down standard rev up with base positioning."
+    },
+    {
+     "name": "Rev walk",
+     "counts": "8 counts",
+     "description": "Traveling variation of rev up."
+    }
+   ],
+   "cues": [
+    "tell a friend",
+    "feel me",
+    "rev up"
+   ],
+   "images": [
+    "Michael Jackson kind of way"
+   ],
+   "common_mistakes": [
+    "Doing a shuffle instead of a place"
+   ],
+   "teacher_style": "The teacher explains steps conversationally while demonstrating in a room with a casual setting. He breaks down movements into historical context, basic execution, and variations with energetic encouragement.",
+   "distinctive_method": "Structuring the breakdown by contrasting historical 'back-in-the-day' execution with current modern styles and variable techniques.",
+   "what_works": [
+    "Clear verbal explanations of foot placement and historical context",
+    "Contrasting old styles with current styles"
+   ],
+   "what_hinders": [
+    "Informal delivery with spontaneous counting and variable pacing"
+   ],
+   "evidence": [
+    {
+     "start_s": 3,
+     "end_s": 25,
+     "topic": "teaching",
+     "observation": "Teacher stands facing the camera talking with hand gestures in a bedroom setting.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "footwork details",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 104,
+     "end_s": 113,
+     "topic": "movement",
+     "observation": "Teacher demonstrates fast-paced bouncing footwork steps on wooden floor.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact weight transfer mechanism",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 148,
+     "end_s": 157,
+     "topic": "movement",
+     "observation": "Teacher demonstrates leg kick-out movement and base foot positioning.",
+     "viewpoint": "front, unknown",
+     "cannot_infer": "exact muscle engagement",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "r_Iw6hLlPBs",
    "url": "https://www.youtube.com/watch?v=r_Iw6hLlPBs",
@@ -495,11 +605,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/litefeet.json"
  },
- "fingerprint": "53f54af222a5d9ce",
- "updated": "2026-11-29"
+ "fingerprint": "cdf1466953301481",
+ "updated": "2026-12-15"
 }

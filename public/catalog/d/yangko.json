@@ -338,19 +338,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 13,
+  "have": 14,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
    }
   ],
   "via": {
+   "footwork_counts": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
@@ -408,6 +405,146 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "hOQTbE_fAOg",
+   "url": "https://www.youtube.com/watch?v=hOQTbE_fAOg",
+   "title": "东北秧歌入门系列课   第二节：手绢花《绕花》超详细讲解 晶晶老师",
+   "channel": "Chinese Dance Grandma",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Chinese",
+   "counting_scheme": "5-6-7-8",
+   "parts": [
+    {
+     "t": "0:06",
+     "seconds": 6,
+     "segment": "intro",
+     "note": "Introduction to the lesson and the teacher."
+    },
+    {
+     "t": "0:30",
+     "seconds": 30,
+     "segment": "context",
+     "note": "Introduction to the props used in Yangko dance."
+    },
+    {
+     "t": "0:54",
+     "seconds": 54,
+     "segment": "full_demo",
+     "note": "Demonstration of different hand movements with the silk handkerchief."
+    },
+    {
+     "t": "1:40",
+     "seconds": 100,
+     "segment": "other",
+     "note": "Detailed explanation of the prop and how to hold it."
+    },
+    {
+     "t": "3:15",
+     "seconds": 195,
+     "segment": "breakdown",
+     "note": "Step-by-step breakdown of the 'Rao Hua' movement."
+    },
+    {
+     "t": "4:32",
+     "seconds": 272,
+     "segment": "follow_along",
+     "note": "Practice of the 'Rao Hua' movement with the prop."
+    },
+    {
+     "t": "5:58",
+     "seconds": 358,
+     "segment": "breakdown",
+     "note": "Breakdown of the 'Dan Bi Hua' movement."
+    },
+    {
+     "t": "7:46",
+     "seconds": 466,
+     "segment": "breakdown",
+     "note": "Introduction to the 'Jiao Ti Rao Hua' movement."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Rao Hua",
+     "counts": "1-8",
+     "description": "A circular movement of the hand with the silk handkerchief."
+    },
+    {
+     "name": "Dan Bi Hua",
+     "counts": "1-8",
+     "description": "A single-arm circular movement with the silk handkerchief."
+    },
+    {
+     "name": "Jiao Ti Rao Hua",
+     "counts": "1-8",
+     "description": "An alternating circular movement of the hands with the silk handkerchief."
+    }
+   ],
+   "cues": [
+    "5-6-7-8",
+    "1-2-3-4-5-6-7-8"
+   ],
+   "images": [
+    "like holding a fist",
+    "like drawing a vertical circle"
+   ],
+   "common_mistakes": [
+    "the hands should not swing back and forth"
+   ],
+   "safety": [
+    "keep the arms relaxed and natural"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions with a focus on proper technique and hand positioning. She uses a methodical approach, breaking down complex movements into smaller, manageable parts.",
+   "distinctive_method": "The teacher uses a very detailed, step-by-step approach, breaking down even the simplest movements into smaller, more manageable parts, and emphasizes the importance of proper technique and hand positioning.",
+   "what_works": [
+    "clear verbal instructions",
+    "demonstrations from different angles",
+    "repetition of movements"
+   ],
+   "what_hinders": [
+    "the fast pace of the movements might be challenging for beginners"
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher introduces herself and the topic of the lesson.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 35,
+     "end_s": 45,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the use of the silk handkerchief.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 218,
+     "end_s": 230,
+     "topic": "teaching",
+     "observation": "The teacher explains how to hold the silk handkerchief.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 320,
+     "end_s": 350,
+     "topic": "movement",
+     "observation": "The teacher breaks down the 'Rao Hua' movement.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -419,6 +556,6 @@
   "polished": false,
   "file": "episodes/yangko.json"
  },
- "fingerprint": "85dd67cd2f9ef509",
- "updated": "2026-12-14"
+ "fingerprint": "fca367201cf0d970",
+ "updated": "2026-12-15"
 }

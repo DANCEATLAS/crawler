@@ -1,0 +1,231 @@
+{
+ "youtube_id": "nRE1uiZvOf4",
+ "slug": "goseong-ogwangdae",
+ "dance": "Goseong ogwangdae",
+ "title": "국가무형문화재 고성오광대 할미춤 배우기",
+ "channel": "고성이바구TV",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-15T05:00:10Z",
+ "url": "https://www.youtube.com/watch?v=nRE1uiZvOf4",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is encouraging and clear, focusing on breaking down movements into manageable parts for beginners. He maintains a positive atmosphere, frequently praising the students' progress and effort.",
+  "language": "Korean",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "1:14",
+    "segment": "intro",
+    "note": "The teacher introduces himself and the dance."
+   },
+   {
+    "t": "1:38",
+    "segment": "breakdown",
+    "note": "The teacher demonstrates the basic stance and footwork."
+   },
+   {
+    "t": "2:00",
+    "segment": "follow_along",
+    "note": "The class practices the movements together."
+   },
+   {
+    "t": "3:35",
+    "segment": "music_practice",
+    "note": "The class practices the dance with music."
+   }
+  ],
+  "counting_scheme": "1-2-3-4-5-6-7-8",
+  "cues": [
+   "하나 둘 셋 넷",
+   "다리 밀어",
+   "찍어"
+  ],
+  "metaphors": [
+   "가슴의 아래를 눌러주면"
+  ],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "slow",
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [
+   "The teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees."
+  ],
+  "safety": [
+   "The teacher advises students to bend their knees and lower their center of gravity to maintain balance and proper form."
+  ],
+  "steps_taught": [
+   {
+    "name": "기본 스텝",
+    "counts": "1-8",
+    "description": "A basic step involving a deep knee bend and a forward push with one foot."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The teacher breaks down the movements into simple, repetitive counts.",
+    "The teacher provides clear verbal cues and demonstrates the movements from multiple angles."
+   ],
+   "what_hinders": [
+    "The video is a group class, which can make it difficult to see the teacher's movements clearly at times."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "1:40",
+    "text": "엉덩이를 양껏 내리고"
+   },
+   {
+    "t": "1:46",
+    "text": "오른 다리를 하나 둘 셋 밀어"
+   },
+   {
+    "t": "2:02",
+    "text": "다리 밀어"
+   },
+   {
+    "t": "3:26",
+    "text": "찍어 하나"
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 138,
+    "end_s": 145,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the basic stance with bent knees and a lowered center of gravity.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 146,
+    "end_s": 151,
+    "topic": "movement",
+    "observation": "The teacher demonstrates the forward push with one foot while maintaining the bent-knee stance.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 200,
+    "end_s": 206,
+    "topic": "teaching",
+    "observation": "The teacher leads the class in practicing the basic step with arm movements.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 325,
+    "end_s": 330,
+    "topic": "movement",
+    "observation": "The teacher demonstrates a more dynamic version of the step with a slight jump.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 335,
+    "end_s": 340,
+    "topic": "teaching",
+    "observation": "The teacher leads the class in practicing the dance with music.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher uses a combination of verbal cues and physical demonstration to guide the students, emphasizing the importance of the 'earth-bound' nature of the dance."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-15T05:10:57Z",
+  "window": {
+   "start_s": 78,
+   "end_s": 558,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "",
+    "cannot_tell": "The video shows a group practice session rather than a step-by-step tutorial breakdown.",
+    "model": "gemini-3.5-flash-lite"
+   },
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-2-3-4",
+    "steps": [
+     {
+      "t": "1:45",
+      "name": "Step forward",
+      "counts": "1-2",
+      "feet": "Right foot steps forward, left foot follows",
+      "body": "Arms are held out to the sides, body leans forward"
+     },
+     {
+      "t": "1:55",
+      "name": "Step forward",
+      "counts": "3-4",
+      "feet": "Right foot steps forward, left foot follows",
+      "body": "Arms are held out to the sides, body leans forward"
+     },
+     {
+      "t": "2:00",
+      "name": "Step forward with arm raise",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps forward, left foot follows",
+      "body": "Arms are raised above the head and then lowered"
+     },
+     {
+      "t": "2:37",
+      "name": "Step forward with bow",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps forward, left foot follows",
+      "body": "Body bows forward, arms are held in front of the chest"
+     },
+     {
+      "t": "3:10",
+      "name": "Step forward with arm swing",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps forward, left foot follows",
+      "body": "Arms swing from side to side"
+     },
+     {
+      "t": "3:25",
+      "name": "Step forward with jump",
+      "counts": "1-2-3-4",
+      "feet": "Right foot steps forward, left foot follows, then a small jump",
+      "body": "Arms are raised above the head and then lowered"
+     }
+    ],
+    "pattern": "The steps are performed in a sequence of four counts, with the dancers moving forward and incorporating arm movements and bows.",
+    "cannot_tell": "The specific names of the steps are not provided by the teacher, and the video does not show the full range of motion for the feet.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "differ",
+  "likeness": 0.0
+ }
+}

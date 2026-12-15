@@ -1,0 +1,214 @@
+{
+ "youtube_id": "IvgS4KWoyxc",
+ "slug": "ukrainian-dance",
+ "dance": "Ukrainian dance",
+ "title": "Learning Ukrainian Dance pt1",
+ "channel": "3minutesgone",
+ "viewer_ratio": 0.5,
+ "analysed_at": "2026-12-15T04:56:42Z",
+ "url": "https://www.youtube.com/watch?v=IvgS4KWoyxc",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is a vlogger who participates in the class alongside the students. He uses humor and self-deprecation to engage the audience while documenting the learning process.",
+  "language": "English",
+  "level": "intermediate",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "The teacher introduces the location and the topic."
+   },
+   {
+    "t": "0:13",
+    "segment": "warmup",
+    "note": "The teacher and students perform squats while holding onto chairs."
+   },
+   {
+    "t": "0:22",
+    "segment": "context",
+    "note": "The teacher interviews a dance specialist about the dance group."
+   },
+   {
+    "t": "0:50",
+    "segment": "warmup",
+    "note": "The teacher attempts a dance move with the group."
+   },
+   {
+    "t": "1:01",
+    "segment": "breakdown",
+    "note": "A student demonstrates a step while the teacher counts."
+   },
+   {
+    "t": "1:08",
+    "segment": "context",
+    "note": "The teacher interviews a dance instructor."
+   },
+   {
+    "t": "1:23",
+    "segment": "follow_along",
+    "note": "The teacher and students practice a step."
+   },
+   {
+    "t": "1:31",
+    "segment": "full_demo",
+    "note": "The students perform a sequence of steps."
+   },
+   {
+    "t": "2:37",
+    "segment": "other",
+    "note": "The teacher and the dance specialist provide contact information for the dance group."
+   }
+  ],
+  "counting_scheme": "1-and-2-and",
+  "cues": [
+   "squishing"
+  ],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front",
+    "mirror"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "squishing",
+    "counts": "1-and-2-and",
+    "description": "A step involving a squat and a side-to-side movement."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The video shows the teacher learning alongside the students, which makes the process relatable."
+   ],
+   "what_hinders": [
+    "The video is a vlog rather than a structured tutorial, so the instruction is fragmented and lacks clear explanations."
+   ]
+  },
+  "quotes": [
+   {
+    "t": "0:32",
+    "text": "We've been around for 26 years and we have about 80 dancers."
+   },
+   {
+    "t": "0:43",
+    "text": "We have competition first week of May, so it's kind of crunch time right now."
+   },
+   {
+    "t": "0:55",
+    "text": "These guys are in amazing shape and it is very apparent."
+   },
+   {
+    "t": "1:13",
+    "text": "She has been instructing at Ukrainian dance for since she was 19."
+   },
+   {
+    "t": "2:23",
+    "text": "This is ridiculously hard. I think I'm having a heart attack."
+   }
+  ],
+  "evidence_segments": [
+   {
+    "start_s": 13,
+    "end_s": 22,
+    "topic": "movement",
+    "observation": "The teacher and students perform squats while holding onto chairs.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 101,
+    "end_s": 105,
+    "topic": "teaching",
+    "observation": "A student demonstrates a step while the teacher counts.",
+    "viewpoint": "mirror",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 131,
+    "end_s": 139,
+    "topic": "movement",
+    "observation": "The students perform a sequence of steps.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 149,
+    "end_s": 156,
+    "topic": "movement",
+    "observation": "The students perform a sequence of steps.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 199,
+    "end_s": 203,
+    "topic": "movement",
+    "observation": "The teacher attempts a jump.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 204,
+    "end_s": 213,
+    "topic": "movement",
+    "observation": "The students perform a sequence of steps.",
+    "viewpoint": "front",
+    "cannot_infer": "",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The teacher documents his own struggle to learn the dance, which serves as a form of peer-learning for the audience."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-15T05:09:42Z",
+  "window": {
+   "start_s": 41,
+   "end_s": 521,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": true,
+    "counting": "1-and-2",
+    "steps": [
+     {
+      "t": "1:02",
+      "name": "pushing",
+      "counts": "1-and-2",
+      "feet": "step side, step together, step side",
+      "body": "arms extend to the side and move with the steps"
+     }
+    ],
+    "pattern": "The step is repeated to the left and right.",
+    "cannot_tell": "The video is a montage of various dance moves and warm-ups, not a structured tutorial.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "one_reading"
+ }
+}

@@ -1,8 +1,8 @@
 # Mwinoghe — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.6 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; posture, arms and hands; signature moves; notable figures; two or more connections; what to avoid / common mistakes
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A community dance group leader or cultural educator from northern Malawi
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: Let Us Enjoy Ourselves: The Joyous Processional Dance of Northern Malawi
 NARRATION: This is Mwinoghe. Modern (post-1950s derivation).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (dRbpe_jasSs)
 ON SCREEN: Title card: Mwinoghe · Malawi · Modern (post-1950s derivation)
 MUSIC: theme (30 s)
 
@@ -32,7 +32,7 @@ MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
 NARRATION: Dancers line up in two rows, with men on one side and women on the other, performing twisting body movements and elaborate foot movements guided by the group leader's commands.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (dRbpe_jasSs)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: Two rows with men on one side and women on the other
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -295,7 +295,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed at social gatherings, days of national significance, and annual independence celebrations where people from all walks of life gather to watch.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'dRbpe_jasSs', 'checked_by_vision_model': True, 'title': 'Chitipa mwinoghe dance'}
 Images: 0 licensed
 Footage: MISSING
 Motifs: Two parallel rows of dancers facing each other, Drummers playing the three traditional drums, Performers executing torso twists and elaborate steps
@@ -305,9 +305,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
+Source: 326 tutorial(s) of the folk-circle family studied · videos studied: 326
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Cues: 1-2-3-4; 1-2-3; 1 2 3 4; 1-2-3-4-5-6-7-8; 5-6-7-8; hop back; 1 2 3 4 5 6; let's go; putar; un dos tres; hajmo zajedno; don't forget to breathe
 
 Sources (4): https://en.wikipedia.org/wiki/Sukwa_people; https://www.wikidata.org/wiki/Q112632059; https://fr.wikipedia.org/wiki/Mwinoghe; https://ich.unesco.org/en/RL/01293

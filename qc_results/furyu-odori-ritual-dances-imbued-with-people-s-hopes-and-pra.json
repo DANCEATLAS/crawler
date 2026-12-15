@@ -1,0 +1,120 @@
+{
+ "slug": "furyu-odori-ritual-dances-imbued-with-people-s-hopes-and-pra",
+ "qc_at": "2026-12-15T04:39:35Z",
+ "version": "v3.3",
+ "judge_version": "j3",
+ "publish_gate": "publish",
+ "qc_score": 8.7,
+ "gates": [
+  {
+   "gate": "has_name",
+   "ok": true,
+   "detail": "Furyu-odori, ritual dances imbued with people’s hopes and prayers"
+  },
+  {
+   "gate": "tagline_len",
+   "ok": true,
+   "detail": "92"
+  },
+  {
+   "gate": "insight_len",
+   "ok": true,
+   "detail": "152"
+  },
+  {
+   "gate": "insight_concrete",
+   "ok": true,
+   "detail": "In 2022, UNESCO recognized 41 regional folk dances under Furyu-odori, including "
+  },
+  {
+   "gate": "profile_len",
+   "ok": true,
+   "detail": "642"
+  },
+  {
+   "gate": "profile_long_len",
+   "ok": true,
+   "detail": "1382"
+  },
+  {
+   "gate": "sections_filled",
+   "ok": true,
+   "detail": "origins_and_history,how_it_is_danced,music_and_instruments,costume_and_setting,occasions_and_meaning,notable_figures,regional_variants,lineage"
+  },
+  {
+   "gate": "citations",
+   "ok": true,
+   "detail": "6/6 rate=1.0"
+  },
+  {
+   "gate": "sources",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "gate": "country",
+   "ok": true,
+   "detail": "Japan"
+  },
+  {
+   "gate": "region",
+   "ok": true,
+   "detail": "East Asia"
+  },
+  {
+   "gate": "banned_phrasing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "ai_tells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "no_repetition",
+   "ok": true,
+   "detail": "4 paras"
+  },
+  {
+   "gate": "not_duplicate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "gate": "sacred_handled",
+   "ok": true,
+   "detail": "sacred=True cues=['ritual', 'temple', 'deities', 'prayer', 'spirit'] read=None"
+  }
+ ],
+ "judge": {
+  "accuracy": 10,
+  "respect": 10,
+  "specificity": 9,
+  "teaching_value": 3,
+  "is_a_dance": true,
+  "factual_doubt": [],
+  "harm_or_disrespect": [],
+  "duplicate_suspicion": null,
+  "insight_ok": true,
+  "album_doubt": [],
+  "adaptations_safe": true,
+  "overall": 9,
+  "verdict": "publish",
+  "notes": "Accurate and respectful UNESCO folk dance grouping. Low teaching value is correctly handled due to sacred/ritual nature and lack of specific step data."
+ },
+ "judge_reused": false,
+ "duplicate_of": null,
+ "is_sacred": true,
+ "restriction": null,
+ "reasons": [
+  "judge_score=8.7",
+  "sacred"
+ ],
+ "citation": {
+  "claims": 6,
+  "supported": 6,
+  "rate": 1.0
+ },
+ "researched_at": "2026-12-15T04:07:10Z"
+}

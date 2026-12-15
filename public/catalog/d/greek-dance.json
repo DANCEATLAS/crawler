@@ -2,7 +2,7 @@
  "contract": "da_dance_v1",
  "slug": "greek-dance",
  "name": "Greek dance",
- "state": "building",
+ "state": "active_ready",
  "note": "Gathered and written by a machine from public sources and checked against them. Not reviewed by a person, not rights-cleared, not tested on learners. The rules are in manifest.json.",
  "countries": [
   "GR"
@@ -545,33 +545,179 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 15,
   "of": 15,
-  "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "lesson_plan",
-    "label": "ordered basic steps or a lesson ladder"
-   },
-   {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   }
-  ],
   "via": {
+   "footwork_counts": "lesson",
    "posture": "performance",
-   "rhythm": "performance",
-   "study_video": "performance"
+   "signature_moves": "lesson",
+   "rhythm": "lesson",
+   "lesson_plan": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "sufzux6dIyQ",
+   "url": "https://www.youtube.com/watch?v=sufzux6dIyQ",
+   "title": "World Dance Fitness with Olga | Learn How to Greek Dance!",
+   "channel": "shamiramdance",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3-4 / 5-6-7-8",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces herself and her partner, and explains the purpose of the lesson."
+    },
+    {
+     "t": "1:00",
+     "seconds": 60,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the steps without music."
+    },
+    {
+     "t": "4:17",
+     "seconds": 257,
+     "segment": "music_practice",
+     "note": "The teacher and her partner perform the steps with music, gradually increasing the tempo."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Sit and Stretch",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Alternate knee bends with toe touches to the side; Arms extended horizontally, posture upright",
+     "t": "1:26",
+     "seconds": 86
+    },
+    {
+     "name": "Step and Leg Lift",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Step to the side and lift the opposite leg; Arms extended horizontally",
+     "t": "1:40",
+     "seconds": 100
+    },
+    {
+     "name": "Grapevine and Leg Lift",
+     "counts": "1-and-2-and-3-and-4",
+     "description": "Grapevine steps side-to-side ending in a leg lift; Arms extended horizontally",
+     "t": "2:13",
+     "seconds": 133
+    },
+    {
+     "name": "Step, Step, Tap Behind",
+     "counts": "1-2-3-4-5-6-7-8",
+     "description": "Two steps forward followed by a tap behind and three brushes; Arms extended horizontally",
+     "t": "2:51",
+     "seconds": 171
+    },
+    {
+     "name": "Stomp and Draw a Circle",
+     "counts": "1-2-3-4",
+     "description": "Stomp feet together and draw a circle with the big toe; Arms extended horizontally",
+     "t": "3:31",
+     "seconds": 211
+    }
+   ],
+   "cues": [
+    "Sit and stretch",
+    "Step and leg lift",
+    "Grapevine and leg lift",
+    "Step, step, tap behind",
+    "Stomp and draw a circle"
+   ],
+   "images": [
+    "long string of people",
+    "long spiral movement"
+   ],
+   "common_mistakes": [
+    "Don't step on your own foot"
+   ],
+   "safety": [
+    "Allow your body to bounce naturally"
+   ],
+   "teacher_style": "The teacher uses a friendly, encouraging tone and provides clear, step-by-step instructions. She breaks down complex movements into manageable parts and emphasizes the social, community-building aspect of the dance.",
+   "distinctive_method": "The teacher uses a virtual background of ancient Greek ruins to provide context for the dance.",
+   "what_works": [
+    "The teacher breaks down the steps without music first.",
+    "The teacher provides clear, step-by-step instructions.",
+    "The teacher uses simple, repetitive cues."
+   ],
+   "what_hinders": [
+    "The video does not show the full, long string of people that the teacher describes."
+   ],
+   "evidence": [
+    {
+     "start_s": 126,
+     "end_s": 136,
+     "topic": "movement",
+     "observation": "The teacher and her partner perform a lunge into a plie and stretch.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 140,
+     "end_s": 148,
+     "topic": "movement",
+     "observation": "The teacher and her partner perform a step and leg lift.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 208,
+     "topic": "movement",
+     "observation": "The teacher and her partner perform a grapevine step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 251,
+     "end_s": 254,
+     "topic": "movement",
+     "observation": "The teacher and her partner perform a step, step, tap behind.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 331,
+     "end_s": 342,
+     "topic": "movement",
+     "observation": "The teacher and her partner perform a stomp and draw a circle with their big toe.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "steps_read": {
+    "readings": 2,
+    "by": [
+     "gemini-3.5-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "counts_alike": 1.0,
+    "from_s": 40,
+    "to_s": 520,
+    "asked_on": "2026-12-15",
+    "checked_by_a_person": false
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "t6-89Y1G56Q",
@@ -617,11 +763,11 @@
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 6,
+  "gaps": 5,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/greek-dance.json"
  },
- "fingerprint": "9a6aafb3e1a9870c",
- "updated": "2026-12-04"
+ "fingerprint": "89410f70080f85b3",
+ "updated": "2026-12-15"
 }

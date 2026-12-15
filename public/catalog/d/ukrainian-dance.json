@@ -508,16 +508,12 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
    },
    {
     "key": "sound",
@@ -529,12 +525,152 @@
    }
   ],
   "via": {
+   "rhythm": "lesson",
    "mistakes": "lesson",
    "study_video": "lesson"
   },
   "ritual_context": true
  },
  "lessons": [
+  {
+   "youtube_id": "IvgS4KWoyxc",
+   "url": "https://www.youtube.com/watch?v=IvgS4KWoyxc",
+   "title": "Learning Ukrainian Dance pt1",
+   "channel": "3minutesgone",
+   "analysed_on": "2026-12-15",
+   "level": "intermediate",
+   "language": "English",
+   "counting_scheme": "1-and-2-and",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the location and the topic."
+    },
+    {
+     "t": "0:13",
+     "seconds": 13,
+     "segment": "warmup",
+     "note": "The teacher and students perform squats while holding onto chairs."
+    },
+    {
+     "t": "0:22",
+     "seconds": 22,
+     "segment": "context",
+     "note": "The teacher interviews a dance specialist about the dance group."
+    },
+    {
+     "t": "0:50",
+     "seconds": 50,
+     "segment": "warmup",
+     "note": "The teacher attempts a dance move with the group."
+    },
+    {
+     "t": "1:01",
+     "seconds": 61,
+     "segment": "breakdown",
+     "note": "A student demonstrates a step while the teacher counts."
+    },
+    {
+     "t": "1:08",
+     "seconds": 68,
+     "segment": "context",
+     "note": "The teacher interviews a dance instructor."
+    },
+    {
+     "t": "1:23",
+     "seconds": 83,
+     "segment": "follow_along",
+     "note": "The teacher and students practice a step."
+    },
+    {
+     "t": "1:31",
+     "seconds": 91,
+     "segment": "full_demo",
+     "note": "The students perform a sequence of steps."
+    },
+    {
+     "t": "2:37",
+     "seconds": 157,
+     "segment": "other",
+     "note": "The teacher and the dance specialist provide contact information for the dance group."
+    }
+   ],
+   "steps": [
+    {
+     "name": "squishing",
+     "counts": "1-and-2-and",
+     "description": "A step involving a squat and a side-to-side movement."
+    }
+   ],
+   "cues": [
+    "squishing"
+   ],
+   "teacher_style": "The teacher is a vlogger who participates in the class alongside the students. He uses humor and self-deprecation to engage the audience while documenting the learning process.",
+   "distinctive_method": "The teacher documents his own struggle to learn the dance, which serves as a form of peer-learning for the audience.",
+   "what_works": [
+    "The video shows the teacher learning alongside the students, which makes the process relatable."
+   ],
+   "what_hinders": [
+    "The video is a vlog rather than a structured tutorial, so the instruction is fragmented and lacks clear explanations."
+   ],
+   "evidence": [
+    {
+     "start_s": 13,
+     "end_s": 22,
+     "topic": "movement",
+     "observation": "The teacher and students perform squats while holding onto chairs.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 101,
+     "end_s": 105,
+     "topic": "teaching",
+     "observation": "A student demonstrates a step while the teacher counts.",
+     "viewpoint": "mirror",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 131,
+     "end_s": 139,
+     "topic": "movement",
+     "observation": "The students perform a sequence of steps.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 149,
+     "end_s": 156,
+     "topic": "movement",
+     "observation": "The students perform a sequence of steps.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 199,
+     "end_s": 203,
+     "topic": "movement",
+     "observation": "The teacher attempts a jump.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 204,
+     "end_s": 213,
+     "topic": "movement",
+     "observation": "The students perform a sequence of steps.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  },
   {
    "youtube_id": "p4MDkNvJvnQ",
    "url": "https://www.youtube.com/watch?v=p4MDkNvJvnQ",
@@ -633,6 +769,6 @@
   "polished": false,
   "file": "episodes/ukrainian-dance.json"
  },
- "fingerprint": "acc37f0167c39519",
- "updated": "2026-12-04"
+ "fingerprint": "e9bf69cac153ce62",
+ "updated": "2026-12-15"
 }

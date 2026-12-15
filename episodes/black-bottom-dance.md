@@ -1,8 +1,8 @@
 # Black Bottom (dance) — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a hero video; licensed images (3 needed)
+**Gaps** (handed to the research queue): licensed images (3 needed)
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An energetic vernacular jazz dance historian and stage performer who blends historical precision with infectious 1920s comedic timing.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When the Black Bottom Shook Broadway
 NARRATION: This is Black Bottom (dance). 1920s.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (OFTIfk6U3vo)
 ON SCREEN: Title card: Black Bottom (dance) · United States · 1920s
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The Black Bottom is danced solo or by couples, executed to a syncopat
 NARRATION: According to the original sheet music instructions written by Perry Bradford, the sequence opens with a hop forward ('hop down front') followed by a sliding retreat ('doodle back').
 NARRATION: Dancers then execute the 'mooch' to the left and to the right, a shuffle step driven forward by pushing the hips out before the feet follow.
 NARRATION: Watch for The Mooch, Mess Around, Break a Leg.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (OFTIfk6U3vo)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Solo floor space or coupled linear paths across a dance floor or stage apron.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -325,7 +325,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: During its peak in the mid-1920s, the Black Bottom was danced in theatrical revues, cabarets, and mainstream social ballrooms. On stage, performers such as Ann Pennington wore flapper fringe dresses, short silk skirts, and dance shoes suited for energetic floorwork, while male partners such as Tom Patricola wore tuxedos or tailored stage suits. Stella Doyle, featured on the cover of the 1926 sheet music, represented the cabaret performance style of the era. Later film representations depicted ballrooms crowded with flappers and tuxedo-clad partners executing exuberant hops and slides.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'OFTIfk6U3vo', 'checked_by_vision_model': True, 'title': 'The Black Bottom (1927)'}
 Images: 2 licensed — New York, Wid's Films and Film Folks, Inc. / Wikimedia Commons / Public domain (Public domain); NYPL Photo Archives - Helen Armstead-Johnson photograph collection - William Davis, photographer. More metadata at image link https://digitalcollections.nypl.org/items/56650ee0-cfbd-0131-5a8b-58d385a7bbd0 / Wikimedia Commons / CC0 (CC0)
 Footage: Black Bottom — https://archive.org/details/the-real-black-bottom-dance-1927
 Motifs: 1926 Perry Bradford sheet music cover showing Stella Doyle, Flapper fringed skirts swinging during pelvic isolations, Muddy riverbank imagery contrasting with sparkling Broadway prosceniums, Vintage 78-RPM shellac records spinning on a phonograph
@@ -335,9 +335,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 54 tutorial(s) of the african-diaspora family studied · videos studied: 54
+Source: 58 tutorial(s) of the african-diaspora family studied · videos studied: 58
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → full; repetitions per step: about 4
-Cues: rock step; 1-2-3; bend your knees; quick quick slow; keep your legs bent; engage your glutes; hit each point; just step step steps; keep body in a vertical alignment; one two; just like that; real quick
+Cues: rock step; bend your knees; quick quick slow; 1-2-3; y cierra; y uno dos tres cuatro cinco seis siete ocho; side step; have fun; 5-6-7-8-hold; lets build it up; now put them together; bend the knees
 
 Sources (5): https://en.wikipedia.org/wiki/Black_Bottom_(dance); https://www.wikidata.org/wiki/Q608451; https://es.wikipedia.org/wiki/Black_bottom; https://de.wikipedia.org/wiki/Black_Bottom; https://it.wikipedia.org/wiki/Black_bottom_(danza)

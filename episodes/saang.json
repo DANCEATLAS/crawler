@@ -1,0 +1,843 @@
+{
+ "slug": "saang",
+ "name": "Saang",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:39Z",
+ "researched_at": "2026-12-15T04:01:58Z",
+ "qc_score": 9.7,
+ "status": "draft",
+ "release_status": "not_validated",
+ "sacred": false,
+ "chapters_note": null,
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An authoritative yet engaging traditional folk artist deep in the Haryanvi oral theatre tradition.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Saang",
+   "Swang",
+   "Svang",
+   "Sang",
+   "Sāngīt"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Saang",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Voices in the Circle: The Storytelling Arts of Saang",
+     "This is Saang. 18th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Saang · India · 18th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Saang, also known as Swang or Svang, is an ancient folk dance-theatre tradition of northern India, taking its name from the Sanskrit word for disguise or imitation.",
+     "The foundation of the modern style is traditionally credited to Kishan Lal Bhaat around two hundred years ago, alongside early contributions from Kavi Shankar Dass of Meerut and Ali Bux of Rewari."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Saang is performed during community festivals such as Holi, seasonal celebrations, and folk theatre gatherings.",
+     "Narrative themes divide into temple-based religious epics—drawn from the Ramayana, Mahabharata, and Puranas—and community-focused secular tales covering legendary romances and heroic sagas like Raja Vikramaditya, Pooran Bhagat, Heer Ranjha, and Jaani Chor.",
+     "Every drama typically resolves with the moral victory of good over evil.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage: Swang Folk (https://archive.org/details/dni.ncaa.CVI-SUR_R_606-UMHB)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "Saang is primarily dialogue-oriented and narrative-driven rather than movement-focused, combining dance, music, mimicry, and spontaneous oral prose.",
+     "Presentations begin with the Googa Dhamoda dance form and an invocation song to Bhawani.",
+     "Movement within Saang is tightly woven into dramatic characterization, featuring rapid question-and-answer exchanges and comedic routines led by the stock jester character, the makhaulia.",
+     "Watch for Googa Dhamoda."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Circular central open area or simple elevated wooden platform surrounded by audience"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music serves as the emotional engine of a Saang performance, commencing an hour before the drama begins as musicians perform devotional songs to set the atmosphere.",
+     "The music blends semi-classical Indian ragas with Haryanvi folk music styles, prominently featuring Raagani singing alongside poetic structures such as chambolas, kafias, and savias.",
+     "Listen for the sarangi, dholak, nagara, nakkara.",
+     "Resonant Haryanvi Raagani vocals accompanied by melodic sarangi phrasing and driving dholak or nagara drum rhythms suited for open-air acoustic spaces."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Chambola, Kafia, Savia, and Raagani folk song rhythmic cycles"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Traditional Saang is staged in open-air circular spaces or simple temporary wooden stages without backdrops, curtains, green rooms, microphones, or loudspeakers.",
+     "In historic times, nocturnal performances were illuminated by Roman torches known as mashals.",
+     "Costumes play a crucial role in visual identification, particularly for male actors impersonating female characters through elaborate makeup, traditional skirts, and ornaments."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key figures who shaped Haryanvi and North Indian Saang include Pandit Deep Chand Bahman of Khanda, Sonipat—known as the 'Shakespeare of Haryana' for incorporating martial music and balladry during World War I—and Pandit Lakhmi Chand, celebrated as 'Surya Kavi'.",
+     "Other master poets (Lok Kavi) include Jat Mehar Singh, Baje Bhagat, Pandit Mange Ram, and Pandit Ramkishan Vyas of Narnaund.",
+     "Regional variants of Saang exist across Haryana, Uttar Pradesh, Rajasthan, Punjab, and the Malwa region of Madhya Pradesh.",
+     "Saang traces a historical trajectory from ancient Sanskrit drama concepts (such as sangitaka) through medieval folk storytelling into modern South Asian performance art."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Saang is child of Nautanki: Evolved from Swang traditions, incorporating proscenium stage curtains, nagara drums, and prose narrative.",
+     "Saang is sibling of Tamasha: Shares roots in the broader Swang matrix of North Indian folk theatre.",
+     "Saang is sibling of Khyal: Rajasthani folk theatre form originating from shared Swang performance traditions."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "Try one step",
+    "duration_s": 60,
+    "narration": [
+     "Before we go, one step. Googa Dhamoda opening dance movement",
+     "Theatrical spatial walking in circular performance area",
+     "Count it: .",
+     "Chapter 1 takes it slowly from here."
+    ],
+    "on_screen": [
+     "Instructor, front view, slow",
+     "Count on screen"
+    ],
+    "music": "lesson_slow"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Step into the open-air arenas of Northern India where poets, singers, and actors bring ancient folk epics to life through song, mimicry, and dynamic dialogue.",
+     "Sources: 3 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 555
+ },
+ "chapters": [
+  {
+   "chapter": 1,
+   "title": "First steps",
+   "goal": "Master arena spatial awareness and basic expressive vocal projection",
+   "level": "Beginner",
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 1 — First steps. Today: Master arena spatial awareness and basic expressive vocal projection.",
+      "Level: Beginner. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative yet engaging traditional folk artist deep in the Haryanvi oral theatre tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, open theatrical stance suited for multi-directional arena performance",
+      "Expressive dramatic gestures used to reinforce oral verse, character dialogue, and mimicry"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Chambola, Kafia, Savia, and Raagani folk song rhythmic cycles.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Googa Dhamoda opening dance movement",
+      "Step 2: Theatrical spatial walking in circular performance area",
+      "Drill: Practice 360-degree dramatic positioning on an open floor"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Improvised facial and gesture mimicry (naqal)",
+      "Drill: Recite simple poetic lines while maintaining continuous eye contact around a circle"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid turning your back to one section of the surrounding audience for extended periods during central dialogue."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice."
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: Master arena spatial awareness and basic expressive vocal projection.",
+      "Saang is performed during community festivals such as Holi, seasonal celebrations, and folk theatre gatherings.",
+      "Next: Chapter 2."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "title": "Building the dance",
+   "goal": "the building the dance of Saang",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 2 — Building the dance. Today: the building the dance of Saang.",
+      "Level: intermediate. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative yet engaging traditional folk artist deep in the Haryanvi oral theatre tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, open theatrical stance suited for multi-directional arena performance",
+      "Expressive dramatic gestures used to reinforce oral verse, character dialogue, and mimicry"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Chambola, Kafia, Savia, and Raagani folk song rhythmic cycles.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Googa Dhamoda opening dance movement",
+      "Step 2: Theatrical spatial walking in circular performance area"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Step 3: Improvised facial and gesture mimicry (naqal)",
+      "Googa Dhamoda: Traditional dance form executed at the start of the Saang performance"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid turning your back to one section of the surrounding audience for extended periods during central dialogue."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circular central open area or simple elevated wooden platform surrounded by audience"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the building the dance of Saang.",
+      "Key figures who shaped Haryanvi and North Indian Saang include Pandit Deep Chand Bahman of Khanda, Sonipat—known as the 'Shakespeare of Haryana' for incorporating martial music and balladry during World War I—and Pandit Lakhmi Chand, celebrated as 'Surya Kavi'.",
+      "Next: Chapter 3."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "title": "Dancing it fully",
+   "goal": "the dancing it fully of Saang",
+   "level": null,
+   "scenes": [
+    {
+     "code": "welcome",
+     "title": "Welcome",
+     "duration_s": 45,
+     "narration": [
+      "Chapter 3 — Dancing it fully. Today: the dancing it fully of Saang.",
+      "Level: advanced. Difficulty of the dance overall: intermediate.",
+      "Your instructor: An authoritative yet engaging traditional folk artist deep in the Haryanvi oral theatre tradition."
+     ],
+     "on_screen": [
+      "Instructor front view, name of the chapter, the three things you will learn"
+     ],
+     "music": "theme (10 s) then silence"
+    },
+    {
+     "code": "body",
+     "title": "Body and posture",
+     "duration_s": 60,
+     "narration": [
+      "Upright, open theatrical stance suited for multi-directional arena performance",
+      "Expressive dramatic gestures used to reinforce oral verse, character dialogue, and mimicry"
+     ],
+     "on_screen": [
+      "Instructor front then side view; freeze-frame on validated posture"
+     ],
+     "music": "silence"
+    },
+    {
+     "code": "count",
+     "title": "Count and rhythm",
+     "duration_s": 60,
+     "narration": [
+      "Count: .",
+      "Rhythm pattern: Chambola, Kafia, Savia, and Raagani folk song rhythmic cycles.",
+      "Clap it first, then step it in place."
+     ],
+     "on_screen": [
+      "Counts on screen, flashing on the beat",
+      "Metronome — tempo MISSING, use a slow comfortable pulse"
+     ],
+     "music": "lesson_slow (clicks only until the step lands)",
+     "needs": [
+      "tempo",
+      "meter"
+     ]
+    },
+    {
+     "code": "step_a",
+     "title": "Step A — slowly",
+     "duration_s": 150,
+     "narration": [
+      "Step 1: Theatrical spatial walking in circular performance area",
+      "Step 2: Improvised facial and gesture mimicry (naqal)"
+     ],
+     "on_screen": [
+      "Instructor front view, then back view (student's perspective); repetitions per step: about 4",
+      "Counts on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "step_b",
+     "title": "Step B — the next layer",
+     "duration_s": 150,
+     "narration": [
+      "Googa Dhamoda: Traditional dance form executed at the start of the Saang performance"
+     ],
+     "on_screen": [
+      "Instructor front and back view; slow, then half tempo",
+      "Name of the signature move on screen"
+     ],
+     "music": "lesson_slow",
+     "counts": "",
+     "repetitions": 3
+    },
+    {
+     "code": "combine",
+     "title": "Put it together",
+     "duration_s": 120,
+     "narration": [
+      "Step A, then Step B, without stopping. Slow first.",
+      "Now half tempo. Now full tempo.",
+      "Mirror: the instructor faces you and mirrors, so your right is your right."
+     ],
+     "on_screen": [
+      "Split screen: front view / back view",
+      "Tempo label changes: slow → half → full"
+     ],
+     "music": "lesson_slow then lesson_full"
+    },
+    {
+     "code": "mistakes",
+     "title": "Common mistakes and what to avoid",
+     "duration_s": 60,
+     "narration": [
+      "Avoid turning your back to one section of the surrounding audience for extended periods during central dialogue."
+     ],
+     "on_screen": [
+      "Side-by-side: source-supported correction"
+     ],
+     "music": "silence",
+     "options": [],
+     "derived_note": "options are derived teaching suggestions, not facts from the sources"
+    },
+    {
+     "code": "music_run",
+     "title": "Dance it to the music",
+     "duration_s": 120,
+     "narration": [
+      "Count-in: .",
+      "Full tempo, the whole sequence, twice. Formation: Circular central open area or simple elevated wooden platform surrounded by audience"
+     ],
+     "on_screen": [
+      "Wide shot, instructor and two students",
+      "Track: lesson_full (tempo MISSING)"
+     ],
+     "music": "lesson_full"
+    },
+    {
+     "code": "close",
+     "title": "Recap",
+     "duration_s": 40,
+     "narration": [
+      "You can now: the dancing it fully of Saang.",
+      "Saang traces a historical trajectory from ancient Sanskrit drama concepts (such as sangitaka) through medieval folk storytelling into modern South Asian performance art.",
+      "You know the dance. Go and dance it with people."
+     ],
+     "on_screen": [
+      "Recap card with the counts",
+      "Next chapter card"
+     ],
+     "music": "theme (10 s)"
+    }
+   ]
+  }
+ ],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Chambola, Kafia, Savia, and Raagani folk song rhythmic cycles",
+  "instruments": [
+   "sarangi",
+   "dholak",
+   "nagara",
+   "nakkara"
+  ],
+  "vocal_style": "Haryanvi Raagani style, involving verse recitation, sung dialogues, and devotional offerings (bhait)",
+  "musical_form": "Opens with an hour of preparatory singing and Bhawani invocation, followed by Chambolas and back-and-forth sung dialogue",
+  "mood": [
+   "dramatic",
+   "festive",
+   "devotional",
+   "heroic",
+   "humorous"
+  ],
+  "sound_description": "Resonant Haryanvi Raagani vocals accompanied by melodic sarangi phrasing and driving dholak or nagara drum rhythms suited for open-air acoustic spaces.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Saang (India). Rhythm pattern: Chambola, Kafia, Savia, and Raagani folk song rhythmic cycles. Instruments: sarangi, dholak, nagara, nakkara. Vocal style: Haryanvi Raagani style, involving verse recitation, sung dialogues, and devotional offerings (bhait). Form: Opens with an hour of preparatory singing and Bhawani invocation, followed by Chambolas and back-and-forth sung dialogue. Mood: dramatic, festive, devotional, heroic, humorous. It should sound like this: Resonant Haryanvi Raagani vocals accompanied by melodic sarangi phrasing and driving dholak or nagara drum rhythms suited for open-air acoustic spaces. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Traditional Saang is staged in open-air circular spaces or simple temporary wooden stages without backdrops, curtains, green rooms, microphones, or loudspeakers. In historic times, nocturnal performances were illuminated by Roman torches known as mashals. Costumes play a crucial role in visual identification, particularly for male actors impersonating female characters through elaborate makeup, traditional skirts, and ornaments. Historical Haryanvi poetic texts describe classic stage attire including a black skirt (daman) paired with a red bodice (kand). While modern adaptations have occasionally moved to proscenium stages, traditional performances maintain an intimate, unamplified open-air setting.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ASwang_performers.JPG",
+    "https://commons.wikimedia.org/wiki/File%3ASwang_as_duet.JPG"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Swang_performers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Swang_performers.JPG/1280px-Swang_performers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dr. Satish Kashyap / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASwang_performers.JPG",
+    "description": "Dr Sandhya Sharma and Dr Satish Kashyap"
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Swang_as_duet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Swang_as_duet.JPG/1280px-Swang_as_duet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Dr. Satish Kashyap / Wikimedia Commons / CC0",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ASwang_as_duet.JPG",
+    "description": "Duet by Dr Sandhya Sharma and Dr Satish Kashyap"
+   }
+  ],
+  "footage": [
+   {
+    "title": "Swang Folk",
+    "url": "https://archive.org/details/dni.ncaa.CVI-SUR_R_606-UMHB",
+    "year": 1993,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Swang Folk",
+    "url": "https://archive.org/details/dni.ncaa.CVI-SUR_R_607-UMHB",
+    "year": 1993,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   },
+   {
+    "title": "Swang Folk",
+    "url": "https://archive.org/details/dni.ncaa.CVI-SUR_R_608-UMHB",
+    "year": 1993,
+    "license": "unknown (Internet Archive)",
+    "attribution": "Internet Archive"
+   }
+  ],
+  "motifs": [
+   "Circular open-air stage surrounded by village audience",
+   "Traditional dholak and sarangi players seated alongside performers",
+   "Expressive theatrical makeup and classic Haryanvi folk attire"
+  ],
+  "costume_notes": "Traditional Saang is staged in open-air circular spaces or simple temporary wooden stages without backdrops, curtains, green rooms, microphones, or loudspeakers. In historic times, nocturnal performances were illuminated by Roman torches known as mashals. Costumes play a crucial role in visual identification, particularly for male actors impersonating female characters through elaborate makeup, traditional skirts, and ornaments. Historical Haryanvi poetic texts describe classic stage attire including a black skirt (daman) paired with a red bodice (kand). While modern adaptations have occasionally moved to proscenium stages, traditional performances maintain an intimate, unamplified open-air setting.",
+  "setting_notes": "Saang is performed during community festivals such as Holi, seasonal celebrations, and folk theatre gatherings. Narrative themes divide into temple-based religious epics—drawn from the Ramayana, Mahabharata, and Puranas—and community-focused secular tales covering legendary romances and heroic sagas like Raja Vikramaditya, Pooran Bhagat, Heer Ranjha, and Jaani Chor. Every drama typically resolves with the moral victory of good over evil. In the modern era, Saang has also served as an educational medium for public messaging, including health awareness, literacy campaigns, and social empowerment.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "1-2-3-4",
+   "1-2-3",
+   "1 2 3 4",
+   "1-2-3-4-5-6-7-8",
+   "5-6-7-8",
+   "hop back",
+   "1 2 3 4 5 6",
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Saang",
+  "https://www.wikidata.org/wiki/Q1346068",
+  "https://de.wikipedia.org/wiki/Swang"
+ ],
+ "claims_verified": 8,
+ "claims": 8,
+ "polished": false,
+ "input_fingerprint": "16aa6d448d136754a181fa3851f9f411d90117c872b0110d1612822c1ce899a4",
+ "hero_checked": null
+}

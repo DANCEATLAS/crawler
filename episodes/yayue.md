@@ -1,8 +1,8 @@
 # Yayue — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 9.85 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** A meticulous historian-choreographer who treats every movement as a sacred political decree.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: In 1116, Emperor Huizong gifted 428 instruments and 572 costumes to Korea, creating a time capsule of ancient Chinese melodies that survived while the original tradition vanished in its homeland.
 NARRATION: This is Yayue. 11th century BCE to present.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (-jamHYmIcI0)
 ON SCREEN: Title card: Yayue · China · 11th century BCE to present
 MUSIC: theme (30 s)
 
@@ -38,7 +38,7 @@ NARRATION: Dances are divided into 'civil' (Wenwu) and 'military' (Wuwu).
 NARRATION: Dancers are arranged in square formations (Yi) where the number of rows indicates rank: 8x8 for emperors, 6x6 for nobles, and 4x4 or 2x2 for lower officials.
 NARRATION: The movements are slow and stately, following a monophonic musical pulse.
 NARRATION: Watch for Wenwu (Civil Dance), Wuwu (Military Dance).
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (-jamHYmIcI0)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Strict square rows (Yi) in the courtyard, oriented toward the cardinal directions.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -107,7 +107,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': '-jamHYmIcI0', 'checked_by_vision_model': True, 'title': '#Beautiful #Girls Performing on #Ancient #Traditional #Music #Yayue #chinese #Ancient #music #Dance'}
 Images: 4 licensed — The original uploader was Zzjgbc at Chinese Wikipedia. / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0); ChaiCat / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Noh Mun Duek / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Huanokinhejo / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: The 16 bronze bells of the Bianzhong, The serrated back of the wooden tiger (Yu), The strict geometric grid of dancers seen from above, The contrast of silk robes against stone courtyards
@@ -117,9 +117,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 66 tutorial(s) of the ritual-sacred family studied · videos studied: 66
+Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
 Counting: count the 4 to 8 beats per phrase bar out loud, then in pairs of bars
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
 
 Sources (6): https://en.wikipedia.org/wiki/Yayue; https://www.wikidata.org/wiki/Q15056301; https://es.wikipedia.org/wiki/Yayue; https://fr.wikipedia.org/wiki/Yayue; https://pt.wikipedia.org/wiki/Yayue; https://it.wikipedia.org/wiki/Yayue

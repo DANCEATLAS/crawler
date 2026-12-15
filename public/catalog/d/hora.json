@@ -481,7 +481,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 11,
+  "have": 12,
   "of": 15,
   "missing": [
    {
@@ -495,13 +495,153 @@
    {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "study_video": "lesson"
+  }
  },
+ "lessons": [
+  {
+   "youtube_id": "j3LYf2bIuG4",
+   "url": "https://www.youtube.com/watch?v=j3LYf2bIuG4",
+   "title": "Carlie's Hora Dance Tutorial",
+   "channel": "Carlie Huberman",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "step-cross-step-cross-step-kick-step-kick",
+   "parts": [
+    {
+     "t": "0:00",
+     "seconds": 0,
+     "segment": "intro",
+     "note": "The teacher introduces the dance and the song."
+    },
+    {
+     "t": "0:16",
+     "seconds": 16,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the basic steps of the Hora."
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "context",
+     "note": "The teacher explains the group aspect of the dance."
+    },
+    {
+     "t": "1:48",
+     "seconds": 108,
+     "segment": "music_practice",
+     "note": "The teacher practices the steps with music."
+    },
+    {
+     "t": "2:28",
+     "seconds": 148,
+     "segment": "breakdown",
+     "note": "The teacher explains the change in the music and the corresponding change in the dance."
+    },
+    {
+     "t": "3:30",
+     "seconds": 210,
+     "segment": "other",
+     "note": "The teacher explains the group dynamics and the 'snake' formation."
+    },
+    {
+     "t": "4:18",
+     "seconds": 258,
+     "segment": "other",
+     "note": "The teacher explains the 'chairs' part of the dance."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Basic step",
+     "counts": "step-cross-step-cross-step-kick-step-kick",
+     "description": "A sequence of steps and kicks performed in a circle."
+    }
+   ],
+   "cues": [
+    "step, cross, step, cross, step, kick, step, kick"
+   ],
+   "images": [
+    "concentric circles",
+    "snake",
+    "chairs"
+   ],
+   "teacher_style": "The teacher is enthusiastic and encouraging, focusing on making the dance accessible for beginners. She uses a casual, friendly tone and emphasizes that the dance is meant to be fun rather than technically perfect.",
+   "distinctive_method": "The teacher emphasizes that the dance is about the group experience and having fun, rather than perfect technique, and encourages learners to just keep moving if they get confused.",
+   "what_works": [
+    "The teacher breaks down the steps clearly and repeats them multiple times.",
+    "The teacher uses simple, easy-to-follow cues."
+   ],
+   "what_hinders": [
+    "The video does not show the dance from multiple angles, which could make it harder to follow for some learners."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and explains the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 20,
+     "end_s": 30,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step of the Hora.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 45,
+     "end_s": 55,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the kick step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 155,
+     "end_s": 165,
+     "topic": "movement",
+     "observation": "The teacher practices the steps with music.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 235,
+     "end_s": 245,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the change in the dance when the music changes.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 395,
+     "end_s": 405,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'snake' formation.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -511,6 +651,6 @@
   "polished": false,
   "file": "episodes/hora.json"
  },
- "fingerprint": "605828095c8620d9",
- "updated": "2026-12-04"
+ "fingerprint": "b05d170323ef9e76",
+ "updated": "2026-12-15"
 }

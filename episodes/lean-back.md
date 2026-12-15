@@ -1,8 +1,8 @@
 # Lean Back — episode pack
 
-*Status: draft · built 2026-12-14 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 9.7 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out; what to avoid / common mistakes
+**Gaps** (handed to the research queue): tempo (bpm); meter; licensed images (3 needed); licensed reference footage; two or more connections; teaching steps written out
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An urban dance historian with a deep knowledge of 2000s hip-hop club culture
@@ -71,7 +71,7 @@ NEEDS: connections
 
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. {'movement': 'Shoulder Lean', 'description': 'Isolate the right shoulder and throw it backward in exact timing with the heavy club beat.'}
-NARRATION: Count it: .
+NARRATION: Count it: 1-1-2 / 1-2-3.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -99,7 +99,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-1-2 / 1-2-3.
 NARRATION: Rhythm pattern: uptempo hip hop beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -113,11 +113,13 @@ NARRATION: Drill: Stand in a relaxed urban posture with feet shoulder-width apar
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Drill: Listen to the percussion and isolate the right shoulder
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
 NEEDS: teaching steps
 
 ### 6. Put it together (120 s) · `combine`
@@ -130,14 +132,16 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: being too stiff
+NARRATION: Teachers of this dance warn against: looking robotic
+NARRATION: Teachers of this dance warn against: not bending the knees enough
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays.
 MUSIC: silence
 OPTIONS: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-1-2 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -167,7 +171,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-1-2 / 1-2-3.
 NARRATION: Rhythm pattern: uptempo hip hop beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -180,12 +184,14 @@ NARRATION: Step 1: {'movement': 'Shoulder Lean', 'description': 'Isolate the rig
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Lean: Throwing back the right shoulder to the beat of the song.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -196,14 +202,16 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: being too stiff
+NARRATION: Teachers of this dance warn against: looking robotic
+NARRATION: Teachers of this dance warn against: not bending the knees enough
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays.
 MUSIC: silence
 OPTIONS: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-1-2 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Informal party or club floor configuration
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -233,7 +241,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-1-2 / 1-2-3.
 NARRATION: Rhythm pattern: uptempo hip hop beat.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -246,12 +254,14 @@ NARRATION: Step 1: {'movement': 'Shoulder Lean', 'description': 'Isolate the rig
 ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Shoulder Lean: Throwing back the right shoulder to the beat of the song.
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-1-2 / 1-2-3 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -262,14 +272,16 @@ ON SCREEN: Tempo label changes: slow → half → full
 MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
-ON SCREEN: Correction withheld until evidence is available
+NARRATION: Teachers of this dance warn against: being too stiff
+NARRATION: Teachers of this dance warn against: looking robotic
+NARRATION: Teachers of this dance warn against: not bending the knees enough
+ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays.
 MUSIC: silence
 OPTIONS: Seated or supported option: Sit upright in a stable chair with feet flat on the floor, maintaining a relaxed posture. · For children: A rhythm game where children freeze or lean their shoulder back whenever the main hook plays. (options are derived teaching suggestions, not facts from the sources)
-NEEDS: what_to_avoid
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-1-2 / 1-2-3.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Informal party or club floor configuration
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -308,9 +320,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 167 tutorial(s) of the street-urban family studied · videos studied: 167
-Counting: 
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 5-6-7-8; one two three four; cross; let's go; anchor in place; bend your knees; one and two; step touch; drop; hit; out; in
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-1-2 / 1-2-3
+Demonstration: views used by most teachers: front, side; tempo progression: slow → full; repetitions per step: about 4
+Cues: lean back; hit; boom; twist back; shoulders back; bend your knees
+Common mistakes the studied teachers name: being too stiff; looking robotic; not bending the knees enough
 
 Sources (5): https://en.wikipedia.org/wiki/Lean_Back; https://www.wikidata.org/wiki/Q2441388; https://es.wikipedia.org/wiki/Lean_Back; https://de.wikipedia.org/wiki/Lean_Back; https://it.wikipedia.org/wiki/Lean_Back

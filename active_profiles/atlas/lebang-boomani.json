@@ -1,13 +1,84 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "5",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Women wave colorful scarves through the air to mimic catching insects; men operate bamboo tokkas with hands.",
+      "difficulty": "beginner",
+      "footwork": "not described in sources",
+      "formation_and_space": "Group performance on hill slopes or open ceremonial areas, divided by gendered roles.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Complementary group interplay between men setting rhythm with clappers and women sweeping through space with scarves.",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Men manipulate bamboo clappers to generate rhythmic sounds attracting insects.",
+          "name": "Tokka clapping"
+        },
+        {
+          "description": "Women manipulate colorful scarves in sweeping motions to represent capturing lebang insects.",
+          "name": "Scarf wave capture"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "not described in sources"
+    },
+    "music_profile": {
+      "instruments": [
+        "tokkas (bamboo clappers)",
+        "flute",
+        "khamb",
+        "pung",
+        "sarinda"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "joyful",
+        "agrarian",
+        "festive",
+        "rhythmic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic play set by bamboo tokkas (clappers).",
+      "sound_description": "A traditional Tripuri ensemble featuring the sharp, rhythmic clack of bamboo tokkas paired with the resonance of khamb and pung drums, layered with melodic phrasing from the bamboo flute and bowed sarinda.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Men handle bamboo tokkas (clappers) in rhythmic cadence to set the tempo.",
+        "Women hold colorful scarves in hand and wave them rhythmically across body levels.",
+        "Women move across the space mimicking the gathering and catching of lebang insects."
+      ],
+      "formation": "Group formation featuring men providing percussive rhythm while women execute scarf-waving movements.",
+      "level_notes": "Suitable for folk dance beginners focused on spatial movement and basic prop handling.",
+      "rhythm": "Set by the acoustic clack of bamboo tokkas along with khamb and pung percussion."
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "8a6e538e4838b0d2761695a6776408299658e1608c2f9281644e9102f8ed974f",
+  "fingerprint": "edaf670613ae2e45f98d5f1402cadf016616870a28cb3de7d72c0717d5f96548",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +86,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture, what_to_avoid",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +104,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork patterns and spatial formations do female dancers use while waving scarves during Lebang Boomani? Evidence needed: Video analysis of authentic field recordings or performance archives of Lebang Boomani in Tripura."
     ]
   },
   "id": "atlas:lebang-boomani",
@@ -45,8 +116,18 @@
   ],
   "music_options": [],
   "name": "Lebang Boomani",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "994c8a71d9e9b72d",
+      "next_evidence": "Video analysis of authentic field recordings or performance archives of Lebang Boomani in Tripura.",
+      "question": "What specific footwork patterns and spatial formations do female dancers use while waving scarves during Lebang Boomani?",
+      "source": "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+      "status": "candidate_unreviewed",
+      "why_needed": "Movement details for feet, torso, and exact spatial path are not described in the text sources."
+    }
+  ],
+  "research_file": "research_results/lebang-boomani.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +138,9 @@
   },
   "slug": "lebang-boomani",
   "sources": [
-    "https://en.wikipedia.org/wiki/Lebang_Boomani_dance",
-    "https://tripura.gov.in/folk-dances"
+    "https://en.wikipedia.org/wiki/Dances_of_Tripura",
+    "https://www.wikidata.org/wiki/Q17068174"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

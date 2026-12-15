@@ -1,0 +1,368 @@
+{
+ "slug": "angama",
+ "name": "Angama",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:37Z",
+ "researched_at": "2026-12-15T04:26:09Z",
+ "qc_score": 9.85,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "An esteemed Yaeyama cultural practitioner who conveys deep reverence for ancestral memory alongside an engaging appreciation for sacred humor.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Angama",
+   "Angama odori",
+   "Angama dance",
+   "Yaeyama Angama"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Angama",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "When Spirits Speak: The Masked Ancestors of Yaeyama",
+     "This is Angama. Edo period (1657) to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (c9FvLiph3q4)",
+     "Title card: Angama · Japan · Edo period (1657) to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Angama traces its history in the Yaeyama Islands of Okinawa, Japan, back to the 17th century.",
+     "The performance shares its mainland Japanese Buddhist origins with Okinawa Island's Eisā tradition, specifically through the introduction of nenbutsu chanting practices.",
+     "According to the genealogy of the San'yō lineage, samurai leader Miyara Chōjū traveled from Yaeyama to Okinawa to pay tribute in 1657 and brought nenbutsu practices back to the southern islands."
+    ],
+    "on_screen": [
+     "Map: Japan · East Asia",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Angama is performed exclusively during Sōrin (the Yaeyama Bon Festival), celebrated in the seventh month of the lunar calendar to welcome and entertain the spirits of ancestors returning to the earthly world.",
+     "The performance serves a dual sacred and communal purpose: honoring ancestors through solemn nenbutsu chanting and offering cathartic levity through the witty dialogue between the living descendants and the masked spirits of Ushumai and Nmi.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "In rural communities and remote islands, Angama is performed outdoors in a garden space where dancers form a wide circle around a central ensemble of singers and musicians.",
+     "Male and female dancers circle around the central group, moving to the rhythmic pulse of drums, gongs, flutes, and sanshin while clapping along with the beat.",
+     "In the samurai communities of Ishigaki Island, the performance takes place indoors.",
+     "Watch for Nenbutsu Hand Clap, Ushumai and Nmi Dialogue."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (c9FvLiph3q4)",
+     "Captions name each signature move as it appears",
+     "Formation: Circular formation surrounding musicians in open gardens (rural style) or indoor home arrangement facing spectators (samurai style)"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment of Angama relies heavily on sacred nenbutsu songs, which were traditionally subject to strict cultural taboo and forbidden from being sung out of season.",
+     "The central musical ensemble plays the sanshin (the Okinawan three-stringed lute), taiko drums, transverse flutes, and gongs, varying by regional tradition.",
+     "Listen for the sanshin, taiko, flute, gong.",
+     "Melodic sanshin strumming paired with clear transverse flute melodies, anchored by steady taiko drum beats, metallic gong strikes, and choral nenbutsu chanting interspersed with spoken comedic dialogue."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic accompaniment driven by taiko drum pulse and synchronized hand clapping"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Angama is intrinsically tied to the domestic and sacred spaces of the Yaeyama Islands during Sōrin, the local name for the Bon Festival.",
+     "Indoor samurai-style Angama takes place around the family altar inside traditional residences surrounded by community spectators.",
+     "Rural Angama takes place in open private gardens."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Key historical figures associated with the establishment and study of Angama include samurai leader Miyara Chōjū, who introduced nenbutsu practices to Yaeyama in 1657; Taichū (1552–1639), the Jōdo sect monk whose Buddhist teachings informed Okinawan nenbutsu; local historian Kishaba Eijun, who categorized the samurai and rural traditions; folklorist Shinjō Toshio; and folk music researcher Sakai Masako.",
+     "Angama traditions across Yaeyama are categorized into two primary structural variants: the indoor performance of the four samurai communities of Ishigaki Island, and the outdoor garden performances of rural commoners.",
+     "Angama evolved from 17th-century Japanese Buddhist nenbutsu practices combined with native Ryukyuan ancestral veneration rites across the Yaeyama archipelago."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Angama is sibling of Eisā: Shares a common mainland Japanese origin rooted in Buddhist nenbutsu practices introduced to Okinawa.",
+     "Angama is variant of Mushāma: A related Bon ancestral ritual performance unique to Hateruma Island in the Yaeyama archipelago.",
+     "Angama is variant of Jiruku: Bon festival performance practiced by the northern community of Kohama Island.",
+     "Angama is variant of Minma buduri: Bon festival dance performed by the southern community of Kohama Island."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Angama is an ancestral spirit ritual performed during the Bon festival (Sōrin). Singing nenbutsu songs out of their proper lunar season was historically considered taboo."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "During the Obon festival in Okinawa's Yaeyama Islands, masked ancestral spirits visit homes to dance sacred chants and answer life's funniest questions about the afterlife.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmic accompaniment driven by taiko drum pulse and synchronized hand clapping",
+  "instruments": [
+   "sanshin",
+   "taiko",
+   "flute",
+   "gong"
+  ],
+  "vocal_style": "Sacred nenbutsu chanting paired with spoken comical dialogue in regional dialect",
+  "musical_form": "Alternating vocal nenbutsu chants and conversational spoken interludes",
+  "mood": [
+   "reverent",
+   "humorous",
+   "sacred",
+   "ancestral"
+  ],
+  "sound_description": "Melodic sanshin strumming paired with clear transverse flute melodies, anchored by steady taiko drum beats, metallic gong strikes, and choral nenbutsu chanting interspersed with spoken comedic dialogue.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Angama (Japan). Rhythm pattern: Rhythmic accompaniment driven by taiko drum pulse and synchronized hand clapping. Instruments: sanshin, taiko, flute, gong. Vocal style: Sacred nenbutsu chanting paired with spoken comical dialogue in regional dialect. Form: Alternating vocal nenbutsu chants and conversational spoken interludes. Mood: reverent, humorous, sacred, ancestral. It should sound like this: Melodic sanshin strumming paired with clear transverse flute melodies, anchored by steady taiko drum beats, metallic gong strikes, and choral nenbutsu chanting interspersed with spoken comedic dialogue. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "c9FvLiph3q4",
+   "checked_by_vision_model": false,
+   "title": "Fusion Dance Performance of 3rd year(2014 Bach) BPT stds SME Angamaly"
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Angama is intrinsically tied to the domestic and sacred spaces of the Yaeyama Islands during Sōrin, the local name for the Bon Festival. Indoor samurai-style Angama takes place around the family altar inside traditional residences surrounded by community spectators. Rural Angama takes place in open private gardens. Dancers and musicians surround the central figures, while the primary ancestral spirits are represented by performers wearing distinct wooden or papier-mâché masks depicting Ushumai (a grinning old man) and Nmi (an old woman).",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Expressive wooden masks of Ushumai (old man) and Nmi (old woman)",
+   "Traditional home altars illuminated during the Sōrin festival",
+   "Concentric circular movement of dancers in moonlit village gardens",
+   "Sanshin player leading a parading procession through village paths"
+  ],
+  "costume_notes": "Angama is intrinsically tied to the domestic and sacred spaces of the Yaeyama Islands during Sōrin, the local name for the Bon Festival. Indoor samurai-style Angama takes place around the family altar inside traditional residences surrounded by community spectators. Rural Angama takes place in open private gardens. Dancers and musicians surround the central figures, while the primary ancestral spirits are represented by performers wearing distinct wooden or papier-mâché masks depicting Ushumai (a grinning old man) and Nmi (an old woman).",
+  "setting_notes": "Angama is performed exclusively during Sōrin (the Yaeyama Bon Festival), celebrated in the seventh month of the lunar calendar to welcome and entertain the spirits of ancestors returning to the earthly world. The performance serves a dual sacred and communal purpose: honoring ancestors through solemn nenbutsu chanting and offering cathartic levity through the witty dialogue between the living descendants and the masked spirits of Ushumai and Nmi.",
+  "map": {
+   "country": "Japan",
+   "region": "East Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "70 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 70,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "the hero video's vision check",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Angama_(dance)",
+  "https://www.wikidata.org/wiki/Q2590839"
+ ],
+ "claims_verified": 6,
+ "claims": 6,
+ "polished": false,
+ "input_fingerprint": "a951d41066d1dab71d0b6cb4df5f572014658c1beb86508b387dece7c0fb9b8a",
+ "hero_checked": "fail"
+}

@@ -5,15 +5,19 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 13,
-  "missing": 16
+  "held": 2,
+  "one_witness": 15,
+  "missing": 12
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
   "danced_to": {
-   "state": "missing",
-   "the_catalogues_were_asked": false
+   "state": "held",
+   "value": "Pavane",
+   "witnesses": [
+    "works that Wikidata files under this name",
+    "a work's own title"
+   ]
   },
   "tradition": {
    "state": "one witness",
@@ -74,7 +78,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Simple step and double step",
+     "counts": "left up down, right up down, left, right, left, right up dow",
+     "teacher": "Lynne Fairchild",
+     "lesson": "HWMubox5iO0"
+    }
+   ],
+   "witnesses": [
+    "the teacher Lynne Fairchild, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "one witness",
@@ -152,7 +167,22 @@
  },
  "canon": {
   "songs": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    {
+     "title": "Pavane pour une infante défunte",
+     "by": null,
+     "year": "1900",
+     "wikidata": "Q2271923",
+     "witnesses": [
+      "its own title names the style"
+     ]
+    }
+   ],
+   "witnesses": [
+    "Wikidata",
+    "a second witness named with each song"
+   ]
   },
   "performers": {
    "state": "missing"
@@ -182,7 +212,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "left up down",
+     "teachers": 1
+    },
+    {
+     "call": "right up down",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -206,5 +249,5 @@
   "the_tradition_is_named": "Italy, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

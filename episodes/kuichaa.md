@@ -1,6 +1,6 @@
 # Kuichaa — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage; two or more connections
 
@@ -78,7 +78,7 @@ NEEDS: connections
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Form a circular formation with other participants
 NARRATION: Begin the rhythmic group chant to establish tempo
-NARRATION: Count it: .
+NARRATION: Count it: 1-2-3 / 1-2-3-4.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3 / 1-2-3-4.
 NARRATION: Rhythm pattern: Rhythmical stamping and hand clapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -119,9 +119,10 @@ NARRATION: Step 1: Form a circular formation with other participants
 NARRATION: Step 2: Begin the rhythmic group chant to establish tempo
 NARRATION: Footwork from the sources: Stamping on the ground and jumping high
 NARRATION: Drill: Practice the 'Saa Saa' kakegoe in time with a steady clap
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Shake arms forward and backward in a continuous motion
@@ -129,6 +130,7 @@ NARRATION: Step 4: Stamp feet firmly on the ground on the primary beats
 NARRATION: Drill: Walk in a circle while maintaining the vocal melody
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -140,13 +142,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of synchronization with the group's vocal rhythm
+NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm shaking and hand clapping while seated, using heel taps instead of full stamps. · For children: A 'follow the leader' circle where children mimic the arm shakes and try to jump the highest during the chorus.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm shaking and hand clapping while seated, using heel taps instead of full stamps. · For children: A 'follow the leader' circle where children mimic the arm shakes and try to jump the highest during the chorus. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3 / 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -176,7 +179,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3 / 1-2-3-4.
 NARRATION: Rhythm pattern: Rhythmical stamping and hand clapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -187,9 +190,10 @@ NEEDS: tempo, meter
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Incorporate high jumps and hand claps during the chorus
 NARRATION: Drill: Add the to-and-fro arm shake to the circular walk
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Stamping: Rhythmic and forceful striking of the legs against the ground
@@ -198,6 +202,7 @@ NARRATION: Drill: Incorporate the heavy stamp on every fourth beat
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -209,13 +214,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of synchronization with the group's vocal rhythm
+NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm shaking and hand clapping while seated, using heel taps instead of full stamps. · For children: A 'follow the leader' circle where children mimic the arm shakes and try to jump the highest during the chorus.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm shaking and hand clapping while seated, using heel taps instead of full stamps. · For children: A 'follow the leader' circle where children mimic the arm shakes and try to jump the highest during the chorus. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3 / 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A group forms a circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -245,7 +251,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: .
+NARRATION: Count: 1-2-3 / 1-2-3-4.
 NARRATION: Rhythm pattern: Rhythmical stamping and hand clapping.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -257,9 +263,10 @@ NEEDS: tempo, meter
 NARRATION: Step 1: Stamp feet firmly on the ground on the primary beats
 NARRATION: Step 2: Incorporate high jumps and hand claps during the chorus
 NARRATION: Drill: Combine high jumps with the stamping sequence
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Stamping: Rhythmic and forceful striking of the legs against the ground
@@ -268,6 +275,7 @@ NARRATION: Drill: Maintain the vigorous tempo for a full song cycle
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
+COUNTS: 1-2-3 / 1-2-3-4 · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -279,13 +287,14 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid lack of synchronization with the group's vocal rhythm
+NARRATION: Teachers of this dance warn against: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Perform the arm shaking and hand clapping while seated, using heel taps instead of full stamps. · For children: A 'follow the leader' circle where children mimic the arm shakes and try to jump the highest during the chorus.
 MUSIC: silence
 OPTIONS: Seated or supported option: Perform the arm shaking and hand clapping while seated, using heel taps instead of full stamps. · For children: A 'follow the leader' circle where children mimic the arm shakes and try to jump the highest during the chorus. (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: .
+NARRATION: Count-in: 1-2-3 / 1-2-3-4.
 NARRATION: Full tempo, the whole sequence, twice. Formation: A group forms a circle
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full (tempo MISSING)
@@ -322,9 +331,10 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 302 tutorial(s) of the folk-circle family studied · videos studied: 302
-Counting: 
-Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3; 1 2 3 4; 1-2-3-4; let's go; 1-2-3-4-5-6-7-8; putar; hop back; un dos tres; 5-6-7-8; 1 2 3 4 5 6; step together step; hajmo zajedno
+Source: 1 tutorial(s) of this dance studied · videos studied: 1
+Counting: 1-2-3 / 1-2-3-4
+Demonstration: views used by most teachers: front; tempo progression: slow → full
+Cues: nino-yoi-sassai; hiyasassa; haiya
+Common mistakes the studied teachers name: the teacher notes that the jumping can be physically demanding and suggests skipping it if necessary
 
 Sources (2): https://en.wikipedia.org/wiki/Kuichaa; https://www.wikidata.org/wiki/Q6442237

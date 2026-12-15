@@ -2,7 +2,7 @@
  "slug": "tatsia",
  "name": "Tatsia",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:08Z",
+ "built_at": "2026-12-15T05:37:39Z",
  "researched_at": "2026-11-23T22:07:19Z",
  "qc_score": 9.25,
  "status": "draft",
@@ -64,7 +64,7 @@
      "This is Tatsia. Traditional."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (xvUgmdTUkcc)",
      "Title card: Tatsia · Cyprus · Traditional"
     ],
     "music": "theme (30 s)"
@@ -108,7 +108,7 @@
      "Watch for The 8, The Reverse 8, The Change."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (xvUgmdTUkcc)",
      "Captions name each signature move as it appears",
      "Formation: Solo dancer in place or spinning on axis, requiring enough clear space for arm-length sieve arcs."
     ],
@@ -720,7 +720,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "xvUgmdTUkcc",
+   "checked_by_vision_model": true,
+   "title": "George Dances the Tatsia"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -785,8 +789,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -795,18 +799,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -825,7 +829,6 @@
   "tempo (bpm)",
   "meter",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "notable figures",
   "two or more connections"
@@ -837,6 +840,6 @@
  "claims_verified": 6,
  "claims": 7,
  "polished": false,
- "input_fingerprint": "67305c5406a5cc029081787ae63146ea11c224fd7eb735f615dd8f22ecac7c6e",
- "hero_checked": "fail"
+ "input_fingerprint": "60875a1a55eb084c5ff594157ec69f106c7baa0ea79c8474bb2de60b689a752d",
+ "hero_checked": "pass"
 }

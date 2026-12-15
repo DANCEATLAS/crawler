@@ -1,8 +1,8 @@
 # Cheoyongmu — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 9.3 · 6/6 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; instruments; a verified recording to listen to; licensed images (3 needed); licensed reference footage; the how-it-is-danced section; signature moves; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Traditional Korean court dance custodian
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Dragon King's Son Who Banished Smallpox
 NARRATION: This is Cheoyongmu. Unified Silla period to present.
-ON SCREEN: Hero video, first 10 seconds (DSWYr-FNmQ8)
+ON SCREEN: Hero video, first 10 seconds (hz38uVwbuZc)
 ON SCREEN: Title card: Cheoyongmu · South Korea · Unified Silla period to present
 MUSIC: theme (30 s)
 
@@ -33,7 +33,7 @@ ON SCREEN: Footage — MISSING (use images)
 MUSIC: underscore
 
 ### 4. Watch it (75 s) · `watch`
-ON SCREEN: Hero video full screen, 30–45 s (DSWYr-FNmQ8)
+ON SCREEN: Hero video full screen, 30–45 s (hz38uVwbuZc)
 ON SCREEN: Signature moves — MISSING
 ON SCREEN: Formation: performed by five dancers
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -96,7 +96,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'DSWYr-FNmQ8', 'checked_by_vision_model': False, 'title': 'Korean Sword Dances and Swastikas'}
+Hero video: {'youtube_id': 'hz38uVwbuZc', 'checked_by_vision_model': True, 'title': 'Cheoyongmu'}
 Images: 1 licensed — Gisling / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Wine-colored masks, Five colored costumes, Black hat with peony and peaches
@@ -106,9 +106,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 56 tutorial(s) of the classical-court family studied · videos studied: 56
+Source: 58 tutorial(s) of the classical-court family studied · videos studied: 58
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: shoulders down; sindhet; one two; 1 2 3 start; grab some space; start with a nice tandu devant; rise onto the ball of the foot; straighten both legs; slide the right foot along; come down into first position; right hand in the nice forked hand position; left hand has droopy fingers situation
+Cues: one two; sindhet; shoulders down; 1; 2; 3; 4; 5; 6; left foot forward; left foot back; bend both of your knees
 
 Sources (5): https://en.wikipedia.org/wiki/Cheoyongmu; https://www.wikidata.org/wiki/Q498220; https://fr.wikipedia.org/wiki/Cheoyongmu; https://pt.wikipedia.org/wiki/Cheoyongmu; https://ich.unesco.org/en/RL/00189

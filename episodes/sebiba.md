@@ -1,8 +1,8 @@
 # Sebiba — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 10.0 · 9/9 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; a hero video; licensed reference footage
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An elder tradition bearer from Djanet, speaking with quiet authority, deep communal pride, and rigorous focus on martial precision.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Swords of Djanet: Sahara's Ritual War of Peace
 NARRATION: This is Sebiba. Pre-Islamic origins; codified across 19th and 20th centuries.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (f7d4gnovKTU)
 ON SCREEN: Title card: Sebiba · Algeria · Pre-Islamic origins; codified across 19th and 20th centuries
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ MUSIC: underscore
 NARRATION: The dance unfolds in the dry riverbed of Wadi Tarazit at a ceremonial site known as Tililin or loghya.
 NARRATION: Dancers and musicians arrive in processions formed in ranks of four.
 NARRATION: Watch for Tekamsin Wing Display, Aralei n'awatei, T-enfer.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (f7d4gnovKTU)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Processional four-column entry into a massive dual-hemisphere circle, breaking into linear presentations, head-to-head pairs, and roving triads across open sand.
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -103,7 +103,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'f7d4gnovKTU', 'checked_by_vision_model': True, 'title': 'مهرجان السبيبة بجانت FESTIVAL SEBIBA 2022'}
 Images: 8 licensed — magharebia / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Magharebia / Wikimedia Commons / CC BY 2.0 (CC BY 2.0); Akly / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Akly / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0); Akly / Wikimedia Commons / CC BY-SA 4.0 (CC BY-SA 4.0)
 Footage: MISSING
 Motifs: Vibrant indigo-dyed cloth billowing against yellow sand dunes and black sandstone cliffs., Polished steel takouba swords catching brilliant Saharan sunlight., Noble Tuareg elders observing the ritual tournament atop saddled racing camels., Curved wooden takourbat drumsticks striking double-headed palm-log drums.
@@ -113,9 +113,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 66 tutorial(s) of the ritual-sacred family studied · videos studied: 66
+Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
 
 Sources (4): https://en.wikipedia.org/wiki/Sebiba; https://www.wikidata.org/wiki/Q2263473; https://fr.wikipedia.org/wiki/Sebeïba; https://de.wikipedia.org/wiki/Sebiba

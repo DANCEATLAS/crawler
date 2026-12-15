@@ -24577,18 +24577,19 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-27T19:03:41Z",
   "slug": "dance-forms-of-andhra-pradesh",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T02:59:18Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:04Z",
    "readings": [],
-   "verdict": "failed",
-   "tries": 2
-  }
+   "verdict": "researched_unread",
+   "tries": 3
+  },
+  "researched_at": "2026-12-15T03:36:23Z"
  },
  "dance-forms-of-tamil-nadu": {
   "name": "Dance forms of Tamil Nadu",
@@ -24636,14 +24637,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-27T19:03:41Z",
   "slug": "darjeeling",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T02:59:20Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:05Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -24654,15 +24655,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a city in the northernmost region of the indian state of west bengal",
      "names": [],
-     "what": "a city in India",
+     "what": "A city in West Bengal, India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a city in West Bengal",
+  "screened_at": "2026-12-15T03:27:12Z"
  },
  "dayachand-mayna": {
   "name": "Dayachand Mayna",
@@ -24824,7 +24827,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-27T19:03:41Z",
   "slug": "dhunuchi-nritya",
   "country_code": null,
@@ -24856,7 +24859,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:39:52Z"
  },
  "doi-identifier": {
   "name": "Doi (identifier)",
@@ -24904,26 +24908,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-27T19:03:41Z",
   "slug": "durga",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T02:59:34Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:12Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is one of the most important deities in hinduism",
      "names": [],
      "what": "a major deity in Hinduism",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Durga (; Sanskrit: दुर्गा, lit. 'The Inaccessible One, The Impenetrable One', IAST: Durgā [d̪urɡaː]) is one of the most important deities in Hinduism.",
+     "names": [],
+     "what": "a Hindu deity",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a major deity in Hinduism",
+  "screened_at": "2026-12-15T03:27:16Z"
  },
  "durga-puja": {
   "name": "Durga Puja",
@@ -24971,14 +24984,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-27T19:03:41Z",
   "slug": "folk-dance-forms-of-odisha",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T02:59:41Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:16Z",
    "readings": [
     {
      "subject": "dance",
@@ -25000,7 +25013,8 @@
    ],
    "verdict": "unclear",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:42:18Z"
  },
  "folk-dances-of-punjab": {
   "name": "Folk dances of Punjab",
@@ -25127,14 +25141,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-27T19:03:41Z",
   "slug": "goa",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:00:00Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:20Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -25145,15 +25159,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Goa ( GOH-ə; Konkani: [ɡɔ̃j]; Portuguese: [ˈɡoɐ] ) is a state on the southwestern coast of India within the Konkan region.",
      "names": [],
-     "what": "a state in India",
+     "what": "state on the southwestern coast of India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in India",
+  "screened_at": "2026-12-15T03:27:26Z"
  },
  "gogaji": {
   "name": "Gogaji",
@@ -25391,14 +25407,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "gujarat",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:00:06Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:26Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -25409,15 +25425,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a state along the western coast of india",
      "names": [],
-     "what": "a state in India",
+     "what": "state along the western coast",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in western India",
+  "screened_at": "2026-12-15T03:27:29Z"
  },
  "gumrag": {
   "name": "Gumrag",
@@ -25427,14 +25445,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "gumrag",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:00:08Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:29Z",
    "readings": [
     {
      "subject": "unclear",
@@ -25446,7 +25464,8 @@
    ],
    "verdict": "unclear",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:43:08Z"
  },
  "harikatha": {
   "name": "Harikatha",
@@ -25456,28 +25475,37 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "harikatha",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:00:11Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:32Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a form of hindu traditional discourse in which the storyteller explores a traditional theme, usually the life of a saint or a story from an indian epic",
      "names": [
       "Harikatha Kaalakshepam"
      ],
      "what": "Hindu traditional discourse",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "is a form of hindu traditional discourse in which the storyteller explores a traditional theme",
+     "names": [],
+     "what": "a form of Hindu traditional discourse",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: Hindu traditional discourse",
+  "screened_at": "2026-12-15T03:27:38Z"
  },
  "haryana": {
   "name": "Haryana",
@@ -25525,14 +25553,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "himachal-pradesh",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:00:16Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:38Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -25543,15 +25571,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a state in the northern part of india",
      "names": [],
-     "what": "a state in northern India",
+     "what": "state in northern India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in northern India",
+  "screened_at": "2026-12-15T03:27:42Z"
  },
  "hindi-cinema": {
   "name": "Hindi cinema",
@@ -25751,14 +25781,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "jharkhand",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:00:25Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:42Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -25769,15 +25799,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a landlocked state in eastern india",
      "names": [],
-     "what": "A landlocked state in eastern India",
+     "what": "state in eastern India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 1
-  }
+  },
+  "screened_out": "not a dance: a landlocked state in India",
+  "screened_at": "2026-12-15T03:27:47Z"
  },
  "jhumri": {
   "name": "Jhumri",
@@ -25787,14 +25819,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "jhumri",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:00:29Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:47Z",
    "readings": [
     {
      "subject": "unclear",
@@ -25806,7 +25838,8 @@
    ],
    "verdict": "unclear",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:43:31Z"
  },
  "kai-silambattam": {
   "name": "Kai silambattam",
@@ -25816,7 +25849,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "kai-silambattam",
   "country_code": null,
@@ -25848,7 +25881,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:44:39Z"
  },
  "kajri": {
   "name": "Kajri",
@@ -25858,7 +25892,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "kajri",
   "country_code": null,
@@ -25890,7 +25924,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:46:42Z"
  },
  "kalahandi-district": {
   "name": "Kalahandi district",
@@ -25938,14 +25973,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "kaleshwari-group-of-monuments",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:00:47Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:50Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -25953,11 +25988,20 @@
      "names": [],
      "what": "group of ancient temple ruins",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "the kaleshwari group of monuments",
+     "names": [],
+     "what": "group of historical monuments in India",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "one_reading",
+   "verdict": "not_a_dance",
    "tries": 1
-  }
+  },
+  "screened_out": "not a dance: group of ancient temple ruins",
+  "screened_at": "2026-12-15T03:27:54Z"
  },
  "kamar-language": {
   "name": "Kamar language",
@@ -26005,7 +26049,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "kamsale",
   "country_code": null,
@@ -26035,7 +26079,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:49:11Z"
  },
  "kartika-month": {
   "name": "Kartika (month)",
@@ -26083,14 +26128,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "kavadi-aattam",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:00:56Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:54Z",
    "readings": [
     {
      "subject": "dance",
@@ -26103,18 +26148,19 @@
     },
     {
      "subject": "dance",
-     "quote": "",
+     "quote": "am, lit. 'burden dance') is a ceremonial sacrifice and offering practiced by devotees during the worship of murugan",
      "names": [
       "Kavadi Aattam",
       "kāvaṣi āṣṣam"
      ],
-     "what": "ceremonial sacrifice and offering dance",
+     "what": "Ceremonial sacrifice and offering dance",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:49:48Z"
  },
  "kerala": {
   "name": "Kerala",
@@ -26124,14 +26170,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "kerala",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:01:00Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:27:59Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26142,15 +26188,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a state on the malabar coast of southern india",
      "names": [],
-     "what": "A state in southern India",
+     "what": "a state in southern India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in southern India",
+  "screened_at": "2026-12-15T03:28:03Z"
  },
  "khada-nach": {
   "name": "Khada Nach",
@@ -26160,14 +26208,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "khada-nach",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:01:04Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:28:03Z",
    "readings": [
     {
      "subject": "dance",
@@ -26181,7 +26229,8 @@
    ],
    "verdict": "unclear",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:50:12Z"
  },
  "khol": {
   "name": "Khol",
@@ -26383,14 +26432,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "kullu-district",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:01:26Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:28:07Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26401,15 +26450,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a district in himachal pradesh, india",
      "names": [],
-     "what": "a district in India",
+     "what": "district in Himachal Pradesh, India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a district in Himachal Pradesh",
+  "screened_at": "2026-12-15T03:28:09Z"
  },
  "lakhmi-chand": {
   "name": "Lakhmi Chand",
@@ -26533,14 +26584,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "madhya-pradesh",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:01:30Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:28:10Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26551,15 +26602,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Madhya Pradesh (; Hindi: [ˈmədʱjə pɾəˈdeːʃ] ; lit. 'Central Province') is a state in central India.",
      "names": [],
      "what": "A state in central India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in central India",
+  "screened_at": "2026-12-15T03:28:16Z"
  },
  "maharashtra": {
   "name": "Maharashtra",
@@ -26875,14 +26928,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "malwa",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:01:38Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:28:16Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26893,15 +26946,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "aː]) is a historical region of west-central india occupying a plateau of volcanic origin",
      "names": [],
      "what": "a historical region of India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: historical region of west-central India",
+  "screened_at": "2026-12-15T03:29:05Z"
  },
  "malwa-punjab": {
   "name": "Malwa (Punjab)",
@@ -26917,8 +26972,8 @@
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:01:42Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:05Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -26929,7 +26984,7 @@
     }
    ],
    "verdict": "one_reading",
-   "tries": 1
+   "tries": 2
   }
  },
  "manjira": {
@@ -27056,14 +27111,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "meghalaya",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:01:51Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:09Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -27074,15 +27129,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a state in northeast india, with shillong as its capital city",
      "names": [],
-     "what": "A state in northeast India",
+     "what": "a state in northeast India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in northeast India",
+  "screened_at": "2026-12-15T03:29:13Z"
  },
  "minicoy": {
   "name": "Minicoy",
@@ -27244,14 +27301,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "mrityunjaya-vilaasam",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:01:55Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:13Z",
    "readings": [
     {
      "subject": "unclear",
@@ -27263,7 +27320,8 @@
    ],
    "verdict": "unclear",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:52:59Z"
  },
  "murshidabad": {
   "name": "Murshidabad",
@@ -27349,26 +27407,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-28T17:38:23Z",
   "slug": "muslims",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:02:03Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:15Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "are people who are adherents of islam, a monotheistic religion belonging to the abrahamic tradition",
      "names": [],
      "what": "people who are adherents of Islam",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "are people who are adherents of islam, a monotheistic religion belonging to the abrahamic tradition",
+     "names": [],
+     "what": "Adherents of Islam",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: people who are adherents of Islam",
+  "screened_at": "2026-12-15T03:29:23Z"
  },
  "hand-dancing": {
   "name": "Hand dancing",
@@ -27432,14 +27499,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "nagaland",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:02:06Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:23Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -27450,15 +27517,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a state in the north-eastern region of india",
      "names": [],
      "what": "a state in India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in Northeast India",
+  "screened_at": "2026-12-15T03:29:27Z"
  },
  "nagpuri-culture": {
   "name": "Nagpuri culture",
@@ -27855,7 +27924,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "ougri",
   "country_code": null,
@@ -27887,7 +27956,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:52:59Z"
  },
  "paampu-attam": {
   "name": "Paampu attam",
@@ -27897,7 +27967,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "paampu-attam",
   "country_code": null,
@@ -27931,7 +28001,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:56:17Z"
  },
  "padhar": {
   "name": "Padhar",
@@ -27979,7 +28050,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "paiki",
   "country_code": null,
@@ -28013,7 +28084,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:57:15Z"
  },
  "palkuriki-somanatha": {
   "name": "Palkuriki Somanatha",
@@ -28175,14 +28247,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "phagua",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:02:42Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:27Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -28194,7 +28266,8 @@
    ],
    "verdict": "unclear",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:57:49Z"
  },
  "phalgun": {
   "name": "Phalgun",
@@ -28280,7 +28353,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "puli-kali",
   "country_code": null,
@@ -28312,7 +28385,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:58:11Z"
  },
  "pungi": {
   "name": "Pungi",
@@ -28360,14 +28434,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "punjab",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:02:58Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:30Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -28378,15 +28452,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a geographical, ethnolinguistic, and historical region in south asia",
      "names": [],
      "what": "geographical, ethnolinguistic, and historical region",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: geographical, ethnolinguistic, and historical region",
+  "screened_at": "2026-12-15T03:29:36Z"
  },
  "punjab-india": {
   "name": "Punjab, India",
@@ -28664,14 +28740,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rajasthan",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:03:33Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:36Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -28682,15 +28758,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Rajasthan (Hindi: Rājasthāna, pronounced [ɾaːd͡ʒəsˈtʰaːn] ; lit. 'Land of Kings') is a state in northwestern India.",
      "names": [],
-     "what": "A state in northwestern India",
+     "what": "a state in northwestern India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in northwestern India",
+  "screened_at": "2026-12-15T03:29:40Z"
  },
  "rajmahal": {
   "name": "Rajmahal",
@@ -28738,14 +28816,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rajshahi",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:03:54Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:40Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -28756,15 +28834,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a metropolitan city and a major urban, administrative, commercial and educational centre of bangladesh",
      "names": [],
-     "what": "metropolitan city and administrative centre",
+     "what": "A metropolitan city in Bangladesh",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: metropolitan city in Bangladesh",
+  "screened_at": "2026-12-15T03:29:44Z"
  },
  "rama": {
   "name": "Rama",
@@ -28774,14 +28854,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rama",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:03:58Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:44Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -28795,15 +28875,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a major deity in hinduism, who is worshipped as one of the prominent avatars of vishnu",
      "names": [],
      "what": "major deity in Hinduism",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: major deity in Hinduism",
+  "screened_at": "2026-12-15T03:29:50Z"
  },
  "ramayana": {
   "name": "Ramayana",
@@ -28851,7 +28933,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "rasa-lila",
   "country_code": null,
@@ -28889,7 +28971,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T03:59:34Z"
  },
  "rasiya": {
   "name": "Rasiya",
@@ -28937,7 +29020,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "raslila",
   "country_code": null,
@@ -28975,7 +29058,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T04:00:22Z"
  },
  "ravana": {
   "name": "Ravana",
@@ -28985,14 +29069,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "ravana",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:04:20Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:50Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -29003,15 +29087,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is the principal antagonist of the ancient hindu epic ramayana and its several other versions",
      "names": [],
      "what": "principal antagonist of the Ramayana",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: principal antagonist of the Ramayana",
+  "screened_at": "2026-12-15T03:29:53Z"
  },
  "s2cid-identifier": {
   "name": "S2CID (identifier)",
@@ -29059,7 +29145,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "saang",
   "country_code": null,
@@ -29093,7 +29179,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T04:01:58Z"
  },
  "sambalpuri-culture": {
   "name": "Sambalpuri culture",
@@ -29141,14 +29228,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "sambalpuri-language",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:04:38Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:55Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -29156,11 +29243,20 @@
      "names": [],
      "what": "Indo-Aryan language variety",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Sambalpuri (Sambalpuri: [sɔmbɔlɔpuɾi]) is an Indo-Aryan language variety spoken in western Odisha, India.",
+     "names": [],
+     "what": "Indo-Aryan language variety",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "one_reading",
+   "verdict": "not_a_dance",
    "tries": 1
-  }
+  },
+  "screened_out": "not a dance: Indo-Aryan language variety",
+  "screened_at": "2026-12-15T03:29:58Z"
  },
  "saurashtra-region": {
   "name": "Saurashtra (region)",
@@ -29398,14 +29494,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "sikhs",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:05:06Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:29:58Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -29413,11 +29509,20 @@
      "names": [],
      "what": "followers of the religion Sikhism",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Sikhs (Gurmukhi: ਸਿੱਖ, romanized: Sikkh, Punjabi pronunciation: [sɪkkʰ]) are followers of Sikhism, a religion that originated in the late 15th century in the Punjab region of the Indian subcontinent",
+     "names": [],
+     "what": "followers of Sikhism",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "one_reading",
+   "verdict": "not_a_dance",
    "tries": 1
-  }
+  },
+  "screened_out": "not a dance: followers of the religion Sikhism",
+  "screened_at": "2026-12-15T03:30:05Z"
  },
  "sikkim": {
   "name": "Sikkim",
@@ -29427,14 +29532,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "sikkim",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:05:10Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:05Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -29445,15 +29550,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "Sikkim ( SIK-im; Nepali: [ˈsikːim]) is a state in northeast India.",
      "names": [],
      "what": "a state in northeast India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in northeast India",
+  "screened_at": "2026-12-15T03:30:08Z"
  },
  "silambu": {
   "name": "Silambu",
@@ -29463,14 +29570,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-29T17:57:41Z",
   "slug": "silambu",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:05:14Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:08Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -29478,11 +29585,20 @@
      "names": [],
      "what": "an anklet worn in various contexts",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Silambu (Tamil: சிலம்பு; Malayalam: ചിലമ്പ് /cil’əmpɨ̆/), or Gaggara (Tulu: ಗಗ್ಗರ), is an anklet worn and used in a variety of contexts on the Indian subcontinent.",
+     "names": [],
+     "what": "Anklet",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "one_reading",
+   "verdict": "not_a_dance",
    "tries": 1
-  }
+  },
+  "screened_out": "not a dance: an anklet worn in various contexts",
+  "screened_at": "2026-12-15T03:30:13Z"
  },
  "sirmaur-district": {
   "name": "Sirmaur district",
@@ -29988,7 +30104,7 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "tippani",
   "country_code": null,
@@ -30018,7 +30134,8 @@
    ],
    "verdict": "dance",
    "tries": 0
-  }
+  },
+  "researched_at": "2026-12-15T04:02:46Z"
  },
  "tripura": {
   "name": "Tripura",
@@ -30180,14 +30297,14 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "uttar-pradesh",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:06:34Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:13Z",
    "readings": [
     {
      "subject": "not_a_dance",
@@ -30198,15 +30315,17 @@
     },
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "is a state located in the northern part of india",
      "names": [],
-     "what": "state located in northern India",
+     "what": "a state located in India",
      "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: a state in northern India",
+  "screened_at": "2026-12-15T03:30:19Z"
  },
  "uttarakhand": {
   "name": "Uttarakhand",
@@ -30258,26 +30377,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "vijayadashami",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:06:42Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:19Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": ", in nepali, is a major hindu festival celebrated every year at the end of durga puja and navaratri",
      "names": [],
      "what": "major Hindu festival",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "is a major hindu festival celebrated every year at the end of durga puja and navaratri",
+     "names": [],
+     "what": "Hindu festival",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: major Hindu festival",
+  "screened_at": "2026-12-15T03:30:23Z"
  },
  "vrata": {
   "name": "Vrata",
@@ -30325,29 +30453,38 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "wajle-ki-bara",
   "country_code": null,
   "region": null,
   "screen": {
-   "version": 2,
-   "asked_at": "2026-12-14T03:06:49Z",
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:23Z",
    "readings": [
     {
      "subject": "not_a_dance",
-     "quote": "",
+     "quote": "(marathi: वाजले की बारा; transl. it has struck twelve), also transliterated as \"vajle ki bara\" and sometimes identified by its opening line \"mala jau dya na ghari\", is a marathi-language song from the 2010 indian drama film natarang",
      "names": [
       "Vajle Ki Bara",
       "Mala Jau Dya Na Ghari"
      ],
      "what": "Marathi-language song",
      "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "\"Wajle Ki Bara\" (Marathi: वाजले की बारा; transl. It has struck twelve), also transliterated as \"Vajle Ki Bara\" and sometimes identified by its opening line \"Mala Jau Dya Na Ghari\", is a Marathi-language song from the 2010 Indian drama film Natarang",
+     "names": [],
+     "what": "a Marathi-language song from a film",
+     "model": "gemini-3.5-flash-lite"
     }
    ],
-   "verdict": "unclear",
+   "verdict": "not_a_dance",
    "tries": 0
-  }
+  },
+  "screened_out": "not a dance: Marathi-language song",
+  "screened_at": "2026-12-15T03:30:27Z"
  },
  "wattal": {
   "name": "Wattal",
@@ -30357,11 +30494,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "wattal",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:27Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Jawahar Wattal is an Indian cultural entrepreneur, music director and producer, best known for being a pioneer in the Indian non-filmi music field",
+     "names": [],
+     "what": "Indian cultural entrepreneur and music director",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Jawahar Wattal is an Indian cultural entrepreneur, music director and producer",
+     "names": [],
+     "what": "Indian cultural entrepreneur and music director",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Indian cultural entrepreneur and music director",
+  "screened_at": "2026-12-15T03:30:31Z"
  },
  "west-bengal": {
   "name": "West Bengal",
@@ -30371,11 +30532,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "west-bengal",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:31Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "West Bengal is a state in the eastern part of India. It is situated along the Bay of Bengal.",
+     "names": [],
+     "what": "a state in eastern India",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "West Bengal is a state in the eastern part of India.",
+     "names": [],
+     "what": "a state in India",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a state in eastern India",
+  "screened_at": "2026-12-15T03:30:35Z"
  },
  "yadav": {
   "name": "Yadav",
@@ -30385,11 +30570,35 @@
   "via": [
    "list:List of Indian folk dances"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:19Z",
   "slug": "yadav",
   "country_code": null,
-  "region": null
+  "region": null,
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:36Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Yadavs are a grouping of non-elite, peasant-pastoral castes in India and Nepal that, since the 19th and 20th centuries, have claimed descent from the legendary king Yadu",
+     "names": [],
+     "what": "grouping of peasant-pastoral castes",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Yadavs are a grouping of non-elite, peasant-pastoral castes in India and Nepal",
+     "names": [],
+     "what": "a grouping of castes",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: grouping of peasant-pastoral castes",
+  "screened_at": "2026-12-15T03:30:40Z"
  },
  "lakalaka-dances-and-sung-speeches-of-tonga": {
   "name": "Lakalaka, dances and sung speeches of Tonga",
@@ -30399,11 +30608,39 @@
   "via": [
    "unesco:72"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "lakalaka-dances-and-sung-speeches-of-tonga",
   "country_code": "TO",
-  "region": "Oceania"
+  "region": "Oceania",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:40Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Lakalaka, dances and sung speeches of Tonga",
+     "names": [
+      "Lakalaka"
+     ],
+     "what": "Tongan dance and sung speech",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Lakalaka, dances and sung speeches of Tonga",
+     "names": [
+      "Lakalaka"
+     ],
+     "what": "dances and sung speeches of Tonga",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "lakalaka",
+  "score": 1.0
  },
  "baltic-song-and-dance-celebrations": {
   "name": "Baltic song and dance celebrations",
@@ -30413,11 +30650,35 @@
   "via": [
    "unesco:87"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "baltic-song-and-dance-celebrations",
   "country_code": "EE",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:45Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Baltic song and dance celebrations",
+     "names": [],
+     "what": "festival or series of events",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Baltic song and dance celebrations",
+     "names": [],
+     "what": "festival or holiday",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: festival or series of events",
+  "screened_at": "2026-12-15T03:30:49Z"
  },
  "samba-de-roda-of-the-reconcavo-of-bahia": {
   "name": "Samba de Roda of the Recôncavo of Bahia",
@@ -30427,11 +30688,39 @@
   "via": [
    "unesco:101"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "samba-de-roda-of-the-reconcavo-of-bahia",
   "country_code": "BR",
-  "region": "South America"
+  "region": "South America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:49Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Samba de Roda of the Recôncavo of Bahia",
+     "names": [
+      "Samba de Roda"
+     ],
+     "what": "Brazilian dance and music genre",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Samba de Roda of the Recôncavo of Bahia",
+     "names": [
+      "Samba de Roda"
+     ],
+     "what": "Brazilian music and dance genre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "roda",
+  "score": 1.0
  },
  "cocolo-dance-drama-tradition": {
   "name": "Cocolo dance drama tradition",
@@ -30441,11 +30730,39 @@
   "via": [
    "unesco:104"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "cocolo-dance-drama-tradition",
   "country_code": "DO",
-  "region": "Caribbean"
+  "region": "Caribbean",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:53Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Cocolo dance drama tradition",
+     "names": [
+      "Cocolo"
+     ],
+     "what": "dance drama tradition",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Cocolo dance drama tradition",
+     "names": [
+      "Cocolo"
+     ],
+     "what": "a dance drama tradition",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "cocolo",
+  "score": 1.0
  },
  "rabinal-achi-dance-drama-tradition": {
   "name": "Rabinal Achí dance drama tradition",
@@ -30455,11 +30772,38 @@
   "via": [
    "unesco:144"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "rabinal-achi-dance-drama-tradition",
   "country_code": "GT",
-  "region": "Central America"
+  "region": "Central America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:30:57Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Rabinal Achí dance drama tradition",
+     "names": [
+      "Rabinal Achí"
+     ],
+     "what": "dance drama tradition",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Rabinal Achí dance drama tradition",
+     "names": [
+      "Rabinal Achí"
+     ],
+     "what": "a dance drama tradition",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:03:09Z"
  },
  "farmers-dance-of-china-s-korean-ethnic-group": {
   "name": "Farmers’ dance of China’s Korean ethnic group",
@@ -30469,11 +30813,38 @@
   "via": [
    "unesco:213"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "farmers-dance-of-china-s-korean-ethnic-group",
   "country_code": "CN",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:31:02Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Farmers’ dance of China’s Korean ethnic group",
+     "names": [
+      "Farmers’ dance"
+     ],
+     "what": "traditional dance of Korean ethnic group",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "THE NAME: Farmers’ dance of China’s Korean ethnic group",
+     "names": [
+      "Farmers’ dance of China’s Korean ethnic group"
+     ],
+     "what": "farmers dance of korean ethnic group",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:04:30Z"
  },
  "pujllay-and-ayarichi-music-and-dances-of-the-yampara-culture": {
   "name": "Pujllay and Ayarichi, music and dances of the Yampara culture",
@@ -30483,11 +30854,38 @@
   "via": [
    "unesco:630"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "pujllay-and-ayarichi-music-and-dances-of-the-yampara-culture",
   "country_code": "BO",
-  "region": "South America"
+  "region": "South America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:31:06Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Pujllay and Ayarichi, music and dances of the Yampara culture",
+     "names": [
+      "Pujllay and Ayarichi"
+     ],
+     "what": "music and dances of Yampara culture",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Pujllay and Ayarichi, music and dances of the Yampara culture",
+     "names": [
+      "Pujllay and Ayarichi"
+     ],
+     "what": "music and dances of Yampara culture",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:04:31Z"
  },
  "fest-noz-festive-gathering-based-on-the-collective-practice": {
   "name": "Fest-Noz, festive gathering based on the collective practice of traditional dances of Brittany",
@@ -30497,11 +30895,35 @@
   "via": [
    "unesco:707"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "fest-noz-festive-gathering-based-on-the-collective-practice",
   "country_code": "FR",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:02Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "festive gathering based on the collective practice of traditional dances of Brittany",
+     "names": [],
+     "what": "festive gathering",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "festive gathering based on the collective practice of traditional dances of Brittany",
+     "names": [],
+     "what": "festive gathering",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: festive gathering",
+  "screened_at": "2026-12-15T03:32:06Z"
  },
  "petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrain": {
   "name": "Petrykivka decorative painting as a phenomenon of the Ukrainian ornamental folk art",
@@ -30511,11 +30933,35 @@
   "via": [
    "unesco:893"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "petrykivka-decorative-painting-as-a-phenomenon-of-the-ukrain",
   "country_code": "UA",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:06Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Petrykivka decorative painting as a phenomenon of the Ukrainian ornamental folk art",
+     "names": [],
+     "what": "Ukrainian ornamental folk art style",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Petrykivka decorative painting as a phenomenon of the Ukrainian ornamental folk art",
+     "names": [],
+     "what": "Ukrainian ornamental folk art",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Ukrainian ornamental folk art style",
+  "screened_at": "2026-12-15T03:32:11Z"
  },
  "gwoka-music-song-dance-and-cultural-practice-representative": {
   "name": "Gwoka: music, song, dance and cultural practice representative of Guadeloupean identity",
@@ -30525,11 +30971,39 @@
   "via": [
    "unesco:991"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "gwoka-music-song-dance-and-cultural-practice-representative",
   "country_code": "FR",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:11Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Gwoka: music, song, dance and cultural practice representative of Guadeloupean identity",
+     "names": [
+      "Gwoka"
+     ],
+     "what": "music, song, dance, cultural practice",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Gwoka: music, song, dance and cultural practice representative of Guadeloupean identity",
+     "names": [
+      "Gwoka"
+     ],
+     "what": "Guadeloupean music, song, and dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "gwoka",
+  "score": 1.0
  },
  "kopachkata-a-social-dance-from-the-village-of-dramche-pijane": {
   "name": "Kopachkata, a social dance from the village of Dramche, Pijanec",
@@ -30539,11 +31013,39 @@
   "via": [
    "unesco:995"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "kopachkata-a-social-dance-from-the-village-of-dramche-pijane",
   "country_code": "MK",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:15Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Kopachkata, a social dance from the village of Dramche, Pijanec",
+     "names": [
+      "Kopachkata"
+     ],
+     "what": "a social dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Kopachkata, a social dance from the village of Dramche, Pijanec",
+     "names": [
+      "Kopachkata"
+     ],
+     "what": "social dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "kopacka-folk-dance",
+  "score": 1.0
  },
  "tchopa-sacrificial-dance-of-the-lhomwe-people-of-southern-ma": {
   "name": "Tchopa, sacrificial dance of the Lhomwe people of southern Malawi",
@@ -30553,11 +31055,38 @@
   "via": [
    "unesco:999"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "tchopa-sacrificial-dance-of-the-lhomwe-people-of-southern-ma",
   "country_code": "MW",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:19Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Tchopa, sacrificial dance of the Lhomwe people of southern Malawi",
+     "names": [
+      "Tchopa"
+     ],
+     "what": "sacrificial dance of the Lhomwe people",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Tchopa, sacrificial dance of the Lhomwe people of southern Malawi",
+     "names": [
+      "Tchopa"
+     ],
+     "what": "sacrificial dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:04:32Z"
  },
  "vi-and-giam-folk-songs-of-nghe-tinh": {
   "name": "Ví and Giặm folk songs of Nghệ Tĩnh",
@@ -30567,11 +31096,35 @@
   "via": [
    "unesco:1008"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "vi-and-giam-folk-songs-of-nghe-tinh",
   "country_code": "VN",
-  "region": "Southeast Asia"
+  "region": "Southeast Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:23Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Ví and Giặm folk songs of Nghệ Tĩnh",
+     "names": [],
+     "what": "folk songs of Nghệ Tĩnh",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Ví and Giặm folk songs of Nghệ Tĩnh",
+     "names": [],
+     "what": "folk songs",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: folk songs of Nghệ Tĩnh",
+  "screened_at": "2026-12-15T03:32:27Z"
  },
  "music-and-dance-of-the-merengue-in-the-dominican-republic": {
   "name": "Music and dance of the merengue in the Dominican Republic",
@@ -30581,11 +31134,39 @@
   "via": [
    "unesco:1162"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "music-and-dance-of-the-merengue-in-the-dominican-republic",
   "country_code": "DO",
-  "region": "Caribbean"
+  "region": "Caribbean",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:27Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Music and dance of the merengue in the Dominican Republic",
+     "names": [
+      "merengue"
+     ],
+     "what": "a music and dance genre",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Music and dance of the merengue in the Dominican Republic",
+     "names": [
+      "merengue"
+     ],
+     "what": "a music-and-dance genre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "merengue",
+  "score": 1.0
  },
  "bhojpuri-folk-songs-in-mauritius-geet-gawai": {
   "name": "Bhojpuri folk songs in Mauritius, Geet-Gawai",
@@ -30595,11 +31176,36 @@
   "via": [
    "unesco:1178"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "bhojpuri-folk-songs-in-mauritius-geet-gawai",
   "country_code": "MU",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:31Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Bhojpuri folk songs in Mauritius, Geet-Gawai",
+     "names": [],
+     "what": "Bhojpuri folk songs in Mauritius",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Bhojpuri folk songs in Mauritius, Geet-Gawai",
+     "names": [
+      "Geet-Gawai"
+     ],
+     "what": "music-and-dance genre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:04:34Z"
  },
  "alardah-alnajdiyah-dance-drumming-and-poetry-in-saudi-arabia": {
   "name": "Alardah Alnajdiyah, dance, drumming and poetry in Saudi Arabia",
@@ -30609,11 +31215,39 @@
   "via": [
    "unesco:1196"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "alardah-alnajdiyah-dance-drumming-and-poetry-in-saudi-arabia",
   "country_code": "SA",
-  "region": "Middle East"
+  "region": "Middle East",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:36Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Alardah Alnajdiyah, dance, drumming and poetry in Saudi Arabia",
+     "names": [
+      "Alardah Alnajdiyah"
+     ],
+     "what": "Saudi Arabian dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Alardah Alnajdiyah, dance, drumming and poetry in Saudi Arabia",
+     "names": [
+      "Alardah Alnajdiyah"
+     ],
+     "what": "Saudi Arabian dance, drumming and poetry",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "alardah-alnajdiyah",
+  "score": 1.0
  },
  "zaouli-popular-music-and-dance-of-the-guro-communities-in-co": {
   "name": "Zaouli, popular music and dance of the Guro communities in Côte d’Ivoire",
@@ -30623,11 +31257,39 @@
   "via": [
    "unesco:1255"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "zaouli-popular-music-and-dance-of-the-guro-communities-in-co",
   "country_code": "CI",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:40Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Zaouli, popular music and dance of the Guro communities in Côte d’Ivoire",
+     "names": [
+      "Zaouli"
+     ],
+     "what": "popular music and dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Zaouli, popular music and dance of the Guro communities in Côte d’Ivoire",
+     "names": [
+      "Zaouli"
+     ],
+     "what": "popular music and dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "zaouli-cote-divoire",
+  "score": 1.0
  },
  "kochari-traditional-group-dance": {
   "name": "Kochari, traditional group dance",
@@ -30637,11 +31299,39 @@
   "via": [
    "unesco:1295"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "kochari-traditional-group-dance",
   "country_code": "AM",
-  "region": "Middle East"
+  "region": "Middle East",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:44Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Kochari, traditional group dance",
+     "names": [
+      "Kochari"
+     ],
+     "what": "traditional group dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Kochari, traditional group dance",
+     "names": [
+      "Kochari"
+     ],
+     "what": "traditional group dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "kochari",
+  "score": 1.0
  },
  "mooba-dance-of-the-lenje-ethnic-group-of-central-province-of": {
   "name": "Mooba dance of the Lenje ethnic group of Central Province of Zambia",
@@ -30651,11 +31341,38 @@
   "via": [
    "unesco:1372"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "mooba-dance-of-the-lenje-ethnic-group-of-central-province-of",
   "country_code": "ZM",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:48Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Mooba dance of the Lenje ethnic group of Central Province of Zambia",
+     "names": [
+      "Mooba"
+     ],
+     "what": "dance of the Lenje ethnic group",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Mooba dance of the Lenje ethnic group of Central Province of Zambia",
+     "names": [
+      "Mooba"
+     ],
+     "what": "Traditional dance of Lenje people",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:04:59Z"
  },
  "me-imurska-popevka-a-folksong-from-me-imurje": {
   "name": "Međimurska popevka, a folksong from Međimurje",
@@ -30665,11 +31382,35 @@
   "via": [
    "unesco:1396"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "me-imurska-popevka-a-folksong-from-me-imurje",
   "country_code": "HR",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:53Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Međimurska popevka, a folksong from Međimurje",
+     "names": [],
+     "what": "a folksong from Međimurje",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Međimurska popevka, a folksong from Međimurje",
+     "names": [],
+     "what": "a folksong from Međimurje",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a folksong from Međimurje",
+  "screened_at": "2026-12-15T03:32:57Z"
  },
  "music-and-dance-of-dominican-bachata": {
   "name": "Music and dance of Dominican Bachata",
@@ -30679,11 +31420,36 @@
   "via": [
    "unesco:1514"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "music-and-dance-of-dominican-bachata",
   "country_code": "DO",
-  "region": "Caribbean"
+  "region": "Caribbean",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:32:57Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Music and dance of Dominican Bachata",
+     "names": [
+      "Bachata"
+     ],
+     "what": "Dominican dance and music genre",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Music and dance of Dominican Bachata",
+     "names": [],
+     "what": "music and dance of Dominican Bachata",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:05:00Z"
  },
  "the-epic-of-samba-gueladio": {
   "name": "The Epic of Samba Gueladio",
@@ -30693,11 +31459,35 @@
   "via": [
    "unesco:1692"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "the-epic-of-samba-gueladio",
   "country_code": "MR",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:01Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "The Epic of Samba Gueladio",
+     "names": [],
+     "what": "an epic poem or story",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "THE NAME: The Epic of Samba Gueladio",
+     "names": [],
+     "what": "Epic poem or story",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: an epic poem or story",
+  "screened_at": "2026-12-15T03:33:06Z"
  },
  "kalela-dance": {
   "name": "Kalela dance",
@@ -30707,11 +31497,29 @@
   "via": [
    "unesco:1698"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "kalela-dance",
   "country_code": "ZM",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:06Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "",
+     "names": [
+      "Kalela"
+     ],
+     "what": "a traditional Zambian dance",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:05:33Z"
  },
  "furyu-odori-ritual-dances-imbued-with-people-s-hopes-and-pra": {
   "name": "Furyu-odori, ritual dances imbued with people’s hopes and prayers",
@@ -30721,11 +31529,38 @@
   "via": [
    "unesco:1701"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "furyu-odori-ritual-dances-imbued-with-people-s-hopes-and-pra",
   "country_code": "JP",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:06Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Furyu-odori, ritual dances imbued with people’s hopes and prayers",
+     "names": [
+      "Furyu-odori"
+     ],
+     "what": "ritual dances",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Furyu-odori, ritual dances imbued with people’s hopes and prayers",
+     "names": [
+      "Furyu-odori"
+     ],
+     "what": "ritual dances imbued with hopes and prayers",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:07:10Z"
  },
  "congolese-rumba": {
   "name": "Congolese rumba",
@@ -30735,11 +31570,29 @@
   "via": [
    "unesco:1711"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "congolese-rumba",
   "country_code": "CD",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:12Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "",
+     "names": [
+      "Congolese rumba"
+     ],
+     "what": "a music-and-dance genre",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:08:09Z"
  },
  "talchum-mask-dance-drama-in-the-republic-of-korea": {
   "name": "Talchum, mask dance drama in the Republic of Korea",
@@ -30749,11 +31602,39 @@
   "via": [
    "unesco:1742"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "talchum-mask-dance-drama-in-the-republic-of-korea",
   "country_code": "KR",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:16Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Talchum, mask dance drama in the Republic of Korea",
+     "names": [
+      "Talchum"
+     ],
+     "what": "mask dance drama",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Talchum, mask dance drama in the Republic of Korea",
+     "names": [
+      "Talchum"
+     ],
+     "what": "mask dance drama",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "talchum",
+  "score": 1.0
  },
  "orteke-traditional-performing-art-in-kazakhstan-dance-puppet": {
   "name": "Orteke, traditional performing art in Kazakhstan: dance, puppet and music",
@@ -30763,11 +31644,39 @@
   "via": [
    "unesco:1878"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "orteke-traditional-performing-art-in-kazakhstan-dance-puppet",
   "country_code": "KZ",
-  "region": "Central Asia"
+  "region": "Central Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:20Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Orteke, traditional performing art in Kazakhstan: dance, puppet and music",
+     "names": [
+      "Orteke"
+     ],
+     "what": "traditional performing art",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Orteke, traditional performing art in Kazakhstan: dance, puppet and music",
+     "names": [
+      "Orteke"
+     ],
+     "what": "traditional performing art in Kazakhstan",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "orteke",
+  "score": 1.0
  },
  "festivity-of-saint-tryphon-and-the-kolo-chain-dance-of-saint": {
   "name": "Festivity of Saint Tryphon and the Kolo (chain dance) of Saint Tryphon, traditions of Croats from Boka Kotorska (Bay of Kotor) who live in the Republic of Croatia",
@@ -30777,11 +31686,40 @@
   "via": [
    "unesco:1891"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "festivity-of-saint-tryphon-and-the-kolo-chain-dance-of-saint",
   "country_code": "HR",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:32Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Kolo (chain dance) of Saint Tryphon, traditions of Croats from Boka Kotorska",
+     "names": [
+      "Kolo",
+      "chain dance"
+     ],
+     "what": "chain dance of Saint Tryphon",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Festivity of Saint Tryphon and the Kolo (chain dance) of Saint Tryphon, traditions of Croats from Boka Kotorska (Bay of Kotor) who live in the Republic of Croatia",
+     "names": [
+      "Kolo of Saint Tryphon",
+      "chain dance of Saint Tryphon"
+     ],
+     "what": "traditional chain dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:08:36Z"
  },
  "iftar-eftari-iftar-iftor-and-its-socio-cultural-traditions": {
   "name": "Iftar/Eftari/Iftar/Iftor and its socio-cultural traditions",
@@ -30791,11 +31729,35 @@
   "via": [
    "unesco:1984"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "iftar-eftari-iftar-iftor-and-its-socio-cultural-traditions",
   "country_code": "AZ",
-  "region": "Middle East"
+  "region": "Middle East",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:36Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Iftar/Eftari/Iftar/Iftor and its socio-cultural traditions",
+     "names": [],
+     "what": "socio-cultural traditions of breaking fast",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "THE NAME: Iftar/Eftari/Iftar/Iftor and its socio-cultural traditions",
+     "names": [],
+     "what": "a festival or holiday tradition",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: socio-cultural traditions of breaking fast",
+  "screened_at": "2026-12-15T03:33:40Z"
  },
  "highlife-music-and-dance": {
   "name": "Highlife music and dance",
@@ -30805,11 +31767,39 @@
   "via": [
    "unesco:2141"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "highlife-music-and-dance",
   "country_code": "GH",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:40Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Highlife music and dance",
+     "names": [
+      "Highlife"
+     ],
+     "what": "music and dance genre",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Highlife music and dance",
+     "names": [
+      "Highlife"
+     ],
+     "what": "music and dance genre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "highlife",
+  "score": 1.0
  },
  "bigwala-gourd-trumpet-music-and-dance-of-the-busoga-kingdom": {
   "name": "Bigwala, gourd trumpet music and dance of the Busoga Kingdom in Uganda",
@@ -30819,11 +31809,39 @@
   "via": [
    "unesco:749"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "bigwala-gourd-trumpet-music-and-dance-of-the-busoga-kingdom",
   "country_code": "UG",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:45Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Bigwala, gourd trumpet music and dance of the Busoga Kingdom in Uganda",
+     "names": [
+      "Bigwala"
+     ],
+     "what": "gourd trumpet music and dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Bigwala, gourd trumpet music and dance of the Busoga Kingdom in Uganda",
+     "names": [
+      "Bigwala"
+     ],
+     "what": "gourd trumpet music and dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "bigwala",
+  "score": 1.0
  },
  "craft-of-making-ong-ho-folk-woodblock-printings": {
   "name": "Craft of making Đông Hồ Folk woodblock printings",
@@ -30833,11 +31851,35 @@
   "via": [
    "unesco:1737"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "craft-of-making-ong-ho-folk-woodblock-printings",
   "country_code": "VN",
-  "region": "Southeast Asia"
+  "region": "Southeast Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:49Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Craft of making Đông Hồ Folk woodblock printings",
+     "names": [],
+     "what": "traditional Vietnamese woodblock printing craft",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Craft of making Đông Hồ Folk woodblock printings",
+     "names": [],
+     "what": "a traditional craft",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: traditional Vietnamese woodblock printing craft",
+  "screened_at": "2026-12-15T03:33:55Z"
  },
  "kutiyattam-sanskrit-theatre": {
   "name": "Kutiyattam, Sanskrit theatre",
@@ -30847,11 +31889,35 @@
   "via": [
    "unesco:10"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "kutiyattam-sanskrit-theatre",
   "country_code": "IN",
-  "region": "South Asia"
+  "region": "South Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:55Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Kutiyattam, Sanskrit theatre",
+     "names": [],
+     "what": "Sanskrit theatre",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Kutiyattam, Sanskrit theatre",
+     "names": [],
+     "what": "Sanskrit theatre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: Sanskrit theatre",
+  "screened_at": "2026-12-15T03:33:57Z"
  },
  "bistritsa-babi-archaic-polyphony-dances-and-rituals-from-the": {
   "name": "Bistritsa Babi, archaic polyphony, dances and rituals from the Shoplouk region",
@@ -30861,11 +31927,35 @@
   "via": [
    "unesco:95"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "bistritsa-babi-archaic-polyphony-dances-and-rituals-from-the",
   "country_code": "BG",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:33:57Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Bistritsa Babi, archaic polyphony, dances and rituals from the Shoplouk region",
+     "names": [],
+     "what": "group performing polyphony and rituals",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Bistritsa Babi, archaic polyphony, dances and rituals from the Shoplouk region",
+     "names": [],
+     "what": "a cultural subject or group",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: group performing polyphony and rituals",
+  "screened_at": "2026-12-15T03:34:01Z"
  },
  "urtiin-duu-traditional-folk-long-song": {
   "name": "Urtiin Duu, traditional folk long song",
@@ -30875,11 +31965,35 @@
   "via": [
    "unesco:115"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "urtiin-duu-traditional-folk-long-song",
   "country_code": "CN",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:01Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Urtiin Duu, traditional folk long song",
+     "names": [],
+     "what": "traditional folk long song",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Urtiin Duu, traditional folk long song",
+     "names": [],
+     "what": "Traditional folk long song",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: traditional folk long song",
+  "screened_at": "2026-12-15T03:34:06Z"
  },
  "kalbelia-folk-songs-and-dances-of-rajasthan": {
   "name": "Kalbelia folk songs and dances of Rajasthan",
@@ -30889,11 +32003,36 @@
   "via": [
    "unesco:340"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "kalbelia-folk-songs-and-dances-of-rajasthan",
   "country_code": "IN",
-  "region": "South Asia"
+  "region": "South Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:06Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Kalbelia folk songs and dances of Rajasthan",
+     "names": [
+      "Kalbelia"
+     ],
+     "what": "folk songs and dances of Rajasthan",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Kalbelia folk songs and dances of Rajasthan",
+     "names": [],
+     "what": "a list or overview of dances",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:08:38Z"
  },
  "kumiodori-traditional-okinawan-musical-theatre": {
   "name": "Kumiodori, traditional Okinawan musical theatre",
@@ -30903,11 +32042,35 @@
   "via": [
    "unesco:405"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "kumiodori-traditional-okinawan-musical-theatre",
   "country_code": "JP",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:10Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Kumiodori, traditional Okinawan musical theatre",
+     "names": [],
+     "what": "traditional Okinawan musical theatre",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Kumiodori, traditional Okinawan musical theatre",
+     "names": [],
+     "what": "traditional Okinawan musical theatre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: traditional Okinawan musical theatre",
+  "screened_at": "2026-12-15T03:34:15Z"
  },
  "arirang-lyrical-folk-song-in-the-republic-of-korea": {
   "name": "Arirang, lyrical folk song in the Republic of Korea",
@@ -30917,11 +32080,35 @@
   "via": [
    "unesco:445"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-11-30T22:42:25Z",
   "slug": "arirang-lyrical-folk-song-in-the-republic-of-korea",
   "country_code": "KR",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:15Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Arirang, lyrical folk song in the Republic of Korea",
+     "names": [],
+     "what": "lyrical folk song",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Arirang, lyrical folk song in the Republic of Korea",
+     "names": [],
+     "what": "lyrical folk song in South Korea",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: lyrical folk song",
+  "screened_at": "2026-12-15T03:34:18Z"
  },
  "knowledge-skills-and-rituals-related-to-the-annual-renewal-o": {
   "name": "Knowledge, skills and rituals related to the annual renewal of the Q’eswachaka bridge",
@@ -30931,11 +32118,35 @@
   "via": [
    "unesco:594"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "knowledge-skills-and-rituals-related-to-the-annual-renewal-o",
   "country_code": "PE",
-  "region": "South America"
+  "region": "South America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:18Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Knowledge, skills and rituals related to the annual renewal of the Q’eswachaka bridge",
+     "names": [],
+     "what": "cultural heritage practice",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Knowledge, skills and rituals related to the annual renewal of the Q’eswachaka bridge",
+     "names": [],
+     "what": "rituals related to bridge renewal",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: cultural heritage practice",
+  "screened_at": "2026-12-15T03:34:22Z"
  },
  "folk-art-of-the-matyo-embroidery-of-a-traditional-community": {
   "name": "Folk art of the Matyó, embroidery of a traditional community",
@@ -30945,11 +32156,35 @@
   "via": [
    "unesco:633"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "folk-art-of-the-matyo-embroidery-of-a-traditional-community",
   "country_code": "HU",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:22Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Folk art of the Matyó, embroidery of a traditional community",
+     "names": [],
+     "what": "embroidery of a traditional community",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "ó, embroidery of a traditional community",
+     "names": [],
+     "what": "folk art and embroidery",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: embroidery of a traditional community",
+  "screened_at": "2026-12-15T03:34:28Z"
  },
  "three-genres-of-traditional-dance-in-bali": {
   "name": "Three genres of traditional dance in Bali",
@@ -30959,11 +32194,35 @@
   "via": [
    "unesco:617"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "three-genres-of-traditional-dance-in-bali",
   "country_code": "ID",
-  "region": "Southeast Asia"
+  "region": "Southeast Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:28Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Three genres of traditional dance in Bali",
+     "names": [],
+     "what": "list of traditional Balinese dances",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Three genres of traditional dance in Bali",
+     "names": [],
+     "what": "a list of dances",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: list of traditional Balinese dances",
+  "screened_at": "2026-12-15T03:34:31Z"
  },
  "nongak-community-band-music-dance-and-rituals-in-the-republi": {
   "name": "Nongak, community band music, dance and rituals in the Republic of Korea",
@@ -30973,11 +32232,40 @@
   "via": [
    "unesco:717"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "nongak-community-band-music-dance-and-rituals-in-the-republi",
   "country_code": "KR",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:31Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Nongak, community band music, dance and rituals in the Republic of Korea",
+     "names": [
+      "Nongak"
+     ],
+     "what": "community band music, dance, rituals",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Nongak, community band music, dance and rituals in the Republic of Korea",
+     "names": [
+      "Nongak",
+      "community band music, dance and rituals in the Republic of Korea"
+     ],
+     "what": "Korean folk music and dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "pungmul",
+  "score": 1.0
  },
  "arirang-folk-song-in-the-democratic-people-s-republic-of-kor": {
   "name": "Arirang folk song in the Democratic People’s Republic of Korea",
@@ -30987,11 +32275,35 @@
   "via": [
    "unesco:914"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "arirang-folk-song-in-the-democratic-people-s-republic-of-kor",
   "country_code": "KP",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:35Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Arirang folk song in the Democratic People’s Republic of Korea",
+     "names": [],
+     "what": "folk song",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Arirang folk song in the Democratic People’s Republic of Korea",
+     "names": [],
+     "what": "a song",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: folk song",
+  "screened_at": "2026-12-15T03:34:39Z"
  },
  "surova-folk-feast-in-pernik-region": {
   "name": "Surova folk feast in Pernik region",
@@ -31001,11 +32313,35 @@
   "via": [
    "unesco:968"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "surova-folk-feast-in-pernik-region",
   "country_code": "BG",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:39Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Surova folk feast in Pernik region",
+     "names": [],
+     "what": "A folk feast",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Surova folk feast in Pernik region",
+     "names": [],
+     "what": "folk feast",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: A folk feast",
+  "screened_at": "2026-12-15T03:34:47Z"
  },
  "wititi-dance-of-the-colca-valley": {
   "name": "Wititi dance of the Colca Valley",
@@ -31015,11 +32351,39 @@
   "via": [
    "unesco:1056"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "wititi-dance-of-the-colca-valley",
   "country_code": "PE",
-  "region": "South America"
+  "region": "South America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:47Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Wititi dance of the Colca Valley",
+     "names": [
+      "Wititi"
+     ],
+     "what": "traditional dance of Colca Valley",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "THE NAME: Wititi dance of the Colca Valley",
+     "names": [
+      "Wititi"
+     ],
+     "what": "traditional dance of the Colca Valley",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "wititi",
+  "score": 1.0
  },
  "marimba-music-traditional-chants-and-dances-from-the-colombi": {
   "name": "Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador",
@@ -31029,11 +32393,36 @@
   "via": [
    "unesco:1099"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "marimba-music-traditional-chants-and-dances-from-the-colombi",
   "country_code": "CO",
-  "region": "South America"
+  "region": "South America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:52Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador",
+     "names": [
+      "Marimba"
+     ],
+     "what": "traditional dance from Colombia and Ecuador",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Marimba music, traditional chants and dances from the Colombia South Pacific region and Esmeraldas Province of Ecuador",
+     "names": [],
+     "what": "music chants and dances from region",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:09:10Z"
  },
  "rumba-in-cuba-a-festive-combination-of-music-and-dances-and": {
   "name": "Rumba in Cuba, a festive combination of music and dances and all the practices associated",
@@ -31043,11 +32432,39 @@
   "via": [
    "unesco:1185"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "rumba-in-cuba-a-festive-combination-of-music-and-dances-and",
   "country_code": "CU",
-  "region": "Caribbean"
+  "region": "Caribbean",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:34:56Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Rumba in Cuba, a festive combination of music and dances and all the practices associated",
+     "names": [
+      "Rumba"
+     ],
+     "what": "festive combination of music and dances",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Rumba in Cuba, a festive combination of music and dances and all the practices associated",
+     "names": [
+      "Rumba"
+     ],
+     "what": "festive combination of music and dances",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "catalan-rumba",
+  "score": 1.0
  },
  "khon-masked-dance-drama-in-thailand": {
   "name": "Khon, masked dance drama in Thailand",
@@ -31057,11 +32474,39 @@
   "via": [
    "unesco:1385"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "khon-masked-dance-drama-in-thailand",
   "country_code": "TH",
-  "region": "Southeast Asia"
+  "region": "Southeast Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:00Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Khon, masked dance drama in Thailand",
+     "names": [
+      "Khon"
+     ],
+     "what": "masked dance drama in Thailand",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Khon, masked dance drama in Thailand",
+     "names": [
+      "Khon"
+     ],
+     "what": "masked dance drama in Thailand",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "khon-thailand",
+  "score": 1.0
  },
  "chakan-embroidery-art-in-the-republic-of-tajikistan": {
   "name": "Chakan, embroidery art in the Republic of Tajikistan",
@@ -31071,11 +32516,35 @@
   "via": [
    "unesco:1397"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "chakan-embroidery-art-in-the-republic-of-tajikistan",
   "country_code": "TJ",
-  "region": "Central Asia"
+  "region": "Central Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:04Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Chakan, embroidery art in the Republic of Tajikistan",
+     "names": [],
+     "what": "embroidery art",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Chakan, embroidery art in the Republic of Tajikistan",
+     "names": [],
+     "what": "embroidery art",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: embroidery art",
+  "screened_at": "2026-12-15T03:35:32Z"
  },
  "practice-of-traditional-music-and-dance-in-setesdal-playing": {
   "name": "Practice of traditional music and dance in Setesdal, playing, dancing and singing (stev/stevjing)",
@@ -31085,11 +32554,36 @@
   "via": [
    "unesco:1432"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "practice-of-traditional-music-and-dance-in-setesdal-playing",
   "country_code": "NO",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:32Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Practice of traditional music and dance in Setesdal, playing, dancing and singing (stev/stevjing)",
+     "names": [],
+     "what": "cultural practice of music and dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Practice of traditional music and dance in Setesdal, playing, dancing and singing (stev/stevjing)",
+     "names": [
+      "Practice of traditional music and dance in Setesdal, playing, dancing and singin"
+     ],
+     "what": "traditional music and dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:14:32Z"
  },
  "budima-dance": {
   "name": "Budima dance",
@@ -31099,11 +32593,29 @@
   "via": [
    "unesco:1567"
   ],
-  "status": "queued",
+  "status": "researched",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "budima-dance",
   "country_code": "ZM",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:37Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "",
+     "names": [
+      "Budima"
+     ],
+     "what": "traditional dance of the Tonga people",
+     "model": "gemini-3.1-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:14:34Z"
  },
  "mangwengwe-dance": {
   "name": "Mangwengwe dance",
@@ -31113,11 +32625,38 @@
   "via": [
    "unesco:1855"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "mangwengwe-dance",
   "country_code": "ZM",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:37Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Mangwengwe dance",
+     "names": [
+      "Mangwengwe"
+     ],
+     "what": "a traditional dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "THE NAME: Mangwengwe dance",
+     "names": [
+      "Mangwengwe"
+     ],
+     "what": "Mangwengwe dance",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:14:46Z"
  },
  "sevdalinka-traditional-urban-folk-song": {
   "name": "Sevdalinka, traditional urban folk song",
@@ -31127,11 +32666,35 @@
   "via": [
    "unesco:1872"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "sevdalinka-traditional-urban-folk-song",
   "country_code": "BA",
-  "region": "Europe"
+  "region": "Europe",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:42Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Sevdalinka, traditional urban folk song",
+     "names": [],
+     "what": "traditional urban folk song",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "traditional urban folk song",
+     "names": [],
+     "what": "traditional urban folk song",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: traditional urban folk song",
+  "screened_at": "2026-12-15T03:35:47Z"
  },
  "rai-popular-folk-song-of-algeria": {
   "name": "Raï, popular folk song of Algeria",
@@ -31141,11 +32704,35 @@
   "via": [
    "unesco:1894"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "rai-popular-folk-song-of-algeria",
   "country_code": "DZ",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:47Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Raï, popular folk song of Algeria",
+     "names": [],
+     "what": "popular folk song of Algeria",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "popular folk song of Algeria",
+     "names": [],
+     "what": "popular folk song of Algeria",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: popular folk song of Algeria",
+  "screened_at": "2026-12-15T03:35:51Z"
  },
  "dabkeh-traditional-dance-in-palestine": {
   "name": "Dabkeh, traditional dance in Palestine",
@@ -31155,11 +32742,39 @@
   "via": [
    "unesco:1998"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "dabkeh-traditional-dance-in-palestine",
   "country_code": "PS",
-  "region": "Middle East"
+  "region": "Middle East",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:51Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Dabkeh, traditional dance in Palestine",
+     "names": [
+      "Dabkeh"
+     ],
+     "what": "traditional dance in Palestine",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Dabkeh, traditional dance in Palestine",
+     "names": [
+      "Dabkeh"
+     ],
+     "what": "Traditional dance in Palestine",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "dabke",
+  "score": 1.0
  },
  "sarawja-aimara-music-and-dance-of-moquegua": {
   "name": "Sarawja, Aimara music and dance of Moquegua",
@@ -31169,11 +32784,38 @@
   "via": [
    "unesco:2071"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "sarawja-aimara-music-and-dance-of-moquegua",
   "country_code": "PE",
-  "region": "South America"
+  "region": "South America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:55Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Sarawja, Aimara music and dance of Moquegua",
+     "names": [
+      "Sarawja"
+     ],
+     "what": "Aimara music and dance",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Sarawja, Aimara music and dance of Moquegua",
+     "names": [
+      "Sarawja"
+     ],
+     "what": "Aimara music and dance of Moquegua",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:14:47Z"
  },
  "al-jertiq-practices-rituals-and-expressions-for-preservation": {
   "name": "Al-Jertiq: practices, rituals and expressions for preservation, protection, abundance and fertility in Sudan",
@@ -31183,11 +32825,35 @@
   "via": [
    "unesco:2275"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "al-jertiq-practices-rituals-and-expressions-for-preservation",
   "country_code": "SD",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:35:59Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "practices, rituals and expressions for preservation, protection, abundance and fertility in Sudan",
+     "names": [],
+     "what": "practices, rituals and expressions",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Al-Jertiq: practices, rituals and expressions for preservation, protection, abundance and fertility in Sudan",
+     "names": [],
+     "what": "practices, rituals and expressions in Sudan",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: practices, rituals and expressions",
+  "screened_at": "2026-12-15T03:36:04Z"
  },
  "christmas-bram-and-sambai-of-gales-point-manatee-belize": {
   "name": "Christmas Bram and Sambai of Gales Point Manatee, Belize",
@@ -31197,11 +32863,37 @@
   "via": [
    "unesco:2298"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "christmas-bram-and-sambai-of-gales-point-manatee-belize",
   "country_code": "BZ",
-  "region": "Central America"
+  "region": "Central America",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:36:04Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Christmas Bram and Sambai of Gales Point Manatee, Belize",
+     "names": [
+      "Christmas Bram",
+      "Sambai"
+     ],
+     "what": "Traditional dance of Gales Point",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Christmas Bram and Sambai of Gales Point Manatee, Belize",
+     "names": [],
+     "what": "festival or holiday",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:14:48Z"
  },
  "folk-long-song-performance-technique-of-limbe-performances-c": {
   "name": "Folk long song performance technique of Limbe performances - circular breathing",
@@ -31211,11 +32903,35 @@
   "via": [
    "unesco:543"
   ],
-  "status": "queued",
+  "status": "screened_out",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "folk-long-song-performance-technique-of-limbe-performances-c",
   "country_code": "MN",
-  "region": "East Asia"
+  "region": "East Asia",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:36:08Z",
+   "readings": [
+    {
+     "subject": "not_a_dance",
+     "quote": "Folk long song performance technique of Limbe performances - circular breathing",
+     "names": [],
+     "what": "a performance technique",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Folk long song performance technique of Limbe performances - circular breathing",
+     "names": [],
+     "what": "a performance technique",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "not_a_dance",
+   "tries": 0
+  },
+  "screened_out": "not a dance: a performance technique",
+  "screened_at": "2026-12-15T03:36:12Z"
  },
  "ma-di-bowl-lyre-music-and-dance": {
   "name": "Ma'di bowl lyre music and dance",
@@ -31225,11 +32941,36 @@
   "via": [
    "unesco:1187"
   ],
-  "status": "queued",
+  "status": "no_sources",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "ma-di-bowl-lyre-music-and-dance",
   "country_code": "UG",
-  "region": "Africa"
+  "region": "Africa",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:36:12Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Ma'di bowl lyre music and dance",
+     "names": [
+      "Ma'di bowl lyre music and dance"
+     ],
+     "what": "music and dance genre",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "not_a_dance",
+     "quote": "Ma'di bowl lyre music and dance",
+     "names": [],
+     "what": "music and dance genre",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "unclear",
+   "tries": 0
+  },
+  "researched_at": "2026-12-15T04:14:50Z"
  },
  "yalli-kochari-tenzere-traditional-group-dances-of-nakhchivan": {
   "name": "Yalli (Kochari, Tenzere), traditional group dances of Nakhchivan",
@@ -31239,11 +32980,43 @@
   "via": [
    "unesco:1190"
   ],
-  "status": "queued",
+  "status": "duplicate_of",
   "found_at": "2026-12-02T03:06:11Z",
   "slug": "yalli-kochari-tenzere-traditional-group-dances-of-nakhchivan",
   "country_code": "AZ",
-  "region": "Middle East"
+  "region": "Middle East",
+  "screen": {
+   "version": 3,
+   "asked_at": "2026-12-15T03:36:16Z",
+   "readings": [
+    {
+     "subject": "dance",
+     "quote": "Yalli (Kochari, Tenzere), traditional group dances of Nakhchivan",
+     "names": [
+      "Yalli",
+      "Kochari",
+      "Tenzere"
+     ],
+     "what": "traditional group dances of Nakhchivan",
+     "model": "gemini-3.1-flash-lite"
+    },
+    {
+     "subject": "dance",
+     "quote": "Yalli (Kochari, Tenzere), traditional group dances of Nakhchivan",
+     "names": [
+      "Yalli (Kochari, Tenzere)",
+      "Kochari",
+      "Tenzere"
+     ],
+     "what": "traditional group dances",
+     "model": "gemini-3.5-flash-lite"
+    }
+   ],
+   "verdict": "dance",
+   "tries": 0
+  },
+  "duplicate_of": "yalli",
+  "score": 1.0
  },
  "taskiwin-martial-dance-of-the-western-high-atlas": {
   "name": "Taskiwin, martial dance of the western High Atlas",

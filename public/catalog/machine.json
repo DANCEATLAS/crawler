@@ -1,38 +1,26 @@
 {
  "contract": "da_machine_v1",
- "generated_at": "2026-12-14T03:40:19Z",
+ "generated_at": "2026-12-15T05:40:22Z",
  "last_night": {
-  "date": "2026-12-14",
-  "started": "2026-12-14T01:04:53Z",
-  "finished": "2026-12-14T02:37:46Z",
-  "minutes": 93,
-  "questions": 358,
-  "unanswered": 0,
-  "stages": 33,
+  "date": "2026-12-15",
+  "started": "2026-12-15T03:26:24Z",
+  "finished": "2026-12-15T05:40:20Z",
+  "minutes": 134,
+  "questions": 607,
+  "unanswered": 1,
+  "stages": 18,
   "errors": [],
   "trouble": [
-   "research: model trouble: overloaded 5, day_quota_used_up 4, model_gone 1",
-   "qc: model trouble: waited_seconds 45, overloaded 4, model_gone 1",
-   "hero_qc: model trouble: overloaded 1",
-   "teaching: model trouble: waited_seconds 56, overloaded 1, timeout_or_network 1, unusable_answer 1",
-   "pedagogy: model trouble: unusable_answer 1"
+   "research: model trouble: waited_seconds 97, overloaded 12, day_quota_used_up 4, model_gone 2, unusable_answer 1, timeout_or_network 1",
+   "qc: model trouble: waited_seconds 39, overloaded 1",
+   "teaching: model trouble: waited_seconds 10, overloaded 4, model_gone 1, unusable_answer 1",
+   "pedagogy: model trouble: waited_seconds 60, overloaded 25, model_gone 2, day_quota_used_up 1",
+   "footage: model trouble: overloaded 1",
+   "episodes: model trouble: overloaded 1",
+   "translate: model trouble: overloaded 1"
   ]
  },
  "nights": [
-  {
-   "date": "2026-11-30",
-   "minutes": 565,
-   "questions": 613,
-   "unanswered": 4,
-   "errors": 0
-  },
-  {
-   "date": "2026-11-30",
-   "minutes": 158,
-   "questions": 866,
-   "unanswered": 1,
-   "errors": 0
-  },
   {
    "date": "2026-12-02",
    "minutes": 130,
@@ -123,19 +111,26 @@
    "questions": 358,
    "unanswered": 0,
    "errors": 0
+  },
+  {
+   "date": "2026-12-15",
+   "minutes": 134,
+   "questions": 607,
+   "unanswered": 1,
+   "errors": 0
   }
  ],
  "counts": {
-  "listed": 1619,
-  "researched": 1282,
-  "published": 1125,
-  "active_ready": 182,
-  "one_short": 178,
-  "two_short": 102,
-  "three_to_five_short": 211,
-  "story_ready_teaching_withheld": 138,
-  "lessons_studied": 783,
-  "performances_observed": 834
+  "listed": 1636,
+  "researched": 1313,
+  "published": 1153,
+  "active_ready": 186,
+  "one_short": 191,
+  "two_short": 111,
+  "three_to_five_short": 221,
+  "story_ready_teaching_withheld": 141,
+  "lessons_studied": 829,
+  "performances_observed": 884
  },
  "line": [
   {
@@ -371,76 +366,85 @@
    "active_ready": 182,
    "lessons_studied": 783,
    "performances_observed": 834
+  },
+  {
+   "date": "2026-12-15",
+   "listed": 1636,
+   "researched": 1313,
+   "published": 1153,
+   "active_ready": 186,
+   "lessons_studied": 829,
+   "performances_observed": 884
   }
  ],
  "pace": {
   "days": 14,
   "per_night": {
-   "listed": 12.0,
-   "published": 26.3,
-   "active_ready": 9.6
+   "listed": 11.8,
+   "published": 26.1,
+   "active_ready": 8.3
   }
  },
  "blockers": [
   {
    "key": "footwork_counts",
    "label": "the steps with their counts",
-   "profiles": 546
+   "profiles": 535
   },
   {
    "key": "mistakes",
    "label": "what to avoid: common mistakes or safety",
-   "profiles": 329
+   "profiles": 323
   },
   {
    "key": "hero_video",
    "label": "a hero video that passed the vision check",
-   "profiles": 295
-  },
-  {
-   "key": "study_video",
-   "label": "a lesson or performance the machine studied, with timestamps",
-   "profiles": 274
+   "profiles": 305
   },
   {
    "key": "picture",
    "label": "a licensed picture or licensed footage",
-   "profiles": 247
+   "profiles": 250
+  },
+  {
+   "key": "study_video",
+   "label": "a lesson or performance the machine studied, with timestamps",
+   "profiles": 241
   },
   {
    "key": "signature_moves",
    "label": "two or more signature moves",
-   "profiles": 195
+   "profiles": 179
   },
   {
    "key": "lesson_plan",
    "label": "ordered basic steps or a lesson ladder",
-   "profiles": 163
+   "profiles": 154
   },
   {
    "key": "posture",
    "label": "posture",
-   "profiles": 154
+   "profiles": 145
   },
   {
    "key": "rhythm",
    "label": "tempo, meter or the teacher's count",
-   "profiles": 146
+   "profiles": 132
   },
   {
    "key": "arms",
    "label": "arms and hands",
-   "profiles": 135
+   "profiles": 130
   },
   {
    "key": "sound",
    "label": "the instruments and what the music sounds like",
-   "profiles": 117
+   "profiles": 113
   },
   {
    "key": "story",
    "label": "origins, meaning and occasions, dress and setting — written from sources",
-   "profiles": 115
+   "profiles": 110
   },
   {
    "key": "formation",
@@ -450,7 +454,7 @@
   {
    "key": "status",
    "label": "known to be living, revived or historical",
-   "profiles": 9
+   "profiles": 10
   }
  ],
  "closest": [
@@ -472,6 +476,16 @@
    ],
    "need_keys": [
     "footwork_counts"
+   ]
+  },
+  {
+   "slug": "akdagmadeni-halay",
+   "name": "Akdağmadeni halay",
+   "needs": [
+    "a licensed picture or licensed footage"
+   ],
+   "need_keys": [
+    "picture"
    ]
   },
   {
@@ -615,13 +629,13 @@
    ]
   },
   {
-   "slug": "black-bottom-dance",
-   "name": "Black Bottom (dance)",
+   "slug": "bomba",
+   "name": "Bomba",
    "needs": [
-    "a lesson or performance the machine studied, with timestamps"
+    "a hero video that passed the vision check"
    ],
    "need_keys": [
-    "study_video"
+    "hero_video"
    ]
   },
   {
@@ -805,6 +819,26 @@
    ]
   },
   {
+   "slug": "cheraw",
+   "name": "Cheraw (Bamboo dance)",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
+   "slug": "chobi",
+   "name": "Chobi",
+   "needs": [
+    "the steps with their counts"
+   ],
+   "need_keys": [
+    "footwork_counts"
+   ]
+  },
+  {
    "slug": "choobazi",
    "name": "Choobazi",
    "needs": [
@@ -823,36 +857,6 @@
    "need_keys": [
     "footwork_counts"
    ]
-  },
-  {
-   "slug": "chunaengjeon",
-   "name": "Chunaengjeon",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
-  },
-  {
-   "slug": "cinta-sayang",
-   "name": "Cinta Sayang",
-   "needs": [
-    "a licensed picture or licensed footage"
-   ],
-   "need_keys": [
-    "picture"
-   ]
-  },
-  {
-   "slug": "coladeira",
-   "name": "Coladeira",
-   "needs": [
-    "the steps with their counts"
-   ],
-   "need_keys": [
-    "footwork_counts"
-   ]
   }
  ],
  "owner": {
@@ -862,25 +866,21 @@
  },
  "study": {
   "topics": 112,
-  "topics_read": 90,
+  "topics_read": 93,
   "first": {
    "topics": 46,
-   "read": 31
+   "read": 34
   },
   "next": [
-   "learning_in_the_first_language",
-   "mouth_music_for_dancing",
-   "songs_that_time_the_work",
-   "call_and_response",
-   "music_with_a_part_left_out",
-   "music_taught_through_movement"
+   "saying_the_cue_oneself",
+   "the_musical_phrase"
   ],
-  "papers_read": 52,
-  "lessons_studied": 300,
-  "teachers_studied": 281,
-  "findings_checked": 411,
+  "papers_read": 55,
+  "lessons_studied": 310,
+  "teachers_studied": 290,
+  "findings_checked": 428,
   "practices": 43,
-  "practices_in_dna": 37
+  "practices_in_dna": 38
  },
  "last_crawl": {
   "at": "2026-12-14T03:14:22Z",

@@ -88,7 +88,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 4,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -104,39 +104,74 @@
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "lesson_plan",
     "label": "ordered basic steps or a lesson ladder"
    },
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "b6cd26b9663b1b04",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "eaeeKtA0cBw",
+   "url": "https://www.youtube.com/watch?v=eaeeKtA0cBw",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "Outdoor temple grounds in Angkor National Park, Cambodia, during a Khmer New Year celebration.",
+    "dancers": "A group of approximately 10-12 young men and women.",
+    "formation_and_space": "The dancers perform in a line or a loose group, moving across a flat, paved stage area.",
+    "posture": "Upright torso, with knees bent and flexible, maintaining a low center of gravity.",
+    "footwork": "Rhythmic, deliberate stepping, often involving a slight lift of the knee and a soft landing on the beat. The exact weight transfer is difficult to see due to the camera angle and distance.",
+    "arms_and_hands": "Arms are held in graceful, fluid positions, often with hands in a flexed, expressive gesture. Some dancers hold props like long poles or woven baskets.",
+    "hips_and_torso": "Subtle, controlled movements of the torso and hips, with a focus on fluid, graceful transitions.",
+    "partnering": "No direct physical contact between dancers; they move in coordination as a group.",
+    "levels_jumps_turns": "The dance includes low-level movements, such as crouching or kneeling, and occasional turns, but no high jumps.",
+    "costume_and_props": "Traditional Khmer-style clothing, including sarongs and shirts in bright colors. Props include long poles and woven baskets used in the performance.",
+    "cannot_infer": "The exact footwork and weight transfer are difficult to determine due to the camera angle and distance. The video also features multiple, distinct dance performances, and the description focuses on the first two.",
+    "music_heard": {
+     "instruments": [
+      "drums",
+      "flute"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "Dancers in a line, holding long poles, moving with a rhythmic, swaying step."
+     },
+     {
+      "start_s": 100,
+      "end_s": 110,
+      "what": "Two male dancers in animal-print costumes perform a low-level, crouched movement, mimicking a deer."
+     },
+     {
+      "start_s": 206,
+      "end_s": 216,
+      "what": "Dancers, both men and women, perform a sequence while holding and manipulating woven baskets."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "2c4e2153e3c94e19",
+ "updated": "2026-12-15"
 }

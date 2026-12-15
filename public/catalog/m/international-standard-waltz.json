@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 10,
-  "missing": 19
+  "held": 2,
+  "one_witness": 9,
+  "missing": 18
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -59,10 +59,11 @@
    ]
   },
   "counted": {
-   "state": "one witness",
+   "state": "held",
    "value": "teachers count it aloud to three or six",
    "witnesses": [
-    "the teacher Egils Smagris, in a filmed lesson"
+    "the teacher Egils Smagris, in a filmed lesson",
+    "the teacher LearnToDance, in a filmed lesson"
    ],
    "count": 3,
    "say_otherwise": 0
@@ -78,7 +79,7 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "step": "Box Step (Man)",
@@ -97,10 +98,17 @@
      "counts": "1-2-3 / 1-2-3",
      "teacher": "Egils Smagris",
      "lesson": "9S0444vc8I8"
+    },
+    {
+     "step": "Box Step",
+     "counts": "1-2-3",
+     "teacher": "LearnToDance",
+     "lesson": "NBKTN6c_MEQ"
     }
    ],
    "witnesses": [
-    "the teacher Egils Smagris, in a filmed lesson"
+    "the teacher Egils Smagris, in a filmed lesson",
+    "the teacher LearnToDance, in a filmed lesson"
    ]
   },
   "beat_grids": {
@@ -161,6 +169,22 @@
     {
      "call": "1-2-3",
      "teachers": 1
+    },
+    {
+     "call": "back",
+     "teachers": 1
+    },
+    {
+     "call": "close",
+     "teachers": 1
+    },
+    {
+     "call": "forward",
+     "teachers": 1
+    },
+    {
+     "call": "side",
+     "teachers": 1
     }
    ],
    "witnesses": [
@@ -176,7 +200,13 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    "it is counted as teachers count the dance"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -189,5 +219,5 @@
   "the_tradition_is_named": "United Kingdom, Europe",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

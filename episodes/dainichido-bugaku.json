@@ -1,0 +1,391 @@
+{
+ "slug": "dainichido-bugaku",
+ "name": "Dainichido Bugaku",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:38Z",
+ "researched_at": "2026-12-15T04:30:01Z",
+ "qc_score": 9.35,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A community elder from Hachimantai who emphasizes the weight of 1,300 years of history.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Dainichido Bugaku",
+   "Vairocana Temple Dance",
+   "Ohirumemuchi Shrine bugaku",
+   "Dainichidou Bugaku"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Dainichido Bugaku",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Dawn of the Shishi",
+     "This is Dainichido Bugaku. Nara Period (8th century) to present."
+    ],
+    "on_screen": [
+     "Hero video, first 10 seconds (I7Fb2waT2Gc)",
+     "Title card: Dainichido Bugaku · Japan · Nara Period (8th century) to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The tradition claims a 1,300-year history beginning in the Nara period (710–794).",
+     "Legend states that imperial court performers taught the dances to locals during the reconstruction of the Dainichido pavilion in the early 8th century.",
+     "Historical analysis suggests the style emerged as court performers relocated to local communities following the decline of state support for Shinto complexes."
+    ],
+    "on_screen": [
+     "Map: Japan · East Asia",
+     "Image 1 with attribution"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "The dance is performed exclusively on January 2nd as a New Year ritual.",
+     "It serves as a prayer for happiness and good harvests.",
+     "For the local residents of Osato, Azukisawa, Nagamine, and Taniuchi, the event is a primary source of community solidarity and pride.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The performance consists of nine sacred dances, though the current standard order lists seven: Gongen-mai, Koma-mai (the pony dance), Uhen-mai, Tori-mai (the bird dance), Godaison-mai, Kōshō-mai, and Dengaku-mai.",
+     "The dances are performed from dawn until noon.",
+     "Some segments feature masked performers, while others are performed by children.",
+     "Watch for Gongen-mai, Koma-mai, Tori-mai."
+    ],
+    "on_screen": [
+     "Hero video full screen, 30–45 s (I7Fb2waT2Gc)",
+     "Captions name each signature move as it appears",
+     "Formation: Dancers proceed from community sites to the shrine; performances occur within the shrine pavilion or precincts."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment is provided by an ensemble featuring the flute and the taiko drum.",
+     "This instrumentation supports the ritual atmosphere and provides the rhythmic structure for the bugaku movements.",
+     "Listen for the Flute, Taiko.",
+     "The sound is characterized by the high-pitched melodies of the flute over the resonant, rhythmic grounding of the taiko drum, creating a ritualistic atmosphere suitable for dawn performances."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Rhythmic patterns provided by taiko drums"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Performances take place at the Ohirumemuchi Shrine (Dainichido) in Hachimantai.",
+     "Dancers wear specialized costumes that include masks representing the shishi (a mythical lion-like creature) and Vairocana.",
+     "The setting is outdoors or within the shrine precincts, beginning at sunrise on January 2nd."
+    ],
+    "on_screen": [
+     "Image gallery: 2 licensed images with attribution",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Yamaji Kōzō is cited as a key scholar who researched the transition of the dance from a court art to a folk art.",
+     "The tradition is collectively maintained by the elders and youth of the four participating communities rather than individual stars.",
+     "There are distinct variations among the four local groups (Osato, Azukisawa, Nagamine, and Taniuchi).",
+     "The dance is a localized form of Bugaku, the ritual dance of the Japanese imperial palace."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Dainichido Bugaku is parent of Bugaku: The imperial court dance from which Dainichido Bugaku originated.",
+     "Dainichido Bugaku is sibling of Shishi-mai: Shares the use of the mythical lion mask and ritual purpose.",
+     "Dainichido Bugaku is influence of Dengaku: One of the nine dances in the suite is a Dengaku-mai."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "The dances are sacred rituals performed as prayers for the New Year; they are restricted to specific dates (January 2nd) and locations (Ohirumemuchi Shrine)."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "At the break of dawn in the snows of Akita, four communities revive a 1,300-year-old imperial ritual to secure the year's luck.",
+     "Sources: 4 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Rhythmic patterns provided by taiko drums",
+  "instruments": [
+   "Flute",
+   "Taiko"
+  ],
+  "vocal_style": null,
+  "musical_form": "A suite of nine distinct ritual pieces",
+  "mood": [
+   "sacred",
+   "ritualistic",
+   "solemn",
+   "celebratory"
+  ],
+  "sound_description": "The sound is characterized by the high-pitched melodies of the flute over the resonant, rhythmic grounding of the taiko drum, creating a ritualistic atmosphere suitable for dawn performances.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Dainichido Bugaku (Japan). Rhythm pattern: Rhythmic patterns provided by taiko drums. Instruments: Flute, Taiko. Form: A suite of nine distinct ritual pieces. Mood: sacred, ritualistic, solemn, celebratory. It should sound like this: The sound is characterized by the high-pitched melodies of the flute over the resonant, rhythmic grounding of the taiko drum, creating a ritualistic atmosphere suitable for dawn performances. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": {
+   "youtube_id": "I7Fb2waT2Gc",
+   "checked_by_vision_model": true,
+   "title": null
+  },
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Performances take place at the Ohirumemuchi Shrine (Dainichido) in Hachimantai. Dancers wear specialized costumes that include masks representing the shishi (a mythical lion-like creature) and Vairocana. The setting is outdoors or within the shrine precincts, beginning at sunrise on January 2nd.",
+   "reference_images": [
+    "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "https://commons.wikimedia.org/wiki/File%3ADainichi-d%C5%8D_bugaku_godai_sonmai_01.jpg"
+   ],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/80/Balafon_Jamie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "attribution": "Jamie Price / Wikimedia Commons / CC BY 2.0",
+    "license": "CC BY 2.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ABalafon_Jamie.jpg",
+    "description": "And more love."
+   },
+   {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Dainichi-d%C5%8D_bugaku_godai_sonmai_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dainichi-d%C5%8D_bugaku_godai_sonmai_01.jpg/1280px-Dainichi-d%C5%8D_bugaku_godai_sonmai_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "attribution": "Wc018 / Wikimedia Commons / CC BY-SA 4.0",
+    "license": "CC BY-SA 4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File%3ADainichi-d%C5%8D_bugaku_godai_sonmai_01.jpg",
+    "description": "大日堂舞楽 「五大尊舞」（秋田県鹿角市）"
+   }
+  ],
+  "footage": [],
+  "motifs": [
+   "Rising sun over the shrine roof",
+   "Breath visible in the cold morning air",
+   "Intricate wooden masks",
+   "The contrast of red ritual garments against white snow"
+  ],
+  "costume_notes": "Performances take place at the Ohirumemuchi Shrine (Dainichido) in Hachimantai. Dancers wear specialized costumes that include masks representing the shishi (a mythical lion-like creature) and Vairocana. The setting is outdoors or within the shrine precincts, beginning at sunrise on January 2nd.",
+  "setting_notes": "The dance is performed exclusively on January 2nd as a New Year ritual. It serves as a prayer for happiness and good harvests. For the local residents of Osato, Azukisawa, Nagamine, and Taniuchi, the event is a primary source of community solidarity and pride.",
+  "map": {
+   "country": "Japan",
+   "region": "East Asia",
+   "coords": {
+    "lat": 40.14425,
+    "lng": 140.805778
+   }
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "70 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 70,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "licensed images (3 needed)",
+  "licensed reference footage"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dainichido_Bugaku",
+  "https://www.wikidata.org/wiki/Q11435617",
+  "https://fr.wikipedia.org/wiki/Dainichidō_bugaku",
+  "https://ich.unesco.org/en/RL/00275"
+ ],
+ "claims_verified": 6,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "e28e088f85d002ab6b3a58270261a60268e16cc71f532ce13aeee26a9f86bf97",
+ "hero_checked": "pass"
+}

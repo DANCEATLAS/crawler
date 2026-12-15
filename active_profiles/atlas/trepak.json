@@ -2,87 +2,116 @@
   "candidate_material": {
     "adaptations": {
       "children": {
-        "avoid": [],
-        "counts": "Not derivable yet",
-        "duration_minutes": "Not derivable yet",
-        "game_version": "Not derivable yet"
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "duration_minutes": "not derivable yet",
+        "game_version": "not derivable yet"
       },
       "derived": true,
       "seniors": {
-        "avoid": [],
-        "counts": "Not derivable yet",
-        "seated_version": "Not derivable yet",
-        "standing_version": "Not derivable yet",
-        "tempo_and_range": "Not derivable yet"
+        "avoid": [
+          "not derivable yet"
+        ],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
       }
     },
     "interaction_profile": {
       "feedback_rules": [],
-      "learning_units": [],
-      "prerequisites": [],
-      "social_formats": []
-    },
-    "movement_profile": {
-      "arms_and_hands": "Arms waved widely, right arm often raised higher than the left.",
-      "difficulty": "intermediate",
-      "footwork": "Syncopated stamps, knee movements, and leg kicks.",
-      "formation_and_space": "Solo or pair dancing in a circle.",
-      "hips_and_torso": "Shoulder shimmies and torso twists.",
-      "levels_and_jumps": "Includes deep squats, jumping, and floor-level movements.",
-      "partnering": "Can be performed as a solo or a dance duel.",
-      "posture": "Upright, head tilted back, hands on hips or crossed over chest.",
-      "signature_moves": [
+      "learning_units": [
         {
-          "description": "A deep squatting movement often involving leg kicks.",
-          "name": "Prysiadka"
+          "description": "Execute the entrance sequence by stepping into the circle, tilting the head slightly back, and placing hands on hips or across the chest.",
+          "source": "https://en.wikipedia.org/wiki/Trepak"
+        },
+        {
+          "description": "Perform a simple walking step punctuated by a syncopated sole stamp on the ground.",
+          "source": "https://en.wikipedia.org/wiki/Trepak"
         }
       ],
-      "tempo_feel": "Accelerating.",
+      "prerequisites": [
+        {
+          "description": "Leg strength and flexibility to lower into deep squats and execute split jumps.",
+          "source": "https://de.wikipedia.org/wiki/Trepak"
+        }
+      ],
+      "social_formats": [
+        {
+          "description": "Solo dancer or two dancers performing in a competitive duel surrounded by a circle of spectators.",
+          "source": "https://en.wikipedia.org/wiki/Trepak"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "Hands placed on hips or crossed over the chest during stillness, flinging widely outward with the right arm raised higher than the left during execution.",
+      "difficulty": "advanced",
+      "footwork": "Simple walk with syncopated stamps, sole strikes to the ground, knee bends, squatting, crawling, and leg kicks in multiple directions.",
+      "formation_and_space": "Solo or duel in the center of a circle of spectators.",
+      "hips_and_torso": "Active movement of shoulders and upper torso paired with twisting hips in low squats.",
+      "levels_and_jumps": "Extensive low-level squat work, crawling, split jumps, and knee drops.",
+      "partnering": "Non-contact solo or dancing duel in turns facing one another.",
+      "posture": "Upright torso with head tilted back slightly during stance, transitioning to deep low squats and torso shoulder rolls.",
+      "signature_moves": [
+        {
+          "description": "Rhythmic walking step interrupted by sharp syncopated sole strikes.",
+          "name": "Syncopated stamp walk"
+        },
+        {
+          "description": "Dropping into a deep knee bend while thrusting legs outward in changing directions.",
+          "name": "Squat kick"
+        }
+      ],
+      "tempo_feel": "Starts brisk and continuously accelerates throughout the sequence.",
       "what_to_avoid": "not described in sources"
     },
     "music_profile": {
       "instruments": [
-        "accordion",
         "bandura",
         "kobza",
-        "violin"
+        "violin",
+        "accordion"
       ],
       "meter": "2/4",
       "mood_keywords": [
         "brisk",
         "fiery",
-        "enthusiastic"
+        "passionate",
+        "accelerating"
       ],
-      "musical_form": "Allegro, alternating tonic and dominant chords.",
+      "musical_form": "Allegro in major key built on alternating dominant and tonic chords",
       "reference_recordings": [
         {
-          "artist": "Pyotr Ilyich Tchaikovsky",
-          "title": "Trepak (Russian Dance)"
+          "artist": "Louis Katzman",
+          "title": "Tropak (1928 Brunswick recording)"
         },
         {
-          "artist": "Louis Katzman",
-          "title": "Tropak"
+          "artist": "Pyotr Ilyich Tchaikovsky",
+          "title": "Trepak (Danse russe) from The Nutcracker, Op. 71a"
         }
       ],
-      "rhythm_pattern": "Syncopated stamps on a quick duple meter.",
-      "sound_description": "A brisk, major-key allegro characterized by a driving, accelerating tempo and simple, alternating harmonic structure.",
-      "tempo_bpm": "not described in sources",
-      "vocal_style": "not described in sources"
+      "rhythm_pattern": "Brisk duple meter with syncopated stamps and accelerating tempo",
+      "sound_description": "A brisk 2/4 allegro in a major key characterized by an alternating dominant-tonic chord pattern that continuously accelerates. Traditional folk versions feature bright plucked bandura or kobza notes, rustic village violin flourishes, and sharp accordion bellows.",
+      "tempo_bpm": "",
+      "vocal_style": "Folk lyrics mentioning solo or paired dancers"
     },
     "teaching": {
       "basic_steps": [
-        "Entrance: Stand in a circle, hands on hips, head tilted back.",
-        "Syncopated stamp: Strike the ground with the sole of the foot.",
-        "Squatting: Perform knee-based movements and deep squats.",
-        "Spinning: Rotate in place while maintaining rhythm."
+        "Entrance and pause in center with hands on hips or crossed chest",
+        "Syncopated sole stamp onto the ground",
+        "Wide arm fling with right hand elevated higher than left",
+        "Syncopated walking steps",
+        "Squat kicks and twisting knee movements"
       ],
-      "formation": "Solo or pair in a circle.",
-      "level_notes": "Requires high physical stamina and leg strength.",
-      "rhythm": "Quick duple meter (2/4)."
+      "formation": "Solo or duel inside an informal viewer circle",
+      "level_notes": "Requires strong leg strength for rapid squats, split jumps, and accelerating footwork.",
+      "rhythm": "2/4 duple meter allegro with progressive acceleration"
     }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "d4f3ba8534212e1afc8474dbad20d38766c3935bd243f96f848fca1692e5bf51",
+  "fingerprint": "c2850e698e2c2259ac9e8ec5b7cd76a2fad3112fde4b40109f54bda5ecb5cab7",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -91,8 +120,7 @@
     ],
     "research": [
       "movement: what_to_avoid",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
-      "Investigate: What are the specific traditional costumes worn for the Trepak in different regions? Evidence needed: Ethnographic studies of Cossack folk dress."
+      "interaction: feedback_rules"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -107,7 +135,8 @@
       "Two musically reviewed choices with composition AND recording rights for intended uses"
     ],
     "video": [
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What visual evidence documents traditional regional costumes for the Trepak in Tacheng or Eastern Europe? Evidence needed: Ethnographic video archives or regional museum documentation from Tacheng or Sloboda Ukraine."
     ]
   },
   "id": "atlas:trepak",
@@ -120,13 +149,13 @@
   "name": "Trepak",
   "open_questions": [
     {
-      "domain": "research",
-      "id": "655ed61020de7566",
-      "next_evidence": "Ethnographic studies of Cossack folk dress.",
-      "question": "What are the specific traditional costumes worn for the Trepak in different regions?",
+      "domain": "video",
+      "id": "3867d47ef3457e3f",
+      "next_evidence": "Ethnographic video archives or regional museum documentation from Tacheng or Sloboda Ukraine.",
+      "question": "What visual evidence documents traditional regional costumes for the Trepak in Tacheng or Eastern Europe?",
       "source": "https://en.wikipedia.org/wiki/Trepak",
       "status": "candidate_unreviewed",
-      "why_needed": "Costume is a key part of cultural identity and visual presentation for dance."
+      "why_needed": "Costume details are absent from current textual evidence."
     }
   ],
   "research_file": "research_results/trepak.json",
@@ -148,7 +177,7 @@
     "https://de.wikipedia.org/wiki/Trepak",
     "https://archive.org/details/suitepetertschai0071unse"
   ],
-  "state": "teaching_withheld",
+  "state": "researching",
   "video_evidence": [
     {
       "file": "pedagogy/videos/xQT5i-vMjHM.json",

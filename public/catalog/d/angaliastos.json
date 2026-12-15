@@ -60,7 +60,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 2,
+  "have": 10,
   "of": 15,
   "missing": [
    {
@@ -68,36 +68,8 @@
     "label": "passed every quality gate and the independent judge"
    },
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -108,15 +80,77 @@
     "label": "what to avoid: common mistakes or safety"
    },
    {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
-   },
-   {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "401dcea48b4bc202",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "JvsSGwSq93w",
+   "url": "https://www.youtube.com/watch?v=JvsSGwSq93w",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "A stage performance with a backdrop of a rural scene, featuring a table with chairs and people sitting as if at a tavern.",
+    "dancers": "A group of mixed men and women, dancing in pairs.",
+    "formation_and_space": "The dancers form a circle, moving in a counter-clockwise direction.",
+    "posture": "The torso is upright, with a slight forward lean. The knees are slightly bent, and the weight is shifted from one foot to the other.",
+    "footwork": "The stepping pattern is a basic, rhythmic step, with the feet moving in a side-to-side motion. The steps are taken on the beat of the music.",
+    "arms_and_hands": "The dancers hold hands with their partners, with their arms extended at shoulder height. Some dancers hold a white handkerchief in their hands.",
+    "hips_and_torso": "The hips and torso are relatively still, with minimal movement.",
+    "partnering": "The dancers are in pairs, holding hands and moving in a coordinated manner.",
+    "levels_jumps_turns": "The dancers maintain a consistent level, with no jumps or floor work. There are occasional turns, with the dancers rotating in place.",
+    "costume_and_props": "The dancers are wearing traditional Greek folk costumes. The men are wearing black trousers, a white shirt, and a black vest. The women are wearing long skirts, a blouse, and a headscarf. Some dancers are holding white handkerchiefs.",
+    "cannot_infer": "The video is a low-resolution recording, making it difficult to see the exact footwork and weight transfer.",
+    "music_heard": {
+     "instruments": [
+      "violin",
+      "laouto",
+      "guitar"
+     ],
+     "vocals": "chorus",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "The dancers are in a circle, holding hands and moving in a counter-clockwise direction, with a slight forward lean and a rhythmic step."
+     },
+     {
+      "start_s": 42,
+      "end_s": 52,
+      "what": "The dancers are in pairs, holding hands and moving in a coordinated manner, with some dancers holding a white handkerchief."
+     },
+     {
+      "start_s": 132,
+      "end_s": 142,
+      "what": "The dancers are in a circle, with some dancers raising their arms and others holding hands, moving in a rhythmic step."
+     },
+     {
+      "start_s": 207,
+      "end_s": 217,
+      "what": "The dancers are in pairs, with some dancers raising their arms and others holding hands, moving in a rhythmic step."
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "68427795db3df589",
+ "updated": "2026-12-15"
 }

@@ -1,12 +1,12 @@
 {
  "youtube_id": "Z0oHxyensok",
- "slug": "charleston-usa",
- "dance": "charleston usa",
+ "slug": "charleston",
+ "dance": "Charleston",
  "title": "How to dance The Charleston from the 1920s",
  "teacher": "Sharon Davis",
  "teacher_key": "sharon-davis",
  "teacher_score": 48.7,
- "analysed_at": "2026-11-22T20:23:26Z",
+ "analysed_at": "2026-12-15T04:45:49Z",
  "url": "https://www.youtube.com/watch?v=Z0oHxyensok",
  "comments_read": 60,
  "schema": 3,
@@ -17,8 +17,8 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teacher breaks down the Charleston into small, manageable components, starting with the basic footwork without twists. She then introduces the twists and weight shifts, layering these elements together. Finally, she demonstrates the full step at a faster, more authentic tempo.",
-  "signature": "The teacher explicitly separates the footwork from the twists, allowing learners to master the basic rhythm before adding the characteristic style.",
+  "teacher_system": "The teacher breaks the Charleston down into its core components: the basic step, the foot twists, and the weight shifts. She demonstrates each component separately from both front and back views before combining them into a full sequence. Finally, she encourages the learner to practice at different speeds to build confidence.",
+  "signature": "The teacher uses a 'without twists' vs 'with twists' approach to isolate the most complex part of the footwork, making it accessible for beginners.",
   "screen": {
    "views": [
     "front",
@@ -28,37 +28,46 @@
    "on_screen": [
     "captions"
    ],
-   "editing": []
+   "editing": [
+    "slow_motion"
+   ]
   },
   "practices": [
    {
     "tag": "chunking",
     "t": "0:09",
-    "what": "The teacher demonstrates the basic Charleston step without the twists to establish the rhythm."
+    "what": "The teacher demonstrates the basic Charleston step without the foot twists to establish the rhythm and weight transfer."
    },
    {
     "tag": "chunking",
     "t": "0:44",
-    "what": "The teacher isolates the timing of the twists, showing how they fit into the basic step."
+    "what": "The teacher isolates the foot twists, showing the timing and the inward/outward rotation of the feet."
    },
    {
-    "tag": "repetition",
+    "tag": "chunking",
     "t": "1:13",
-    "what": "The teacher guides the learner through shifting weight from one foot to the other while incorporating the twists."
+    "what": "The teacher combines the weight shifts with the foot twists, focusing on the coordination of the entire body."
    },
    {
     "tag": "repetition",
     "t": "1:27",
-    "what": "The teacher combines all the previously learned components into the full, fluid Charleston step."
+    "what": "The teacher puts all the components together and performs the full sequence, encouraging the learner to follow along."
    }
   ],
-  "adaptations": [],
+  "adaptations": [
+   {
+    "t": "0:09",
+    "difficulty": "The full Charleston step with twists can be overwhelming for beginners.",
+    "adjustment": "The teacher offers a version without twists to focus on the basic rhythm and weight transfer.",
+    "kind": "easier"
+   }
+  ],
   "entry_points": [
    "rhythm_first",
    "feet_first"
   ],
   "pace": {
-   "talk_vs_move": "mostly_move",
+   "talk_vs_move": "balanced",
    "seconds_before_first_movement": 8,
    "pieces_taught": 3
   },
@@ -107,7 +116,7 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "coordinating feet and twists",
+     "theme": "coordinating feet and body movements",
      "tag": "other",
      "count": 4
     },
@@ -117,37 +126,58 @@
      "count": 3
     },
     {
-     "theme": "dance looks easy but is actually difficult",
+     "theme": "difficulty with the foot twists",
      "tag": "other",
-     "count": 4
+     "count": 2
     }
    ],
    "clicked": [
     {
-     "theme": "breaking down steps into components",
+     "theme": "breaking the dance into small, manageable components",
      "tag": "chunking",
+     "count": 4
+    },
+    {
+     "theme": "having both front and back views",
+     "tag": "mirror_view",
+     "count": 2
+    },
+    {
+     "theme": "using slow motion to see the details",
+     "tag": "other",
+     "count": 2
+    }
+   ],
+   "requests": [
+    {
+     "theme": "where to buy the shoes",
+     "tag": "other",
      "count": 3
     },
     {
-     "theme": "showing front and back views",
-     "tag": "mirror_view",
+     "theme": "in-person classes in London",
+     "tag": "other",
      "count": 1
     }
    ],
-   "requests": [],
    "meant": [
     {
      "theme": "feeling excited and accomplished",
      "tag": "other",
      "count": 3
+    },
+    {
+     "theme": "connecting with the history of the 1920s",
+     "tag": "other",
+     "count": 2
     }
    ]
   },
-  "limits": "The video does not include audio of the music, only the teacher's counts, so the musicality and groove are not fully demonstrated."
+  "limits": "The video does not show the teacher's face during the entire lesson, focusing primarily on her feet and body movements. It also does not provide specific exercises for warming up or cooling down."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-22T20:25:13Z",
   "attempts": 1,

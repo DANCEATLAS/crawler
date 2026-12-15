@@ -60,7 +60,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 3,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -68,36 +68,8 @@
     "label": "passed every quality gate and the independent judge"
    },
    {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
-   {
     "key": "footwork_counts",
     "label": "the steps with their counts"
-   },
-   {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
-    "key": "formation",
-    "label": "formation and use of space"
-   },
-   {
-    "key": "signature_moves",
-    "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -106,13 +78,74 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
-  ]
+  ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "formation": "performance",
+   "signature_moves": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  }
  },
- "fingerprint": "93a91f75277f3c12",
- "updated": "2026-12-14"
+ "performances": [
+  {
+   "youtube_id": "uUCGrqf_0A0",
+   "url": "https://www.youtube.com/watch?v=uUCGrqf_0A0",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor, park-like setting with trees and grass in the background",
+    "dancers": "6 women",
+    "formation_and_space": "initially a line, then a circle, then back to a line; the dancers move in a coordinated, rhythmic procession",
+    "posture": "upright torso, knees slightly bent, weight shifts between feet",
+    "footwork": "rhythmic stepping, often involving a small lift of the knee or a tap of the foot, synchronized with the music's beat",
+    "arms_and_hands": "arms are held at shoulder or chest height, hands move in graceful, fluid gestures, sometimes with fingers splayed or held together",
+    "hips_and_torso": "minimal hip movement, torso remains relatively still, focus is on arm and hand gestures",
+    "partnering": "none",
+    "levels_jumps_turns": "dancers perform squats, occasionally lowering their bodies while maintaining the arm gestures",
+    "costume_and_props": "traditional Thai-style orange long-sleeved tops, dark skirts with patterned borders, sashes, and small woven baskets worn at the waist",
+    "cannot_infer": "the exact nature of the footwork is partially obscured by the camera angle and the dancers' skirts; the speed of the movements is consistent with the music, but the precise weight transfer is difficult to determine due to the video's resolution",
+    "music_heard": {
+     "instruments": [
+      "percussion",
+      "flute"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 28,
+      "end_s": 33,
+      "what": "dancers perform a synchronized arm gesture, raising their hands to chest level and then extending them outward with fluid finger movements"
+     },
+     {
+      "start_s": 43,
+      "end_s": 46,
+      "what": "dancers perform a synchronized squat while maintaining their arm and hand gestures"
+     },
+     {
+      "start_s": 54,
+      "end_s": 56,
+      "what": "dancers bring their hands together in a prayer-like position at the chest, then open them outward"
+     },
+     {
+      "start_s": 230,
+      "end_s": 234,
+      "what": "dancers form a circle, holding their hands out towards the center, then move in a coordinated, rhythmic step"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
+ "fingerprint": "d6ff4f1ca0063a5e",
+ "updated": "2026-12-15"
 }

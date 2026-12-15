@@ -1,13 +1,74 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Used to steady the massive areca-spathe masks or to perform theatrical gestures in satirical segments.",
+      "difficulty": "advanced",
+      "footwork": "Includes a 'fencing march' and specific steps for the Thavadi and Pulavrutham dances.",
+      "formation_and_space": "Performed in the 'Kalam' (temple ground); involves processions and rows of performers.",
+      "hips_and_torso": "Controlled and rhythmic to support the weight of the towering Kolams.",
+      "levels_and_jumps": "Mostly grounded; some variants involve 'sky-bound' imagery like the Ambarayakshy descending.",
+      "partnering": "Primarily solo or group rows; some satirical segments involve character interactions.",
+      "posture": "Sturdy and grounded, influenced by Kalari martial arts; dancers must maintain balance while wearing tall headgears.",
+      "signature_moves": [
+        {
+          "description": "The rhythmic dance of the masked deity representing a specific spirit or god.",
+          "name": "Kolam Thullal"
+        },
+        {
+          "description": "A ritual involving the mounting and pushing down of a palmyra tree.",
+          "name": "Adavi"
+        }
+      ],
+      "tempo_feel": "Varies from slow ceremonial walks to high-energy rhythmic dancing during the 'Valiya Padayani'.",
+      "what_to_avoid": "Avoid disrespecting the sacred space of the Kalam; beginners should not attempt heavy Kolams without training in balance and neck strength."
+    },
+    "music_profile": {
+      "instruments": [
+        "Patayani thappu",
+        "Chenda",
+        "Para",
+        "Kumbham"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "ritualistic",
+        "intense",
+        "devotional",
+        "rhythmic",
+        "satirical"
+      ],
+      "musical_form": "Starts with ceremonial drumming to evoke the deity, followed by rhythmic accompaniment for various Kolams",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic patterns played on the Thappu to evoke the Goddess",
+      "sound_description": "The sound is dominated by the resonant, sharp strikes of the Thappu frame drum, accompanied by the deep thud of the Para and the high-pitched Chenda. The music transitions from solemn devotional songs to fast-paced rhythmic cycles as the dancers enter the ground.",
+      "tempo_bpm": "",
+      "vocal_style": "Folk songs (lyrics written by the Ganaka community)"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Thappu rhythm synchronization: Learning the basic beats of the frame drum",
+        "Fencing march: A rhythmic walk based on Kalari martial movements",
+        "Kolam balancing: Practicing movement while supporting a light headgear frame",
+        "Thavadi steps: Executing the specific folk dance footwork used in the ritual",
+        "Vinodham gestures: Learning the satirical character movements for social plays"
+      ],
+      "formation": "Dancers perform in a row (ani) or circle within the temple ground (Kalam)",
+      "level_notes": "Beginners start with the satirical 'Vinodham' characters or basic Thavadi before attempting the heavy Kolams.",
+      "rhythm": "Driven by the Thappu drum; complex syncopated patterns used to evoke specific deities"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "7c44dd15fa8536b5c90924f792777957be5351c828e84a30c56b04eacdf04bd7",
+  "fingerprint": "448b0d0dedad6ad9978967a44c5912b4459f995443f8ca7079a0b72db90b24dd",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,10 +76,9 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
-      "interaction: learning_units, feedback_rules, social_formats, prerequisites"
+      "music_structure: meter",
+      "interaction: learning_units, feedback_rules, social_formats, prerequisites",
+      "Investigate: What are the specific rhythmic cycles (talas) played on the Thappu for different Kolams? Evidence needed: https://en.wikipedia.org/wiki/Padayani"
     ],
     "review": [
       "practitioner: current human review with evidence and scope",
@@ -34,7 +94,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What are the specific footwork patterns for the 'Thavadi' and 'Pulavrutham' segments? Evidence needed: https://en.wikipedia.org/wiki/Padayani"
     ]
   },
   "id": "atlas:padayani",
@@ -45,8 +106,27 @@
   ],
   "music_options": [],
   "name": "Padayani",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "dd5c4184a2e0a535",
+      "next_evidence": "https://en.wikipedia.org/wiki/Padayani",
+      "question": "What are the specific footwork patterns for the 'Thavadi' and 'Pulavrutham' segments?",
+      "source": "https://en.wikipedia.org/wiki/Padayani",
+      "status": "candidate_unreviewed",
+      "why_needed": "The sources name these dances but do not provide the step-by-step mechanics required for teaching."
+    },
+    {
+      "domain": "research",
+      "id": "c997c9ed1615a896",
+      "next_evidence": "https://en.wikipedia.org/wiki/Padayani",
+      "question": "What are the specific rhythmic cycles (talas) played on the Thappu for different Kolams?",
+      "source": "https://en.wikipedia.org/wiki/Padayani",
+      "status": "candidate_unreviewed",
+      "why_needed": "To recreate the music accurately, the specific meter and count of the Thappu patterns are necessary."
+    }
+  ],
+  "research_file": "research_results/padayani.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -57,9 +137,10 @@
   },
   "slug": "padayani",
   "sources": [
-    "https://www.keralatourism.org/kerala-article/2020/padayani/980",
-    "https://en.wikipedia.org/wiki/Padayani"
+    "https://en.wikipedia.org/wiki/Padayani",
+    "https://www.wikidata.org/wiki/Q3595849",
+    "https://archive.org/details/celebrationoflif0000pani"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

@@ -2,11 +2,11 @@
  "contract": "da_music_card_v1",
  "slug": "mambo-dance",
  "name": "Mambo (dance)",
- "on_the_starting_line": false,
+ "on_the_starting_line": true,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 4,
-  "one_witness": 12,
+  "held": 5,
+  "one_witness": 11,
   "missing": 13
  },
  "a_first_piece_could_be_asked_for": false,
@@ -287,7 +287,7 @@
    ]
   },
   "recordings": {
-   "state": "one witness",
+   "state": "held",
    "value": [
     {
      "title": "Bonito y sabroso",
@@ -295,10 +295,18 @@
      "musicbrainz": "6c05a7d2-2a0c-4476-9b99-ac4d015792a3",
      "named_by": "the dance's research",
      "the_name_stands_in_a_checked_source": false
+    },
+    {
+     "title": "Mambo no. 5",
+     "performer": "Pérez Prado",
+     "musicbrainz": "6736df39-3990-424d-b3fa-05af37391023",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
     }
    ],
    "witnesses": [
-    "MusicBrainz, where each was found"
+    "MusicBrainz, where each was found",
+    "the catalogues or a checked source that name it"
    ]
   },
   "free_recordings": {
@@ -345,5 +353,5 @@
   "the_tradition_is_named": "Cuba, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

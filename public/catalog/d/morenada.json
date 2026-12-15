@@ -489,6 +489,149 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "vgXxCLErxec",
+   "url": "https://www.youtube.com/watch?v=vgXxCLErxec",
+   "title": "Tutorial de Morenada",
+   "channel": "Jose H Caritas M",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Spanish",
+   "counting_scheme": "the teacher does not use a standard count, but rather descri",
+   "parts": [
+    {
+     "t": "0:17",
+     "seconds": 17,
+     "segment": "breakdown",
+     "note": "Paso 1: Paso Basico"
+    },
+    {
+     "t": "1:16",
+     "seconds": 76,
+     "segment": "breakdown",
+     "note": "Paso 2: Laterales"
+    },
+    {
+     "t": "2:24",
+     "seconds": 144,
+     "segment": "breakdown",
+     "note": "Paso 3: Huevito"
+    },
+    {
+     "t": "3:52",
+     "seconds": 232,
+     "segment": "breakdown",
+     "note": "Paso 4: Patadas Laterales"
+    },
+    {
+     "t": "4:51",
+     "seconds": 291,
+     "segment": "breakdown",
+     "note": "Paso 5: Quebrado Lateral"
+    },
+    {
+     "t": "6:57",
+     "seconds": 417,
+     "segment": "music_practice",
+     "note": "Primera Secuencia"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Paso Basico",
+     "description": "Levantamientos de derecha e izquierda con un pequeño balanceo del cuerpo."
+    },
+    {
+     "name": "Laterales",
+     "description": "Balanceo con un pequeño giro cambiando de posicion."
+    },
+    {
+     "name": "Huevito",
+     "description": "Cruce con el pie derecho sobre el izquierdo y viceversa."
+    },
+    {
+     "name": "Patadas Laterales",
+     "description": "Cruce por delante, avance y patada lateral."
+    },
+    {
+     "name": "Quebrado Lateral",
+     "description": "Quebro con la pierna derecha, paso, abro y cierro con la izquierda."
+    }
+   ],
+   "cues": [
+    "derecha izquierda",
+    "derecha izquierda derecha izquierda",
+    "cruce con el pie derecho",
+    "pie izquierdo cruza por delante",
+    "pie derecho pasa a la posicion de atras",
+    "pie izquierdo en paralelo del derecho"
+   ],
+   "images": [
+    "pequeño balanceo del cuerpo",
+    "pequeño giro"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions for each movement. He demonstrates the steps from both front and back angles to ensure the viewer can follow along easily.",
+   "distinctive_method": "The teacher uses a sequence-based approach, where he teaches individual steps first and then combines them into a full sequence.",
+   "what_works": [
+    "The teacher breaks down each step clearly and demonstrates it from multiple angles.",
+    "The use of visual aids and clear verbal instructions makes the steps easy to follow."
+   ],
+   "what_hinders": [
+    "The lack of a standard counting scheme might make it difficult for some learners to keep time with the music."
+   ],
+   "evidence": [
+    {
+     "start_s": 17,
+     "end_s": 25,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic step by lifting his feet and swaying his body.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 116,
+     "end_s": 125,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the lateral step by swaying and turning.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 224,
+     "end_s": 235,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'huevito' step by crossing his feet.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 352,
+     "end_s": 365,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the lateral kick step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 451,
+     "end_s": 465,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the 'quebrado lateral' step.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "performances": [
@@ -552,6 +695,6 @@
   "polished": false,
   "file": "episodes/morenada.json"
  },
- "fingerprint": "5379ed7951e43a86",
- "updated": "2026-12-14"
+ "fingerprint": "8ff066cb02c9cbae",
+ "updated": "2026-12-15"
 }

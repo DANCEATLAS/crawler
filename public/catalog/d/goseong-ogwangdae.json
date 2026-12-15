@@ -235,7 +235,7 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 9,
+  "have": 11,
   "of": 15,
   "missing": [
    {
@@ -247,24 +247,135 @@
     "label": "two or more signature moves"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    },
    {
     "key": "picture",
     "label": "a licensed picture or licensed footage"
    }
   ],
+  "via": {
+   "rhythm": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "nRE1uiZvOf4",
+   "url": "https://www.youtube.com/watch?v=nRE1uiZvOf4",
+   "title": "국가무형문화재 고성오광대 할미춤 배우기",
+   "channel": "고성이바구TV",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Korean",
+   "counting_scheme": "1-2-3-4-5-6-7-8",
+   "parts": [
+    {
+     "t": "1:14",
+     "seconds": 74,
+     "segment": "intro",
+     "note": "The teacher introduces himself and the dance."
+    },
+    {
+     "t": "1:38",
+     "seconds": 98,
+     "segment": "breakdown",
+     "note": "The teacher demonstrates the basic stance and footwork."
+    },
+    {
+     "t": "2:00",
+     "seconds": 120,
+     "segment": "follow_along",
+     "note": "The class practices the movements together."
+    },
+    {
+     "t": "3:35",
+     "seconds": 215,
+     "segment": "music_practice",
+     "note": "The class practices the dance with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "기본 스텝",
+     "counts": "1-8",
+     "description": "A basic step involving a deep knee bend and a forward push with one foot."
+    }
+   ],
+   "cues": [
+    "하나 둘 셋 넷",
+    "다리 밀어",
+    "찍어"
+   ],
+   "images": [
+    "가슴의 아래를 눌러주면"
+   ],
+   "common_mistakes": [
+    "The teacher corrects the students' posture, specifically emphasizing the need to lower the center of gravity and bend the knees."
+   ],
+   "safety": [
+    "The teacher advises students to bend their knees and lower their center of gravity to maintain balance and proper form."
+   ],
+   "teacher_style": "The teacher is encouraging and clear, focusing on breaking down movements into manageable parts for beginners. He maintains a positive atmosphere, frequently praising the students' progress and effort.",
+   "distinctive_method": "The teacher uses a combination of verbal cues and physical demonstration to guide the students, emphasizing the importance of the 'earth-bound' nature of the dance.",
+   "what_works": [
+    "The teacher breaks down the movements into simple, repetitive counts.",
+    "The teacher provides clear verbal cues and demonstrates the movements from multiple angles."
+   ],
+   "what_hinders": [
+    "The video is a group class, which can make it difficult to see the teacher's movements clearly at times."
+   ],
+   "evidence": [
+    {
+     "start_s": 138,
+     "end_s": 145,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the basic stance with bent knees and a lowered center of gravity.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 146,
+     "end_s": 151,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the forward push with one foot while maintaining the bent-knee stance.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 200,
+     "end_s": 206,
+     "topic": "teaching",
+     "observation": "The teacher leads the class in practicing the basic step with arm movements.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 330,
+     "topic": "movement",
+     "observation": "The teacher demonstrates a more dynamic version of the step with a slight jump.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 335,
+     "end_s": 340,
+     "topic": "teaching",
+     "observation": "The teacher leads the class in practicing the dance with music.",
+     "viewpoint": "front",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
@@ -274,6 +385,6 @@
   "polished": false,
   "file": "episodes/goseong-ogwangdae.json"
  },
- "fingerprint": "0372a5825f10e5aa",
- "updated": "2026-12-02"
+ "fingerprint": "ac5842546fc4d6ad",
+ "updated": "2026-12-15"
 }

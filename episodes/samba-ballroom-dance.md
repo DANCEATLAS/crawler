@@ -1,8 +1,8 @@
 # Samba (ballroom dance) — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 7/7 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): a verified recording to listen to; a hero video; licensed images (3 needed); licensed reference footage
+**Gaps** (handed to the research queue): a verified recording to listen to; licensed images (3 needed); licensed reference footage
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** Precision-focused dancesport instructor emphasizing timing, posture, and clean joint mechanics
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: The Science of the Samba Bounce
 NARRATION: This is Samba (ballroom dance). 20th century.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video, first 10 seconds (UuHG1C0l0SM)
 ON SCREEN: Title card: Samba (ballroom dance) · Brazil · 20th century
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: Ballroom samba is a partner dance that moves counter-clockwise around
 NARRATION: Dancers execute figures utilizing a specialized knee action known as the Samba bounce, where bending and straightening the knees causes pelvic forward-action with minimal change in overall body elevation.
 NARRATION: Rhythm patterns incorporate fractional beat splits such as quarter beats ('a').
 NARRATION: Watch for Samba Bounce, Botafogos, Voltas.
-ON SCREEN: Hero video — MISSING
+ON SCREEN: Hero video full screen, 30–45 s (UuHG1C0l0SM)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Progresses counter-clockwise around the floor along the line of dance
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -77,7 +77,7 @@ MUSIC: underscore
 ### 9. Try one step (60 s) · `first_step`
 NARRATION: Before we go, one step. Samba Basic
 NARRATION: Samba Whisks
-NARRATION: Count it: 1-2.
+NARRATION: Count it: 1-2-3 / tum-tum / trás-frente-trás.
 NARRATION: Chapter 1 takes it slowly from here.
 ON SCREEN: Instructor, front view, slow
 ON SCREEN: Count on screen
@@ -106,7 +106,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3 / tum-tum / trás-frente-trás. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Quarter-beat syncopation ('1 a 2') with quick weight changes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -121,7 +121,7 @@ NARRATION: Drill: Knee bending and pelvic forward placement drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Samba Walks
@@ -129,7 +129,7 @@ NARRATION: Step 4: Botafogos
 NARRATION: Drill: Stationary basic step counting '1 a 2'
 ON SCREEN: Instructor front and back view; slow, then half tempo
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -142,16 +142,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid vertical polka-style hopping; do not eliminate knee flex or hold hips completely rigid
-NARRATION: Teachers of this dance warn against: putting weight on the front foot, which makes the step look like salsa
 NARRATION: Teachers of this dance warn against: walking backward instead of taking half-steps
 NARRATION: Teachers of this dance warn against: doing two consecutive steps with the front leg
+NARRATION: Teachers of this dance warn against: putting weight on the front foot, which makes the step look like salsa
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2.
+NARRATION: Count-in: 1-2-3 / tum-tum / trás-frente-trás.
 NARRATION: Full tempo, the whole sequence, twice.
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 50 bpm
@@ -182,7 +182,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3 / tum-tum / trás-frente-trás. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Quarter-beat syncopation ('1 a 2') with quick weight changes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -196,7 +196,7 @@ NARRATION: Drill: Samba Walks moving counter-clockwise
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Step 3: Samba Walks
@@ -207,7 +207,7 @@ NARRATION: Drill: Botafogo footwork transfers
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -220,16 +220,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid vertical polka-style hopping; do not eliminate knee flex or hold hips completely rigid
-NARRATION: Teachers of this dance warn against: putting weight on the front foot, which makes the step look like salsa
 NARRATION: Teachers of this dance warn against: walking backward instead of taking half-steps
 NARRATION: Teachers of this dance warn against: doing two consecutive steps with the front leg
+NARRATION: Teachers of this dance warn against: putting weight on the front foot, which makes the step look like salsa
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2.
+NARRATION: Count-in: 1-2-3 / tum-tum / trás-frente-trás.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progresses counter-clockwise around the floor along the line of dance
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 50 bpm
@@ -260,7 +260,7 @@ ON SCREEN: Instructor front then side view; freeze-frame on validated posture
 MUSIC: silence
 
 ### 3. Count and rhythm (60 s) · `count`
-NARRATION: Count: 1-2. The meter is 2/4 or 4/4.
+NARRATION: Count: 1-2-3 / tum-tum / trás-frente-trás. The meter is 2/4 or 4/4.
 NARRATION: Rhythm pattern: Quarter-beat syncopation ('1 a 2') with quick weight changes.
 NARRATION: Clap it first, then step it in place.
 ON SCREEN: Counts on screen, flashing on the beat
@@ -274,7 +274,7 @@ NARRATION: Drill: Batucada hip action drill
 ON SCREEN: Instructor front view, then back view (student's perspective); three repetitions
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 
 ### 5. Step B — the next layer (150 s) · `step_b`
 NARRATION: Voltas: Continuous circular syncopated steps crossing one foot over the other
@@ -282,7 +282,7 @@ NARRATION: Drill: Cruzado Locks with rapid foot placement
 ON SCREEN: Instructor front and back view; slow, then half tempo
 ON SCREEN: Name of the signature move on screen
 MUSIC: lesson_slow
-COUNTS: 1-2 · repetitions: 3
+COUNTS: 1-2-3 / tum-tum / trás-frente-trás · repetitions: 3
 
 ### 6. Put it together (120 s) · `combine`
 NARRATION: Step A, then Step B, without stopping. Slow first.
@@ -295,16 +295,16 @@ MUSIC: lesson_slow then lesson_full
 
 ### 7. Common mistakes and what to avoid (60 s) · `mistakes`
 NARRATION: Avoid vertical polka-style hopping; do not eliminate knee flex or hold hips completely rigid
-NARRATION: Teachers of this dance warn against: putting weight on the front foot, which makes the step look like salsa
 NARRATION: Teachers of this dance warn against: walking backward instead of taking half-steps
 NARRATION: Teachers of this dance warn against: doing two consecutive steps with the front leg
+NARRATION: Teachers of this dance warn against: putting weight on the front foot, which makes the step look like salsa
 ON SCREEN: Side-by-side: source-supported correction
 ON SCREEN: Options card: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room
 MUSIC: silence
 OPTIONS: Seated or supported option: Seated ankle taps and knee flexion exercising 2/4 syncopated counting without weight transfer · For children: Line-of-dance follow-the-leader train performing Samba Walks around the room (options are derived teaching suggestions, not facts from the sources)
 
 ### 8. Dance it to the music (120 s) · `music_run`
-NARRATION: Count-in: 1-2.
+NARRATION: Count-in: 1-2-3 / tum-tum / trás-frente-trás.
 NARRATION: Full tempo, the whole sequence, twice. Formation: Progresses counter-clockwise around the floor along the line of dance
 ON SCREEN: Wide shot, instructor and two students
 ON SCREEN: Track: lesson_full at 50 bpm
@@ -333,7 +333,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources — from the sources: Performed in competitive dancesport arenas, ballroom studios, and formal dance halls. Competitors wear international Latin costumes designed for free hip and leg movement.
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: MISSING
+Hero video: {'youtube_id': 'UuHG1C0l0SM', 'checked_by_vision_model': True, 'title': 'Riccardo Cocchi - Yulia Zagoruychenko | Disney 2016 - Showdance Samba (Original)'}
 Images: 1 licensed — Ailura / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Floor camera angle tracking the counter-clockwise progression, Close-up of knee flexion and ankle compensating motion, Side profile detailing pelvic tilt alignment
@@ -344,9 +344,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 ## Teaching formula
 
 Source: 2 tutorial(s) of this dance studied · videos studied: 2
-Counting: 1-2
+Counting: 1-2-3 / tum-tum / trás-frente-trás
 Demonstration: views used by most teachers: front, side, back; tempo progression: slow → full
-Cues: switch the feet; weight is always backwards; shoulders back; keep bending the knees; p branco e p cinza; meio p; trs frente trs
-Common mistakes the studied teachers name: putting weight on the front foot, which makes the step look like salsa; walking backward instead of taking half-steps; doing two consecutive steps with the front leg
+Cues: p branco e p cinza; meio p; trs frente trs; switch the feet; weight is always backwards; shoulders back; keep bending the knees
+Common mistakes the studied teachers name: walking backward instead of taking half-steps; doing two consecutive steps with the front leg; putting weight on the front foot, which makes the step look like salsa
 
 Sources (6): https://en.wikipedia.org/wiki/Samba_(ballroom_dance); https://www.wikidata.org/wiki/Q1340043; https://pt.wikipedia.org/wiki/Samba_internacional; https://es.wikipedia.org/wiki/Samba_(baile_de_salón); https://fr.wikipedia.org/wiki/Samba_internationale; https://de.wikipedia.org/wiki/Samba_(Tanz)

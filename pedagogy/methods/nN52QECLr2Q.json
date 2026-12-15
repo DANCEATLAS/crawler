@@ -5,8 +5,8 @@
  "title": "Basic Paso Doble TOP TEN STEPS & ROUTINE",
  "teacher": "Dance Insanity",
  "teacher_key": "dance-insanity",
- "teacher_score": 47.7,
- "analysed_at": "2026-11-22T20:23:38Z",
+ "teacher_score": 55.4,
+ "analysed_at": "2026-12-15T04:46:03Z",
  "url": "https://www.youtube.com/watch?v=nN52QECLr2Q",
  "comments_read": 60,
  "schema": 3,
@@ -17,17 +17,18 @@
   "human_verified": false
  },
  "method": {
-  "teacher_system": "The teachers break down Paso Doble steps by first demonstrating the full movement, then explaining the follower's and leader's footwork separately, and finally showing the timing. They emphasize the importance of the 'appel' and the specific, circular frame of the dance. They also provide a full routine at the end for practice.",
-  "signature": "The teachers use a 'crash course' approach, breaking down complex ballroom steps into simple, manageable pieces and encouraging learners to use YouTube's playback speed settings to master the details.",
+  "teacher_system": "The teachers introduce each step by name, demonstrate it with a partner, and then break down the footwork for the leader and follower separately. They emphasize the importance of timing and provide clear, step-by-step instructions for each movement. Finally, they combine the steps into a routine for the learner to practice.",
+  "signature": "The teachers provide a clear, step-by-step breakdown of the Paso Doble, making it accessible for beginners and emphasizing the importance of emotion and passion in the dance.",
   "screen": {
    "views": [
     "front",
     "back",
-    "mirror"
+    "mirror",
+    "side"
    ],
    "on_screen": [
     "step_names",
-    "counts"
+    "captions"
    ],
    "editing": [
     "slow_motion"
@@ -42,34 +43,64 @@
    {
     "tag": "chunking",
     "t": "2:04",
-    "what": "The teachers break down the Promenade Link into separate footwork for the follower and the leader."
+    "what": "The teachers break down the Promenade Link step into smaller, manageable parts for the follower."
    },
    {
-    "tag": "counts_and_rhythm",
+    "tag": "chunking",
+    "t": "2:16",
+    "what": "The teachers break down the Promenade Link step into smaller, manageable parts for the leader."
+   },
+   {
+    "tag": "repetition",
     "t": "2:30",
-    "what": "The teachers count the steps out loud while demonstrating the movement."
+    "what": "The teachers repeat the Promenade Link step with counts to help the learner internalize the timing."
    },
    {
-    "tag": "repetition",
-    "t": "4:09",
-    "what": "The teachers repeat the small walking steps of the Separation four times."
+    "tag": "chunking",
+    "t": "3:21",
+    "what": "The teachers break down the Chasse to the Right step into smaller, manageable parts for the follower."
    },
    {
-    "tag": "recap_and_practice_plan",
-    "t": "6:14",
-    "what": "The teachers provide a progress check, noting they are halfway through the ten steps."
+    "tag": "chunking",
+    "t": "3:28",
+    "what": "The teachers break down the Chasse to the Right step into smaller, manageable parts for the leader."
    },
    {
-    "tag": "repetition",
-    "t": "9:33",
-    "what": "The teachers perform the Open Telemark step with counts to reinforce the timing."
+    "tag": "chunking",
+    "t": "4:14",
+    "what": "The teachers break down the Separation step into smaller, manageable parts for the follower."
+   },
+   {
+    "tag": "chunking",
+    "t": "4:31",
+    "what": "The teachers break down the Separation step into smaller, manageable parts for the leader."
+   },
+   {
+    "tag": "chunking",
+    "t": "5:02",
+    "what": "The teachers break down the Ecart step into smaller, manageable parts for the follower."
+   },
+   {
+    "tag": "chunking",
+    "t": "5:09",
+    "what": "The teachers break down the Ecart step into smaller, manageable parts for the leader."
+   },
+   {
+    "tag": "chunking",
+    "t": "5:50",
+    "what": "The teachers break down the Drag step into smaller, manageable parts for the follower."
+   },
+   {
+    "tag": "chunking",
+    "t": "5:58",
+    "what": "The teachers break down the Drag step into smaller, manageable parts for the leader."
    }
   ],
   "adaptations": [
    {
-    "t": "3:42",
-    "difficulty": "The dance can feel too fast for beginners.",
-    "adjustment": "The teachers suggest using YouTube's playback speed settings to slow the video down.",
+    "t": "3:45",
+    "difficulty": "The pace of the dance can feel too fast for beginners.",
+    "adjustment": "The teacher suggests using the YouTube playback speed settings to slow down the video.",
     "kind": "slower"
    }
   ],
@@ -80,7 +111,7 @@
   ],
   "pace": {
    "talk_vs_move": "balanced",
-   "seconds_before_first_movement": 127,
+   "seconds_before_first_movement": 155,
    "pieces_taught": 8
   },
   "mentor": {
@@ -94,18 +125,18 @@
    ],
    "beliefs": [
     {
-     "t": "0:48",
-     "belief": "Dancing is not just about movement, but about the emotion you express, which can make you feel like an animal on the dance floor.",
-     "about": "what_dancing_is_for"
+     "t": "0:47",
+     "belief": "To be a great dancer, you need to focus on the emotion you give out, not just the movement.",
+     "about": "how_people_learn"
     },
     {
-     "t": "1:22",
-     "belief": "You do not need a partner, special shoes, a big skirt, a cape, a large space, or to speak Spanish to dance the Paso Doble.",
+     "t": "1:23",
+     "belief": "You don't need a partner, dance shoes, a big skirt, a big cape, a big space, or to speak Spanish to dance the Paso Doble.",
      "about": "who_can_dance"
     },
     {
      "t": "3:42",
-     "belief": "It is important to learn at your own rate, and slowing down the video can help you master details.",
+     "belief": "It's okay to feel like things are moving too fast when learning to dance; you can slow down the video to get every detail.",
      "about": "how_people_learn"
     }
    ],
@@ -113,12 +144,17 @@
     {
      "t": "0:14",
      "feeling": "afraid_of_looking_silly",
-     "response": "The teacher tells the learner not to worry and promises to make the steps easy to pick up."
+     "response": "The teacher reassures the learner that they will make it easy to pick up the dance."
     },
     {
-     "t": "8:19",
+     "t": "1:04",
+     "feeling": "overwhelmed",
+     "response": "The teacher addresses common questions and concerns, reassuring the learner that they don't need special equipment or skills."
+    },
+    {
+     "t": "8:20",
      "feeling": "frustrated",
-     "response": "The teacher suggests the learner keep working on the previous steps and come back to the harder part later."
+     "response": "The teacher encourages the learner to keep working on the steps they've already learned if they are struggling."
     }
    ],
    "moments": [
@@ -152,58 +188,68 @@
   "learner_voice": {
    "struggles": [
     {
-     "theme": "Paso Doble is difficult and fast-paced",
+     "theme": "The Paso Doble is difficult and fast-paced.",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "The drag step is confusing.",
      "tag": "other",
      "count": 1
     }
    ],
    "clicked": [
     {
-     "theme": "Clear breakdown of steps",
-     "tag": "other",
+     "theme": "The clear, step-by-step breakdown of the steps.",
+     "tag": "chunking",
      "count": 3
     },
     {
-     "theme": "Humor and personality of the teachers",
+     "theme": "The teachers' humor and fun teaching style.",
      "tag": "fun_and_energy",
      "count": 2
     },
     {
-     "theme": "Ability to practice in a small space",
-     "tag": "body_adaptation",
+     "theme": "The ability to watch the video over and over again.",
+     "tag": "repetition",
      "count": 2
     }
    ],
    "requests": [
     {
-     "theme": "Teach more steps",
-     "tag": "other",
-     "count": 2
-    },
-    {
-     "theme": "Explain specific positions like Spanish pose",
+     "theme": "Teach more Paso Doble steps.",
      "tag": "other",
      "count": 1
     },
     {
-     "theme": "Cover shaping",
+     "theme": "Teach the shaping of the dance.",
+     "tag": "other",
+     "count": 1
+    },
+    {
+     "theme": "Teach the Coup de Pique step.",
      "tag": "other",
      "count": 1
     }
    ],
    "meant": [
     {
-     "theme": "Feeling excited and capable of learning",
+     "theme": "The video made the learner feel like they can actually learn to dance.",
      "tag": "praise_and_expectancy",
-     "count": 3
+     "count": 2
+    },
+    {
+     "theme": "The video made the learner excited to learn the Paso Doble.",
+     "tag": "other",
+     "count": 2
     }
    ]
   },
-  "limits": "The video only covers the first eight of the ten steps mentioned in the introduction. The final routine mentioned at the beginning is not fully shown in this segment."
+  "limits": "The video does not show the full routine with music, only the individual steps and a brief demonstration. It also does not provide information on where to find the music used in the video."
  },
  "kind": "lesson",
  "status": "ok",
- "attempts": 1,
+ "attempts": 2,
  "mentor_look": {
   "at": "2026-11-22T20:25:20Z",
   "attempts": 1,

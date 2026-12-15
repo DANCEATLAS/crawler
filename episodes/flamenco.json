@@ -2,7 +2,7 @@
  "slug": "flamenco",
  "name": "Flamenco",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-12-11T03:46:04Z",
  "qc_score": 10.0,
  "status": "complete",
@@ -850,14 +850,14 @@
    "repetitions per step: about 4"
   ],
   "cues": [
-   "1 2 3 4",
-   "golpe y palmas",
-   "derecha",
-   "izquierda",
    "stay in compas",
    "rounded arms",
    "keep your arms up",
-   "start off with the pinky"
+   "start off with the pinky",
+   "1 2 3 4",
+   "golpe y palmas",
+   "derecha",
+   "izquierda"
   ],
   "common_mistakes": [
    "keeping arms straight instead of rounded",
@@ -870,6 +870,11 @@
    "music_practice"
   ],
   "steps_as_taught": [
+   {
+    "name": "Hand clapping rhythm in compas",
+    "counts": "1-2-3-4",
+    "description": "Hand clapping in a four-count compas rhythm for tangos."
+   },
    {
     "name": "Paso 1",
     "counts": "1-2-3-4",
@@ -889,11 +894,6 @@
     "name": "Paso 4",
     "counts": "1-2-3-4",
     "description": "Foot drag with rhythmic taps"
-   },
-   {
-    "name": "Hand clapping rhythm in compas",
-    "counts": "1-2-3-4",
-    "description": "Hand clapping in a four-count compas rhythm for tangos."
    }
   ]
  },
@@ -910,6 +910,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "0bfcc56bad0b0aaacbd4a5756e78e4a2a706c69797f50331ad7d031714fefdea",
+ "input_fingerprint": "33b73af7a84904358c011be1d4a322f23b410d009a38aeec65204415bdf64d5a",
  "hero_checked": "pass"
 }

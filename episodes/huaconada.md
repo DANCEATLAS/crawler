@@ -1,8 +1,8 @@
 # Huaconada — episode pack
 
-*Status: withheld-chapters · built 2026-12-14 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
+*Status: withheld-chapters · built 2026-12-15 · judge 10.0 · 8/8 claims verified · narration assembled from the profile*
 
-**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; the hero video's vision check; licensed images (3 needed); licensed reference footage; two or more connections
+**Gaps** (handed to the research queue): tempo (bpm); meter; a verified recording to listen to; licensed images (3 needed); licensed reference footage; two or more connections
 
 **Narrator:** warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly
 **Instructor:** An expert cultural ethnographer or tradition bearer grounded in Andean ritual studies.
@@ -13,7 +13,7 @@
 ### 1. Cold open (35 s) · `hook`
 NARRATION: When the Elders Rule: The Masked Authority of Huaconada
 NARRATION: This is Huaconada. Pre-Hispanic origins, continuing to present.
-ON SCREEN: Hero video, first 10 seconds (PjjsCAnzXBU)
+ON SCREEN: Hero video, first 10 seconds (Mw0s9ickdbg)
 ON SCREEN: Title card: Huaconada · Peru · Pre-Hispanic origins, continuing to present
 MUSIC: theme (30 s)
 
@@ -36,7 +36,7 @@ NARRATION: The dance is performed by masked men known as huacones who execute a 
 NARRATION: The performance is stratified by age: younger huacones perform circumscribed, limited steps in circles around the elders, while the older huacones possess the freedom to improvise steps.
 NARRATION: Specific choreographic figures include the cuti cuti, executed through circular transformations, as well as traditional routines named Inti Palpoy and Anca Palpoy.
 NARRATION: Watch for Cuti Cuti, Inti Palpoy, Anca Palpoy.
-ON SCREEN: Hero video full screen, 30–45 s (PjjsCAnzXBU)
+ON SCREEN: Hero video full screen, 30–45 s (Mw0s9ickdbg)
 ON SCREEN: Captions name each signature move as it appears
 ON SCREEN: Formation: Danced in the center of the village, featuring younger huacones moving in circumscribed circles around the senior huacones
 MUSIC: diegetic (the video's own sound), underscore under narration
@@ -100,7 +100,7 @@ Rules: Original composition only — no sampling, no melody of any existing reco
 Narrator's wardrobe: neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred
 Care: every element traceable to the costume notes or a licensed image; nothing added for effect; no caricature, no exaggeration, no mixing of regions or eras; a culture bearer reviews the wardrobe before production; the review is recorded in the pack; credits name the tradition and the sources of the reconstruction
 
-Hero video: {'youtube_id': 'PjjsCAnzXBU', 'checked_by_vision_model': False, 'title': 'Danza de la Huaconada, presentado en la inauguración de la Feria del Libro Huancayo 2018'}
+Hero video: {'youtube_id': 'Mw0s9ickdbg', 'checked_by_vision_model': True, 'title': 'La huaconada, danza ritual de Mito'}
 Images: 1 licensed — Alfredo Palacios / Wikimedia Commons / CC BY-SA 3.0 (CC BY-SA 3.0)
 Footage: MISSING
 Motifs: Carved wooden condor-beaked masks, Ox-hide tronador whips, Tinya hand drums, Village center gatherings in Mito
@@ -110,9 +110,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 66 tutorial(s) of the ritual-sacred family studied · videos studied: 66
+Source: 70 tutorial(s) of the ritual-sacred family studied · videos studied: 70
 Counting: 
 Demonstration: views used by most teachers: front, back, side; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 1-2-3-4; uno dos; dong-gi-dong; dong-dong-dong; dong-ta-dong; loosen those hips; connect with the earth; knees have to be bent; arms and your hands are free; satu dua tiga empat; always smile; always hopping
+Cues: deong-ttakki-deongtta-eolssu; uno dos; 1-2-3-4; call out strongly to your boys; count four times slap; show your muscles eyeball your foe; stretch one and two; lift three and four; shift your weight; tap body weight tap; keep it really basic; lift two three hop
 
 Sources (5): https://en.wikipedia.org/wiki/Huaconada; https://www.wikidata.org/wiki/Q604820; https://es.wikipedia.org/wiki/Huaconada; https://fr.wikipedia.org/wiki/Huaconada; https://ich.unesco.org/en/RL/00390

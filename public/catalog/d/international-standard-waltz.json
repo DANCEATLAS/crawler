@@ -511,6 +511,134 @@
     "to_s": 480,
     "checked_by_a_person": false
    }
+  },
+  {
+   "youtube_id": "NBKTN6c_MEQ",
+   "url": "https://www.youtube.com/watch?v=NBKTN6c_MEQ",
+   "title": "How To Waltz Dance For Beginners - Waltz Box Step",
+   "channel": "LearnToDance",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "1-2-3",
+   "parts": [
+    {
+     "t": "0:08",
+     "seconds": 8,
+     "segment": "intro",
+     "note": "The teacher introduces himself and his partner, and explains the dance."
+    },
+    {
+     "t": "0:46",
+     "seconds": 46,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the box step for both the lead and follow."
+    },
+    {
+     "t": "1:57",
+     "seconds": 117,
+     "segment": "full_demo",
+     "note": "The teacher and his partner demonstrate the box step together."
+    },
+    {
+     "t": "2:36",
+     "seconds": 156,
+     "segment": "breakdown",
+     "note": "The teacher explains the individual steps for the lead and follow separately."
+    },
+    {
+     "t": "3:26",
+     "seconds": 206,
+     "segment": "music_practice",
+     "note": "The teacher and his partner practice the box step to music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Box Step",
+     "counts": "1-2-3",
+     "description": "A basic waltz step consisting of a forward, side, and close movement for the lead, and a back, side, and close movement for the follow."
+    }
+   ],
+   "cues": [
+    "forward",
+    "side",
+    "close",
+    "back"
+   ],
+   "images": [
+    "up and down"
+   ],
+   "teacher_style": "The teacher provides clear, step-by-step instructions while demonstrating the movements alongside a partner. He maintains a friendly and encouraging tone, focusing on breaking down the steps for beginners.",
+   "distinctive_method": "The teacher uses a partner to demonstrate the steps, which helps the viewer understand how the lead and follow interact.",
+   "what_works": [
+    "The teacher breaks down the steps into simple, easy-to-follow movements.",
+    "The teacher demonstrates the steps from different angles, making it easier to see the movements."
+   ],
+   "what_hinders": [
+    "The video does not provide any close-up shots of the feet, which could make it difficult to see the footwork in detail."
+   ],
+   "evidence": [
+    {
+     "start_s": 0,
+     "end_s": 10,
+     "topic": "teaching",
+     "observation": "The teacher stands in front of the camera and introduces the dance.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 46,
+     "end_s": 56,
+     "topic": "movement",
+     "observation": "The teacher and his partner demonstrate the box step.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 133,
+     "end_s": 143,
+     "topic": "movement",
+     "observation": "The teacher explains the rise and fall of the waltz.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 236,
+     "end_s": 246,
+     "topic": "teaching",
+     "observation": "The teacher explains the lead's steps.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 251,
+     "end_s": 261,
+     "topic": "teaching",
+     "observation": "The teacher explains the follow's steps.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 326,
+     "end_s": 336,
+     "topic": "movement",
+     "observation": "The teacher and his partner dance the box step to music.",
+     "viewpoint": "back",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
   }
  ],
  "episodes": {
@@ -522,6 +650,6 @@
   "polished": false,
   "file": "episodes/international-standard-waltz.json"
  },
- "fingerprint": "5e2cf2b7c680c649",
- "updated": "2026-12-14"
+ "fingerprint": "6669923a66c0ae60",
+ "updated": "2026-12-15"
 }

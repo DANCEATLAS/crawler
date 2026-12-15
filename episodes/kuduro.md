@@ -1,6 +1,6 @@
 # Kuduro — episode pack
 
-*Status: draft · built 2026-12-14 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 10.0 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): licensed images (3 needed)
 
@@ -123,7 +123,7 @@ NARRATION: Step 1: Assume a rigid, slightly crouched posture with 'hard' glutes.
 NARRATION: Step 2: Execute fast, staccato footwork following the 140 BPM four-to-the-floor beat.
 NARRATION: Footwork from the sources: Fast, staccato steps that match the 140 BPM pulse; includes rapid shifts in weight and 'broken' steps.
 NARRATION: Drill: Static bounce with rigid glutes
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -194,7 +194,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 ### 4. Step A — slowly (150 s) · `step_a`
 NARRATION: Step 1: Enter the center of the circle to perform a high-energy solo sequence including hip thrusts.
 NARRATION: Drill: Shoulder pops on the snare hit
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -267,7 +267,7 @@ MUSIC: lesson_slow (clicks only until the step lands)
 NARRATION: Step 1: Perform 'debility' moves: dropping to the knees or simulating a limp with rhythmic precision.
 NARRATION: Step 2: Enter the center of the circle to perform a high-energy solo sequence including hip thrusts.
 NARRATION: Drill: Knee-drop transitions
-ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 4
+ON SCREEN: Instructor front view, then back view (student's perspective); repetitions per step: about 3
 ON SCREEN: Counts on screen
 MUSIC: lesson_slow
 COUNTS: 1-2-3-4 then 5-6-7-8 (eight counts, two bars) · repetitions: 3
@@ -337,9 +337,9 @@ Rules: Generated imagery reconstructs costume and setting ONLY from the costume 
 
 ## Teaching formula
 
-Source: 167 tutorial(s) of the street-urban family studied · videos studied: 167
+Source: 178 tutorial(s) of the street-urban family studied · videos studied: 178
 Counting: 1-2-3-4 then 5-6-7-8 (eight counts, two bars)
-Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 4
-Cues: 5-6-7-8; one two three four; cross; let's go; anchor in place; bend your knees; one and two; step touch; drop; hit; out; in
+Demonstration: views used by most teachers: front, side, back; tempo progression: slow → half → full; repetitions per step: about 3
+Cues: 5-6-7-8; let's go; hit; one two three four; bend your knees; cross; step touch; out; in; drop; right left right; one and two
 
 Sources (6): https://en.wikipedia.org/wiki/Kuduro; https://www.wikidata.org/wiki/Q1191544; https://pt.wikipedia.org/wiki/Kuduro; https://es.wikipedia.org/wiki/Kuduro; https://fr.wikipedia.org/wiki/Kuduro; https://de.wikipedia.org/wiki/Kuduro

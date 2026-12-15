@@ -1,0 +1,361 @@
+{
+ "slug": "bhojpuri-folk-songs-in-mauritius-geet-gawai",
+ "name": "Bhojpuri folk songs in Mauritius, Geet-Gawai",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:37Z",
+ "researched_at": "2026-12-15T04:04:34Z",
+ "qc_score": 9.55,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A warm cultural bearer or community practitioner guiding viewers through the traditional pre-wedding rituals of Mauritian Bhojpuri heritage.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Bhojpuri folk songs in Mauritius, Geet-Gawai",
+   "Geetgawai",
+   "Geet Gawai"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Bhojpuri folk songs in Mauritius, Geet-Gawai",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "Songs of Sacred Celebration: Mauritius's Geet-Gawai",
+     "This is Bhojpuri folk songs in Mauritius, Geet-Gawai. 19th century to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Bhojpuri folk songs in Mauritius, Geet-Gawai · Mauritius · 19th century to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "Geet-Gawai originated among Bhojpuri-speaking Indian indentured laborers who settled in Mauritius, serving as a vital expression of cultural memory and community identity across generations.",
+     "Traditionally conducted as a domestic pre-wedding gathering arranged by female relatives and neighbors, the practice historically preserved song traditions, linguistic heritage, and social solidarity within the diaspora."
+    ],
+    "on_screen": [
+     "Map: Mauritius · Africa",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Geet-Gawai functions as a vital pre-wedding rite of passage within the Mauritian Bhojpuri community, symbolizing collective memory, social unity, and ancestral heritage.",
+     "The initial phases pay homage to Hindu deities, seeking blessings for the upcoming marriage while reinforcing familial and neighborly bonds.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Signature moves — MISSING",
+     "Formation: Informal spatial layout centered around a sacred cloth arrangement, expanding into an open group space for participants."
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration",
+    "needs": [
+     "how_it_is_danced",
+     "signature_moves"
+    ]
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "Music provides the core structure and energetic drive of the Geet-Gawai ceremony.",
+     "The primary musical accompaniment features the dholak, a traditional two-headed drum, which is ceremonially honored by a drummer and the mother of the bride or groom before playing begins.",
+     "Listen for the dholak, chimta, lotha, tambourine.",
+     "The music opens with vocal prayers honoring Hindu gods accompanied by rhythmic percussion, building as the dholak drum, chimta chimes, lotha, and tambourine join in to produce an uplifting beat that inspires communal singing and dancing."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: "
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [
+     "Geet-Gawai traditionally takes place at the residential home of either the bride or the groom, set within domestic courtyards, rooms, or neighborhood spaces, though contemporary performances also occur in public venues, community centers, and academies.",
+     "The ceremony centers around a designated sanctified area where five married women prepare a ceremonial cloth containing sacred items: turmeric, rice, grass or flowers, and money."
+    ],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "While individual historical originators remain unnamed in documentary records, the ceremony is anchored by specific ritual roles: the five married women who perform the initial sanctification rite, the mother of the bride or groom who honors the musical instruments, and the community drummers and singers who lead the music.",
+     "Geet-Gawai represents a direct lineage of Indian Bhojpuri oral and ritual traditions transplanted to Mauritius, transmitted continuously across generations."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [],
+    "on_screen": [
+     "Connections — MISSING"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Includes traditional rituals, prayers honoring Hindu gods and goddesses, and a formal sanctification of the space and instruments by five married women and the mother of the bride or groom."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "Discover how Mauritian Bhojpuri communities turn a sacred pre-wedding ritual into a powerful expression of social unity through song, drumming, and dance.",
+     "Sources: 5 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": null,
+  "instruments": [
+   "dholak",
+   "chimta",
+   "lotha",
+   "tambourine"
+  ],
+  "vocal_style": "Traditional Bhojpuri folk singing honoring Hindu deities",
+  "musical_form": "Devotional introductory chants transitioning into uplifting celebratory songs",
+  "mood": [
+   "uplifting",
+   "devotional",
+   "celebratory",
+   "sacred"
+  ],
+  "sound_description": "The music opens with vocal prayers honoring Hindu gods accompanied by rhythmic percussion, building as the dholak drum, chimta chimes, lotha, and tambourine join in to produce an uplifting beat that inspires communal singing and dancing.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Bhojpuri folk songs in Mauritius, Geet-Gawai (Mauritius). Instruments: dholak, chimta, lotha, tambourine. Vocal style: Traditional Bhojpuri folk singing honoring Hindu deities. Form: Devotional introductory chants transitioning into uplifting celebratory songs. Mood: uplifting, devotional, celebratory, sacred. It should sound like this: The music opens with vocal prayers honoring Hindu gods accompanied by rhythmic percussion, building as the dholak drum, chimta chimes, lotha, and tambourine join in to produce an uplifting beat that inspires communal singing and dancing. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": "Geet-Gawai traditionally takes place at the residential home of either the bride or the groom, set within domestic courtyards, rooms, or neighborhood spaces, though contemporary performances also occur in public venues, community centers, and academies. The ceremony centers around a designated sanctified area where five married women prepare a ceremonial cloth containing sacred items: turmeric, rice, grass or flowers, and money. No specialized theatrical costume is detailed in the sources beyond traditional attire suitable for a solemn yet joyous Hindu pre-wedding ritual.",
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Yellow turmeric, rice, grass, and coins arranged on a bright ceremonial cloth",
+   "The double-headed dholak drum being ritually blessed",
+   "Hands striking the chimta and tambourine amidst a seated circle of singers"
+  ],
+  "costume_notes": "Geet-Gawai traditionally takes place at the residential home of either the bride or the groom, set within domestic courtyards, rooms, or neighborhood spaces, though contemporary performances also occur in public venues, community centers, and academies. The ceremony centers around a designated sanctified area where five married women prepare a ceremonial cloth containing sacred items: turmeric, rice, grass or flowers, and money. No specialized theatrical costume is detailed in the sources beyond traditional attire suitable for a solemn yet joyous Hindu pre-wedding ritual.",
+  "setting_notes": "Geet-Gawai functions as a vital pre-wedding rite of passage within the Mauritian Bhojpuri community, symbolizing collective memory, social unity, and ancestral heritage. The initial phases pay homage to Hindu deities, seeking blessings for the upcoming marriage while reinforcing familial and neighborly bonds. By gathering community members of varying social backgrounds to sing and dance together, Geet-Gawai actively breaks down historical barriers of class and caste, generating communal pride and reinforcing social cohesion across generations.",
+  "map": {
+   "country": "Mauritius",
+   "region": "Africa",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "70 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 70,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the how-it-is-danced section",
+  "signature moves",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Geet-Gawai",
+  "https://www.wikidata.org/wiki/Q28196261",
+  "https://fr.wikipedia.org/wiki/Geetgawai",
+  "https://pt.wikipedia.org/wiki/Geetgawai",
+  "https://ich.unesco.org/en/RL/01178"
+ ],
+ "claims_verified": 7,
+ "claims": 7,
+ "polished": false,
+ "input_fingerprint": "ea20db8a9d18f337ad4b5c8704d3069a2eb064ea6ae7ae4b72d1a6ef03cf036b",
+ "hero_checked": null
+}

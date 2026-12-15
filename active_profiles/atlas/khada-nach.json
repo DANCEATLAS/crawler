@@ -1,0 +1,142 @@
+{
+  "candidate_material": {
+    "adaptations": {
+      "children": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "duration_minutes": "",
+        "game_version": "not derivable yet"
+      },
+      "derived": true,
+      "seniors": {
+        "avoid": [],
+        "counts": "not derivable yet",
+        "seated_version": "not derivable yet",
+        "standing_version": "not derivable yet",
+        "tempo_and_range": "not derivable yet"
+      }
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": [
+        {
+          "description": "Solo performance by a woman dancing in a circular position during social gatherings such as weddings and birthdays.",
+          "source": "https://en.wikipedia.org/wiki/Matki_dance"
+        }
+      ]
+    },
+    "movement_profile": {
+      "arms_and_hands": "not described in sources",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular floor pattern traversed solo.",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Solo performance.",
+      "posture": "Upright spine and steady neck to balance an earthenware pot overhead.",
+      "signature_moves": [
+        {
+          "description": "Balancing an earthenware pitcher on the head while moving under a facial veil.",
+          "name": "Matki balance"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Abrupt head tilting or uneven neck movements that could dislodge the balanced earthenware pitcher."
+    },
+    "music_profile": {
+      "instruments": [
+        "dhol"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "festive",
+        "celebratory",
+        "rhythmic"
+      ],
+      "musical_form": "not described in sources",
+      "reference_recordings": [],
+      "rhythm_pattern": "not described in sources",
+      "sound_description": "A percussive texture led by the resonant strikes of the dhol, driving circular pacing for celebratory events.",
+      "tempo_bpm": "",
+      "vocal_style": "not described in sources"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Balance an earthenware pot securely on the head",
+        "Drape a veil over the face while maintaining equilibrium",
+        "Move along a circular pathway to the beat of the dhol"
+      ],
+      "formation": "circular position",
+      "level_notes": "Requires head-balance coordination and spatial awareness while veiled.",
+      "rhythm": "not described in sources"
+    }
+  },
+  "contract": "da_active_profile_v1",
+  "fingerprint": "8a8e3a184363bb393f590026223002b22ea17a299627efc72ca6bad4f1fbcd29",
+  "gaps": {
+    "platform": [
+      "Validated voice/movement feedback and accessible controls",
+      "Human BDF consent/matching, moderation and measured session synchronization",
+      "Tested camera/split-screen delivery; AR remains an optional future adapter"
+    ],
+    "research": [
+      "movement: footwork",
+      "music_structure: meter, rhythm_pattern",
+      "interaction: learning_units, feedback_rules, prerequisites"
+    ],
+    "review": [
+      "practitioner: current human review with evidence and scope",
+      "teaching: current human review with evidence and scope",
+      "learner_outcomes: current human review with evidence and scope",
+      "language: current human review with evidence and scope",
+      "rights: current human review with evidence and scope",
+      "social_accessibility: current human review with evidence and scope",
+      "Declare languages, audiences, session modes and territories covered by review"
+    ],
+    "rights": [
+      "Two musically reviewed choices with composition AND recording rights for intended uses"
+    ],
+    "video": [
+      "Timestamped movement and teaching evidence with observation limits",
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific footwork counts and step rhythms distinguish Khada Nach from its sibling subtype Aada? Evidence needed: Field video recordings and choreographic transcriptions of Malwa folk performances."
+    ]
+  },
+  "id": "atlas:khada-nach",
+  "kind": "atlas",
+  "limitations": [
+    "Presence of data does not establish teaching accuracy or permission.",
+    "Video model observations are candidates, not motion capture or expert verification."
+  ],
+  "music_options": [],
+  "name": "Khada Nach",
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "3ccce293690d247d",
+      "next_evidence": "Field video recordings and choreographic transcriptions of Malwa folk performances.",
+      "question": "What specific footwork counts and step rhythms distinguish Khada Nach from its sibling subtype Aada?",
+      "source": "https://en.wikipedia.org/wiki/Matki_dance",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork is completely missing in textual descriptions, preventing full instructional module creation."
+    }
+  ],
+  "research_file": "research_results/khada-nach.json",
+  "runtime_active": false,
+  "scope": {
+    "audiences": [],
+    "languages": [
+      "unreviewed"
+    ],
+    "session_modes": []
+  },
+  "slug": "khada-nach",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Matki_dance",
+    "https://www.wikidata.org/wiki/Q6787644"
+  ],
+  "state": "researching",
+  "video_evidence": []
+}

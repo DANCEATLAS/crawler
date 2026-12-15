@@ -1,13 +1,73 @@
 {
   "candidate_material": {
-    "adaptations": {},
-    "interaction_profile": {},
-    "movement_profile": {},
-    "music_profile": {},
-    "teaching": {}
+    "adaptations": {
+      "derived": true,
+      "withheld": "sacred or restricted dance: no teaching adaptations"
+    },
+    "interaction_profile": {
+      "feedback_rules": [],
+      "learning_units": [],
+      "prerequisites": [],
+      "social_formats": []
+    },
+    "movement_profile": {
+      "arms_and_hands": "Synchronized rhythmic hand clapping with the beat of the music",
+      "difficulty": "intermediate",
+      "footwork": "not described in sources",
+      "formation_and_space": "Circular formation surrounding musicians in open gardens (rural style) or indoor home arrangement facing spectators (samurai style)",
+      "hips_and_torso": "not described in sources",
+      "levels_and_jumps": "not described in sources",
+      "partnering": "Theatrical duet interaction between Ushumai (old man) and Nmi (old woman)",
+      "posture": "not described in sources",
+      "signature_moves": [
+        {
+          "description": "Rhythmic hand clapping executed by dancers following the cadence of Buddhist nenbutsu chants.",
+          "name": "Nenbutsu Hand Clap"
+        },
+        {
+          "description": "Improvised theatrical banter where masked elders address living descendants' questions about the afterlife.",
+          "name": "Ushumai and Nmi Dialogue"
+        }
+      ],
+      "tempo_feel": "not described in sources",
+      "what_to_avoid": "Do not perform or sing sacred nenbutsu songs outside of their proper Obon season, as it was historically considered taboo."
+    },
+    "music_profile": {
+      "instruments": [
+        "sanshin",
+        "taiko",
+        "flute",
+        "gong"
+      ],
+      "meter": "not described in sources",
+      "mood_keywords": [
+        "reverent",
+        "humorous",
+        "sacred",
+        "ancestral"
+      ],
+      "musical_form": "Alternating vocal nenbutsu chants and conversational spoken interludes",
+      "reference_recordings": [],
+      "rhythm_pattern": "Rhythmic accompaniment driven by taiko drum pulse and synchronized hand clapping",
+      "sound_description": "Melodic sanshin strumming paired with clear transverse flute melodies, anchored by steady taiko drum beats, metallic gong strikes, and choral nenbutsu chanting interspersed with spoken comedic dialogue.",
+      "tempo_bpm": "not described in sources",
+      "vocal_style": "Sacred nenbutsu chanting paired with spoken comical dialogue in regional dialect"
+    },
+    "teaching": {
+      "basic_steps": [
+        "Procession into the home or garden with rhythmic taiko drum strikes and sanshin accompaniment",
+        "Formation of an outer circular pattern surrounding central musicians (rural variant)",
+        "Synchronized rhythmic hand-clapping to the cadence of the nenbutsu chant",
+        "Alternating dance sequences between central musicians and outer circle of dancers",
+        "Humorous theatrical dialogue exchanges performed by Ushumai and Nmi masks responding to audience questions"
+      ],
+      "formation": "Circular formation around central musicians in garden settings, or seated/standing indoor gathering facing the home altar",
+      "level_notes": "Requires cultural grounding in ancestral Obon etiquette and fluency in regional Yaeyama dialect for masked question-and-answer improvisation.",
+      "rhythm": "Nenbutsu chant rhythms accented by taiko drum beats and hand clapping"
+    }
   },
   "contract": "da_active_profile_v1",
-  "fingerprint": "ce7287469a5a3b3ae609b118290fe12fadbe221829b4e889d23b41bc6b5cbc61",
+  "fingerprint": "35f146221c71b8574e454d430a2577f46747e4b1f692421d410b6a0455c330d1",
   "gaps": {
     "platform": [
       "Validated voice/movement feedback and accessible controls",
@@ -15,9 +75,8 @@
       "Tested camera/split-screen delivery; AR remains an optional future adapter"
     ],
     "research": [
-      "Cited identity, community/variant and living-status evidence",
-      "movement: footwork, posture, formation_and_space, what_to_avoid",
-      "music_structure: meter, rhythm_pattern, sound_description",
+      "movement: footwork, posture",
+      "music_structure: meter",
       "interaction: learning_units, feedback_rules, social_formats, prerequisites"
     ],
     "review": [
@@ -34,7 +93,8 @@
     ],
     "video": [
       "Timestamped movement and teaching evidence with observation limits",
-      "Compare independent teachers/variants; preserve unique methods"
+      "Compare independent teachers/variants; preserve unique methods",
+      "Investigate: What specific step patterns and arm gestures do dancers in the outer circle perform during rural garden Angama? Evidence needed: High-resolution field video recordings of Angama performances on Ishigaki Island during Sōrin."
     ]
   },
   "id": "atlas:angama",
@@ -45,8 +105,18 @@
   ],
   "music_options": [],
   "name": "Angama",
-  "open_questions": [],
-  "research_file": null,
+  "open_questions": [
+    {
+      "domain": "video",
+      "id": "436d00193d10ab7a",
+      "next_evidence": "High-resolution field video recordings of Angama performances on Ishigaki Island during Sōrin.",
+      "question": "What specific step patterns and arm gestures do dancers in the outer circle perform during rural garden Angama?",
+      "source": "https://en.wikipedia.org/wiki/Angama_(dance)",
+      "status": "candidate_unreviewed",
+      "why_needed": "Footwork, posture, and arm movements are not described in textual sources, preventing accurate interactive teaching modeling."
+    }
+  ],
+  "research_file": "research_results/angama.json",
   "runtime_active": false,
   "scope": {
     "audiences": [],
@@ -58,8 +128,8 @@
   "slug": "angama",
   "sources": [
     "https://en.wikipedia.org/wiki/Angama_(dance)",
-    "https://okinawaclip.com/en/detail/271"
+    "https://www.wikidata.org/wiki/Q2590839"
   ],
-  "state": "researching",
+  "state": "teaching_withheld",
   "video_evidence": []
 }

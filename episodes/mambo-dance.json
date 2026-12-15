@@ -2,7 +2,7 @@
  "slug": "mambo-dance",
  "name": "Mambo (dance)",
  "pack_version": "e2",
- "built_at": "2026-12-10T02:10:10Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-11-29T18:41:26Z",
  "qc_score": 10.0,
  "status": "draft",
@@ -68,7 +68,7 @@
      "This is Mambo (dance). 1940s-1950s."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (xy9iIWvrMgk)",
      "Title card: Mambo (dance) · Cuba · 1940s-1950s"
     ],
     "music": "theme (30 s)"
@@ -113,7 +113,7 @@
      "Watch for Break on 2, Palladium Son Timing, Freestyle Shines."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (xy9iIWvrMgk)",
      "Captions name each signature move as it appears",
      "Formation: Couples dancing on the spot or along tight slots within crowded ballroom spaces, alternating between closed partnering and independent solo work"
     ],
@@ -740,7 +740,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "xy9iIWvrMgk",
+   "checked_by_vision_model": true,
+   "title": "Mambo Dancing in Bogotá - Colombia"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -834,7 +838,6 @@
  "gaps": [
   "tempo (bpm)",
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)"
  ],
  "sources": [
@@ -848,6 +851,6 @@
  "claims_verified": 8,
  "claims": 8,
  "polished": false,
- "input_fingerprint": "3e2871c63842bd23d2bb61bda28145da5b273be7058f4749ba897da3a0e544d2",
- "hero_checked": null
+ "input_fingerprint": "0605b4c6439babcf825cd0120ee857792bd1855bd1f4f7e0a0ca2c8063e6c677",
+ "hero_checked": "pass"
 }

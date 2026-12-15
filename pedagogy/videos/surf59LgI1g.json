@@ -1,0 +1,142 @@
+{
+ "youtube_id": "surf59LgI1g",
+ "slug": "khorumi",
+ "dance": "Khorumi",
+ "title": "დუშეთის მერიის ცეკვის ანსბლი \"არაგველები\" - \"ხორუმი\" - \"ფარცა\" 29/06/2018 სადებიუტო ღია გაკვეთილი.",
+ "channel": "არაგველები aragvelebi",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-15T04:50:12Z",
+ "url": "https://www.youtube.com/watch?v=surf59LgI1g",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The teacher is not visible in the video, but the students are performing a choreographed routine in a studio setting. The instruction appears to be focused on group synchronization and maintaining precise formations throughout the dance.",
+  "language": "Georgian",
+  "level": "mixed",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "full_demo",
+    "note": "The group performs the Khorumi dance in a studio."
+   }
+  ],
+  "counting_scheme": "the dance follows a rhythmic structure, but no verbal counti",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "Khorumi sequence",
+    "counts": "",
+    "description": "A series of tactical movements including searching, reconnoitering, fighting, and celebrating."
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "The clear, repetitive group movements make the structure of the dance easy to follow."
+   ],
+   "what_hinders": [
+    "The lack of verbal instruction or breakdown makes it difficult to learn the specific steps."
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 0,
+    "end_s": 10,
+    "topic": "movement",
+    "observation": "A group of dancers in black uniforms moves in a line, performing synchronized steps.",
+    "viewpoint": "front",
+    "cannot_infer": "The specific footwork is obscured by the dancers' clothing and the camera angle.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 45,
+    "end_s": 55,
+    "topic": "movement",
+    "observation": "The dancers form a circle and perform a series of jumps and turns.",
+    "viewpoint": "front",
+    "cannot_infer": "The exact timing of the jumps is difficult to determine without audio cues.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 58,
+    "end_s": 65,
+    "topic": "movement",
+    "observation": "The dancers drop to one knee and then rise, maintaining their formation.",
+    "viewpoint": "front",
+    "cannot_infer": "The weight distribution during the knee drop is not clearly visible.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 110,
+    "end_s": 120,
+    "topic": "movement",
+    "observation": "The dancers perform a series of high kicks while moving in a line.",
+    "viewpoint": "front",
+    "cannot_infer": "The height and precision of the kicks are difficult to assess from this distance.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 155,
+    "end_s": 165,
+    "topic": "movement",
+    "observation": "The dancers perform a series of squats and jumps in a synchronized manner.",
+    "viewpoint": "front",
+    "cannot_infer": "The depth of the squats is not clearly visible.",
+    "verification": "model_candidate"
+   },
+   {
+    "start_s": 240,
+    "end_s": 250,
+    "topic": "movement",
+    "observation": "The dancers form a line and exit the studio, concluding the performance.",
+    "viewpoint": "front",
+    "cannot_infer": "The final steps of the dance are obscured as the dancers move away from the camera.",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "The video presents a full performance of the dance rather than a step-by-step tutorial, relying on the students' ability to replicate the choreography as a group."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-15T05:06:02Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": false,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [],
+    "pattern": "The dancers perform a choreographed routine in a group, moving in lines and circles, repeating sequences of steps and formations.",
+    "cannot_tell": "The video is a performance or a rehearsal, not a tutorial where a teacher breaks down steps. The camera angle is wide, and the dancers are in a group, so individual footwork is not clearly visible.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

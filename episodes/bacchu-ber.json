@@ -2,7 +2,7 @@
  "slug": "bacchu-ber",
  "name": "Bacchu-ber",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:06Z",
+ "built_at": "2026-12-15T05:37:37Z",
  "researched_at": "2026-12-14T01:42:03Z",
  "qc_score": 9.85,
  "status": "withheld-chapters",
@@ -67,7 +67,7 @@
      "This is Bacchu-ber. 18th century (first documented 1730)."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (2g6vbd_t33E)",
      "Title card: Bacchu-ber · France · 18th century (first documented 1730)"
     ],
     "music": "theme (30 s)"
@@ -110,7 +110,7 @@
      "Watch for La lève."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (2g6vbd_t33E)",
      "Captions name each signature move as it appears",
      "Formation: A closed circle that transforms into triangles, rectangles, and stars"
     ],
@@ -263,7 +263,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "2g6vbd_t33E",
+   "checked_by_vision_model": true,
+   "title": "Bacchu-Ber"
+  },
   "wardrobe": {
    "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
    "dress_the_narrator": false,
@@ -336,8 +340,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "",
   "counting_basis": "missing",
   "demonstration": [
@@ -346,18 +350,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -377,7 +381,6 @@
   "meter",
   "instruments",
   "a verified recording to listen to",
-  "a hero video",
   "licensed reference footage",
   "two or more connections"
  ],
@@ -391,6 +394,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "75152c8bba5a0da6ebac66c43715b6a3d320eab4aa9c2a2ea0f7128793c15cbf",
- "hero_checked": null
+ "input_fingerprint": "7edb9635da8afe2f1779686b6ecf0030dfe5457e70d1ae45e2391abc5d8bec7f",
+ "hero_checked": "pass"
 }

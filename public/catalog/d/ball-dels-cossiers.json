@@ -239,36 +239,16 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 5,
+  "have": 11,
   "of": 15,
   "missing": [
-   {
-    "key": "story",
-    "label": "origins, meaning and occasions, dress and setting — written from sources"
-   },
    {
     "key": "footwork_counts",
     "label": "the steps with their counts"
    },
    {
-    "key": "posture",
-    "label": "posture"
-   },
-   {
-    "key": "arms",
-    "label": "arms and hands"
-   },
-   {
     "key": "signature_moves",
     "label": "two or more signature moves"
-   },
-   {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
-    "key": "sound",
-    "label": "the instruments and what the music sounds like"
    },
    {
     "key": "lesson_plan",
@@ -277,23 +257,67 @@
    {
     "key": "mistakes",
     "label": "what to avoid: common mistakes or safety"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "posture": "performance",
+   "arms": "performance",
+   "rhythm": "performance",
+   "sound": "performance",
+   "study_video": "performance"
+  },
   "ritual_context": true
  },
+ "performances": [
+  {
+   "youtube_id": "M3OIodUJw1U",
+   "url": "https://www.youtube.com/watch?v=M3OIodUJw1U",
+   "analysed_on": "2026-12-15",
+   "observation": {
+    "setting": "outdoor town square, public festival",
+    "dancers": "7 dancers: 6 cossiers and 1 demon; all appear to be men",
+    "formation_and_space": "circular formation with the demon moving around the perimeter",
+    "posture": "upright torso, knees slightly bent, weight shifts with steps",
+    "footwork": "rhythmic, small steps, hopping, and jumping on the beat",
+    "arms_and_hands": "arms held at chest or waist level, hands holding small green branches",
+    "hips_and_torso": "torso remains relatively upright, some slight swaying",
+    "partnering": "none, dancers move independently in the circle",
+    "levels_jumps_turns": "small jumps and hops, no floor work, some turning",
+    "costume_and_props": "cossiers wear white shirts, colorful skirts, hats with flowers and ribbons, and hold green branches; demon wears a mask and a costume with animal-like features",
+    "cannot_infer": "low resolution makes it difficult to see precise footwork and weight transfer",
+    "music_heard": {
+     "instruments": [
+      "flute",
+      "drum"
+     ],
+     "vocals": "none",
+     "tempo_feel": "moderate",
+     "meter_feel": "duple"
+    },
+    "signature_moments": [
+     {
+      "start_s": 0,
+      "end_s": 10,
+      "what": "cossiers hopping in a circle while holding green branches, with the demon moving around them"
+     }
+    ]
+   },
+   "seen": {
+    "from_s": 0,
+    "to_s": 300,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 14,
+  "gaps": 13,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/ball-dels-cossiers.json"
  },
- "fingerprint": "e3e171612b7057cc",
- "updated": "2026-12-14"
+ "fingerprint": "c2a51c745997ccaa",
+ "updated": "2026-12-15"
 }

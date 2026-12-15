@@ -1,6 +1,6 @@
 # dangdut — episode pack
 
-*Status: draft · built 2026-12-14 · judge 8.1 · 6/6 claims verified · narration assembled from the profile*
+*Status: draft · built 2026-12-15 · judge 8.1 · 6/6 claims verified · narration assembled from the profile*
 
 **Gaps** (handed to the research queue): tempo (bpm); a verified recording to listen to; posture, arms and hands; the how-it-is-danced section; signature moves; the costume & setting section; teaching steps written out; what to avoid / common mistakes
 

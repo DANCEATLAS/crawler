@@ -379,13 +379,9 @@
  },
  "readiness": {
   "standard": "AR-1",
-  "have": 7,
+  "have": 11,
   "of": 15,
   "missing": [
-   {
-    "key": "footwork_counts",
-    "label": "the steps with their counts"
-   },
    {
     "key": "posture",
     "label": "posture"
@@ -395,37 +391,159 @@
     "label": "arms and hands"
    },
    {
-    "key": "rhythm",
-    "label": "tempo, meter or the teacher's count"
-   },
-   {
     "key": "sound",
     "label": "the instruments and what the music sounds like"
    },
    {
-    "key": "mistakes",
-    "label": "what to avoid: common mistakes or safety"
-   },
-   {
     "key": "hero_video",
     "label": "a hero video that passed the vision check"
-   },
-   {
-    "key": "study_video",
-    "label": "a lesson or performance the machine studied, with timestamps"
    }
   ],
+  "via": {
+   "footwork_counts": "lesson",
+   "rhythm": "lesson",
+   "mistakes": "lesson",
+   "study_video": "lesson"
+  },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "X7jZ273PPVA",
+   "url": "https://www.youtube.com/watch?v=X7jZ273PPVA",
+   "title": "【郡上おどり】初心者が本場のレッスン受けたら踊れるようになった？【岐阜旅行】",
+   "channel": "HERE WE GO ! Yamashita",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "Japanese",
+   "counting_scheme": "1-2-3-4",
+   "parts": [
+    {
+     "t": "1:50",
+     "seconds": 110,
+     "segment": "intro",
+     "note": "The teacher introduces the Gujo Odori summer workshop."
+    },
+    {
+     "t": "1:56",
+     "seconds": 116,
+     "segment": "full_demo",
+     "note": "The teacher demonstrates the dance."
+    },
+    {
+     "t": "2:14",
+     "seconds": 134,
+     "segment": "breakdown",
+     "note": "The teacher breaks down the movements with a student."
+    },
+    {
+     "t": "3:00",
+     "seconds": 180,
+     "segment": "breakdown",
+     "note": "The teacher explains the footwork and weight transfer."
+    },
+    {
+     "t": "3:25",
+     "seconds": 205,
+     "segment": "slow_practice",
+     "note": "The teacher leads the class through the steps slowly."
+    },
+    {
+     "t": "4:02",
+     "seconds": 242,
+     "segment": "music_practice",
+     "note": "The class practices the dance with music."
+    }
+   ],
+   "steps": [
+    {
+     "name": "Yamamiraki",
+     "counts": "1-2-3-4",
+     "description": "Opening the arms while shifting weight."
+    },
+    {
+     "name": "Chon-chon",
+     "counts": "1-2",
+     "description": "A rhythmic clapping and stepping movement."
+    }
+   ],
+   "cues": [
+    "1-2-3-4",
+    "Yamamiraki",
+    "Chon-chon"
+   ],
+   "images": [
+    "Yamamiraki (opening the mountain)"
+   ],
+   "common_mistakes": [
+    "Upper and lower body movements becoming uncoordinated",
+    "Moving in the wrong direction"
+   ],
+   "teacher_style": "The teacher uses a clear, step-by-step approach, breaking down complex movements into manageable parts. They provide both verbal instructions and physical demonstrations, often guiding students through the movements with a supportive and encouraging tone.",
+   "distinctive_method": "The teacher uses physical touch to guide students' movements, ensuring they understand the correct posture and arm placement.",
+   "what_works": [
+    "Clear verbal cues",
+    "Step-by-step breakdown",
+    "Repetitive practice"
+   ],
+   "what_hinders": [
+    "Fast-paced music",
+    "Complex coordination"
+   ],
+   "evidence": [
+    {
+     "start_s": 214,
+     "end_s": 224,
+     "topic": "teaching",
+     "observation": "The teacher physically guides a student's arms to demonstrate the correct movement.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 300,
+     "end_s": 310,
+     "topic": "movement",
+     "observation": "The teacher demonstrates the weight transfer from the left to the right foot.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 325,
+     "end_s": 335,
+     "topic": "teaching",
+     "observation": "The teacher counts out loud while demonstrating the steps for the class.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    },
+    {
+     "start_s": 402,
+     "end_s": 412,
+     "topic": "movement",
+     "observation": "The class performs the dance in a circle, following the teacher's lead.",
+     "viewpoint": "front",
+     "cannot_infer": "none",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "episodes": {
   "status": "draft",
   "chapters": 3,
   "scenes": 37,
-  "gaps": 10,
+  "gaps": 9,
   "runtime_min": 50,
   "polished": false,
   "file": "episodes/gujo-odori.json"
  },
- "fingerprint": "30dfca4cb13c81ca",
- "updated": "2026-12-10"
+ "fingerprint": "8a641076ea1ac359",
+ "updated": "2026-12-15"
 }

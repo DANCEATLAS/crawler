@@ -5,9 +5,9 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 5,
+  "held": 9,
   "one_witness": 10,
-  "missing": 14
+  "missing": 10
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -44,24 +44,29 @@
  "time": {
   "tempo": {
    "state": "one witness",
-   "value": "its music runs at about 117 beats a minute (or half, or double)",
-   "witnesses": [
-    "a measure of Dándole (remix), Gocho & Jowell & Omega el Fuerte"
-   ],
+   "value": "its music runs at about 96 beats a minute (or half, or double)",
+   "witnesses": [],
    "beats_a_minute": [
-    108,
-    126
+    89,
+    104
    ],
    "measured": [
-    117.0
+    117.0,
+    152.0
    ],
-   "say_otherwise": 0
+   "say_otherwise": 2
   },
   "meter": {
    "state": "missing"
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Viaje de Éxito - Clases de Salsa y Bachata, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -74,16 +79,58 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Básico en el lugar",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "4GcP62qKWdY"
+    },
+    {
+     "step": "Adelante y atrás",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "4GcP62qKWdY"
+    },
+    {
+     "step": "Giro pivot",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "4GcP62qKWdY"
+    },
+    {
+     "step": "Giro pivot mujer",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "4GcP62qKWdY"
+    },
+    {
+     "step": "Básico en pareja",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "4GcP62qKWdY"
+    },
+    {
+     "step": "Vuelta 1 - Giro con pivot",
+     "counts": "1-2-3-4-5-6-7-8",
+     "teacher": "Viaje de Éxito - Clases de Salsa y Bachata",
+     "lesson": "4GcP62qKWdY"
+    }
+   ],
+   "witnesses": [
+    "the teacher Viaje de Éxito - Clases de Salsa y Bachata, in a filmed lesson"
+   ]
   },
   "beat_grids": {
-   "state": "one witness",
-   "value": 1,
+   "state": "held",
+   "value": 2,
    "witnesses": [
-    "a measure of the sound of 1 recordings by 1 performers (AcousticBrainz)"
+    "a measure of the sound of 2 recordings by 2 performers (AcousticBrainz)"
    ],
    "recordings": [
-    "61d7b86f-a2f9-4a74-8b0c-43f44d488764"
+    "61d7b86f-a2f9-4a74-8b0c-43f44d488764",
+    "3ac5fc12-c8fb-4e09-810b-f0b374a022a4"
    ]
   }
  },
@@ -105,16 +152,17 @@
    "state": "missing"
   },
   "key_and_mode": {
-   "state": "one witness",
+   "state": "held",
    "value": {
     "major": 0,
-    "minor": 1,
+    "minor": 2,
     "keys": {
-     "F minor": 1
+     "F minor": 1,
+     "D minor": 1
     }
    },
    "witnesses": [
-    "a measure of the sound of 1 recordings (AcousticBrainz)"
+    "a measure of the sound of 2 recordings (AcousticBrainz)"
    ]
   },
   "harmony": {
@@ -133,14 +181,14 @@
    ]
   },
   "length": {
-   "state": "one witness",
+   "state": "held",
    "value": {
     "shortest": 243,
-    "middle": 243,
-    "longest": 243
+    "middle": 251,
+    "longest": 259
    },
    "witnesses": [
-    "the length of 1 real recordings"
+    "the length of 2 real recordings"
    ]
   }
  },
@@ -467,6 +515,13 @@
    "state": "held",
    "value": [
     {
+     "title": "Enamorame",
+     "performer": "Papi Sánchez",
+     "musicbrainz": "07e89f30-504e-4c1b-9b98-04e1e3c785b8",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
      "title": "Suavemente",
      "performer": "Elvis Crespo",
      "musicbrainz": "b2e68512-de40-4b32-925d-c866fd2dd749",
@@ -516,6 +571,13 @@
      "the_name_stands_in_a_checked_source": null
     },
     {
+     "title": "Tu angelito",
+     "performer": "Chino & Nacho",
+     "musicbrainz": "d2927c3f-cd03-45f2-bad1-ebfec159ed81",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
      "title": "Loma de cayenas",
      "performer": "Vicente García & Juan Luis Guerra",
      "musicbrainz": "7df1d2f5-c9ed-47be-b138-52dcabfd698d",
@@ -526,6 +588,13 @@
      "title": "Latidos de Tambor",
      "performer": "Luys Bien & Ramón Orlando",
      "musicbrainz": "b6a74bbe-553e-4b4e-9357-80c11abbfb84",
+     "named_by": "the open catalogues, two witnesses",
+     "the_name_stands_in_a_checked_source": null
+    },
+    {
+     "title": "Mujer Amiga",
+     "performer": "Luys Bien",
+     "musicbrainz": "3ac5fc12-c8fb-4e09-810b-f0b374a022a4",
      "named_by": "the open catalogues, two witnesses",
      "the_name_stands_in_a_checked_source": null
     }
@@ -542,7 +611,16 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Flexión de rodillas",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -553,7 +631,14 @@
  },
  "judgement": {
   "by_measure": {
-   "state": "missing"
+   "state": "held",
+   "value": [
+    "major or minor as the style's recordings are",
+    "its length is that of real pieces"
+   ],
+   "witnesses": [
+    "what this card holds twice"
+   ]
   },
   "by_those_who_know": {
    "state": "missing"
@@ -566,5 +651,5 @@
   "the_tradition_is_named": "Dominican Republic, Caribbean",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

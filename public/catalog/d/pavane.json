@@ -383,10 +383,82 @@
    }
   ],
   "via": {
-   "study_video": "performance"
+   "study_video": "lesson"
   },
   "ritual_context": true
  },
+ "lessons": [
+  {
+   "youtube_id": "HWMubox5iO0",
+   "url": "https://www.youtube.com/watch?v=HWMubox5iO0",
+   "title": "Step by Step Tutorial on How to Dance the Carolingian Pavane | SCA Renaissance Dance",
+   "channel": "Lynne Fairchild",
+   "analysed_on": "2026-12-15",
+   "level": "beginner",
+   "language": "English",
+   "counting_scheme": "left up down / right up down",
+   "parts": [
+    {
+     "t": "0:03",
+     "seconds": 3,
+     "segment": "intro",
+     "note": "Introduction and background information on music and choreography"
+    },
+    {
+     "t": "0:35",
+     "seconds": 35,
+     "segment": "breakdown",
+     "note": "Breaking down the steps starting on the left foot"
+    },
+    {
+     "t": "5:01",
+     "seconds": 301,
+     "segment": "music_practice",
+     "note": "Dancing the routine with music"
+    }
+   ],
+   "steps": [
+    {
+     "name": "Simple step and double step",
+     "counts": "left up down, right up down, left, right, left, right up dow",
+     "description": "Basic simple and double steps moving forward and backward in a circle"
+    }
+   ],
+   "cues": [
+    "left up down",
+    "right up down"
+   ],
+   "images": [
+    "pretend there is a man that goes down on one knee",
+    "here is my lord on his knee"
+   ],
+   "teacher_style": "The teacher provides historical context and step-by-step breakdown of the dance in her living room. She uses a toy as a placeholder for a dance partner.",
+   "distinctive_method": "Using a stuffed animal toy to represent the dance partner while explaining partner positioning and kneeling",
+   "what_works": [
+    "clear verbal explanation of footwork",
+    "repeating the breakdown multiple times"
+   ],
+   "what_hinders": [
+    "limited dance space in the room"
+   ],
+   "evidence": [
+    {
+     "start_s": 35,
+     "end_s": 60,
+     "topic": "movement",
+     "observation": "Teacher demonstrates footwork moving forward and back on a rug",
+     "viewpoint": "side, unknown mirror",
+     "cannot_infer": "exact weight distribution",
+     "verification": "model_candidate"
+    }
+   ],
+   "seen": {
+    "from_s": 0,
+    "to_s": 480,
+    "checked_by_a_person": false
+   }
+  }
+ ],
  "performances": [
   {
    "youtube_id": "B10z9b_PRXw",
@@ -441,6 +513,6 @@
   "polished": false,
   "file": "episodes/pavane.json"
  },
- "fingerprint": "cb80ddd5a8798b29",
- "updated": "2026-12-14"
+ "fingerprint": "1b7334d3da4c2693",
+ "updated": "2026-12-15"
 }

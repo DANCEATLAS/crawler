@@ -6,8 +6,8 @@
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
   "held": 0,
-  "one_witness": 9,
-  "missing": 20
+  "one_witness": 12,
+  "missing": 17
  },
  "a_first_piece_could_be_asked_for": false,
  "the_music": {
@@ -52,7 +52,13 @@
    ]
   },
   "counted": {
-   "state": "missing"
+   "state": "one witness",
+   "value": "teachers count it aloud to two, four or eight",
+   "witnesses": [
+    "the teacher Sandrina Azzahra, in a filmed lesson"
+   ],
+   "count": 8,
+   "say_otherwise": 0
   },
   "rhythm_cell": {
    "state": "one witness",
@@ -65,7 +71,18 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "step": "Adep-adep",
+     "counts": "1-8",
+     "teacher": "Sandrina Azzahra",
+     "lesson": "R8Ju_tm530w"
+    }
+   ],
+   "witnesses": [
+    "the teacher Sandrina Azzahra, in a filmed lesson"
+   ]
   },
   "beat_grids": {
    "state": "missing"
@@ -143,7 +160,20 @@
  },
  "teaching": {
   "calls": {
-   "state": "missing"
+   "state": "one witness",
+   "value": [
+    {
+     "call": "Ayo, ayo",
+     "teachers": 1
+    },
+    {
+     "call": "Bagus, pintar",
+     "teachers": 1
+    }
+   ],
+   "witnesses": [
+    "teachers, in filmed lessons"
+   ]
   },
   "own_called_instruction": {
    "state": "missing"
@@ -167,5 +197,5 @@
   "the_tradition_is_named": "Indonesia, West Java (Sundanese)",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-15"
 }

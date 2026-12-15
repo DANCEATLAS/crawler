@@ -1,0 +1,217 @@
+{
+ "youtube_id": "QzxIs4CJfos",
+ "slug": "manang-biday",
+ "dance": "Manang Biday",
+ "title": "Manang Biday folk dance|Easy steps",
+ "channel": "Life w Jo",
+ "viewer_ratio": 0.25,
+ "analysed_at": "2026-12-15T04:56:19Z",
+ "url": "https://www.youtube.com/watch?v=QzxIs4CJfos",
+ "evidence_version": 2,
+ "identity_card": true,
+ "observation_window": {
+  "start_s": 0,
+  "end_s": 480,
+  "resolution": "low",
+  "sampling": "provider default; not continuous motion capture",
+  "human_verified": false
+ },
+ "status": "ok",
+ "extraction": {
+  "teacher_style": "The instructor demonstrates basic steps with on-screen text labels indicating step names while dancing silently to background music. There is no verbal instruction given during the video.",
+  "language": "",
+  "level": "beginner",
+  "lesson_structure": [
+   {
+    "t": "0:00",
+    "segment": "intro",
+    "note": "Dancer in traditional costume poses."
+   },
+   {
+    "t": "0:02",
+    "segment": "breakdown",
+    "note": "Demonstration of touch step."
+   },
+   {
+    "t": "0:07",
+    "segment": "breakdown",
+    "note": "Demonstration of waltz step."
+   },
+   {
+    "t": "0:23",
+    "segment": "breakdown",
+    "note": "Demonstration of polka step."
+   },
+   {
+    "t": "0:34",
+    "segment": "breakdown",
+    "note": "Demonstration of slide step."
+   },
+   {
+    "t": "0:45",
+    "segment": "breakdown",
+    "note": "Demonstration of bleking step."
+   },
+   {
+    "t": "0:48",
+    "segment": "breakdown",
+    "note": "Demonstration of change step."
+   },
+   {
+    "t": "1:04",
+    "segment": "breakdown",
+    "note": "Demonstration of close step."
+   },
+   {
+    "t": "2:10",
+    "segment": "other",
+    "note": "Credits screen showing name and class."
+   }
+  ],
+  "counting_scheme": "",
+  "cues": [],
+  "metaphors": [],
+  "demonstration": {
+   "angles": [
+    "front"
+   ],
+   "tempo_progression": [
+    "full"
+   ],
+   "repetitions_per_step": null
+  },
+  "common_mistakes": [],
+  "safety": [],
+  "steps_taught": [
+   {
+    "name": "touch step",
+    "counts": "",
+    "description": ""
+   },
+   {
+    "name": "waltz",
+    "counts": "",
+    "description": ""
+   },
+   {
+    "name": "polka",
+    "counts": "",
+    "description": ""
+   },
+   {
+    "name": "slide step",
+    "counts": "",
+    "description": ""
+   },
+   {
+    "name": "bleking step",
+    "counts": "",
+    "description": ""
+   },
+   {
+    "name": "change step",
+    "counts": "",
+    "description": ""
+   },
+   {
+    "name": "close step",
+    "counts": "",
+    "description": ""
+   }
+  ],
+  "absorbability": {
+   "what_works": [
+    "Clear on-screen text labels identifying each step."
+   ],
+   "what_hinders": [
+    "No verbal explanation or counts provided."
+   ]
+  },
+  "quotes": [],
+  "evidence_segments": [
+   {
+    "start_s": 2,
+    "end_s": 7,
+    "topic": "movement",
+    "observation": "Dancer demonstrates touch step with skirt holding.",
+    "viewpoint": "front, unknown",
+    "cannot_infer": "exact counts",
+    "verification": "model_candidate"
+   }
+  ],
+  "distinctive_method": "Silent demonstration relying solely on text overlays for step names."
+ },
+ "attempts": 1,
+ "steps_study": {
+  "version": 3,
+  "asked_at": "2026-12-15T05:09:57Z",
+  "window": {
+   "start_s": 0,
+   "end_s": 480,
+   "resolution": "low"
+  },
+  "human_verified": false,
+  "readings": [
+   {
+    "teaches_steps": true,
+    "counts_aloud": false,
+    "counting": "",
+    "steps": [
+     {
+      "t": "0:02",
+      "name": "touch step",
+      "counts": "",
+      "feet": "step right foot to side, touch left toe next to right foot, step left foot to side, touch right toe next to left foot",
+      "body": "holding skirt out to sides"
+     },
+     {
+      "t": "0:07",
+      "name": "waltz",
+      "counts": "",
+      "feet": "step forward right, step left next to right, step right in place; step forward left, step right next to left, step left in place",
+      "body": "swaying skirt side to side"
+     },
+     {
+      "t": "0:23",
+      "name": "polka",
+      "counts": "",
+      "feet": "step right forward, close left to right, step right forward; step left forward, close right to left, step left forward",
+      "body": "swaying skirt"
+     },
+     {
+      "t": "0:34",
+      "name": "slide step",
+      "counts": "",
+      "feet": "step right to side, slide left foot to meet right; step left to side, slide right foot to meet left",
+      "body": "swaying skirt"
+     },
+     {
+      "t": "0:45",
+      "name": "bleking step",
+      "counts": "",
+      "feet": "hop on left foot and place right heel forward, hop on left foot and place right toe next to left foot",
+      "body": "holding skirt"
+     },
+     {
+      "t": "0:48",
+      "name": "change step",
+      "counts": "",
+      "feet": "step right forward, step left next to right, step right forward",
+      "body": "swaying skirt"
+     },
+     {
+      "t": "1:05",
+      "name": "close step",
+      "counts": "",
+      "feet": "step right to side, close left to right; step left to side, close right to left",
+      "body": "swaying skirt"
+     }
+    ],
+    "pattern": "The teacher demonstrates each step individually in a sequence, repeating each step several times before moving to the next.",
+    "cannot_tell": "The video does not include audio of the teacher counting or explaining the steps, and the feet are occasionally partially obscured by the skirt.",
+    "model": "gemini-3.1-flash-lite"
+   }
+  ],
+  "status": "no_counts"
+ }
+}

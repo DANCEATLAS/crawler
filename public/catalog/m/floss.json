@@ -5,8 +5,8 @@
  "on_the_starting_line": false,
  "what_this_is": "the music card of this dance; music_cards.json says what a card is, what would fill each missing point, and what is never done",
  "points": {
-  "held": 0,
-  "one_witness": 6,
+  "held": 1,
+  "one_witness": 5,
   "missing": 23
  },
  "a_first_piece_could_be_asked_for": false,
@@ -47,7 +47,7 @@
     "the teacher Jayden Rodrigues, in a filmed lesson"
    ],
    "count": 3,
-   "say_otherwise": 0
+   "say_otherwise": 1
   },
   "rhythm_cell": {
    "state": "missing"
@@ -56,8 +56,20 @@
    "state": "missing"
   },
   "where_the_steps_land": {
-   "state": "one witness",
+   "state": "held",
    "value": [
+    {
+     "step": "waist movement",
+     "counts": "1-and-2",
+     "teacher": "Deepak Tulsyan",
+     "lesson": "0Kj3wWKjMSQ"
+    },
+    {
+     "step": "hand movement",
+     "counts": "1-and-2",
+     "teacher": "Deepak Tulsyan",
+     "lesson": "0Kj3wWKjMSQ"
+    },
     {
      "step": "The Floss",
      "counts": "1-2-3",
@@ -66,6 +78,7 @@
     }
    ],
    "witnesses": [
+    "the teacher Deepak Tulsyan, in a filmed lesson",
     "the teacher Jayden Rodrigues, in a filmed lesson"
    ]
   },
@@ -125,6 +138,10 @@
      "teachers": 1
     },
     {
+     "call": "back, forward, change",
+     "teachers": 1
+    },
+    {
      "call": "Push through",
      "teachers": 1
     }
@@ -164,5 +181,5 @@
   "the_tradition_is_named": "United States, Global",
   "inscribed_by_unesco": null
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-15"
 }

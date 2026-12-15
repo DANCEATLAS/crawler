@@ -1,0 +1,360 @@
+{
+ "slug": "ougri",
+ "name": "Ougri",
+ "pack_version": "e2",
+ "built_at": "2026-12-15T05:37:38Z",
+ "researched_at": "2026-12-15T03:52:59Z",
+ "qc_score": 9.7,
+ "status": "withheld-chapters",
+ "release_status": "not_validated",
+ "sacred": true,
+ "chapters_note": "withheld: sacred or restricted dance — Episode 1 only",
+ "formula": {
+  "episode_1": [
+   "hook",
+   "where",
+   "occasion",
+   "watch",
+   "music",
+   "costume",
+   "people",
+   "family",
+   "first_step",
+   "close"
+  ],
+  "chapter": [
+   "welcome",
+   "body",
+   "count",
+   "step_a",
+   "step_b",
+   "combine",
+   "mistakes",
+   "music_run",
+   "close"
+  ]
+ },
+ "voice": {
+  "narrator": {
+   "role": "narrator",
+   "name": "The Atlas narrator",
+   "voice": "warm, unhurried, curious; a documentary voice that never oversells; speaks the dance's own words (names, counts) clearly",
+   "rule": "The narrator only says what the profile says. Every sentence can be traced to a section, a claim or the music/movement DNA.",
+   "identity": "one narrator for the whole atlas: the same face and animation everywhere; a native-speaker voice of the same character per language (studio-grade); the viewer chooses the language",
+   "wardrobe": "in each episode the narrator wears the traditional apparel associated with the dance, reconstructed with meticulous care from the profile's costume notes and the licensed images — genuine and respectful, never a caricature; sacred, ceremonial or restricted attire is never worn (the narrator stays in neutral dress with a respectful nod in colour and fabric); the pack's visual_brief.wardrobe says which",
+   "languages": "master narration in English; translations per language in episodes/i18n/<lang>/<slug>.json with the same scene structure (pipeline/translate.py); names, places and counts are never translated"
+  },
+  "instructor": {
+   "persona": "A respectful cultural scholar and Meitei tradition bearer dedicated to preserving the sacred rules and ritual precision of Lai Haraoba.",
+   "rule": "counts out loud; demonstrates front and back; three slow repetitions before tempo; one correction at a time"
+  },
+  "pronunciation": [
+   "Ougri",
+   "Ougri Hangel",
+   "Ougri Hangen"
+  ]
+ },
+ "episode_1": {
+  "title": "Meet Ougri",
+  "scenes": [
+   {
+    "code": "hook",
+    "title": "Cold open",
+    "duration_s": 35,
+    "narration": [
+     "The Unbroken Ring of Manipur",
+     "This is Ougri. 1st century CE to present."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Title card: Ougri · India · 1st century CE to present"
+    ],
+    "music": "theme (30 s)"
+   },
+   {
+    "code": "where",
+    "title": "Where and when",
+    "duration_s": 70,
+    "narration": [
+     "The origin of Ougri traces to the Meitei creation myth of the universe involving the creator Sidaba Mapu (Salailel), his consort Leimarel Sidabi, and their sons Sanamahi and Pakhangba.",
+     "When Sanamahi sought to fight Pakhangba after the throne was awarded to the younger brother, twelve nymphs encircled Pakhangba and danced in a circular formation chanting protective words, giving rise to Ougri.",
+     "The manuscript Laisra Pham records Ougri being sung at the coronation of Nongda Lairen Pakhangba in 33 CE."
+    ],
+    "on_screen": [
+     "Map: India · South Asia",
+     "Image — MISSING"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "occasion",
+    "title": "When it is danced",
+    "duration_s": 60,
+    "narration": [
+     "Ougri is usually sung and danced at the conclusion of the Lai Haraoba festival.",
+     "It serves as a thanksgiving song to Sidaba Mapu, performed to secure community welfare and bring prosperity.",
+     "In historical eras, kings danced and sang it on the occasion of coronations and military conquests, and it was also performed earlier as war songs.",
+     "Today it is a living tradition."
+    ],
+    "on_screen": [
+     "Footage — MISSING (use images)"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "watch",
+    "title": "Watch it",
+    "duration_s": 75,
+    "narration": [
+     "The ritual is executed by an equal number of men or women who form a continuous circle holding a rope tied with bells at its ends.",
+     "Under the instruction of the maibi's opening call 'Ougri kollo' ('gather in the rope'), performers place their feet in position and grip the cord firmly.",
+     "Dancers execute steps moving inward and outward relative to the circular boundary in a prescribed spatial arrangement.",
+     "Watch for Ougri kollo entry, In-and-out circular stepping."
+    ],
+    "on_screen": [
+     "Hero video — MISSING",
+     "Captions name each signature move as it appears",
+     "Formation: Strictly closed circle formation holding an unbroken bell-tied rope; stepping in and out relative to the center"
+    ],
+    "music": "diegetic (the video's own sound), underscore under narration"
+   },
+   {
+    "code": "music",
+    "title": "Listen",
+    "duration_s": 70,
+    "narration": [
+     "The musical accompaniment consists of traditional ritual songs recited in chorus by male singers alongside a lengthy song intoned by a maibi.",
+     "The poetic structure is strictly metered: the lines of the first part comprise six syllables each, while those in the second part comprise eight syllables each.",
+     "Listen for the Bells tied to the ends of the ritual rope.",
+     "A continuous vocal incantation characterized by male chorus chanting in syllabic alternation over the clear ringing of bells fastened to a shared ritual rope, accompanied by the extended ritual song of the maibi."
+    ],
+    "on_screen": [
+     "Instrument names on screen as each is mentioned",
+     "Verified recording — MISSING",
+     "Waveform or rhythm-pattern graphic: Lines alternating between 6 syllables in the first section and 8 syllables in the second section"
+    ],
+    "music": "the music brief's underscore at its own tempo; drop narration under the hook of a verified recording if licensed, else original",
+    "needs": [
+     "tempo",
+     "meter"
+    ]
+   },
+   {
+    "code": "costume",
+    "title": "The costume and the setting",
+    "duration_s": 60,
+    "narration": [],
+    "on_screen": [
+     "Images — MISSING",
+     "Reconstruction imagery allowed only from the costume notes, labelled 'reconstruction'"
+    ],
+    "music": "underscore",
+    "needs": [
+     "costume_and_setting",
+     "images"
+    ]
+   },
+   {
+    "code": "people",
+    "title": "The people",
+    "duration_s": 60,
+    "narration": [
+     "Nongda Lairen Pakhangba (Meitei monarch whose 33 CE coronation featured Ougri), King Naothingkhong (recorded in Naothingkhong Phambal Kaba as teaching Ougri prior to 663 CE), and mythological figures Sidaba Mapu, Leimarel Sidabi, Sanamahi, and Pakhangba.",
+     "The dance is referenced under the names Ougri Hangel and Ougri Hangen in Manipur.",
+     "Originated from the mythological dance of the twelve nymphs protecting Pakhangba, transmitted through Manipuri royal traditions from the 1st millennium CE, and maintained through generations of Meitei ritual singers, maibis, and Lai Haraoba participants."
+    ],
+    "on_screen": [
+     "Names on screen as they are spoken",
+     "Variant names as a small list"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "family",
+    "title": "Family tree",
+    "duration_s": 40,
+    "narration": [
+     "Ougri is parent of Lai Haraoba: Ougri is performed as a concluding ritual song and dance of the Lai Haraoba festival."
+    ],
+    "on_screen": [
+     "Graph: the connections with their relation labels"
+    ],
+    "music": "underscore",
+    "needs": [
+     "connections"
+    ]
+   },
+   {
+    "code": "first_step",
+    "title": "A respectful note",
+    "duration_s": 30,
+    "narration": [
+     "Ougri is an incantatory ritual invocation that must never be broken; snapping the circle or altering the lines during performance is believed to bring disaster and bad luck to the community."
+    ],
+    "on_screen": [
+     "Calm wide shot, no demonstration"
+    ],
+    "music": "underscore"
+   },
+   {
+    "code": "close",
+    "title": "Until next time",
+    "duration_s": 25,
+    "narration": [
+     "At the closing of the Lai Haraoba festival, Meitei dancers grip a bell-tied rope in an unbroken circle that has guarded Manipuri kings and cosmology since 33 CE.",
+     "Sources: 2 references are listed with the profile."
+    ],
+    "on_screen": [
+     "Credits: sources, image and footage licences, music provenance"
+    ],
+    "music": "theme (20 s)"
+   }
+  ],
+  "runtime_s": 525
+ },
+ "chapters": [],
+ "music_brief": {
+  "purpose": "original soundtrack faithful to the tradition, with documented commercial reuse rights and no recurring royalties",
+  "rights_status": "not_assessed",
+  "rights_rule": "A composition brief does not clear an output. Record the provider/model/version, terms and date, input rights, output licence, restrictions and review before release.",
+  "tempo_bpm": null,
+  "meter": null,
+  "rhythm_pattern": "Lines alternating between 6 syllables in the first section and 8 syllables in the second section",
+  "instruments": [
+   "Bells tied to the ends of the ritual rope"
+  ],
+  "vocal_style": "Male choral recitation and lengthy solo ritual singing by the maibi priestess",
+  "musical_form": "Two-part structure with six-syllable lines followed by eight-syllable lines, beginning with 'Ougri kollo'",
+  "mood": [
+   "incantatory",
+   "solemn",
+   "sacred",
+   "protective",
+   "unbroken"
+  ],
+  "sound_description": "A continuous vocal incantation characterized by male chorus chanting in syllabic alternation over the clear ringing of bells fastened to a shared ritual rope, accompanied by the extended ritual song of the maibi.",
+  "listen_before_composing": [],
+  "prompt": "Original instrumental composition in the musical world of Ougri (India). Rhythm pattern: Lines alternating between 6 syllables in the first section and 8 syllables in the second section. Instruments: Bells tied to the ends of the ritual rope. Vocal style: Male choral recitation and lengthy solo ritual singing by the maibi priestess. Form: Two-part structure with six-syllable lines followed by eight-syllable lines, beginning with 'Ougri kollo'. Mood: incantatory, solemn, sacred, protective, unbroken. It should sound like this: A continuous vocal incantation characterized by male chorus chanting in syllabic alternation over the clear ringing of bells fastened to a shared ritual rope, accompanied by the extended ritual song of the maibi. New melody, new arrangement: do not quote or imitate any specific recorded song; keep the idiom, the instruments, the pulse and the proportions.",
+  "tracks": [
+   {
+    "id": "theme",
+    "use": "cold open and closing",
+    "length_s": 30
+   },
+   {
+    "id": "underscore",
+    "use": "narration bed, low dynamics",
+    "length_s": 180
+   },
+   {
+    "id": "lesson_slow",
+    "use": "chapters: step practice",
+    "length_s": 240,
+    "tempo_bpm": null
+   },
+   {
+    "id": "lesson_full",
+    "use": "chapters: dance it to the music",
+    "length_s": 240,
+    "tempo_bpm": null
+   }
+  ],
+  "rules": [
+   "Original composition only — no sampling, no melody of any existing recording, no lyrics from any song.",
+   "Traditional public-domain tunes may be used only when the profile names them and a public-domain source is on file; otherwise compose new material in the idiom.",
+   "Keep the proportions true: the meter, the tempo range and the instrument roles the sources describe.",
+   "Label every generated track with the tool, the date and this brief, so provenance is always clear."
+  ]
+ },
+ "visual_brief": {
+  "hero_video": null,
+  "wardrobe": {
+   "policy": "neutral dress with a respectful nod (palette and fabric only): the sources describe sacred, ceremonial or restricted attire, or the dance is sacred",
+   "dress_the_narrator": false,
+   "restricted_attire": true,
+   "from_sources": null,
+   "reference_images": [],
+   "care": [
+    "every element traceable to the costume notes or a licensed image; nothing added for effect",
+    "no caricature, no exaggeration, no mixing of regions or eras",
+    "a culture bearer reviews the wardrobe before production; the review is recorded in the pack",
+    "credits name the tradition and the sources of the reconstruction"
+   ]
+  },
+  "images": [],
+  "footage": [],
+  "motifs": [
+   "Taut rope with bells suspended at the joints moving in unison",
+   "Symmetrical circular geometry contracting and expanding",
+   "Maibi priestess chanting at the nucleus of the circle"
+  ],
+  "costume_notes": null,
+  "setting_notes": "Ougri is usually sung and danced at the conclusion of the Lai Haraoba festival. It serves as a thanksgiving song to Sidaba Mapu, performed to secure community welfare and bring prosperity. In historical eras, kings danced and sang it on the occasion of coronations and military conquests, and it was also performed earlier as war songs.",
+  "map": {
+   "country": "India",
+   "region": "South Asia",
+   "coords": null
+  },
+  "generation_rules": [
+   "Generated imagery reconstructs costume and setting ONLY from the costume notes above and the licensed images; it is labelled 'reconstruction' on screen.",
+   "No likeness of a real, named person. No sacred objects or ceremonies beyond what the sources describe.",
+   "Licensed images and footage are shown with their attribution and licence text."
+  ]
+ },
+ "teaching_formula": {
+  "source": "70 tutorial(s) of the ritual-sacred family studied",
+  "videos_studied": 70,
+  "counting": "",
+  "counting_basis": "missing",
+  "demonstration": [
+   "views used by most teachers: front, back, side",
+   "tempo progression: slow → half → full",
+   "repetitions per step: about 4"
+  ],
+  "cues": [
+   "deong-ttakki-deongtta-eolssu",
+   "uno dos",
+   "1-2-3-4",
+   "call out strongly to your boys",
+   "count four times slap",
+   "show your muscles eyeball your foe",
+   "stretch one and two",
+   "lift three and four",
+   "shift your weight",
+   "tap body weight tap",
+   "keep it really basic",
+   "lift two three hop"
+  ],
+  "common_mistakes": [],
+  "segment_order": [
+   "intro",
+   "context",
+   "full_demo",
+   "breakdown",
+   "slow_practice",
+   "follow_along",
+   "music_practice",
+   "recap"
+  ],
+  "steps_as_taught": []
+ },
+ "gaps": [
+  "tempo (bpm)",
+  "meter",
+  "a verified recording to listen to",
+  "a hero video",
+  "licensed images (3 needed)",
+  "licensed reference footage",
+  "the costume & setting section",
+  "two or more connections"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ougri",
+  "https://www.wikidata.org/wiki/Q107669200"
+ ],
+ "claims_verified": 11,
+ "claims": 11,
+ "polished": false,
+ "input_fingerprint": "36e95b499de92123b63413d65e4340dc48121aed5c6c5b561bb5704c70e3dcc6",
+ "hero_checked": null
+}

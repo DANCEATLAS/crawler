@@ -146,10 +146,10 @@
    "found_at": [],
    "studies": {
     "index": "Europe PMC",
-    "last_read": null,
-    "current": false,
-    "read": 0,
-    "kept": 0
+    "last_read": "2026-12-15",
+    "current": true,
+    "read": 5,
+    "kept": 3
    }
   },
   "children_and_devices": {
@@ -169,6 +169,54 @@
   }
  },
  "read_outside": [
+  {
+   "on": "2026-12-15",
+   "subject": "teaching_with_devices",
+   "title": "Isolating error-based and reward-based learning in a real-world task via gradual perturbations in embodied VR",
+   "published": "2026-09-15",
+   "journal": "iScience",
+   "address": "https://europepmc.org/article/MED/42774925",
+   "says": "Thirty-two participants in embodied VR pool billiards showed that gradual visual perturbations can isolate error-based and reward-based motor learning mechanisms.",
+   "touches": "T2",
+   "how": "supports",
+   "why": "It provides insight into how error and reward mechanisms function during motor skill training.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-15",
+   "subject": "teaching_with_devices",
+   "title": "Knowledge Performance, User Experience, and Cybersickness With Immersive Virtual Reality for Tai Chi Movement-Encoding in Older Adults: Randomized Comparison Study",
+   "published": "2026-09-30",
+   "journal": "JMIR aging",
+   "address": "https://europepmc.org/article/MED/42814913",
+   "says": "In a randomized trial of 106 older adults, immersive VR and 2D video instruction showed no significant difference in movement-encoding performance, though VR scored higher in competence and flow.",
+   "touches": "P4",
+   "how": "supports",
+   "why": "It measures user experience and learning performance for older adults using VR instruction.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "on": "2026-12-15",
+   "subject": "teaching_with_devices",
+   "title": "Effects of Virtual Reality-Based Rehabilitation on Postural Balance in Older Adults: A Systematic Review",
+   "published": "2026-10-07",
+   "journal": "Geriatrics (Basel, Switzerland)",
+   "address": "https://europepmc.org/article/MED/42930022",
+   "says": "A systematic review of nine clinical trials found that VR-based rehabilitation improved static and dynamic balance and functional mobility in adults aged 60 and older.",
+   "touches": "P4",
+   "how": "supports",
+   "why": "It demonstrates the effectiveness and safety of virtual reality balance training for older adults.",
+   "by": {
+    "read": "gemini-3.5-flash-lite",
+    "confirmed": "gemini-3.1-flash-lite"
+   }
+  },
   {
    "on": "2026-12-14",
    "subject": "why_people_stay",
@@ -266,8 +314,8 @@
    }
   }
  ],
- "studies_read": 10,
- "readings_kept": 6,
+ "studies_read": 15,
+ "readings_kept": 9,
  "subjects_no_open_index_answers": [
   "glasses",
   "assistants",
@@ -296,5 +344,5 @@
  },
  "answered": 0,
  "current": 0,
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

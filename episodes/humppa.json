@@ -2,7 +2,7 @@
  "slug": "humppa",
  "name": "Humppa",
  "pack_version": "e2",
- "built_at": "2026-12-14T02:34:07Z",
+ "built_at": "2026-12-15T05:37:38Z",
  "researched_at": "2026-11-18T20:36:08Z",
  "qc_score": 9.1,
  "status": "draft",
@@ -65,7 +65,7 @@
      "This is Humppa. 20th century."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video, first 10 seconds (HPoVp1zs8sQ)",
      "Title card: Humppa · Finland · 20th century"
     ],
     "music": "theme (30 s)"
@@ -109,7 +109,7 @@
      "Watch for Nilkku."
     ],
     "on_screen": [
-     "Hero video — MISSING",
+     "Hero video full screen, 30–45 s (HPoVp1zs8sQ)",
      "Captions name each signature move as it appears",
      "Formation: Progressing around the dance floor"
     ],
@@ -693,7 +693,11 @@
   ]
  },
  "visual_brief": {
-  "hero_video": null,
+  "hero_video": {
+   "youtube_id": "HPoVp1zs8sQ",
+   "checked_by_vision_model": true,
+   "title": "Europeade humppa, easier version"
+  },
   "wardrobe": {
    "policy": "the narrator wears the dance's traditional apparel, reconstructed meticulously and respectfully from the sources",
    "dress_the_narrator": true,
@@ -748,8 +752,8 @@
   ]
  },
  "teaching_formula": {
-  "source": "302 tutorial(s) of the folk-circle family studied",
-  "videos_studied": 302,
+  "source": "326 tutorial(s) of the folk-circle family studied",
+  "videos_studied": 326,
   "counting": "1-2, 1-2 (two beats a bar; practice pulse only)",
   "counting_basis": "meter-derived practice pulse; step timing not validated",
   "demonstration": [
@@ -758,18 +762,18 @@
    "repetitions per step: about 4"
   ],
   "cues": [
+   "1-2-3-4",
    "1-2-3",
    "1 2 3 4",
-   "1-2-3-4",
-   "let's go",
    "1-2-3-4-5-6-7-8",
-   "putar",
-   "hop back",
-   "un dos tres",
    "5-6-7-8",
+   "hop back",
    "1 2 3 4 5 6",
-   "step together step",
-   "hajmo zajedno"
+   "let's go",
+   "putar",
+   "un dos tres",
+   "hajmo zajedno",
+   "don't forget to breathe"
   ],
   "common_mistakes": [],
   "segment_order": [
@@ -786,7 +790,6 @@
  },
  "gaps": [
   "a verified recording to listen to",
-  "a hero video",
   "licensed images (3 needed)",
   "licensed reference footage",
   "what to avoid / common mistakes"
@@ -801,6 +804,6 @@
  "claims_verified": 6,
  "claims": 6,
  "polished": false,
- "input_fingerprint": "f2a94d2d4235a6f7608b992e2a9e72ad27a8ca9bc6d637c798ee38ca46d9e959",
- "hero_checked": null
+ "input_fingerprint": "32e8031b98c4c2180e7e0f9b333613bd8938e8f2c2e61a5df33f12b2795e4e8b",
+ "hero_checked": "pass"
 }
