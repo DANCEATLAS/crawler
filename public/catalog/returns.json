@@ -1,16 +1,16 @@
 {
  "contract": "da_returns_v1",
  "what_this_is": "What each automation gave back for what it spent, read by rule from the machine's own records every night. A stage marked weak ran without error and gave little for what it spent; the mark says where to look and is not a measure of quality. The checklist shows the sentence beside the stage.",
- "updated": "2026-12-14T08:14:27Z",
+ "updated": "2026-12-15T03:22:43Z",
  "stages": {
   "research": {
-   "says": "of 259 new candidates the writer researched in 7 days, 49 were published; 109 were not dances and 93 were second pages of listed dances; last night two readers took 52 out of the queue before the writer and 0 wait to be read; 154 candidates are queued; 234 listed dances were never researched",
+   "says": "of 225 new candidates the writer researched in 7 days, 43 were published; 93 were not dances and 82 were second pages of listed dances; last night two readers took 52 out of the queue before the writer and 0 wait to be read; 154 candidates are queued; 234 listed dances were never researched",
    "weak": true,
    "figures": {
-    "new_researched": 259,
-    "published": 49,
-    "not_dances": 109,
-    "listed_already": 93,
+    "new_researched": 225,
+    "published": 43,
+    "not_dances": 93,
+    "listed_already": 82,
     "queued": 154,
     "listed_never_researched": 234,
     "taken_out_before_the_writer": 52
@@ -97,6 +97,19 @@
     "words_shared_by_five_dances": 81
    }
   },
+  "craft": {
+   "says": "of 23 talks of movement directors found, 0 are read to the end (40 of 378 minutes); 32 things said about how movement is taught are kept; of the 9 talks of the person the owner named, 0 are read to the end; her interviews in writing and her podcasts outside the video platform are read by nothing",
+   "weak": true,
+   "figures": {
+    "talks_found": 23,
+    "talks_read_to_the_end": 0,
+    "minutes_read": 40,
+    "minutes_found": 378,
+    "moves_kept": 32,
+    "talks_of_the_named_person": 9,
+    "of_them_read_to_the_end": 0
+   }
+  },
   "experience": {
    "says": "182 dances are ready and 682 are on the way; they lack most: footwork_counts 546, mistakes 329, hero_video 295; 178 lack one item only (footwork_counts 83, picture 31, mistakes 28)",
    "weak": false,
@@ -135,10 +148,10 @@
    }
   },
   "health": {
-   "says": "the night asked 958 questions of all kinds; about 1000 cheap ones are free each day; 422 lessons found wait to be watched",
+   "says": "the night asked 966 questions of all kinds; about 1000 cheap ones are free each day; 422 lessons found wait to be watched",
    "weak": false,
    "figures": {
-    "questions_asked_last_night": 958,
+    "questions_asked_last_night": 966,
     "cheap_questions_free_a_day": 1000,
     "lessons_waiting": 422
    }
@@ -178,7 +191,7 @@
   }
  },
  "the_free_day": {
-  "questions_asked_last_night": 958,
+  "questions_asked_last_night": 966,
   "cheap_questions_free_a_day": 1000,
   "lessons_waiting": 422
  },
@@ -199,6 +212,25 @@
    "ready": 182,
    "lessons_waiting": 422,
    "questions": 958,
+   "without_a_film": 337
+  },
+  {
+   "night": "2026-12-15",
+   "weak": [
+    "canon",
+    "craft",
+    "crossref",
+    "episodes",
+    "free_music",
+    "hero_qc",
+    "moves",
+    "pedagogy",
+    "research",
+    "tempo"
+   ],
+   "ready": 182,
+   "lessons_waiting": 422,
+   "questions": 966,
    "without_a_film": 337
   }
  ]

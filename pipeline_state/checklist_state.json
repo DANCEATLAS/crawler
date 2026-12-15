@@ -23,6 +23,18 @@
    "do_not_fit": 35,
    "the_owner_said": 118,
    "day": "2026-12-14"
+  },
+  {
+   "lines": 1095,
+   "by_hand": 461,
+   "by_the_machine": 6,
+   "questions": 346,
+   "questions_by_the_machine": 23,
+   "ties": 724,
+   "hold": 12,
+   "do_not_fit": 35,
+   "the_owner_said": 120,
+   "day": "2026-12-15"
   }
  ],
  "states": {
@@ -1105,6 +1117,16 @@
   "X.hole.J24": "gap",
   "N.rule.18": "unknown",
   "N.open.41": "gap",
+  "T3.4": "nothing",
+  "T3.5": "partial",
+  "T3.6": "nothing",
+  "T3.7": "nothing",
+  "T3.8": "unknown",
+  "X15.16": "paper",
+  "N.stage.craft": "partial",
+  "T.hole.J25": "gap",
+  "L.months.12": "gap",
+  "N.open.42": "gap",
   "C1.m1": "unknown",
   "C1.m2": "unknown",
   "C1.m3": "unknown",
@@ -2365,6 +2387,76 @@
    "how": "new",
    "to": "unknown",
    "by": "the machine's proposal"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.4",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.5",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.7",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.8",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "X15.16",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "N.stage.craft",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T.hole.J25",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "L.months.12",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "N.open.42",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
   }
  ]
 }

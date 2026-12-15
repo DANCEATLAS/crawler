@@ -31,14 +31,18 @@
     "id": "L0.1",
     "says": "The best teacher",
     "state": "partial",
-    "rests_on": 212,
+    "rests_on": 218,
     "work": 8,
-    "partly": 156,
-    "do_not": 48,
-    "by_hand": 29,
-    "by_hand_that_do_not_work": 17,
-    "questions": 19,
+    "partly": 157,
+    "do_not": 53,
+    "by_hand": 34,
+    "by_hand_that_do_not_work": 21,
+    "questions": 31,
     "weakest": [
+     "T3.8",
+     "T3.7",
+     "T3.6",
+     "T3.4",
      "T6",
      "T12",
      "T11",
@@ -48,9 +52,7 @@
      "T18",
      "V9",
      "V10",
-     "V11",
-     "V17",
-     "T21"
+     "V11"
     ]
    },
    {
@@ -413,37 +415,37 @@
   ]
  },
  "picture": {
-  "lines": 1085,
-  "written_by_hand": 455,
-  "counted_by_the_machine": 624,
+  "lines": 1095,
+  "written_by_hand": 461,
+  "counted_by_the_machine": 628,
   "proposed_by_the_machine_and_confirmed_by_a_second_model": 6,
   "by_state": {
    "nightly": 68,
    "proven": 0,
    "kept": 31,
-   "partial": 360,
-   "unknown": 101,
-   "nothing": 306,
-   "paper": 80,
-   "gap": 139
+   "partial": 362,
+   "unknown": 102,
+   "nothing": 309,
+   "paper": 81,
+   "gap": 142
   },
   "work": 99,
-  "partly": 360,
-  "do_not_work": 626,
-  "questions_nobody_has_answered": 332,
+  "partly": 362,
+  "do_not_work": 634,
+  "questions_nobody_has_answered": 346,
   "questions_asked_by_the_machine": 23,
-  "never_gone_over_by_a_session": 696,
+  "never_gone_over_by_a_session": 700,
   "gone_over_more_than_30_days_ago": 0,
-  "still_one_line": 276,
+  "still_one_line": 282,
   "say_nothing_of_what_is_not_understood": 100,
   "ties": {
-   "declared": 706,
+   "declared": 724,
    "hold_with_what_made_them_hold": 12,
    "do_not_fit": 35,
-   "open": 659,
-   "a_line_ahead_of_the_line_it_needs": 232,
-   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 103,
-   "lines_by_hand_tied_to_nothing": 99,
+   "open": 677,
+   "a_line_ahead_of_the_line_it_needs": 241,
+   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": 105,
+   "lines_by_hand_tied_to_nothing": 97,
    "do_not_fit_proposed_by_the_machine": 1
   },
   "not_reached_from_the_launch": 0,
@@ -452,7 +454,7 @@
    "due": 0,
    "next_due": "2027-02-20"
   },
-  "what_the_owner_said": 118,
+  "what_the_owner_said": 120,
   "documents": {
    "in_the_repository": 35,
    "read_for_this_list": 9,
@@ -484,17 +486,17 @@
   "moved_in_the_last_7_days": {
    "better": 17,
    "worse": 10,
-   "new": 134,
+   "new": 144,
    "gone": 7
   },
   "shield": {
-   "weakest_links": 159,
+   "weakest_links": 163,
    "said_and_every_line_at_nothing": 38,
-   "oldest_said_at_nothing_days": 33,
-   "messages_of_the_chat": 59,
+   "oldest_said_at_nothing_days": 34,
+   "messages_of_the_chat": 60,
    "messages_carried_by_no_entry": 0,
    "messages_compared_long_ago": 0,
-   "asked_of_the_owner_and_open": 6,
+   "asked_of_the_owner_and_open": 5,
    "decisions_of_his_never_put_to_him": 4,
    "weak_domains_the_night_feeds_nothing_in": 2,
    "states_on_the_word_of_a_session": 98,
@@ -503,17 +505,17 @@
    "least_ready_part_of_the_world": "Africa",
    "its_share_ready": 0.072,
    "long_lead_items_not_begun": 6,
-   "ties_that_can_be_judged_today": 103
+   "ties_that_can_be_judged_today": 105
   },
-  "grew_by": 93,
-  "since": "2026-12-13",
-  "last_grew_on": "2026-12-14",
+  "grew_by": 10,
+  "since": "2026-12-14",
+  "last_grew_on": "2026-12-15",
   "days_since_it_grew": 0
  },
  "shield": {
   "what_this_is": "Where the work leans, read from the list's own records every night (pipeline/shield.py). A number here is a question to a session, never a verdict.",
   "weakest_links": {
-   "lines_where_nothing_exists_that_the_launch_rests_on": 159,
+   "lines_where_nothing_exists_that_the_launch_rests_on": 163,
    "first": [
     {
      "id": "C1",
@@ -754,11 +756,11 @@
    ]
   },
   "what_he_said": {
-   "said": 118,
+   "said": 120,
    "every_line_at_nothing": 38,
-   "something_exists_in_part": 77,
+   "something_exists_in_part": 79,
    "all_of_it_works": 3,
-   "oldest_at_nothing_days": 33,
+   "oldest_at_nothing_days": 34,
    "at_nothing": [
     {
      "id": "W2",
@@ -767,7 +769,7 @@
      "lines": [
       "P2"
      ],
-     "days": 33
+     "days": 34
     },
     {
      "id": "W6",
@@ -776,7 +778,7 @@
      "lines": [
       "P4"
      ],
-     "days": 33
+     "days": 34
     },
     {
      "id": "W7",
@@ -786,7 +788,7 @@
       "K2",
       "K1"
      ],
-     "days": 33
+     "days": 34
     },
     {
      "id": "W8",
@@ -796,7 +798,7 @@
       "V7",
       "W11"
      ],
-     "days": 33
+     "days": 34
     },
     {
      "id": "W11",
@@ -805,7 +807,7 @@
      "lines": [
       "K10"
      ],
-     "days": 33
+     "days": 34
     },
     {
      "id": "W20",
@@ -815,7 +817,7 @@
       "L8",
       "L1.12"
      ],
-     "days": 33
+     "days": 34
     },
     {
      "id": "W77",
@@ -825,7 +827,7 @@
       "K9",
       "K2"
      ],
-     "days": 33
+     "days": 34
     },
     {
      "id": "W106",
@@ -838,7 +840,7 @@
       "K2",
       "W11"
      ],
-     "days": 28
+     "days": 29
     },
     {
      "id": "W81",
@@ -847,7 +849,7 @@
      "lines": [
       "T20"
      ],
-     "days": 27
+     "days": 28
     },
     {
      "id": "W24",
@@ -857,7 +859,7 @@
       "L0",
       "L1"
      ],
-     "days": 23
+     "days": 24
     },
     {
      "id": "W82",
@@ -866,7 +868,7 @@
      "lines": [
       "D10"
      ],
-     "days": 23
+     "days": 24
     },
     {
      "id": "W84",
@@ -876,7 +878,7 @@
       "L2.6",
       "K2"
      ],
-     "days": 23
+     "days": 24
     },
     {
      "id": "W110",
@@ -887,7 +889,7 @@
       "T4",
       "K11"
      ],
-     "days": 23
+     "days": 24
     },
     {
      "id": "W34",
@@ -896,7 +898,7 @@
      "lines": [
       "T15"
      ],
-     "days": 14
+     "days": 15
     },
     {
      "id": "W36",
@@ -905,7 +907,7 @@
      "lines": [
       "A11"
      ],
-     "days": 14
+     "days": 15
     },
     {
      "id": "W86",
@@ -915,7 +917,7 @@
       "O15",
       "A11"
      ],
-     "days": 14
+     "days": 15
     },
     {
      "id": "W42",
@@ -924,7 +926,7 @@
      "lines": [
       "T10"
      ],
-     "days": 13
+     "days": 14
     },
     {
      "id": "W43",
@@ -933,7 +935,7 @@
      "lines": [
       "X7"
      ],
-     "days": 13
+     "days": 14
     },
     {
      "id": "W89",
@@ -943,7 +945,7 @@
       "M8",
       "M6.1"
      ],
-     "days": 13
+     "days": 14
     },
     {
      "id": "W47",
@@ -953,7 +955,7 @@
       "W2",
       "M14"
      ],
-     "days": 12
+     "days": 13
     },
     {
      "id": "W91",
@@ -963,7 +965,7 @@
       "B4",
       "P8"
      ],
-     "days": 12
+     "days": 13
     },
     {
      "id": "W92",
@@ -973,7 +975,7 @@
       "M16",
       "L2.5"
      ],
-     "days": 12
+     "days": 13
     },
     {
      "id": "W93",
@@ -982,7 +984,7 @@
      "lines": [
       "T16"
      ],
-     "days": 12
+     "days": 13
     },
     {
      "id": "W94",
@@ -992,7 +994,7 @@
       "O16",
       "X4"
      ],
-     "days": 12
+     "days": 13
     },
     {
      "id": "W95",
@@ -1002,7 +1004,7 @@
       "X3",
       "A8"
      ],
-     "days": 12
+     "days": 13
     },
     {
      "id": "W57",
@@ -1015,7 +1017,7 @@
       "W9",
       "L1.7"
      ],
-     "days": 7
+     "days": 8
     },
     {
      "id": "W60",
@@ -1024,7 +1026,7 @@
      "lines": [
       "V3"
      ],
-     "days": 7
+     "days": 8
     },
     {
      "id": "W63",
@@ -1034,7 +1036,7 @@
       "R1",
       "T6"
      ],
-     "days": 7
+     "days": 8
     },
     {
      "id": "W98",
@@ -1043,7 +1045,7 @@
      "lines": [
       "T14"
      ],
-     "days": 7
+     "days": 8
     },
     {
      "id": "W99",
@@ -1052,7 +1054,7 @@
      "lines": [
       "L1.13"
      ],
-     "days": 7
+     "days": 8
     },
     {
      "id": "W69",
@@ -1063,7 +1065,7 @@
       "F1",
       "F7"
      ],
-     "days": 1
+     "days": 2
     },
     {
      "id": "W72",
@@ -1073,7 +1075,7 @@
       "T7",
       "P2"
      ],
-     "days": 1
+     "days": 2
     },
     {
      "id": "W73",
@@ -1087,7 +1089,7 @@
       "L1.4",
       "L4"
      ],
-     "days": 1
+     "days": 2
     },
     {
      "id": "W76",
@@ -1098,7 +1100,7 @@
       "F2",
       "F6"
      ],
-     "days": 1
+     "days": 2
     },
     {
      "id": "W101",
@@ -1109,7 +1111,7 @@
       "X10",
       "L0"
      ],
-     "days": 1
+     "days": 2
     },
     {
      "id": "W103",
@@ -1131,7 +1133,7 @@
       "R16",
       "R17"
      ],
-     "days": 1
+     "days": 2
     },
     {
      "id": "W113",
@@ -1142,7 +1144,7 @@
       "V4",
       "P10"
      ],
-     "days": 1
+     "days": 2
     },
     {
      "id": "W118",
@@ -1154,13 +1156,13 @@
       "X10.7",
       "L1.12"
      ],
-     "days": 0
+     "days": 1
     }
    ]
   },
   "the_chat": {
-   "messages": 59,
-   "with_words": 39,
+   "messages": 60,
+   "with_words": 40,
    "steps_of_work_only": 17,
    "documents_he_passed_on": 3,
    "carried_by_no_entry": [],
@@ -1173,11 +1175,11 @@
    "compared_more_than_30_days_ago": []
   },
   "asked_of_the_owner": {
-   "open": 6,
-   "put_to_him_and_waiting": 2,
+   "open": 5,
+   "put_to_him_and_waiting": 1,
    "never_put_to_him": 4,
-   "answered": 0,
-   "oldest_days": 1,
+   "answered": 1,
+   "oldest_days": 2,
    "waiting": [
     {
      "id": "Q1",
@@ -1190,7 +1192,7 @@
       "L1.12.8.1"
      ],
      "answered": null,
-     "days": 1
+     "days": 2
     },
     {
      "id": "Q3",
@@ -1202,7 +1204,7 @@
       "A5"
      ],
      "answered": null,
-     "days": 1
+     "days": 2
     },
     {
      "id": "Q4",
@@ -1214,7 +1216,7 @@
       "L1.13"
      ],
      "answered": null,
-     "days": 1
+     "days": 2
     },
     {
      "id": "Q5",
@@ -1226,7 +1228,7 @@
       "L2.6"
      ],
      "answered": null,
-     "days": 1
+     "days": 2
     },
     {
      "id": "Q6",
@@ -1238,24 +1240,12 @@
       "L1.1"
      ],
      "answered": null,
-     "days": 1
-    },
-    {
-     "id": "Q2",
-     "on": "2026-12-14",
-     "asks": "May a dance with no fixed steps stand 'ready', taught by its movement, its posture and its music?",
-     "put_to_him": "2026-12-14",
-     "lines": [
-      "A.line.4",
-      "V10"
-     ],
-     "answered": null,
-     "days": 0
+     "days": 2
     }
    ]
   },
   "where_the_night_goes": {
-   "lines_the_night_feeds": 302,
+   "lines_the_night_feeds": 303,
    "of_them_in_the_weakest_domains": 26,
    "the_weakest_domains": [
     "B",
@@ -1312,8 +1302,8 @@
     {
      "id": "L",
      "name": "The launch: the stage at which we go to market",
-     "lines": 90,
-     "do_not_work": 77,
+     "lines": 91,
+     "do_not_work": 78,
      "fed_by_the_night": 0,
      "rose_in_30_days": 2,
      "share_that_does_not_work": 0.86
@@ -1375,17 +1365,17 @@
     {
      "id": "N",
      "name": "The machine",
-     "lines": 148,
-     "do_not_work": 96,
-     "fed_by_the_night": 42,
+     "lines": 150,
+     "do_not_work": 97,
+     "fed_by_the_night": 43,
      "rose_in_30_days": 1,
      "share_that_does_not_work": 0.65
     },
     {
      "id": "X",
      "name": "Truth",
-     "lines": 103,
-     "do_not_work": 66,
+     "lines": 104,
+     "do_not_work": 67,
      "fed_by_the_night": 8,
      "rose_in_30_days": 2,
      "share_that_does_not_work": 0.64
@@ -1420,11 +1410,11 @@
     {
      "id": "T",
      "name": "The mentor: how dancing is taught",
-     "lines": 207,
-     "do_not_work": 44,
+     "lines": 213,
+     "do_not_work": 49,
      "fed_by_the_night": 152,
      "rose_in_30_days": 6,
-     "share_that_does_not_work": 0.21
+     "share_that_does_not_work": 0.23
     }
    ]
   },
@@ -1626,7 +1616,7 @@
    ]
   },
   "takes_months": {
-   "items": 11,
+   "items": 12,
    "not_begun_by_their_own_words": [
     {
      "id": "L.months.2",
@@ -1655,7 +1645,7 @@
    ]
   },
   "ties_to_judge_first": {
-   "can_be_judged_today": 103,
+   "can_be_judged_today": 105,
    "first": [
     {
      "between": [
@@ -1759,21 +1749,21 @@
     },
     {
      "between": [
+      "A7",
+      "A6"
+     ],
+     "says": [
+      "Lessons found in every language a dance is taught in, and by who the lesson is for",
+      "The names of each dance in every language"
+     ]
+    },
+    {
+     "between": [
       "A16",
       "A5"
      ],
      "says": [
       "Content is added where the library is weakest: what each automation gives back for what it spends, read every night (the owner asked, 14 December)",
-      "Dances on the starting line"
-     ]
-    },
-    {
-     "between": [
-      "A16.3",
-      "A5"
-     ],
-     "says": [
-      "Counted steps, the item most dances lack: 544 of the 679 dances on the way, and the only item 79 of them lack",
       "Dances on the starting line"
      ]
     }
@@ -1842,11 +1832,11 @@
    "name": "The launch: the stage at which we go to market",
    "he": "ההשקה: באיזה שלב יוצאים לשוק",
    "why": "The owner, 13 December: the stage that matters is the one where the experience itself makes people stay. Nothing else in this list has a date without it. At 15:35 he gave the gate: a device on which the experience, tried, makes a person give up passive apps.",
-   "lines": 90,
+   "lines": 91,
    "by_hand": 75,
    "work": 1,
    "partly": 12,
-   "do_not": 77,
+   "do_not": 78,
    "questions": 74,
    "share_that_does_not_work": 0.86,
    "not_reached_from_the_launch": 0
@@ -1940,11 +1930,11 @@
    "name": "The machine",
    "he": "המכונה",
    "why": "The nightly work, its engines, its window, its records.",
-   "lines": 148,
+   "lines": 150,
    "by_hand": 16,
    "work": 30,
-   "partly": 22,
-   "do_not": 96,
+   "partly": 23,
+   "do_not": 97,
    "questions": 18,
    "share_that_does_not_work": 0.65,
    "not_reached_from_the_launch": 0
@@ -1954,12 +1944,12 @@
    "name": "Truth",
    "he": "אמת",
    "why": "How anything said to a person is made true: witnesses, identity, sources, and the hunt for what is missing.",
-   "lines": 103,
-   "by_hand": 50,
+   "lines": 104,
+   "by_hand": 51,
    "work": 4,
    "partly": 33,
-   "do_not": 66,
-   "questions": 59,
+   "do_not": 67,
+   "questions": 61,
    "share_that_does_not_work": 0.64,
    "not_reached_from_the_launch": 0
   },
@@ -2010,13 +2000,13 @@
    "name": "The mentor: how dancing is taught",
    "he": "המנטור: איך מלמדים לרקוד",
    "why": "The DNA of BDF: the research into how the best teachers teach, and the conversation it holds.",
-   "lines": 207,
-   "by_hand": 24,
+   "lines": 213,
+   "by_hand": 29,
    "work": 8,
-   "partly": 155,
-   "do_not": 44,
-   "questions": 17,
-   "share_that_does_not_work": 0.21,
+   "partly": 156,
+   "do_not": 49,
+   "questions": 29,
+   "share_that_does_not_work": 0.23,
    "not_reached_from_the_launch": 0
   }
  ],
@@ -2260,7 +2250,7 @@
      "V10"
     ],
     "found": "2026-12-14",
-    "why": "The starting line asks every dance for steps with their counts. A dance that is improvised has none to count: by the line it can never stand ready (J17). Put to the owner on 14 December."
+    "why": "The starting line asks every dance for steps with their counts. A dance that is improvised has none to count: by the line it can never stand ready (J17). Put to the owner on 14 December; he answered that the research into how movement is taught is to say (T3.4)."
    },
    {
     "between": [
@@ -5041,6 +5031,78 @@
    [
     "X15.15",
     "X8.4"
+   ],
+   [
+    "T3.4",
+    "V10"
+   ],
+   [
+    "T3.4",
+    "A.line.4"
+   ],
+   [
+    "T3.4",
+    "V9"
+   ],
+   [
+    "T3.4",
+    "T16"
+   ],
+   [
+    "T3.5",
+    "A7"
+   ],
+   [
+    "T3.5",
+    "K7"
+   ],
+   [
+    "T3.6",
+    "A11.4"
+   ],
+   [
+    "T3.6",
+    "A11.7"
+   ],
+   [
+    "T3.6",
+    "C11"
+   ],
+   [
+    "T3.7",
+    "X1"
+   ],
+   [
+    "T3.7",
+    "T13"
+   ],
+   [
+    "T3.7",
+    "T19"
+   ],
+   [
+    "T3.8",
+    "R10"
+   ],
+   [
+    "T3.8",
+    "T8"
+   ],
+   [
+    "X15.16",
+    "X10.6"
+   ],
+   [
+    "X15.16",
+    "O5"
+   ],
+   [
+    "X15.16",
+    "T3.4"
+   ],
+   [
+    "X15.16",
+    "X15.8"
    ]
   ],
   "a_line_ahead_of_the_line_it_needs": [
@@ -6435,6 +6497,60 @@
     "state": "kept",
     "waits_for": "X15.14",
     "whose_state_is": "paper"
+   },
+   {
+    "line": "A.line.4",
+    "state": "partial",
+    "waits_for": "T3.4",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "C11",
+    "state": "partial",
+    "waits_for": "T3.6",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "X1",
+    "state": "partial",
+    "waits_for": "T3.7",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "T13",
+    "state": "partial",
+    "waits_for": "T3.7",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "T19",
+    "state": "partial",
+    "waits_for": "T3.7",
+    "whose_state_is": "nothing"
+   },
+   {
+    "line": "T8",
+    "state": "partial",
+    "waits_for": "T3.8",
+    "whose_state_is": "unknown"
+   },
+   {
+    "line": "X10.6",
+    "state": "partial",
+    "waits_for": "X15.16",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "O5",
+    "state": "kept",
+    "waits_for": "X15.16",
+    "whose_state_is": "paper"
+   },
+   {
+    "line": "X15.8",
+    "state": "partial",
+    "waits_for": "X15.16",
+    "whose_state_is": "paper"
    }
   ],
   "both_ends_work_at_least_in_part_and_nobody_wrote_what_holds_them": [
@@ -6849,10 +6965,88 @@
    [
     "X15.9",
     "N1"
+   ],
+   [
+    "T3.5",
+    "A7"
+   ],
+   [
+    "T3.5",
+    "K7"
    ]
   ]
  },
  "what_moved": [
+  {
+   "day": "2026-12-15",
+   "id": "N.open.42",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "L.months.12",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T.hole.J25",
+   "how": "new",
+   "to": "gap",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "N.stage.craft",
+   "how": "new",
+   "to": "partial",
+   "by": "what the machine counts"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "X15.16",
+   "how": "new",
+   "to": "paper",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.8",
+   "how": "new",
+   "to": "unknown",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.7",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.6",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.5",
+   "how": "new",
+   "to": "partial",
+   "by": "a session"
+  },
+  {
+   "day": "2026-12-15",
+   "id": "T3.4",
+   "how": "new",
+   "to": "nothing",
+   "by": "a session"
+  },
   {
    "day": "2026-12-14",
    "id": "N10.m1",
@@ -8222,7 +8416,7 @@
  "not_on_the_list": {},
  "faults_of_the_source": [],
  "to_go_over": {
-  "never_gone_over_by_a_session": 696,
+  "never_gone_over_by_a_session": 700,
   "still_one_line": [
    "L1.1.1",
    "L1.1.2",
@@ -8499,7 +8693,13 @@
    "X15.12",
    "X15.13",
    "X15.14",
-   "X15.15"
+   "X15.15",
+   "T3.4",
+   "T3.5",
+   "T3.6",
+   "T3.7",
+   "T3.8",
+   "X15.16"
   ],
   "say_nothing_of_what_is_not_understood": [
    "L1.1.4",
@@ -8637,9 +8837,7 @@
    "L8.9",
    "A11.1",
    "A11.2",
-   "A11.4",
    "A11.6",
-   "A11.7",
    "A11.8",
    "A11.10",
    "A11.11",
@@ -10170,6 +10368,29 @@
     "X10.7",
     "L1.12"
    ]
+  },
+  {
+   "id": "W119",
+   "on": "2026-12-14",
+   "says": "Whether a dance with no fixed steps can stand ready is not his to answer: he is no expert in teaching dance, and the research into how movement is taught is to answer it",
+   "lines": [
+    "T3.4",
+    "X15.16",
+    "X10.6"
+   ]
+  },
+  {
+   "id": "W120",
+   "on": "2026-12-14",
+   "says": "From the movement director he named: all her podcasts, all the lessons, all the people of her craft; insights into how movement is taught, neither mechanical nor without form; methodically, over years, until the tool guides better than any other",
+   "lines": [
+    "T3",
+    "T3.4",
+    "T3.5",
+    "T3.6",
+    "T3.7",
+    "L6"
+   ]
   }
  ],
  "lines": [
@@ -11206,8 +11427,12 @@
    "domain": "T",
    "text": "The way of movement directors: why a body moves, not which step",
    "state": "partial",
+   "not_understood": [
+    "Read on 14 December: 20 talks were stored, found by twelve fixed searches; 15 had been read, 5 of them of the movement director he named. Each was read with the questions of a dance lesson (the views on the screen, the seconds before the first movement, which of the teachers' practices it shows), and what came out was general.",
+    "From 14 December the stage craft reads each talk in stretches of ten minutes with questions made for the craft, and a second model checks every statement against the video. What that gives is not known before its nights are read."
+   ],
    "added": "2026-12-13",
-   "examined": "2026-12-13"
+   "examined": "2026-12-14"
   },
   {
    "id": "T4",
@@ -18486,7 +18711,7 @@
    "domain": "N",
    "text": "The night's stage: health",
    "state": "nightly",
-   "figure": "last ran 2026-12-14; no error; the night asked 958 questions of all kinds; about 1000 cheap ones are free each day; 422 lessons found wait to be watched",
+   "figure": "last ran 2026-12-14; no error; the night asked 966 questions of all kinds; about 1000 cheap ones are free each day; 422 lessons found wait to be watched",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -18525,7 +18750,7 @@
    "domain": "N",
    "text": "The night's stage: research",
    "state": "partial",
-   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: of 259 new candidates the writer researched in 7 days, 49 were published; 109 were not dances and 93 were second pages of listed dances; last night two readers took 52 out of the queue before the writer and 0 wait to be read; 154 candidates are queued; 234 listed dances were never researched",
+   "figure": "last ran 2026-12-14; no error; it gave little for what it spent: of 225 new candidates the writer researched in 7 days, 43 were published; 93 were not dances and 82 were second pages of listed dances; last night two readers took 52 out of the queue before the writer and 0 wait to be read; 154 candidates are queued; 234 listed dances were never researched",
    "added": "2026-12-13",
    "bound": {
     "kind": "stage",
@@ -18954,7 +19179,7 @@
    "domain": "N",
    "text": "The night's stage: returns",
    "state": "nightly",
-   "figure": "last ran 2026-12-14; no error",
+   "figure": "last ran 2026-12-15; no error",
    "added": "2026-12-14",
    "bound": {
     "kind": "stage",
@@ -24592,6 +24817,166 @@
    }
   },
   {
+   "id": "T3.4",
+   "parent": "T3",
+   "domain": "T",
+   "text": "How movement is taught so that it is neither mechanical nor without form; how a dance with no fixed steps is taught (the owner, 14 December)",
+   "state": "nothing",
+   "not_understood": [
+    "Asked nowhere before 14 December. It was put to the owner that day; he answered that it is not his to answer and that the craft of the movement directors is where the answer is to be learned.",
+    "His brief of 30 November names a direction: decide what must be exact and what may vary. That is a proposal of the brief, not a finding.",
+    "Until the craft's talks are read and a session says what they amount to, the starting line still asks every dance for counted steps (J17)."
+   ],
+   "with": [
+    "V10",
+    "A.line.4",
+    "V9",
+    "T16"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "T3.5",
+   "parent": "T3",
+   "domain": "T",
+   "text": "Every talk of the movement director he named, and of the people of her craft, is found and read to its end with questions made for such a talk",
+   "state": "partial",
+   "not_understood": [
+    "'All her podcasts, all the lessons, all the people connected to her branch' (the owner, 14 December). Nothing knows how many talks of hers exist: what is found is what seven searches bring, on one video platform.",
+    "The people of the craft are taken from the talks read: a person nobody names in a talk is not found."
+   ],
+   "with": [
+    "A7",
+    "K7"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "T3.6",
+   "parent": "T3",
+   "domain": "T",
+   "text": "What she and her craft say in writing and in sound only: interviews in newspapers and magazines, podcasts on other platforms, seminars with no recording, her own posts, books",
+   "state": "nothing",
+   "not_understood": [
+    "Nothing here reads them. His brief of 30 November lists nine interviews in writing, two seminars, the outline of a workshop and a podcast. A session with a reader can read some of them, one at a time; a site that declines the reader is not read another way.",
+    "The mentor's reader of studies asks an index of medicine. The craft is written about in theatre and performance studies, which that index does not hold (A11.7)."
+   ],
+   "with": [
+    "A11.4",
+    "A11.7",
+    "C11"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "T3.7",
+   "parent": "T3",
+   "domain": "T",
+   "text": "What several people of the craft say alike is joined into a way of teaching, each part with the talks it came from",
+   "state": "nothing",
+   "not_understood": [
+    "A statement kept by the stage craft is what one talk says. Nothing joins statements, and no teaching rule may be written by hand (T13).",
+    "Who says that two people mean the same thing: two models of one family (X6)."
+   ],
+   "with": [
+    "X1",
+    "T13",
+    "T19"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "T3.8",
+   "parent": "T3",
+   "domain": "T",
+   "text": "The learner's side of that teaching: what the performers say it was like to be taught so",
+   "state": "unknown",
+   "not_understood": [
+    "The brief names interviews with the actors. The study reads the teacher's side only."
+   ],
+   "with": [
+    "R10",
+    "T8"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "X15.16",
+   "parent": "X15",
+   "domain": "X",
+   "text": "A question for the research is put to the owner: the session took dance teaching for his field",
+   "state": "paper",
+   "not_understood": [
+    "On 14 December a question about how a dance is taught was put to him as a question 'in his field'. He had said on 2 December that he has no people who know dances, and he answered that he is no expert in teaching dance: the movement directors' craft is where it is to be learned.",
+    "Nothing checks whose field a question is in before it is put to him. Of the decisions still on his list, Q6 may be of the same kind."
+   ],
+   "with": [
+    "X10.6",
+    "O5",
+    "T3.4",
+    "X15.8"
+   ],
+   "added": "2026-12-14",
+   "examined": "2026-12-14"
+  },
+  {
+   "id": "N.stage.craft",
+   "parent": "N1",
+   "domain": "N",
+   "text": "The night's stage: craft",
+   "state": "partial",
+   "figure": "last ran 2026-12-15; no error; it gave little for what it spent: of 23 talks of movement directors found, 0 are read to the end (40 of 378 minutes); 32 things said about how movement is taught are kept; of the 9 talks of the person the owner named, 0 are read to the end; her interviews in writing and her podcasts outside the video platform are read by nothing",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "stage",
+    "ref": "craft"
+   }
+  },
+  {
+   "id": "T.hole.J25",
+   "parent": "T3",
+   "domain": "T",
+   "text": "A talk read with a lesson's questions.",
+   "state": "gap",
+   "figure": "a named gap of the register (VULNERABILITIES.md, J25)",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "hole",
+    "ref": "J25"
+   }
+  },
+  {
+   "id": "L.months.12",
+   "parent": "L6",
+   "domain": "L",
+   "text": "What takes months: The craft of teaching movement, read methodically, for years. Begun 14 December 2026",
+   "state": "gap",
+   "figure": "LEDGER.md, what takes months",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "ledger",
+    "ref": "months 12"
+   }
+  },
+  {
+   "id": "N.open.42",
+   "parent": "N12",
+   "domain": "N",
+   "text": "Open work 42: The craft of teaching movement",
+   "state": "gap",
+   "figure": "LEDGER.md, open, in order",
+   "added": "2026-12-14",
+   "bound": {
+    "kind": "ledger",
+    "ref": "open 42"
+   }
+  },
+  {
    "id": "C1.m1",
    "parent": "C1",
    "domain": "C",
@@ -24673,5 +25058,5 @@
    "from": "COST_AND_CONTINUITY.md"
   }
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
