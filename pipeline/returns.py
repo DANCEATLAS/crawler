@@ -151,6 +151,15 @@ def measure(root=".", today=None):
                      "her interviews in writing and her podcasts outside the video platform are read by nothing" % (found, ended, mins, of, kept, hers, hers_read),
             ended * 2 < found or not kept, talks_found=found, talks_read_to_the_end=ended, minutes_read=mins, minutes_found=of, moves_kept=kept, talks_of_the_named_person=hers, of_them_read_to_the_end=hers_read)
 
+    # the cut by person (15 December 2026): how much of the research speaks of a kind of person at all
+    c = _c(last, "fit")
+    if c:
+        kinds, two, one, none, items, under = (int(c.get(k) or 0) for k in ("kinds_of_person", "spoken_to_by_two_kinds_of_witness_or_more", "spoken_to_by_one_kind_of_witness", "spoken_to_by_nothing",
+                                                                           "items_of_the_research", "items_under_a_kind_of_person"))
+        put("fit", "of %d kinds of person, %d are spoken to by two kinds of witness, %d by one and %d by nothing; of %d things the research holds, %d name a kind of person; "
+                   "no lesson made for a kind of person was ever searched for" % (kinds, two, one, none, items, under),
+            two * 2 < kinds or not int(c.get("lessons_made_for_a_kind_of_person") or 0), kinds_of_person=kinds, by_two_kinds_of_witness=two, by_one=one, by_nothing=none, items=items, items_under_a_kind=under)
+
     # the line: what the dances on the way lack
     line = (_j(root, "pipeline_state", "active_ready.json", default={}) or {}).get("profiles") or {}
     way = [p for p in line.values() if isinstance(p, dict) and p.get("state") == "building"]

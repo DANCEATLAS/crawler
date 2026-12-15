@@ -189,6 +189,7 @@ Each item: what the day needs, what the library has (7 December), the hole, whet
 
 - **J24. Nothing says what is good enough.** Of the eighteen parts of the product and conditions of the gate, two carry a written level, both in the owner's words. Where no level is written the work is measured by what was built.
 - **J25. A talk read with a lesson's questions.** The owner named a movement director on 30 November as the source for how movement is taught. For two weeks her talks, and those of her craft, were read with the questions of a dance lesson: which views are on the screen, how many seconds before the first movement, which of the teachers' practices it shows. Fifteen talks were read so and what came out was general. Since 14 December the stage `craft` reads them with questions of their own. Her interviews in writing and podcasts in sound only are still read by nothing.
+- **J26. The research was gathered dance by dance, never person by person.** The mentor's research studies the lessons of each dance. Asked on 15 December how to speak with each kind of person, it held 346 things teachers do when something is hard, of which 62 name a kind of person at all; nothing a teacher does names an older learner, and for a child only studies speak. No lesson made for a kind of person was ever searched for. Since that day the stage `fit` counts this every night.
 
 ## The order (clocks first)
 
