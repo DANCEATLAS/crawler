@@ -477,6 +477,98 @@ FOUNDATIONS = [
                                                      "Ellen Kane choreographer movement director interview", "Shelley Maxwell movement director interview",
                                                      "Vanessa Ewan movement direction for actors", "Ayse Tashkiran movement directors in conversation"]),
 ]
+# ------------------------------------------------------------------ lessons made for a kind of person (the owner, 15 December 2026)
+# "Build the cut, in the most extreme way, of how to communicate with each client by where he is, his wishes, his needs and
+# his abilities." Until that day lessons were looked for dance by dance and for what every dance shares. Seven of those
+# topics happen to be made for a kind of person (first steps, a party, arriving at ease, confidence, remembering, children,
+# older beginners): two searches each, in English, 73 lessons kept, among them one for children and none for a person who
+# sits, who is pregnant, who does not hear or see. Each row: the topic (an existing topic keeps its lessons), its title, the
+# kinds of person as pipeline/fit.py names them, what a lesson's OWN TITLE must say to count as made for them, the searches.
+FOR_PEOPLE = [
+    ("first-steps", "First steps", ("first_time",),
+     r"beginner|from (?:zero|scratch)|never danced|two left feet|can'?t dance|principiantes?|desde cero|iniciantes?|do zero|débutants?|anfänger|с нуля|начинающ|初心者|शुरुआत|pemula|零基础|入门", []),
+    ("coming-back", "Coming back to dancing", ("coming_back",),
+     r"return(?:ing)? to danc|back (?:in)?to danc|after (?:\w+ )?(?:years|break)|adult return|rusty|haven'?t danced|volver a bailar|voltar a dançar|reprendre la danse",
+     ["returning to dance as an adult after years class", "getting back into dance after a long break beginner class", "volver a bailar después de años clase para adultos"]),
+    ("already-dancing", "For people who already dance", ("experienced",),
+     r"advanced|intermediate|plateau|next level|experienced|avanzad|avançad|avancé|fortgeschritten|продвинут|上級|中級|进阶",
+     ["how to break a plateau in dance advice for experienced dancers", "intermediate dance class take your dancing to the next level", "advanced dance drills for experienced dancers"]),
+    ("for-a-wedding", "A couple before their wedding", ("a_wedding",),
+     r"wedding|first dance|\bboda\b|novios|casamento|noivos|mariage|hochzeit|свадеб|結婚式|शादी|pernikahan|婚礼",
+     ["wedding first dance tutorial for beginners couples", "first dance lesson for couples who cannot dance", "baile de boda fácil para novios principiantes",
+      "valsa dos noivos fácil para iniciantes", "ouverture de bal mariage facile débutants", "hochzeitstanz für anfänger einfach", "свадебный танец для начинающих урок",
+      "शादी के लिए कपल डांस आसान स्टेप्स", "婚礼 第一支舞 教学 简单"]),
+    ("party", "Dancing at a party", ("an_evening_out",),
+     r"party|\bclub|social danc|night out|wedding|fiesta|festa|soirée|вечеринк|パーティ",
+     ["how to dance at a club for beginners simple moves", "cómo bailar en una fiesta pasos fáciles para principiantes"]),
+    ("for-fitness", "Dancing as exercise", ("fitness",),
+     r"workout|fitness|cardio|zumba|aerobic|exercise|ejercicio|exercício|entraînement|training|тренировк|フィットネス|エクササイズ|senam|健身|燃脂",
+     ["dance fitness class for beginners follow along low impact", "zumba for absolute beginners step by step", "baile fitness para principiantes paso a paso",
+      "aula de dança fitness para iniciantes", "танцевальная тренировка для начинающих", "ダンスエクササイズ 初心者 簡単", "senam aerobik pemula gerakan mudah", "健身舞 初学者 简单"]),
+    ("for-a-stage", "Before a stage, a show or an audition", ("a_stage",),
+     r"stage fright|performance (?:anxiety|nerves|tips)|first (?:performance|recital|show|competition)|audition|on stage|miedo escénico|\btrac\b|lampenfieber",
+     ["how to overcome stage fright for dancers", "first dance performance tips for beginners", "dance audition tips for beginners what to expect"]),
+    ("arriving", "Arriving and being at ease", ("ease_of_mind",),
+     r"relax|let go|mindful|conscious|calm|stress|meditat|ecstatic|free movement|somatic|relaj|meditac|détente|entspann", []),
+    ("confidence", "Confidence and letting go", ("afraid_of_being_seen",),
+     r"confiden|awkward|\bshy|nervous|self[- ]conscious|embarrass|stiff|vergüenza|pena|timidez|vergonha|timide|gêné|schüchtern|стесня|恥ずかし",
+     ["how to dance when you are shy and self conscious beginner", "how to stop feeling embarrassed when dancing", "cómo perder la vergüenza al bailar",
+      "como perder a vergonha de dançar", "comment danser sans être gêné débutant", "как перестать стесняться танцевать"]),
+    ("when-it-feels-too-much", "When it feels too much", ("overwhelmed", "discouraged"),
+     r"slow|step by step|frustrat|stuck|give up|can'?t (?:dance|learn)|struggl|despacio|devagar|lentement|langsam|медленно|ゆっくり",
+     ["very slow dance tutorial for people who struggle to learn steps", "frustrated learning to dance what to do advice", "why you feel stuck learning dance and how to keep going"]),
+    ("remembering", "Remembering choreography", ("attention_and_memory",),
+     r"remember|memor|retention|retain|pick(?:ing)? up|learn choreograph|adhd|focus|forget|recordar|mémoris|merken|запомн|覚え",
+     ["how to learn choreography with adhd tips", "dance class tips for people who forget the steps"]),
+    ("for-a-heavy-heart", "On a low or heavy day", ("mood_low_or_heavy",),
+     r"depress|grief|griev|\bsad|low (?:mood|day)|mood|lonel|heal|anxiety|mental health|uplift|feel better|tristeza|ansiedad|ansiedade",
+     ["gentle dance to lift your mood guided movement for low days", "dance movement therapy session for depression follow along", "movement practice for grief guided gentle dance"]),
+    ("children", "Teaching children", ("a_child",),
+     r"kids?\b|child|toddler|preschool|kindergarten|niñ|infantil|crianças?|enfants?|kinder|дет(?:ей|и|ск)|子供|こども|キッズ|幼児|बच्च|\banak\b|儿童|少儿|幼儿",
+     ["dance class for kids ages 5 to 8 beginners", "toddler dance class follow along ages 2 to 4", "kindergarten dance lesson easy", "clase de baile para niños principiantes",
+      "aula de dança para crianças iniciantes", "cours de danse pour enfants débutants", "tanzen für kinder anfänger zum mitmachen", "танцы для детей урок для начинающих",
+      "キッズダンス 初心者 レッスン", "बच्चों के लिए डांस सीखें आसान", "tari anak mudah untuk pemula", "少儿舞蹈 基础 教学"]),
+    ("for-teenagers", "Teenagers", ("a_teenager",),
+     r"teen|adolescen|jugendliche|подростк|ティーン|中高生|remaja|青少年",
+     ["dance class for teens beginners", "beginner dance tutorial for teenagers easy", "clase de baile para adolescentes principiantes"]),
+    ("older-beginners", "Older beginners", ("an_older_person",),
+     r"senior|older (?:adult|people|beginner)|over (?:50|60|70)|(?:50|60|70)\s?\+|elderly|golden age|adultos? mayores|tercera edad|idosos?|terceira idade|personnes âgées|senioren|пожил|シニア|高齢|बुजुर्ग|lansia|老年",
+     ["gentle dance lesson for older adults over 60 beginners", "baile para adultos mayores principiantes paso a paso", "dança para idosos iniciantes aula", "danse pour seniors débutants cours",
+      "tanzen für senioren anfänger", "танцы для пожилых начинающих урок", "シニア ダンス 初心者 レッスン", "中老年 舞蹈 零基础 教学", "senam tari lansia pemula"]),
+    ("for-sore-joints", "With pain or after an injury", ("pain_or_injury",),
+     r"knee|joint|arthrit|low[- ]impact|no[- ]jump|injur|back pain|rehab|rodilla|articulac|joelho|genou|gelenk|сустав|膝",
+     ["low impact dance workout for bad knees no jumping beginners", "gentle dance class for arthritis and sore joints", "getting back to dance after an injury gentle class",
+      "baile de bajo impacto sin saltos para rodillas"]),
+    ("for-seated", "Dancing seated", ("limited_movement",),
+     r"chair|seated|sitting|wheelchair|limited mobility|silla|sentad|cadeira|chaise|assis|sitz|rollstuhl|на стуле|сидя|椅子|座って|車椅子|kursi|坐",
+     ["seated dance class for beginners follow along", "wheelchair dance class for beginners", "chair dance for limited mobility gentle follow along", "baile sentado en silla para principiantes",
+      "dança sentada na cadeira para iniciantes", "danse assise sur chaise débutants", "sitztanz für anfänger zum mitmachen", "танцы сидя на стуле для начинающих",
+      "椅子に座って ダンス 初心者", "坐着 跳舞 椅子舞 教学"]),
+    ("for-bigger-bodies", "A heavier body, or out of condition", ("a_heavier_or_unfit_body",),
+     r"plus[- ]size|overweight|obes|bigger bod|unfit|out of shape|curvy|tallas? grandes?|sobrepeso|übergewicht",
+     ["plus size dance class for beginners", "beginner dance workout for overweight beginners low impact", "dance for unfit beginners start slowly follow along",
+      "baile para personas con sobrepeso principiantes bajo impacto"]),
+    ("for-pregnancy", "During pregnancy", ("pregnancy",),
+     r"prenatal|pregnan|trimester|embaraz|gestante|grávida|enceinte|schwanger|беременн|妊婦|マタニティ|hamil|孕",
+     ["prenatal dance class follow along all trimesters", "pregnancy safe dance workout for beginners", "baile para embarazadas clase segura", "dança para gestantes aula", "マタニティ ダンス 初心者"]),
+    ("for-deaf-or-blind", "A learner who does not hear or does not see", ("hearing_or_sight",),
+     r"deaf|hard of hearing|sign language|\bASL\b|\bBSL\b|blind|low vision|visually impaired|audio[- ]described|sord|cieg|surd|sourd|aveugle|gehörlos|глух|незряч|слабовидящ|聴覚|視覚|ろう",
+     ["dance class for deaf beginners in sign language", "audio described dance class for blind and low vision", "how to teach dance to deaf students", "how to teach dance to blind students"]),
+]
+MADE_FOR = {slug: kinds for slug, _, kinds, _, _ in FOR_PEOPLE}
+_SAYS_WHOM = {slug: re.compile(words, re.I) for slug, _, _, words, _ in FOR_PEOPLE}
+FOUNDATIONS[-2:-2] = [(slug, title, []) for slug, title, _, _, _ in FOR_PEOPLE if all(slug != s for s, _, _ in FOUNDATIONS)]   # named beside the other topics; searched in their own turn (discover_people)
+
+def says_whom(slug, title):
+    """True when a lesson kept under a topic made for a kind of person says in its OWN TITLE whom it is for."""
+    words = _SAYS_WHOM.get(slug)
+    return bool(words and words.search(str(title or "")))
+
+def people_searches():
+    """Every search for lessons made for a kind of person: each kind's first search before any kind's second."""
+    rows = [(n, i, slug, q) for i, (slug, _, _, _, qs) in enumerate(FOR_PEOPLE) for n, q in enumerate(qs)]
+    return [(slug, q) for _, _, slug, q in sorted(rows)]
+
 # In a paper database "dance" is also the honeybee's waggle dance, and those papers are cited most: keep the search on people.
 PEOPLE = (" AND (ABSTRACT:participants OR ABSTRACT:students OR ABSTRACT:dancers OR ABSTRACT:learners OR ABSTRACT:adults OR ABSTRACT:children)"
           " NOT ABSTRACT:bees NOT ABSTRACT:honeybee NOT ABSTRACT:honeybees")
@@ -631,6 +723,30 @@ def discover_foundations(store, state, searches, per_search=4, today=None):
             if ((pos >= 2 and pos > neg) or slug == MOVEMENT_TALKS) and len(have) < 40:
                 have.append({"youtube_id": c["youtube_id"], "title": c["title"], "channel": c["channel"], "pos": pos, "neg": neg, "ratio": round(pos / (neg + 1.0), 2),
                              "lesson_status": "foundation", "found_by": q, "found_at": (today or dt.date.today()).isoformat()})
+                added += 1
+    state["videos_seen"] = sorted(seen)[-6000:]
+    return added
+
+def discover_people(store, state, searches, per_search=4, today=None):
+    """Lessons made for a kind of person (the owner, 15 December 2026): a few searches a night, in their own turn through
+    FOR_PEOPLE. A video is kept when its own title says whom it is for AND learners praise it (the rule of every lesson)."""
+    pool = people_searches()
+    seen, added = set(state.get("videos_seen") or []), 0
+    topics = store.setdefault("topics", {})
+    for _ in range(max(0, searches)):
+        i = int(state.get("people_search") or 0)
+        slug, q = pool[i % len(pool)]
+        state["people_search"] = i + 1
+        new = [x for x in ytdlp_search(q) if x not in seen]
+        seen.update(new)
+        if not new:
+            continue
+        have = topics.setdefault(slug, {"lessons": []})["lessons"]
+        for c in [c for c in video_facts(new) if says_whom(slug, c.get("title"))][:per_search]:
+            pos, neg = praise(fetch_comments(c["youtube_id"], n=100))
+            if pos >= 2 and pos > neg and len(have) < 60:
+                have.append({"youtube_id": c["youtube_id"], "title": c["title"], "channel": c["channel"], "pos": pos, "neg": neg, "ratio": round(pos / (neg + 1.0), 2),
+                             "lesson_status": "foundation", "found_by": q, "found_at": (today or dt.date.today()).isoformat(), "made_for": list(MADE_FOR[slug])})
                 added += 1
     state["videos_seen"] = sorted(seen)[-6000:]
     return added
@@ -1297,6 +1413,10 @@ def run(budget=8, science=None, only=None, looks=None):
         try:
             rep.inc("talks_named_by_the_owner_added", discover_named(store, state))
             rep.inc("basics_lessons_found", discover_foundations(store, state, env("FOUNDATION_SEARCHES", "3")))
+            try:
+                rep.inc("lessons_for_a_kind_of_person_found", discover_people(store, state, env("PERSON_SEARCHES", "4")))
+            except Exception as e:   # these searches failing does not lose what the night's other searches found
+                rep.note("the search for lessons made for a kind of person failed: %s" % type(e).__name__)
             jsave(FOUNDATION_LESSONS, store); jsave(STATE, state)
         except Exception as e:
             rep.error(f"foundation search: {e}")

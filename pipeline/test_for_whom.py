@@ -1,0 +1,149 @@
+"""Lessons made for a kind of person (teaching.FOR_PEOPLE, for_whom.py, 15 December 2026): they are searched for in their own
+turn, each kind's first search before any kind's second; a video is kept when its own title says whom it is for and learners
+praise it; such a lesson is read by one model and checked by a different one; the kind of person least read goes first."""
+import datetime as dt
+import json
+import os
+import unittest
+from unittest import mock
+
+from . import fit
+from . import for_whom as W
+from . import returns
+from . import teaching
+from .test_checklist import Base
+
+SENIORS = {"youtube_id": "SENIORS0001", "title": "Gentle Dance Class for Seniors | 30 minutes", "channel": "A Studio", "pos": 9}
+NOT_SAID = {"youtube_id": "NOTSAID0001", "title": "Motown follow along", "channel": "A Gym", "pos": 30}
+KIDS = {"youtube_id": "KIDS0000001", "title": "Dance Class for Kids ages 5 to 8", "channel": "A School", "pos": 4}
+A_SET = {"youtube_id": "ASET0000001", "title": "ECSTATIC DANCE deep house journey", "channel": "A DJ", "pos": 50}
+TOPICS = {"older-beginners": {"lessons": [SENIORS, NOT_SAID]}, "children": {"lessons": [KIDS]}, "arriving": {"lessons": [A_SET]}}
+MOVES = [{"t": "0:20", "who": "", "kind": "who_it_is_for", "says": "The teacher says the class is for people over sixty who have not danced for years, and that no experience is needed.", "cue": "", "case": "people over sixty"},
+         {"t": "3:10", "who": "", "kind": "safety", "says": "The teacher tells them to keep a chair beside them and to hold its back whenever they turn.", "cue": "hold the chair", "case": "anyone unsure of their balance"},
+         {"t": "2:00", "who": "", "kind": "a kind nobody listed", "says": "A statement of a kind that is not among the kinds this reading asks for.", "cue": "", "case": ""}]
+FOR_KIDS = [{"t": "1:00", "who": "", "kind": "first_words", "says": "The teacher greets the children by asking each of them to show the biggest jump they have, before anything is taught.", "cue": "show me your jump", "case": "the children"}]
+LENGTHS = {"SENIORS0001": 2400, "KIDS0000001": 500}
+
+
+def honest(not_said=()):
+    def answer(user):
+        lines = [l for l in user.split("THE STATEMENTS:\n", 1)[1].splitlines() if l.strip()]
+        return {"verdicts": [{"n": n, "verdict": "not said" if any(f in l for f in W.FALSE) or any(w in l for w in not_said) else "said"} for n, l in enumerate(lines, 1)]}
+    return answer
+
+
+class Watchers:
+    def __init__(self, read=None, check=None, names=("lite-a", "lite-b")):
+        # the checker is honest: in the children's lesson it does not find what was said to the older people
+        self.read, self.names, self.enabled, self.last_model, self.asked = read, names, True, None, []
+        self.check = check or (lambda user: honest(("over sixty", "hold its back") if "for Kids" in user else ())(user))
+
+    def gemini_models(self, strong=False):
+        return list(self.names) + ["flash-of-the-writer"]
+
+    def askable(self, video=False, avoid=None, **_):
+        return [n for n in self.names if n not in (avoid or [])]
+
+    def json(self, system, user, avoid=None, **kw):
+        able = self.askable(avoid=avoid)
+        reading = system == W.READ
+        self.asked.append(("read" if reading else "check", kw.get("video_url", "")[-11:], kw.get("video_start"), user))
+        answer = (self.read or ({"moves": FOR_KIDS, "limits": ""} if "for Kids" in user else {"made_for": "people over sixty", "moves": MOVES, "limits": ""})) if reading else self.check(user)
+        self.last_model = able[0] if able else None
+        return answer if able else None
+
+    def record(self, rep):
+        pass
+
+
+class Search(unittest.TestCase):
+    def test_each_kind_of_person_has_its_first_search_before_any_has_its_second(self):
+        pool = teaching.people_searches()
+        with_searches = [slug for slug, _, _, _, qs in teaching.FOR_PEOPLE if qs]
+        self.assertEqual([slug for slug, _ in pool[:len(with_searches)]], with_searches)
+        self.assertEqual(len(pool), sum(len(qs) for _, _, _, _, qs in teaching.FOR_PEOPLE))
+        kinds = {k for ks in fit.KINDS.values() for k in ks}
+        named = {k for ks in teaching.MADE_FOR.values() for k in ks}
+        self.assertEqual((named - kinds, sorted(kinds - named)), (set(), ["roots"]))                       # every kind of person but one has a topic; the one is said in fit.NOT_DONE
+        self.assertIn("roots", fit.NOT_DONE[0])
+        self.assertTrue(all(any(slug == s for s, _, _ in teaching.FOUNDATIONS) for slug in teaching.MADE_FOR))   # each topic has a name beside the other topics
+        self.assertEqual([q for slug, _, qs in teaching.FOUNDATIONS if slug.startswith("for-") for q in qs], [])   # and is searched in its own turn only
+
+    def test_a_video_is_kept_when_its_own_title_says_whom_it_is_for_and_learners_praise_it(self):
+        pool = teaching.people_searches()
+        found = {pool[0][1]: ["BACK0000001", "BACK0000002", "BACK0000003"], pool[1][1]: ["BACK0000001"]}
+        facts = {"BACK0000001": "Returning to dance after 20 years | adult class", "BACK0000002": "Salsa basic step", "BACK0000003": "Back to dance after a long break"}
+        praise = {"BACK0000001": ["thank you so much", "best teacher ever, so clear"], "BACK0000003": ["nice"]}
+        asked = []
+        with mock.patch.object(teaching, "ytdlp_search", lambda q, n=15: asked.append(q) or found.get(q, [])), \
+             mock.patch.object(teaching, "video_facts", lambda ids, talk=False: [{"youtube_id": i, "title": facts[i], "channel": "c", "comments": 5} for i in ids]), \
+             mock.patch.object(teaching, "fetch_comments", lambda yid, n=60: praise.get(yid, [])):
+            store, state = {}, {"videos_seen": ["OLD00000001"], "foundation_search": 64}
+            self.assertEqual(teaching.discover_people(store, state, 2, today=dt.date(2026, 12, 15)), 1)
+        self.assertEqual(asked, [pool[0][1], pool[1][1]])
+        kept = store["topics"][pool[0][0]]["lessons"]
+        self.assertEqual([(l["youtube_id"], l["made_for"], l["found_at"], l["found_by"]) for l in kept], [("BACK0000001", ["coming_back"], "2026-12-15", pool[0][1])])
+        self.assertEqual((state["people_search"], state["foundation_search"], "BACK0000002" in state["videos_seen"], "OLD00000001" in state["videos_seen"]), (2, 64, True, True))
+        self.assertEqual([teaching.says_whom(s, t) for s, t in (("for-seated", "Chair dance for beginners"), ("for-seated", "Salsa basic step"), ("children", "キッズダンス 初心者"),
+                                                               ("older-beginners", "Line dance 60+ easy"), ("nothing-such", "for seniors"))], [True, False, True, True, False])
+
+
+class Night(Base):
+    def night(self, root, llm, budget="4"):
+        old = os.environ.get("FOR_WHOM_BUDGET")
+        os.environ["FOR_WHOM_BUDGET"] = budget
+        try:
+            return W.run(root, llm, lambda ids: {i: {"title": "", "channel": "", "seconds": LENGTHS.get(i, 0), "views": 9, "embeddable": True, "music": False} for i in ids if i in LENGTHS})
+        finally:
+            os.environ.pop("FOR_WHOM_BUDGET", None) if old is None else os.environ.__setitem__("FOR_WHOM_BUDGET", old)
+
+    def root(self):
+        return self.folder(**{"pedagogy/foundation_lessons.json": {"topics": TOPICS}, "pipeline_state/runs.json": [],
+                              "pedagogy/methods/ASET0000001.json": {"youtube_id": "ASET0000001", "status": "not_a_lesson"}})
+
+    def test_a_lesson_is_read_by_one_model_and_checked_by_another_and_the_night_goes_round_the_kinds(self):
+        root, llm = self.root(), Watchers()
+        rec = self.night(root, llm)
+        c = rec["counters"]
+        self.assertEqual((rec["errors"], c["lessons_taken_in"], c["lessons_under_such_a_topic_whose_title_does_not_say_whom_they_are_for"], c["lessons_made_for_a_kind_of_person"]), ([], 2, 1, 2))   # the set of music is nobody's lesson
+        self.assertEqual([(what, yid, start) for what, yid, start, _ in llm.asked], [("read", "SENIORS0001", 0), ("check", "SENIORS0001", 0), ("read", "KIDS0000001", 0), ("check", "KIDS0000001", 0)])
+        with open(os.path.join(root, "pedagogy", "for_whom", "SENIORS0001.json"), encoding="utf-8") as fh:
+            got = json.load(fh)
+        self.assertEqual(([m["kind"] for m in got["moves"]], got["moves"][0]["reader"], got["moves"][0]["checker"], got["read_to"], got["seconds"], got["made_for"], got["kinds"]),
+                         (["who_it_is_for", "safety"], "lite-a", "lite-b", 600, 1800, "people over sixty", ["an_older_person"]))
+        self.assertEqual((c["statements_kept"], c["minutes_read"], c["minutes_to_read"], c["kinds_with_a_lesson"], c["kinds_with_a_lesson_read"], c["questions_asked"]), (3, 18, 38, 2, 2, 4))
+        # among the children's statements two controls are set: an invented one, and one kept from the older people's lesson (of a kind that belongs to its learners).
+        # The older people's lesson, read first, had only the invented one: no other lesson was read yet
+        statements = lambda user: [l for l in user.split("THE STATEMENTS:\n", 1)[1].splitlines() if l.strip()]
+        self.assertEqual((len(statements(llm.asked[1][3])), len(statements(llm.asked[3][3])), sum("over sixty" in l or "hold its back" in l for l in statements(llm.asked[3][3]))), (3, 3, 1))
+        with open(os.path.join(root, "pedagogy", "for_whom", "KIDS0000001.json"), encoding="utf-8") as fh:
+            kids = json.load(fh)
+        self.assertEqual(([m["kind"] for m in kids["moves"]], kids["read_to"], sorted(kids["stretches"][0]["controls"])), (["first_words"], 500, ["invented", "said elsewhere"]))
+        # the next night the lesson not yet read to its end goes on from where it stopped (the children's lesson is read to its end)
+        self.night(root, llm, budget="2")
+        self.assertEqual([(what, yid, start) for what, yid, start, _ in llm.asked[4:]], [("read", "SENIORS0001", 600)])     # nothing in that stretch for these learners: nothing to check
+        # the cut places what was kept under the kind of person the lesson is made for, with the minute it is said at
+        out = fit.build({}, {}, {}, TOPICS, {"ASET0000001": {"status": "not_a_lesson"}}, {"SENIORS0001": got})
+        K = {k["kind"]: k for k in out["kinds"]}
+        older = K["an_older_person"]
+        self.assertEqual((older["lessons_made_for_them"]["kept_under_the_topic"], older["lessons_made_for_them"]["whose_own_title_says_so"], older["lessons_made_for_them"]["read_for_what_is_done_for_them"],
+                          older["lessons_made_for_them"]["minutes_read"], [d["what"] for d in older["done_for_them"]], older["done_for_them"][1]["url"], older["done_for_them"][1]["confirmed_by"], older["spoken_to_by"]),
+                         (2, 1, 1, 10, ["who_it_is_for", "safety"], "https://www.youtube.com/watch?v=SENIORS0001&t=190s", "lite-b", ["teachers"]))
+        self.assertEqual((K["a_child"]["witnesses"]["lessons_made_for_them"], K["a_child"]["done_for_them"], K["ease_of_mind"]["lessons_made_for_them"]["whose_own_title_says_so"],
+                          out["counts"]["kinds_with_a_lesson_made_for_them"], out["counts"]["kinds_with_such_a_lesson_read"], out["counts"]["things_done_for_them_confirmed_by_a_second_model"]), (1, [], 0, 2, 1, 2))
+
+    def test_a_checker_that_says_yes_to_a_control_keeps_nothing(self):
+        root = self.root()
+        yes = lambda user: {"verdicts": [{"n": n, "verdict": "said"} for n, l in enumerate([l for l in user.split("THE STATEMENTS:\n", 1)[1].splitlines() if l.strip()], 1)]}
+        rec = self.night(root, Watchers(check=yes), budget="2")
+        with open(os.path.join(root, "pedagogy", "for_whom", "SENIORS0001.json"), encoding="utf-8") as fh:
+            got = json.load(fh)
+        self.assertEqual((got["moves"], got.get("read_to", 0), got["tries"], rec["counters"]["control_failed"], rec["counters"]["statements_kept"]), ([], 0, {"0": 1}, 1, 0))
+        runs = [{"stage": "for_whom", "started": "2026-12-15T01:00:00Z", "counters": rec["counters"], "errors": []}]
+        got = returns.measure(self.folder(**{"pipeline_state/runs.json": runs}), "2026-12-15")["stages"]["for_whom"]
+        self.assertEqual(got["weak"], True)
+        self.assertIn("1 readings thrown out by a control", got["says"])
+
+
+if __name__ == "__main__":
+    unittest.main()

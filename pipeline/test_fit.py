@@ -1,5 +1,6 @@
 """The cut by person (fit.py, 15 December 2026): what the research holds is placed under every kind of person its own words
-name; a kind is counted by how many kinds of witness speak to it; a word that only looks like a kind of person places nothing."""
+name; a lesson made for a kind of person, its own title saying so, stands under that kind with what was read in it; a kind is
+counted by how many kinds of witness speak to it; a word that only looks like a kind of person places nothing."""
 import json
 import os
 import unittest
@@ -56,14 +57,34 @@ class Cut(Base):
             out = json.load(fh)
         c = out["counts"]
         self.assertEqual((rec["errors"], c["kinds_of_person"], c["spoken_to_by_nothing"], c["lessons_made_for_a_kind_of_person"], len(out["kinds"]), len(out["not_done"])),
-                         ([], 22, len(out["spoken_to_by_nothing"]), 0, 22, 4))
+                         ([], 22, len(out["spoken_to_by_nothing"]), 0, 22, 6))
         self.assertEqual(c["spoken_to_by_two_kinds_of_witness_or_more"] + c["spoken_to_by_one_kind_of_witness"] + c["spoken_to_by_nothing"], 22)
         self.assertEqual(list(out["axes"]), ["where_they_are", "what_they_wish", "what_they_need", "what_they_can_do"])
         self.assertEqual(F.run(self.folder())["notes"], ["the mentor's research is not written yet: nothing to cut"])
         runs = [{"stage": "fit", "started": "2026-12-15T01:00:00Z", "counters": dict(c, items_of_the_research=874, items_under_a_kind_of_person=223), "errors": []}]
         got = returns.measure(self.folder(**{"pipeline_state/runs.json": runs}), "2026-12-15")["stages"]["fit"]
         self.assertEqual(got["weak"], True)
-        self.assertIn("no lesson made for a kind of person was ever searched for", got["says"])
+        self.assertIn("0 have a lesson made for them and 0 have one read for what is done for them", got["says"])
+
+    def test_a_lesson_made_for_a_kind_of_person_stands_under_that_kind_with_what_was_read_in_it(self):
+        topics = {"older-beginners": {"lessons": [{"youtube_id": "SEN00000001", "title": "Easy dance for seniors", "channel": "A Studio"}, {"youtube_id": "MOT00000001", "title": "Motown follow along", "channel": "A Gym"},
+                                                  {"youtube_id": "SET00000001", "title": "Golden age hits for seniors", "channel": "A DJ"}]}}
+        methods = {"SET00000001": {"status": "not_a_lesson"},
+                   "SEN00000001": {"status": "ok", "method": {"teacher_system": "The class begins seated and stands only for the last song.",
+                                                               "adaptations": [{"difficulty": "Standing for a whole song", "adjustment": "Stay seated and do the arms only"}, "not a record"],
+                                                               "mentor": {"moments": [{"moment": "opening", "says": "The teacher welcomes them and says to go at their own pace."}, {"moment": "closing", "says": "The teacher thanks them."}],
+                                                                          "what_stays": "They are left feeling able to move."},
+                                                               "learner_voice": {"struggles": [{"theme": "balance when turning", "count": 4}], "meant": [{"theme": "the first time moving in years", "count": 9}]}}}}
+        out = F.build({}, {}, {}, topics, methods, {})
+        older = {c["kind"]: c for c in out["kinds"]}["an_older_person"]
+        made, lesson = older["lessons_made_for_them"], older["in_their_lessons"][0]
+        self.assertEqual((made["topics"], made["kept_under_the_topic"], made["whose_own_title_says_so"], made["read_for_how_they_teach"], made["read_for_what_is_done_for_them"]), (["older-beginners"], 3, 1, 1, 0))
+        self.assertEqual((lesson["how_it_goes"][:16], lesson["first_words"], lesson["when_it_is_hard"], [(x["says"], x["what"]) for x in lesson["their_learners_write"]], lesson["how_they_are_left"], lesson["url"]),
+                         ("The class begins", ["The teacher welcomes them and says to go at their own pace."], [{"when": "Standing for a whole song", "does": "Stay seated and do the arms only"}],
+                          [("balance when turning", "struggles"), ("the first time moving in years", "meant")], "They are left feeling able to move.", "https://www.youtube.com/watch?v=SEN00000001"))
+        self.assertEqual((older["spoken_to_by"], older["stands_on"], out["counts"]["kinds_with_a_lesson_made_for_them"], out["counts"]["lessons_made_for_a_kind_of_person"], out["counts"]["of_them_read_for_how_they_teach"],
+                          "an_older_person" in out["no_lesson_made_for_them"], "pregnancy" in out["no_lesson_made_for_them"]),
+                         (["learners themselves", "teachers"], "two kinds of witness or more", 1, 1, 1, False, True))
 
 
 if __name__ == "__main__":

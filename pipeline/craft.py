@@ -258,14 +258,16 @@ def lengths(store, look_up=None):
 
 
 # ------------------------------------------------------------------ the reading
-def moves_of(answer, start, end):
-    """The moves of an answer that can be kept as proposals: a known kind, something said, a minute inside the stretch."""
+def moves_of(answer, start, end, kinds=None):
+    """The moves of an answer that can be kept as proposals: a known kind, something said, a minute inside the stretch.
+    kinds: the kinds of another reading that uses this reader (for_whom.py: lessons made for a kind of person)."""
+    kinds = KINDS if kinds is None else kinds
     out, outside = [], 0
     for m in (answer or {}).get("moves") or []:
         if not isinstance(m, dict):
             continue
         says, kind, at = " ".join(str(m.get("says") or "").split()), str(m.get("kind") or "").strip(), seconds_of(m.get("t"))
-        if kind not in KINDS or not 25 <= len(says) <= 400:
+        if kind not in kinds or not 25 <= len(says) <= 400:
             continue
         if at is None or not start - 45 <= at <= end + 45:
             outside += 1
@@ -275,15 +277,16 @@ def moves_of(answer, start, end):
     return out[:MOVES_A_STRETCH], outside
 
 
-def with_the_controls(yid, start, moves, elsewhere=(), tries=0):
+def with_the_controls(yid, start, moves, elsewhere=(), tries=0, false=None):
     """The moves with the controls set among them at places the checker cannot guess. A control is a statement this stretch
     does not make: one that no talk of the craft makes, and, when the readings hold one, a statement kept from ANOTHER stretch
     (a checker that asks itself only whether a statement sounds like the craft says yes to that one). Seen on 15 December:
     the first checker found all sixteen statements of four stretches and refused the invented one each time, which shows that
     it does not say yes to everything and nothing more. A control carries "control": what it is. Another try, another control."""
+    false = FALSE if false is None else false
     h = int(hashlib.sha1(("%s|%s|%s" % (yid, start, tries)).encode("utf-8")).hexdigest(), 16)
     at = lambda n: moves[(h // n) % len(moves)]["t"] if moves else clock(start)
-    controls = [{"t": at(1), "says": FALSE[h % len(FALSE)], "cue": "", "case": "", "control": "invented"}]
+    controls = [{"t": at(1), "says": false[h % len(false)], "cue": "", "case": "", "control": "invented"}]
     pool = [m for m in elsewhere if m.get("says") and all(m["says"] != x["says"] for x in moves)]
     if pool:
         e = pool[(h // 11) % len(pool)]
@@ -294,35 +297,39 @@ def with_the_controls(yid, start, moves, elsewhere=(), tries=0):
     return listed
 
 
-def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0):
+def read_stretch(llm, yid, talk, start, end, elsewhere=(), tries=0, read=None, check=None, false=None, kinds=None, what="TALK"):
     """One stretch read by one model and checked by a different one. Two questions at most.
-    -> {"start", "end", "status", "reader", "checker", "proposed", "kept": [...], ...}; status 'read' moves the talk on."""
+    -> {"start", "end", "status", "reader", "checker", "proposed", "kept": [...], ...}; status 'read' moves the talk on.
+    read, check, false, kinds, what: another reading's own questions, controls and kinds (for_whom.py reads lessons with this reader)."""
+    read, check = read or READ, check or CHECK
     ask = dict(strong=False, temperature=0.1, max_tokens=3000, video_url="https://www.youtube.com/watch?v=%s" % yid, video_seconds=end - start, video_start=start)
-    where = "THE TALK: %s (channel: %s).\nTHE STRETCH: from %s to %s of the video." % (talk.get("title") or "", talk.get("channel") or "", clock(start), clock(end))
+    where = "THE %s: %s (channel: %s).\nTHE STRETCH: from %s to %s of the video." % (what, talk.get("title") or "", talk.get("channel") or "", clock(start), clock(end))
     out = {"start": start, "end": end, "status": "no reader", "questions": 1}
     # the flash models are the writer's (twenty answers a day each): these questions go to the flash-lite models only, as the steps question does
     models = getattr(llm, "gemini_models", None)
     writers = [m for m in (models(False) if models else []) if "lite" not in m]
-    answer = llm.json(READ, where, avoid=writers or None, **ask)
+    answer = llm.json(read, where, avoid=writers or None, **ask)
     reader = getattr(llm, "last_model", None)
     if not isinstance(answer, dict) or not reader:
         return out
-    moves, outside = moves_of(answer, start, end)
+    moves, outside = moves_of(answer, start, end, kinds)
     out.update(reader=reader, proposed=len(moves), outside_the_stretch=outside, kept=[], limits=" ".join(str(answer.get("limits") or "").split())[:240],
                speakers=[{"name": a_name(s.get("name")), "role": str(s.get("role") or "").strip().lower()[:40]} for s in answer.get("speakers") or [] if isinstance(s, dict) and a_name(s.get("name"))][:8],
                people_of_the_craft=[a_name(n.get("name")) for n in answer.get("people_of_the_craft") or []
                                     if isinstance(n, dict) and a_name(n.get("name")) and any(r in str(n.get("called") or "").lower() for r in CRAFT_ROLES)][:12])
+    if answer.get("made_for"):                               # a lesson's reader says whom the lesson is for (for_whom.py)
+        out["made_for"] = " ".join(str(answer["made_for"]).split())[:160]
     if not moves:
         out["status"] = "read"                               # the stretch says nothing about how movement is taught: nothing to check
         return out
     if not llm.askable(video=True, avoid=writers + [reader]):
         out["status"] = "no second reader"
         return out
-    listed = with_the_controls(yid, start, moves, elsewhere, tries)
+    listed = with_the_controls(yid, start, moves, elsewhere, tries, false)
     statements = "\n".join("%d. [%s] %s%s%s" % (n, m["t"], m["says"], (" (the cue given: %s)" % m["cue"]) if m["cue"] else "", (" (about: %s)" % m["case"]) if m["case"] else "")
                            for n, m in enumerate(listed, 1))
     out["questions"] = 2
-    verdicts = llm.json(CHECK, where + "\n\nTHE STATEMENTS:\n" + statements, avoid=writers + [reader], **ask)
+    verdicts = llm.json(check, where + "\n\nTHE STATEMENTS:\n" + statements, avoid=writers + [reader], **ask)
     checker = getattr(llm, "last_model", None)
     if not isinstance(verdicts, dict) or not checker or checker == reader:
         out["status"] = "no second reader"
@@ -353,9 +360,11 @@ def order(store, readings):
     return [yid for yid, _ in sorted(waiting, key=key)]
 
 
-def read_a_talk(llm, yid, talk, rec, budget, day, rep, others=()):
+def read_a_talk(llm, yid, talk, rec, budget, day, rep, others=(), far=None, **how):
     """Read stretches of one talk until the budget of questions is spent or the talk ends. -> questions asked.
-    others: statements kept from other talks, from which a control is taken."""
+    others: statements kept from other talks, from which a control is taken. far: how many seconds away a statement of the SAME
+    talk must be to serve as a control (a lesson repeats itself: for_whom.py takes none). how: another reading's own questions."""
+    apart = FAR if far is None else far
     asked = 0
     rec.setdefault("stretches", [])
     rec.setdefault("moves", [])
@@ -365,8 +374,8 @@ def read_a_talk(llm, yid, talk, rec, budget, day, rep, others=()):
         end = min(talk["seconds"], start + STRETCH)
         if talk["seconds"] - end < 60:                       # a last minute is read with the stretch before it
             end = talk["seconds"]
-        far = [m for m in rec["moves"] if abs(int(m.get("stretch", 0)) - start) >= FAR]
-        got = read_stretch(llm, yid, talk, start, end, list(others) + far, int(rec["tries"].get(str(start)) or 0))
+        away = [m for m in rec["moves"] if abs(int(m.get("stretch", 0)) - start) >= apart]
+        got = read_stretch(llm, yid, talk, start, end, list(others) + away, int(rec["tries"].get(str(start)) or 0), **how)
         asked += got.pop("questions", 1)
         got["on"] = day
         rep.inc("stretches_asked")
