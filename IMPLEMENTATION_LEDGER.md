@@ -794,3 +794,15 @@ The owner, 16:15, in answer to the question whether a dance with no fixed steps 
 
 **What that showed, and what changed (version 2).** (1) A checker that confirms everything real and refuses an absurd statement has shown little: `with_the_controls` sets a second control among the statements when the readings hold one, a statement kept from another talk or from a stretch twenty minutes away, and a new control on each try. (2) The checker did not see whom a statement was about: it does now, and "otherwise" covers a wrong person or work. (3) The reader listed actors and film directors as people of the craft, and a name listed twice would have become a search: a person is of the craft only when the talk calls them a movement director, a movement coach, a choreographer or a teacher of movement. (4) A counter was written twice under one name (`moves_kept` read 32 for 16): the night's own count is `moves_kept_tonight`. (5) A night on which nobody could be asked no longer counts as a try. (6) 16 questions a night, with the measurement. 413 tests.
 
+## 15 December 2026, midday: the cut by person
+
+The owner, 11:12: the answers were fixed on one talk of one teacher; he does not know what happens inside the project; a report on one thing is not what he looks for; in the database of how dance is taught, "build the cut, in the most extreme way, of how to communicate with each client according to where he is, his wishes, his needs and his abilities".
+
+**Read from the list.** The four parts of the product on that day: the best teacher, 218 lines, 8 work and 157 in part; the widest knowledge, 223 lines, 20 and 79; behaviour fitted to each person, 89 lines, 4 and 24, state nothing; people want to keep using it, 51 lines, 2 and 7, state nothing. The session's last two days of building went to the first part, the strongest.
+
+**Built.** `pipeline/fit.py`, stage `fit` after `person`, no model. `KINDS`: four axes, 22 kinds of person, each with the words that name it. `cut` places every item of `pedagogy/bdf_system.json` (adjustments, struggles, adaptations, feelings, science, papers), the statements of `craft.json` and the needs of `person.json` under each kind its text names; `stands` counts the kinds of witness. `public/catalog/fit.json` (`da_fit_v1`); a sentence in `returns`; the door lists the file. The first words were audited by eye on the real research and narrowed (a paintbrush is no pain; heavy landings are no heavier body). 416 tests.
+
+**The list.** P14 to P14.5, the lean X15.17, W121 to W123, message 143; rule 14 says how an answer opens; open item 43, hole J26.
+
+**Not done.** Lessons made for a kind of person are not searched for. The placing is by words. The stage has not run on the service.
+
