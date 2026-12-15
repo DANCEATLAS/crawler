@@ -39,13 +39,17 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           set -e
-          LAST=$(gh run list --repo "$REPO" --workflow atlas_daily.yml --limit 1 --json createdAt --jq '.[0].createdAt // empty')
+          # 15 December 2026 (hole J13): the age is that of the last WHOLE night, read from its commit ("pipeline: daily <day>"), not of
+          # the last run of the workflow. A run of one stage started by hand used to count as the night: on 14 and 15 December
+          # GitHub did not start the scheduled night for 26 hours and this watchdog, counting the session's runs by hand, would
+          # have waited thirty hours more.
+          LAST=$(gh api "repos/$REPO/commits?per_page=100" --jq '[.[] | select(.commit.message | startswith("pipeline: daily"))][0].commit.committer.date // empty')
           ACTIVE=$(gh run list --repo "$REPO" --workflow atlas_daily.yml --limit 5 --json status --jq '[.[] | select(.status != "completed")] | length')
           CONCLUSION=$(gh run list --repo "$REPO" --workflow atlas_daily.yml --limit 1 --json conclusion --jq '.[0].conclusion // empty')
           STATE=$(gh api "repos/$REPO/actions/workflows/atlas_daily.yml" --jq '.state')
           NOW=$(date -u +%s)
           if [ -n "$LAST" ]; then AGE=$(( (NOW - $(date -u -d "$LAST" +%s)) / 3600 )); else AGE=999; fi
-          echo "last daily attempt: ${LAST:-none} (${AGE} h ago); active runs: ${ACTIVE}"
+          echo "last whole night: ${LAST:-none in the last hundred commits} (${AGE} h ago); active runs: ${ACTIVE}"
           if [ "$STATE" = "active" ] && [ "$CONCLUSION" = "success" ] && [ "$AGE" -ge 30 ] && [ "$ACTIVE" = "0" ]; then
             echo "last attempt ${AGE} h ago succeeded; recovering one missed schedule"
             gh workflow run atlas_daily.yml --repo "$REPO" -f stage=daily
