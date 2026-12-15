@@ -73,6 +73,15 @@ jobs:
           # 0 = no reading. Searches: for more talks, a night.
           CRAFT_BUDGET: "16"
           CRAFT_SEARCHES: "2"
+          # lessons made for a kind of person (15 December 2026: teaching.FOR_PEOPLE and pipeline/for_whom.py). PERSON_SEARCHES: searches a
+          # night, in their own turn through 93 searches in up to twelve languages (free, yt-dlp), beside the three of FOUNDATION_SEARCHES.
+          # FOR_WHOM_BUDGET: questions a night to the two cheap models that watch video; two questions read and check ten minutes of such a
+          # lesson. Measured on the nights of 11 to 14 December: the teaching stage took 4 to 9 of its 40 minutes with three searches; the
+          # night asked about 135 questions of the models that watch video (teaching 34, the lesson study 91, the hero check 10). Not
+          # measured: what a search for such lessons brings, and how long these lessons are (the machine knew the length of none). At 6
+          # searches every search is made once in 16 nights. 0 = none.
+          PERSON_SEARCHES: "6"
+          FOR_WHOM_BUDGET: "24"
           HERO_QC_BUDGET: ${{ github.event.inputs.hero_qc_budget || '120' }}
           DISCOVER_MAX_NEW: ${{ github.event.inputs.discover_max_new || '60' }}
           AUDIT_LLM_BUDGET: "150"
